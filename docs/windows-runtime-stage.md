@@ -1,5 +1,9 @@
 # 创建式批准运行时暂存组件
 
+> TASK192 extends current SDK85 with phased child retirement; native acceptance is pending.
+> TASK185/186/189 historical source/native results below retain their original scope.
+
+
 TASK185 / REQ185 新增 windows_runtime_stage.RuntimeStage(source_root,parent_root)。
 工作SDK84/source111，最新已验收安装仍为[dev21 SDK81](desktop-package-dev21.md)；
 没有修改旧包83输入或重新打包。此前[真实私有副本实验](windows-owned-runtime-paths.md)
@@ -110,3 +114,76 @@ artifacts前缀为.idea-to-code/continuous-hardening/artifacts/，原始材料�
 继续实际Windows新组件正常/挂起中止、原始身份/child/channel及句柄释放验收，
 随后持久目标归属、过滤执行器/日志和控制器生命周期。正式网络、崩溃/重启、
 地址/路由/DNS与设备切换仍未完成；版本/批准哈希不是实时漏洞清查。
+
+## TASK192: phased original-child retirement
+
+Working SDK85/source120 now extends RuntimeStage with retire_windows_child() and
+readonly windows_child_retired. This changes the current Stage module and its
+test only; installed dev22/SDK84 and copied package86 remain historical and exact.
+The native TASK186/189 results above cover the earlier API. Native acceptance of
+the new phase is a separate next task.
+
+The existing close path combines core/channel retirement and runtime pin release.
+A future filter owner needs the order original core -> original policy closure/
+independent absence -> private target pins. Removing policy while a core still
+forwards, or releasing path pins while a filter may still match, is unsafe.
+This extension expresses the first phase; it does not implement the policy barrier.
+
+The Stage captures the exact original child/channel pair immediately after
+ApprovedRuntime affiliation and before image observation. It accepts one
+affiliation only. retire_windows_child has no caller parameters, callbacks,
+handles, saved records or boolean permissions. It checks exact resource types,
+original Approval pending aliases, child approval owner/message pipe and channel
+owner. A preexisting uncertain child/channel close is not retried.
+
+The attempt is consumed before native uncertainty. The original child is closed
+once unless already positively closed; closed/exit_confirmed/job_drained must
+each be typed true before the original channel is closed. The channel must be
+typed closed. Only then are the Approval pending aliases cleared. The Stage
+keeps strong references to the originals, while source/target Approval contexts
+and all ancestor/runtime pins stay open. Root/executable/version/hash observations
+remain available after a successful phase; no new child can be affiliated.
+
+| Stage state | Partial retirement | Final close |
+| --- | --- | --- |
+| No affiliated pair | Refuses before consuming attempt | Ordinary cleanup allowed |
+| Original pair live | One original child then channel attempt; pins held | Existing ordinary path remains available |
+| Pair known retired | Idempotent after exact state recheck | Rechecks original state before any pin release |
+| Partial attempt uncertain | Refuses, retains first error/pair/pins/registry | Refuses without retrying original resources |
+| Stage closed | Observations refuse | Idempotent known close |
+
+windows_child_retired is data, never evidence that a WFP engine closed or that a
+policy can be removed. The future integrating owner must keep the Stage private,
+confirm its original policy closure/absence, then perform final Stage.close.
+This component has no policy callback, native filtering API, cleanup-by-PID/key,
+recovery authority or public Windows connect/recover bypass.
+
+39 product tests and3 source models pass with no skips. All26 existing test
+methods/assertions are AST-identical; the copy/path/space/constructor rules and
+unrelated Stage methods remain unchanged. New cases cover child/channel ordering,
+an explicit synthetic policy marker before final pins, already closed originals,
+idempotence, no reaffiliation, missing pair, exact subclass refusal, uncertain
+child/channel close, typed drained refusal, prior uncertain close, interruption,
+first-error retention, strong GC retention and known-state drift before pins.
+Native Approval/ACL/pins/child/channel are explicit fakes with real owned tiny
+file copies; WinDLL/Popen effects remain0. This is not native lifecycle acceptance.
+
+The original coordinator and owned product process return0, with executed code/
+base sources/log in the stage recorded by task192-stage-retirement-audit.json.
+Builder11/entry5 and Ruff check/format pass. Other83 old SDK files, the new UDP
+journal, root scripts and metadata are unchanged; copied86 and all historical
+archives remain exact. Source120 keeps its key/count boundary with two explicit
+new hashes. Old current-root guards intentionally refuse the advance and are
+not rewritten. All roles use same-agent evidence.
+
+Native phased Stage verification, original policy/worker integration, installed85,
+retention/target cleanup/recovery, controller/routes/DNS/device switching and full
+VPN remain pending. No actual WFP, local169 native execution, reboot, old cleanup
+or publication occurs in this task.
+
+Immutable provenance:
+
+- qa_task192_stage_retirement.py: SHA256 5a18831f82cfebf41fa33447cb32e15c9011908b53f13e9d12632682d28d62a4
+- task192-stage-retirement-audit.json: SHA256 a62a2d7bfc33d58bbd78a3d6b0e8c92afc8436142eeaeb66a53732f36fd98258
+- Stage module: SHA256 d8de41219853bc1dce5866a72878fb6bc5bce82eb429ecaa7dbb2465db0b3db4
+- Stage tests: SHA256 b8d843818afc76e0411c9825dc8f7108501cebf6a31cb3267b6f7b4a6573903f

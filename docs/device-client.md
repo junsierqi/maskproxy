@@ -1,9 +1,10 @@
 # 桌面设备工具
 
-> Latest frozen installed dev21 / SDK81: TASK178 Windows16/Linux13 passed.
-> Actual installed Windows CLI/SDK policy refusals, TPM retirement and native WFP6/7 passed.
-> Full VPN and MB-4 remain incomplete; historical results retain their scope.
-> See [dev21 installation evidence](desktop-package-dev21.md).
+> Latest accepted installed snapshot: dev22 / SDK84, TASK188 Windows17/Linux14 and TASK189 Stage lifecycle.
+> Current unpackaged SDK85 includes TASK190 fixed UDP history and TASK192 phased Stage retirement.
+> TASK192 source/model acceptance is separate from pending native acceptance of the new phase.
+> Full VPN and MB-4 remain incomplete; historical notes below retain their original scope.
+> See [dev22 installation evidence](desktop-package-dev22.md) and [current Stage API](windows-runtime-stage.md).
 
 TASK180 / REQ180 工作源码新增纯数据UdpBlockCandidate，固定程序路径/预期哈希/
 IPv4 UDP四条件及动态BLOCK，严格4096字节规范重放；17项测试/4项QA/11项构建

@@ -96,6 +96,8 @@ class RuntimeStage:
         self._source = self._runtime = None
         self._reader = self._writer = self._scanner = None
         self._attempts, self._pins = set(), []
+        self._child_pair = None
+        self._child_retirement_started = self._child_retired = False
         self._root = None
         self._copied = 0
         try:
@@ -241,11 +243,101 @@ class RuntimeStage:
     def retain_windows_child(self, child, channel):
         """Affiliate exactly the original suspended child using existing approval."""
         self._live()
+        _require(self._child_pair is None and self._child_retirement_started is False)
         try:
             self._runtime.retain_windows_child(child, channel)
+            self._child_pair = (child, channel)  # Original resources, never reconstructed data.
             child.observe_identity(self._runtime.executable)
         except BaseException as error:
             self._first_error = error
+            self._raise(error)
+
+    def _retired_windows_state(self):
+        _require(
+            self._child_retirement_started is True
+            and self._child_retired is True
+            and type(self._child_pair) is tuple
+            and len(self._child_pair) == 2
+        )
+        child, channel = self._child_pair
+        _require(
+            child.closed is True
+            and child.exit_confirmed is True
+            and child.job_drained is True
+            and channel.closed is True
+            and child._approved_runtime_owner is self._runtime
+            and child.message_pipe is channel
+            and channel._child_owner is None
+            and self._runtime._pending_child is None
+            and self._runtime._pending_channel is None
+        )
+
+    @property
+    def windows_child_retired(self):
+        """Data observation only; never permission to remove a policy or release pins."""
+        self._live()
+        _require(type(self._child_retired) is bool)
+        if self._child_retired:
+            self._retired_windows_state()
+        return self._child_retired
+
+    def retire_windows_child(self):
+        """Retire the original child/channel while keeping every runtime pin.
+
+        A policy owner must separately confirm its original policy closure before
+        final stage.close(). An uncertain attempt cannot be repeated or adopted.
+        """
+        from .vpn_process_windows import NativeWindowsProcess
+        from .windows_message_pipe import MessagePipe
+
+        self._live()
+        if self._child_retired is True:
+            self._retired_windows_state()
+            return
+        _require(self._child_retirement_started is False and self._child_pair is not None)
+        try:
+            with defer_worker_interrupt():
+                self._child_retirement_started = True  # Consumed before any native uncertainty.
+                _require(type(self._child_pair) is tuple and len(self._child_pair) == 2)
+                child, channel = self._child_pair
+                runtime = self._runtime
+                _require(
+                    type(runtime) is ApprovedRuntime
+                    and runtime.closed is False
+                    and type(child) is NativeWindowsProcess
+                    and type(channel) is MessagePipe
+                    and runtime._pending_child is child
+                    and runtime._pending_channel is channel
+                    and child._approved_runtime_owner is runtime
+                    and child.message_pipe is channel
+                    and (child.closing is False or child.closed is True)
+                    and (channel._failed is False or channel.closed is True)
+                    and (
+                        channel._child_owner is child
+                        or (
+                            channel._child_owner is None
+                            and child.closed is True
+                            and channel.closed is True
+                        )
+                    )
+                )
+                if child.closed is not True:
+                    child.close()
+                _require(
+                    child.closed is True
+                    and child.exit_confirmed is True
+                    and child.job_drained is True
+                )
+                if channel.closed is not True:
+                    channel.close()
+                _require(channel.closed is True)
+                # Transfer only known-retired aliases; the Stage keeps the originals.
+                runtime._pending_child = runtime._pending_channel = None
+                self._child_retired = True
+                self._retired_windows_state()
+        except BaseException as error:
+            if self._first_error is None:
+                self._first_error = error
             self._raise(error)
 
     def _raise(self, error):
@@ -260,11 +352,15 @@ class RuntimeStage:
         if getattr(self, "closed", None) is True:
             return
         _require(self in _OWNERS)
+        if self._child_retirement_started is True and self._child_retired is not True:
+            raise _error(self) from None  # Never retry an uncertain original child/channel.
         if self._close_attempted or self._nested_error is not None or not single_threaded():
             raise _error(self) from None
         self.closing = self._close_attempted = True
         try:
             with defer_worker_interrupt():
+                if self._child_retired is True:
+                    self._retired_windows_state()  # Recheck before any approval or pin release.
                 for name in ("_scanner", "_reader", "_writer"):
                     self._retire_io(name)
                 # Existing approval closes its affiliated original child/channel

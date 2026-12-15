@@ -104,6 +104,7 @@ class StageTests(unittest.TestCase):
             def __init__(self, path):
                 self.closed, self.close_calls = False, 0
                 self.path, self.child, self.channel = path, None, None
+                self._pending_child = self._pending_channel = None
                 self.kind = "source" if path == case.source else "target"
                 self.executable, self.version, self.sha256 = (
                     path / "openvpn.exe",
@@ -117,6 +118,9 @@ class StageTests(unittest.TestCase):
 
             def retain_windows_child(self, child, channel):
                 self.child, self.channel = child, channel
+                self._pending_child, self._pending_channel = child, channel
+                child._approved_runtime_owner, child.message_pipe = self, channel
+                channel._child_owner = child
                 case.events.append(("affiliate", self.kind))
 
             def close(self):
@@ -124,9 +128,9 @@ class StageTests(unittest.TestCase):
                 case.events.append(("approval-close", self.kind))
                 if case.runtime_close_error == self.kind:
                     raise Fault("approval close")
-                if self.child is not None:
-                    self.child.close()
-                    self.channel.close()
+                if self._pending_child is not None:
+                    self._pending_child.close()
+                    self._pending_channel.close()
                 case.events.append(("runtime-pins-close", self.kind))
                 self.closed = True
 
@@ -585,6 +589,217 @@ class StageTests(unittest.TestCase):
         self.refuse(error.stage_owner.close)
         self.assertEqual(scans[0].calls, 1)
         self.assertIn(error.stage_owner, self.registry)
+
+    def phased_stage(self, *, subclass=False):
+        from maskproxy_device import vpn_process_windows, windows_message_pipe
+
+        case = self
+
+        class Child:
+            def __init__(self):
+                self.closed = self.closing = self.exit_confirmed = self.job_drained = False
+                self.close_calls = 0
+                self.close_error = None
+                self.bad_drained = None
+
+            def observe_identity(self, path):
+                case.events.append(("identity", path))
+
+            def close(self):
+                self.close_calls += 1
+                case.events.append(("child-close", None))
+                self.closing = self.closed = self.exit_confirmed = self.job_drained = True
+                if self.bad_drained is not None:
+                    self.job_drained = self.bad_drained
+                if self.close_error is not None:
+                    raise self.close_error
+
+        class Channel:
+            def __init__(self):
+                self.closed = self._failed = False
+                self._child_owner = None
+                self.close_calls = 0
+                self.close_error = None
+
+            def close(self):
+                self.close_calls += 1
+                case.events.append(("channel-close", None))
+                self.closed = self._failed = True
+                self._child_owner = None
+                if self.close_error is not None:
+                    raise self.close_error
+
+        self.stack.enter_context(patch.object(vpn_process_windows, "NativeWindowsProcess", Child))
+        self.stack.enter_context(patch.object(windows_message_pipe, "MessagePipe", Channel))
+        owner = self.stage()
+        child_type = type("UnapprovedChildSubclass", (Child,), {}) if subclass else Child
+        child, channel = child_type(), Channel()
+        owner.retain_windows_child(child, channel)
+        return owner, child, channel
+
+    def assert_phased_pins_held(self, owner):
+        self.assertFalse(owner.closed)
+        self.assertFalse(owner.closing)
+        self.assertTrue(all(pin.handle is not None for pin in self.pins))
+        self.assertTrue(all(context.closed is False for context in self.contexts))
+        self.assertTrue(all(context.close_calls == 0 for context in self.contexts))
+        self.assertIn(owner, self.registry)
+
+    def test_phased_child_then_policy_marker_then_pins_and_idempotent_observation(self):
+        owner, child, channel = self.phased_stage()
+        image, root = owner.executable, owner.root
+        self.assertFalse(owner.windows_child_retired)
+        self.assertIsNone(owner.retire_windows_child())
+        self.assertTrue(owner.windows_child_retired)
+        self.assertEqual((owner.executable, owner.root), (image, root))
+        self.assert_phased_pins_held(owner)
+        self.assertIs(owner._child_pair[0], child)
+        self.assertIs(owner._child_pair[1], channel)
+        self.assertIsNone(owner._runtime._pending_child)
+        self.assertIsNone(owner._runtime._pending_channel)
+        owner.retire_windows_child()
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 1))
+        self.events.append(("synthetic-policy-close", None))  # No actual WFP policy in this model.
+        owner.close()
+        self.assertLess(
+            self.events.index(("child-close", None)), self.events.index(("channel-close", None))
+        )
+        self.assertLess(
+            self.events.index(("channel-close", None)),
+            self.events.index(("synthetic-policy-close", None)),
+        )
+        self.assertLess(
+            self.events.index(("synthetic-policy-close", None)),
+            self.events.index(("runtime-pins-close", "target")),
+        )
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 1))
+        self.refuse(lambda: owner.windows_child_retired)
+        self.assertFalse(self.registry)
+
+    def test_phased_known_already_closed_originals_do_not_repeat_close(self):
+        owner, child, channel = self.phased_stage()
+        child.close()
+        channel.close()
+        owner.retire_windows_child()
+        self.assertTrue(owner.windows_child_retired)
+        self.assert_phased_pins_held(owner)
+        owner.close()
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 1))
+
+    def test_phased_child_close_uncertainty_keeps_first_error_pair_pins_and_no_retry(self):
+        owner, child, channel = self.phased_stage()
+        first = Fault("child close reported uncertainty")
+        child.close_error = first
+        error = self.refuse(owner.retire_windows_child)
+        self.assertIs(error.original_error, first)
+        self.assertIs(error.stage_owner, owner)
+        self.assert_phased_pins_held(owner)
+        for call in (owner.retire_windows_child, owner.close, lambda: owner.executable, self.stage):
+            self.refuse(call)
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 0))
+        self.assertIs(owner._runtime._pending_child, child)
+        self.assertIs(owner._child_pair[1], channel)
+
+    def test_phased_channel_close_uncertainty_never_retries_known_child_or_channel(self):
+        owner, child, channel = self.phased_stage()
+        first = Fault("channel close reported uncertainty")
+        channel.close_error = first
+        error = self.refuse(owner.retire_windows_child)
+        self.assertIs(error.original_error, first)
+        self.assertTrue(child.closed)
+        self.assert_phased_pins_held(owner)
+        self.refuse(owner.close)
+        self.refuse(owner.retire_windows_child)
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 1))
+
+    def test_phased_typed_drained_state_must_not_accept_integer_one(self):
+        owner, child, channel = self.phased_stage()
+        child.bad_drained = 1
+        self.refuse(owner.retire_windows_child)
+        self.assert_phased_pins_held(owner)
+        self.refuse(owner.close)
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 0))
+
+    def test_phased_wrong_affiliation_never_closes_foreign_or_original_pair(self):
+        owner, child, channel = self.phased_stage()
+        foreign = types.SimpleNamespace(close=Mock())
+        owner._runtime._pending_child = foreign
+        self.refuse(owner.retire_windows_child)
+        self.assert_phased_pins_held(owner)
+        self.refuse(owner.close)
+        foreign.close.assert_not_called()
+        self.assertEqual((child.close_calls, channel.close_calls), (0, 0))
+        self.assertIs(owner._child_pair[0], child)
+
+    def test_phased_missing_pair_refuses_without_poisoning_ordinary_stage_cleanup(self):
+        owner = self.stage()
+        self.assertFalse(owner.windows_child_retired)
+        self.refuse(owner.retire_windows_child)
+        self.assertFalse(owner._child_retirement_started)
+        owner.close()
+        self.assertFalse(self.registry)
+
+    def test_phased_no_second_affiliation_before_or_after_retirement(self):
+        owner, child, channel = self.phased_stage()
+        self.refuse(lambda: owner.retain_windows_child(child, channel))
+        self.assertEqual(sum(event[0] == "affiliate" for event in self.events), 1)
+        owner.retire_windows_child()
+        self.refuse(lambda: owner.retain_windows_child(child, channel))
+        self.assertEqual(sum(event[0] == "affiliate" for event in self.events), 1)
+        owner.close()
+
+    def test_phased_known_state_drift_refuses_before_any_approval_or_pin_release(self):
+        owner, child, channel = self.phased_stage()
+        owner.retire_windows_child()
+        child.exit_confirmed = False  # Explicit corruption model, not a reopened process.
+        self.refuse(owner.close)
+        self.assertTrue(all(context.close_calls == 0 for context in self.contexts))
+        self.assertTrue(all(pin.handle is not None for pin in self.pins))
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 1))
+        self.refuse(owner.close)
+
+    def test_phased_interrupt_retains_originals_and_never_repeats_close(self):
+        owner, child, channel = self.phased_stage()
+        interrupt = KeyboardInterrupt()
+        child.close_error = interrupt
+        with self.assertRaises(KeyboardInterrupt) as caught:
+            owner.retire_windows_child()
+        self.assertIs(caught.exception, interrupt)
+        self.assertIs(interrupt.stage_owner, owner)
+        self.assertIs(owner._first_error, interrupt)
+        self.assert_phased_pins_held(owner)
+        self.refuse(owner.close)
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 0))
+
+    def test_phased_unknown_stage_remains_strongly_retained_after_gc(self):
+        owner, child, channel = self.phased_stage()
+        child.close_error = Fault("unknown child close")
+        error = self.refuse(owner.retire_windows_child)
+        error.original_error.__traceback__ = None
+        error.__traceback__ = None
+        child.close_error = None
+        reference = weakref.ref(owner)
+        del error, owner
+        gc.collect()
+        self.assertIsNotNone(reference())
+        self.assertIn(reference(), self.registry)
+        self.assertEqual((child.close_calls, channel.close_calls), (1, 0))
+
+    def test_phased_subclass_refuses_before_any_original_native_close(self):
+        # The permissive fake Approval admits it; this Stage boundary must still refuse.
+        owner, child, channel = self.phased_stage(subclass=True)
+        self.refuse(owner.retire_windows_child)
+        self.assert_phased_pins_held(owner)
+        self.refuse(owner.close)
+        self.assertEqual((child.close_calls, channel.close_calls), (0, 0))
+
+    def test_phased_preexisting_uncertain_child_close_is_not_retried(self):
+        owner, child, channel = self.phased_stage()
+        child.closing = True
+        self.refuse(owner.retire_windows_child)
+        self.assert_phased_pins_held(owner)
+        self.refuse(owner.close)
+        self.assertEqual((child.close_calls, channel.close_calls), (0, 0))
 
 
 if __name__ == "__main__":

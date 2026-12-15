@@ -2644,3 +2644,10 @@ TASK191 / REQ191 真实Windows私有ACL/DPAPI/actor/原生锁/SQLite与原始Job
 保留原HANDLE精确身份检查，全新队列通过。原生过滤报告仅模拟数据，不是WFP引擎实测。
 源码120/工作85/冻结86不变；安装85/保留容量/原生执行器/完整VPN继续，
 见[真实私有存储与失败边界](windows-native-udp-journal.md)。
+
+TASK192 / REQ192 当前Stage增加无参retire_windows_child与只读windows_child_retired，
+原始核心/通道确认退役后仍持有源/目标/祖先句柄；未来策略归属方须确认策略关闭/缺失后
+才最终Stage.close。未知部分关闭保留原始pair/首错/全部句柄，禁止重试/新Stage；不授予策略权限。
+39项明确原生替身/真实小文件模型及3项QA通过，原26测试方法与断言未改；构建11/入口5/Ruff通过。
+SDK85/source120数量不变，只推进Stage/test两哈希，其他83旧SDK/新日志/metadata/根入口/冻结86保持。
+新阶段原生验收/过滤执行器/安装85/完整VPN继续；见[当前Stage契约](windows-runtime-stage.md)。
