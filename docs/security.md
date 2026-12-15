@@ -2189,3 +2189,9 @@ TASK183 / REQ183 实际Windows85独立SDK C初始化器与staged候选/投影全
 source109/工作SDK83/冻结包83不变；安装依赖81加两个嵌入模块，不是安装83。
 没有WFP过滤执行或完整VPN验收，继续目标归属/原始执行器/持久日志/控制器。
 见[真实初始化比较和来源](windows-wfp-udp-native-initializer.md)。
+
+TASK184 / REQ184 实际Windows85新私有批准运行时A/B复制与两个核心版本Job、
+只读AppID A/B/A Job通过；14896814字节/244空间检查/最小空闲2323935232，
+原始3Jobs先于21运行时及94源码等读句柄关闭，旧92/41一致。源码109/冻结83保持。
+两轮QA误用Linux版本校验失败保留，严格Windows构建/架构反例后全新轮通过。
+生产暂存/归属恢复/清理、过滤和完整VPN仍待实现，见[路径实验和边界](windows-owned-runtime-paths.md)。

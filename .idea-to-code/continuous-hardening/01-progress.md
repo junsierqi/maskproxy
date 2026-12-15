@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 incomplete; monitor original results and commit important milestones.
-- Next gate: Exclusive target ownership and durable lifecycle before controller/nativefilter activation.
+- Current focus: MB4 incomplete; production runtime owner/staging/durable lifecycle next, original tests monitored.
+- Next gate: Production source/test/native owned-target contract before filter/controller integration.
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-183 REQ-183 requirements and acceptance matrix, same-agent mode, no separate supervisor/subagent. Concrete inspected source paths in updated implementation contract; independent SDK fixed initializer, approved85 originalJob before94pins, staged2 modules/installed81, old92_41/source109/frozen83 preserved. No filter execution/install83/fullVPN claim. | REQ-183 |
-| Implementer | Implemented seven scoped QA/C/build/audit/docs files for TASK-183 REQ-183. READY_TASK_OUTPUT_ID continuous-hardening-r905-20261215103804; PRE_EDIT_OK_ID continuous-hardening-preedit-r905-20261215104702; ignored QA/C within initial guard15103850; tracked docs guarded-apply. Fixed independently SDK initialized native buffers and exact staged2/installed81 pinned parent, originalJob/readpipe before94pins, fixed build/import/source context and actual guardfinally. Product/root source109 and frozen83 unchanged. Actual task183-init-ffe93baa16 coordinator0; complete source/provenance/final-check docs retained. | REQ-183 |
-| Validator | Validated TASK-183 REQ-183 source-only: six QA models, Ruff check/format, exact C/header/compiler/UUID/import/build/source109/frozen83/history and build/task183-final-check.py executed source equality/docs119links. fixture-only: actual approved85 task183-init-ffe93baa16 coordinator0, C output968 and full normalized row200/conditions160/blob16/app4/UTF16label60 byte equality, original observed0/EOF/normal/drained/emptybeforeclose then94pins closed; oldWindows92Linux41 before/finally exact. Job terminated property true reflects actual close API despite alreadyempty; not inferred live kill. Audit5e416f3bdfca5f620248031ed0fe3cadc7f0d5f831f54800f2f58fea53586daf. No local native/filter/install83/fullroot/fullVPN acceptance. | REQ-183 |
-| Reviewer | TASK-183 REQ-183 Implementation Quality Contract: same-agent review of actual C SDK initialization, full normalized byte comparison and exact staged modules, original Job actual properties/EOF/94pin order, private runtime/origins and92_41finally. Considered the obvious better alternative: a smaller, simpler memory-only remote initializer instead of activating shared-path filters; selected, no native filter effects needed. C independently uses SDK constants/GUIDs and zeroed memory, not copied product expected bytes; only four checked owned pointers normalized. Compiler/link/import and actual executed source hashes/frozen lineage confirmed. Full source109 unchanged; installed81 plus staged2 is not installed83. Target exclusivity/original engine/durable/controller/fullVPN remain open. Workflow finding: generated ledger update incurred about28k blank-line churn in preexisting1.3million-line active idea file; nonblank historical implementation exactly equal verified with linear check. An unbounded SequenceMatcher diagnostic was interrupted through original session and observed exit1, no native child. Cause/root fix not established; no skill change or historical cleanup. Preserve as inactive improvement candidate rather than claiming product defect. | REQ-183 |
+| Planner | TASK-184 REQ-184 requirements and acceptance matrix, same-agent mode/no separate supervisor/subagent. Fixed exclusive private bounded two runtime copies, exact sixfile approval/source pins, actual core versions and readonly AppID A/B/A original3Jobs beforecontexts21pins and94QA pins, old92_41/source109/frozen83 preserved. No production cleanup/filter/ownership authority claim. | REQ-184 |
+| Implementer | Implemented seven scoped QA/C/build/audit/docs files TASK-184 REQ-184. READY_TASK_OUTPUT_ID continuous-hardening-r909-20261215105245; PRE_EDIT_OK_ID continuous-hardening-preedit-r909-20261215110240; ignoredQA/C under initial15105328 scopedguard; tracked docs guarded-apply. Fixed source sixfile approved contexts, bounded exclusive private copyA/B and independent readonly AppID C, original3Jobs before21runtime+94sourcepins. source109/frozen83 unchanged. Two failed cohorts retained; QA Windows-specific version oracle corrected after actual bounded diagnosis, frozen Linux helper unchanged. Final task184-paths-4c8b1935dd coordinator0. | REQ-184 |
+| Validator | Validated TASK-184 REQ-184 source-only: seven QA tests including actual copy helper hash/space/cap/existing-target negatives, Windows build/git/platform/arch/size negatives, Job/resource unknowns; Ruff check/format, pinned C tools/headers/fwpuclnt/imports and source109/frozen83/history/provenance/docs. fixture-only: actual approved85 final4c8b1935dd original coordinator0, copied14896814/244checks/minfree2323935232; two core versionJobs357bytes each and one AppIDJob1196bytes all0/EOF/normal/drained/emptybeforeclose. A/B/A190bytes different/replay same; API andvoidrelease-return counts3. Jobs before21runtimepins then94sourcepins allclosed. Old92_41finally all3cohorts exact, finalcheck replays actualscripts/diagrawversion/hash. Audit03f8c001c31369590f5f8db02ac11222d809e8ceb90e3c4156f2e0e0287fe99a. No localnative/filter/productionstaging/fullVPN. | REQ-184 |
+| Reviewer | TASK-184 REQ-184 Implementation Quality Contract: same-agent review. Considered the obvious better alternative: a smaller, simpler create-only private bytecopy experiment rather than hardlinks, shared-path activation or generic installer; selected. Exact source code manifest/hash/ACL/readpins, two fresh paths/sourcecopy approval/coreDLLloading, finite bytes/free reserve and originalJobs/context/pin order verified. Samepath AppID repeat is not PID proof; distinct privatepaths isolate planned tool paths, not malicious same-account/admin execution. Retained QA files not durable production cleanup/ownership. Initial failure0eab lacked rawversion; diagnosis e01 captures actual357Windowsheader/Job0/context21closure. QA misused Linux-only caller check_version; strictly pinned Windows firstline/git/build andamd64 corrected inQA withnegative cases, no product assertion relaxed/frozen code changed. Native C allocationreleasevoid no additional kernelwitness claim. All3 old92_41finally/source109/frozen83/history/executedsource preserved. Production staging/durableownership/filter/controller/fullVPN remain next work; focused localcommit follows. | REQ-184 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -16375,4 +16375,84 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-183 actual remote UDP SDK initializer comparison: Fixed independent SDK native C initializer and staged Python memory comparison actual approved85; QA/build/audit/docs. source109 and frozen83 unchanged.; verified: source-only: six QA models/Ruff/provenance/source109/frozen83/history/docs119links/final-check pass. fixture-only: task183-init-ffe93baa16 coordinator0, native968/fullbytes equal, originalJob0/EOF/normal/drained/empty beforeclose before94pins closed, old92_41before/finally exact; audit5e416f3bdfca5f620248031ed0fe3cadc7f0d5f831f54800f2f58fea53586daf. No filter/install83/fullVPN acceptance.; gate: pass
 - Covers: REQ-183
+
+### 2026-12-15T10:52:37+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r905-20261215105237: same-scope Continue MB4 fresh approved runtime path separation after TASK183 commit
+
+### 2026-12-15T10:52:38+00:00 - requirement-add
+
+- Detail: REQ-184: MB-4 fresh private approved OpenVPN runtime paths actual bounded copy/version/AppID feasibility; no production authority
+- Covers: REQ-184
+
+### 2026-12-15T10:52:42+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T10:52:43+00:00 - role-planner
+
+- Detail: TASK-184 REQ-184 requirements and acceptance matrix, same-agent mode/no separate supervisor/subagent. Fixed exclusive private bounded two runtime copies, exact sixfile approval/source pins, actual core versions and readonly AppID A/B/A original3Jobs beforecontexts21pins and94QA pins, old92_41/source109/frozen83 preserved. No production cleanup/filter/ownership authority claim.
+- Covers: REQ-184
+
+### 2026-12-15T10:52:45+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r909-20261215105245
+
+### 2026-12-15T10:52:46+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-184; ready_output=continuous-hardening-r909-20261215105245
+
+### 2026-12-15T10:53:26+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r909-20261215105326 for TASK-184
+
+### 2026-12-15T10:53:27+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r909-20261215105327: agent owns TASK-184
+
+### 2026-12-15T10:53:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r909-20261215105328 for TASK-184
+
+### 2026-12-15T11:02:40+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r909-20261215110240 for TASK-184
+
+### 2026-12-15T11:02:40+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-184: docs/development.md, docs/security.md, docs/windows-owned-runtime-paths.md
+
+### 2026-12-15T11:03:46+00:00 - role-implementer
+
+- Detail: Implemented seven scoped QA/C/build/audit/docs files TASK-184 REQ-184. READY_TASK_OUTPUT_ID continuous-hardening-r909-20261215105245; PRE_EDIT_OK_ID continuous-hardening-preedit-r909-20261215110240; ignoredQA/C under initial15105328 scopedguard; tracked docs guarded-apply. Fixed source sixfile approved contexts, bounded exclusive private copyA/B and independent readonly AppID C, original3Jobs before21runtime+94sourcepins. source109/frozen83 unchanged. Two failed cohorts retained; QA Windows-specific version oracle corrected after actual bounded diagnosis, frozen Linux helper unchanged. Final task184-paths-4c8b1935dd coordinator0.
+- Covers: REQ-184
+
+### 2026-12-15T11:03:47+00:00 - role-validator
+
+- Detail: Validated TASK-184 REQ-184 source-only: seven QA tests including actual copy helper hash/space/cap/existing-target negatives, Windows build/git/platform/arch/size negatives, Job/resource unknowns; Ruff check/format, pinned C tools/headers/fwpuclnt/imports and source109/frozen83/history/provenance/docs. fixture-only: actual approved85 final4c8b1935dd original coordinator0, copied14896814/244checks/minfree2323935232; two core versionJobs357bytes each and one AppIDJob1196bytes all0/EOF/normal/drained/emptybeforeclose. A/B/A190bytes different/replay same; API andvoidrelease-return counts3. Jobs before21runtimepins then94sourcepins allclosed. Old92_41finally all3cohorts exact, finalcheck replays actualscripts/diagrawversion/hash. Audit03f8c001c31369590f5f8db02ac11222d809e8ceb90e3c4156f2e0e0287fe99a. No localnative/filter/productionstaging/fullVPN.
+- Covers: REQ-184
+
+### 2026-12-15T11:03:48+00:00 - role-reviewer
+
+- Detail: TASK-184 REQ-184 Implementation Quality Contract: same-agent review. Considered the obvious better alternative: a smaller, simpler create-only private bytecopy experiment rather than hardlinks, shared-path activation or generic installer; selected. Exact source code manifest/hash/ACL/readpins, two fresh paths/sourcecopy approval/coreDLLloading, finite bytes/free reserve and originalJobs/context/pin order verified. Samepath AppID repeat is not PID proof; distinct privatepaths isolate planned tool paths, not malicious same-account/admin execution. Retained QA files not durable production cleanup/ownership. Initial failure0eab lacked rawversion; diagnosis e01 captures actual357Windowsheader/Job0/context21closure. QA misused Linux-only caller check_version; strictly pinned Windows firstline/git/build andamd64 corrected inQA withnegative cases, no product assertion relaxed/frozen code changed. Native C allocationreleasevoid no additional kernelwitness claim. All3 old92_41finally/source109/frozen83/history/executedsource preserved. Production staging/durableownership/filter/controller/fullVPN remain next work; focused localcommit follows.
+- Covers: REQ-184
+
+## TASK-184 fresh approved runtime path feasibility (gate: pass)
+
+- Timestamp: 2026-12-15T11:03:48+00:00
+- Delivered: QA-only fresh private sixfile runtimeA/B copies, actual two core versionJobs and readonly AppID A/B/A comparison, strict Windows version oracle, docs and retained failures. Product source109/frozen83 unchanged.
+- Verified: source-only: sevenQA/Ruff/pinnedbuild/import/source109/frozen83/history/provenance/finalcheck/docs pass. fixture-only: actual4c8b1935dd coordinator0/copy14896814/244checks/minfree2323935232/threeJobs0EOFnormal before21runtime+94sourcepins closed; AppIDA/B/A190bytes contrast/replay; old92_41finally all3cohorts exact. Audit03f8c001c31369590f5f8db02ac11222d809e8ceb90e3c4156f2e0e0287fe99a.
+- Next: Review/stage exact milestone and localcommit; continue MB4 product create-only runtime staging and durable owned-target lifecycle using proven fresh-copy pattern. No shared-path filter activation or deletion by saved paths.
+- Covers: REQ-184
+
+### Verification - TASK-184 fresh approved runtime path feasibility (gate: pass)
+
+- Timestamp: 2026-12-15T11:03:48+00:00
+- Verified: source-only: sevenQA/Ruff/pinnedbuild/import/source109/frozen83/history/provenance/finalcheck/docs pass. fixture-only: actual4c8b1935dd coordinator0/copy14896814/244checks/minfree2323935232/threeJobs0EOFnormal before21runtime+94sourcepins closed; AppIDA/B/A190bytes contrast/replay; old92_41finally all3cohorts exact. Audit03f8c001c31369590f5f8db02ac11222d809e8ceb90e3c4156f2e0e0287fe99a.
+- Covers: REQ-184
+
+### 2026-12-15T11:03:49+00:00 - checkpoint
+
+- Detail: TASK-184 fresh approved runtime path feasibility: QA-only fresh private sixfile runtimeA/B copies, actual two core versionJobs and readonly AppID A/B/A comparison, strict Windows version oracle, docs and retained failures. Product source109/frozen83 unchanged.; verified: source-only: sevenQA/Ruff/pinnedbuild/import/source109/frozen83/history/provenance/finalcheck/docs pass. fixture-only: actual4c8b1935dd coordinator0/copy14896814/244checks/minfree2323935232/threeJobs0EOFnormal before21runtime+94sourcepins closed; AppIDA/B/A190bytes contrast/replay; old92_41finally all3cohorts exact. Audit03f8c001c31369590f5f8db02ac11222d809e8ceb90e3c4156f2e0e0287fe99a.; gate: pass
+- Covers: REQ-184
 
