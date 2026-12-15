@@ -2,6 +2,7 @@
 
 import gc
 import hashlib
+import inspect
 import json
 import os
 import threading
@@ -10,14 +11,18 @@ import unittest
 import weakref
 from dataclasses import FrozenInstanceError
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 import test_windows_runtime_stage as stage_tests
+from maskproxy_device import vpn_process_windows as native
 from maskproxy_device import windows_wfp_app_id_worker as app_worker
 from maskproxy_device import windows_wfp_udp_parent as module
 from maskproxy_device import windows_wfp_udp_query_worker as query_worker
 from maskproxy_device import windows_wfp_udp_worker as policy_worker
 from maskproxy_device.errors import ClientError
+from maskproxy_device.vpn_process_windows import ChildIdentity, ResumeReceipt
+
+ACTUAL_RESUME = native.NativeWindowsProcess.resume
 
 BOOT = "win-system-v1:134415768540599670"
 SID = "S-1-5-21-123-456-789-1001"
@@ -117,17 +122,22 @@ class Models(unittest.TestCase):
                 pid=pid, boot=BOOT, start=str(1000 + pid), owner=SID, executable=str(image)
             )
             owner.identity = value
-            return types.SimpleNamespace(as_record=lambda: dict(value))
+            owner.last_observation = ChildIdentity(**value)
+            return owner.last_observation
 
-        def resume(owner):
+        def resume(owner, expected):
+            case.assertIs(expected, owner.last_observation)
+            case.assertIs(type(expected), ChildIdentity)
             case.assertTrue(case.present)
             case.assertTrue(any(e.revision == 1 for e in case.rows.values()))
             case.events.append("core-resume")
             owner.resume_attempted = True
             owner.resume_result = 1
             owner.suspended = False
+            owner.primary_thread = None
             if case.faults.get("resume"):
                 raise OSError("uncertain resume")
+            return case.faults.get("resume_receipt", ResumeReceipt(expected, 1))
 
         def child_init(owner, arguments, environment, *, capture_output):
             binding = next(iter(case.registry.values()))
@@ -758,8 +768,8 @@ class Models(unittest.TestCase):
         owner = self.parent()
         original = self.core.resume
 
-        def resume():
-            original()
+        def resume(expected):
+            original(expected)
             self.core.resume_result = True
 
         with patch.object(self.core, "resume", side_effect=resume):
@@ -821,6 +831,72 @@ class Models(unittest.TestCase):
             owner.close()
         self.assert_held(owner)
         self.assertEqual(self.workers[0].close_calls, 0)
+
+    def test_actual_resume_signature_requires_fresh_expected_identity(self):
+        signature = inspect.signature(ACTUAL_RESUME)
+        with self.assertRaises(TypeError):
+            signature.bind(self.core)
+        owner = self.parent()
+        identity = owner._check_core(self.registry[owner])
+        bound = signature.bind(self.core, identity)
+        self.assertIs(bound.arguments["expected"], identity)
+        owner.close()
+
+    def test_actual_native_resume_body_transitions_original_thread_once_and_returns_receipt(self):
+        owner = self.parent()
+        self.core.auxiliary = []
+        self.core._identity_allocations = []
+        self.channel._for_child = self.channel._launch_attempted = True
+        self.channel._client = self.channel._pending = None
+        self.core.api = types.SimpleNamespace(
+            ResumeThread=Mock(return_value=1), CloseHandle=Mock(return_value=1)
+        )
+        with patch.object(self.core, "resume", types.MethodType(ACTUAL_RESUME, self.core)):
+            owner.resume_core()
+        self.core.api.ResumeThread.assert_called_once_with(33)
+        self.core.api.CloseHandle.assert_called_once_with(33)
+        self.assertIsNone(self.core.primary_thread)
+        self.assertFalse(self.core.suspended)
+        result = owner.close()
+        self.assertTrue(result.core_resume_attempted and result.core_resumed)
+
+    def test_nonreceipt_after_resume_cannot_mark_confirmed_transition(self):
+        owner = self.parent()
+        self.faults["resume_receipt"] = object()
+        with self.assertRaises(ClientError):
+            owner.resume_core()
+        self.assertTrue(owner.closed and owner.outcome.core_resume_attempted)
+        self.assertFalse(owner.outcome.core_resumed or owner.outcome.normal_release)
+
+    def test_aliased_receipt_count_refuses_even_when_result_is_integer_one(self):
+        owner = self.parent()
+
+        def resume(expected):
+            self.core.resume_attempted = True
+            self.core.resume_result = 1
+            self.core.suspended = False
+            self.core.primary_thread = None
+            return ResumeReceipt(expected, True)
+
+        with patch.object(self.core, "resume", side_effect=resume):
+            with self.assertRaises(ClientError):
+                owner.resume_core()
+        self.assertTrue(owner.closed and owner.outcome.core_resume_attempted)
+        self.assertFalse(owner.outcome.core_resumed)
+
+    def test_foreign_identity_in_typed_receipt_never_authorizes_confirmed_resume(self):
+        owner = self.parent()
+        original = self.core.resume
+
+        def resume(expected):
+            original(expected)
+            return ResumeReceipt(ChildIdentity(**dict(expected.as_record(), pid=99999)), 1)
+
+        with patch.object(self.core, "resume", side_effect=resume):
+            with self.assertRaises(ClientError):
+                owner.resume_core()
+        self.assertTrue(owner.closed and owner.outcome.core_resume_attempted)
+        self.assertFalse(owner.outcome.core_resumed or owner.outcome.normal_release)
 
 
 if __name__ == "__main__":

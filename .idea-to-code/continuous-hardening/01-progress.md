@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 actual scoped parent acceptance
-- Next gate: TASK205 source component accepted,not native/installed96/global VPN policy or parent crash acceptance
+- Current focus: MB-4 actual product parent acceptance
+- Next gate: TASK206 source repair accepted,not native/installed96/crash/fullVPN
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-205 REQ-205 requirements and acceptance matrix define twelve files,original affiliated suspended Stage transfer/typed close fence and shared approved runtime fixed AppID/query/policy profiles. Core-first q/force/absence/all Jobs before pins;no-ack never-authorized distinct from absence/durable closure,unknown actor/resource retains original refs/no retry. Candidate path/hash original Stage,no arbitrary launcher/handles/callback/saved proof. SDK96/source142,only Stage/test/root old hashes advance,old94/capsules/frozen86/history exact. Explicit original-code/fake-native/negative/GC/thread/protocol/order fixtures,not native. Scoped destination BLOCK cannot supply global VPN policy,controller/public gate/crash ordering remain separate. | REQ-205 |
-| Implementer | Implemented TASK-205 REQ-205 twelve scoped files:original UdpPolicyParent and29 fixtures,Stage six-line typed fence/init plus2 tests preserving old39,two root registrations,QA/audit and four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1021-20261215190603;PRE_EDIT_OK_ID continuous-hardening-preedit-r1021-20261215193627 latest docs with source/QA guards in ledger. Added original before-constructor ownership,shared approved fixed profiles,strict prepared/ready/terminal/readonly bindings,no-a/queried distinction,core-first policy/Job/absence/pin closeonce and immutable truthful outcomes. SDK96/source142 intentional Stage/test/root deltas only,old94/capsules/frozen/history exact;public gate unchanged and no native execution. | REQ-205 |
-| Validator | Validated TASK-205 REQ-205 fixture-only:70 current parent/Stage tests0skip,29 new parent plus41Stage preserving39original bodies. Actual code/data logic with explicit native/runtime/IO/clock/ACL/journal substitutes,normal/forced/noack/unknown close/8query limit/report conflict/firstfalseerror/GC/thread/fence/replay cases pass. Validated source-only:QA4/0skip1.668s,related389/0skip18.477s,builder11/entry5,Ruff/format5/PS+Bashsyntax/diff/232links. Exact source142/SDK96/package98/old94/capsules/metadata/frozen86/history and six executed source copies;build/task205-plan final-check and ignored acceptance cohort. Audit200e6326b35e7d74425e32f86820b5b51578493ea42f551a27ab3ca13c2533e2. All original local test coordinators/children observed ended. No actual native parent/installed96/controller activation/abruptcrash/globalkillswitch/fullVPN proof. | REQ-205 |
-| Reviewer | TASK-205 REQ-205 same-agent review checked Implementation Quality Contract,full source/diff/provenance and original ownership. Accepted trusted original suspended Stage/core/channel transfer,typed fence before Stage close consumption,fixed source profiles/core-first q or force and all Jobs before pins. Counterexamples noack/unknown write/ready/terminal/actor/core/Job/query/context/pin/report uncertainty never gain false absence/durable proof,normal row alone never original engine witness;first and nested refs/GC stay original. Considered the obvious better alternative: a smaller, simpler reuse of old auto-expiring empty supervisor would drop active protection before core retirement;new dedicated lifetime wrapper and minimal Stage fence necessary. Accepting original affiliated Stage avoids another arbitrary/version-only launcher or copied QA C binary. Public constructor has no child/context/callback/source/command override;internal resource transfer still not argv approval or malicious Python sandbox. Source142/SDK96 old94/capsules/metadata/frozen86/history exact,source only six-line Stage delta and unchanged39old test bodies. Failed draft seam/lint preparation retained,no failed product test or native claim. Resume attempt differs from confirmed,forced history remains pending and savedclosedrow not proof;fixed destinationBLOCK is not global VPN policy,crash ordering remains unresolved. No separate supervisor or subagent;independent review absent. Branch closure source/fixture component only,next actual native parent with consistent product class identities then package/installed96/retention/crash/controller/default-routeDNS/devices/fullVPN/MB5. Old199/169/204 unknowns and option1/oldlogs preserved. | REQ-205 |
+| Planner | TASK-206 REQ-206 requirements and acceptance matrix cover eight files,two selected hash advances only,SDK96/source142 unchanged. Actual Native.resume(self,expected) and typed ResumeReceipt differ from205 noarg caller/fake. Source before-probe yieldsTypeError with0DLL,not native. Fresh original ChildIdentity after latest core/presence check,exact typed receipt/identity/int1/result/suspended/thread states;native function unchanged. Actual method under explicit APIs,old29 assertions/new return negatives,other95/Stage/roots/capsules/frozen/history. Minimal caller/fixture repair over native optionaldefault or savedproof. Option comparison gate uses supported mode;local checkpoint then native parent,global policy/crash/fullVPN open. | REQ-206 |
+| Implementer | Implemented TASK-206 REQ-206 eight scoped files:parent fresh typed observation return and original resume(identity),exact typed receipt/count/state checks;fixture required signature/actual identities/receipt and five meaningful tests;QA/audit/four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1026-20261215194352;PRE_EDIT_OK_ID continuous-hardening-preedit-r1026-20261215195006 latest docs with source guards retained. Native API and other95SDK/Stage/roots/capsules/metadata/frozen/history unchanged,SDK96/source142 stable. No native execution/public activation or resource adoption. | REQ-206 |
+| Validator | Validated TASK-206 REQ-206 fixture-only75/0skip,34parent/41Stage including actual native resume body under explicit APIs/one ResumeThread33/one CloseHandle33,typed receipt/state and wrong/no evidence,old29 assertion ASTs preserved. Validated source-only:QA4/0skip1.232s,related394/0skip19.117s,builder11/entry5,Ruff/format/diff229links,source142/SDK96/other95/native/Stage/roots/capsules/frozen86/history exact,two executed source copies and original75log. Actual before-probe confirms old TypeError0DLL,not real thread execution. build/task206-plan final-check/audit5adaff53d7bc43042c1e1d496224492fcb5f0a3dd554a2875c4744d6874069e8. All original local test coordinators/children observed ended;native parent/installed96/crash/globalVPN remain pending. | REQ-206 |
+| Reviewer | TASK-206 REQ-206 same-agent review checked Implementation Quality Contract,actual native signature/body and corrected source/diff. Confirmed205 fixture interface gap is retained,not hidden as environment failure. Acceptance fresh original typed ChildIdentity and exact returned Receipt/int1/core flags;counterexamples missing/default identity,foreign/copydata/nonreceipt/bool count/result cannot confirm or retry resume. Considered the obvious better alternative: a smaller, simpler caller fix is used instead of optional expected/default or weakening native identity checks;actual original method body fixture adds necessary integration evidence rather than another permissive fake. Core-first cleanup/attempt-versus-confirmed unchanged;old29 assertion trees remain,other95/native/Stage/roots/capsules/frozen/history exact. Source141 count not advanced;actual source142/SDK96 stable. No separate supervisor or subagent;independent review absent. Branch closure source repair only,next real native parent/Stage with consistent original classes and approved contexts;no installed96/controller/globalkillswitch/parentcrash/fullVPN. Old205 evidence and199/169/204 unknowns/option1 remain preserved. | REQ-206 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -19080,4 +19080,119 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-205 original scoped UDP policy parent and Stage fence: Twelve scoped files,SDK96/source142;original core-first supervisor/typed fence/truthful frozen outcomes and29parent+41Stage tests; verified: fixture-only:70models0skip;source-only:QA4/389related0skip,builder11/entry5,Ruff/format/syntax/diff232links,source142/old94/capsules/frozen86/history and old39Stage bodies exact;all original local tests ended; gate: pass
 - Covers: REQ-205
+
+### 2026-12-15T19:43:23+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1021-20261215194323: new-related-scope TASK206 confirmed native resume adapter defect before native parent
+
+### 2026-12-15T19:43:24+00:00 - requirement-add
+
+- Detail: REQ-206: MB-4 repair original fresh resume identity/receipt adapter without native API relaxation
+- Covers: REQ-206
+
+### 2026-12-15T19:43:28+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T19:43:29+00:00 - role-planner
+
+- Detail: TASK-206 REQ-206 requirements and acceptance matrix cover eight files,two selected hash advances only,SDK96/source142 unchanged. Actual Native.resume(self,expected) and typed ResumeReceipt contract differ from205 noarg caller/fake. Before probe binds actual method and yieldsTypeError with0DLL,not native. Pass fresh original ChildIdentity after latest presence/core check,require exact typed receipt/identity/int1/result/suspended/thread states;native function unchanged. Actual method body under explicit APIs plus old29 assertions and new return negatives,other95/Stage/roots/capsules/frozen/history. Minimal caller/fixture repair over native optionaldefault or savedproof. Local checkpoint then actual native parent;global policy/crash/fullVPN open.
+- Covers: REQ-206
+
+### 2026-12-15T19:43:50+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T19:43:50+00:00 - role-planner
+
+- Detail: TASK-206 REQ-206 requirements and acceptance matrix cover eight files,two selected hash advances only,SDK96/source142 unchanged. Actual Native.resume(self,expected) and typed ResumeReceipt differ from205 noarg caller/fake. Source before-probe yieldsTypeError with0DLL,not native. Fresh original ChildIdentity after latest core/presence check,exact typed receipt/identity/int1/result/suspended/thread states;native function unchanged. Actual method under explicit APIs,old29 assertions/new return negatives,other95/Stage/roots/capsules/frozen/history. Minimal caller/fixture repair over native optionaldefault or savedproof. Option comparison gate uses supported mode;local checkpoint then native parent,global policy/crash/fullVPN open.
+- Covers: REQ-206
+
+### 2026-12-15T19:43:52+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1026-20261215194352
+
+### 2026-12-15T19:43:53+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-206; ready_output=continuous-hardening-r1026-20261215194352
+
+### 2026-12-15T19:44:54+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1026-20261215194454 for TASK-206
+
+### 2026-12-15T19:44:56+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1026-20261215194456: agent owns TASK-206
+
+### 2026-12-15T19:44:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1026-20261215194457 for TASK-206
+
+### 2026-12-15T19:45:36+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1026-20261215194536 for TASK-206
+
+### 2026-12-15T19:45:36+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-206: clients/desktop/maskproxy_device/windows_wfp_udp_parent.py, clients/desktop/test_windows_wfp_udp_parent.py
+
+### 2026-12-15T19:48:29+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1026-20261215194829 for TASK-206
+
+### 2026-12-15T19:48:30+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-206: .idea-to-code/continuous-hardening/artifacts/qa_task206_resume_contract.py
+
+### 2026-12-15T19:50:06+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1026-20261215195006 for TASK-206
+
+### 2026-12-15T19:50:06+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-206: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-udp-parent-resume.md
+
+### 2026-12-15T19:51:14+00:00 - record-F
+
+- Detail: F-206-missed-resume-adapter: Confirmed during native preparation after205 commit824e94f:actual unchanged NativeWindowsProcess.resume(self,expected) requires fresh typed identity,while Parent called resume() and fake accepted no argument. Before fixture binds actual method and gets TypeError missing expected before body/0DLL/no native core;fake graph cleanup known,original first error preserved. build/task206-plan/probe_before.py pins old Parent285006928583810d71e27802529373aeaf4a6878a69b3840a1ec43afe45a2907 and immutable before JSON retained. Actual Native API unchanged;caller passes original observed ChildIdentity and requires exact ResumeReceipt/equal identity/int previous1/result1/suspendedFalse/threadNone. Correct fake required signature/actual data and executed real method body with explicit APIs;old29 assertion trees intact. Original205 source acceptance remains historical missed contract coverage,not native proof. Source gate mode initially unsupported corrected before READY,lint before acceptance;no corrected product test failure or relaxed assertion.
+- Covers: REQ-206
+
+### 2026-12-15T19:51:14+00:00 - record-V
+
+- Detail: V-206-fresh-resume-receipt: fixture-only:34Parent+41Stage=75/0skip,actual unchanged native resume method body under explicit ResumeThread/CloseHandle/core/channel substitutes gives one each33 and typed receipt;missing expected/wrong type/identity/boolcount/result and old29 assertions pass. Source-only:QA4/0skip1.232s,related394/0skip19.117s,builder11/entry5,Ruff/format3/diff229links;source142/SDK96/package98 only Parent/test hashes advance,other95/Stage/roots/capsules/native source/frozen86/history exact. QA513216b8d7470e6df58c2a62424eb448003895d76d115f567e7d7bc56bd9bf97/audit5adaff53d7bc43042c1e1d496224492fcb5f0a3dd554a2875c4744d6874069e8,Parent7d81c51533f134c671a7872c30e2e8dee1f3d21214dabd0292f3b79604045dea. Old before probe and205 copies preserved;all original local tests ended. No native/installed96/parent-crash/global policy/fullVPN proof.
+- Covers: REQ-206
+
+### 2026-12-15T19:51:15+00:00 - role-implementer
+
+- Detail: Implemented TASK-206 REQ-206 eight scoped files:parent fresh typed observation return and original resume(identity),exact typed receipt/count/state checks;fixture required signature/actual identities/receipt and five meaningful tests;QA/audit/four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1026-20261215194352;PRE_EDIT_OK_ID continuous-hardening-preedit-r1026-20261215195006 latest docs with source guards retained. Native API and other95SDK/Stage/roots/capsules/metadata/frozen/history unchanged,SDK96/source142 stable. No native execution/public activation or resource adoption.
+- Covers: REQ-206
+
+### 2026-12-15T19:51:16+00:00 - role-validator
+
+- Detail: Validated TASK-206 REQ-206 fixture-only75/0skip,34parent/41Stage including actual native resume body under explicit APIs/one ResumeThread33/one CloseHandle33,typed receipt/state and wrong/no evidence,old29 assertion ASTs preserved. Validated source-only:QA4/0skip1.232s,related394/0skip19.117s,builder11/entry5,Ruff/format/diff229links,source142/SDK96/other95/native/Stage/roots/capsules/frozen86/history exact,two executed source copies and original75log. Actual before-probe confirms old TypeError0DLL,not real thread execution. build/task206-plan final-check/audit5adaff53d7bc43042c1e1d496224492fcb5f0a3dd554a2875c4744d6874069e8. All original local test coordinators/children observed ended;native parent/installed96/crash/globalVPN remain pending.
+- Covers: REQ-206
+
+### 2026-12-15T19:51:17+00:00 - role-reviewer
+
+- Detail: TASK-206 REQ-206 same-agent review checked Implementation Quality Contract,actual native signature/body and corrected source/diff. Confirmed205 fixture interface gap is retained,not hidden as environment failure. Acceptance fresh original typed ChildIdentity and exact returned Receipt/int1/core flags;counterexamples missing/default identity,foreign/copydata/nonreceipt/bool count/result cannot confirm or retry resume. Considered the obvious better alternative: a smaller, simpler caller fix is used instead of optional expected/default or weakening native identity checks;actual original method body fixture adds necessary integration evidence rather than another permissive fake. Core-first cleanup/attempt-versus-confirmed unchanged;old29 assertion trees remain,other95/native/Stage/roots/capsules/frozen/history exact. Source141 count not advanced;actual source142/SDK96 stable. No separate supervisor or subagent;independent review absent. Branch closure source repair only,next real native parent/Stage with consistent original classes and approved contexts;no installed96/controller/globalkillswitch/parentcrash/fullVPN. Old205 evidence and199/169/204 unknowns/option1 remain preserved.
+- Covers: REQ-206
+
+## TASK-206 fresh original resume adapter and receipt repair (gate: pass)
+
+- Timestamp: 2026-12-15T19:51:17+00:00
+- Delivered: Eight scoped files;parent passes fresh ChildIdentity/requires typed receipt/state,34parent+41Stage and actual-method fixture;native API unchanged
+- Verified: fixture-only:75models0skip;source-only:QA4/394related0skip,builder11/entry5,Ruff/diff229links,source142/SDK96/other95/Stage/capsules/frozen86/history/old29assertions exact;before TypeError0DLL preserved
+- Next: Focused localcommit then actual native scoped parent/Stage composition,consistent original classes and approved runtime;crash/globalVPN pending
+- Covers: REQ-206
+
+### Verification - TASK-206 fresh original resume adapter and receipt repair (gate: pass)
+
+- Timestamp: 2026-12-15T19:51:17+00:00
+- Verified: fixture-only:75models0skip;source-only:QA4/394related0skip,builder11/entry5,Ruff/diff229links,source142/SDK96/other95/Stage/capsules/frozen86/history/old29assertions exact;before TypeError0DLL preserved
+- Covers: REQ-206
+
+### 2026-12-15T19:51:18+00:00 - checkpoint
+
+- Detail: TASK-206 fresh original resume adapter and receipt repair: Eight scoped files;parent passes fresh ChildIdentity/requires typed receipt/state,34parent+41Stage and actual-method fixture;native API unchanged; verified: fixture-only:75models0skip;source-only:QA4/394related0skip,builder11/entry5,Ruff/diff229links,source142/SDK96/other95/Stage/capsules/frozen86/history/old29assertions exact;before TypeError0DLL preserved; gate: pass
+- Covers: REQ-206
 

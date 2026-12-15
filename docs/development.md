@@ -1,5 +1,8 @@
 # 开发与验证
 
+TASK206 fixes the scoped parent resume adapter: fresh original ChildIdentity and exact ResumeReceipt/state required;75 models/QA4/related394 pass. SDK96/source142 unchanged; actual native parent/installed96/crash/global VPN policy remain pending. See [resume contract repair](windows-udp-parent-resume.md).
+
+
 TASK205 source/fixture-only fixed UDP policy parent and Stage fence:70 models/QA4/related389 pass,SDK96/source142; old94/capsules/frozen86/history exact. Native parent/crash/global VPN policy/installed96 remain open. See [original policy parent](windows-udp-policy-parent.md).
 
 

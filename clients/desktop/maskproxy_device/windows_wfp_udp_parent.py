@@ -25,7 +25,12 @@ from .json_contract import decode_json
 from .key_process import clean_environment, defer_worker_interrupt
 from .private_storage import _security_ready, private_directory
 from .vpn_process import single_threaded
-from .vpn_process_windows import NativeWindowsProcess, normal_job_closed
+from .vpn_process_windows import (
+    ChildIdentity,
+    NativeWindowsProcess,
+    ResumeReceipt,
+    normal_job_closed,
+)
 from .vpn_runtime import ApprovedRuntime
 from .vpn_runtime_windows import PinnedPath
 from .windows_message_pipe import MessagePipe
@@ -372,10 +377,14 @@ class UdpPolicyParent:
         _stage_pins_live(binding.stage)
         if binding.core.suspended is not True or binding.core.resume_attempted is not False:
             fail()
-        identity = binding.core.observe_identity(binding.stage.executable).as_record()
+        original = binding.core.observe_identity(binding.stage.executable)
+        if type(original) is not ChildIdentity:
+            fail()
+        identity = original.as_record()
         actor = json.loads(self._actor)
         if identity["boot"] != actor["boot"] or identity["owner"] != actor["owner"]:
             fail()
+        return original
 
     @staticmethod
     def _header(value, limit):
@@ -654,10 +663,17 @@ class UdpPolicyParent:
                 self._policy_live(binding)
                 self._query(binding, False, time.monotonic() + 15)
                 self._policy_live(binding)
-                self._check_core(binding)
-                binding.core.resume()
+                identity = self._check_core(binding)
+                receipt = binding.core.resume(identity)
                 if (
-                    binding.core.resume_attempted is not True
+                    type(receipt) is not ResumeReceipt
+                    or type(receipt.identity) is not ChildIdentity
+                    or receipt.identity != identity
+                    or type(receipt.previous_count) is not int
+                    or receipt.previous_count != 1
+                    or binding.core.suspended is not False
+                    or binding.core.primary_thread is not None
+                    or binding.core.resume_attempted is not True
                     or type(binding.core.resume_result) is not int
                     or binding.core.resume_result != 1
                 ):
