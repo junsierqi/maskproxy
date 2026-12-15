@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 nativefixedUDPexecutor/durabletarget/retention/controller/routesDNS/recovery/fullVPN incomplete
-- Next gate: Scoped journalfixture/source acceptance passed; nativeDPAPI/install85/executor/fullVPN pending
+- Current focus: MB4 originalchild thenpolicyclose thenprivatepins; boundednativefilterexecutor/retention/recovery/controller/fullVPN
+- Next gate: Scoped actualnativeprivate-storage accepted; syntheticreports notnativefilter andnotinstalled85/fullVPN
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Same-agent REQ-190/TASK-190 requirements/acceptance matrix/design coversninefiles distinctfixedUDPjournal/newtest/QA/audit/rootregistration/docs. Inspected windows_wfp_journal.py/history/writer/durableworker/private_store.py/process_identity.py/UdpBlockCandidate; existingempty no_filtersTrue protocol cannotservethisoperation. Newstrictcanonicaldata/actor/UdpEntry/CAS/replay/confirmedclosure andbounded32lifetimeSQLite; no nativeauthority. RealSQLitefixture withexplicitACL/DPAPI/process/initlock substitutes, concurrency/commit/reopen/readonly/unknownconnectionclose retention andsource-only evidence. DeliberateworkingSDK85/source120 allowsnewmodule/test andexacttwo rootregistrations; alloldSDK84/metadata/copied86/archives unchanged, oldcurrentcaptureguards historicalrefusewithoutrewrite. No nativefilter/controller/oldcleanup/local169/reboot/publish. Boundedexecutor/nativeDPAPI/install85/retention/fullVPN remainfuture; No separate supervisor or subagent. | REQ-190 |
-| Implementer | Implemented nine scoped files for REQ-190/TASK-190: newwindows_udp_filter_journal.py/test, ignoredQA/audit, exactone rootregistration each andthree externaldocs. READY_TASK_OUTPUT_ID continuous-hardening-r940-20261215125209; PRE_EDIT_OK_ID continuous-hardening-preedit-r940-20261215130557. Trackedsource/docs guardedapply, ignoredQA nativeedit insidefullapprovedscope. Distinctfixedcanonicalintent/UdpEntry/actor/CAS/exactdatareplay/confirmedclosure, bounded32entries/FULLIMMEDIATE/readonly andstrongunknownconnection/descriptor retention; no nativeauthority. Old84SDK/metadata/copied86/history unchanged, working85/source120 deliberateadvance, oldguards unchanged. Originalcoordinator51055 andowned24testprocess observed0, threeQAmodels andbuilder11/entry5/Ruff/PSBashsyntax pass. F-190-fixture twofirstcleanupfailures preserved; explicitrawconnectionclosefix andD-190-review regressions. No separate supervisor or subagent; nativeDPAPI/install85/filterexecutor/retention/fullVPN pending. | REQ-190 |
-| Validator | Validated REQ-190/TASK-190 fixture-only: realownedSQLite24tests0skips withexplicitACL/DPAPI/process/initlock substitutes; equal/differentconcurrentbegin/reportreplay, actor/CAS/type/conflicts, before/aftercommit begin/report faults andexactreopen, pending32capacity, readonlybytes/noCreate/nohotrecovery, schema/header/payload/row/database/sidecarbounds, uncertainoriginalconnection/descriptorretention/noretry/firstFalseError andselectedWinDLL/Popenattempts0. Originalcoordinator51055 observed0 andtestexit0, build/task190-journal-audit-7ihcj4be exactexecutedQA/module/test/logs. source-only: threeprovenancemodels includingrealoldwheel84refusalagainstworking85, selected120/allold84+metadata/copied86/eighthistory/rootonce exact; builder11/entry5/Ruffcheckformat/PSBashsyntax/final_check.py135links. First18twofixturecleanuperrors retained/correctedwithoutassertionrelaxation. No actualnativeDPAPI/ACL/install85/filter/fullVPN claims. | REQ-190 |
-| Reviewer | REQ-190/TASK-190 Implementation Quality Contract same-agent review: userintent autonomousquality/localcheckpoint andMB4 prerequisite match ninefiles; nolegacyemptyhistoryrelaxation ornativeforwarding. Considered the obvious better alternative: a smaller, simpler distinct fixeddatajournal using existingJSON/privateSQLite patterns ratherthan genericfilterframework orchangingacceptedemptyrecords; selected. Strictactor/intent/entry/report/confirmedclosure/CAS/exactdatareplay andonependingblock checked; calling0 mayclose2_3withoutinventingreport, false/unknownengineclosure refuses. Connection/descriptorunknown retainsoriginalfirsterror/owner/path no retries, false-valuedprimary andsidecarbounds addedwithcounterexamples. 24realSQLitefixturetests+3provenancemodels support component scope; security/DPAPI/process/initlock explicitfakes, notnativeWindows/powerloss/fullVPN. Old84SDK/metadata/copied86/history unchanged, working85/source120/rootonce delta explicit oldcaptureguards historicalrefusewithoutrewrite. Firsttestcleanupfailure source/DBs preserved, explicitconnectionclosefixed. Residual32lifetimecapacity requiresarchivebeforeproduction, nativeDPAPI/install85/boundedfilterworker/originalStageaffiliation/targetcleanup/controller/recovery/fullVPN open; data/path/hash/key nevernativeadopt/deleteauthority. No separate supervisor or subagent; native169unknown untouched, no reboot/oldcleanup/publish. Branchclosure/scopedfiles/135links/indexintent checked, focusedlocalcommit next. | REQ-190 |
+| Planner | Same-agent REQ-191/TASK-191 refreshedrequirements/acceptance matrix/design after F-191-launcher; currentImplementation corrects childJob toexplicitembedded3.14.11 everywhere. Preservefailure/strictactor==originalliveHANDLE, no PIDreopen. Inspectedwindows_wfp_runtime.py/actual188checker approved37file worker-runtime31411/44pins; parentQA188unchanged, no fallback orwhole3.14dependencyABIclaim. FiveQA/audit/docsfiles, actualACL/DPAPI/lock/SQLite/syntheticnative reportfields separate; originalJob then44directprePinobservations/contextclosure then97outerpins, source120/copied86/old92_41finally andboundedmonitoring retained. No product/filter/controller/native169/reboot/oldcleanup/publish. No separate supervisor or subagent; localcommit thennativeexecutor/install85/fullVPN. | REQ-191 |
+| Implementer | Implemented five scoped QA/audit/docsfiles for REQ-191/TASK-191. READY_TASK_OUTPUT_ID continuous-hardening-r948-20261215132908; PRE_EDIT_OK_ID continuous-hardening-preedit-r948-20261215133502. IgnoredQA native edits underapprovedfullscope; externaldocs guardedapply. Parent188QA/tool/boot andinstalled84+onefixedstagedjournal, explicitApprovedWorkerRuntime37file3.14.11/44originalpins childJob; strictactor==originalliveHANDLE andfixed64KiBstdinsource. Finaltask191-journal-1c27b2d121 originalproc191b observedexit0 logbuild/task191-native-journal-approved-1797341533161.log. Bothnormal/force actualDPAPI/privateACL/nativeactor/SessionLock/SQLite and44directprePinchecks then97outerpins; syntheticnativefilterreports explicit, noWFPengine. Firstlauncheridentityfailure/code/receipts/roots andsixoldguardmaps preserved; selectednewexplicitcontext withoutPIDadoption/assertionrelaxation. Source120/working85/copied86 unchanged, no product/filter/controller/native169/reboot/oldcleanup/publish. No separate supervisor or subagent; executor/install85/retention/fullVPN pending. | REQ-191 |
+| Validator | Validated REQ-191/TASK-191 real-product-path: actualWindows85privateACL/DPAPI/process/SessionLock/SQLite originalJobs normal0EOF/emptybeforenormalTrue andforceNone/noEOF/normalFalse, bothclosed/exitconfirmed/drained. Explicit37fileembedded3.14.11/44runtimepins, direct44prePinchecks actualJobretired then97outerpins, actor matchesoriginalHANDLE exactly. Cipher1350normal/1222force, twoactualwrongentropy/tamperrefusals each, lock/security/DPAPI knownretired; minfree1969352704normal/1969303552force above256MiBfloor. Parentreadonlybytes/oldactordenial andforcedcalling0pendingblocksnewactor; selectedFWP/socket/subprocessattempts0. fixture-only: nativefilterstatus/ID/closure syntheticdata, notactualWFPengine. source-only: fourmodels0skips/Ruffcheckformat/final_check.py exactcurrentandfirstfailedexecutedQA/fourscripts, final8andfailed6old17892_41maps/source120/copied86/history. Originalproc191b exit0observed; firstproc191exit1preserved withouternativepinsnonormalwitness, no retroacceptance. Installed85/fullVPN/nativefilter stillpending. | REQ-191 |
+| Reviewer | REQ-191/TASK-191 Implementation Quality Contract same-agent review: fivefiles closeactualprivate-storage gap whilepreserving product/source120/frozen86/history anduser monitoredcheckpoint intent. Considered the obvious better alternative: a smaller, simpler explicitexistingcodeapprovedembedded37file runtime context forchild ratherthanlooseninglauncheractor identity oraddingPIDbasedadoption; selected afterrealcounterexample. Parent188QAunchanged, originalliveHANDLEactor equalityretained;44directruntimeprePinchecks/knowncontextclose then97outerpins, normal0EOF vsforceNone/calling0pending exact. ActualDPAPI/cipher/entropy/tamper/nativeACL/lock/actor/SQLite proofs andparentreadonly/oldactor/pendingdenial plus4models supportstorage scope. Nativefilterstatus/ID/closure areexplicit syntheticdatafixtures, notWFPengine/filterwitness; stagedone notinstalled85, pureSDK84under3.14notwholebinarydependencyABI proof. Failedfirstcode/fourscripts/rawreceipt/root and6oldguardmaps retained, outer97no normalclosewitness notretroaccepted. Final8old92_41maps/source120/copied86/history/final_check.py136links exact. No separate supervisor or subagent; no powerloss/hostileadmin/livevulnerability/fullVPN claim. Native169unknown/oldservices/data untouched, no reboot/publish. Remainingretention/installed85/boundedfixedfilterexecutor/Stageaffiliation/targetcleanup/controller/recovery/fullVPN next, localGit checkpoint only. | REQ-191 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -17134,4 +17134,135 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-190 dedicated durable UDP mutation journal component: REQ-190 nine scoped files newstrictfixedUDPdatajournal/UdpEntry/actor/CAS/exactreplay/confirmedclosure/boundedSQLite/readonly/unknownretention, tests/QA/audit/roots/docs. WorkingSDK85/source120 unpackaged; old84/metadata/copied86/history unchanged.; verified: fixture-only: actualownedSQLite24tests0skips explicitACL/DPAPI/process/initlock substitutes, concurrency/commitbeforeafter/reopen/pending/capacity/readonly/schema/bounds/unknownconnectiondescriptor no retry; selectednativeeffectattempts0 andoriginaltest/coordinator0 observed. source-only:3QAmodels/builder11/entry5/Ruff/PSBashsyntax/final_check.py135links/source120/old84copied86/history/rootonce. Failedfirstcleanupfixtures preserved.; gate: pass
 - Covers: REQ-190
+
+### 2026-12-15T13:14:31+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r940-20261215131431: same-scope After190commit6a4c71d verify actualprivateWindowsjournal storage before nativefilter
+
+### 2026-12-15T13:14:32+00:00 - requirement-add
+
+- Detail: REQ-191: MB4 actualnativeprivateWindowsUDPjournal ACL/DPAPI/actor/SessionLock/SQLite/originalJob normalforce withdatafixture reports explicit
+- Covers: REQ-191
+
+### 2026-12-15T13:14:36+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T13:14:38+00:00 - role-planner
+
+- Detail: Same-agent REQ-191/TASK-191 requirements/acceptance matrix/design fiveQA/audit/docsfiles. Inspectwindows_udp_filter_journal.py/private_storage.py DPAPI owner/session_lock.py/nativehelpers and186_189originalJob/NativePins/exact188tool, task190acceptedsource120. NativeWindowsprivateACL/DPAPI/process/SessionLock/SQLite requireactualproof beyond190explicitfakes. Fixedhash65536stdinchild inapproved188Job, installed84+onefixedstagedjournal notinstalled85, normalclosedfixture vsforcedcommittedpendingfixture. Syntheticnativefilterreport/closure values onlydatafixtures, noactualWFPengine. Parentreadonly/cipherentropy/tamper/actor/pending rejection, knownsecuritylockretirement/97pins/256MiBfree/old17892_41finally, exactsource120/copied86/history andboundedmonitoring. Source-only models, real-product-path storage, fixture-only nativevalues; no product/filter/controller/native169/reboot/oldcleanup/publish. No separate supervisor or subagent, localcommitthenexecutor/install85/fullVPN.
+- Covers: REQ-191
+
+### 2026-12-15T13:14:40+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r944-20261215131440
+
+### 2026-12-15T13:14:42+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-191; ready_output=continuous-hardening-r944-20261215131440
+
+### 2026-12-15T13:15:08+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r944-20261215131507 for TASK-191
+
+### 2026-12-15T13:15:09+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r944-20261215131509: agent owns TASK-191
+
+### 2026-12-15T13:15:10+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r944-20261215131510 for TASK-191
+
+### 2026-12-15T13:27:01+00:00 - record-F
+
+- Detail: F-191-launcher: TASK191 firstnativecohort task191-journal-1a147ebce7 originalproc191 exit1 observed/logbuild/task191-native-journal-1797341005310.log. ChildactualnativeACL/DPAPIroundtrip/twoentropy-tampernegatives/nativeSessionLockclosed/securityready/SQLiteclosed3datafixture completed; rawboundedchildreceipt preserved, syntheticreportsTrue/noWFPengine andeffectattempts0. Childreported actualimage tools/python/python.exe behind188venvlauncher; parent assumed childactor exactlylauncher.observe_identity, assertionrefused afternormal0EOF/originalJob.close andknownclosed/exitconfirmed/drained checks. Exactleaderidentity wasnotserialized, so do notinventitsPID/fields; 97outerpins hadno normalclosewitness because boundarynotadvanced afteridentityerror (NativePinsretained), parentRPCexit1 observed. Old17892_41before/caseafter/finally sixmaps exact. Preserveallfailedcode/scripts/roots/DB/logs, no cleanup/PIDadopt/normalization. Re-exploreexplicitapproved37file embeddedPython3.14.11 originalruntimecontext forchild ratherthanlooseningidentity check; parent188context remains. No product/source120 changes.
+- Covers: REQ-191
+
+### 2026-12-15T13:28:19+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T13:28:35+00:00 - role-planner
+
+- Detail: Same-agent REQ-191/TASK-191 refreshedrequirements/acceptance matrix/design after F-191-launcher. Preservefirstcohort/strictactor==originalliveHANDLE identity; no PIDreopen/adoption. Inspected windows_wfp_runtime.py ApprovedWorkerRuntime and actual188executedchecker worker-runtime31411 path: explicitcodeapprovedembeddedPython3.14.11/37files/archive/exeSHA/original44pins for everychild, parentQA188 remains. ChildJob retiredbefore44runtimepins withdirectbeforeeachPinclose observations, then97outerpins; no fallback orwholePython3.14dependencyABIclaim. Fixedstdin64KiB/newsource85module plusinstalled84pureSDK/source120/copied86/old92_41 unchanged; actualACL/DPAPI/lock/SQLite withsyntheticnative reportvalues only. FiveQA/audit/docsfiles, originalmonitoring/failure retention/localcommit thennativeexecutor/install85/fullVPN. No separate supervisor or subagent; no product/filter/controller/reboot/oldcleanup/publish.
+- Covers: REQ-191
+
+### 2026-12-15T13:28:38+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r947-20261215132838
+
+### 2026-12-15T13:28:39+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-191; ready_output=continuous-hardening-r947-20261215132838
+
+### 2026-12-15T13:29:04+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T13:29:05+00:00 - role-planner
+
+- Detail: Same-agent REQ-191/TASK-191 refreshedrequirements/acceptance matrix/design after F-191-launcher; currentImplementation corrects childJob toexplicitembedded3.14.11 everywhere. Preservefailure/strictactor==originalliveHANDLE, no PIDreopen. Inspectedwindows_wfp_runtime.py/actual188checker approved37file worker-runtime31411/44pins; parentQA188unchanged, no fallback orwhole3.14dependencyABIclaim. FiveQA/audit/docsfiles, actualACL/DPAPI/lock/SQLite/syntheticnative reportfields separate; originalJob then44directprePinobservations/contextclosure then97outerpins, source120/copied86/old92_41finally andboundedmonitoring retained. No product/filter/controller/native169/reboot/oldcleanup/publish. No separate supervisor or subagent; localcommit thennativeexecutor/install85/fullVPN.
+- Covers: REQ-191
+
+### 2026-12-15T13:29:08+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r948-20261215132908
+
+### 2026-12-15T13:29:10+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-191; ready_output=continuous-hardening-r948-20261215132908
+
+### 2026-12-15T13:29:38+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r948-20261215132938 for TASK-191
+
+### 2026-12-15T13:29:39+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r948-20261215132939: agent owns TASK-191
+
+### 2026-12-15T13:29:40+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r948-20261215132940 for TASK-191
+
+### 2026-12-15T13:35:02+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r948-20261215133502 for TASK-191
+
+### 2026-12-15T13:35:02+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-191: docs/development.md, docs/security.md, docs/windows-native-udp-journal.md
+
+### 2026-12-15T13:35:39+00:00 - role-implementer
+
+- Detail: Implemented five scoped QA/audit/docsfiles for REQ-191/TASK-191. READY_TASK_OUTPUT_ID continuous-hardening-r948-20261215132908; PRE_EDIT_OK_ID continuous-hardening-preedit-r948-20261215133502. IgnoredQA native edits underapprovedfullscope; externaldocs guardedapply. Parent188QA/tool/boot andinstalled84+onefixedstagedjournal, explicitApprovedWorkerRuntime37file3.14.11/44originalpins childJob; strictactor==originalliveHANDLE andfixed64KiBstdinsource. Finaltask191-journal-1c27b2d121 originalproc191b observedexit0 logbuild/task191-native-journal-approved-1797341533161.log. Bothnormal/force actualDPAPI/privateACL/nativeactor/SessionLock/SQLite and44directprePinchecks then97outerpins; syntheticnativefilterreports explicit, noWFPengine. Firstlauncheridentityfailure/code/receipts/roots andsixoldguardmaps preserved; selectednewexplicitcontext withoutPIDadoption/assertionrelaxation. Source120/working85/copied86 unchanged, no product/filter/controller/native169/reboot/oldcleanup/publish. No separate supervisor or subagent; executor/install85/retention/fullVPN pending.
+- Covers: REQ-191
+
+### 2026-12-15T13:35:50+00:00 - role-validator
+
+- Detail: Validated REQ-191/TASK-191 real-product-path: actualWindows85privateACL/DPAPI/process/SessionLock/SQLite originalJobs normal0EOF/emptybeforenormalTrue andforceNone/noEOF/normalFalse, bothclosed/exitconfirmed/drained. Explicit37fileembedded3.14.11/44runtimepins, direct44prePinchecks actualJobretired then97outerpins, actor matchesoriginalHANDLE exactly. Cipher1350normal/1222force, twoactualwrongentropy/tamperrefusals each, lock/security/DPAPI knownretired; minfree1969352704normal/1969303552force above256MiBfloor. Parentreadonlybytes/oldactordenial andforcedcalling0pendingblocksnewactor; selectedFWP/socket/subprocessattempts0. fixture-only: nativefilterstatus/ID/closure syntheticdata, notactualWFPengine. source-only: fourmodels0skips/Ruffcheckformat/final_check.py exactcurrentandfirstfailedexecutedQA/fourscripts, final8andfailed6old17892_41maps/source120/copied86/history. Originalproc191b exit0observed; firstproc191exit1preserved withouternativepinsnonormalwitness, no retroacceptance. Installed85/fullVPN/nativefilter stillpending.
+- Covers: REQ-191
+
+### 2026-12-15T13:37:18+00:00 - role-reviewer
+
+- Detail: REQ-191/TASK-191 Implementation Quality Contract same-agent review: fivefiles closeactualprivate-storage gap whilepreserving product/source120/frozen86/history anduser monitoredcheckpoint intent. Considered the obvious better alternative: a smaller, simpler explicitexistingcodeapprovedembedded37file runtime context forchild ratherthanlooseninglauncheractor identity oraddingPIDbasedadoption; selected afterrealcounterexample. Parent188QAunchanged, originalliveHANDLEactor equalityretained;44directruntimeprePinchecks/knowncontextclose then97outerpins, normal0EOF vsforceNone/calling0pending exact. ActualDPAPI/cipher/entropy/tamper/nativeACL/lock/actor/SQLite proofs andparentreadonly/oldactor/pendingdenial plus4models supportstorage scope. Nativefilterstatus/ID/closure areexplicit syntheticdatafixtures, notWFPengine/filterwitness; stagedone notinstalled85, pureSDK84under3.14notwholebinarydependencyABI proof. Failedfirstcode/fourscripts/rawreceipt/root and6oldguardmaps retained, outer97no normalclosewitness notretroaccepted. Final8old92_41maps/source120/copied86/history/final_check.py136links exact. No separate supervisor or subagent; no powerloss/hostileadmin/livevulnerability/fullVPN claim. Native169unknown/oldservices/data untouched, no reboot/publish. Remainingretention/installed85/boundedfixedfilterexecutor/Stageaffiliation/targetcleanup/controller/recovery/fullVPN next, localGit checkpoint only.
+- Covers: REQ-191
+
+## TASK-191 actual native private UDP journal storage (gate: pass)
+
+- Timestamp: 2026-12-15T13:38:43+00:00
+- Delivered: REQ-191 five scoped QA/audit/docsfiles actualWindowsprivateACL/DPAPI/actor/SessionLock/SQLite inoriginalapproved37fileembedded3.14.11 childJobs, installed84+onefixedjournal staged. Normalclosed3/forcedcalling0 records aredatafixtures withsyntheticnative reports, notWFPengine.
+- Verified: real-product-path: finaltask191-journal-1c27b2d121 originalcoordinator0 observed; cipher1350_1222/twoDPAPInegatives each/nativeLock/securityknownclosed, strictoriginalHANDLEactor, normal0EOF/forceNone,44directruntimeprePinchecks then97outerpins, parentreadonly/actor/pendingdenial/minfree above256MiB,8old92_41maps exact. source-only:4models/Ruff/final_check.py originalsuccessandfailedcode/scripts/source120/copied86/history/136links; firstlauncherfailure/sixguardmaps preserved. fixture-only: nativefilterreports synthetic.
+- Next: Focused local Git checkpoint then implement original-child retirement while retaining Stage pins for safe future filter close ordering; durablefixedexecutor/install85/retention/controller/fullVPN remain open
+- Covers: REQ-191
+
+### Verification - TASK-191 actual native private UDP journal storage (gate: pass)
+
+- Timestamp: 2026-12-15T13:38:43+00:00
+- Verified: real-product-path: finaltask191-journal-1c27b2d121 originalcoordinator0 observed; cipher1350_1222/twoDPAPInegatives each/nativeLock/securityknownclosed, strictoriginalHANDLEactor, normal0EOF/forceNone,44directruntimeprePinchecks then97outerpins, parentreadonly/actor/pendingdenial/minfree above256MiB,8old92_41maps exact. source-only:4models/Ruff/final_check.py originalsuccessandfailedcode/scripts/source120/copied86/history/136links; firstlauncherfailure/sixguardmaps preserved. fixture-only: nativefilterreports synthetic.
+- Covers: REQ-191
+
+### 2026-12-15T13:38:44+00:00 - checkpoint
+
+- Detail: TASK-191 actual native private UDP journal storage: REQ-191 five scoped QA/audit/docsfiles actualWindowsprivateACL/DPAPI/actor/SessionLock/SQLite inoriginalapproved37fileembedded3.14.11 childJobs, installed84+onefixedjournal staged. Normalclosed3/forcedcalling0 records aredatafixtures withsyntheticnative reports, notWFPengine.; verified: real-product-path: finaltask191-journal-1c27b2d121 originalcoordinator0 observed; cipher1350_1222/twoDPAPInegatives each/nativeLock/securityknownclosed, strictoriginalHANDLEactor, normal0EOF/forceNone,44directruntimeprePinchecks then97outerpins, parentreadonly/actor/pendingdenial/minfree above256MiB,8old92_41maps exact. source-only:4models/Ruff/final_check.py originalsuccessandfailedcode/scripts/source120/copied86/history/136links; firstlauncherfailure/sixguardmaps preserved. fixture-only: nativefilterreports synthetic.; gate: pass
+- Covers: REQ-191
 

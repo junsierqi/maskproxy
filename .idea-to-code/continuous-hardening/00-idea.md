@@ -1278259,6 +1278259,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278310,31 +1278312,32 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK189 committed456d77f actualinstalledStage passed. Existingwindows_wfp_journal/history/writer onlyaccept emptydynamic_sublayer/no_filtersTrue. FixedUDP executor needs distinctexactdurable mutationintent beforeanynewfilteroperation; cannotextend oldrecords silently.
+- Trigger: First191cohort originalcoordinator1 preserved: actualDPAPI/privateSQLite/lock success but venvlauncher actorimage differs; exactactor assertion rightlyrefused. Originalleader identity notserialized, outer97pins no normalclosewitness, old92_41sixmaps exact. Re-explore explicitcodeapproved37file embeddedPython3.14.11 at accepted188 worker-runtime31411 for child, parentQA remains188.
+- Original Trigger: TASK190 committed6a4c71d working85/source120 journal24SQLitefixture+3QA pass, butWindowsACL/DPAPI/actor/initlock wereexplicitfakes. ActualprivateWindowsstorage/Jobretirement isrequired beforefixednativeexecutor.
 - Constraints:
-  - PreservealloldSDK84/currentmetadata2 andold187copied86/archives/history; deliberate newworkingmodule/test/rootregistration advances selected118->120/SDK84->85, oldcurrent-rootcapture guards mayrefuse, neverrewriteoldQA.
-  - No nativeWFP/filter/controller/routeDNS/Stageactivation, oldcleanup/reboot/PIDadopt/local169/publish. Durabledata nevergrants nativeadoption/deletion/forwarding permission.
+  - ProductSDK85/source120/old84/metadata/copied86/history immutable; onlyfiveQA/audit/docsfiles. No WFPengine/filter/socket/routeDNS/controller/native169/reboot/oldcleanup/publish.
+  - Windows85 exactprivate188interpreter/boot/installed84 sources heldbyoriginalpins; oneexactstagednewjournalmodule explicitnotinstalled85. Old17892/41maps before/case/finally, actualoriginalJob before44approvedruntimepins then97outerpins, directperruntimePinclose observations.
 - Planned Scope:
-  - Required Now: TASK190 REQ190 ninefiles newdedicatedWindows UDP filter mutationjournal module/test/QA/audit/rootregistration/docs; canonicalfixedUDPcandidate+opaqueAppIDhash/nonzero distinctfilter/sublayerkeys/currentprocess actor; exact calling0/active1/closing2/closed3 data/CAS/replay.
-  - Deferred: ActualnativeDPAPI/ACL/install85, realtransaction/filterexecutor/boundedworker andoriginalStageaffiliation, retainedarchivebeyond32, durabletargetcleanup/recovery/controller/fullVPN.
-  - What READY Will Cover: RealprivateSQLite storagecomponent withdistinctfilename/applicationID/domain, FULLsync/IMMEDIATE/schema/pages/rows/payloadbounds, strictreport/closureactor/typechecks, no nativeauthority; readonlynorecovery inspection, unknownconnectionclose retainedstrongly/no retry andprocess-localpathrefusal. Portabletests useexplicitprivateACL/DPAPI/process/initlock substitutes withrealownedSQLite andnegative/concurrency/failure/reopen evidence.
+  - Required Now: TASK191 REQ191 actualprivateWindowsACL/DPAPI/process/SessionLock/SQLite onfreshownedjournalroots, normaldatafixture andforced-pendingdatafixture originalJobs usingcodeapproved37file3.14.11/44originalruntimepins; currentactorchange/replay/readonlypending/cipherwrongentropy/tamper andrealspace observations.
+  - Deferred: Installed85/nativefilterexecutor/realengine reports/retainedarchive/durabletargetcleanup/controller/recovery/fullVPN.
+  - What READY Will Cover: Exactfixedstdinframedchildcode/hash viaexplicitcodeapprovedembedded3.14.11 childruntime andoriginalJob, parentQA usesprivate188Python; installed84pureSDKdependencies plusonefixedstagedjournal module, publicroot/modeonly; syntheticnative report/closure values explicitlydatafixtures, no actualengineclaim. RealDPAPIcipher/entropy/tamper/nativeprivateACL/lockclosing andsourceorigin proofs, normal0EOF vsforcedNone/normalFalse withstrictactor==originalliveHANDLEidentity retained, no PIDreopen, pendingretainednotcleared.
 - Options Considered:
-  - Option A: Relaxoldemptyjournal/no_filters schema; rejectedhistoricalsemantics andauthority confusion.
-  - Option B: Addnativefilter first andloglater; rejectedwrite-ahead andunknownrecoverygap.
-  - Option C: SeparateboundedfixedUDPmutationhistory first, reusepureJSON/storagepatterns withoutoldSDKedits; selected.
+  - Option A: Treatfixture190 asrealWindowssecurity success; rejectedexplicitfakes.
+  - Option B: Mutateactualfilters beforeprivatejournalproof; rejectedunknowncontext gap.
+  - Option C: BoundedoriginalJob nativeprivate-storage acceptance withcodeapproved37fileembeddedchildruntime first; selected.
 - Decision:
-  - Chosen option: C, distinctdurabledata prerequisite withno nativeexecution.
-  - Decision reason: Defines durableexactintent/report/close andretainedpending semantics beforeflow-affectingexecutor canexist.
-  - Rejected options: Generic arbitraryfilter/provider/action API, nativeDeleteByKey/savedpathauthority, unknownzero/automaticpendingcleanup, implicitmigration orarchivepruning.
-  - Unverified items: RealSQLitefixture results pending; nativeACL/DPAPI/actualWindowssecurity/install85/nativefilterworker/fullVPN notproved. Finite32lifetimeentries conservativecomponentlimit, productionretentionlater.
+  - Chosen option: C, realnative storage andoriginalJob boundary withsyntheticmutationrecords clearlyseparate.
+  - Decision reason: ClosesactualACL/DPAPI/lock/actor gap withoutunsafeactivation ornewproductdelta. Everychildcohort usesonlytheexplicit3.14.11context; no runtime fallback ornumericPIDadoption.
+  - Rejected options: Unboundedplainprocess/nativeoracle, argvsourceorcredentials, arbitrarychildcode/source override, staged85claimedinstalled, forgedengineclosureclaim, pendingcleanup/rebase.
+  - Unverified items: Actualnativeprivatejournal/cipher/Job outcomes pending; noactualWFPengine/filter, installed85/completeVPN claim.
   - Decision adequacy:
-    - Alternatives checked: clients/desktop/maskproxy_device/windows_wfp_journal.py/WfpHistory/writer/durableworker/private_store.py/process_identity.py andwindows_wfp_udp_intent.py; rootcheckregistration andinstalled189 immutable lineage.
-    - Why selected path is better under current constraints: Newdistinctschema anddataclass, existingcanonical JSON/PrivateStore patterns, nolegacyempty schema orfilteractivation changes; onependingoperation gate blocksuncertainpriorhistory.
-    - Not-proven-optimal boundary: Storagedata fromcurrentactor notoriginalnativeauthority. FULLsync/realSQLite/reopen/faultmodels notpowerloss/WindowsDPAPI orhostileadmin proof; finitecapacityrefusesinsteadpruning.
+    - Alternatives checked: clients/desktop/maskproxy_device/windows_udp_filter_journal.py andprivate_storage.py dpapi/_security_ready, session_lock.py/nativeclose; qa_task189_installed_stage.py and186common/NativePins originalJob loop, fixed188parenttool/boot and clients/desktop/maskproxy_device/windows_wfp_runtime.py ApprovedWorkerRuntime exact37archive/44originalpins, prior188executedchecker creates worker-runtime31411.
+    - Why selected path is better under current constraints: Exactacceptednewmodule andactualapproveddependencies inJob, no productchanges/rebuild/newdeps; selectedFWP/socket/process effectattempts trappedinchild whileallowingrealDPAPI/token/filelocks.
+    - Not-proven-optimal boundary: Syntheticstatus/filterID/closure exerciseonlydata API, notnativefilter orengineclose witness. RealDPAPI/SQLite/readonly/normalretirement notpowerloss/hostileadmin/fullVPN proof; forcedNone/pending preserved.
 - Verification Plan:
-  - Fixture-only: RealownedSQLitepositive/exactreplay/CAS/conflict/two-concurrentwriters/commit-before-after faults/reopen/pending/capacity/corruption/header/sidecars/readonlybytes/unknownclose retention, explicitACL/DPAPI/process/initlock substitutes; noactualWFP.
-  - Source-only: Purecanonicalintent/type/key/path/data negatives, no selectednativeeffectcalls, oldSDK84/copied86/archives/old118exceptreviewedroots/rootexactregistration/new120/SDK85, builder11/entry5/Ruff/PSBashsyntax/docs/index/localcommit.
-- Required User Input: none; authorizedproductdevelopment/localcheckpoint andexistingstrategy1, no externaldecision.
+  - Source-only: Fixedsource/stdinframe/hash/root/schema/receipt models, noargvpayload/privatecontext, generatedscripts exactmodule/no fallback, source120/SDK85/copied86/history/Ruff/docs/index/localcommit.
+  - Real-product-path: Windows85 actualnativeprivateACL/DPAPI/nativeactor/SessionLock/SQLite andoriginalJob normal/force, encryptednotplaintext/wrongentropy/tamper refusals, readonlyparentactorrefusal/pendinggate/old92_41/finally/44runtimepins/97outerpins andspace>=256MiB; syntheticreportfixtureseparate.
+- Required User Input: none; existingtestservers/strategy1/localcommit authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278986,6 +1278989,13 @@ Reuse canonicalJSON andPrivateStore patternwithoutoldsourceedits; real SQLite FU
 Tests realownedSQLite with explicitfakeWindowsACL/DPAPI/process/initlock; positives/strictnegatives/concurrentequalanddifferentbegin/CAS/report/closureconflicts/currentactorchange/commitrollbackandreopen/aftercommitreplay/pendingcapacity/schemaheader/sidecar/readonly/noeffect/unknownclose. NativeWFP/ACL/DPAPI/install85/fullVPN notclaimed. NewSDK85/test andtwoexactrootregistrations deliberatelyadvance workingselected120 withallold118exceptroots preserved; old187copied86/archives/old84SDK/metadata immutable, oldcurrentcaptureguards intentionallyhistoricalrefusewithoutrewriting. Ninefiles/models/QA/docs/review/localcommit thenboundednativefixedexecutor/ownershipintegration.
 
 | REQ-190 | DurablefixedUDPmutationhistory | Strictintent/actor/CAS/exactreplay/boundedrealSQLite | No nativeauthority | Ninefiles/source120/SDK85 | Newdistinctschema/oldSDK84unchanged | Type/conflict/actor/unknown/corruption/sidecar refuse | 32rows16MiB16KiB bounds | Oldcopied86/archives/118exceptrootregistration | Originalconnclose strongretention | Pendingblocks/noadopt/nohiddenretry |fixture-only SQLite andsource-only |NativeDPAPI/install85/executor/fullVPN pending |fixture-only |
+
+### REQ-191 / MB-4 actual native private UDP journal storage
+FiveQA/audit/externaldocsfiles only; exact190moduleSHA/source120/SDK85/copied86/history unchanged. Windows85 exact188privateparentPython SHA/boot/all84installedSDKoriginalpins; childusesonlycodeapprovedembeddedPython3.14.11 runtime at installed188/worker-runtime31411, exact37files/archive/privateACL/executableSHA and44originalcontextpins withonefixedjournalstagedmodule (notinstalled85). Fixedhashapprovedchildprogram via bounded65536byte stdinframe, no source/credentialargv orcallercommand, originalNativeWindowsProcess Job registeredbeforeinit andclosedbefore44runtimepins then97outerpins; normalfixture0EOF/emptybeforenormalTrue versusforcedpendingfixtureNone/noEOF/normalFalse. Childactualprivate_directory/private_file/WindowsSecurity/DPAPI/process_identity/SessionLock andSQLite (no mocks); exactstagedvirtualorigin exception andallotherSDKinstalledorigin/hash checks. Usefreshownedroot/journal dirs, realfreefloor256MiB andsmallboundedDB, no globalinstall/download/oldcleanup/PIDadoption/reboot/native169.
+Two modes: normaldatafixture begin/applied/closing/closed/exactreplay withfixedsyntheticnativevalues; force fixture commitscalling0/closesSQLite/lockthenreportsready andwaitsfororiginalJob close, preservingpendingrecord. Explicitfields synthetic_native_reportsTrue and actualWFPengineFalse; neverclaimactualengine/filterID/closurefrommanuallysuppliedrecords. Realcipher differsfromplaintext androundtripsDPAPI correctdomain/identity; wrongentropy/tamperedcipher typedrefuse andDPAPI/securityownersknownretired; nativeSessionLockknownclosed. ChildaudittrapsFWP DLL/socket/subprocessattempts0 whileallowingDPAPI/token/filelock libraries. ParentafterJob close readonlydecryptsverifiedrows/bytes, oldactor mutationrefuses; forcerecordpendingblocksnewcurrentactor intent withoutclearingit. NoactualWFP/filter/routeDNS/controllerchanges. Originalold17892Windows/41Linux maps before/eachcase/finally andsource/tool/script/coordinator final checks, boundedmonitor<=30secpoll/60secupdates, failureattemptsretained. Models/Ruff/docs/selfreview/localcommit; nativefilterexecutor/install85/retention/fullVPN next.
+
+| REQ-191 | ActualprivateWindowsjournalstorage | RealACL/DPAPI/actor/lock/SQLite/Job andcipher negatives | Syntheticnative reports only | FiveQA/audit/docsfiles | Exact188tool84+onefixedmodule | Wrongentropy/tamper/actor/pending/frame refuse | 64KiBframe/256MiBfree/16KiBoutput | Source120/copied86/history/old92_41 | OriginalJob before97pins | ForceNone/pendingretained/noadopt |real-product-path storage andfixture-only reports |Nativefilter/install85/fullVPN pending |real-product-path |
+REQ191 correction: F-191-launcher retained; approved188 private parent launcher cannot be assumed identical to executing child. Select the existing code-approved37file embedded runtime for every new child, not a fallback. Original live HANDLE identity must still exactly match actual journal actor. ApprovedWorkerRuntime original44pins registeredbeforeinit/helduntil originalJob knownretired; eachruntime Pin.close samples actualclosed/exitconfirmed/drained beforeoriginalonce, then97outerpins. No PIDreference adoption or assertion relaxation; pureSDK84 origins underPython3.14.11 do not establish allinstalleddependency ABI compatibility. Parent188context andsource120/copied86 unchanged.
 ## Design
 
 
@@ -1279048,8 +1279058,12 @@ Tests realownedSQLite with explicitfakeWindowsACL/DPAPI/process/initlock; positi
 
 
 
-TASK190 REQ190 newdedicatedUdpFilterJournal/UdpEntry durabledata only, schema/applicationID/filename/domain separatefromlegacyemptyWFP. Fixedcanonicalcandidate/AppIDhash/keys/currentWindowsactor, exactcalling-active-closing-closed0..3 transitions andstrictsuccessfulreport/confirmedclosure, idempotentdatareplay/CAS, onependingand32lifetimecapacity conservative. PrivateStore JSON/DPAPI pattern, newrobustSQLite FULL/IMMEDIATE/bounds/schema/readonlynosidecar connection andunknownclose retention/pathrefusal; no nativeauthority oractualACL/DPAPIclaim fromportablefakes. Ninefiles old84SDK+metadata/copied86/history unchanged, deliberateworkingSDK85/source120 andexactrootregistrationonly, no oldQAguardrewrite. RealownedSQLitefixture negative/concurrency/commit/reopen/readonly/unknown tests, QAoldlineage/root/model evidence/docs/review/localcommit. Nativeinstalled85/executor/targetownership/controller/fullVPN next.
+
+
+TASK191 REQ191 revision: preserve failedfirstcohort/strictactor identity. ParentQA exactprivate188 launcher; childexplicitexisting ApprovedWorkerRuntime installed188/worker-runtime31411 Python3.14.11/exeSHAfc50e7da042c5afdf66de615ddeb8aeea12bbfe098edd81b82340dbd9d8d0da6/archiveSHA52b9775fe08eb7344068fb2ea161482cd78fdccbbe921603271cd60aaaec5964,37files/44pins. Hold originalcontext beforeinit/nativechild; originalHANDLEidentity mustmatch journalactualactor withoutPIDreopen. Per44runtimePin.close directactualchildclosed/exitconfirmed/drained truebeforeoriginalonce; then97outerpins. Installed84pureSDKorigins+onefixedjournal stagedsource, fixed64KiBstdin/parenttimeouts/syntheticnative reports/noWFP, normal/forcedpending storage/DPAPI/lock/readonly checks. Actualruntimecontext notfallback orwhole3.14wheelABIproof. Allfivefiles/source120/copied86/history/old92_41guard/monitoring/no oldcleanup/fullVPN boundaries unchanged.
 ## Implementation Plan
+
+
 
 
 
@@ -1336217,3 +1336231,34 @@ Done Criteria:
 Planned Verification:
 - fixture-only: RealownedSQLite explicitACL/DPAPI/process/initlock substitutes positive/negative/concurrency/commitrollback/reopen/read-only/unknownclose andno selectednativeeffects; notnativeWindowssecurity.
 - source-only: canonicalschema/actor/types/key/candidate/CAS tests andoldlineage/newSDK85/source120/rootexactregistration/builder11/entry5/Ruff/PSBashsyntax/docs/index/localcommit.
+
+### TASK-191: Verify actual native Windows UDP journal storage
+Covers: REQ-191
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task191_native_journal.py
+- .idea-to-code/continuous-hardening/artifacts/task191-native-journal-audit.json
+- docs/windows-native-udp-journal.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Generatefixedhashframedchildcode andexactinstalled84pureSDK+onefixedjournalmodule bootstrap underapproved37fileembedded3.14.11childruntime, actualprivateACL/DPAPI/process/SessionLock/SQLite, nofakes/nativefilter effect.
+- Originalcodeapprovedembedded3.14.11Job normalcloseddatafixture andforcedcommittedpendingfixture, explicitsyntheticnative reports, ciphernegatives/knownsecuritylockretirement/parentreadonlyactorpendingdenial/44runtimepins/97outerpins/space/old92_41finally.
+- Monitororiginalcoordinator/Jobs/cleanup/protectedstate; retainfailureevidence, source120/copied86/history/models/Ruff/docs/selfreview/localcommit thennativeexecutor/installation/fullVPN.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify clients/desktop/maskproxy_device/windows_udp_filter_journal.py andprivate_storage.py DPAPI owners, session_lock.py/nativeSessionLock, qa_task189_installed_stage.py/qa_task186_runtime_stage_native.py common/originalJob/NativePins, task190audit/source120 andexact188parenttool andwindows_wfp_runtime.py ApprovedWorkerRuntime explicit37file3.14.11childcontext/44pins.
+- Assumption Handling: Verify facts:190nativeACL/DPAPI/actor/lock explicitfakes andinstalledsnapshot84. Hypothesis: actualWindowsstorage preservesstrictdata semantics; testrealnativeprivate/cipher/lock/actor/SQLite/Jobs whileexplicitlymarkingsyntheticnative reports andstagedmodule.
+- Scope Boundary: Verify fiveQA/audit/docsfiles only, no product/source120/copied86/old84/metadata edits; childexplicitapproved3.14.11runtime/original44pins, parent188QAunchanged; actualownedprivateDB/Jobs only, no WFP/filter/socket/routeDNS/controller/native169/reboot/oldcleanup/publish.
+- Real Path / Mock Policy: Test actualnativeprivateACL/DPAPI/process/SessionLock/SQLite inoriginalapproved37fileembeddedJob, datareport/closurefields syntheticfixtures explicitly; selectedeffectaudit notOSsyscallproof, stagedone notinstalled85/fullVPN.
+- Regression Surface: Test fixedframing/source/hash/root/receiptnegative models, actualcipherentropy/tamper/actor/read-only/pending/noCreate/normalforceJobsemantics/lockclosed/pins97/freefloor/source120/old92_41finally/coordinator retirement.
+- Security/Safety Notes: Verify credentials stdinonly/RejectPolicy, sourcecode boundedstdinnotargv, exactapprovedtool/boot/privatefiles/pins, no normalizingforceNone/clearingpending/adoptingoldresources; strictliveHANDLEactoridentity retained, no PIDreopen or fallback; unknownclose retainsowners.
+- Shortcut Risk Check: Verify syntheticnativevalues neveractualengineproof, DPAPIroundtrip/wrongentropy notforeignuser orpowerlossproof, exactoldguards no renewedbaseline, explicitstagedmodule no fallback/installedclaim.
+- Reviewer Must Verify: Verify Implementation Quality Contract andsmallerexplicitcodeapprovedruntime storageJob probe overprematurefilteractivation; actualoriginalJobcleanup/DPAPIlockretirement/cipher/data/pending/protectedstate/source receipts andlocalcommit, nativeexecutor/install85/fullVPN pending.
+Done Criteria:
+- Actualnativeprivatejournal/cipher/DPAPIentropy/tamper/nativeactor/lock/SQLite andoriginalJob normalforce/44directruntimeprePin observations andknowncontextclosure outcomes accepted, pendingretained/parentreadonlyactordenial/44runtimepins/97outerpins/old92_41finally exact; syntheticnativefields explicit.
+- Generatedsource/frame/receiptnegative models, source120/copied86/history/tool/script/coordinator unchanged andobservedoriginalresult, no installed85/filter/fullVPN claim.
+- Models/Ruff/docs/selfreview/localcommit pass, no credentials/PATHfallback/oldcleanup/native169 changes; nextnativeexecutor/install85/retention.
+Planned Verification:
+- source-only: fixedsource/frame/root/receiptmodels/generatedcode/hashes/approvedruntime37_44/directprePinchecks/source120/copied86/history/Ruff/docs/index.
+- real-product-path: actualWindowsnativeprivateACL/DPAPI/process/SessionLock/SQLite/Job/pins/guards/cipher/actor/pending/space andoriginalcoordinator, notpowerloss/fullVPN.
+- fixture-only: status/filterID/engineclosurevalues suppliedsolelytoexercisedatajournal, no realWFPengine/filter evidence.
