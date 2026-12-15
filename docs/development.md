@@ -5,6 +5,12 @@
 > Full VPN and MB-4 remain incomplete; historical results retain their scope.
 > See [dev21 installation evidence](desktop-package-dev21.md).
 
+TASK179 / REQ179 已完成固定自有程序路径、UDP及测试远端条件的真实动态WFP
+过滤夹具：normal/force两轮各基线3/不同镜像3/关闭后3独立往返，受阻阶段无peer
+报文；独立精确键缺失、原始Job先于95读句柄退役、旧92/41一致。实际属性区分
+正常0/终止前为空与强制未知码；动态移除不是崩溃后全局kill-switch。生产过滤
+执行器、路由/DNS/完整VPN仍未完成。见[规则实测与失败边界](windows-wfp-filter-native.md)。
+
 当前源码为TASK177 dev21/SDK81；TASK178已完成新安装包组件验收。Windows正式
 connect/recover因方案1完整网络生命周期未接入而在状态访问前拒绝；不提供绕过
 参数。原dev20构建副本/归档/安装SDK80保留原字节，属于历史安装结果。运行

@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T08:28:20+00:00",
+  "updated_at_utc": "2026-12-15T09:06:59+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r875-20261215081240",
-  "exploration_output_plan_revision": 875,
-  "exploration_output_at_utc": "2026-12-15T08:12:40+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r888-20261215090152",
+  "exploration_output_plan_revision": 888,
+  "exploration_output_at_utc": "2026-12-15T09:01:52+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r875-20261215081240",
-  "ready_task_output_plan_revision": 875,
-  "ready_task_output_at_utc": "2026-12-15T08:12:40+00:00",
-  "current_focus": "MB-4 integrated client lifecycle still incomplete",
-  "next_gate": "Installed dev21 scoped acceptance passed; fullVPN activation remains gated on reliable ownership and recovery",
+  "ready_task_output_id": "continuous-hardening-r888-20261215090153",
+  "ready_task_output_plan_revision": 888,
+  "ready_task_output_at_utc": "2026-12-15T09:01:53+00:00",
+  "current_focus": "MB4 Windows ownership and integrated lifecycle incomplete",
+  "next_gate": "Native QA packet feasibility scoped acceptance passed; production filter execution/durable integration and fullVPN activation remain gated",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2117,6 +2117,18 @@
       "covers": [
         "REQ-178"
       ]
+    },
+    {
+      "name": "TASK179 actual app-scoped dynamic WFP packet feasibility",
+      "timestamp_utc": "2026-12-15T09:06:59+00:00",
+      "event_sequence": 2970,
+      "delivered": "REQ-179 twelve scoped QA/C/build/audit/docs files; final39e5783783 actualnormal-force with originalJob property provenance, independent9peer/control/after/observer and retained failure history.",
+      "verified": "source-only8models/Ruff/format/pinnedCbuild/imports/3executedAST/206links; fixture-only originalcoordinator0, normal0/emptybeforetrue vsforceNone/false, APIcalledtrueboth, original4Jobs/95pins each, peer9/3sendcompleted-noecho0incomplete, exactkeyabsence, old92_41/frozen83/source103/history exact. No globalkill-switch/fullVPN or MB4 completion.",
+      "next": "Commit reviewed TASK179 locally after exact-index/secrets checks, then continue MB4 integration prerequisite: model fixed application-scoped UDP filter intent and execution ownership without enabling unsafe fullVPN; examine reuse and acceptance boundaries first.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-179"
+      ]
     }
   ],
   "blocks": [
@@ -3388,10 +3400,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T08:11:58+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-179",
+      "description": "MB4 QA-only actual dynamic WFP filter scoped to original private test executable path plus fixed Linux99 UDP endpoint: before/blocked/unrelated-application/after traffic, normal engine close and forced original Job followed by independent exact-key absence. Pin compiler/SDK/imports, bounded original processes and peers, preserve source103/frozen83/old92Windows41Linux and unknown states. No product filter activation, route/DNS changes, delete/adopt APIs, publication or fullVPN acceptance.",
+      "type": "nonfunctional",
+      "created_at_utc": "2026-12-15T08:32:09+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 875,
-  "event_sequence": 2930,
+  "plan_revision": 888,
+  "event_sequence": 2971,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -5948,6 +5967,46 @@
           "REQ-178"
         ],
         "plan_revision": 875
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:34:09+00:00",
+        "event_sequence": 2933,
+        "role": "planner",
+        "evidence": "Planned TASK-179 REQ-179 requirements and acceptance matrix in00-idea.md; same-agent execution mode, no separate supervisor or subagent. Accepted178commit3ce2db7/frozen103_83. Existing169/170 C/Job/peer and145 SDK patterns, Microsoft WFP/ALE/ObjectManagement/AppID sources. Nine scoped QA/C/build/audit/docs files; exact apppath+UDP17+Linux99peerport dynamicBLOCK, normal and forced originalJobs, before3/blocked3/differentimage3/after3 plus independentpeer9 and readonly exactkey absence. Planned verification commands python qa_task179_filter_native.py --self-test and --build without native execution; scoped Ruff/AST, actual remote originalJob/peer/observer/guards92_41finally and frozen sources, docs and localcommit. No product/global kill-switch/route/DNS/SDK/localnative changes; dynamic removal not crash-safe block and fullVPN incomplete.",
+        "covers": [
+          "REQ-179"
+        ],
+        "plan_revision": 879
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:51:28+00:00",
+        "event_sequence": 2942,
+        "role": "planner",
+        "evidence": "Planned corrected TASK-179 REQ-179 requirements and acceptance matrix/implementation plan: tenfiles include immutable task179-filter-build-v2.json while original build/source/exe remain historical. Same-agent mode, no separate supervisor/subagents. Existing originalnative owner10s readiness timeout and successful independent exactkey C observer motivate bounded fixed progress markers and strict order/count/parser tests, originalclose/force diagnostics beforepins; no deadline/ACL/assertion relaxation. Explicit approved178private installed interpreter/hash/strict ACL. Actual before3/blocked3/control3/after3, peer9, original4Jobs, independentabsence/normal-force/92_41/source103/frozen83 checks remain necessary. No product/globalkill-switch/SDK/localnative changes. Commands sourceQA/build/Ruff/generated execution, actualremote/guardfinally, externaldocs andlocalcommit.",
+        "covers": [
+          "REQ-179"
+        ],
+        "plan_revision": 882
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:56:37+00:00",
+        "event_sequence": 2951,
+        "role": "planner",
+        "evidence": "Planned TASK-179 REQ-179 corrected requirements/acceptance matrix/implementation plan, same-agent mode/no separate supervisor/subagents. Eleven scoped files: third immutable build, original1/2 retained. Actual v2 progress ends at blocked-probes, independentpeer3 baseline, originalforcedJob/codeNone and separate exactkeyabsence; blocking suboperation unconfirmed. Select nonblockingFIONBIO freshsockets/sendonce/select200ms/recvfromonce/exactsource without connect/retry; distinctdenied/incomplete/noecho facts, strictcounterexamples and actualpeer9/control/after unchanged. Original10s/16384/12stages/Jobs/pins/81installed/103sources/frozen83/92_41 bounds, no localnative/product/globalkill-switch change. Planned commands models/build/Ruff/generated execution, actualnormal-force/observer/peer/finally/docchecks/localcommit.",
+        "covers": [
+          "REQ-179"
+        ],
+        "plan_revision": 885
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:01:51+00:00",
+        "event_sequence": 2960,
+        "role": "planner",
+        "evidence": "Planned TASK-179 REQ-179 requirements/acceptance matrix/implementationplan correction, same-agent mode/no separate supervisor/subagents. Twelvefiles include finalauditv2; preserve provisionalaudit and3builds. Actualowner property helper replaces mode-derived nativeflag; observedzero+emptybeforeclose defines normal independently from TerminateJobObject APIcalled. Strict generated positive/force/nozero/propertycounterexamples, fresh actualnormal-force/peer9/independentobserver/guardsfinally required. Existingv3C/bounds unchanged; no exclusivekernel-kill cause/engineclose inference forforce EOF race. Source103/frozen83/runtime/ACL/10s/16384/12stage constraints and all production/non-goals remain. Planned commands models/Ruff/generated execution, actualfreshcohort/finalchecker/docs/localcommit.",
+        "covers": [
+          "REQ-179"
+        ],
+        "plan_revision": 888
       }
     ],
     "implementer": [
@@ -7971,6 +8030,16 @@
           "REQ-178"
         ],
         "plan_revision": 875
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:06:13+00:00",
+        "event_sequence": 2967,
+        "role": "implementer",
+        "evidence": "Implemented twelve scoped files for TASK-179 REQ-179. READY_TASK_OUTPUT_ID continuous-hardening-r888-20261215090153; PRE_EDIT_OK_ID continuous-hardening-preedit-r888-20261215090224. New qa_task179_filter_native.py/task179-filter-oracle.c, three immutable native build records and provisional/final audit records, docs/windows-wfp-filter-native.md plus four external current docs. Fixed native4condition app/UDP/peer block, nonblocking sendonce/select200ms/recvonce, no connect/retry; exact independentpeer9, originalJob/95pin cleanup and actualproperty snapshots. Preserved failedcohorts/builds and provisionalfield issue; final39e5783783 coordinator0. NoSDK/source103/frozen83/controller changes. Fallback: native apply_patch/new-file generators and raw-byte doc writers preserve embedded generated C/Python and existing CRLF; allfiles have current preedit/lease, guarded-apply wrapper compliance not claimed. No localnative/globalkill-switch/fullVPN activation/push.",
+        "covers": [
+          "REQ-179"
+        ],
+        "plan_revision": 888
       }
     ],
     "validator": [
@@ -9783,6 +9852,16 @@
           "REQ-178"
         ],
         "plan_revision": 875
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:06:33+00:00",
+        "event_sequence": 2968,
+        "role": "validator",
+        "evidence": "Validated TASK-179 REQ-179: commands python .idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py --self-test8, scoped Ruff check/format, pinned C11/W4/WX/staticCRT compile/link and exactFWP import set, no localnative execution. Fixture-only actual task179-filter-39e5783783 original coordinator0 log build/task179-filter-1797325403147.log: normal/force each9 independentpeer packets/echoes,3 completed73byte blocked sends/noecho200ms,0incomplete; unrelatedimage andafter positive, independentexactfilter/sublayerabsence. Actual originalJob attributes normal0/emptybeforetrue versus forceNone/false, termAPIcalledtrueboth; four originalJobs before95pins each. python build/task179-final-check.py passes3executed scripts exact/AST,103sources/frozen83/history/3builds/provisionalaudit unchanged, allsuccess/failure92_41 finally,2readonlyfailedcohort observers,206links. QA dc89f5eea68e4ad66f3a80f996329649de3230ecaa78c7048cfcccd26ba62fcc; finalaudit80636fb83ee6d4422acc7ba19c8a12cfd257bf380da5a3f0c8ccff33e65eeb96. No fullroot, IPv6/existingflow/globalkill-switch/productionwriter/fullVPN acceptance.",
+        "covers": [
+          "REQ-179"
+        ],
+        "plan_revision": 888
       }
     ],
     "reviewer": [
@@ -11565,6 +11644,16 @@
           "REQ-178"
         ],
         "plan_revision": 875
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:06:58+00:00",
+        "event_sequence": 2969,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-179 REQ-179 Implementation Quality Contract by same-agent review; no independent check claimed. Considered the obvious better alternative: a smaller, simpler fixed native C fixture reusing originalJob/peer/pins rather than a general product filter executor; selected this to establish real packet evidence before production changes. Checked actual4condition/app-path scope, fixed API/imports, no delete/adopt/routes/DNS, source103/frozen83/history unchanged; actualpeer9/control/after and independentkeyabsence distinguish send completion from delivery. Identified and corrected provisional mode-derived job_terminated field, final actualproperties normal0+emptybeforetrue versus forceNone/false, both APIcalledtrue; no forced engineclose or exclusive kernel-kill cause inferred. Generated imports/ancestry/ready/originalproperties and strict negatives execute; all failed/raw builds/scripts retained. Final39e5783783 coordinator0/95pins/original4Jobs/guards92_41/206links checks pass. Dynamic removal is not crash-safe globalkill-switch, apppath notPID identity, IPv6/existingflows/durable productwriter/fullVPN open. Raw evidence ignored/localcheckpoint notremote backup; focused commit required, then continue MB4.",
+        "covers": [
+          "REQ-179"
+        ],
+        "plan_revision": 888
       }
     ],
     "closer": []
@@ -11572,55 +11661,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 2920,
+  "exploration_output_event_sequence": 2961,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 2921,
+  "ready_task_output_event_sequence": 2962,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r803-20261215010101",
-      "timestamp_utc": "2026-12-15T01:01:01+00:00",
-      "plan_revision": 803,
-      "event_sequence": 2671,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-166"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r806-20261215010839",
-      "timestamp_utc": "2026-12-15T01:08:39+00:00",
-      "plan_revision": 806,
-      "event_sequence": 2680,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-166"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r810-20261215023208",
-      "timestamp_utc": "2026-12-15T02:32:08+00:00",
-      "plan_revision": 810,
-      "event_sequence": 2703,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-167"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r814-20261215024539",
-      "timestamp_utc": "2026-12-15T02:45:39+00:00",
-      "plan_revision": 814,
-      "event_sequence": 2719,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-168"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r817-20261215031501",
       "timestamp_utc": "2026-12-15T03:15:01+00:00",
@@ -11796,15 +11841,59 @@
         "TASK-178"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r879-20261215083411",
+      "timestamp_utc": "2026-12-15T08:34:11+00:00",
+      "plan_revision": 879,
+      "event_sequence": 2935,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-179"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r882-20261215085130",
+      "timestamp_utc": "2026-12-15T08:51:30+00:00",
+      "plan_revision": 882,
+      "event_sequence": 2944,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-179"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r885-20261215085639",
+      "timestamp_utc": "2026-12-15T08:56:39+00:00",
+      "plan_revision": 885,
+      "event_sequence": 2953,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-179"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r888-20261215090153",
+      "timestamp_utc": "2026-12-15T09:01:53+00:00",
+      "plan_revision": 888,
+      "event_sequence": 2962,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-179"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-178",
-  "current_task_entered_at_utc": "2026-12-15T08:12:43+00:00",
-  "current_task_event_sequence": 2922,
-  "current_task_ready_output_id": "continuous-hardening-r875-20261215081240",
+  "current_task_id": "TASK-179",
+  "current_task_entered_at_utc": "2026-12-15T09:01:54+00:00",
+  "current_task_event_sequence": 2963,
+  "current_task_ready_output_id": "continuous-hardening-r888-20261215090153",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T08:28:20+00:00",
-  "current_task_closure_event_sequence": 2930,
+  "current_task_closed_at_utc": "2026-12-15T09:06:59+00:00",
+  "current_task_closure_event_sequence": 2971,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -13615,28 +13704,41 @@
       "event_sequence": 2930,
       "entry_event_sequence": 2922,
       "ready_task_output_id": "continuous-hardening-r875-20261215081240"
+    },
+    {
+      "task_id": "TASK-179",
+      "status": "verified",
+      "reason": "checkpoint TASK179 actual app-scoped dynamic WFP packet feasibility: REQ-179 twelve scoped QA/C/build/audit/docs files; final39e5783783 actualnormal-force with originalJob property provenance, independent9peer/control/after/observer and retained failure history.",
+      "next": "Commit reviewed TASK179 locally after exact-index/secrets checks, then continue MB4 integration prerequisite: model fixed application-scoped UDP filter intent and execution ownership without enabling unsafe fullVPN; examine reuse and acceptance boundaries first.",
+      "timestamp_utc": "2026-12-15T09:06:59+00:00",
+      "event_sequence": 2971,
+      "entry_event_sequence": 2963,
+      "ready_task_output_id": "continuous-hardening-r888-20261215090153"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r875-20261215081321",
-  "pre_edit_plan_revision": 875,
-  "pre_edit_at_utc": "2026-12-15T08:13:21+00:00",
-  "pre_edit_event_sequence": 2925,
-  "pre_edit_task_id": "TASK-178",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r888-20261215090224",
+  "pre_edit_plan_revision": 888,
+  "pre_edit_at_utc": "2026-12-15T09:02:24+00:00",
+  "pre_edit_event_sequence": 2966,
+  "pre_edit_task_id": "TASK-179",
   "pre_edit_files": [
-    "clients/desktop/README.md",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task178_package.py",
-    ".idea-to-code/continuous-hardening/artifacts/task178-build.json",
-    ".idea-to-code/continuous-hardening/artifacts/task178-source-manifest.json",
-    "docs/desktop-package-dev21.md",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+    ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+    ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+    ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json",
+    ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v3.json",
+    ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+    ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit-v2.json",
+    "docs/windows-wfp-filter-native.md",
     "docs/device-client.md",
     "docs/development.md",
     "docs/security.md",
     "docs/windows-network-execution.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r875-20261215081240",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r875-20261215081240",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r888-20261215090153",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r888-20261215090152",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -18361,6 +18463,100 @@
       "plan_revision": 875,
       "event_sequence": 2925,
       "at_utc": "2026-12-15T08:13:21+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r879-20261215083446",
+      "task_id": "TASK-179",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+        "docs/windows-wfp-filter-native.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r879-20261215083411",
+      "exploration_output_id": "continuous-hardening-explore-r879-20261215083411",
+      "visible_output_id": "continuous-hardening-visible-r879-20261215083443",
+      "plan_revision": 879,
+      "event_sequence": 2939,
+      "at_utc": "2026-12-15T08:34:46+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r882-20261215085200",
+      "task_id": "TASK-179",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+        "docs/windows-wfp-filter-native.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r882-20261215085130",
+      "exploration_output_id": "continuous-hardening-explore-r882-20261215085130",
+      "visible_output_id": "continuous-hardening-visible-r882-20261215085157",
+      "plan_revision": 882,
+      "event_sequence": 2948,
+      "at_utc": "2026-12-15T08:52:00+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r885-20261215085729",
+      "task_id": "TASK-179",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v3.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+        "docs/windows-wfp-filter-native.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r885-20261215085639",
+      "exploration_output_id": "continuous-hardening-explore-r885-20261215085639",
+      "visible_output_id": "continuous-hardening-visible-r885-20261215085727",
+      "plan_revision": 885,
+      "event_sequence": 2957,
+      "at_utc": "2026-12-15T08:57:29+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r888-20261215090224",
+      "task_id": "TASK-179",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v3.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit-v2.json",
+        "docs/windows-wfp-filter-native.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r888-20261215090153",
+      "exploration_output_id": "continuous-hardening-explore-r888-20261215090152",
+      "visible_output_id": "continuous-hardening-visible-r888-20261215090222",
+      "plan_revision": 888,
+      "event_sequence": 2966,
+      "at_utc": "2026-12-15T09:02:24+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -22652,6 +22848,96 @@
       "exploration_output_id": "continuous-hardening-explore-r875-20261215081240",
       "event_sequence": 2924,
       "acquired_at_utc": "2026-12-15T08:13:19+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r879-20261215083445",
+      "owner": "agent",
+      "task_id": "TASK-179",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+        "docs/windows-wfp-filter-native.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "plan_revision": 879,
+      "ready_task_output_id": "continuous-hardening-r879-20261215083411",
+      "exploration_output_id": "continuous-hardening-explore-r879-20261215083411",
+      "event_sequence": 2938,
+      "acquired_at_utc": "2026-12-15T08:34:45+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r882-20261215085158",
+      "owner": "agent",
+      "task_id": "TASK-179",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+        "docs/windows-wfp-filter-native.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "plan_revision": 882,
+      "ready_task_output_id": "continuous-hardening-r882-20261215085130",
+      "exploration_output_id": "continuous-hardening-explore-r882-20261215085130",
+      "event_sequence": 2947,
+      "acquired_at_utc": "2026-12-15T08:51:58+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r885-20261215085728",
+      "owner": "agent",
+      "task_id": "TASK-179",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v3.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+        "docs/windows-wfp-filter-native.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "plan_revision": 885,
+      "ready_task_output_id": "continuous-hardening-r885-20261215085639",
+      "exploration_output_id": "continuous-hardening-explore-r885-20261215085639",
+      "event_sequence": 2956,
+      "acquired_at_utc": "2026-12-15T08:57:28+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r888-20261215090223",
+      "owner": "agent",
+      "task_id": "TASK-179",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v3.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
+        ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit-v2.json",
+        "docs/windows-wfp-filter-native.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "plan_revision": 888,
+      "ready_task_output_id": "continuous-hardening-r888-20261215090153",
+      "exploration_output_id": "continuous-hardening-explore-r888-20261215090152",
+      "event_sequence": 2965,
+      "acquired_at_utc": "2026-12-15T09:02:23+00:00"
     }
   ],
   "delegation_records": [
@@ -23680,6 +23966,46 @@
       "plan_revision": 871,
       "event_sequence": 2917,
       "recorded_at_utc": "2026-12-15T08:11:57+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r875-20261215083208",
+      "classification": "new-related-scope",
+      "summary": "TASK179 verify actual app-scoped dynamic WFP UDP block/retirement on wholly owned fixtures",
+      "rationale": "MB4 Windows policy remains blocked; existing WFP cases only empty sessions/sublayers, UDP and TLS do not establish packet filtering. Need bounded real native filter plus independent traffic and absence observations before any production integration.",
+      "action": "Plan REQ179 QA-only dynamic session filter normal/forced original Job cases, exact application path plus fixed test remote UDP endpoint, no delete/adopt or production gate changes; source103/frozen83 and old92_41 preserved.",
+      "plan_revision": 875,
+      "event_sequence": 2931,
+      "recorded_at_utc": "2026-12-15T08:32:08+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r879-20261215085045",
+      "classification": "scope-correction",
+      "summary": "TASK179 add bounded native phase diagnostics and immutable second build record",
+      "rationale": "Original native owner readiness timed out; independent readonly observer proves exactkey filter/sublayer absence but not where owner stalled. Preserve original build/source/exe; diagnostic evidence must identify phase without weakening timeouts, guards or ACL.",
+      "action": "Ten scoped files including task179-filter-build-v2.json; fixed progress records before native stages, strict generated parser/tests and actual original closure/failure diagnostic, unchanged actual packet/filter acceptance and production boundaries.",
+      "plan_revision": 879,
+      "event_sequence": 2940,
+      "recorded_at_utc": "2026-12-15T08:50:45+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r882-20261215085557",
+      "classification": "scope-correction",
+      "summary": "TASK179 bound every UDP probe with nonblocking socket and select; preserve third immutable build",
+      "rationale": "Actual v2 evidence reaches blocked-probes but cannot complete blocking network operation within original10s despite sockettimeouts; independent readonly absence and original forcedJob are proven. Need nonblocking IO, exact no-retry and distinct incomplete outcome, with unchanged peer/normal-force acceptance.",
+      "action": "Eleven files including task179-filter-build-v3.json; preserve oldbuild1/2 and cohorts; fixed native4conditions/phaseprogress plus nonblocking sendonce and select200ms/recvonce, strict models and actual sourcefinally/peer/observer/originalJob verification.",
+      "plan_revision": 882,
+      "event_sequence": 2949,
+      "recorded_at_utc": "2026-12-15T08:55:57+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r885-20261215090111",
+      "classification": "scope-correction",
+      "summary": "TASK179 correct actual Job property provenance and preserve provisional audit",
+      "rationale": "Review found classifier field job_terminated was mode-derived; actual normal cleanup also calls terminate on an observedempty Job. Need actual fields and empty-before-close independent from APIcalled/forcepath, immutable oldreceipt retained.",
+      "action": "Twelve files including task179-filter-audit-v2.json; actual originalproperty snapshot helper and negative/generated checks, fresh normal/force/peer9/observer/guards finally, same v3C/build and all bounds.",
+      "plan_revision": 885,
+      "event_sequence": 2958,
+      "recorded_at_utc": "2026-12-15T09:01:11+00:00"
     }
   ],
   "scope_override_records": [
@@ -24595,7 +24921,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r875-20261215081317",
+  "visible_output_id": "continuous-hardening-visible-r888-20261215090222",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -27466,6 +27792,62 @@
       "at_utc": "2026-12-15T08:13:17+00:00",
       "assistant_body_sha256": "2dd0cdb0041c7374d6e248e22ff5d05d5147cab8b8fb990b7e80b734b82524fa",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r879-20261215083443",
+      "task_id": "TASK-179",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r879-20261215083411",
+      "exploration_output_id": "continuous-hardening-explore-r879-20261215083411",
+      "plan_revision": 879,
+      "event_sequence": 2937,
+      "at_utc": "2026-12-15T08:34:43+00:00",
+      "assistant_body_sha256": "4098ad1a887569ff1bf33b2f93d3d5e878bfa215268251415228ab895c79228a",
+      "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r882-20261215085157",
+      "task_id": "TASK-179",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r882-20261215085130",
+      "exploration_output_id": "continuous-hardening-explore-r882-20261215085130",
+      "plan_revision": 882,
+      "event_sequence": 2946,
+      "at_utc": "2026-12-15T08:51:57+00:00",
+      "assistant_body_sha256": "947a708281034dcb6623b48b523103721162aae8d03c56ed4e787340442122a7",
+      "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r885-20261215085727",
+      "task_id": "TASK-179",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r885-20261215085639",
+      "exploration_output_id": "continuous-hardening-explore-r885-20261215085639",
+      "plan_revision": 885,
+      "event_sequence": 2955,
+      "at_utc": "2026-12-15T08:57:27+00:00",
+      "assistant_body_sha256": "20a012f278631b7b1b8657ccae31182cac9b3c78fe7ef6a0b563743b7dc897b7",
+      "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r888-20261215090222",
+      "task_id": "TASK-179",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r888-20261215090153",
+      "exploration_output_id": "continuous-hardening-explore-r888-20261215090152",
+      "plan_revision": 888,
+      "event_sequence": 2964,
+      "at_utc": "2026-12-15T09:02:22+00:00",
+      "assistant_body_sha256": "522af8bbaf589976ad353d2162a9d1bec76cfe87c69d668c242d7577589846d9",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -27735,9 +28117,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T08:12:35+00:00",
-  "master_backlog_plan_revision": 875,
-  "master_backlog_event_sequence": 2918,
+  "master_backlog_synced_at_utc": "2026-12-15T09:01:50+00:00",
+  "master_backlog_plan_revision": 888,
+  "master_backlog_event_sequence": 2959,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -29199,6 +29581,39 @@
         "REQ-178"
       ],
       "plan_revision": 875
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:50:45+00:00",
+      "id": "F-TASK179-PREFLIGHT",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Preserved failed cohorts684fe267b6 missing generated stat import and4b35b3fe68 old tooling executable strict private-file refusal, both before native spawn, old92_41 finally exact and originalpeer1EOF. Added actual generated import/ancestry positive/reparse-negative execution; selected already approved178private installed interpreter with same exacthash and unchanged strict ACL. Cohortf8a7973aad owner readiness10s timeout after original native spawn, no success/fullfilter inference; peer1EOF and guardsfinally. Separate bounded readonly exact-key C observer from same pinned image completed original Job0/beforepins, filter and sublayer independently absent; diagnostic coordinator0 and92_41 exact. Need finite native phase diagnostics/new immutable build while preserving originalbuild/source/exe and all failed scripts.",
+      "covers": [
+        "REQ-179"
+      ],
+      "plan_revision": 879
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:55:57+00:00",
+      "id": "F-TASK179-BLOCKING-PROBE",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "New diagnostic build v2 cohortc6d5ca3084 records exact owner-start/wsa-ready/baseline/appid/engine/sublayer/filter/blocked-probes before10s readiness timeout; independent peer received exactly3 valid baseline packets then exhausted96reads, exit1EOF. Blocking UDP probe suboperation unconfirmed, no proof blocked3 finished. Original owner closed/exit_confirmed/job_drained/job_terminated true with exit_codeNone, beforepins. Separate bounded readonly exactkey C observer originalJob0 confirms filter+sublayer absent, diagnostic0 and92_41 unchanged. Preserve both builds/executables/scripts. Correct fixture to nonblocking socket and finite select with no send retry/queue; distinguish immediate denial, incomplete send and no echo; actual independentpeer9 and unrelatedimage control still mandatory. No deadline/ACL/acceptance relaxation or production change.",
+      "covers": [
+        "REQ-179"
+      ],
+      "plan_revision": 882
+    },
+    {
+      "timestamp_utc": "2026-12-15T09:01:11+00:00",
+      "id": "F-TASK179-RECEIPT-SEMANTICS",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Provisional task179-filter-678c39d8b5 coordinator0 normal/force andpeer9each passed; review found original.job_terminated field was filled frommode (false normal/trueforce), notactualownerproperty. NativeWindowsProcess always terminates originalJob duringclose, including observedempty normalJob; normal_job_closed dependszero+emptybeforeclose. Provisional auditf8620da3796c1a9ccb7a3e6b201dcac703c90a9cbfd609227c2f345b6891d121 retained, not finalacceptance. Correct actualproperty snapshot including closed/exitconfirmed/drained/terminated/emptybeforeclose/exitcode/normal, negative generated models, freshcohort and newimmutableauditv2. Forceclose first closesstdin, so no inference of exclusive kernel-kill cause or engineclose witness. No newCbuild/source/deadline/guards relaxation.",
+      "covers": [
+        "REQ-179"
+      ],
+      "plan_revision": 885
     }
   ],
   "pending_plan_update_sections": [],
@@ -29736,8 +30151,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "df5bd02848ab467a883d4fc343438f137c430c400b8eddca0c049189b8a6eb0c",
-  "ready_task_output_plan_fingerprint": "df5bd02848ab467a883d4fc343438f137c430c400b8eddca0c049189b8a6eb0c",
+  "exploration_output_plan_fingerprint": "e8fa61b5f7a7737c34de187cab3b8d48b3dc9218ca5c1741594180b43bab57f9",
+  "ready_task_output_plan_fingerprint": "e8fa61b5f7a7737c34de187cab3b8d48b3dc9218ca5c1741594180b43bab57f9",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 integrated client lifecycle still incomplete
-- Next gate: Installed dev21 scoped acceptance passed; fullVPN activation remains gated on reliable ownership and recovery
+- Current focus: MB4 Windows ownership and integrated lifecycle incomplete
+- Next gate: Native QA packet feasibility scoped acceptance passed; production filter execution/durable integration and fullVPN activation remain gated
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-178 REQ-178 requirements acceptance matrix/ninefiles plan: pin177source103 andnewcontrollerbf1c3/173relay, oneREADMEsourcefreezeclarification beforeSDK81/package83freeze; no SDK/test/version/rootchecks changes. Fresh172namespace exactknowncountAST80_81/82_83/99_103 only, unchangedNATIVE_DURABLE/capsule20/196608/security/resources. Newactualinstalled __main__ policycontract addsWin16/Linux13 incl4CLI2SDKrefusals/help/Linuxnoop/8relayinvalid/noeffects, oldTPMkeys/WFP6_7/37runtime/92_41/168dataresourceboundaries preserved. Namedmodels/source/code/origin/finally checks andimportantlocalcommit planned, no fullVPN/deployment claim. | REQ-178 |
-| Implementer | Implemented nine scoped files for TASK-178 REQ-178. READY_TASK_OUTPUT_ID continuous-hardening-r875-20261215081240; PRE_EDIT_OK_ID continuous-hardening-preedit-r875-20261215081321. One prebuild README clarification, immutable dev21 SDK81/package83/source103 build desktop-package-t178-dev21-db41dee30a, isolated QA namespace and actual installed module entrypoint mode, five external documentation files. Original cohort task178-684355c78a coordinator0; no frozen83 input edits. Original native fixtures, limits, old copied82 and archives preserved; no fullVPN activation/push. | REQ-178 |
-| Validator | Validated TASK-178 REQ-178 with commands python .idea-to-code/continuous-hardening/artifacts/qa_task178_package.py --self-test (19), python scripts/build_desktop_test.py (11), scoped Ruff check/format and python build/task178-final-check.py. Inspected actual original coordinator exit0/log build/task178-package-1797322948218.log and artifacts/task178-684355c78a/result.json: Windows16/Linux13 all81origins, approved offline dependencies, two TPM keys retired. Actual installed __main__ Windows4CLI/2SDK policy refusals/help0/Linuxnoop/8invalidrelay/0audited attempts. Original WFP6empty7durable, force SQLactive/codeNone, rootpins6/open32 preserved; old92/41 equal inner/outer finally. Source103/frozen83/copied82/history/4executed AST/205links pass. Linux35checks peak62155490/minroot235278336/minscratch1942425600/minmem2544070656. QA ff04fa8ef37fe90bbad0274817292a343cd0187d6f337e76f7922eba084a6c93. Fullroot/nativeHOLD/fullVPN/reboot/publication unverified. | REQ-178 |
-| Reviewer | Reviewed TASK-178 REQ-178 Implementation Quality Contract by same-agent review; no independent reviewer. Considered the obvious better alternative: a smaller, simpler reuse of accepted172 installer plus one installed policy mode; selected that over a new installer, dependency upgrades or activating unsafe network paths. Inspected generated AST/count seams, original WFP fixture bytes, frozen83/copied82/history, real installed __main__ and strict policy logs versus model provenance. Final checker confirms source103/origins/keys/native6_7/92_41/resources/executed4scripts/205links. Corrected current external docs stale pending-install sentences; frozen README unchanged. Wrong hash and effect guards refuse, force never becomes zero/closed; previous native socket/core experiments remain historical. QA raw artifacts stay ignored; source local checkpoint is not evidence backup. MB4 fullVPN/recovery/route/DNS and MB5 common protocols remain open, no publication or live vulnerability clearance claim. No unresolved defect in this scoped installed milestone; continue main delivery after focused local commit. | REQ-178 |
+| Planner | Planned TASK-179 REQ-179 requirements/acceptance matrix/implementationplan correction, same-agent mode/no separate supervisor/subagents. Twelvefiles include finalauditv2; preserve provisionalaudit and3builds. Actualowner property helper replaces mode-derived nativeflag; observedzero+emptybeforeclose defines normal independently from TerminateJobObject APIcalled. Strict generated positive/force/nozero/propertycounterexamples, fresh actualnormal-force/peer9/independentobserver/guardsfinally required. Existingv3C/bounds unchanged; no exclusivekernel-kill cause/engineclose inference forforce EOF race. Source103/frozen83/runtime/ACL/10s/16384/12stage constraints and all production/non-goals remain. Planned commands models/Ruff/generated execution, actualfreshcohort/finalchecker/docs/localcommit. | REQ-179 |
+| Implementer | Implemented twelve scoped files for TASK-179 REQ-179. READY_TASK_OUTPUT_ID continuous-hardening-r888-20261215090153; PRE_EDIT_OK_ID continuous-hardening-preedit-r888-20261215090224. New qa_task179_filter_native.py/task179-filter-oracle.c, three immutable native build records and provisional/final audit records, docs/windows-wfp-filter-native.md plus four external current docs. Fixed native4condition app/UDP/peer block, nonblocking sendonce/select200ms/recvonce, no connect/retry; exact independentpeer9, originalJob/95pin cleanup and actualproperty snapshots. Preserved failedcohorts/builds and provisionalfield issue; final39e5783783 coordinator0. NoSDK/source103/frozen83/controller changes. Fallback: native apply_patch/new-file generators and raw-byte doc writers preserve embedded generated C/Python and existing CRLF; allfiles have current preedit/lease, guarded-apply wrapper compliance not claimed. No localnative/globalkill-switch/fullVPN activation/push. | REQ-179 |
+| Validator | Validated TASK-179 REQ-179: commands python .idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py --self-test8, scoped Ruff check/format, pinned C11/W4/WX/staticCRT compile/link and exactFWP import set, no localnative execution. Fixture-only actual task179-filter-39e5783783 original coordinator0 log build/task179-filter-1797325403147.log: normal/force each9 independentpeer packets/echoes,3 completed73byte blocked sends/noecho200ms,0incomplete; unrelatedimage andafter positive, independentexactfilter/sublayerabsence. Actual originalJob attributes normal0/emptybeforetrue versus forceNone/false, termAPIcalledtrueboth; four originalJobs before95pins each. python build/task179-final-check.py passes3executed scripts exact/AST,103sources/frozen83/history/3builds/provisionalaudit unchanged, allsuccess/failure92_41 finally,2readonlyfailedcohort observers,206links. QA dc89f5eea68e4ad66f3a80f996329649de3230ecaa78c7048cfcccd26ba62fcc; finalaudit80636fb83ee6d4422acc7ba19c8a12cfd257bf380da5a3f0c8ccff33e65eeb96. No fullroot, IPv6/existingflow/globalkill-switch/productionwriter/fullVPN acceptance. | REQ-179 |
+| Reviewer | Reviewed TASK-179 REQ-179 Implementation Quality Contract by same-agent review; no independent check claimed. Considered the obvious better alternative: a smaller, simpler fixed native C fixture reusing originalJob/peer/pins rather than a general product filter executor; selected this to establish real packet evidence before production changes. Checked actual4condition/app-path scope, fixed API/imports, no delete/adopt/routes/DNS, source103/frozen83/history unchanged; actualpeer9/control/after and independentkeyabsence distinguish send completion from delivery. Identified and corrected provisional mode-derived job_terminated field, final actualproperties normal0+emptybeforetrue versus forceNone/false, both APIcalledtrue; no forced engineclose or exclusive kernel-kill cause inferred. Generated imports/ancestry/ready/originalproperties and strict negatives execute; all failed/raw builds/scripts retained. Final39e5783783 coordinator0/95pins/original4Jobs/guards92_41/206links checks pass. Dynamic removal is not crash-safe globalkill-switch, apppath notPID identity, IPv6/existingflows/durable productwriter/fullVPN open. Raw evidence ignored/localcheckpoint notremote backup; focused commit required, then continue MB4. | REQ-179 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -15785,4 +15785,190 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK178 immutable dev21 installed SDK81 policy milestone: REQ-178: dev21 SDK81/package83/source103 frozen build db41dee30a; Windows16/Linux13 original installed cohort684355c78a, actual entrypoint policy refusals, original native6_7 and external docs.; verified: source-only19models/builder11/Ruff/format/205links; fixture-only original coordinator0,81origins/2TPMretired/Windows4CLI2SDKrefusals/Linuxnoop/help0/8invalidrelay/0audit effects; old92_41 exact; frozen83/copied82/history; Linux35resourcechecks originalbounds. FullVPN/MB4 incomplete.; gate: pass
 - Covers: REQ-178
+
+### 2026-12-15T08:32:08+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r875-20261215083208: new-related-scope TASK179 verify actual app-scoped dynamic WFP UDP block/retirement on wholly owned fixtures
+
+### 2026-12-15T08:32:09+00:00 - requirement-add
+
+- Detail: REQ-179: MB4 QA-only actual dynamic WFP filter scoped to original private test executable path plus fixed Linux99 UDP endpoint: before/blocked/unrelated-application/after traffic, normal engine close and forced original Job followed by independent exact-key absence. Pin compiler/SDK/imports, bounded original processes and peers, preserve source103/frozen83/old92Windows41Linux and unknown states. No product filter activation, route/DNS changes, delete/adopt APIs, publication or fullVPN acceptance.
+- Covers: REQ-179
+
+### 2026-12-15T08:33:26+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T08:34:09+00:00 - role-planner
+
+- Detail: Planned TASK-179 REQ-179 requirements and acceptance matrix in00-idea.md; same-agent execution mode, no separate supervisor or subagent. Accepted178commit3ce2db7/frozen103_83. Existing169/170 C/Job/peer and145 SDK patterns, Microsoft WFP/ALE/ObjectManagement/AppID sources. Nine scoped QA/C/build/audit/docs files; exact apppath+UDP17+Linux99peerport dynamicBLOCK, normal and forced originalJobs, before3/blocked3/differentimage3/after3 plus independentpeer9 and readonly exactkey absence. Planned verification commands python qa_task179_filter_native.py --self-test and --build without native execution; scoped Ruff/AST, actual remote originalJob/peer/observer/guards92_41finally and frozen sources, docs and localcommit. No product/global kill-switch/route/DNS/SDK/localnative changes; dynamic removal not crash-safe block and fullVPN incomplete.
+- Covers: REQ-179
+
+### 2026-12-15T08:34:11+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r879-20261215083411
+
+### 2026-12-15T08:34:12+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-179; ready_output=continuous-hardening-r879-20261215083411
+
+### 2026-12-15T08:34:43+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r879-20261215083443 for TASK-179
+
+### 2026-12-15T08:34:45+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r879-20261215083445: agent owns TASK-179
+
+### 2026-12-15T08:34:46+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r879-20261215083446 for TASK-179
+
+### 2026-12-15T08:50:45+00:00 - record-F
+
+- Detail: F-TASK179-PREFLIGHT: Preserved failed cohorts684fe267b6 missing generated stat import and4b35b3fe68 old tooling executable strict private-file refusal, both before native spawn, old92_41 finally exact and originalpeer1EOF. Added actual generated import/ancestry positive/reparse-negative execution; selected already approved178private installed interpreter with same exacthash and unchanged strict ACL. Cohortf8a7973aad owner readiness10s timeout after original native spawn, no success/fullfilter inference; peer1EOF and guardsfinally. Separate bounded readonly exact-key C observer from same pinned image completed original Job0/beforepins, filter and sublayer independently absent; diagnostic coordinator0 and92_41 exact. Need finite native phase diagnostics/new immutable build while preserving originalbuild/source/exe and all failed scripts.
+- Covers: REQ-179
+
+### 2026-12-15T08:50:45+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r879-20261215085045: scope-correction TASK179 add bounded native phase diagnostics and immutable second build record
+
+### 2026-12-15T08:51:27+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T08:51:28+00:00 - role-planner
+
+- Detail: Planned corrected TASK-179 REQ-179 requirements and acceptance matrix/implementation plan: tenfiles include immutable task179-filter-build-v2.json while original build/source/exe remain historical. Same-agent mode, no separate supervisor/subagents. Existing originalnative owner10s readiness timeout and successful independent exactkey C observer motivate bounded fixed progress markers and strict order/count/parser tests, originalclose/force diagnostics beforepins; no deadline/ACL/assertion relaxation. Explicit approved178private installed interpreter/hash/strict ACL. Actual before3/blocked3/control3/after3, peer9, original4Jobs, independentabsence/normal-force/92_41/source103/frozen83 checks remain necessary. No product/globalkill-switch/SDK/localnative changes. Commands sourceQA/build/Ruff/generated execution, actualremote/guardfinally, externaldocs andlocalcommit.
+- Covers: REQ-179
+
+### 2026-12-15T08:51:30+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r882-20261215085130
+
+### 2026-12-15T08:51:31+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-179; ready_output=continuous-hardening-r882-20261215085130
+
+### 2026-12-15T08:51:57+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r882-20261215085157 for TASK-179
+
+### 2026-12-15T08:51:58+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r882-20261215085158: agent owns TASK-179
+
+### 2026-12-15T08:52:00+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r882-20261215085200 for TASK-179
+
+### 2026-12-15T08:55:57+00:00 - record-F
+
+- Detail: F-TASK179-BLOCKING-PROBE: New diagnostic build v2 cohortc6d5ca3084 records exact owner-start/wsa-ready/baseline/appid/engine/sublayer/filter/blocked-probes before10s readiness timeout; independent peer received exactly3 valid baseline packets then exhausted96reads, exit1EOF. Blocking UDP probe suboperation unconfirmed, no proof blocked3 finished. Original owner closed/exit_confirmed/job_drained/job_terminated true with exit_codeNone, beforepins. Separate bounded readonly exactkey C observer originalJob0 confirms filter+sublayer absent, diagnostic0 and92_41 unchanged. Preserve both builds/executables/scripts. Correct fixture to nonblocking socket and finite select with no send retry/queue; distinguish immediate denial, incomplete send and no echo; actual independentpeer9 and unrelatedimage control still mandatory. No deadline/ACL/acceptance relaxation or production change.
+- Covers: REQ-179
+
+### 2026-12-15T08:55:57+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r882-20261215085557: scope-correction TASK179 bound every UDP probe with nonblocking socket and select; preserve third immutable build
+
+### 2026-12-15T08:56:37+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T08:56:37+00:00 - role-planner
+
+- Detail: Planned TASK-179 REQ-179 corrected requirements/acceptance matrix/implementation plan, same-agent mode/no separate supervisor/subagents. Eleven scoped files: third immutable build, original1/2 retained. Actual v2 progress ends at blocked-probes, independentpeer3 baseline, originalforcedJob/codeNone and separate exactkeyabsence; blocking suboperation unconfirmed. Select nonblockingFIONBIO freshsockets/sendonce/select200ms/recvfromonce/exactsource without connect/retry; distinctdenied/incomplete/noecho facts, strictcounterexamples and actualpeer9/control/after unchanged. Original10s/16384/12stages/Jobs/pins/81installed/103sources/frozen83/92_41 bounds, no localnative/product/globalkill-switch change. Planned commands models/build/Ruff/generated execution, actualnormal-force/observer/peer/finally/docchecks/localcommit.
+- Covers: REQ-179
+
+### 2026-12-15T08:56:39+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r885-20261215085639
+
+### 2026-12-15T08:56:40+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-179; ready_output=continuous-hardening-r885-20261215085639
+
+### 2026-12-15T08:57:27+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r885-20261215085727 for TASK-179
+
+### 2026-12-15T08:57:28+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r885-20261215085728: agent owns TASK-179
+
+### 2026-12-15T08:57:29+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r885-20261215085729 for TASK-179
+
+### 2026-12-15T09:01:11+00:00 - record-F
+
+- Detail: F-TASK179-RECEIPT-SEMANTICS: Provisional task179-filter-678c39d8b5 coordinator0 normal/force andpeer9each passed; review found original.job_terminated field was filled frommode (false normal/trueforce), notactualownerproperty. NativeWindowsProcess always terminates originalJob duringclose, including observedempty normalJob; normal_job_closed dependszero+emptybeforeclose. Provisional auditf8620da3796c1a9ccb7a3e6b201dcac703c90a9cbfd609227c2f345b6891d121 retained, not finalacceptance. Correct actualproperty snapshot including closed/exitconfirmed/drained/terminated/emptybeforeclose/exitcode/normal, negative generated models, freshcohort and newimmutableauditv2. Forceclose first closesstdin, so no inference of exclusive kernel-kill cause or engineclose witness. No newCbuild/source/deadline/guards relaxation.
+- Covers: REQ-179
+
+### 2026-12-15T09:01:11+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r885-20261215090111: scope-correction TASK179 correct actual Job property provenance and preserve provisional audit
+
+### 2026-12-15T09:01:50+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T09:01:51+00:00 - role-planner
+
+- Detail: Planned TASK-179 REQ-179 requirements/acceptance matrix/implementationplan correction, same-agent mode/no separate supervisor/subagents. Twelvefiles include finalauditv2; preserve provisionalaudit and3builds. Actualowner property helper replaces mode-derived nativeflag; observedzero+emptybeforeclose defines normal independently from TerminateJobObject APIcalled. Strict generated positive/force/nozero/propertycounterexamples, fresh actualnormal-force/peer9/independentobserver/guardsfinally required. Existingv3C/bounds unchanged; no exclusivekernel-kill cause/engineclose inference forforce EOF race. Source103/frozen83/runtime/ACL/10s/16384/12stage constraints and all production/non-goals remain. Planned commands models/Ruff/generated execution, actualfreshcohort/finalchecker/docs/localcommit.
+- Covers: REQ-179
+
+### 2026-12-15T09:01:53+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r888-20261215090153
+
+### 2026-12-15T09:01:54+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-179; ready_output=continuous-hardening-r888-20261215090153
+
+### 2026-12-15T09:02:22+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r888-20261215090222 for TASK-179
+
+### 2026-12-15T09:02:23+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r888-20261215090223: agent owns TASK-179
+
+### 2026-12-15T09:02:24+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r888-20261215090224 for TASK-179
+
+### 2026-12-15T09:06:13+00:00 - role-implementer
+
+- Detail: Implemented twelve scoped files for TASK-179 REQ-179. READY_TASK_OUTPUT_ID continuous-hardening-r888-20261215090153; PRE_EDIT_OK_ID continuous-hardening-preedit-r888-20261215090224. New qa_task179_filter_native.py/task179-filter-oracle.c, three immutable native build records and provisional/final audit records, docs/windows-wfp-filter-native.md plus four external current docs. Fixed native4condition app/UDP/peer block, nonblocking sendonce/select200ms/recvonce, no connect/retry; exact independentpeer9, originalJob/95pin cleanup and actualproperty snapshots. Preserved failedcohorts/builds and provisionalfield issue; final39e5783783 coordinator0. NoSDK/source103/frozen83/controller changes. Fallback: native apply_patch/new-file generators and raw-byte doc writers preserve embedded generated C/Python and existing CRLF; allfiles have current preedit/lease, guarded-apply wrapper compliance not claimed. No localnative/globalkill-switch/fullVPN activation/push.
+- Covers: REQ-179
+
+### 2026-12-15T09:06:33+00:00 - role-validator
+
+- Detail: Validated TASK-179 REQ-179: commands python .idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py --self-test8, scoped Ruff check/format, pinned C11/W4/WX/staticCRT compile/link and exactFWP import set, no localnative execution. Fixture-only actual task179-filter-39e5783783 original coordinator0 log build/task179-filter-1797325403147.log: normal/force each9 independentpeer packets/echoes,3 completed73byte blocked sends/noecho200ms,0incomplete; unrelatedimage andafter positive, independentexactfilter/sublayerabsence. Actual originalJob attributes normal0/emptybeforetrue versus forceNone/false, termAPIcalledtrueboth; four originalJobs before95pins each. python build/task179-final-check.py passes3executed scripts exact/AST,103sources/frozen83/history/3builds/provisionalaudit unchanged, allsuccess/failure92_41 finally,2readonlyfailedcohort observers,206links. QA dc89f5eea68e4ad66f3a80f996329649de3230ecaa78c7048cfcccd26ba62fcc; finalaudit80636fb83ee6d4422acc7ba19c8a12cfd257bf380da5a3f0c8ccff33e65eeb96. No fullroot, IPv6/existingflow/globalkill-switch/productionwriter/fullVPN acceptance.
+- Covers: REQ-179
+
+### 2026-12-15T09:06:58+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-179 REQ-179 Implementation Quality Contract by same-agent review; no independent check claimed. Considered the obvious better alternative: a smaller, simpler fixed native C fixture reusing originalJob/peer/pins rather than a general product filter executor; selected this to establish real packet evidence before production changes. Checked actual4condition/app-path scope, fixed API/imports, no delete/adopt/routes/DNS, source103/frozen83/history unchanged; actualpeer9/control/after and independentkeyabsence distinguish send completion from delivery. Identified and corrected provisional mode-derived job_terminated field, final actualproperties normal0+emptybeforetrue versus forceNone/false, both APIcalledtrue; no forced engineclose or exclusive kernel-kill cause inferred. Generated imports/ancestry/ready/originalproperties and strict negatives execute; all failed/raw builds/scripts retained. Final39e5783783 coordinator0/95pins/original4Jobs/guards92_41/206links checks pass. Dynamic removal is not crash-safe globalkill-switch, apppath notPID identity, IPv6/existingflows/durable productwriter/fullVPN open. Raw evidence ignored/localcheckpoint notremote backup; focused commit required, then continue MB4.
+- Covers: REQ-179
+
+## TASK179 actual app-scoped dynamic WFP packet feasibility (gate: pass)
+
+- Timestamp: 2026-12-15T09:06:59+00:00
+- Delivered: REQ-179 twelve scoped QA/C/build/audit/docs files; final39e5783783 actualnormal-force with originalJob property provenance, independent9peer/control/after/observer and retained failure history.
+- Verified: source-only8models/Ruff/format/pinnedCbuild/imports/3executedAST/206links; fixture-only originalcoordinator0, normal0/emptybeforetrue vsforceNone/false, APIcalledtrueboth, original4Jobs/95pins each, peer9/3sendcompleted-noecho0incomplete, exactkeyabsence, old92_41/frozen83/source103/history exact. No globalkill-switch/fullVPN or MB4 completion.
+- Next: Commit reviewed TASK179 locally after exact-index/secrets checks, then continue MB4 integration prerequisite: model fixed application-scoped UDP filter intent and execution ownership without enabling unsafe fullVPN; examine reuse and acceptance boundaries first.
+- Covers: REQ-179
+
+### Verification - TASK179 actual app-scoped dynamic WFP packet feasibility (gate: pass)
+
+- Timestamp: 2026-12-15T09:06:59+00:00
+- Verified: source-only8models/Ruff/format/pinnedCbuild/imports/3executedAST/206links; fixture-only originalcoordinator0, normal0/emptybeforetrue vsforceNone/false, APIcalledtrueboth, original4Jobs/95pins each, peer9/3sendcompleted-noecho0incomplete, exactkeyabsence, old92_41/frozen83/source103/history exact. No globalkill-switch/fullVPN or MB4 completion.
+- Covers: REQ-179
+
+### 2026-12-15T09:06:59+00:00 - checkpoint
+
+- Detail: TASK179 actual app-scoped dynamic WFP packet feasibility: REQ-179 twelve scoped QA/C/build/audit/docs files; final39e5783783 actualnormal-force with originalJob property provenance, independent9peer/control/after/observer and retained failure history.; verified: source-only8models/Ruff/format/pinnedCbuild/imports/3executedAST/206links; fixture-only originalcoordinator0, normal0/emptybeforetrue vsforceNone/false, APIcalledtrueboth, original4Jobs/95pins each, peer9/3sendcompleted-noecho0incomplete, exactkeyabsence, old92_41/frozen83/source103/history exact. No globalkill-switch/fullVPN or MB4 completion.; gate: pass
+- Covers: REQ-179
 

@@ -1278242,6 +1278242,10 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278293,27 +1278297,32 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK177 sourcefixcommitted0f3109f andstagedactualWindowsgate passed; latestinstalleddev20stillSDK80withoutfix, and173relay notyetinstalledasSDK81.
+- Trigger: TASK179 preserved preflight failures and native owner readiness timeout; independent readonly exact-key observer succeeded, filter/sublayer absent. Need bounded phase diagnostics, no timeout relaxation. TASK178 installed dev21 accepted and committed3ce2db7. MB4 remains incomplete; original WFP6empty7durable tests have no actual traffic filters.
 - Constraints:
-  - Pin177audit/source103/metadata/rootchecks/controllerbf1c3/173relay exact; onlyREADMEone sourcefreeze-status clarification permitted beforebuild, all83inputs freezeafterbuild. Preserveold17282copied/archive/installed80 andallhistoricalpackages.
-  - Originaloffline4dependencywheels/vendor37/20sourceWFPcapsule/6empty7durable/guards92_41 and168explicit /data identity/boot/mount/root192MiB/scratch1GiBadmit768MiBongoing/128MiBobservedbudget unchanged. No localnative/socket/core/network/driver/globalinstall orcleanup.
+  - Preserve all103 current sources,83 frozen dev21 inputs,old archives and92Windows41Linux protections. No SDK/controller/rootcheck edits, no local native execution or old169 resource adoption/reboot.
+  - Only wholly owned private fixture executables plus exact Linux99 UDP test endpoint; WFP dynamic objects in their original session. No delete-by-key/adoption/global rules, route/address/DNS/driver changes or production activation.
 - Planned Scope:
-  - Required Now: TASK178 REQ178 newdev21SDK81/package83/wheel86sdist91/source103, actualfreshWindows16/Linux13 withnewinstalledpolicycontract real__main__ entrypoint plus8invalidrelayctors andsameold15/12components/TPM/nativeWFP/guards/resourceproofs.
-  - Deferred: Genuineinstalledrelaypacket/coreTLS repetition (unchanged173/175bytes), productionnetworkintegration/device/billing/fullVPN/MB5-9.
-  - What READY Will Cover: NineREADME/QA/buildmanifest/externaldocs files andfreshprivateinstalledfixtures; no SDK/test/rootscript/version edit andno frozeninputeditafterbuild.
+  - Required Now: TASK179 REQ179 native C fixed UDP block at ALE_AUTH_CONNECT_V4 with application ID plus UDP/remoteIPv4/port conditions; normal original engine close and forced original Job then independent exact-key absence; independent Linux sequence and unrelated application control.
+  - Deferred: Production durable filter writer/capsule, kill-switch semantics, existing-flow revocation, IPv6, core/controller integration and fullVPN/MB4 completion.
+  - What READY Will Cover: Twelve QA/C/build/audit/externaldocs files including immutable build records1/2/3 and provisional/final audit records, exclusive compiler output and fresh private host fixtures; no frozen source edits.
 - Options Considered:
-  - Option A: Claimolddev20installedfixfromembedded177proof; rejectedfalseprovenance.
-  - Option B: Overwriteoldpackage/currentoldmetadata acceptance; rejectedimmutablehistory.
-  - Option C: Newrevieweddev21freeze, fresh16/13installedparity andactualinstalledentrypointgates witholdsecurityresourcecontracts; selected.
+  - Option A: Infer filtering from empty-session closure or successful UDP/TLS; rejected because no packet decision was exercised.
+  - Option B: Apply broad host kill-switch or infer ownership from filter UUID; rejected unrelated-service risk and absence of production integration.
+  - Option C: Fixed app-path and exact test remote UDP endpoint, new sockets for ALE decisions, independent different private image control and peer sequence, normal/force lifecycle; selected.
 - Decision:
-  - Chosen option: C, freshimmutableinstalledfix withstrictlineage.
-  - Decision reason: Deliversactualdistributionbytesforimportantpublicentrypointfixandnewrelaymodule withoutglobalhosteffects.
-  - Rejected options: Mutateoldhelpers/globalnamespace, numericstringsubstitution196608damage, installedclaimfromsource, weakerACL/guards/resources orfalsefullVPNsuccess.
-  - Unverified items: Newbuild/installed16_13/TPM/nativeWFP andentrypointproof pending; productionconnection/fullVPN/old169local remainunverified.
+  - Chosen option: C, scoped native filter feasibility before product integration.
+  - Decision reason: Microsoft dynamic-session object management supplies the original-session lifetime mechanism; actual traffic/observer evidence must challenge its use, while fixed app/endpoint limits effect scope.
+  - Rejected options: Weaker guards, broad filters, delete/adopt, actual packet claim from models, forced-to-zero or process exit inferred from saved PID.
+  - Unverified items: Actual Windows85 filter decision, original Job retirement/independent absence, unrelated-image control and strict Linux sequence are pending. Path application ID is not process-generation identity or immutable code proof. Dynamic removal is not a crash-safe global kill-switch.
   - Decision adequacy:
-    - Alternatives checked: Freshnamespace actual172nodes/functions/main AST with exactly80to81/82to83/99to103 integer countpositions and178names, fixedNATIVE/DURABLE_NATIVE bytes untouched. Newmode usesrunpy installed __main__ withcapturedSystemExit, no productfakeconstructors.
-    - Why selected path is better under current constraints: Exactoldinstalledorigin/dependency/native/runtime/private/resource checks plusone no-effects policyrun, no newinstallerframework orTLSretestcodepathchanges.
-    - Not-proven-optimal boundary: Componenttestinstall isnotproductiondeployment, guards/observedresource limitsnotOSquota, newinstalledentrypointrefusalnotfullWindowsnetworkreadiness.
+    - Alternatives checked: Existing169/170 C compiler/originalJob/peer framework,172/177 fixed approved QA bootstrap,178 current81 installed inputs,145 WFP headers and exact dynamic sublayer lifetime; Microsoft FwpmFilterAdd0/ALE/Object Management/application ID docs.
+    - Why selected path is better under current constraints: Native C uses pinned SDK ABI, narrowly scoped fixture-only packet effect, no new product native executor or dependency upgrade.
+    - Not-proven-optimal boundary: Dynamic filter disappearance can remove blocking on owner death; no fail-closed systemwide kill-switch claim or production activation permission.
+- Verification Plan:
+  - Source-only: Exact103/83/history/compiler/headers/libs/import checks, generated original parent/peer AST and schema/bounds/negative models, Ruff and docslinks.
+  - Fixture-only: No localnative; Windows85 original atomicJob owns exact private executable/filter/session/sockets, normal and force cohorts with bounded observer/different-image control; Linux99 original peer exact expected9 sequence; old92_41 finally and original coordinator0.
+- Required User Input: none; existing host-control/test authorization applies within narrow owned fixtures.
+- Outcome: ready-to-plan
 
 ## Task Classification
 
@@ -1278878,6 +1278887,19 @@ Fresh172namespace/nodes actualASTreuse exactcountinteger80to81/82to83/99to103 on
 Actualfreshinstalled16/13 fromapprovedoffline4wheels andnewpublicarchives outsidecheckout, exact81allmoduleorigins/prepostmembers/dependencies/entrypoint/privateACL/toolingtrust. ExistingWin37vendor/WFP20source/6empty7durable cases andforcedSQLactive/codeNone/noengineclose semantics unchanged; originalJobs/children/rootreadpins order andno foreignclosures inferred. Selected92Windows41Linux before/finally exact, no oldlog/guardreset/reboot/dependencyupgrade. Linuxnewexclusive /data scratch exact168approvedidentity/boot/mount/parentmode no newmount/globalpkg orcleanup; originalroot192MiBreserve/scratch1GiBadmit768MiBongoing/memorycaps/observed128MiBbudget unchanged, recordactualresourcecount/peaks/minima notOSreservation. Preservefailures/resourceadmissionrefusals anddo notfallbacktmpfs orpruneolddata. Local sourceQA/models/builder11/Ruff/AST/docs, actualinstalledproofs/originalcoordinator0 andsource/artifactrechecks finally thenexternaldocs/ledger/focusedlocalcommit. NoSDK83freezeeditafterbuild, no newinstallednativepacket/TLS/devicebilling/fullVPN/productiondeployment claim.
 
 | REQ-178 | InstalledpublicWindowsfix | New83/source103/SDK81/wheel86sdist91/Win16Linux13 | Nooldpackageoverwrite/sourceasinstalled | Ninefiles/newprivatefixtures | Approvedoffline4/37/20capsule | Wrongorigin/hash/mode/type/CLIcode rejects | Originalcaps/deadlines/resources | Oldcopied82/archivespreserved | OriginalJobs beforepins/TPMkeysretired | Unknownnotzero/forceSQLactive | Actualinstalledentrypoint/evidence | ComponentinstallnotfullVPN | source-only, fixture-only |
+
+### REQ-179 / MB-4 native app-scoped dynamic WFP packet proof
+Pin Microsoft documentation and local approved compiler/SDK/import-library bytes. Native C fixture uses one dynamic session/sublayer/filter, action BLOCK at ALE_AUTH_CONNECT_V4, exact own private executable application ID plus UDP17/remote10.20.11.99/explicit ephemeral peer port. No caller-supplied arbitrary filter expressions, host-wide rules, delete/adopt, security mutation or SDK changes. Filter key is observation only. Record planned key and fixture inputs before execution. FwpmGetAppIdFromFileName memory is freed once, original engine/socket resources retained through uncertainty; close original engine, never delete by guessed key.
+Run actual normal-close and forced-originalJob cases. Fresh connected UDP probes before(3), during blocked(3), unrelated private image during(3), after(3); peer must independently see only before/control/after9 complete ordered nonce records. WSA refusal/timeout is not alone proof of absence; exact peer ordering required. Original owner emits bounded ready after successful Add and refused new-flow probes; parent then runs different fixed private image control, releases or force-closes original owner Job, queries exact filter key through independent readonly session and requires absence, then verifies after traffic. Same executable app-ID path can match multiple processes; no process-authentication claim. No existing-flow/IPv6 coverage inferred.
+Reuse approved original native Job/read pins and bounded IO phases, pinned private source/executable/interpreter roots; child/Job retirement precedes read-pin release. No saved PID action. Preserve actual force/no observed code and unknown state; independently absent does not invent normal exit or product journal closure. Fresh remote roots and original peer channels always collected/closed. Record failures rather than cleanup retry;92Windows41Linux/frozen83/source103 unchanged before/finally. Source models/actual parser counterexamples/compiler imports/genuine traffic/native lifecycle/docs/local focused commit, not fullVPN/deployment/global kill-switch/accounting acceptance.
+
+| REQ-179 | Dynamic filter packet feasibility | Exact app+UDP+remote filter, normal/forced original Job, independent peer9 and observer absence | No broad rules/delete/adopt/zero-forcing | Nine files/owned fixtures | Pinned SDK/runtime/compiler | Wrong schema/sequence/hash/absence refuses | Original262144 exe/16384 IO/finite phases | Old source103/frozen83/history | Original child/Job before pins | Force remains non-normal | Actual peer and independent BFE query | Component not fullVPN/global kill-switch | source-only, fixture-only |
+
+TASK179 scope correction: Preserve original179build record and copied C/exe. Add task179-filter-build-v2.json, fixed finite native progress stages and strict protocol parser/tests, explicit original-child closure failure facts before pins. Exact approved private178installed interpreter with original hash/ACL, no public-tool private-leaf relaxation. Original4condition/filter/packet/normal-force/peer/observer/guard acceptance and limits unchanged. No invented first-round phase observations.
+
+TASK179 second correction: Actual v2 progress reaches blocked-probes, peer independently3 baseline packets, originalforcedJob/codeNone and separate exact-key absence proved. Blocking suboperation remains unconfirmed; do not guess syscall. Native new sockets nonblocking via FIONBIO, sendonce, select200ms and recvfromonce with exact source; no connect/retry/queue. Keep immediateWSAEACCES, incompleteWSAEWOULDBLOCK and noechoTimeout as distinct facts, only independentpeer9/control/after establishes scoped absence. Preserve original10s/16384/output12stage limits and all old source103/frozen83/92_41. Add immutable v3build without altering1/2.
+
+TASK179 receipt correction: Provisional678c39d8b5 normal/force peer9 each passed but mode-derived job_terminated cannot represent actual property. Preserve provisionalaudit and add immutable task179-filter-audit-v2.json; actual original attributes normal_job_closed/exit_code/job_terminated/job_empty_before_close/closed/exit_confirmed/job_drained, strict generated negative models and fresh actualcohort. Same v3C/build/bounds and original10s/16384/12stage/peer9/observer/10383/92_41. No claim forceclose uniquely caused C kernel termination: stdin closes first, terminal engineclose unconfirmed.
 ## Design
 
 
@@ -1278981,7 +1279003,30 @@ TASK176/REQ176 exact-byteGitcheckpoints. Threepolicyfiles: -text stopsautomaticn
 TASK177/REQ177 onefixed require_network_policy() platformguard, no readinessconstant/configbypass. CLIchecksconnect/recoverinsidetrybeforeconstructingController, APIconnect/recoverbeforeanyattrs/locks. FixedEnglishClientError/JSON1/signalsrestored, nonnetwork/Linuxunchanged. Currentcontroller+README+pyproject authorizednewdev21source, preserveold82copied/archives/installedbytes andallother79SDK. SourceSDK81/new83packagepending178, QAnew103pinsnewtest_controller aswell. Newtest purefakes/norealAPIeffects coversWindowsbadprivatepaths/freshstate/env/mainAPI andLinux/nonnetworkpositives; old18Windowslegacycompositioncases explicitskip/Linuxunchanged, no bypassassertions. QAactualapprovedWindows13/oldinstalled80dependencies originalJob/93pins fixednewcontrollerembeddedinoriginalpinnedscript/knownSHA notarbitrarysourceAPI orinstalledfix. AfterimportauditdeniesDLL/socket/Popen andactualCLImain4plusSDK2 stableguardbeforestate, originalchild0/Jobbeforepins/old92_41finally; pureconsumer/source/oldASTbodychecks/models. Existingtap/corestop/loop plus34relay24transport11builder regression, rootchecksentryone/docs sourceinstalledscope. Actualnetwork/table/profile/key/journalactivitynotrun. Preservefailedcohorts/old169unknown, focusedlocalcommit afterreview, then178installedrelease beforeproductionnetworkintegration.
 
 TASK178/REQ178 immutable dev21SDK81/package83 from177source103/controllerfix+173relay. READMEoneprebuildsourcefreeze-statusclarification from0f3109f thenfreeze83; preserveold172copied82 andarchives/history. Cloneactual172nodes/SourceModels/UDPModels/main innewnamespace, exactcountAST80to81/82to83/99to103 knownpositions andnames178/dev21; neverNATIVE/DURABLE_NATIVE/capsule20/196608/deadlines edits. NewCHECKERpolicycontract registeredonce andmodesappendonce ->Windows16/Linux13. Afterall81/dependencyoriginverification, actualinstalled controller/relaymoduleSHA and__main__.py runpy entrypoint (no fakeproductcontroller) Win4CLI1+2APIpolicyerrors/help0, Linuxnoop/help0;8invalidrelaycoreports noeffects/ownersempty; nativeeventauditafterimports/allowreadonlycoderun, argv/signalrestore/publicsummary. Generatebranchmodels/wronghash andsource/types/audits refusals, preserveold17modelsemantics andall15/12componentcases/TPM/Win6+7nativeWFP/approved37vendor20capsule. Exactoldguards92_41finally/resourcesLinuxexplicit168dataRootidentity/boot/mount/strictmode/numericalbounds, originaljobs/keys/runtimepins andunknownforcedstates. Actualnewinstalledall81origins16/13proofs/coordinator0/frozen83source103/history/failedcontexts/sourcefinallychecked; externaldocsafterfreeze andlocalcommit. No newgenuineinstalledpacket/TLS/fullVPN/manager/device/accounting/productioninstall inference.
+
+TASK179 REQ179 QA-only native fixed app-path/UDP17/remote10.20.11.99/ephemeralport BLOCK filter in original dynamic WFP session and fresh random sublayer/key. Exact pinned C SDK ABI and fixed native API import allowlist. Own exe and different private control-copy pinned simultaneously; no broad host filter, delete/adopt or product changes. Independent Linux peer requires9 ordered73byte nonce records: before3/control3/after3; blocked3 must not arrive. New socket each blocked probe; no established flow revocation claim. Original native owner successfulAdd then bounded ready; original parent runs control then release versus force exactoriginalJob, independent readonly exactkey absence, after3 matching originalimage. Fresh processes and originalchannels/deadlines/readpins, originalclosure/force facts distinct. Current178 source103/frozen83/copiedhistory and92_41 before/finally equal. QAmodels/AST/compiler/header/libs/importsourcechecks/native normal+force/peer/observer/finally/docs/localcommit. Dynamic owner death removes block: not global crash-safe kill-switch or fullVPN activation.
+
+TASK179 REQ179 QA-only native fixed app-path/UDP17/remote10.20.11.99/ephemeralport BLOCK filter in original dynamic WFP session and fresh random sublayer/key. Exact pinned C SDK ABI and fixed native API import allowlist. Own exe and different private control-copy pinned simultaneously; no broad host filter, delete/adopt or product changes. Independent Linux peer requires9 ordered73byte nonce records: before3/control3/after3; blocked3 must not arrive. New socket each blocked probe; no established flow revocation claim. Original native owner successfulAdd then bounded ready; original parent runs control then release versus force exactoriginalJob, independent readonly exactkey absence, after3 matching originalimage. Fresh processes and originalchannels/deadlines/readpins, originalclosure/force facts distinct. Current178 source103/frozen83/copiedhistory and92_41 before/finally equal. QAmodels/AST/compiler/header/libs/importsourcechecks/native normal+force/peer/observer/finally/docs/localcommit. Dynamic owner death removes block: not global crash-safe kill-switch or fullVPN activation.
+
+Correction: new immutable second build record, fixed at-most12 public stage markers before native API/UDP phases; strict order/count checks and generated parser counterexamples. Preserve originalfailed C/exe and QA scripts; capture bounded originalclose/force facts on failure, no speculative retrodiagnostic. Original 10s phase and 16384 byte limits unchanged.
+
+TASK179 REQ179 QA-only native fixed app-path/UDP17/remote10.20.11.99/ephemeralport BLOCK filter in original dynamic WFP session and fresh random sublayer/key. Exact pinned C SDK ABI and fixed native API import allowlist. Own exe and different private control-copy pinned simultaneously; no broad host filter, delete/adopt or product changes. Independent Linux peer requires9 ordered73byte nonce records: before3/control3/after3; blocked3 must not arrive. New socket each blocked probe; no established flow revocation claim. Original native owner successfulAdd then bounded ready; original parent runs control then release versus force exactoriginalJob, independent readonly exactkey absence, after3 matching originalimage. Fresh processes and originalchannels/deadlines/readpins, originalclosure/force facts distinct. Current178 source103/frozen83/copiedhistory and92_41 before/finally equal. QAmodels/AST/compiler/header/libs/importsourcechecks/native normal+force/peer/observer/finally/docs/localcommit. Dynamic owner death removes block: not global crash-safe kill-switch or fullVPN activation.
+
+Correction: new immutable second build record, fixed at-most12 public stage markers before native API/UDP phases; strict order/count checks and generated parser counterexamples. Preserve originalfailed C/exe and QA scripts; capture bounded originalclose/force facts on failure, no speculative retrodiagnostic. Original 10s phase and 16384 byte limits unchanged.
+
+Second correction: NonblockingFIONBIO for all fresh UDP probes; one sendto, select200ms/recvfromonce, exact reply source. No connect or retry. Separate denied/incomplete/noecho facts and exact sum3, actualpeer9 and control mandatory. Third immutable build, previous two preserved. Fixed dynamic WFP rule, progress/10s/16384/Job/source/guard bounds unchanged.
+
+TASK179 REQ179 QA-only native fixed app-path/UDP17/remote10.20.11.99/ephemeralport BLOCK filter in original dynamic WFP session and fresh random sublayer/key. Exact pinned C SDK ABI and fixed native API import allowlist. Own exe and different private control-copy pinned simultaneously; no broad host filter, delete/adopt or product changes. Independent Linux peer requires9 ordered73byte nonce records: before3/control3/after3; blocked3 must not arrive. New socket each blocked probe; no established flow revocation claim. Original native owner successfulAdd then bounded ready; original parent runs control then release versus force exactoriginalJob, independent readonly exactkey absence, after3 matching originalimage. Fresh processes and originalchannels/deadlines/readpins, originalclosure/force facts distinct. Current178 source103/frozen83/copiedhistory and92_41 before/finally equal. QAmodels/AST/compiler/header/libs/importsourcechecks/native normal+force/peer/observer/finally/docs/localcommit. Dynamic owner death removes block: not global crash-safe kill-switch or fullVPN activation.
+
+Correction: new immutable second build record, fixed at-most12 public stage markers before native API/UDP phases; strict order/count checks and generated parser counterexamples. Preserve originalfailed C/exe and QA scripts; capture bounded originalclose/force facts on failure, no speculative retrodiagnostic. Original 10s phase and 16384 byte limits unchanged.
+
+Second correction: NonblockingFIONBIO for all fresh UDP probes; one sendto, select200ms/recvfromonce, exact reply source. No connect or retry. Separate denied/incomplete/noecho facts and exact sum3, actualpeer9 and control mandatory. Third immutable build, previous two preserved. Fixed dynamic WFP rule, progress/10s/16384/Job/source/guard bounds unchanged.
+
+Receipt correction: capture actual originalJob fields via fixed helper, do not derive APIcalled frommode. OriginalAPI always TerminateJobObject onclose, observedzero+emptybeforeclose establishes normal independently. Forcepath has no terminalengine witness; stdinEOF mayrace. Preserve provisionalaudit and new finalv2, no C/buildchange.
 ## Implementation Plan
+
+
+
 
 
 
@@ -1307575,3 +1307620,43 @@ Done Criteria:
 Planned Verification:
 - source-only: python .idea-to-code/continuous-hardening/artifacts/qa_task178_package.py --self-test; python scripts/build_desktop_test.py; scopedRuff/format/AST83_103/oldarchives/nativecapsunchanged/docslinks/indexbytes/knownsecretscan.
 - fixture-only: actualfreshinstalledWindows16/Linux13 withnewpolicycontract real__main__entrypoint andoldTPM/WFP/Job/pin/92_41/Linuxresource proofs; notnewpackets/fullVPN/deployment.
+
+### TASK-179: Verify actual owned application-scoped WFP UDP filtering
+Covers: REQ-179
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py
+- .idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c
+- .idea-to-code/continuous-hardening/artifacts/task179-filter-build.json
+- .idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json
+- .idea-to-code/continuous-hardening/artifacts/task179-filter-build-v3.json
+- .idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json
+- .idea-to-code/continuous-hardening/artifacts/task179-filter-audit-v2.json
+- docs/windows-wfp-filter-native.md
+- docs/device-client.md
+- docs/development.md
+- docs/security.md
+- docs/windows-network-execution.md
+Execution Details:
+- Preserve provisionalaudit, add immutable finalauditv2 with actual originalJob property snapshot/emptybeforeclose/exitcode, generated positive/negative models and fresh normal-force cohort; no mode-derived nativeflags or false exclusive kernel-kill inference.
+- Preserve both previous builds, create third immutable build with nonblockingFIONBIO/sendonce/select200ms/recvfromonce; no connect/retry, distinguish denial/incomplete/timeout and retain independentpeer9/control/after acceptance.
+- Preserve old immutable179build/source/exe, add a second build record with finite fixed native phase markers and strict sequence/parser tests; diagnose original closure without extending deadlines.
+- Pin178source103/frozen83/history and compiler/SDK/WFP/socket import bytes, implement narrow C fixture and actual independent peer/originalJob QA plus negative models.
+- Build without local execution; actual Windows85/Linux99 normal and forced owner cases with before/blocked/different-image/after probes, independent exact-key observer, originalchild/Job beforepins and guardsfinally.
+- Check actual source/protocol/results/failures, document limited component evidence and important unresolved production safety, review and localcommit.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify169/170 C build/originalJob/nativepins and originalpeer collection;145 WFP header pins;172/177 fixed bootstrap;178 immutable81installed sources and103/83 lineage. Test strict generated sources and schemas.
+- Assumption Handling: Verify actual filter packet effect separately from empty lifecycle; path AppID not PID/code identity, fresh flow not established reauthorization, dynamic auto-removal not failclosed kill-switch. Native local execution forbidden.
+- Scope Boundary: Verify twelve QA/C/build/audit/externaldoc files only, noSDK/controller/package/runtime/dependency/rootcheck changes; no route/DNS/address/driver/global filter or delete/adopt.
+- Real Path / Mock Policy: Verify actual Windows85 C FwpmFilterAdd0 with fixed4conditions/actionBLOCK, real UDP newflows and independent Linux9 packet sequence, different-image control; normal/forced originalJob and independent readonlyBFEabsence. Models cannot replace actual evidence.
+- Regression Surface: Test wrongtypes/duplicatekeys/sourcehash/nonce/phase/extra packet/absentproof/forcedzero/generatedparentimports; preserve current103/frozen83/history/guards92_41/resources and originalnative retirement bounds.
+- Security/Safety Notes: Verify exact pinned privateexe paths/hash/readhandles, originalatomicJob/captureIO/boundedphases, fixed app+testendpoint filter only; privatecontextsstdin, no broadhostrules/delete/retryunknown/adopt/reboot/oldlogs cleanup.
+- Shortcut Risk Check: Verify successfulsend isnot peerreceipt, WSAerror not independent noarrival, same apppath not processauth; forcedJob never normal0/durableclosure; dynamic disappearance no globalkill-switch proof. Keep different-image positive control.
+- Reviewer Must Verify: Verify Implementation Quality Contract, smaller scoped C fixture over generalproductfilterexecutor, actualpacket/absence/originalclosure provenance and exactguard/sourcefinally, remaining route/DNS/fullVPN limitations and focusedlocalcommit.
+Done Criteria:
+- Source/generated/negative models and pinned compiler/ABI/import allowlist pass, no existing103/83 source changes.
+- Actual normal and force cases independently observe nine allowed packets/no blocked records, unrelated image unaffected, exact-key absence and original process/channel/resource outcomes; old92_41 and frozen/history finally pass.
+- Docs/ledger/review/localcommit preserve force uncertainty and component limits; no fullVPN/global kill-switch/production filter activation claim.
+Planned Verification:
+- source-only: python qa_task179_filter_native.py --self-test; --build with pinned compiler/SDK/imports and no localnative; scoped Ruff/format/generatedAST/docslinks/old10383history/indexbytes.
+- fixture-only: original Windows85 native Job/session/filter/socket and Linux99 peer normal+forced cases, unrelatedimage control, original BFEobserver/keyabsence/closure and92_41finally; coordinator0 required.
