@@ -1,6 +1,6 @@
 # 安全设计与部署边界
 
-> Current unpackaged source: TASK199 SDK89/source128; latest installed snapshot remains dev22 SDK84.
+> Current unpackaged source: TASK200 SDK92/source134; latest installed snapshot remains dev22 SDK84.
 > Durable UDP writer source/fixtures and TASK197 native component pass; product bounded integration/full VPN remain pending.
 > See [durable writer evidence](windows-durable-udp-writer.md).
 
@@ -2319,3 +2319,12 @@ worker存活且SQLactive1，核心先退役后原Job终止，独立缺失后44/2
 首轮启动失败和缺失的原始退役回执明确保留未知；未认领旧PID、补造关闭或清日志。
 源码128/SDK89仅worker/capsule/test三哈希推进，其他125输入/旧87SDK/冻结86/历史保持。
 继续产品父监督、启动失败退役和崩溃顺序/安装89/完整VPN，见[原生worker及修复证据](windows-fixed-udp-worker-native.md)。
+
+
+TASK200 / REQ200 新增只读精确键查询、单次worker和14源capsule，工作SDK92/source134。
+只新增Filter/SubLayer Get和FreeMemory，成功非空返回才释放原始对象一次；错误/未知/
+状态别名及指针不一致不能冒充缺失，未知free/close保留原始引用且不重试。
+结果只表示两次只读观察和查询引擎退役，不是策略所有权；父监督仍须确认原核心/策略Job。
+56产品模型/QA5/相关347/构建11/入口5通过，隔离冷导入0原生调用；尚未原生Get/free/
+安装92或完整VPN。旧89SDK/metadata/冻结86/历史保持，根入口各加三测试一次。
+继续实际只读查询和产品父监督，见[契约、API来源与证据](windows-readonly-udp-query.md)。

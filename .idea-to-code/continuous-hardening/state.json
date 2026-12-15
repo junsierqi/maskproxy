@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T17:08:24+00:00",
+  "updated_at_utc": "2026-12-15T17:34:11+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r996-20261215170022",
-  "exploration_output_plan_revision": 996,
-  "exploration_output_at_utc": "2026-12-15T17:00:22+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+  "exploration_output_plan_revision": 1000,
+  "exploration_output_at_utc": "2026-12-15T17:14:23+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r996-20261215170023",
-  "ready_task_output_plan_revision": 996,
-  "ready_task_output_at_utc": "2026-12-15T17:00:23+00:00",
-  "current_focus": "MB-4 product policy supervision and safe resource ownership",
-  "next_gate": "Product parent must own core/worker and handle pre-prepared failure without fake absence;no local169/reboot/old cleanup",
+  "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+  "ready_task_output_plan_revision": 1000,
+  "ready_task_output_at_utc": "2026-12-15T17:14:23+00:00",
+  "current_focus": "MB-4 product independent policy query and original parent ownership",
+  "next_gate": "Actual fixed read-only query before parent cleanup authority;no local169/reboot/old cleanup/public activation",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2369,6 +2369,18 @@
       "covers": [
         "REQ-199"
       ]
+    },
+    {
+      "name": "TASK-200 product read-only exact UDP query source components",
+      "timestamp_utc": "2026-12-15T17:34:10+00:00",
+      "event_sequence": 3491,
+      "delivered": "REQ-200 read-only original query/memory/session ownership,fixed one-shot worker and14-source capsule,tests/docs;source component acceptance",
+      "verified": "fixture-only:56 product+5 QA and combined347 exit0/no skips. source-only:source134/SDK92/old89/old100/copies/history/14-source cold import/readonly API/builder11/entry5/Ruff7/syntax/diff/211links pass;original test processes observed ended,faulty fixture retained",
+      "next": "Create focused localcommit,then actual native query/free/presence/absence under original Job and policy/core/pin lifecycle,followed by approved product parent/startup failure/crash handling;fullVPN and MB5 open",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-200"
+      ]
     }
   ],
   "blocks": [
@@ -3787,10 +3799,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T16:47:22+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-200",
+      "description": "Product read-only exact UDP filter/sublayer query with original query engine/returned memory ownership,fixed one-shot worker and14-source capsule",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T17:14:16+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 996,
-  "event_sequence": 3470,
+  "plan_revision": 1000,
+  "event_sequence": 3492,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6717,6 +6736,16 @@
           "REQ-199"
         ],
         "plan_revision": 996
+      },
+      {
+        "timestamp_utc": "2026-12-15T17:14:21+00:00",
+        "event_sequence": 3473,
+        "role": "planner",
+        "evidence": "Planned REQ-200 TASK-200 requirements/acceptance matrix and Controlled Exploration under confirmed MB-4. Selected minimal readonly twoGet/free query over mutable QA oracle or process-exit-as-absence. Fourteen files,three new SDK/tests,fixed14-source worker capsule,source134/SDK92,old89/metadata/frozen86/history unchanged;roots once each. Original Session/output slots before native,exact statuses/non-null owned free once,unknown never absence or retry,typed immutable data only;fixed1024 protocol/196608 capsule and adapter cap. Microsoft GetByKey/FreeMemory/error docs inspected. Same-agent;No separate supervisor or subagent. Source/fixture scope only,actual native/approved parent/startup cleanup/crash/fullVPN remain open.",
+        "covers": [
+          "REQ-200"
+        ],
+        "plan_revision": 1000
       }
     ],
     "implementer": [
@@ -8950,6 +8979,16 @@
           "REQ-199"
         ],
         "plan_revision": 996
+      },
+      {
+        "timestamp_utc": "2026-12-15T17:34:08+00:00",
+        "event_sequence": 3488,
+        "role": "implementer",
+        "evidence": "Implemented TASK-200 REQ-200 fourteen scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r1000-20261215171423; PRE_EDIT_OK_ID continuous-hardening-preedit-r1000-20261215173211. New ReadOnlyUdpKeys original Session/two opaque outputs,strict Get/not-found/owned one-free/one original-engine-close,retained unknown refs and typed detached observation. Fixed1024 one-shot worker and exact14-source capsule121959raw bytes,no generic source/owner. Six new module/test files,roots three registrations each,QA/audit/four docs. SDK92/source134,all old89/metadata/frozen86/history exact. No native/public activation or old cleanup.",
+        "covers": [
+          "REQ-200"
+        ],
+        "plan_revision": 1000
       }
     ],
     "validator": [
@@ -10972,6 +11011,16 @@
           "REQ-199"
         ],
         "plan_revision": 996
+      },
+      {
+        "timestamp_utc": "2026-12-15T17:34:09+00:00",
+        "event_sequence": 3489,
+        "role": "validator",
+        "evidence": "Validated TASK-200 REQ-200. fixture-only: original56 query24/worker16/capsule16 and5 QA exit0/no skips;actual Session code with explicit Win32/actor/pipe/clock substitutes covers absent/found/mixed,status/pointer/void-free/unknown/identity/PID/thread/GC/first-error/no-retry and strict protocol. source-only: actual isolated14-source memory cold import0 DLL/child effects,readonly three-function surface/no opaque dereference,source134/SDK92/old89/old100/copied86/history/executed copies/roots/endings pass. Combined347 exit0 observed,builder11/entry5,Ruff7/format,PowerShell/Bash syntax,diff and211 links pass;final_check.py verifies audit/source copies. Bad fixture source/log retained and correction preserves assertions. real-product-path: actual native Get/free/worker/capsule,installed92,approved parent/startup/crash/fullVPN unverified. No active test left unattended.",
+        "covers": [
+          "REQ-200"
+        ],
+        "plan_revision": 1000
       }
     ],
     "reviewer": [
@@ -12964,6 +13013,16 @@
           "REQ-199"
         ],
         "plan_revision": 996
+      },
+      {
+        "timestamp_utc": "2026-12-15T17:34:10+00:00",
+        "event_sequence": 3490,
+        "role": "reviewer",
+        "evidence": "TASK-200 REQ-200 same-agent review checked Implementation Quality Contract,source/diff/API documentation and original ownership. Fits user product parent dependency without policy mutation. Acceptance:exact not-found/null versus successful nonnull/one owned free,own engine known closed before data;found/mixed are valid observations. Counterexamples:generic/wrong statuses,aliases,unknown output/free/close/identity never absence or retry;first/nested original refs survive GC. Considered the obvious better alternative: a smaller, simpler dedicated twoGet/free component is used instead of shipping mutable QA oracle or treating process exit as absence. Shared89 sources stay unchanged;14-source capsule reuses strict decoder/importer. Void free has no nulling promise,so only own slot retires after normal return;never free guessed pointers. Two Gets are not atomic and native allocation bytes/RPC lack OS-wide quota/deadline;future approved parent must bind keys and retire original core/policy before absence/pins. Failed199 retirement remains unknown/protected. Source/fixture acceptance is not native/installed92/global killswitch/crash/fullVPN proof. No separate supervisor or subagent;independent review absent.",
+        "covers": [
+          "REQ-200"
+        ],
+        "plan_revision": 1000
       }
     ],
     "closer": []
@@ -12971,22 +13030,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3454,
+  "exploration_output_event_sequence": 3474,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3455,
+  "ready_task_output_event_sequence": 3475,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r927-20261215121153",
-      "timestamp_utc": "2026-12-15T12:11:53+00:00",
-      "plan_revision": 927,
-      "event_sequence": 3138,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-187"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r931-20261215122838",
       "timestamp_utc": "2026-12-15T12:28:38+00:00",
@@ -13195,15 +13243,26 @@
         "TASK-199"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1000-20261215171423",
+      "timestamp_utc": "2026-12-15T17:14:23+00:00",
+      "plan_revision": 1000,
+      "event_sequence": 3475,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-200"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-199",
-  "current_task_entered_at_utc": "2026-12-15T17:00:24+00:00",
-  "current_task_event_sequence": 3456,
-  "current_task_ready_output_id": "continuous-hardening-r996-20261215170023",
+  "current_task_id": "TASK-200",
+  "current_task_entered_at_utc": "2026-12-15T17:14:25+00:00",
+  "current_task_event_sequence": 3476,
+  "current_task_ready_output_id": "continuous-hardening-r1000-20261215171423",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T17:08:24+00:00",
-  "current_task_closure_event_sequence": 3470,
+  "current_task_closed_at_utc": "2026-12-15T17:34:11+00:00",
+  "current_task_closure_event_sequence": 3492,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -15224,24 +15283,33 @@
       "event_sequence": 3470,
       "entry_event_sequence": 3456,
       "ready_task_output_id": "continuous-hardening-r996-20261215170023"
+    },
+    {
+      "task_id": "TASK-200",
+      "status": "verified",
+      "reason": "checkpoint TASK-200 product read-only exact UDP query source components: REQ-200 read-only original query/memory/session ownership,fixed one-shot worker and14-source capsule,tests/docs;source component acceptance",
+      "next": "Create focused localcommit,then actual native query/free/presence/absence under original Job and policy/core/pin lifecycle,followed by approved product parent/startup failure/crash handling;fullVPN and MB5 open",
+      "timestamp_utc": "2026-12-15T17:34:11+00:00",
+      "event_sequence": 3492,
+      "entry_event_sequence": 3476,
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r996-20261215170627",
-  "pre_edit_plan_revision": 996,
-  "pre_edit_at_utc": "2026-12-15T17:06:27+00:00",
-  "pre_edit_event_sequence": 3464,
-  "pre_edit_task_id": "TASK-199",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1000-20261215173211",
+  "pre_edit_plan_revision": 1000,
+  "pre_edit_at_utc": "2026-12-15T17:32:11+00:00",
+  "pre_edit_event_sequence": 3486,
+  "pre_edit_task_id": "TASK-200",
   "pre_edit_files": [
     "docs/development.md",
     "docs/device-client.md",
     "docs/security.md",
-    "docs/windows-fixed-udp-worker-native.md",
-    "docs/windows-fixed-udp-worker.md"
+    "docs/windows-readonly-udp-query.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r996-20261215170023",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r996-20261215170022",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -21836,6 +21904,99 @@
       "plan_revision": 996,
       "event_sequence": 3464,
       "at_utc": "2026-12-15T17:06:27+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1000-20261215171547",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query.py",
+        "clients/desktop/test_windows_wfp_udp_query.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query_worker.py",
+        "clients/desktop/test_windows_wfp_udp_query_worker.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query_capsule.py",
+        "clients/desktop/test_windows_wfp_udp_query_capsule.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task200_udp_query.py",
+        ".idea-to-code/continuous-hardening/artifacts/task200-udp-query-audit.json",
+        "docs/windows-readonly-udp-query.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/device-client.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3479,
+      "at_utc": "2026-12-15T17:15:47+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1000-20261215172528",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query_capsule.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query_worker.py",
+        "clients/desktop/test_windows_wfp_udp_query.py",
+        "clients/desktop/test_windows_wfp_udp_query_capsule.py",
+        "clients/desktop/test_windows_wfp_udp_query_worker.py",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3480,
+      "at_utc": "2026-12-15T17:25:28+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1000-20261215172559",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_wfp_udp_query.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3482,
+      "at_utc": "2026-12-15T17:25:59+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1000-20261215172727",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task200_udp_query.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3484,
+      "at_utc": "2026-12-15T17:27:27+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1000-20261215173211",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-readonly-udp-query.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3486,
+      "at_utc": "2026-12-15T17:32:11+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -23092,6 +23253,84 @@
       "plan_revision": 996,
       "event_sequence": 3465,
       "at_utc": "2026-12-15T17:06:27+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1000-20261215172529",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query_capsule.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query_worker.py",
+        "clients/desktop/test_windows_wfp_udp_query.py",
+        "clients/desktop/test_windows_wfp_udp_query_capsule.py",
+        "clients/desktop/test_windows_wfp_udp_query_worker.py",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task200-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1000-20261215172528",
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3481,
+      "at_utc": "2026-12-15T17:25:29+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1000-20261215172559",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_wfp_udp_query.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task200-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1000-20261215172559",
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3483,
+      "at_utc": "2026-12-15T17:25:59+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1000-20261215172727",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task200_udp_query.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task200-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1000-20261215172727",
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3485,
+      "at_utc": "2026-12-15T17:27:27+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1000-20261215173212",
+      "task_id": "TASK-200",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-readonly-udp-query.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task200-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1000-20261215173211",
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
+      "plan_revision": 1000,
+      "event_sequence": 3487,
+      "at_utc": "2026-12-15T17:32:12+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -27979,6 +28218,32 @@
       "exploration_output_id": "continuous-hardening-explore-r996-20261215170022",
       "event_sequence": 3458,
       "acquired_at_utc": "2026-12-15T17:01:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1000-20261215171546",
+      "owner": "agent",
+      "task_id": "TASK-200",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query.py",
+        "clients/desktop/test_windows_wfp_udp_query.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query_worker.py",
+        "clients/desktop/test_windows_wfp_udp_query_worker.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_query_capsule.py",
+        "clients/desktop/test_windows_wfp_udp_query_capsule.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task200_udp_query.py",
+        ".idea-to-code/continuous-hardening/artifacts/task200-udp-query-audit.json",
+        "docs/windows-readonly-udp-query.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/device-client.md"
+      ],
+      "plan_revision": 1000,
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "event_sequence": 3478,
+      "acquired_at_utc": "2026-12-15T17:15:46+00:00"
     }
   ],
   "delegation_records": [
@@ -29287,6 +29552,16 @@
       "plan_revision": 990,
       "event_sequence": 3446,
       "recorded_at_utc": "2026-12-15T16:58:13+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r996-20261215171416",
+      "classification": "same-scope",
+      "summary": "TASK199 committed4901c4a;continue product read-only exact-key query dependency for parent",
+      "rationale": "Native QA still uses immutable C oracle;product needs minimal read-only Get/free/session ownership and fixed worker before safe parent integration",
+      "action": "Plan REQ200 TASK200 three new modules/tests and capsule14,source134/SDK92 with old89 unchanged;source fixtures then native acceptance",
+      "plan_revision": 996,
+      "event_sequence": 3471,
+      "recorded_at_utc": "2026-12-15T17:14:16+00:00"
     }
   ],
   "scope_override_records": [
@@ -30202,7 +30477,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r996-20261215170101",
+  "visible_output_id": "continuous-hardening-visible-r1000-20261215171544",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -33493,6 +33768,20 @@
       "at_utc": "2026-12-15T17:01:01+00:00",
       "assistant_body_sha256": "c0d36d66c8a5556f73f2f74951e369bf79f5ed98e77b5991512a87cf4b60cd5a",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1000-20261215171544",
+      "task_id": "TASK-200",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "0c0a226599f7e0bc4bbb6fb06d689617c1477df92461e33eae321eead2748e0a",
+      "ready_task_output_id": "continuous-hardening-r1000-20261215171423",
+      "exploration_output_id": "continuous-hardening-explore-r1000-20261215171423",
+      "plan_revision": 1000,
+      "event_sequence": 3477,
+      "at_utc": "2026-12-15T17:15:44+00:00",
+      "assistant_body_sha256": "d1a8b13837675131d970e71369d6c8373be743e261bb7732365483ca7fe487ac",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -33774,9 +34063,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T17:00:20+00:00",
-  "master_backlog_plan_revision": 996,
-  "master_backlog_event_sequence": 3452,
+  "master_backlog_synced_at_utc": "2026-12-15T17:14:20+00:00",
+  "master_backlog_plan_revision": 1000,
+  "master_backlog_event_sequence": 3472,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -35502,6 +35791,28 @@
         "REQ-199"
       ],
       "plan_revision": 996
+    },
+    {
+      "timestamp_utc": "2026-12-15T17:21:06+00:00",
+      "id": "D-200-query-api-contract",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Microsoft primary GetByKey and FreeMemory0/error-code references inspected2026-12-15: successful returned objects require caller free;FreeMemory0 is void and invalid pointer is undefined,with no documented nulling guarantee. Only known successful nonnull original output permits one free,then own Python slot retires;unknown/nonzero-status pointer is retained without guessed free. Exact filter not-found0x80320003 and sublayer0x80320007,null outputs only. Two Gets are separate observations,not an atomic snapshot or durable-generation proof;parent must couple expected keys and original core/policy Job retirement before using both-absent and query-engine-close for pin release. No delete/owner adoption/public activation or parent crash claim.",
+      "covers": [
+        "REQ-200"
+      ],
+      "plan_revision": 1000
+    },
+    {
+      "timestamp_utc": "2026-12-15T17:34:07+00:00",
+      "id": "F-200-identity-fixture",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "fixture-only: initial56 had1 after-Get identity case failure because third identity query is beforeGet:original Session checks again after EngineOpen. Preserved build/task200-plan/pre-identity-fixture-fix.py and identity-fixture-failure.log. Trigger now follows actual filter-get event,keeping original ownership/no-free/no-close assertions;final56 pass. No product workaround,native failure or weaker assertion. Native Get/free/worker/capsule acceptance remains next.",
+      "covers": [
+        "REQ-200"
+      ],
+      "plan_revision": 1000
     }
   ],
   "pending_plan_update_sections": [],
@@ -36039,8 +36350,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "5b676153e64ea7d80406443a2fb8d50eb37d4433bd543b677402c0614604c4bc",
-  "ready_task_output_plan_fingerprint": "5b676153e64ea7d80406443a2fb8d50eb37d4433bd543b677402c0614604c4bc",
+  "exploration_output_plan_fingerprint": "79d6aa1d9e88ee17acd5e6d94bd1a607989dc7ce6833f9dcd7881cfd9038c520",
+  "ready_task_output_plan_fingerprint": "79d6aa1d9e88ee17acd5e6d94bd1a607989dc7ce6833f9dcd7881cfd9038c520",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",
