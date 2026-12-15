@@ -1,6 +1,7 @@
 # Development source: dev21 Windows network policy gate
 
-Current source has SDK81; a new dev21 package/build/installed acceptance is pending.
+At source freeze: SDK81/dev21 build and installed acceptance are pending.
+Later acceptance is recorded in the repository docs and active ledger.
 Windows `connect` and `recover` now reject with `windows_network_policy_unavailable`
 before profile/state access: the required ownership-preserving network lifecycle
 is not yet integrated. There is no flag or environment override. Status, registration,

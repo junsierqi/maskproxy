@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T08:02:55+00:00",
+  "updated_at_utc": "2026-12-15T08:28:20+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r871-20261215074817",
-  "exploration_output_plan_revision": 871,
-  "exploration_output_at_utc": "2026-12-15T07:48:17+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r875-20261215081240",
+  "exploration_output_plan_revision": 875,
+  "exploration_output_at_utc": "2026-12-15T08:12:40+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r871-20261215074817",
-  "ready_task_output_plan_revision": 871,
-  "ready_task_output_at_utc": "2026-12-15T07:48:17+00:00",
-  "current_focus": "MB4 incomplete, TASK177 sourcefixaccepted; newdev21installedreleasepending",
-  "next_gate": "Pinnew103source and controlledmetadata/old82copiedhistory, freeze83 and verifyactualinstalledgate withsameoriginalsecurity/resourceconstraints",
+  "ready_task_output_id": "continuous-hardening-r875-20261215081240",
+  "ready_task_output_plan_revision": 875,
+  "ready_task_output_at_utc": "2026-12-15T08:12:40+00:00",
+  "current_focus": "MB-4 integrated client lifecycle still incomplete",
+  "next_gate": "Installed dev21 scoped acceptance passed; fullVPN activation remains gated on reliable ownership and recovery",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2105,6 +2105,18 @@
       "covers": [
         "REQ-177"
       ]
+    },
+    {
+      "name": "TASK178 immutable dev21 installed SDK81 policy milestone",
+      "timestamp_utc": "2026-12-15T08:28:20+00:00",
+      "event_sequence": 2929,
+      "delivered": "REQ-178: dev21 SDK81/package83/source103 frozen build db41dee30a; Windows16/Linux13 original installed cohort684355c78a, actual entrypoint policy refusals, original native6_7 and external docs.",
+      "verified": "source-only19models/builder11/Ruff/format/205links; fixture-only original coordinator0,81origins/2TPMretired/Windows4CLI2SDKrefusals/Linuxnoop/help0/8invalidrelay/0audit effects; old92_41 exact; frozen83/copied82/history; Linux35resourcechecks originalbounds. FullVPN/MB4 incomplete.",
+      "next": "Review and commit this focused milestone locally, then independently explore the next MB4 integrated Windows network ownership/forwarding requirement; do not request continue or bypass public gate.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-178"
+      ]
     }
   ],
   "blocks": [
@@ -3369,10 +3381,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T07:45:05+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-178",
+      "description": "MB4 immutable dev21 SDK81/package83 fromaccepted177source103, actualfresh installedWindows16/Linux13 modes including genuineinstalled __main__ help/Windows4networkrefusals+2SDK/0nativeattempts/Linuxnoop and8invalidrelayconstructors. Preserveold17282copied/archive/installedbytes, fixed20WFPcapsule/runtime37/6empty7durable/92_41guards/TPMkeys/168dataresources; no fullVPN/publication/globalinstall.",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T08:11:58+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 871,
-  "event_sequence": 2916,
+  "plan_revision": 875,
+  "event_sequence": 2930,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -5919,6 +5938,16 @@
           "REQ-177"
         ],
         "plan_revision": 871
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:12:37+00:00",
+        "event_sequence": 2919,
+        "role": "planner",
+        "evidence": "TASK-178 REQ-178 requirements acceptance matrix/ninefiles plan: pin177source103 andnewcontrollerbf1c3/173relay, oneREADMEsourcefreezeclarification beforeSDK81/package83freeze; no SDK/test/version/rootchecks changes. Fresh172namespace exactknowncountAST80_81/82_83/99_103 only, unchangedNATIVE_DURABLE/capsule20/196608/security/resources. Newactualinstalled __main__ policycontract addsWin16/Linux13 incl4CLI2SDKrefusals/help/Linuxnoop/8relayinvalid/noeffects, oldTPMkeys/WFP6_7/37runtime/92_41/168dataresourceboundaries preserved. Namedmodels/source/code/origin/finally checks andimportantlocalcommit planned, no fullVPN/deployment claim.",
+        "covers": [
+          "REQ-178"
+        ],
+        "plan_revision": 875
       }
     ],
     "implementer": [
@@ -7932,6 +7961,16 @@
           "REQ-177"
         ],
         "plan_revision": 871
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:27:00+00:00",
+        "event_sequence": 2926,
+        "role": "implementer",
+        "evidence": "Implemented nine scoped files for TASK-178 REQ-178. READY_TASK_OUTPUT_ID continuous-hardening-r875-20261215081240; PRE_EDIT_OK_ID continuous-hardening-preedit-r875-20261215081321. One prebuild README clarification, immutable dev21 SDK81/package83/source103 build desktop-package-t178-dev21-db41dee30a, isolated QA namespace and actual installed module entrypoint mode, five external documentation files. Original cohort task178-684355c78a coordinator0; no frozen83 input edits. Original native fixtures, limits, old copied82 and archives preserved; no fullVPN activation/push.",
+        "covers": [
+          "REQ-178"
+        ],
+        "plan_revision": 875
       }
     ],
     "validator": [
@@ -9734,6 +9773,16 @@
           "REQ-177"
         ],
         "plan_revision": 871
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:27:21+00:00",
+        "event_sequence": 2927,
+        "role": "validator",
+        "evidence": "Validated TASK-178 REQ-178 with commands python .idea-to-code/continuous-hardening/artifacts/qa_task178_package.py --self-test (19), python scripts/build_desktop_test.py (11), scoped Ruff check/format and python build/task178-final-check.py. Inspected actual original coordinator exit0/log build/task178-package-1797322948218.log and artifacts/task178-684355c78a/result.json: Windows16/Linux13 all81origins, approved offline dependencies, two TPM keys retired. Actual installed __main__ Windows4CLI/2SDK policy refusals/help0/Linuxnoop/8invalidrelay/0audited attempts. Original WFP6empty7durable, force SQLactive/codeNone, rootpins6/open32 preserved; old92/41 equal inner/outer finally. Source103/frozen83/copied82/history/4executed AST/205links pass. Linux35checks peak62155490/minroot235278336/minscratch1942425600/minmem2544070656. QA ff04fa8ef37fe90bbad0274817292a343cd0187d6f337e76f7922eba084a6c93. Fullroot/nativeHOLD/fullVPN/reboot/publication unverified.",
+        "covers": [
+          "REQ-178"
+        ],
+        "plan_revision": 875
       }
     ],
     "reviewer": [
@@ -11506,6 +11555,16 @@
           "REQ-177"
         ],
         "plan_revision": 871
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:28:11+00:00",
+        "event_sequence": 2928,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-178 REQ-178 Implementation Quality Contract by same-agent review; no independent reviewer. Considered the obvious better alternative: a smaller, simpler reuse of accepted172 installer plus one installed policy mode; selected that over a new installer, dependency upgrades or activating unsafe network paths. Inspected generated AST/count seams, original WFP fixture bytes, frozen83/copied82/history, real installed __main__ and strict policy logs versus model provenance. Final checker confirms source103/origins/keys/native6_7/92_41/resources/executed4scripts/205links. Corrected current external docs stale pending-install sentences; frozen README unchanged. Wrong hash and effect guards refuse, force never becomes zero/closed; previous native socket/core experiments remain historical. QA raw artifacts stay ignored; source local checkpoint is not evidence backup. MB4 fullVPN/recovery/route/DNS and MB5 common protocols remain open, no publication or live vulnerability clearance claim. No unresolved defect in this scoped installed milestone; continue main delivery after focused local commit.",
+        "covers": [
+          "REQ-178"
+        ],
+        "plan_revision": 875
       }
     ],
     "closer": []
@@ -11513,22 +11572,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 2906,
+  "exploration_output_event_sequence": 2920,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 2907,
+  "ready_task_output_event_sequence": 2921,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r799-20261215001713",
-      "timestamp_utc": "2026-12-15T00:17:13+00:00",
-      "plan_revision": 799,
-      "event_sequence": 2656,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-165"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r803-20261215010101",
       "timestamp_utc": "2026-12-15T01:01:01+00:00",
@@ -11737,15 +11785,26 @@
         "TASK-177"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r875-20261215081240",
+      "timestamp_utc": "2026-12-15T08:12:40+00:00",
+      "plan_revision": 875,
+      "event_sequence": 2921,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-178"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-177",
-  "current_task_entered_at_utc": "2026-12-15T07:48:19+00:00",
-  "current_task_event_sequence": 2908,
-  "current_task_ready_output_id": "continuous-hardening-r871-20261215074817",
+  "current_task_id": "TASK-178",
+  "current_task_entered_at_utc": "2026-12-15T08:12:43+00:00",
+  "current_task_event_sequence": 2922,
+  "current_task_ready_output_id": "continuous-hardening-r875-20261215081240",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T08:02:55+00:00",
-  "current_task_closure_event_sequence": 2916,
+  "current_task_closed_at_utc": "2026-12-15T08:28:20+00:00",
+  "current_task_closure_event_sequence": 2930,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -13546,33 +13605,38 @@
       "event_sequence": 2916,
       "entry_event_sequence": 2908,
       "ready_task_output_id": "continuous-hardening-r871-20261215074817"
+    },
+    {
+      "task_id": "TASK-178",
+      "status": "verified",
+      "reason": "checkpoint TASK178 immutable dev21 installed SDK81 policy milestone: REQ-178: dev21 SDK81/package83/source103 frozen build db41dee30a; Windows16/Linux13 original installed cohort684355c78a, actual entrypoint policy refusals, original native6_7 and external docs.",
+      "next": "Review and commit this focused milestone locally, then independently explore the next MB4 integrated Windows network ownership/forwarding requirement; do not request continue or bypass public gate.",
+      "timestamp_utc": "2026-12-15T08:28:20+00:00",
+      "event_sequence": 2930,
+      "entry_event_sequence": 2922,
+      "ready_task_output_id": "continuous-hardening-r875-20261215081240"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r871-20261215074919",
-  "pre_edit_plan_revision": 871,
-  "pre_edit_at_utc": "2026-12-15T07:49:19+00:00",
-  "pre_edit_event_sequence": 2911,
-  "pre_edit_task_id": "TASK-177",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r875-20261215081321",
+  "pre_edit_plan_revision": 875,
+  "pre_edit_at_utc": "2026-12-15T08:13:21+00:00",
+  "pre_edit_event_sequence": 2925,
+  "pre_edit_task_id": "TASK-178",
   "pre_edit_files": [
-    "clients/desktop/maskproxy_device/controller.py",
-    "clients/desktop/test_windows_controller_gate.py",
-    "clients/desktop/test_controller.py",
-    "clients/desktop/pyproject.toml",
     "clients/desktop/README.md",
-    "scripts/check.ps1",
-    "scripts/check.sh",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task177_windows_gate.py",
-    ".idea-to-code/continuous-hardening/artifacts/task177-windows-gate-audit.json",
-    "docs/windows-controller-policy-gate.md",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task178_package.py",
+    ".idea-to-code/continuous-hardening/artifacts/task178-build.json",
+    ".idea-to-code/continuous-hardening/artifacts/task178-source-manifest.json",
+    "docs/desktop-package-dev21.md",
     "docs/device-client.md",
     "docs/development.md",
     "docs/security.md",
     "docs/windows-network-execution.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r871-20261215074817",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r871-20261215074817",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r875-20261215081240",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r875-20261215081240",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -18275,6 +18339,28 @@
       "plan_revision": 871,
       "event_sequence": 2911,
       "at_utc": "2026-12-15T07:49:19+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r875-20261215081321",
+      "task_id": "TASK-178",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/README.md",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task178_package.py",
+        ".idea-to-code/continuous-hardening/artifacts/task178-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task178-source-manifest.json",
+        "docs/desktop-package-dev21.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r875-20261215081240",
+      "exploration_output_id": "continuous-hardening-explore-r875-20261215081240",
+      "visible_output_id": "continuous-hardening-visible-r875-20261215081317",
+      "plan_revision": 875,
+      "event_sequence": 2925,
+      "at_utc": "2026-12-15T08:13:21+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -22545,6 +22631,27 @@
       "exploration_output_id": "continuous-hardening-explore-r871-20261215074817",
       "event_sequence": 2910,
       "acquired_at_utc": "2026-12-15T07:49:17+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r875-20261215081319",
+      "owner": "agent",
+      "task_id": "TASK-178",
+      "files": [
+        "clients/desktop/README.md",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task178_package.py",
+        ".idea-to-code/continuous-hardening/artifacts/task178-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task178-source-manifest.json",
+        "docs/desktop-package-dev21.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "plan_revision": 875,
+      "ready_task_output_id": "continuous-hardening-r875-20261215081240",
+      "exploration_output_id": "continuous-hardening-explore-r875-20261215081240",
+      "event_sequence": 2924,
+      "acquired_at_utc": "2026-12-15T08:13:19+00:00"
     }
   ],
   "delegation_records": [
@@ -23563,6 +23670,16 @@
       "plan_revision": 867,
       "event_sequence": 2903,
       "recorded_at_utc": "2026-12-15T07:45:04+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r871-20261215081157",
+      "classification": "new-related-scope",
+      "summary": "TASK178 immutable dev21 installed Windows policy fix and SDK81",
+      "rationale": "177 source/nativeembeddedgate accepted andcommitted0f3109f, oldinstalleddev20stillunsafelegacyentry. Build newSDK81/package83 andverifytrueinstalled __main__ entrypoint refusal/relayinputcontract plusoriginalcomponents/nativeWFP/keys; no oldarchive mutation.",
+      "action": "Plan ninefiles, reviewoneREADMEsourcefreezeclarification before83freeze, freshWindows16/Linux13 approvedofflineinstalledcomponents withnewpolicy_mode andexactoldsecurity/resource/lifetime limits, thenlocalreviewedcommit.",
+      "plan_revision": 871,
+      "event_sequence": 2917,
+      "recorded_at_utc": "2026-12-15T08:11:57+00:00"
     }
   ],
   "scope_override_records": [
@@ -24478,7 +24595,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r871-20261215074916",
+  "visible_output_id": "continuous-hardening-visible-r875-20261215081317",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -27335,6 +27452,20 @@
       "at_utc": "2026-12-15T07:49:16+00:00",
       "assistant_body_sha256": "e5fade2024f50e149bddbc63a9e56ea314ff5be164d1f24d2c2b7b92ce33e1ea",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r875-20261215081317",
+      "task_id": "TASK-178",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r875-20261215081240",
+      "exploration_output_id": "continuous-hardening-explore-r875-20261215081240",
+      "plan_revision": 875,
+      "event_sequence": 2923,
+      "at_utc": "2026-12-15T08:13:17+00:00",
+      "assistant_body_sha256": "2dd0cdb0041c7374d6e248e22ff5d05d5147cab8b8fb990b7e80b734b82524fa",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -27604,9 +27735,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T07:48:12+00:00",
-  "master_backlog_plan_revision": 871,
-  "master_backlog_event_sequence": 2904,
+  "master_backlog_synced_at_utc": "2026-12-15T08:12:35+00:00",
+  "master_backlog_plan_revision": 875,
+  "master_backlog_event_sequence": 2918,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -29057,6 +29188,17 @@
         "REQ-177"
       ],
       "plan_revision": 871
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:27:56+00:00",
+      "id": "V-TASK178-INSTALLED",
+      "kind": "V",
+      "kind_label": "validation",
+      "text": "Actual task178-684355c78a Windows16/Linux13 coordinator0 monitored through completion. SDK81/package83/source103 frozen; old copied82/archive history and92/41 protections exact. Installed real entrypoint Windows4CLI2SDK refusal/help0/Linuxnoop/8invalidrelay/0audited attempts; TPMkeys2 retired; originalWFP6_7 force SQLactive/codeNone retained. Linux35 checks peak62155490 root235278336 scratch1942425600 mem2544070656. QA ff04fa8ef37fe90bbad0274817292a343cd0187d6f337e76f7922eba084a6c93. Local19models/builder11/Ruff/format/finalchecker205links pass. Firstmodels stale inherited count string fixed exactAST; one local read-only check missing existing Paramiko path retried with existing PYTHONPATH; no dependency install/extra cohort. Component only, fullVPN/MB4 incomplete.",
+      "covers": [
+        "REQ-178"
+      ],
+      "plan_revision": 875
     }
   ],
   "pending_plan_update_sections": [],
@@ -29594,8 +29736,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "a60973e627fcd134a79e5cb6190caeb64a6ddf69907ce9dd1cb43e5ecc9712b9",
-  "ready_task_output_plan_fingerprint": "a60973e627fcd134a79e5cb6190caeb64a6ddf69907ce9dd1cb43e5ecc9712b9",
+  "exploration_output_plan_fingerprint": "df5bd02848ab467a883d4fc343438f137c430c400b8eddca0c049189b8a6eb0c",
+  "ready_task_output_plan_fingerprint": "df5bd02848ab467a883d4fc343438f137c430c400b8eddca0c049189b8a6eb0c",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

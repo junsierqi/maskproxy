@@ -1,14 +1,14 @@
 # 安全设计与部署边界
 
-> Frozen dev20 / SDK80: TASK172 installed Windows15/Linux12 and native UDP component passed.
-> Latest frozen installed dev20 / SDK80 passed TASK172 component acceptance.
-> Latest installed cohort: TASK172 Windows15/Linux12 plus native UDP; full VPN remains incomplete.
-> Full VPN and MB-4 completion remain unverified; historical TASK results retain their scope.
+> Latest frozen installed dev21 / SDK81: TASK178 Windows16/Linux13 passed.
+> Actual installed Windows CLI/SDK policy refusals, TPM retirement and native WFP6/7 passed.
+> Full VPN and MB-4 remain incomplete; historical results retain their scope.
+> See [dev21 installation evidence](desktop-package-dev21.md).
 
 TASK177确认旧Windows公开入口缺少全新状态的方案1激活检查，故dev21开发源码
 在connect/recover的CLI构造及SDK锁/状态访问前固定拒绝，不能由环境/参数绕过；
 旧记录保留，Linux及非网络入口不变。组件TLS/UDP通过不授权正式网络激活。
-旧dev20安装包不含此修复，后续安装替换必须单独验收。详见[入口边界与证据](windows-controller-policy-gate.md)。
+旧dev20安装包不含此修复；后续TASK178已单独验收新dev21安装包。详见[入口边界与证据](windows-controller-policy-gate.md)。
 
 TASK164 / REQ164 accepts new immutable dev18 SDK78/package80 in
 `desktop-package-t164-dev18-d38ef6fb94`. Wheel83/sdist88 match accepted

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 incomplete, TASK177 sourcefixaccepted; newdev21installedreleasepending
-- Next gate: Pinnew103source and controlledmetadata/old82copiedhistory, freeze83 and verifyactualinstalledgate withsameoriginalsecurity/resourceconstraints
+- Current focus: MB-4 integrated client lifecycle still incomplete
+- Next gate: Installed dev21 scoped acceptance passed; fullVPN activation remains gated on reliable ownership and recovery
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-177 REQ-177 requirements acceptance matrix/fourteenfile plan: source Controller clearjournal stillreacheslegacyTAP/fullsnapshot path, no strategy1readinessgate. ChoosefixedWindowsCLIbeforeconstructor andSDKbeforelocks guard, no bypass. Advanceonlycurrentcontroller/README/pyproject dev21source, preserveoldcopied82/archive/installed80/other79SDK; dedicatedfreshstate/Linuxfakepositives/AST/nativeWin13embeddedcode guardproof and93pins/92_41finally, explicit18legacyWindowscompositionskip notweakeningLinuxassertions. Reviewthenfocusedlocalcommit and178newinstalledrelease planned. | REQ-177 |
-| Implementer | TASK-177 REQ-177 READY_TASK_OUTPUT_ID continuous-hardening-r871-20261215074817; PRE_EDIT_OK_ID continuous-hardening-preedit-r871-20261215074919. Implemented fourteen scoped files: Controller platform policy helper andthreeentrypreflights, stableEnglisherror; added ten dedicated tests, dev21 metadata/README,18explicitWindowslegacydecorators/two rootentries andnewQA/audit/externaldocs. PreservedCRLF/old82copiedarchives/installed80/other79SDK/173relay. Created actualfixednewcontrollerembeddedoriginalJob with93pins andold80dependencies; repaired only QAGitpath/missingimport/generateddefinitioncoverage. No fullVPN/installedrelease/coreactivation/push. | REQ-177 |
-| Validator | TASK-177 REQ-177 source-only ran test_windows_controller_gate.py10, test_controller.py TapStatusDispatchTests CoreStopTests LoopTests28, oldrelay34/UDP24/builders11 allpass0skip. Legacy18Windowsnetworkcompositioncases explicitlyplatformskip, notexecutedfullsuite/hardwareHOLD. Ran qa_task177_windows_gate.py --self-test6models0skip andscopedRuff/format/rootPS_Bashsyntax/gitdiffcheck pass. Ran build/task177-final-check.py source103/SDK81/old82copiesarchives/history/controlledmetadata/oldCRLF/narrowControllerAST/Linuxsame/18originalmethodassertionsunchanged/exactexecutedLF_AST3/196links pass. fixture-only2c686d81d9 monitoredoriginalcoordinator0: actualWindowsCLI4/API2stablepolicyrefusals, afterimportDLL_socket_POpenattempt0/signalsrestored, embeddednewcontrollerbf1c3 withold80dependencies, originalchild0normalJob before93pins/header8925. Old92_41bothsuccessandfailedfinallyexact, noinstalleddev21/controllerfullVPN orold169retirement proof. | REQ-177 |
-| Reviewer | TASK-177 REQ-177 same-agent review by root, no independent reviewer. Checked Implementation Quality Contract/14file scope/fresh-statecounterexample/guardbeforeconstructor_andlocks/noenvbypass andprivacy. Considered the obvious better alternative: a smaller, simpler fixedthreecallpublicgate over activatingunfinishednetworkcomponents or addingunsafeoptinflags; selected. Registration/status/help/TAPinspection/Linuxpositivefake dispatch andASTremainingbodies preserved,18Windowslegacycompositions explicitnotfakepassed, applicable28pureoldmodels unchanged. Olddev20copied82/archive/installed80 remainimmutable, onlyauthorizedcurrentcontroller/README/pyproject newdev21; oldcurrentbytefacts expectedrefuse, stagedembeddednativeproof notinstalledfix. Actual4CLI2SDK/0effects/originalJob93pins/old92_41 andsource10+6models meaningful; QAsourcefailures preserved andnewgenerateddefinitionmodelcatchesmissingimports. Sourceandinstalledboundary prominent, properfuture178actualdev21installation needed. Approvedfocusedlocalcommit after exactstage/secret/indexchecks, fullMB4/recovery/protocols remain. | REQ-177 |
+| Planner | TASK-178 REQ-178 requirements acceptance matrix/ninefiles plan: pin177source103 andnewcontrollerbf1c3/173relay, oneREADMEsourcefreezeclarification beforeSDK81/package83freeze; no SDK/test/version/rootchecks changes. Fresh172namespace exactknowncountAST80_81/82_83/99_103 only, unchangedNATIVE_DURABLE/capsule20/196608/security/resources. Newactualinstalled __main__ policycontract addsWin16/Linux13 incl4CLI2SDKrefusals/help/Linuxnoop/8relayinvalid/noeffects, oldTPMkeys/WFP6_7/37runtime/92_41/168dataresourceboundaries preserved. Namedmodels/source/code/origin/finally checks andimportantlocalcommit planned, no fullVPN/deployment claim. | REQ-178 |
+| Implementer | Implemented nine scoped files for TASK-178 REQ-178. READY_TASK_OUTPUT_ID continuous-hardening-r875-20261215081240; PRE_EDIT_OK_ID continuous-hardening-preedit-r875-20261215081321. One prebuild README clarification, immutable dev21 SDK81/package83/source103 build desktop-package-t178-dev21-db41dee30a, isolated QA namespace and actual installed module entrypoint mode, five external documentation files. Original cohort task178-684355c78a coordinator0; no frozen83 input edits. Original native fixtures, limits, old copied82 and archives preserved; no fullVPN activation/push. | REQ-178 |
+| Validator | Validated TASK-178 REQ-178 with commands python .idea-to-code/continuous-hardening/artifacts/qa_task178_package.py --self-test (19), python scripts/build_desktop_test.py (11), scoped Ruff check/format and python build/task178-final-check.py. Inspected actual original coordinator exit0/log build/task178-package-1797322948218.log and artifacts/task178-684355c78a/result.json: Windows16/Linux13 all81origins, approved offline dependencies, two TPM keys retired. Actual installed __main__ Windows4CLI/2SDK policy refusals/help0/Linuxnoop/8invalidrelay/0audited attempts. Original WFP6empty7durable, force SQLactive/codeNone, rootpins6/open32 preserved; old92/41 equal inner/outer finally. Source103/frozen83/copied82/history/4executed AST/205links pass. Linux35checks peak62155490/minroot235278336/minscratch1942425600/minmem2544070656. QA ff04fa8ef37fe90bbad0274817292a343cd0187d6f337e76f7922eba084a6c93. Fullroot/nativeHOLD/fullVPN/reboot/publication unverified. | REQ-178 |
+| Reviewer | Reviewed TASK-178 REQ-178 Implementation Quality Contract by same-agent review; no independent reviewer. Considered the obvious better alternative: a smaller, simpler reuse of accepted172 installer plus one installed policy mode; selected that over a new installer, dependency upgrades or activating unsafe network paths. Inspected generated AST/count seams, original WFP fixture bytes, frozen83/copied82/history, real installed __main__ and strict policy logs versus model provenance. Final checker confirms source103/origins/keys/native6_7/92_41/resources/executed4scripts/205links. Corrected current external docs stale pending-install sentences; frozen README unchanged. Wrong hash and effect guards refuse, force never becomes zero/closed; previous native socket/core experiments remain historical. QA raw artifacts stay ignored; source local checkpoint is not evidence backup. MB4 fullVPN/recovery/route/DNS and MB5 common protocols remain open, no publication or live vulnerability clearance claim. No unresolved defect in this scoped installed milestone; continue main delivery after focused local commit. | REQ-178 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -15708,4 +15708,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-177 Windows public network activation gated in dev21 source: REQ177 stableWindowsconnect_recoverpreflightbeforestate/locks, preservedLinuxnonnetwork, dev21source81 andexplicit18legacyWindowscompositionplatformskips, source/nativeproof/docs; verified: source-only:10gate28pureController34relay24UDP11builder6QA models0skip, scopedRuffformat/rootPS_Bashsyntax/gitdiffcheck/source103SDK81/old82copiedarchiveshistory/narrowAST/Linuxremainingbodies/18legacyassertionsunchanged/CRLF/196links pass. fixture-only actual2c686d81d9 originalcoordinator0, Windows4CLI2SDKpolicyrefusals/0DLL_socket_Popenattempts/signalsrestored, fixedembeddedcontrollerbf1c3+old80deps, child0normalJobbefore93pins/header8925; old92_41successandfailedexact. Failed248/newgenerateddefinitiontest preserved, nooldinstalleddev21/fullVPN/hardwareHOLD/169retirement claim.; gate: pass
 - Covers: REQ-177
+
+### 2026-12-15T08:11:57+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r871-20261215081157: new-related-scope TASK178 immutable dev21 installed Windows policy fix and SDK81
+
+### 2026-12-15T08:11:58+00:00 - requirement-add
+
+- Detail: REQ-178: MB4 immutable dev21 SDK81/package83 fromaccepted177source103, actualfresh installedWindows16/Linux13 modes including genuineinstalled __main__ help/Windows4networkrefusals+2SDK/0nativeattempts/Linuxnoop and8invalidrelayconstructors. Preserveold17282copied/archive/installedbytes, fixed20WFPcapsule/runtime37/6empty7durable/92_41guards/TPMkeys/168dataresources; no fullVPN/publication/globalinstall.
+- Covers: REQ-178
+
+### 2026-12-15T08:12:35+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T08:12:37+00:00 - role-planner
+
+- Detail: TASK-178 REQ-178 requirements acceptance matrix/ninefiles plan: pin177source103 andnewcontrollerbf1c3/173relay, oneREADMEsourcefreezeclarification beforeSDK81/package83freeze; no SDK/test/version/rootchecks changes. Fresh172namespace exactknowncountAST80_81/82_83/99_103 only, unchangedNATIVE_DURABLE/capsule20/196608/security/resources. Newactualinstalled __main__ policycontract addsWin16/Linux13 incl4CLI2SDKrefusals/help/Linuxnoop/8relayinvalid/noeffects, oldTPMkeys/WFP6_7/37runtime/92_41/168dataresourceboundaries preserved. Namedmodels/source/code/origin/finally checks andimportantlocalcommit planned, no fullVPN/deployment claim.
+- Covers: REQ-178
+
+### 2026-12-15T08:12:41+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r875-20261215081240
+
+### 2026-12-15T08:12:43+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-178; ready_output=continuous-hardening-r875-20261215081240
+
+### 2026-12-15T08:13:17+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r875-20261215081317 for TASK-178
+
+### 2026-12-15T08:13:19+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r875-20261215081319: agent owns TASK-178
+
+### 2026-12-15T08:13:21+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r875-20261215081321 for TASK-178
+
+### 2026-12-15T08:27:00+00:00 - role-implementer
+
+- Detail: Implemented nine scoped files for TASK-178 REQ-178. READY_TASK_OUTPUT_ID continuous-hardening-r875-20261215081240; PRE_EDIT_OK_ID continuous-hardening-preedit-r875-20261215081321. One prebuild README clarification, immutable dev21 SDK81/package83/source103 build desktop-package-t178-dev21-db41dee30a, isolated QA namespace and actual installed module entrypoint mode, five external documentation files. Original cohort task178-684355c78a coordinator0; no frozen83 input edits. Original native fixtures, limits, old copied82 and archives preserved; no fullVPN activation/push.
+- Covers: REQ-178
+
+### 2026-12-15T08:27:21+00:00 - role-validator
+
+- Detail: Validated TASK-178 REQ-178 with commands python .idea-to-code/continuous-hardening/artifacts/qa_task178_package.py --self-test (19), python scripts/build_desktop_test.py (11), scoped Ruff check/format and python build/task178-final-check.py. Inspected actual original coordinator exit0/log build/task178-package-1797322948218.log and artifacts/task178-684355c78a/result.json: Windows16/Linux13 all81origins, approved offline dependencies, two TPM keys retired. Actual installed __main__ Windows4CLI/2SDK policy refusals/help0/Linuxnoop/8invalidrelay/0audited attempts. Original WFP6empty7durable, force SQLactive/codeNone, rootpins6/open32 preserved; old92/41 equal inner/outer finally. Source103/frozen83/copied82/history/4executed AST/205links pass. Linux35checks peak62155490/minroot235278336/minscratch1942425600/minmem2544070656. QA ff04fa8ef37fe90bbad0274817292a343cd0187d6f337e76f7922eba084a6c93. Fullroot/nativeHOLD/fullVPN/reboot/publication unverified.
+- Covers: REQ-178
+
+### 2026-12-15T08:27:56+00:00 - record-V
+
+- Detail: V-TASK178-INSTALLED: Actual task178-684355c78a Windows16/Linux13 coordinator0 monitored through completion. SDK81/package83/source103 frozen; old copied82/archive history and92/41 protections exact. Installed real entrypoint Windows4CLI2SDK refusal/help0/Linuxnoop/8invalidrelay/0audited attempts; TPMkeys2 retired; originalWFP6_7 force SQLactive/codeNone retained. Linux35 checks peak62155490 root235278336 scratch1942425600 mem2544070656. QA ff04fa8ef37fe90bbad0274817292a343cd0187d6f337e76f7922eba084a6c93. Local19models/builder11/Ruff/format/finalchecker205links pass. Firstmodels stale inherited count string fixed exactAST; one local read-only check missing existing Paramiko path retried with existing PYTHONPATH; no dependency install/extra cohort. Component only, fullVPN/MB4 incomplete.
+- Covers: REQ-178
+
+### 2026-12-15T08:28:11+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-178 REQ-178 Implementation Quality Contract by same-agent review; no independent reviewer. Considered the obvious better alternative: a smaller, simpler reuse of accepted172 installer plus one installed policy mode; selected that over a new installer, dependency upgrades or activating unsafe network paths. Inspected generated AST/count seams, original WFP fixture bytes, frozen83/copied82/history, real installed __main__ and strict policy logs versus model provenance. Final checker confirms source103/origins/keys/native6_7/92_41/resources/executed4scripts/205links. Corrected current external docs stale pending-install sentences; frozen README unchanged. Wrong hash and effect guards refuse, force never becomes zero/closed; previous native socket/core experiments remain historical. QA raw artifacts stay ignored; source local checkpoint is not evidence backup. MB4 fullVPN/recovery/route/DNS and MB5 common protocols remain open, no publication or live vulnerability clearance claim. No unresolved defect in this scoped installed milestone; continue main delivery after focused local commit.
+- Covers: REQ-178
+
+## TASK178 immutable dev21 installed SDK81 policy milestone (gate: pass)
+
+- Timestamp: 2026-12-15T08:28:20+00:00
+- Delivered: REQ-178: dev21 SDK81/package83/source103 frozen build db41dee30a; Windows16/Linux13 original installed cohort684355c78a, actual entrypoint policy refusals, original native6_7 and external docs.
+- Verified: source-only19models/builder11/Ruff/format/205links; fixture-only original coordinator0,81origins/2TPMretired/Windows4CLI2SDKrefusals/Linuxnoop/help0/8invalidrelay/0audit effects; old92_41 exact; frozen83/copied82/history; Linux35resourcechecks originalbounds. FullVPN/MB4 incomplete.
+- Next: Review and commit this focused milestone locally, then independently explore the next MB4 integrated Windows network ownership/forwarding requirement; do not request continue or bypass public gate.
+- Covers: REQ-178
+
+### Verification - TASK178 immutable dev21 installed SDK81 policy milestone (gate: pass)
+
+- Timestamp: 2026-12-15T08:28:20+00:00
+- Verified: source-only19models/builder11/Ruff/format/205links; fixture-only original coordinator0,81origins/2TPMretired/Windows4CLI2SDKrefusals/Linuxnoop/help0/8invalidrelay/0audit effects; old92_41 exact; frozen83/copied82/history; Linux35resourcechecks originalbounds. FullVPN/MB4 incomplete.
+- Covers: REQ-178
+
+### 2026-12-15T08:28:20+00:00 - checkpoint
+
+- Detail: TASK178 immutable dev21 installed SDK81 policy milestone: REQ-178: dev21 SDK81/package83/source103 frozen build db41dee30a; Windows16/Linux13 original installed cohort684355c78a, actual entrypoint policy refusals, original native6_7 and external docs.; verified: source-only19models/builder11/Ruff/format/205links; fixture-only original coordinator0,81origins/2TPMretired/Windows4CLI2SDKrefusals/Linuxnoop/help0/8invalidrelay/0audit effects; old92_41 exact; frozen83/copied82/history; Linux35resourcechecks originalbounds. FullVPN/MB4 incomplete.; gate: pass
+- Covers: REQ-178
 

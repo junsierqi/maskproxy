@@ -1,11 +1,11 @@
 # 开发与验证
 
-> Frozen dev20 / SDK80: TASK172 installed Windows15/Linux12 and native UDP component passed.
-> Latest frozen installed dev20 / SDK80 passed TASK172 component acceptance.
-> Latest installed cohort: TASK172 Windows15/Linux12 plus native UDP; full VPN remains incomplete.
-> Full VPN and MB-4 completion remain unverified; historical TASK results retain their scope.
+> Latest frozen installed dev21 / SDK81: TASK178 Windows16/Linux13 passed.
+> Actual installed Windows CLI/SDK policy refusals, TPM retirement and native WFP6/7 passed.
+> Full VPN and MB-4 remain incomplete; historical results retain their scope.
+> See [dev21 installation evidence](desktop-package-dev21.md).
 
-当前开发源码为TASK177 dev21/SDK81，尚未生成/验收新版安装包。Windows正式
+当前源码为TASK177 dev21/SDK81；TASK178已完成新安装包组件验收。Windows正式
 connect/recover因方案1完整网络生命周期未接入而在状态访问前拒绝；不提供绕过
 参数。原dev20构建副本/归档/安装SDK80保留原字节，属于历史安装结果。运行
 `python clients/desktop/test_windows_controller_gate.py`检查入口策略；实际源码

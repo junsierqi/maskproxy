@@ -1278241,6 +1278241,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278292,27 +1278293,27 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: ActualController.connect/recover stillreachlegacyWindowsTAP/fullsnapshotnetworkpath onclearjournals. Newcomponents areinactive, strategy1notintegrated; no fresh-state readiness gate exists. Existingoldpendingguards do notprotectfreshinstallations.
+- Trigger: TASK177 sourcefixcommitted0f3109f andstagedactualWindowsgate passed; latestinstalleddev20stillSDK80withoutfix, and173relay notyetinstalledasSDK81.
 - Constraints:
-  - Preserveolddev20immutablecopied82/archives/installed80 and175/174evidence, oldguards/records/169unknown. Explicitly advance currentdevelopmentmetadata todev21 andeditonlycurrentcontroller/README/pyproject; this isnewsource, notoldfrozenartifact rewrite.
-  - No environment/flag bypass, no OSnetworkexecution innewtests, no controllerforeigncleanup orhardwarefakeacceptance. Linux/nonnetworkcommands unchanged.
+  - Pin177audit/source103/metadata/rootchecks/controllerbf1c3/173relay exact; onlyREADMEone sourcefreeze-status clarification permitted beforebuild, all83inputs freezeafterbuild. Preserveold17282copied/archive/installed80 andallhistoricalpackages.
+  - Originaloffline4dependencywheels/vendor37/20sourceWFPcapsule/6empty7durable/guards92_41 and168explicit /data identity/boot/mount/root192MiB/scratch1GiBadmit768MiBongoing/128MiBobservedbudget unchanged. No localnative/socket/core/network/driver/globalinstall orcleanup.
 - Planned Scope:
-  - Required Now: TASK177 REQ177 Windows connect/recover CLIpreflight beforeControllerconstructor andSDKmethodguardbeforelocks/attrs. StrictstableClientError, existingrecords preserved; sourceversiondev21 SDK81 notyetbuilt/installed. Dedicatedgate/source/legacytestboundary evidence and actualWindowsoriginalJob embeddedfixednewcontroller CLIrefusal withoutDLL/socket/Popen effects.
-  - Deferred: SafeWindows networkintegration/productiondevice/corefullVPN, newdev21packageinstalledacceptance in178scope, MB5-9.
-  - What READY Will Cover: Fourteen source/test/metadata/rootcheck/QA/audit/docs files, newprivateQA andlocalreviewedcommit. Old80SDKfilesexceptcontroller unchanged, metadataadvancecontrolled, no productnetworklaunch/recovery.
+  - Required Now: TASK178 REQ178 newdev21SDK81/package83/wheel86sdist91/source103, actualfreshWindows16/Linux13 withnewinstalledpolicycontract real__main__ entrypoint plus8invalidrelayctors andsameold15/12components/TPM/nativeWFP/guards/resourceproofs.
+  - Deferred: Genuineinstalledrelaypacket/coreTLS repetition (unchanged173/175bytes), productionnetworkintegration/device/billing/fullVPN/MB5-9.
+  - What READY Will Cover: NineREADME/QA/buildmanifest/externaldocs files andfreshprivateinstalledfixtures; no SDK/test/rootscript/version edit andno frozeninputeditafterbuild.
 - Options Considered:
-  - Option A: LeavefreshWindowslegacyconnect/recoverenabled becauseold85guardpending; rejected sourceentry lacksglobalpolicygate.
-  - Option B: Integrateunfinishedcomponents oradddevelopmentbypassflag; rejected violatesselectedstrategy1 andallowsunsafeactivation.
-  - Option C: FailclosedpublicWindowsnetworkentrypoints, preservenonnetwork/Linux andreplacelegacytestassumptionswithdedicatedgatecases; selected.
+  - Option A: Claimolddev20installedfixfromembedded177proof; rejectedfalseprovenance.
+  - Option B: Overwriteoldpackage/currentoldmetadata acceptance; rejectedimmutablehistory.
+  - Option C: Newrevieweddev21freeze, fresh16/13installedparity andactualinstalledentrypointgates witholdsecurityresourcecontracts; selected.
 - Decision:
-  - Chosen option: C, explicitWindowsnetworkpolicygatebeforestate/effects.
-  - Decision reason: Fixesactualentrypointgapwithoutpretending176baseline/175coreproofiscompletehostnetworkownership.
-  - Rejected options: Silentfallback/deletingoldguards/newrootescape, route/DNSwrites, flag/envallowoverride orrewritingoldacceptedartifacts.
-  - Unverified items: Newgate/source/nativeCLIproof/dev21buildnotexecuted; fullsafeWindowsconnection/recovery and169localretirement remainunverified.
+  - Chosen option: C, freshimmutableinstalledfix withstrictlineage.
+  - Decision reason: Deliversactualdistributionbytesforimportantpublicentrypointfixandnewrelaymodule withoutglobalhosteffects.
+  - Rejected options: Mutateoldhelpers/globalnamespace, numericstringsubstitution196608damage, installedclaimfromsource, weakerACL/guards/resources orfalsefullVPNsuccess.
+  - Unverified items: Newbuild/installed16_13/TPM/nativeWFP andentrypointproof pending; productionconnection/fullVPN/old169local remainunverified.
   - Decision adequacy:
-    - Alternatives checked: Onepureplatformguard calledbyCLIandbothSDKmethods, stableerror beforeconstructor/networklocks, noteditinglegacyjournal/adapter/providerinternals.
-    - Why selected path is better under current constraints: Smallproductionfix andmeaningfulfresh-state refusal coverage, nosafetyassertion orlimitrelaxation.
-    - Not-proven-optimal boundary: Gateprevents publicentrypointactivation, notOSsandboxagainstadmins/privatehelpercalls; stagednativeproof isnotnewinstalledrelease.
+    - Alternatives checked: Freshnamespace actual172nodes/functions/main AST with exactly80to81/82to83/99to103 integer countpositions and178names, fixedNATIVE/DURABLE_NATIVE bytes untouched. Newmode usesrunpy installed __main__ withcapturedSystemExit, no productfakeconstructors.
+    - Why selected path is better under current constraints: Exactoldinstalledorigin/dependency/native/runtime/private/resource checks plusone no-effects policyrun, no newinstallerframework orTLSretestcodepathchanges.
+    - Not-proven-optimal boundary: Componenttestinstall isnotproductiondeployment, guards/observedresource limitsnotOSquota, newinstalledentrypointrefusalnotfullWindowsnetworkreadiness.
 
 ## Task Classification
 
@@ -1278870,6 +1278871,13 @@ Adddedicatedfake-onlytests WindowsSDKentry on__new__object/CLIbeforeconstructor/
 NewQAprotectssource103/old82copied/history/controllednewmetadata andactualWin85originalJob usingapprovedinstalled13interpreter/old80dependencybytes plusfixednewcontrollercode embeddedinoriginalpinnedscript (clearlynotnewinstalledcontroller). CurrentcontrollerstoredSHA/codebound toscript; noarbitrarycallerload/sourceexecutorproduct. Actualmainconnect/recoverwithvalidanduntrustedpatharguments returnsstablepolicy1beforeconstructor, SDKmethodsrefusebeforeattrs, afterimportnativeeventauditDLL/socket/Popen attempts0; nohostnetwork/nativekeyeffects. Originalouterchildexit0/normalJobbefore93source/script/root/interpreterpins, oldWindows92/Linux41before/finallyexact. NooriginalLinuxpeer/networktrafficneeded. StrictJSONconsumer/count/hash/schema/AST/caps/refusalmodels beforetargetrun; preservedfailures. Thenexternaldocs/ledger/sameagentreview/localGitcommitfocusedsourcefix, stageexplicitfiles+ledgeronly withbyteparity/knownsecretscan. Newinstalleddev21validation separate178, notpretendoldinstalledclientcontainsgate.
 
 | REQ-177 | FreshWindowscannotactivateunintegratednetworkpath | CLIbeforeconstructor/SDKbeforelocks/refusalnative | NotcompleteWindowsnetwork orOSsandbox | Fourteenfiles/newQA/localcommit | Oldinstalled80+fixedembeddednewcontroller | Flags/env/privateargs/unknownorigins refuse | Stableexit1/noprobe | Oldrecords/artifactspreserved | OriginalJob93pins | No errorprivateecho | Source/nativeclearlyscoped | dev21sourceonly, installedfixpending | source-only, fixture-only |
+
+### REQ-178 / MB-4 immutable installed dev21 SDK81 and policy gate
+Pin177QA95f2bde170c8fc720040484938dc2fba7f9d3d62d825594e8387e481c542d861/auditfa8647a07921bb62f0f89b0fdbe51f5c1ed51363096ba6724c34a83bcd4434c5, source103/controllerbf1c3/otherold79SDK/173relay/test andcurrentroots exact. Currentversion0.1.0.dev21already177, no version/source/test edits. ReviewREADMEonly replace Current source hasSDK81 opening withexplicit At source freeze wording/lateracceptance externaldocs, knownnarrowdelta fromGit0f3109f; freezeall83afternewbuild. NewexclusiveSDK81/package83/wheel86sdist91/source103 manifest, old172copied82/current81nonmetadataolderinputs/archives/history immutable. Neverrunoldcurrent82checkerthenreinterpretintentional177source/metadata advance asolddefect.
+Fresh172namespace/nodes actualASTreuse exactcountinteger80to81/82to83/99to103 onlyrecordedfrozen/verify_proofs/_installed_host/_build_impl/SourceModels countsites, exactnamespaced178/dev21strings, SETUPoneSDK80to81 andINSTALLversionreplacement, CHECKER addonepolicycontractmode andactual old81sourcehashverify/policy_moduleorigin. Do notchangeNATIVE/DURABLE_NATIVE/capsule20/196608/15sstartup10sterminal/backend/nativeproofcode oroldmoduleglobals. Addone mode policy-gate-contract afterfullinstalled81origin/dependency checks: actualinstalledcontrollerandrelaymodulehashes, runpy.run_module(maskproxy_device,run_name=__main__) fromrealinstalled__main__.py withactualsys.argv restored; Windows4connect/recoverentrypoint refusals exactJSON1/noinputecho beforeconstructor plus2SDK refusals, actualhelp0; Linuxactualpolicyhelpernoop and__main__help0 (notrealconnect). No productconstructor mock inactualWindowsmode. Eightinvalidrelaycoreports refusebeforeeffects/emptyownerregistry, source-path/hash/type/consumer/auditcounterexamples, nativeeffectattempt0 (DLL/socket/Popen/SQLite/mutationblock activeonlyafterimports; readonlyentrypointcode reads allowed). Returndetachedpublicproof andmode0; rejection1isexpectedCLIbehavior notcheckerfailure orauthsuccess. Dedicatedmodelgeneratedbranch andwrongsourcehash refusebeforeeffects; preservealloldmodeproofs/newcountWin16Linux13 andTPMfixturekeysretired.
+Actualfreshinstalled16/13 fromapprovedoffline4wheels andnewpublicarchives outsidecheckout, exact81allmoduleorigins/prepostmembers/dependencies/entrypoint/privateACL/toolingtrust. ExistingWin37vendor/WFP20source/6empty7durable cases andforcedSQLactive/codeNone/noengineclose semantics unchanged; originalJobs/children/rootreadpins order andno foreignclosures inferred. Selected92Windows41Linux before/finally exact, no oldlog/guardreset/reboot/dependencyupgrade. Linuxnewexclusive /data scratch exact168approvedidentity/boot/mount/parentmode no newmount/globalpkg orcleanup; originalroot192MiBreserve/scratch1GiBadmit768MiBongoing/memorycaps/observed128MiBbudget unchanged, recordactualresourcecount/peaks/minima notOSreservation. Preservefailures/resourceadmissionrefusals anddo notfallbacktmpfs orpruneolddata. Local sourceQA/models/builder11/Ruff/AST/docs, actualinstalledproofs/originalcoordinator0 andsource/artifactrechecks finally thenexternaldocs/ledger/focusedlocalcommit. NoSDK83freezeeditafterbuild, no newinstallednativepacket/TLS/devicebilling/fullVPN/productiondeployment claim.
+
+| REQ-178 | InstalledpublicWindowsfix | New83/source103/SDK81/wheel86sdist91/Win16Linux13 | Nooldpackageoverwrite/sourceasinstalled | Ninefiles/newprivatefixtures | Approvedoffline4/37/20capsule | Wrongorigin/hash/mode/type/CLIcode rejects | Originalcaps/deadlines/resources | Oldcopied82/archivespreserved | OriginalJobs beforepins/TPMkeysretired | Unknownnotzero/forceSQLactive | Actualinstalledentrypoint/evidence | ComponentinstallnotfullVPN | source-only, fixture-only |
 ## Design
 
 
@@ -1278971,6 +1278979,8 @@ TASK175 operative fixedWindowsmanualmode: exactoptions3259 sets implicitDHCP5sde
 TASK176/REQ176 exact-byteGitcheckpoints. Threepolicyfiles: -text stopsautomaticnewlineconversion while retainingnormaldiff, pngbinaryunchanged; AGENTS/developmentrules persistuser monitoringandpostreview importantnode localcommits. No app/frozen82 edits. Explicitallowlist source/docs/ledger stage afterknownsecret/privatePEM/contextscan andreview; excludedlocal/ignoredartifacts/build/data/secrets retainedoutsideGit. Verifyrawstagedblob equalityallselectedfiles+oldfrozen82/current173 andhistory, commitcurrentincompletebaselineusingexistingidentity. No fullrootnativecheckclaim, no push, releaseorallacceptance assertion. Commitreceiptstoredledgernextnode without selfreferentialcommitID. Every futureimportantnode runrequiredvalidation/review thencommitbeforemovingon; monitororiginalresources<=30sec polling/progress60sec throughterminal/diagnosis, none leftunobserved.
 
 TASK177/REQ177 onefixed require_network_policy() platformguard, no readinessconstant/configbypass. CLIchecksconnect/recoverinsidetrybeforeconstructingController, APIconnect/recoverbeforeanyattrs/locks. FixedEnglishClientError/JSON1/signalsrestored, nonnetwork/Linuxunchanged. Currentcontroller+README+pyproject authorizednewdev21source, preserveold82copied/archives/installedbytes andallother79SDK. SourceSDK81/new83packagepending178, QAnew103pinsnewtest_controller aswell. Newtest purefakes/norealAPIeffects coversWindowsbadprivatepaths/freshstate/env/mainAPI andLinux/nonnetworkpositives; old18Windowslegacycompositioncases explicitskip/Linuxunchanged, no bypassassertions. QAactualapprovedWindows13/oldinstalled80dependencies originalJob/93pins fixednewcontrollerembeddedinoriginalpinnedscript/knownSHA notarbitrarysourceAPI orinstalledfix. AfterimportauditdeniesDLL/socket/Popen andactualCLImain4plusSDK2 stableguardbeforestate, originalchild0/Jobbeforepins/old92_41finally; pureconsumer/source/oldASTbodychecks/models. Existingtap/corestop/loop plus34relay24transport11builder regression, rootchecksentryone/docs sourceinstalledscope. Actualnetwork/table/profile/key/journalactivitynotrun. Preservefailedcohorts/old169unknown, focusedlocalcommit afterreview, then178installedrelease beforeproductionnetworkintegration.
+
+TASK178/REQ178 immutable dev21SDK81/package83 from177source103/controllerfix+173relay. READMEoneprebuildsourcefreeze-statusclarification from0f3109f thenfreeze83; preserveold172copied82 andarchives/history. Cloneactual172nodes/SourceModels/UDPModels/main innewnamespace, exactcountAST80to81/82to83/99to103 knownpositions andnames178/dev21; neverNATIVE/DURABLE_NATIVE/capsule20/196608/deadlines edits. NewCHECKERpolicycontract registeredonce andmodesappendonce ->Windows16/Linux13. Afterall81/dependencyoriginverification, actualinstalled controller/relaymoduleSHA and__main__.py runpy entrypoint (no fakeproductcontroller) Win4CLI1+2APIpolicyerrors/help0, Linuxnoop/help0;8invalidrelaycoreports noeffects/ownersempty; nativeeventauditafterimports/allowreadonlycoderun, argv/signalrestore/publicsummary. Generatebranchmodels/wronghash andsource/types/audits refusals, preserveold17modelsemantics andall15/12componentcases/TPM/Win6+7nativeWFP/approved37vendor20capsule. Exactoldguards92_41finally/resourcesLinuxexplicit168dataRootidentity/boot/mount/strictmode/numericalbounds, originaljobs/keys/runtimepins andunknownforcedstates. Actualnewinstalledall81origins16/13proofs/coordinator0/frozen83source103/history/failedcontexts/sourcefinallychecked; externaldocsafterfreeze andlocalcommit. No newgenuineinstalledpacket/TLS/fullVPN/manager/device/accounting/productioninstall inference.
 ## Implementation Plan
 
 
@@ -1307531,3 +1307541,37 @@ Done Criteria:
 Planned Verification:
 - source-only: python clients/desktop/test_windows_controller_gate.py; python clients/desktop/test_controller.py TapStatusDispatchTests CoreStopTests LoopTests; python clients/desktop/test_windows_udp_relay.py; python clients/desktop/test_windows_udp_transport.py; python scripts/build_desktop_test.py; newQA--self-test/sourcehash/AST/rootsyntax/Ruff/docs/explicitGitstage.
 - fixture-only: genuineWindows13originalJob with80installeddependencies+fixedembeddedcontrollernewsource, actualCLI/APIgate noeffectaudit andoriginal93pins/92_41finally; notinstalleddev21/fullVPN.
+
+### TASK-178: Deliver immutable installed dev21 SDK81 and Windows policy gate
+Covers: REQ-178
+Gate Status: READY
+Files:
+- clients/desktop/README.md
+- .idea-to-code/continuous-hardening/artifacts/qa_task178_package.py
+- .idea-to-code/continuous-hardening/artifacts/task178-build.json
+- .idea-to-code/continuous-hardening/artifacts/task178-source-manifest.json
+- docs/desktop-package-dev21.md
+- docs/device-client.md
+- docs/development.md
+- docs/security.md
+- docs/windows-network-execution.md
+Execution Details:
+- ReviewoneREADMEfreeze-statusclarification, pin177source103/newmetadata andold172copied82/history; clone172actualASTfunctions/newnamespace andnewinstalledpolicycontract models, freezeexclusive81SDK/83inputbuild.
+- Run actualfreshWindows16/Linux13 withtrueinstalled__main__entrypointpolicyproof, sameoldcomponents/TPMkeys/6empty7durableNativeWFP/37vendor/20capsule/oldguards/resources/originchecks, archivefailures andsourcefinally.
+- Verifyall83frozen/executedcode/publicproofs andexternaldocs/ledger/review/localcommit; nevereditfrozenREADMEafterbuild.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify qa_task172_package.py actualnodes/revised/main/install contracts and177source_facts/audit; oldSETUPcount80,CHECKERmodes/native6_7/finiteUDPcontracts/private/runtime/resourcepatterns. Run python qa_task178_package.py --self-test and python scripts/build_desktop_test.py.
+- Assumption Handling: Verify installeddev21notembedded177/oldinstalled20, all81origins/new83 frozen beforeactualrun; READMEexplicitatfreeze notretroactiveacceptedstatus; componentnotfullVPN/release/OSresourcequota.
+- Scope Boundary: Verify ninefiles only, oneREADMEclarificationbeforefreeze; no SDK/test/version/rootcheck/nativecapsule/core/dependency/hostpolicy changes, no sourceeditsafterfreeze.
+- Real Path / Mock Policy: Verify actualfreshinstalledWindows16/Linux13 withrealinstalled__main__entrypoint Win4CLI2SDKrefusals/help0/Linuxnoop; generatedbranchmodels notsubstitute. OldCNG/WFPnative/originalclosures separatelyretained, no packet/TLSfullVPN claim.
+- Regression Surface: Verify python qa_task178_package.py --self-test old17plusnewbranch/wronghashmodels, python scripts/build_desktop_test.py11, ASTcountseams/source103/83history/checker/oldNATIVE_DURABLEbytes unchanged, actual16/13modeproofs/keys/native6_7/resources/finally.
+- Security/Safety Notes: Verify privatecontextsstdin/memory andapprovedoffline4/vendor37; strictACL/codeorigins/originalJobs/rootpins/TPMfixturekeyretirement/old92_41, Linux168filebackedroot192MiB/scratch1GiB768MiB/128MiBbounds unchanged; no destructivecleanup/globalinstall/push.
+- Shortcut Risk Check: Verify exactintegerAST notnumericstringsubstitution/globalmonkeypatch, runpyinstalledentrypoint notmockWindowsgate, restoreargv/signal anddo notacceptCLI0as policyrejection; no READMEeditafter83freeze orpermissivecapacityfallback.
+- Reviewer Must Verify: Verify Implementation Quality Contract andsmaller172reuse/newpuremode over newinstaller/coreactivation; actualorigin/keys/native6_7/guards/resources/results versusmodelboundaries, frozen83/copiedold82 andfocusedlocalcommit.
+Done Criteria:
+- Newimmutabledev21SDK81/package83/wheel86sdist91/source103 fromaccepted177sources, oneprebuildREADMEclarification andno later83inputedits; oldcopied82/archives/history unchanged.
+- Source/generatedmode/consumer/models/builder11/Ruff/AST/caps/docs pass, no predecessor mutation or nativecapsule/security/resourcechanges.
+- Actualinstalled16/13 complete81origins/proofs/keys/newentrypointWin4CLI2SDKrefusals/help0/Linuxnoop/8relayinvalid/noeffect, originalnativeWFP6_7/Jobs/pins/92_41/resources/coordinator0 pass; explicitcomponentnotfullVPN scope andlocalcommit.
+Planned Verification:
+- source-only: python .idea-to-code/continuous-hardening/artifacts/qa_task178_package.py --self-test; python scripts/build_desktop_test.py; scopedRuff/format/AST83_103/oldarchives/nativecapsunchanged/docslinks/indexbytes/knownsecretscan.
+- fixture-only: actualfreshinstalledWindows16/Linux13 withnewpolicycontract real__main__entrypoint andoldTPM/WFP/Job/pin/92_41/Linuxresource proofs; notnewpackets/fullVPN/deployment.

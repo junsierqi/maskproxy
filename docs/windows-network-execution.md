@@ -1,9 +1,9 @@
 # Windows network execution contract under development
 
-> Frozen dev20 / SDK80: TASK172 installed Windows15/Linux12 and native UDP component passed.
-> Latest frozen installed dev20 / SDK80 passed TASK172 component acceptance.
-> Latest installed cohort: TASK172 Windows15/Linux12 plus native UDP; full VPN remains incomplete.
-> Full VPN and MB-4 completion remain unverified; historical TASK results retain their scope.
+> Latest frozen installed dev21 / SDK81: TASK178 Windows16/Linux13 passed.
+> Actual installed Windows CLI/SDK policy refusals, TPM retirement and native WFP6/7 passed.
+> Full VPN and MB-4 remain incomplete; historical results retain their scope.
+> See [dev21 installation evidence](desktop-package-dev21.md).
 
 TASK177 dev21源码对Windows公开connect/recover增加固定前置拒绝，避免空日志
 新状态进入尚未替换的旧TAP/全快照路径。SDK方法也先于锁/属性访问检查；不清旧
