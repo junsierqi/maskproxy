@@ -2183,3 +2183,9 @@ TASK182 / REQ182 工作SDK83新增固定WFP UDP自有缓冲区内存投影，14�
 source109/旧包83输入与历史保持，根入口各注册一次。AppID按路径匹配，批准
 运行时字节不证明会话独占目标；执行器/持久日志/控制器/完整VPN仍待继续。
 见[投影契约、失败修正与证据](windows-wfp-udp-projection.md)。
+
+TASK183 / REQ183 实际Windows85独立SDK C初始化器与staged候选/投影全缓冲区比较
+通过：原始Job0/EOF/正常/关闭前为空，随后94个读句柄关闭，旧92/41一致。
+source109/工作SDK83/冻结包83不变；安装依赖81加两个嵌入模块，不是安装83。
+没有WFP过滤执行或完整VPN验收，继续目标归属/原始执行器/持久日志/控制器。
+见[真实初始化比较和来源](windows-wfp-udp-native-initializer.md)。

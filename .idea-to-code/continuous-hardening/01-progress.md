@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 incomplete; active monitoring and important local checkpoints continue.
-- Next gate: Native runtime/target ownership/durable integration still required; no shared-path activation.
+- Current focus: MB4 incomplete; monitor original results and commit important milestones.
+- Next gate: Exclusive target ownership and durable lifecycle before controller/nativefilter activation.
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-182 REQ-182 requirements and acceptance matrix; same-agent mode, no separate supervisor or subagent. Fixed owned ctypes projection, strict bounds and corruption refusal, pinned SDK compile-only layout, exact source109/frozen83/root deltas; no native execution. AppID path ownership unresolved; actual runtime/install/durable/controller fullVPN remain open. | REQ-182 |
-| Implementer | Implemented ten scoped files for TASK-182 REQ-182: fixed owned ctypes UDP projection/test, exact root registrations, QA/C/audit and three docs. READY_TASK_OUTPUT_ID continuous-hardening-r900-20261215102613; PRE_EDIT_OK_ID continuous-hardening-preedit-r900-20261215103418; earlier source guard 20261215102856, tests guard15103136 and corrected root guard15103151. All tracked edits guarded-apply; ignored QA/C within scoped initial guard. No native execution, frozen83 preserved. Initial pre-lint audit retained; final source audit build/task182-plan/final-audit.json b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1 captures final109. Lint and duplicate root patch correction documented. | REQ-182 |
-| Validator | Validated TASK-182 REQ-182 source-only: clients/desktop/test_windows_wfp_udp_projection.py14, prior intent17, scripts/check_entry_test.py5, scripts/build_desktop_test.py11; all zero skips. Ruff check/format and PS/Bash syntax pass. Independent pinned SDK compile-only C11 W4 WX MT correct0, intentional filter199 static assertion refusal; five GUID header declarations match. build/task182-post-review.py validates final source109/frozen83/history, exact executed QA/final helper and compile logs, docs links and LF/CRLF. Final audit b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1; no link/native/remote/fullroot/install83/VPN acceptance. | REQ-182 |
-| Reviewer | TASK-182 REQ-182 Implementation Quality Contract: same-agent review of complete new module/test/QA/C and exact two root insertions, source lineage and docs. Considered the obvious better alternative: a smaller, simpler fixed inactive representation reusing existing Guid/Blob/DisplayData rather than a generic native filter executor; selected and checked. Conditions use host-order IPv4/port; UINT64 remains pointer variant; all buffers retained and sealed before non-dereferencing observations, malformed pointers refuse. Independent SDK asserts and negative compiler challenge support layout only. Private seals are not hostile-code sandbox; AppID/hash/approved path do not establish exclusive target ownership. Initial audit precedes lint corrections; final audit and executed sources separately checked. Frozen83/history preserved, no raw QA/private data staging. Native initializer/runtime/install83/ownership/durable/controller/fullVPN remain open. Workflow learning: repeatable patch helpers must use pinned baseline to avoid duplicate root insertion; corrected and exact-delta check passes, no skill modification. | REQ-182 |
+| Planner | TASK-183 REQ-183 requirements and acceptance matrix, same-agent mode, no separate supervisor/subagent. Concrete inspected source paths in updated implementation contract; independent SDK fixed initializer, approved85 originalJob before94pins, staged2 modules/installed81, old92_41/source109/frozen83 preserved. No filter execution/install83/fullVPN claim. | REQ-183 |
+| Implementer | Implemented seven scoped QA/C/build/audit/docs files for TASK-183 REQ-183. READY_TASK_OUTPUT_ID continuous-hardening-r905-20261215103804; PRE_EDIT_OK_ID continuous-hardening-preedit-r905-20261215104702; ignored QA/C within initial guard15103850; tracked docs guarded-apply. Fixed independently SDK initialized native buffers and exact staged2/installed81 pinned parent, originalJob/readpipe before94pins, fixed build/import/source context and actual guardfinally. Product/root source109 and frozen83 unchanged. Actual task183-init-ffe93baa16 coordinator0; complete source/provenance/final-check docs retained. | REQ-183 |
+| Validator | Validated TASK-183 REQ-183 source-only: six QA models, Ruff check/format, exact C/header/compiler/UUID/import/build/source109/frozen83/history and build/task183-final-check.py executed source equality/docs119links. fixture-only: actual approved85 task183-init-ffe93baa16 coordinator0, C output968 and full normalized row200/conditions160/blob16/app4/UTF16label60 byte equality, original observed0/EOF/normal/drained/emptybeforeclose then94pins closed; oldWindows92Linux41 before/finally exact. Job terminated property true reflects actual close API despite alreadyempty; not inferred live kill. Audit5e416f3bdfca5f620248031ed0fe3cadc7f0d5f831f54800f2f58fea53586daf. No local native/filter/install83/fullroot/fullVPN acceptance. | REQ-183 |
+| Reviewer | TASK-183 REQ-183 Implementation Quality Contract: same-agent review of actual C SDK initialization, full normalized byte comparison and exact staged modules, original Job actual properties/EOF/94pin order, private runtime/origins and92_41finally. Considered the obvious better alternative: a smaller, simpler memory-only remote initializer instead of activating shared-path filters; selected, no native filter effects needed. C independently uses SDK constants/GUIDs and zeroed memory, not copied product expected bytes; only four checked owned pointers normalized. Compiler/link/import and actual executed source hashes/frozen lineage confirmed. Full source109 unchanged; installed81 plus staged2 is not installed83. Target exclusivity/original engine/durable/controller/fullVPN remain open. Workflow finding: generated ledger update incurred about28k blank-line churn in preexisting1.3million-line active idea file; nonblank historical implementation exactly equal verified with linear check. An unbounded SequenceMatcher diagnostic was interrupted through original session and observed exit1, no native child. Cause/root fix not established; no skill change or historical cleanup. Preserve as inactive improvement candidate rather than claiming product defect. | REQ-183 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -16286,4 +16286,93 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-182 inactive fixed UDP memory projection: Working SDK83/source109 fixed owned-buffer projection, meaningful tests, root registrations, QA/SDK compile-only proof and docs; old frozen83 unchanged.; verified: source-only:14 projection/17 intent/5 entry/11 builder tests, Ruff/format/PSBashsyntax, pinned SDK compile0 and wrong199 staticassert refusal, GUID declarations, final source109/frozen83/history/executedsource/doclinks checks pass; final audit b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1. No native runtime/fullVPN claim.; gate: pass
 - Covers: REQ-182
+
+### 2026-12-15T10:37:32+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r900-20261215103732: same-scope Continue MB4 actual remote fixed UDP initializer after committed TASK182
+
+### 2026-12-15T10:37:32+00:00 - requirement-add
+
+- Detail: REQ-183: MB-4 actual remote originalJob fixed SDK UDP initializer comparison; source109 unchanged, staged2modules not installed83
+- Covers: REQ-183
+
+### 2026-12-15T10:37:36+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T10:37:37+00:00 - role-planner
+
+- Detail: TASK-183 REQ-183 requirements and acceptance matrix; same-agent mode, no separate supervisor/subagent. Fixed independent SDK initializer executes approved85 original atomicJob, staged2 modules and installed81 pinned dependencies, normalized fullbytes comparison, observed0/EOF/normal/drained before94pins, old92_41finally/source109/frozen83 unchanged. No local native/filter API/controller/install83/fullVPN claim.
+- Covers: REQ-183
+
+### 2026-12-15T10:38:02+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T10:38:02+00:00 - role-planner
+
+- Detail: TASK-183 REQ-183 requirements and acceptance matrix, same-agent mode, no separate supervisor/subagent. Concrete inspected source paths in updated implementation contract; independent SDK fixed initializer, approved85 originalJob before94pins, staged2 modules/installed81, old92_41/source109/frozen83 preserved. No filter execution/install83/fullVPN claim.
+- Covers: REQ-183
+
+### 2026-12-15T10:38:05+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r905-20261215103804
+
+### 2026-12-15T10:38:06+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-183; ready_output=continuous-hardening-r905-20261215103804
+
+### 2026-12-15T10:38:48+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r905-20261215103848 for TASK-183
+
+### 2026-12-15T10:38:49+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r905-20261215103849: agent owns TASK-183
+
+### 2026-12-15T10:38:50+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r905-20261215103850 for TASK-183
+
+### 2026-12-15T10:47:02+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r905-20261215104702 for TASK-183
+
+### 2026-12-15T10:47:02+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-183: docs/development.md, docs/security.md, docs/windows-wfp-udp-native-initializer.md
+
+### 2026-12-15T10:48:10+00:00 - role-implementer
+
+- Detail: Implemented seven scoped QA/C/build/audit/docs files for TASK-183 REQ-183. READY_TASK_OUTPUT_ID continuous-hardening-r905-20261215103804; PRE_EDIT_OK_ID continuous-hardening-preedit-r905-20261215104702; ignored QA/C within initial guard15103850; tracked docs guarded-apply. Fixed independently SDK initialized native buffers and exact staged2/installed81 pinned parent, originalJob/readpipe before94pins, fixed build/import/source context and actual guardfinally. Product/root source109 and frozen83 unchanged. Actual task183-init-ffe93baa16 coordinator0; complete source/provenance/final-check docs retained.
+- Covers: REQ-183
+
+### 2026-12-15T10:48:11+00:00 - role-validator
+
+- Detail: Validated TASK-183 REQ-183 source-only: six QA models, Ruff check/format, exact C/header/compiler/UUID/import/build/source109/frozen83/history and build/task183-final-check.py executed source equality/docs119links. fixture-only: actual approved85 task183-init-ffe93baa16 coordinator0, C output968 and full normalized row200/conditions160/blob16/app4/UTF16label60 byte equality, original observed0/EOF/normal/drained/emptybeforeclose then94pins closed; oldWindows92Linux41 before/finally exact. Job terminated property true reflects actual close API despite alreadyempty; not inferred live kill. Audit5e416f3bdfca5f620248031ed0fe3cadc7f0d5f831f54800f2f58fea53586daf. No local native/filter/install83/fullroot/fullVPN acceptance.
+- Covers: REQ-183
+
+### 2026-12-15T10:48:11+00:00 - role-reviewer
+
+- Detail: TASK-183 REQ-183 Implementation Quality Contract: same-agent review of actual C SDK initialization, full normalized byte comparison and exact staged modules, original Job actual properties/EOF/94pin order, private runtime/origins and92_41finally. Considered the obvious better alternative: a smaller, simpler memory-only remote initializer instead of activating shared-path filters; selected, no native filter effects needed. C independently uses SDK constants/GUIDs and zeroed memory, not copied product expected bytes; only four checked owned pointers normalized. Compiler/link/import and actual executed source hashes/frozen lineage confirmed. Full source109 unchanged; installed81 plus staged2 is not installed83. Target exclusivity/original engine/durable/controller/fullVPN remain open. Workflow finding: generated ledger update incurred about28k blank-line churn in preexisting1.3million-line active idea file; nonblank historical implementation exactly equal verified with linear check. An unbounded SequenceMatcher diagnostic was interrupted through original session and observed exit1, no native child. Cause/root fix not established; no skill change or historical cleanup. Preserve as inactive improvement candidate rather than claiming product defect.
+- Covers: REQ-183
+
+## TASK-183 actual remote UDP SDK initializer comparison (gate: pass)
+
+- Timestamp: 2026-12-15T10:48:12+00:00
+- Delivered: Fixed independent SDK native C initializer and staged Python memory comparison actual approved85; QA/build/audit/docs. source109 and frozen83 unchanged.
+- Verified: source-only: six QA models/Ruff/provenance/source109/frozen83/history/docs119links/final-check pass. fixture-only: task183-init-ffe93baa16 coordinator0, native968/fullbytes equal, originalJob0/EOF/normal/drained/empty beforeclose before94pins closed, old92_41before/finally exact; audit5e416f3bdfca5f620248031ed0fe3cadc7f0d5f831f54800f2f58fea53586daf. No filter/install83/fullVPN acceptance.
+- Next: Inspect exact files/secrets/index bytes and local commit, then resume MB4 exclusive approved target ownership and original engine/durable executor design; do not activate shared path.
+- Covers: REQ-183
+
+### Verification - TASK-183 actual remote UDP SDK initializer comparison (gate: pass)
+
+- Timestamp: 2026-12-15T10:48:12+00:00
+- Verified: source-only: six QA models/Ruff/provenance/source109/frozen83/history/docs119links/final-check pass. fixture-only: task183-init-ffe93baa16 coordinator0, native968/fullbytes equal, originalJob0/EOF/normal/drained/empty beforeclose before94pins closed, old92_41before/finally exact; audit5e416f3bdfca5f620248031ed0fe3cadc7f0d5f831f54800f2f58fea53586daf. No filter/install83/fullVPN acceptance.
+- Covers: REQ-183
+
+### 2026-12-15T10:48:13+00:00 - checkpoint
+
+- Detail: TASK-183 actual remote UDP SDK initializer comparison: Fixed independent SDK native C initializer and staged Python memory comparison actual approved85; QA/build/audit/docs. source109 and frozen83 unchanged.; verified: source-only: six QA models/Ruff/provenance/source109/frozen83/history/docs119links/final-check pass. fixture-only: task183-init-ffe93baa16 coordinator0, native968/fullbytes equal, originalJob0/EOF/normal/drained/empty beforeclose before94pins closed, old92_41before/finally exact; audit5e416f3bdfca5f620248031ed0fe3cadc7f0d5f831f54800f2f58fea53586daf. No filter/install83/fullVPN acceptance.; gate: pass
+- Covers: REQ-183
 
