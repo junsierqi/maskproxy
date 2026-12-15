@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 dev23 package frozen;installed96 and full client incomplete
-- Next gate: Fresh installed96 provenance/component acceptance with no fallback or old-record adoption
+- Current focus: MB-4 dev23 installed components accepted;new installed parent/full client incomplete
+- Next gate: Actual installed96 parent graph with original same-source class identity and all original resource closure
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-208 REQ-208 Controlled Exploration option-comparison and acceptance matrix select distinct dev23 SDK96/package98 before installed parity. Requirements/design/implementation scope ten metadata/QA/receipt/docs files,selected142 exactly2metadata hashes advance;all96 accepted207 SDK bytes preserved. Existing scripts/build_desktop.py and qa_task187_package_build.py patterns plus accepted207 audit establish12added/5changed versus frozen84. Planned five provenance negatives,actual strict PEP517 wheel101/sdist106,old frozen86/history,existing builder11/entry5/static/docs/index and observed original coordinator/builder. Installed96/globalpolicy/crash/fullVPN separate. Executor agent,no separate supervisor or subagent assigned. | REQ-208 |
-| Implementer | Implemented TASK-208 REQ-208 ten-file metadata/QA/receipt/docs scope. Added distinct dev23 version/CRLF README,five-model provenance QA and selected142 metadata2 transition;kept SDK96 and producer exact. Added immutable source98/wheel101/sdist106 tool/command/source/artifact receipts,old9archive provenance and documentation. READY_TASK_OUTPUT_ID continuous-hardening-r1035-20261215202429;PRE_EDIT_OK_ID continuous-hardening-preedit-r1035-20261215203054. Original coordinator/builder logs and frozen inputs retained. PS UTF16 display capture corrected before edits,original bytes retained. | REQ-208 |
-| Validator | Validated TASK-208 REQ-208 source-only actual PEP517 build desktop-package-t208-dev23-9655681768 original coordinator26132/builder exit0,log closed. QA5/0skip2.299s;actual renamed old wheel and metadata/version/dependency/comment/README/CRLF/old-new-payload/source corruption refuse. Existing scripts/build_desktop_test.py11/0skip4.910s and scripts/check_entry_test.py5/0skip0.003s passed in observed tool result ab7c9a. Exact source142 onlymetadata2 changes/SDK96/package98/wheel101/sdist106/old9pairs/toolhashes. build/task208-plan/final_check.py passes236 docslinks;Ruff check/format4files/scoped diff pass. QA62f94c9c433e0dd1ded1dd53b6a2d20a05df2a19d1bffd895c85a5e89b2c26d5 auditcf62bf91257a7a6c698d33535a37f77217db6a52d7fe378807f3cd038d764afa. No local native/remote/installed96/publication/fullVPN validation in this task. | REQ-208 |
-| Reviewer | TASK-208 REQ-208 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler metadata-only dev23 freeze using unchanged strict producer instead of relabeling dev22,new packaging framework or SDK refactor;selected existing pattern. User fit: distinct rollbackable distribution of accepted96 SDK,explicit immutable98 inputs and exact old history. Acceptance examples real build/member/metadata/entrypoint/resource provenance;counterexamples actual renamed old wheel,wrong old/new labels,payload/dependency/README drift rejected. All ten allowed files and only2selected142 changes checked,5QA/11builder/5entry/static/236links/original0exit evidence adequate for source-build scope. No assertions/caps relaxed,no secrets or old artifacts changed. Residuals: no installed96/nativeinstaller/publicVPN/parent-crash/globalpolicy/route/DNS/recovery/fullVPN or live vulnerability claim. No separate supervisor or subagent,no independent review. Branch closes scoped package build only;local commit then new installed parity task. | REQ-208 |
+| Planner | TASK-209 REQ-209 revised Controlled Exploration/requirements/design/acceptance matrix preserve six-file scope/source142/SDK96/frozen98 and original188 native/resource boundaries. Actual first Windows18/oldLinux14 pass;Linux new contract exposed incorrect portability assumption. Selected canonical JSON replay on both,actual Windows intent validation versus strict Linux foreign-Windows-actor refusal;never normalize/adopt saved actor. Keep15 negative cases/eight source models/all numeric caps;fresh18/15 planned until new actual cohort. Original49588 ended/log closed,keys/nativeJobs retired,7 old maps exact. No SDK change. Executor agent,no separate supervisor/subagent;localcommit after final proof. | REQ-209 |
+| Implementer | Implemented TASK-209 REQ-209 six-file QA/audit/docs scope with fresh exact188 namespace,count84to96/version/private-prefix changes,approved188 Windows tool and immutable dev23 package. Added17module/3frame/15negative installed contract,canonical JSON replay,Windows intent validation and Linux foreign-Windows-actor refusal,retaining original native/resource/storage code. Added raw failures/coordinator/generated-source/hash/resource/proof evidence and platform-bound history documentation. READY_TASK_OUTPUT_ID continuous-hardening-r1042-20261215204829;PRE_EDIT_OK_ID continuous-hardening-preedit-r1042-20261215205356. SDK96/source142/frozen98 unchanged;original coordinator logs retained. | REQ-209 |
+| Validator | Validated TASK-209 REQ-209 real-product-path final task209-8d05d89f56 Windows18/Linux15 actual installed modes. Original52300 exit0/log closed,both owned TPM keys retired,all8 old92Windows/41Linux maps exact;actual installed96/dependency/member/origin/CLI/worker/source contracts. New17module/3exact14-14-22frames/15negatives perhost,Windows intent-data validation versus strict Linux foreign-actor refusal;selected operation effects0,no new parent. Old6empty/7durable native outputs exactly188 and original runtime/Job-before-pins;force active/no terminal remains unconfirmed. Linux39resource rows peak62526872,minroot223485952/scratch1742749696/memory2526015488 hold original bounds. source-only: eight QA models0skip,final_check.py241links/source142/96/frozen98/9history/scripts/raw versus UTF8 transport hashes,all proofs/resources;Ruff/format/diff pass. QA10873d7cc812e8728d72dc191642560c7dc8715c76a5981e882aff93bf690228 auditb1ffbb2c9e1cfe4e99a5004c93e16b94e295d16f743c4d2f652c025b6467e126. First failed actual49588 and local/offline failures preserved;all coordinators ended/logs closed. Installed parent/global/fullVPN unverified. | REQ-209 |
+| Reviewer | TASK-209 REQ-209 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler exact188 namespace plus one installed contract instead of installer/native/resource rewrite;selected unchanged original branches. User fit: real new installed96 archive/dependency/origin/CLI/key/worker evidence and local rollback checkpoint. Counterexamples genuine dependency tamper/origin and15pure negatives,strict Linux refusal of foreign Windows actor;first portability assumption corrected with revised plan/gates,not normalized actor or disabled validation. Six scoped files,source142/96/frozen98/9history exact,18/15proofs/6+7native/key retirement/8guards/39resource rows checked;all originals exited/logs closed. Saved Windows-newline scripts distinguished from UTF8 transport hashes. No security/resource/assertion relaxation,no old-state/PID/row adoption. Residuals selected maps not wholehost;TPM fixtures not physical switch;pure new contract and old native cases not new installed parent/globalpolicy/crash/route/DNS/recovery/fullVPN. No separate supervisor or subagent,no independent review. Branch closes installed component parity only;commit then actual installed parent scope. | REQ-209 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -19445,4 +19445,152 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-208 dev23 SDK96 immutable distribution accepted: REQ-208 metadata-only distinct dev23 source142/SDK96/package98,actual wheel101/sdist106 and full frozen provenance;old86/dev22 and9historical pairs exact;observed original coordinator/builder0 and log closure.; verified: source-only: QA5/0skip,actual strict PEP517 build desktop-package-t208-dev23-9655681768;builder11/entry5/0skip,Ruff/format4files,diff and final_check.py236links/source142 onlymetadata2/SDK96/frozen98/history/tool/hash checks pass. Same-agent Implementation Quality Contract review recorded;installed96/fullVPN not implied.; gate: pass
 - Covers: REQ-208
+
+### 2026-12-15T20:37:14+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1035-20261215203714: new-related-scope Continue after committed208 with fresh actual installed dev23 SDK96 parity.
+
+### 2026-12-15T20:37:14+00:00 - requirement-add
+
+- Detail: REQ-209: MB-4 actual fresh dev23 installed SDK96 Windows/Linux provenance/component parity with original dependency/TPM/native6-7/resource/guard boundaries and explicit new pure contract before new installed parent graph.
+- Covers: REQ-209
+
+### 2026-12-15T20:37:19+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T20:37:19+00:00 - role-planner
+
+- Detail: TASK-209 REQ-209 Controlled Exploration option-comparison and acceptance matrix select exact fresh188 namespace plus one installed dev23 contract. Requirements/design/implementation six QA/audit/docs files;all source142/SDK96/frozen98/history unchanged. Planned actual Windows18/Linux15 modes with original dependency/key/CLI/worker/native6+7/resource/guard-finally boundaries;17module/3frame/15negative pure contract does not establish installed parent. Eight source models and original coordinator monitoring/localcommit required. Executor agent,no separate supervisor or subagent assigned.
+- Covers: REQ-209
+
+### 2026-12-15T20:37:22+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1039-20261215203722
+
+### 2026-12-15T20:37:23+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-209; ready_output=continuous-hardening-r1039-20261215203722
+
+### 2026-12-15T20:37:53+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1039-20261215203753 for TASK-209
+
+### 2026-12-15T20:37:54+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1039-20261215203754: agent owns TASK-209
+
+### 2026-12-15T20:37:55+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1039-20261215203755 for TASK-209
+
+### 2026-12-15T20:40:35+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1039-20261215204035 for TASK-209
+
+### 2026-12-15T20:40:35+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-209: .idea-to-code/continuous-hardening/artifacts/qa_task209_package.py
+
+### 2026-12-15T20:42:26+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1039-20261215204226 for TASK-209
+
+### 2026-12-15T20:42:27+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-209: .idea-to-code/continuous-hardening/artifacts/qa_task209_package.py
+
+### 2026-12-15T20:42:27+00:00 - record-F
+
+- Detail: F209-platform-fixture: TASK-209 first local source-only preflight has7passes/1error: original parent wrong-Stage constructor legitimately checks platform.machine before Stage affiliation;Python platform fallback socket.gethostname audit was denied before underlying effect. No remote installation/native API call or product source change. Preserve failed-preflight-original.py/tool trace. Correct the selected pure counterexample to forged subclass owner,which must refuse at first exact-type guard before platform access;15negative cases and strict selected-effect audit remain,not a wrong-Stage or cold-platform no-effect claim. Format generated contract as readable raw multi-line source;all numeric/native/resource limits unchanged.
+- Covers: REQ-209
+
+### 2026-12-15T20:48:22+00:00 - record-F
+
+- Detail: F209-foreign-actor: TASK-209 first actual cohort task209-7a99d4ac58 Windows18 passes including native6/7 original Jobs/pins;Linux old14 modes pass but new contract correctly refuses Windows journal sample. Original49588 exit1/log closed;both owned TPM fixture keys retired;all7 available before/after/finally maps equal old92/41;Linux inner-after absent due refusal. Failed scripts/logs/source and diagnosis retained. Root cause QA assumed Windows process records portable,but valid_boot and Path.is_absolute are platform-bound;product Windows journal intentionally unavailable for Linux actor data. No product/API/cap defect/change,no native parent or old-state adoption. Revise current scope to canonical JSON replay plus true Windows intent validation and explicit Linux foreign-Windows-actor refusal,keeping15 negatives;refresh gates before fresh cohort.
+- Covers: REQ-209
+
+### 2026-12-15T20:48:26+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T20:48:27+00:00 - role-planner
+
+- Detail: TASK-209 REQ-209 revised Controlled Exploration/requirements/design/acceptance matrix preserve six-file scope/source142/SDK96/frozen98 and original188 native/resource boundaries. Actual first Windows18/oldLinux14 pass;Linux new contract exposed incorrect portability assumption. Selected canonical JSON replay on both,actual Windows intent validation versus strict Linux foreign-Windows-actor refusal;never normalize/adopt saved actor. Keep15 negative cases/eight source models/all numeric caps;fresh18/15 planned until new actual cohort. Original49588 ended/log closed,keys/nativeJobs retired,7 old maps exact. No SDK change. Executor agent,no separate supervisor/subagent;localcommit after final proof.
+- Covers: REQ-209
+
+### 2026-12-15T20:48:29+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1042-20261215204829
+
+### 2026-12-15T20:48:30+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-209; ready_output=continuous-hardening-r1042-20261215204829
+
+### 2026-12-15T20:49:52+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1042-20261215204952 for TASK-209
+
+### 2026-12-15T20:49:53+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1042-20261215204953: agent owns TASK-209
+
+### 2026-12-15T20:49:54+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1042-20261215204954 for TASK-209
+
+### 2026-12-15T20:49:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1042-20261215204957 for TASK-209
+
+### 2026-12-15T20:49:57+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-209: .idea-to-code/continuous-hardening/artifacts/qa_task209_package.py
+
+### 2026-12-15T20:53:56+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1042-20261215205356 for TASK-209
+
+### 2026-12-15T20:53:56+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-209: docs/desktop-package-dev23.md, docs/development.md, docs/device-client.md, docs/security.md
+
+### 2026-12-15T20:55:49+00:00 - record-F
+
+- Detail: F209-offline-wrapper-schema: TASK-209 offline final checker initially compared Linux inner result directly with outer install_host result. Actual source adds exactly temporary,persistent_installation,resources after inner receipt. Original pre-fix checker retained at build/task209-plan/final-check-before-linux-wrapper-schema.py;corrected to exact inner equality plus exactly3known wrapper fields and all39 resource-log rows equal audit list. No remote/product/assertion/limit change or rerun needed. Final source/installed/old8maps/6+7native/keys/resources checks pass.
+- Covers: REQ-209
+
+### 2026-12-15T20:55:49+00:00 - role-implementer
+
+- Detail: Implemented TASK-209 REQ-209 six-file QA/audit/docs scope with fresh exact188 namespace,count84to96/version/private-prefix changes,approved188 Windows tool and immutable dev23 package. Added17module/3frame/15negative installed contract,canonical JSON replay,Windows intent validation and Linux foreign-Windows-actor refusal,retaining original native/resource/storage code. Added raw failures/coordinator/generated-source/hash/resource/proof evidence and platform-bound history documentation. READY_TASK_OUTPUT_ID continuous-hardening-r1042-20261215204829;PRE_EDIT_OK_ID continuous-hardening-preedit-r1042-20261215205356. SDK96/source142/frozen98 unchanged;original coordinator logs retained.
+- Covers: REQ-209
+
+### 2026-12-15T20:55:50+00:00 - role-validator
+
+- Detail: Validated TASK-209 REQ-209 real-product-path final task209-8d05d89f56 Windows18/Linux15 actual installed modes. Original52300 exit0/log closed,both owned TPM keys retired,all8 old92Windows/41Linux maps exact;actual installed96/dependency/member/origin/CLI/worker/source contracts. New17module/3exact14-14-22frames/15negatives perhost,Windows intent-data validation versus strict Linux foreign-actor refusal;selected operation effects0,no new parent. Old6empty/7durable native outputs exactly188 and original runtime/Job-before-pins;force active/no terminal remains unconfirmed. Linux39resource rows peak62526872,minroot223485952/scratch1742749696/memory2526015488 hold original bounds. source-only: eight QA models0skip,final_check.py241links/source142/96/frozen98/9history/scripts/raw versus UTF8 transport hashes,all proofs/resources;Ruff/format/diff pass. QA10873d7cc812e8728d72dc191642560c7dc8715c76a5981e882aff93bf690228 auditb1ffbb2c9e1cfe4e99a5004c93e16b94e295d16f743c4d2f652c025b6467e126. First failed actual49588 and local/offline failures preserved;all coordinators ended/logs closed. Installed parent/global/fullVPN unverified.
+- Covers: REQ-209
+
+### 2026-12-15T20:55:51+00:00 - role-reviewer
+
+- Detail: TASK-209 REQ-209 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler exact188 namespace plus one installed contract instead of installer/native/resource rewrite;selected unchanged original branches. User fit: real new installed96 archive/dependency/origin/CLI/key/worker evidence and local rollback checkpoint. Counterexamples genuine dependency tamper/origin and15pure negatives,strict Linux refusal of foreign Windows actor;first portability assumption corrected with revised plan/gates,not normalized actor or disabled validation. Six scoped files,source142/96/frozen98/9history exact,18/15proofs/6+7native/key retirement/8guards/39resource rows checked;all originals exited/logs closed. Saved Windows-newline scripts distinguished from UTF8 transport hashes. No security/resource/assertion relaxation,no old-state/PID/row adoption. Residuals selected maps not wholehost;TPM fixtures not physical switch;pure new contract and old native cases not new installed parent/globalpolicy/crash/route/DNS/recovery/fullVPN. No separate supervisor or subagent,no independent review. Branch closes installed component parity only;commit then actual installed parent scope.
+- Covers: REQ-209
+
+## TASK-209 actual installed dev23 SDK96 accepted (gate: pass)
+
+- Timestamp: 2026-12-15T20:55:51+00:00
+- Delivered: REQ-209 final actual Windows18/Linux15 installed96/source/dependency/CLI/key/worker paths,new17module/3frames/15negative platform-bound contract,old native6+7 and resource/guard closure;frozen98 unchanged;all failures retained.
+- Verified: real-product-path: task209-8d05d89f56 original52300 exit0/log closed,18/15proofs,both TPM keys retired,8 old guard maps,native6+7 original retirement;Linux39resource rows within unchanged bounds. source-only: QA8/0skip,Ruff/format/diff,final_check.py241links/source142/96/frozen98/9history/proofs/scripts/resources pass;no installed parent/fullVPN acceptance.
+- Next: Use accepted dev23 Windows installed root t209i-6ecec24a200c for separately scoped actual original UDP parent/Stage normal/EOF/noack graph;retain approved runtime/context/guards,then continue MB4 global policy/crash/route/DNS/ownership recovery and fullVPN.
+- Covers: REQ-209
+
+### Verification - TASK-209 actual installed dev23 SDK96 accepted (gate: pass)
+
+- Timestamp: 2026-12-15T20:55:51+00:00
+- Verified: real-product-path: task209-8d05d89f56 original52300 exit0/log closed,18/15proofs,both TPM keys retired,8 old guard maps,native6+7 original retirement;Linux39resource rows within unchanged bounds. source-only: QA8/0skip,Ruff/format/diff,final_check.py241links/source142/96/frozen98/9history/proofs/scripts/resources pass;no installed parent/fullVPN acceptance.
+- Covers: REQ-209
+
+### 2026-12-15T20:55:52+00:00 - checkpoint
+
+- Detail: TASK-209 actual installed dev23 SDK96 accepted: REQ-209 final actual Windows18/Linux15 installed96/source/dependency/CLI/key/worker paths,new17module/3frames/15negative platform-bound contract,old native6+7 and resource/guard closure;frozen98 unchanged;all failures retained.; verified: real-product-path: task209-8d05d89f56 original52300 exit0/log closed,18/15proofs,both TPM keys retired,8 old guard maps,native6+7 original retirement;Linux39resource rows within unchanged bounds. source-only: QA8/0skip,Ruff/format/diff,final_check.py241links/source142/96/frozen98/9history/proofs/scripts/resources pass;no installed parent/fullVPN acceptance.; gate: pass
+- Covers: REQ-209
 

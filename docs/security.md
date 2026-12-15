@@ -1,5 +1,8 @@
 # 安全设计与部署边界
 
+TASK209 actual installed dev23 SDK96 passes Windows18/Linux15;both owned TPM keys retired,old native6+7 pass,8 old guard maps match. New17module/3frame/15negative contract preserves Linux refusal of Windows actor records. Installed UDP parent/global policy/fullVPN remain open. See [dev23 installed evidence](desktop-package-dev23.md#task209-actual-installed-dev23-sdk96-components).
+
+
 TASK208 freezes distinct dev23 SDK96/package98:actual PEP517 wheel101/sdist106 and5 provenance models pass;selected142 changes only2metadata hashes,all96SDK and old9archive pairs exact. Installed96/global policy/fullVPN remain pending. See [dev23 build provenance](desktop-package-dev23.md).
 
 
