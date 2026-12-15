@@ -94,6 +94,7 @@ Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_udp
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_app_id.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_app_id_worker.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_app_id_capsule.py')
+Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_udp_parent.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_journal.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_writer.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_durable_capsule.py')

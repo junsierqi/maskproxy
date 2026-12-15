@@ -802,5 +802,36 @@ class StageTests(unittest.TestCase):
         self.assertEqual((child.close_calls, channel.close_calls), (0, 0))
 
 
+class UdpFenceTests(unittest.TestCase):
+    def setUp(self):
+        self.model = StageTests()
+        self.model.setUp()
+        self.addCleanup(self.model.doCleanups)
+
+    def test_unknown_policy_owner_refuses_before_child_or_close_attempt(self):
+        owner, child, channel = self.model.phased_stage()
+        owner._udp_policy_owner = object()
+        with self.assertRaises(ClientError):
+            owner.close()
+        self.assertFalse(owner._close_attempted or owner.closing or owner.closed)
+        self.assertEqual((child.close_calls, channel.close_calls), (0, 0))
+        self.model.assert_phased_pins_held(owner)
+
+    def test_typed_but_unregistered_policy_owner_and_saved_claim_do_not_authorize(self):
+        from maskproxy_device.windows_wfp_udp_parent import UdpPolicyParent
+
+        owner = self.model.stage()
+        for policy in (
+            UdpPolicyParent.__new__(UdpPolicyParent),
+            types.SimpleNamespace(closed=True),
+            {"closed": True, "resources_retired": True},
+        ):
+            owner._udp_policy_owner = policy
+            with self.assertRaises(ClientError):
+                owner.close()
+            self.assertFalse(owner._close_attempted or owner.closed)
+        self.model.assert_phased_pins_held(owner)
+
+
 if __name__ == "__main__":
     unittest.main()

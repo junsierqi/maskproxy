@@ -1,5 +1,8 @@
 # 桌面设备工具
 
+TASK205 source/fixture-only fixed UDP policy parent and Stage fence:70 models/QA4/related389 pass,SDK96/source142; old94/capsules/frozen86/history exact. Native parent/crash/global VPN policy/installed96 remain open. See [original policy parent](windows-udp-policy-parent.md).
+
+
 TASK204 native AppID component accepted: actual14-source A/B/A matches independent C184;8 original Jobs retire before65context/97outer pins and six old guard maps match. SDK95/source140 unchanged; approved product parent/installed95/fullVPN remain open. See [native AppID evidence](windows-native-application-id.md).
 
 

@@ -97,6 +97,7 @@ class RuntimeStage:
         self._reader = self._writer = self._scanner = None
         self._attempts, self._pins = set(), []
         self._child_pair = None
+        self._udp_policy_owner = None
         self._child_retirement_started = self._child_retired = False
         self._root = None
         self._copied = 0
@@ -352,6 +353,11 @@ class RuntimeStage:
         if getattr(self, "closed", None) is True:
             return
         _require(self in _OWNERS)
+        owner = getattr(self, "_udp_policy_owner", None)
+        if owner is not None:
+            from .windows_wfp_udp_parent import _permit_stage_close
+
+            _permit_stage_close(self, owner)
         if self._child_retirement_started is True and self._child_retired is not True:
             raise _error(self) from None  # Never retry an uncertain original child/channel.
         if self._close_attempted or self._nested_error is not None or not single_threaded():

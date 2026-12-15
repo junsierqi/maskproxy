@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 approved product parent integration
-- Next gate: TASK204 native component accepted,not installed95/productparent/crash/fullVPN
+- Current focus: MB-4 actual scoped parent acceptance
+- Next gate: TASK205 source component accepted,not native/installed96/global VPN policy or parent crash acceptance
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-204 REQ-204 requirements and acceptance matrix cover six files,current source140/SDK95 unchanged. Actual14 AppID A-B-A in original31411 Jobs vs independent immutable C184 with simultaneously approved target A/B/source21pins and44vendor,97outer. Two version/oneC/fiveproduct Jobs,typed result/parser and no error-as-free;original child before ctor/closeonce/firsterror/boundary/pin barriers. Reuse184 copies/186 common with explicit188 snapshot/191 runtime;old source facts not reinterpreted. Fixed original caps/resource floor/six oldguards/source/frame/script proof. Native is hypothesis until real receipts;parent/crash/installed95/fullVPN remains separate. | REQ-204 |
-| Implementer | Implemented TASK-204 REQ-204 six scoped QA/audit/docs files,actual14source AppID Jobs with original before-constructor refs,closeonce/firsterror,independent immutable C184 pinned A-B-A and separate SDK/fixedQA pin observers. READY_TASK_OUTPUT_ID continuous-hardening-r1017-20261215183307;PRE_EDIT_OK_ID continuous-hardening-preedit-r1017-20261215185526 latest docs with earlier QA guards retained. Added bounded complete lossless receipt and negative tests,explicit context boundary and full original traces;all source140/SDK95/tests/roots/frozen/history unchanged. Both native QA contract/observer failures and fixture failure retained/corrected without product or security limit changes. | REQ-204 |
-| Validator | Validated TASK-204 REQ-204 real-product-path:actual approved31411 product14 AppID nativeA-B-A equals independent C184,8Jobs/65context/97outer per-pin proofs and six protected92/41maps exact;244spacechecks/14896814bytes/min1658699776. Invalid2/empty0 no false free/natural marker. Original47132exit0/logclosed,all204 originals ended. Validated source-only:10models0skip2.081s,eight actualreceipt mutations,source140/SDK95/frozen86/history/executed3scripts/frame/input,Ruff/format/diff224links pass;encoded1685/raw10360/RPC151690 withincaps. build/task204-plan final-check.json and original-coordinators.json with auditfcb7a48b0bbac5f5098de4ba3b623a5f1cfe679d108d83b974ffa5a10846d105. Failed cohorts remain failed;first outer97 unknown not adopted. No installed95/approved productparent/abruptcrash/fullVPN proof. | REQ-204 |
-| Reviewer | TASK-204 REQ-204 same-agent review checked Implementation Quality Contract,all scoped source/complete native receipts and executed copies. Acceptance actual path-derived allocation/free and independent C data,strict original Jobs before65/97pins. Counterexamples reject wrongrun/path/types/free flags/unknown Job/earlypin/receipt streams,empty/error neverfree. Considered the obvious better alternative: a smaller, simpler reuse of184 copy/C and188/191 approved contexts avoids new binary/runner;complete lossless receipt retains original16384/262144 limits rather than dropping observations. Native failures expose actual contracts:exit2 marker deliberatelyFalse;fixed-nine QA outer class distinct from installed SDK despite source similarity. Strict closures/counts stay unchanged,actual method/callback integration tests added;fixture install/restore selection failure preserved. First failed97outer remainsunknown;second closedbutunordered remainsfailed. All final originalcoordinator/Jobs/cleanup/guards observed. Parent uses immutable nine-source172 QA bootstrap plus installed84 dependencies,child exact14current source,not installed95 or product parent. In-process pin retention not durable/crash ordering;AppID/path data not file generation/approval/device/core cleanup authority;hash/version not vulnerability clearance. No separate supervisor or subagent;independent review absent. Branch closure nativeAppID component only,next approved productparent/no-ack startup/crash coupling/installed95/retention/controller/default-routeDNS/device/fullVPN/MB5. Public Windows gate and old199/169 unknowns remain protected. | REQ-204 |
+| Planner | TASK-205 REQ-205 requirements and acceptance matrix define twelve files,original affiliated suspended Stage transfer/typed close fence and shared approved runtime fixed AppID/query/policy profiles. Core-first q/force/absence/all Jobs before pins;no-ack never-authorized distinct from absence/durable closure,unknown actor/resource retains original refs/no retry. Candidate path/hash original Stage,no arbitrary launcher/handles/callback/saved proof. SDK96/source142,only Stage/test/root old hashes advance,old94/capsules/frozen86/history exact. Explicit original-code/fake-native/negative/GC/thread/protocol/order fixtures,not native. Scoped destination BLOCK cannot supply global VPN policy,controller/public gate/crash ordering remain separate. | REQ-205 |
+| Implementer | Implemented TASK-205 REQ-205 twelve scoped files:original UdpPolicyParent and29 fixtures,Stage six-line typed fence/init plus2 tests preserving old39,two root registrations,QA/audit and four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1021-20261215190603;PRE_EDIT_OK_ID continuous-hardening-preedit-r1021-20261215193627 latest docs with source/QA guards in ledger. Added original before-constructor ownership,shared approved fixed profiles,strict prepared/ready/terminal/readonly bindings,no-a/queried distinction,core-first policy/Job/absence/pin closeonce and immutable truthful outcomes. SDK96/source142 intentional Stage/test/root deltas only,old94/capsules/frozen/history exact;public gate unchanged and no native execution. | REQ-205 |
+| Validator | Validated TASK-205 REQ-205 fixture-only:70 current parent/Stage tests0skip,29 new parent plus41Stage preserving39original bodies. Actual code/data logic with explicit native/runtime/IO/clock/ACL/journal substitutes,normal/forced/noack/unknown close/8query limit/report conflict/firstfalseerror/GC/thread/fence/replay cases pass. Validated source-only:QA4/0skip1.668s,related389/0skip18.477s,builder11/entry5,Ruff/format5/PS+Bashsyntax/diff/232links. Exact source142/SDK96/package98/old94/capsules/metadata/frozen86/history and six executed source copies;build/task205-plan final-check and ignored acceptance cohort. Audit200e6326b35e7d74425e32f86820b5b51578493ea42f551a27ab3ca13c2533e2. All original local test coordinators/children observed ended. No actual native parent/installed96/controller activation/abruptcrash/globalkillswitch/fullVPN proof. | REQ-205 |
+| Reviewer | TASK-205 REQ-205 same-agent review checked Implementation Quality Contract,full source/diff/provenance and original ownership. Accepted trusted original suspended Stage/core/channel transfer,typed fence before Stage close consumption,fixed source profiles/core-first q or force and all Jobs before pins. Counterexamples noack/unknown write/ready/terminal/actor/core/Job/query/context/pin/report uncertainty never gain false absence/durable proof,normal row alone never original engine witness;first and nested refs/GC stay original. Considered the obvious better alternative: a smaller, simpler reuse of old auto-expiring empty supervisor would drop active protection before core retirement;new dedicated lifetime wrapper and minimal Stage fence necessary. Accepting original affiliated Stage avoids another arbitrary/version-only launcher or copied QA C binary. Public constructor has no child/context/callback/source/command override;internal resource transfer still not argv approval or malicious Python sandbox. Source142/SDK96 old94/capsules/metadata/frozen86/history exact,source only six-line Stage delta and unchanged39old test bodies. Failed draft seam/lint preparation retained,no failed product test or native claim. Resume attempt differs from confirmed,forced history remains pending and savedclosedrow not proof;fixed destinationBLOCK is not global VPN policy,crash ordering remains unresolved. No separate supervisor or subagent;independent review absent. Branch closure source/fixture component only,next actual native parent with consistent product class identities then package/installed96/retention/crash/controller/default-routeDNS/devices/fullVPN/MB5. Old199/169/204 unknowns and option1/oldlogs preserved. | REQ-205 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -18945,4 +18945,139 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-204 native product AppID and original Job pin barriers: Six scoped files;actual14 productA-B-A matches C184,all8 Jobs before65/97 per-pin traces,six old guards;no SDK changes; verified: real-product-path:task204-appid-5204afcf93 coordinator47132exit0/closedlog,all Jobs/pins/guards observed;source-only:10models0skip/eight receipt mutations/source140/SDK95/frozen86/history/scripts/frame/input/224links/Ruff/diff;old failures retained; gate: pass
 - Covers: REQ-204
+
+### 2026-12-15T19:05:56+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1017-20261215190556: new-related-scope TASK205 original scoped UDP policy parent after committed204
+
+### 2026-12-15T19:05:56+00:00 - requirement-add
+
+- Detail: REQ-205: MB-4 original fixed UDP policy supervisor and typed Stage lifetime fence with core-first/no-ack/unknown ownership semantics
+- Covers: REQ-205
+
+### 2026-12-15T19:06:00+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T19:06:01+00:00 - role-planner
+
+- Detail: TASK-205 REQ-205 requirements and acceptance matrix define twelve files,original affiliated suspended Stage transfer/typed close fence and shared approved runtime fixed AppID/query/policy profiles. Core-first q/force/absence/all Jobs before pins;no-ack never-authorized distinct from absence/durable closure,unknown actor/resource retains original refs/no retry. Candidate path/hash original Stage,no arbitrary launcher/handles/callback/saved proof. SDK96/source142,only Stage/test/root old hashes advance,old94/capsules/frozen86/history exact. Explicit original-code/fake-native/negative/GC/thread/protocol/order fixtures,not native. Scoped destination BLOCK cannot supply global VPN policy,controller/public gate/crash ordering remain separate.
+- Covers: REQ-205
+
+### 2026-12-15T19:06:03+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1021-20261215190603
+
+### 2026-12-15T19:06:05+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-205; ready_output=continuous-hardening-r1021-20261215190603
+
+### 2026-12-15T19:08:12+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1021-20261215190812 for TASK-205
+
+### 2026-12-15T19:08:13+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1021-20261215190813: agent owns TASK-205
+
+### 2026-12-15T19:08:14+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1021-20261215190814 for TASK-205
+
+### 2026-12-15T19:17:01+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1021-20261215191701 for TASK-205
+
+### 2026-12-15T19:17:01+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-205: clients/desktop/maskproxy_device/windows_runtime_stage.py, clients/desktop/maskproxy_device/windows_wfp_udp_parent.py
+
+### 2026-12-15T19:20:22+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1021-20261215192022 for TASK-205
+
+### 2026-12-15T19:20:22+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-205: clients/desktop/test_windows_wfp_udp_parent.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T19:24:59+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1021-20261215192459 for TASK-205
+
+### 2026-12-15T19:24:59+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-205: clients/desktop/test_windows_runtime_stage.py, clients/desktop/test_windows_wfp_udp_parent.py
+
+### 2026-12-15T19:27:09+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1021-20261215192709 for TASK-205
+
+### 2026-12-15T19:27:09+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-205: clients/desktop/maskproxy_device/windows_wfp_udp_parent.py
+
+### 2026-12-15T19:30:32+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1021-20261215193032 for TASK-205
+
+### 2026-12-15T19:30:32+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-205: .idea-to-code/continuous-hardening/artifacts/qa_task205_udp_parent.py
+
+### 2026-12-15T19:36:27+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1021-20261215193627 for TASK-205
+
+### 2026-12-15T19:36:27+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-205: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-udp-policy-parent.md
+
+### 2026-12-15T19:39:13+00:00 - record-D
+
+- Detail: D-205-original-stage-supervisor: Trusted original Stage affiliation chosen over arbitrary/new launcher;typed close fence before Stage close consumption. Supervisor is scoped four-condition destination BLOCK,not global VPN policy/account/device authorization/argv approval;caller must validate core profile. Normal original terminal+readonly closed3 differs from force/unknown terminal even if savedrowclosed3;never-authorized no-a differs from exact key absence. Resume attempt and confirmed resume separate. Source review reads buffered stdout before treating fast0/EOF as missing record,closed data replay never invokes native identity,combined policy request must fit8192,all12 original jobs before pins. Actual native parent/classes/crash and fullVPN remain separate.
+- Covers: REQ-205
+
+### 2026-12-15T19:39:14+00:00 - record-F
+
+- Detail: F-205-draft-source-ending: Initial build/task205-plan/patch.py draft assumed CRLF for old LF Stage source and exact seam assertion refused before tracked apply;missing patch also refused,then generator used exact committed LF bytes. Stage source/test LF preserved,new files existing convention;no original test failure/native execution or relaxed assertions. All parent15/expanded29/current70 tests and sourceQA4 pass. Lint findings fixed before acceptance;local logs kept.
+- Covers: REQ-205
+
+### 2026-12-15T19:39:14+00:00 - record-V
+
+- Detail: V-205-source-original-parent: fixture-only:29 parent+41 Stage=70/0skip,all old39 Stage methods AST exact,two new typed fence negatives,actual parent/Stage/canonical/entry/result logic under explicit Win32/runtime/core/pipe/clock/ACL/journal substitutes. Source-only:QA4/0skip1.668s,related389/0skip18.477s,builder11/entry5,Ruff/format5/PS+Bashsyntax/diff232links;source142/SDK96/package98,other94SDK/capsules/metadata/frozen84/86/history exact. QAa02687e675fb8227c96db933908e500a63052cd8cd1fa350ab207a9bcb7b95cc/audit200e6326b35e7d74425e32f86820b5b51578493ea42f551a27ab3ca13c2533e2,Parent285006928583810d71e27802529373aeaf4a6878a69b3840a1ec43afe45a2907,Stage9a9b4d95d0b3772419ce6fb368841158bcf6ace3ae32a7e5ac576631ab745626. Original local coordinators/fixture children ended;no native parent or installed96/crash/globalkillswitch/fullVPN claim. build/task205-plan final-check.json and source cohort preserve exact copies/70log.
+- Covers: REQ-205
+
+### 2026-12-15T19:39:15+00:00 - role-implementer
+
+- Detail: Implemented TASK-205 REQ-205 twelve scoped files:original UdpPolicyParent and29 fixtures,Stage six-line typed fence/init plus2 tests preserving old39,two root registrations,QA/audit and four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1021-20261215190603;PRE_EDIT_OK_ID continuous-hardening-preedit-r1021-20261215193627 latest docs with source/QA guards in ledger. Added original before-constructor ownership,shared approved fixed profiles,strict prepared/ready/terminal/readonly bindings,no-a/queried distinction,core-first policy/Job/absence/pin closeonce and immutable truthful outcomes. SDK96/source142 intentional Stage/test/root deltas only,old94/capsules/frozen/history exact;public gate unchanged and no native execution.
+- Covers: REQ-205
+
+### 2026-12-15T19:39:16+00:00 - role-validator
+
+- Detail: Validated TASK-205 REQ-205 fixture-only:70 current parent/Stage tests0skip,29 new parent plus41Stage preserving39original bodies. Actual code/data logic with explicit native/runtime/IO/clock/ACL/journal substitutes,normal/forced/noack/unknown close/8query limit/report conflict/firstfalseerror/GC/thread/fence/replay cases pass. Validated source-only:QA4/0skip1.668s,related389/0skip18.477s,builder11/entry5,Ruff/format5/PS+Bashsyntax/diff/232links. Exact source142/SDK96/package98/old94/capsules/metadata/frozen86/history and six executed source copies;build/task205-plan final-check and ignored acceptance cohort. Audit200e6326b35e7d74425e32f86820b5b51578493ea42f551a27ab3ca13c2533e2. All original local test coordinators/children observed ended. No actual native parent/installed96/controller activation/abruptcrash/globalkillswitch/fullVPN proof.
+- Covers: REQ-205
+
+### 2026-12-15T19:39:17+00:00 - role-reviewer
+
+- Detail: TASK-205 REQ-205 same-agent review checked Implementation Quality Contract,full source/diff/provenance and original ownership. Accepted trusted original suspended Stage/core/channel transfer,typed fence before Stage close consumption,fixed source profiles/core-first q or force and all Jobs before pins. Counterexamples noack/unknown write/ready/terminal/actor/core/Job/query/context/pin/report uncertainty never gain false absence/durable proof,normal row alone never original engine witness;first and nested refs/GC stay original. Considered the obvious better alternative: a smaller, simpler reuse of old auto-expiring empty supervisor would drop active protection before core retirement;new dedicated lifetime wrapper and minimal Stage fence necessary. Accepting original affiliated Stage avoids another arbitrary/version-only launcher or copied QA C binary. Public constructor has no child/context/callback/source/command override;internal resource transfer still not argv approval or malicious Python sandbox. Source142/SDK96 old94/capsules/metadata/frozen86/history exact,source only six-line Stage delta and unchanged39old test bodies. Failed draft seam/lint preparation retained,no failed product test or native claim. Resume attempt differs from confirmed,forced history remains pending and savedclosedrow not proof;fixed destinationBLOCK is not global VPN policy,crash ordering remains unresolved. No separate supervisor or subagent;independent review absent. Branch closure source/fixture component only,next actual native parent with consistent product class identities then package/installed96/retention/crash/controller/default-routeDNS/devices/fullVPN/MB5. Old199/169/204 unknowns and option1/oldlogs preserved.
+- Covers: REQ-205
+
+## TASK-205 original scoped UDP policy parent and Stage fence (gate: pass)
+
+- Timestamp: 2026-12-15T19:39:17+00:00
+- Delivered: Twelve scoped files,SDK96/source142;original core-first supervisor/typed fence/truthful frozen outcomes and29parent+41Stage tests
+- Verified: fixture-only:70models0skip;source-only:QA4/389related0skip,builder11/entry5,Ruff/format/syntax/diff232links,source142/old94/capsules/frozen86/history and old39Stage bodies exact;all original local tests ended
+- Next: Focused localcommit then actual native scoped product parent/Stage lifetime with consistent original class identities and approved runtime;global policy/crash/fullVPN remain open
+- Covers: REQ-205
+
+### Verification - TASK-205 original scoped UDP policy parent and Stage fence (gate: pass)
+
+- Timestamp: 2026-12-15T19:39:17+00:00
+- Verified: fixture-only:70models0skip;source-only:QA4/389related0skip,builder11/entry5,Ruff/format/syntax/diff232links,source142/old94/capsules/frozen86/history and old39Stage bodies exact;all original local tests ended
+- Covers: REQ-205
+
+### 2026-12-15T19:39:18+00:00 - checkpoint
+
+- Detail: TASK-205 original scoped UDP policy parent and Stage fence: Twelve scoped files,SDK96/source142;original core-first supervisor/typed fence/truthful frozen outcomes and29parent+41Stage tests; verified: fixture-only:70models0skip;source-only:QA4/389related0skip,builder11/entry5,Ruff/format/syntax/diff232links,source142/old94/capsules/frozen86/history and old39Stage bodies exact;all original local tests ended; gate: pass
+- Covers: REQ-205
 
