@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 remains incomplete: installedStage/durableownership/filter/controller/routesDNS/recovery/fullVPN
-- Next gate: Scoped installed84 component acceptance passed; Stage/fullVPN pending
+- Current focus: MB4 durabletarget/productionfilter/controller/routesDNS/crashrecovery/device switch/fullVPN
+- Next gate: Scoped installedStage lifecycle passed; durableintegration/fullVPN pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Same-agent REQ-188/TASK-188 requirements/acceptance matrix and design cover five QA/audit/docsfiles only. ActualSDK84 install using frozen18786/source118, reviewed effective178 AST setup/install/checker/resource/namespace/oldguards. Exacttwo81 integer result/proof sites andnewprefix/version/setupcounts, explicit187 consumer; no oldsourceguards edits or frozen86 delta. Newinactivecontract, prior modes/nativeWFP/TPM/resource semantics preserved. Original17892_41 maps/knownhosts/privateWin178Python/Linuxdata floors required. Monitor originalcoordinator/children/cleanup/guards to bounded result, source-only andreal-product-path component types; actualinstalledStage lifecycle nexttask, fullVPN/durable/controller open. No separate supervisor or delegated role; no product decision needed. | REQ-188 |
-| Implementer | Implemented five scoped QA/audit/docsfiles for REQ-188/TASK-188. READY_TASK_OUTPUT_ID continuous-hardening-r931-20261215122838; PRE_EDIT_OK_ID continuous-hardening-preedit-r931-20261215123735. Ignored QA native edit under full approved preedit; docs guardedapply. ExacttwoAST SDKcountsites, explicit187 frozenconsumer/118source andnewprivate85_99offlineinstalls; unchangednative/resourcefixtures andold17892_41baseline. Final task188-35d8a91b14 original proc188b exit0 observed, log build/task188-installed-fixed-1797338034687.log; Windows17/Linux14. Firstfailed188-bc6c307c47 originalexit1 preserved, stagealias correction plusgeneratedsymboltable model, no assertion/limit/source relaxation. Newcontract inactive only, no realStage/fullVPN; originalchild/Job beforepins andTPMfixture retirement observed. No separate supervisor orsubagent; installedStage lifecycle next. | REQ-188 |
-| Validator | Validated REQ-188/TASK-188 real-product-path: task188-35d8a91b14 originalcoordinator0, Windows17/Linux14 proofs actualofflineinstalled84/exactorigins/dependencyclosure/entrypolicy/newcontract; sixempty/sevendurable actualWFP nativecases originalJobs beforepins, normalindependentabsence andforceexitNone/SQLactive semantics preserved; twoownedTPMfixtures retired. Old17892Windows/41Linux maps matchbefore/after/finally, approvedtoolhash/boot andLinuxdata storage unchanged. 37resourcesamples peak62191464/minroot234311680/scratch1876123648/memory2523205632 meetoriginalfloors. source-only: sixmodels/Ruffcheckformat/final_check.py verifyoriginalexecutedQA/scripts/nativefixturecode againstactual178checker, proofs/guards/source118/frozen86/history and128links. F-188-1 originalfailure/code/log/root preserved; firstWindows92finally exact. NewStage contract invalidinputonly, actualStage/fullVPN pending; no localnative/publication. | REQ-188 |
-| Reviewer | REQ-188/TASK-188 Implementation Quality Contract same-agent review: monitoredactualinstallation meets user checkpoint intent andfivefile scope. Considered the obvious better alternative: a smaller, simpler reuse of accepted installation/native/resource functions with explicit187 package consumer instead of genericinstaller/productchanges; chosen exactcountsites/newnames andnewpurecontract. VerifiedSDK84 origins/deps/entry/newdata refusals, WFP6_7 originalresources/unknownsemantics, TPMretirement, source118/frozen86/history andold92_41 againstoriginal178baseline. Firstoriginnegative exposed QAvariable shadowing before native; fixedalias andactualgeneratedsymboltable regression withnewexclusivecohort, preservingfailure/noassertionrelaxation. Sixmodels plusactual17_14proofs and37resourcechecks arecomponent evidence, not fullVPN oractualStage lifecycle. Mainresidual: durabletarget cleanup/filter/controller/routes/DNS/recovery andactualinstalledStage stillopen; no stage/hash/path authority orhostileadmin protection claim. No separate reviewer/subagent; rawQA ignored andlocalcommit only, no publication. Workflow finding: compile success alone misses wholefunction localname capture; symboltable negative nowguards it. All scopedbranches closed, nextlocalcheckpoint theninstalledStage task. | REQ-188 |
+| Planner | Same-agent REQ-189/TASK-189 requirements/acceptance matrix/design currentrevision936 after explicit inspected paths and fact/hypothesis/backlog refresh. Five QA/audit/docsfiles actual188installed84Stage normal/abort, directinstalledorigin/noembeddedfallback, source118/frozen86 immutable, original21internal/97outerpins andoriginalJob/child/channel/resume/abortNone/space/CAppID/unknownnoretry semantics. ExactASTcounts fourpin/twosource sites; explicitold17892_41before/case/finally checks andboundedoriginalcoordinator monitoring. Source-only models andreal-product-path component, localcheckpoint then durableintegration/fullVPN. No product/controller/routeDNS/filter/local169/reboot/oldcleanup/publish. No separate supervisor or subagent; all roles same-agent. | REQ-189 |
+| Implementer | Implemented five scoped QA/audit/docsfiles for REQ-189/TASK-189. READY_TASK_OUTPUT_ID continuous-hardening-r936-20261215124123; PRE_EDIT_OK_ID continuous-hardening-preedit-r936-20261215124550. IgnoredQA native edits insidefullpreedit, guarded externaldocs. Exact186 templatefunction references retained; onlyreviewedinstalledimport/origin/tool/newroot/receiptfield andcount84SDK/97outerpins seams, no embeddedmodule fallback. Final task189-stage-08416c0ec0 originalproc189 observedexit0 logbuild/task189-installed-stage-1797338656809.log, normal/abort,21directprePinchecks each/97outerpins/84sources. Actualnormalresume1/0EOF andheldabortNone/noresume, readonlyC0EOF; old92_41/source118/frozen86 unchanged. Initiallocalrecursivewrapper caughtbeforeanyremote, originalpreserved andalltenmodels passafteroriginalreferencefix. No product/filter/controller/local169/reboot/cleanup/publish. No separate supervisor or subagent; durableintegration/fullVPN next. | REQ-189 |
+| Validator | Validated REQ-189/TASK-189 real-product-path: actual188installed84 Stage directmoduleimport/exacthash/path normalandabort, originalcoordinator0 observed. Eachcopy7448407bytes/123realspacechecks minfree1977491456normal/1969881088abort aboveoriginal256MiBfloor; actual21prePinobservations requireoriginalcoreclosed/exitconfirmed/drained/channelclosed beforeoriginalmethodonce. Original21internal then97outerpins closed, readonlyCJob0/EOF/AppIDfresh/source/replay, normalresume1/0EOF andheldabortnoresume/None/normalFalse preserved. Old17892Windows/41Linux maps eightbefore/caseafter/finallysnapshots exact. source-only: tenmodels0skips/Ruffcheckformat, build/task189-plan/final_check.py originalexecutedcode/receipts/nativeartifact/source118/frozen86/history and131docslinks; noSTAGE_SOURCE/virtualmodulefallback. Localrecursionfailurepreservedbeforeanyremote, no remotenativefailures. NotfullVPN/durableownership/recovery/publication. | REQ-189 |
+| Reviewer | REQ-189/TASK-189 Implementation Quality Contract same-agent review: fivefiles andactualinstalledsource resolve the staged-versus-installed gap, fulfill usermonitoring/localcheckpoint intent. Considered the obvious better alternative: a smaller, simpler direct installed import anduniformorigin validation overrewritinglifecycle/productcomponents; exact186seams retained. Strictvalidator/model sixcountsites andsource84/outer97/internal21, type/hash/path/identity/abort/unknownnoretry negatives, directprePinobserver andoriginalcoordinator0 supportcomponent scope. BothJobs retired beforepins, realspacefloor unchanged, old17892_41 andfrozen86/source118/history exact. Localwrapperrecursion caughtbeforeanyremote, preserved/fixedoriginalfunctionreferences thenall10pass, no assertionrelaxation. ExplicitQA instrumentation notOSaudit/timing/sandbox; AppIDpath/hash notdurable/PIDauthority; abortNone notnormal0. No separate supervisor or subagent; no hostileadmin/livevulnerability/fullVPN/securityclearance. Native169unknown untouched; no filters/controller/routesDNS/reboot/oldcleanup/publication. Remainingdurabletarget/filter/controller/recovery/fullVPN next; localGit checkpoint only. Evidence discipline andbranch closure checked against currentrevision936 scope, notindependent evidence. | REQ-189 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -16918,4 +16918,98 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-188 actual installed dev22 SDK84 component acceptance: REQ-188 five scoped QA/audit/docsfiles; Windows17/Linux14 newofflineinstalled84 withnewinactivecontract, unchangednativeWFP6_7/TPM/entry/sourceproofs; frozen86/source118/history unchanged. Component-only.; verified: real-product-path: originalcoordinator0 observed, originalJobs beforepins, TPMkeys retired, old17892_41 before/finally exact,37Linuxresourcechecks withinoriginalfloors. source-only: sixmodels/Ruff/final_check.py exactcode/proofs/archive/guards and128links. Failedfirstcohort preserved F-188-1; no realStage/fullVPN claim.; gate: pass
 - Covers: REQ-188
+
+### 2026-12-15T12:40:09+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r931-20261215124009: same-scope After188 commit6068501 continue actualinstalled84 RuntimeStage lifecycle
+
+### 2026-12-15T12:40:10+00:00 - requirement-add
+
+- Detail: REQ-189: MB4 actual installed84 RuntimeStage normal/abort originalresource lifecycle anddirectprePinobservations beforedurableintegration
+- Covers: REQ-189
+
+### 2026-12-15T12:40:32+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T12:40:33+00:00 - role-planner
+
+- Detail: Same-agent REQ-189/TASK-189 requirements/acceptance matrix anddesign coverfiveQA/audit/docsfiles. Actual188installed84Stage requiresnewproof beyondstaged186 andpure188. Inspect186common/run/strictvalidate/sevenmodels/remote_run and188tool/sourceproofs; newrealinstalledimport/noembeddedfallback, expected84SDK/97outerpins/21internalpins. Originalchild/channel/resume/abortNone/space/CAppID/nativecleanup/unknownnoretry/old17892_41maps retained; frozen18786/source118/code unchanged. Boundedmonitoring source-only models andreal-product-path component, localcommit then durableintegration; no controller/fullVPN/local169/reboot/publish. No separate supervisor orsubagent, existingtestservers/strategy1 authorization.
+- Covers: REQ-189
+
+### 2026-12-15T12:41:22+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T12:41:24+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r936-20261215124123
+
+### 2026-12-15T12:41:25+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-189; ready_output=continuous-hardening-r936-20261215124123
+
+### 2026-12-15T12:41:55+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r936-20261215124155 for TASK-189
+
+### 2026-12-15T12:41:56+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r936-20261215124156: agent owns TASK-189
+
+### 2026-12-15T12:41:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r936-20261215124157 for TASK-189
+
+### 2026-12-15T12:44:06+00:00 - record-F
+
+- Detail: F-189-model: TASK189 localpreflight initiallyfour/tenmodelerrors from wrapperoverwriting templatebindings insharednamespace causingrecursion. No remote/native attempt occurred. Preserved initialQA build/task189-plan/model-failure-recursion.py; saved originalrun/create functionreferences before wrappers, reranalltenmodels pass. ActualAST strictsites arefour outerpin94->97 sites (two validator/two sample) plus two81->84 (validator/sample), correcting planning prose three-pin-site hypothesis; strictcountdict enforcesall sites. No product/limits/closureassertions changed. Initialplancheck requested inspectedpaths/fact-hypothesis evidence andbacklogsync, correctedbeforeREADY/visible/edit gates.
+- Covers: REQ-189
+
+### 2026-12-15T12:45:50+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r936-20261215124550 for TASK-189
+
+### 2026-12-15T12:45:51+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-189: docs/development.md, docs/security.md, docs/windows-installed-runtime-stage.md
+
+### 2026-12-15T12:46:37+00:00 - role-planner
+
+- Detail: Same-agent REQ-189/TASK-189 requirements/acceptance matrix/design currentrevision936 after explicit inspected paths and fact/hypothesis/backlog refresh. Five QA/audit/docsfiles actual188installed84Stage normal/abort, directinstalledorigin/noembeddedfallback, source118/frozen86 immutable, original21internal/97outerpins andoriginalJob/child/channel/resume/abortNone/space/CAppID/unknownnoretry semantics. ExactASTcounts fourpin/twosource sites; explicitold17892_41before/case/finally checks andboundedoriginalcoordinator monitoring. Source-only models andreal-product-path component, localcheckpoint then durableintegration/fullVPN. No product/controller/routeDNS/filter/local169/reboot/oldcleanup/publish. No separate supervisor or subagent; all roles same-agent.
+- Covers: REQ-189
+
+### 2026-12-15T12:46:47+00:00 - role-implementer
+
+- Detail: Implemented five scoped QA/audit/docsfiles for REQ-189/TASK-189. READY_TASK_OUTPUT_ID continuous-hardening-r936-20261215124123; PRE_EDIT_OK_ID continuous-hardening-preedit-r936-20261215124550. IgnoredQA native edits insidefullpreedit, guarded externaldocs. Exact186 templatefunction references retained; onlyreviewedinstalledimport/origin/tool/newroot/receiptfield andcount84SDK/97outerpins seams, no embeddedmodule fallback. Final task189-stage-08416c0ec0 originalproc189 observedexit0 logbuild/task189-installed-stage-1797338656809.log, normal/abort,21directprePinchecks each/97outerpins/84sources. Actualnormalresume1/0EOF andheldabortNone/noresume, readonlyC0EOF; old92_41/source118/frozen86 unchanged. Initiallocalrecursivewrapper caughtbeforeanyremote, originalpreserved andalltenmodels passafteroriginalreferencefix. No product/filter/controller/local169/reboot/cleanup/publish. No separate supervisor or subagent; durableintegration/fullVPN next.
+- Covers: REQ-189
+
+### 2026-12-15T12:46:59+00:00 - role-validator
+
+- Detail: Validated REQ-189/TASK-189 real-product-path: actual188installed84 Stage directmoduleimport/exacthash/path normalandabort, originalcoordinator0 observed. Eachcopy7448407bytes/123realspacechecks minfree1977491456normal/1969881088abort aboveoriginal256MiBfloor; actual21prePinobservations requireoriginalcoreclosed/exitconfirmed/drained/channelclosed beforeoriginalmethodonce. Original21internal then97outerpins closed, readonlyCJob0/EOF/AppIDfresh/source/replay, normalresume1/0EOF andheldabortnoresume/None/normalFalse preserved. Old17892Windows/41Linux maps eightbefore/caseafter/finallysnapshots exact. source-only: tenmodels0skips/Ruffcheckformat, build/task189-plan/final_check.py originalexecutedcode/receipts/nativeartifact/source118/frozen86/history and131docslinks; noSTAGE_SOURCE/virtualmodulefallback. Localrecursionfailurepreservedbeforeanyremote, no remotenativefailures. NotfullVPN/durableownership/recovery/publication.
+- Covers: REQ-189
+
+### 2026-12-15T12:47:25+00:00 - role-reviewer
+
+- Detail: REQ-189/TASK-189 Implementation Quality Contract same-agent review: fivefiles andactualinstalledsource resolve the staged-versus-installed gap, fulfill usermonitoring/localcheckpoint intent. Considered the obvious better alternative: a smaller, simpler direct installed import anduniformorigin validation overrewritinglifecycle/productcomponents; exact186seams retained. Strictvalidator/model sixcountsites andsource84/outer97/internal21, type/hash/path/identity/abort/unknownnoretry negatives, directprePinobserver andoriginalcoordinator0 supportcomponent scope. BothJobs retired beforepins, realspacefloor unchanged, old17892_41 andfrozen86/source118/history exact. Localwrapperrecursion caughtbeforeanyremote, preserved/fixedoriginalfunctionreferences thenall10pass, no assertionrelaxation. ExplicitQA instrumentation notOSaudit/timing/sandbox; AppIDpath/hash notdurable/PIDauthority; abortNone notnormal0. No separate supervisor or subagent; no hostileadmin/livevulnerability/fullVPN/securityclearance. Native169unknown untouched; no filters/controller/routesDNS/reboot/oldcleanup/publication. Remainingdurabletarget/filter/controller/recovery/fullVPN next; localGit checkpoint only. Evidence discipline andbranch closure checked against currentrevision936 scope, notindependent evidence.
+- Covers: REQ-189
+
+## TASK-189 actual installed84 Stage lifecycle (gate: pass)
+
+- Timestamp: 2026-12-15T12:47:40+00:00
+- Delivered: REQ-189 five scoped QA/audit/docsfiles actual188installedStage normal/abort withuniformorigin/hash checks, noembeddedmodule; exact21internal/97outerpins/84sources anddirectprePinobservations. Component only.
+- Verified: real-product-path: originaltask189-stage-08416c0ec0 coordinator0 observed, normalresume1/0EOF andheldabortnoresume/None preserved, readonlyCJob0EOF, eachcopy7448407bytes/123freechecks above256MiBfloor; old17892_41eightbefore/case/finallymaps exact. source-only: tenmodels0skips/Ruff/final_check.py originalexecutedcode/source118/frozen86/nativeartifact/history and131links.
+- Next: Focused local Git checkpoint then durable owned-target intent/filter/controller integration exploration; no fullVPN completion claim
+- Covers: REQ-189
+
+### Verification - TASK-189 actual installed84 Stage lifecycle (gate: pass)
+
+- Timestamp: 2026-12-15T12:47:40+00:00
+- Verified: real-product-path: originaltask189-stage-08416c0ec0 coordinator0 observed, normalresume1/0EOF andheldabortnoresume/None preserved, readonlyCJob0EOF, eachcopy7448407bytes/123freechecks above256MiBfloor; old17892_41eightbefore/case/finallymaps exact. source-only: tenmodels0skips/Ruff/final_check.py originalexecutedcode/source118/frozen86/nativeartifact/history and131links.
+- Covers: REQ-189
+
+### 2026-12-15T12:47:41+00:00 - checkpoint
+
+- Detail: TASK-189 actual installed84 Stage lifecycle: REQ-189 five scoped QA/audit/docsfiles actual188installedStage normal/abort withuniformorigin/hash checks, noembeddedmodule; exact21internal/97outerpins/84sources anddirectprePinobservations. Component only.; verified: real-product-path: originaltask189-stage-08416c0ec0 coordinator0 observed, normalresume1/0EOF andheldabortnoresume/None preserved, readonlyCJob0EOF, eachcopy7448407bytes/123freechecks above256MiBfloor; old17892_41eightbefore/case/finallymaps exact. source-only: tenmodels0skips/Ruff/final_check.py originalexecutedcode/source118/frozen86/nativeartifact/history and131links.; gate: pass
+- Covers: REQ-189
 

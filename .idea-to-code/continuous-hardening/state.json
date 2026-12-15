@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T12:38:23+00:00",
+  "updated_at_utc": "2026-12-15T12:47:40+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
-  "exploration_output_plan_revision": 931,
-  "exploration_output_at_utc": "2026-12-15T12:28:37+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r936-20261215124123",
+  "exploration_output_plan_revision": 936,
+  "exploration_output_at_utc": "2026-12-15T12:41:23+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r931-20261215122838",
-  "ready_task_output_plan_revision": 931,
-  "ready_task_output_at_utc": "2026-12-15T12:28:38+00:00",
-  "current_focus": "MB4 remains incomplete: installedStage/durableownership/filter/controller/routesDNS/recovery/fullVPN",
-  "next_gate": "Scoped installed84 component acceptance passed; Stage/fullVPN pending",
+  "ready_task_output_id": "continuous-hardening-r936-20261215124123",
+  "ready_task_output_plan_revision": 936,
+  "ready_task_output_at_utc": "2026-12-15T12:41:23+00:00",
+  "current_focus": "MB4 durabletarget/productionfilter/controller/routesDNS/crashrecovery/device switch/fullVPN",
+  "next_gate": "Scoped installedStage lifecycle passed; durableintegration/fullVPN pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2237,6 +2237,18 @@
       "covers": [
         "REQ-188"
       ]
+    },
+    {
+      "name": "TASK-189 actual installed84 Stage lifecycle",
+      "timestamp_utc": "2026-12-15T12:47:40+00:00",
+      "event_sequence": 3185,
+      "delivered": "REQ-189 five scoped QA/audit/docsfiles actual188installedStage normal/abort withuniformorigin/hash checks, noembeddedmodule; exact21internal/97outerpins/84sources anddirectprePinobservations. Component only.",
+      "verified": "real-product-path: originaltask189-stage-08416c0ec0 coordinator0 observed, normalresume1/0EOF andheldabortnoresume/None preserved, readonlyCJob0EOF, eachcopy7448407bytes/123freechecks above256MiBfloor; old17892_41eightbefore/case/finallymaps exact. source-only: tenmodels0skips/Ruff/final_check.py originalexecutedcode/source118/frozen86/nativeartifact/history and131links.",
+      "next": "Focused local Git checkpoint then durable owned-target intent/filter/controller integration exploration; no fullVPN completion claim",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-189"
+      ]
     }
   ],
   "blocks": [
@@ -3578,10 +3590,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T12:28:12+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-189",
+      "description": "MB4 actual installed84 RuntimeStage normal/abort originalresource lifecycle anddirectprePinobservations beforedurableintegration",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T12:40:10+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 931,
-  "event_sequence": 3168,
+  "plan_revision": 936,
+  "event_sequence": 3186,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6298,6 +6317,26 @@
           "REQ-188"
         ],
         "plan_revision": 931
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:40:33+00:00",
+        "event_sequence": 3171,
+        "role": "planner",
+        "evidence": "Same-agent REQ-189/TASK-189 requirements/acceptance matrix anddesign coverfiveQA/audit/docsfiles. Actual188installed84Stage requiresnewproof beyondstaged186 andpure188. Inspect186common/run/strictvalidate/sevenmodels/remote_run and188tool/sourceproofs; newrealinstalledimport/noembeddedfallback, expected84SDK/97outerpins/21internalpins. Originalchild/channel/resume/abortNone/space/CAppID/nativecleanup/unknownnoretry/old17892_41maps retained; frozen18786/source118/code unchanged. Boundedmonitoring source-only models andreal-product-path component, localcommit then durableintegration; no controller/fullVPN/local169/reboot/publish. No separate supervisor orsubagent, existingtestservers/strategy1 authorization.",
+        "covers": [
+          "REQ-189"
+        ],
+        "plan_revision": 935
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:46:37+00:00",
+        "event_sequence": 3181,
+        "role": "planner",
+        "evidence": "Same-agent REQ-189/TASK-189 requirements/acceptance matrix/design currentrevision936 after explicit inspected paths and fact/hypothesis/backlog refresh. Five QA/audit/docsfiles actual188installed84Stage normal/abort, directinstalledorigin/noembeddedfallback, source118/frozen86 immutable, original21internal/97outerpins andoriginalJob/child/channel/resume/abortNone/space/CAppID/unknownnoretry semantics. ExactASTcounts fourpin/twosource sites; explicitold17892_41before/case/finally checks andboundedoriginalcoordinator monitoring. Source-only models andreal-product-path component, localcheckpoint then durableintegration/fullVPN. No product/controller/routeDNS/filter/local169/reboot/oldcleanup/publish. No separate supervisor or subagent; all roles same-agent.",
+        "covers": [
+          "REQ-189"
+        ],
+        "plan_revision": 936
       }
     ],
     "implementer": [
@@ -8421,6 +8460,16 @@
           "REQ-188"
         ],
         "plan_revision": 931
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:46:47+00:00",
+        "event_sequence": 3182,
+        "role": "implementer",
+        "evidence": "Implemented five scoped QA/audit/docsfiles for REQ-189/TASK-189. READY_TASK_OUTPUT_ID continuous-hardening-r936-20261215124123; PRE_EDIT_OK_ID continuous-hardening-preedit-r936-20261215124550. IgnoredQA native edits insidefullpreedit, guarded externaldocs. Exact186 templatefunction references retained; onlyreviewedinstalledimport/origin/tool/newroot/receiptfield andcount84SDK/97outerpins seams, no embeddedmodule fallback. Final task189-stage-08416c0ec0 originalproc189 observedexit0 logbuild/task189-installed-stage-1797338656809.log, normal/abort,21directprePinchecks each/97outerpins/84sources. Actualnormalresume1/0EOF andheldabortNone/noresume, readonlyC0EOF; old92_41/source118/frozen86 unchanged. Initiallocalrecursivewrapper caughtbeforeanyremote, originalpreserved andalltenmodels passafteroriginalreferencefix. No product/filter/controller/local169/reboot/cleanup/publish. No separate supervisor or subagent; durableintegration/fullVPN next.",
+        "covers": [
+          "REQ-189"
+        ],
+        "plan_revision": 936
       }
     ],
     "validator": [
@@ -10333,6 +10382,16 @@
           "REQ-188"
         ],
         "plan_revision": 931
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:46:59+00:00",
+        "event_sequence": 3183,
+        "role": "validator",
+        "evidence": "Validated REQ-189/TASK-189 real-product-path: actual188installed84 Stage directmoduleimport/exacthash/path normalandabort, originalcoordinator0 observed. Eachcopy7448407bytes/123realspacechecks minfree1977491456normal/1969881088abort aboveoriginal256MiBfloor; actual21prePinobservations requireoriginalcoreclosed/exitconfirmed/drained/channelclosed beforeoriginalmethodonce. Original21internal then97outerpins closed, readonlyCJob0/EOF/AppIDfresh/source/replay, normalresume1/0EOF andheldabortnoresume/None/normalFalse preserved. Old17892Windows/41Linux maps eightbefore/caseafter/finallysnapshots exact. source-only: tenmodels0skips/Ruffcheckformat, build/task189-plan/final_check.py originalexecutedcode/receipts/nativeartifact/source118/frozen86/history and131docslinks; noSTAGE_SOURCE/virtualmodulefallback. Localrecursionfailurepreservedbeforeanyremote, no remotenativefailures. NotfullVPN/durableownership/recovery/publication.",
+        "covers": [
+          "REQ-189"
+        ],
+        "plan_revision": 936
       }
     ],
     "reviewer": [
@@ -12215,6 +12274,16 @@
           "REQ-188"
         ],
         "plan_revision": 931
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:47:25+00:00",
+        "event_sequence": 3184,
+        "role": "reviewer",
+        "evidence": "REQ-189/TASK-189 Implementation Quality Contract same-agent review: fivefiles andactualinstalledsource resolve the staged-versus-installed gap, fulfill usermonitoring/localcheckpoint intent. Considered the obvious better alternative: a smaller, simpler direct installed import anduniformorigin validation overrewritinglifecycle/productcomponents; exact186seams retained. Strictvalidator/model sixcountsites andsource84/outer97/internal21, type/hash/path/identity/abort/unknownnoretry negatives, directprePinobserver andoriginalcoordinator0 supportcomponent scope. BothJobs retired beforepins, realspacefloor unchanged, old17892_41 andfrozen86/source118/history exact. Localwrapperrecursion caughtbeforeanyremote, preserved/fixedoriginalfunctionreferences thenall10pass, no assertionrelaxation. ExplicitQA instrumentation notOSaudit/timing/sandbox; AppIDpath/hash notdurable/PIDauthority; abortNone notnormal0. No separate supervisor or subagent; no hostileadmin/livevulnerability/fullVPN/securityclearance. Native169unknown untouched; no filters/controller/routesDNS/reboot/oldcleanup/publication. Remainingdurabletarget/filter/controller/recovery/fullVPN next; localGit checkpoint only. Evidence discipline andbranch closure checked against currentrevision936 scope, notindependent evidence.",
+        "covers": [
+          "REQ-189"
+        ],
+        "plan_revision": 936
       }
     ],
     "closer": []
@@ -12222,22 +12291,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3156,
+  "exploration_output_event_sequence": 3173,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3157,
+  "ready_task_output_event_sequence": 3174,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r860-20261215064551",
-      "timestamp_utc": "2026-12-15T06:45:51+00:00",
-      "plan_revision": 860,
-      "event_sequence": 2870,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-175"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r863-20261215072306",
       "timestamp_utc": "2026-12-15T07:23:06+00:00",
@@ -12446,15 +12504,26 @@
         "TASK-188"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r936-20261215124123",
+      "timestamp_utc": "2026-12-15T12:41:23+00:00",
+      "plan_revision": 936,
+      "event_sequence": 3174,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-189"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-188",
-  "current_task_entered_at_utc": "2026-12-15T12:28:39+00:00",
-  "current_task_event_sequence": 3158,
-  "current_task_ready_output_id": "continuous-hardening-r931-20261215122838",
+  "current_task_id": "TASK-189",
+  "current_task_entered_at_utc": "2026-12-15T12:41:25+00:00",
+  "current_task_event_sequence": 3175,
+  "current_task_ready_output_id": "continuous-hardening-r936-20261215124123",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T12:38:23+00:00",
-  "current_task_closure_event_sequence": 3168,
+  "current_task_closed_at_utc": "2026-12-15T12:47:40+00:00",
+  "current_task_closure_event_sequence": 3186,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -14365,22 +14434,32 @@
       "event_sequence": 3168,
       "entry_event_sequence": 3158,
       "ready_task_output_id": "continuous-hardening-r931-20261215122838"
+    },
+    {
+      "task_id": "TASK-189",
+      "status": "verified",
+      "reason": "checkpoint TASK-189 actual installed84 Stage lifecycle: REQ-189 five scoped QA/audit/docsfiles actual188installedStage normal/abort withuniformorigin/hash checks, noembeddedmodule; exact21internal/97outerpins/84sources anddirectprePinobservations. Component only.",
+      "next": "Focused local Git checkpoint then durable owned-target intent/filter/controller integration exploration; no fullVPN completion claim",
+      "timestamp_utc": "2026-12-15T12:47:40+00:00",
+      "event_sequence": 3186,
+      "entry_event_sequence": 3175,
+      "ready_task_output_id": "continuous-hardening-r936-20261215124123"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r931-20261215123735",
-  "pre_edit_plan_revision": 931,
-  "pre_edit_at_utc": "2026-12-15T12:37:35+00:00",
-  "pre_edit_event_sequence": 3162,
-  "pre_edit_task_id": "TASK-188",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r936-20261215124550",
+  "pre_edit_plan_revision": 936,
+  "pre_edit_at_utc": "2026-12-15T12:45:50+00:00",
+  "pre_edit_event_sequence": 3179,
+  "pre_edit_task_id": "TASK-189",
   "pre_edit_files": [
-    "docs/desktop-package-dev22.md",
     "docs/development.md",
-    "docs/security.md"
+    "docs/security.md",
+    "docs/windows-installed-runtime-stage.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r931-20261215122838",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r936-20261215124123",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r936-20261215124123",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -19861,6 +19940,40 @@
       "plan_revision": 931,
       "event_sequence": 3162,
       "at_utc": "2026-12-15T12:37:35+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r936-20261215124157",
+      "task_id": "TASK-189",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task189_installed_stage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task189-installed-stage-audit.json",
+        "docs/windows-installed-runtime-stage.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r936-20261215124123",
+      "exploration_output_id": "continuous-hardening-explore-r936-20261215124123",
+      "visible_output_id": "continuous-hardening-visible-r936-20261215124155",
+      "plan_revision": 936,
+      "event_sequence": 3178,
+      "at_utc": "2026-12-15T12:41:57+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r936-20261215124550",
+      "task_id": "TASK-189",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-installed-runtime-stage.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r936-20261215124123",
+      "exploration_output_id": "continuous-hardening-explore-r936-20261215124123",
+      "visible_output_id": "continuous-hardening-visible-r936-20261215124155",
+      "plan_revision": 936,
+      "event_sequence": 3179,
+      "at_utc": "2026-12-15T12:45:50+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -20328,6 +20441,25 @@
       "plan_revision": 931,
       "event_sequence": 3163,
       "at_utc": "2026-12-15T12:37:35+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r936-20261215124551",
+      "task_id": "TASK-189",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-installed-runtime-stage.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task189-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r936-20261215124550",
+      "ready_task_output_id": "continuous-hardening-r936-20261215124123",
+      "exploration_output_id": "continuous-hardening-explore-r936-20261215124123",
+      "visible_output_id": "continuous-hardening-visible-r936-20261215124155",
+      "plan_revision": 936,
+      "event_sequence": 3180,
+      "at_utc": "2026-12-15T12:45:51+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -24910,6 +25042,23 @@
       "exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
       "event_sequence": 3160,
       "acquired_at_utc": "2026-12-15T12:29:15+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r936-20261215124156",
+      "owner": "agent",
+      "task_id": "TASK-189",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task189_installed_stage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task189-installed-stage-audit.json",
+        "docs/windows-installed-runtime-stage.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "plan_revision": 936,
+      "ready_task_output_id": "continuous-hardening-r936-20261215124123",
+      "exploration_output_id": "continuous-hardening-explore-r936-20261215124123",
+      "event_sequence": 3177,
+      "acquired_at_utc": "2026-12-15T12:41:56+00:00"
     }
   ],
   "delegation_records": [
@@ -26088,6 +26237,16 @@
       "plan_revision": 927,
       "event_sequence": 3153,
       "recorded_at_utc": "2026-12-15T12:28:12+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r931-20261215124009",
+      "classification": "same-scope",
+      "summary": "After188 commit6068501 continue actualinstalled84 RuntimeStage lifecycle",
+      "rationale": "Prior186 staged module and188 pure/refusal contract do not prove actualinstalledStage normal/abort lifecycle",
+      "action": "Plan REQ189 TASK189 fivefiles exactinstalledorigin andoriginalresource/guard acceptance",
+      "plan_revision": 931,
+      "event_sequence": 3169,
+      "recorded_at_utc": "2026-12-15T12:40:09+00:00"
     }
   ],
   "scope_override_records": [
@@ -27003,7 +27162,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r931-20261215122914",
+  "visible_output_id": "continuous-hardening-visible-r936-20261215124155",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -30084,6 +30243,20 @@
       "at_utc": "2026-12-15T12:29:14+00:00",
       "assistant_body_sha256": "4507c474dc201b0c438a8a0a815c8d57b6f18ccf0d1462085b846d076db451be",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r936-20261215124155",
+      "task_id": "TASK-189",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r936-20261215124123",
+      "exploration_output_id": "continuous-hardening-explore-r936-20261215124123",
+      "plan_revision": 936,
+      "event_sequence": 3176,
+      "at_utc": "2026-12-15T12:41:55+00:00",
+      "assistant_body_sha256": "b449a29a94b2af9158b48c901a777d66b28b684d5ecf917bc7a892b2c5339d55",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -30365,9 +30538,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T12:28:33+00:00",
-  "master_backlog_plan_revision": 931,
-  "master_backlog_event_sequence": 3154,
+  "master_backlog_synced_at_utc": "2026-12-15T12:41:22+00:00",
+  "master_backlog_plan_revision": 936,
+  "master_backlog_event_sequence": 3172,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -31906,6 +32079,17 @@
         "REQ-188"
       ],
       "plan_revision": 931
+    },
+    {
+      "timestamp_utc": "2026-12-15T12:44:06+00:00",
+      "id": "F-189-model",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "TASK189 localpreflight initiallyfour/tenmodelerrors from wrapperoverwriting templatebindings insharednamespace causingrecursion. No remote/native attempt occurred. Preserved initialQA build/task189-plan/model-failure-recursion.py; saved originalrun/create functionreferences before wrappers, reranalltenmodels pass. ActualAST strictsites arefour outerpin94->97 sites (two validator/two sample) plus two81->84 (validator/sample), correcting planning prose three-pin-site hypothesis; strictcountdict enforcesall sites. No product/limits/closureassertions changed. Initialplancheck requested inspectedpaths/fact-hypothesis evidence andbacklogsync, correctedbeforeREADY/visible/edit gates.",
+      "covers": [
+        "REQ-189"
+      ],
+      "plan_revision": 936
     }
   ],
   "pending_plan_update_sections": [],
@@ -32443,8 +32627,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "16a7d449912cb1319d9337d7f708eb3e7c249d6202d1abf0207f9e7fac84a22e",
-  "ready_task_output_plan_fingerprint": "16a7d449912cb1319d9337d7f708eb3e7c249d6202d1abf0207f9e7fac84a22e",
+  "exploration_output_plan_fingerprint": "401c23f3d2ecf809660838da7a1e2119da520e8e84a71c77b41e8da65bda2c19",
+  "ready_task_output_plan_fingerprint": "401c23f3d2ecf809660838da7a1e2119da520e8e84a71c77b41e8da65bda2c19",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

@@ -1278257,6 +1278257,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278308,31 +1278309,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK187 committed1a8a5c3 builds distinctdev22 SDK84/package86 withsource118; installedacceptance remains81. Inspect effective178 installer/checker/setup/resource/AST andcurrentcandidate/projection/stage APIs before selecting.
+- Trigger: TASK188 committed6068501 actualinstalled84 Windows17/Linux14 accepted. Stage186 usedinstalled81+embeddedone, so actualnewinstalledStage positive lifecycle remains next.
 - Constraints:
-  - All86 frozen187 inputs andselected118 unchanged; no rebuild/metadata/oldQA edits, no localnative169 activity/reboot/PID adoption oroldlogs cleanup.
-  - Exact85/99 contexts only via stdin, knownhosts RejectPolicy; approved private178 Windows interpreter andold92/41 maps/boot retained. Linux pinned/data storage context and192MiBroot/1GiBadmission/768MiBscratch/512MiBmemory/128MiBbudget retained, no globalinstall/cachecleanup.
+  - Frozen18786/source118/SDK84/oldcopies/history unchanged; onlyfiveQA/audit/docsfiles. No local169 native/reboot/PIDadoption/oldcleanup/newfilter/controller/route/DNS changes.
+  - Exactnew188 privateinstalledWindows84 interpreter hash/boot andall84sourcepins, approvedsixfilecore, old17892/41maps before/eachcase/finally; no PATH/globalinstall/download/stagedmodulefallback.
 - Planned Scope:
-  - Required Now: TASK188 REQ188 five QA/audit/externaldocs files, actual new isolateddev22 installations, SDK84 origin/member/dependency/CLI/component proofs plusnewthree-module inactive data/stage refusal contract. ExistingWindows WFP6empty/7durable regressions preserveoriginalJobs-before-pins andunknown states.
-  - Deferred: Actualinstalled RuntimeStage normal/abort lifecycle nexttask, durabletarget/filter/controller/routes/DNS/recovery/fullVPN; otherprotocols laterMBs.
-  - What READY Will Cover: Reuse immutable178 installer functions through reviewed exactAST counts81->84 andtask/version/path constants, explicit187 frozenconsumer, new purecontract mode; original finite/UDP/policy/WFP/resource code unchanged andprovenance retained. No generic executor/activation.
+  - Required Now: TASK189 REQ189 actualinstalledStage normalandheld-suspendedabort, original21internalpins and97outerpins (SDK84+13) withdirectbeforeeachinternalclosechild/channel observations. Existing186 actualSDKtypes/Job/CAppID/read/copy/lifecycle/resource semantics unchanged; newinstalledimport/hash/originchecks.
+  - Deferred: Durableownedtarget cleanup/filter/controller/routes/DNS/crash/recovery/fullVPN; protocol/i18n/otherplatform MBs.
+  - What READY Will Cover: Fivefiles, exactfixed186generatedscript seams removeembeddedStage andimportinstalledmodule84, allSDKoriginchecks uniformlyinstalled, newprivate189roots/tool188/context/sourcecounts; strictreceiptvalidator/modelcounts updatedonly84/97/originfield.
 - Options Considered:
-  - Option A: Treat staged186 as installed84; rejected origin mismatch.
-  - Option B: Rebuild187 or rewriteoldguards; rejected immutable86 boundary.
-  - Option C: New private offlineinstallation fromexact187 wheel/cache, independently checkedorigins andbefore/finalmaps; selected.
+  - Option A: Promote staged186 orinstalledpure188 toactualinstalledStage success; rejectedmissingproductpath.
+  - Option B: ActivateWindowscontroller now; rejecteddurableownership/filter/routes/DNS/recoveryunfinished.
+  - Option C: Newboundednativecomponentcohort usingexactinstalled188types/bytes withsameoriginalownership/cleanupguards; selected.
 - Decision:
-  - Chosen option: C, isolatedactual installedacceptance withbounded reused regression path.
-  - Decision reason: Tests distributable bytes andentry behavior without altering product/controller oracceptedpriorinputs.
-  - Rejected options: Newdeps/downloads, globalinstall/PATHfallback/publication, assertionrelaxation, sameaccount/adminsandbox claims.
-  - Unverified items: New installed84 proofs/resources/guards pending; source-only andstaged186 cannotestablish them. ActualinstalledStage lifecycle remainsnexttask.
+  - Chosen option: C, actualinstalledsource lifecycle beforedurableintegration.
+  - Decision reason: Closesinstallation-origin gap withoutchangingacceptedproductlogic orweakening unknownstate/resourceboundaries.
+  - Rejected options: Genericfilterexecution againstsharedpath, oldQAguard rewriting, stagein-memoryfallback, normalizingabortNone tozero, oldresourcecleanup.
+  - Unverified items: ActualinstalledStage normal/abort/source84/pins97/guards/resource observations pending; fullVPNnotestablished.
   - Decision adequacy:
-    - Alternatives checked: effective178 nodes frozen/_installed_host/verify_proofs/stage_source/install_host/wheelhouse, SETUP/INSTALL/CHECKER/RESOURCE andactual84 APIs; unchangedWFP fixtures.
-    - Why selected path is better under current constraints: Newfrozenconsumer andtwoexactcountsites, no genericbuilder changes, exactnativefixtures andresourcepolicy preserved; newcontract pureonly.
-    - Not-proven-optimal boundary: Component install/regression is not completepackaging/fullVPN/productionsecurity, selectedmaps notglobalhost consistency.
+    - Alternatives checked: 186common/run/validate/remote_run/sevenmodels; exact188installedaudit/tool/proofs; RuntimeStage source andAPPID immutable184build andimports, observedpinbase81+13 requires84+13.
+    - Why selected path is better under current constraints: Existingtestedoriginalobject path withnewexplicitinstalledimport, no productdelta/newAPI orstageexec; exacttwo sourcecounts andthreepincountvalidator/modelsites independentlycounted.
+    - Not-proven-optimal boundary: QAobserver instrumentation notuninstrumentedtiming/syscallproof, freshprivatepaths nothostileadmin/sameaccountisolation; no removal/recoveryauthority.
 - Verification Plan:
-  - Source-only: Exactgeneratedsetup/AST counts, allprotocol/nativefixture/resourcecode unchanged, purecontract positive/counterexamples/hash refusal, freeze118/86/history, Ruff/docs/index andlocalcommit.
-  - Real-product-path: Actual Windows/Linux offline isolatedinstallation; SDK84 member/origin/hash/deps/CLI andnewcomponent contract, unchangedWindows WFP6/7 originalobjects; bounded monitoring untiloriginalcoordinator/children/cleanup/old92_41 maps observed. Linuxstorage/space receipts mandatory.
-- Required User Input: none; existingtestservers/strategy1/localcommit authorization.
+  - Source-only: Generatedscript origins/noSTAGE_SOURCE/execmodule fallback, strict84/97receipttypes, inheritednormal/abort/unknown/noretry/prePinmodels andneworiginnegatives, Ruff/docs/index/freeze118_86/history.
+  - Real-product-path: ActualWindows85 new188installed interpreter/moduleStage plusoriginalcore/read-onlyCJobs, twofreshroots/cases/realcopy/freechecks, 21precloseobservations/case and97outerpins, exactold92_41maps before/after/finally andoriginalcoordinator observed; componentnotfullVPN.
+- Required User Input: none; chosenstrategy1/testservers/localcommit alreadyauthorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278972,6 +1278973,11 @@ Useexisting dedicated build/desktop-build-t57 Python andexactbuild1.6.1/setuptoo
 Use TASK187 immutable86 source/package andselected118, notoldcurrentmetadata guards. Five scoped QA/audit/externaldocs files only; keepallSDK/metadata/producers/oldreceipts byteexact. NewfreshWindows85 private andLinux99 file-backed/data installation, approvedtooling/boot/rootstorage/resourcepolicy, exact offline revieweddependencycache; no PATHfallback/globalinstall/networkdownload/oldservicecleanup/reboot. Credentials stdinonly/knownhostsRejectPolicy. Revieweffective178 functions andstrictASTint81->84 atverify_proofs/_installed_host only, namespace prefixes/version/setup counts andexplicit187frozen consumer. PreserveoriginalWFP6empty/7durable code andjobs-firstpin-retirement/forceunknown semantics. Prior92Windows/41Linux maps mustmatchoriginal178baseline before/finally, no renewedbaseline. Add installedinactivecontract: threeexactmodule origins/hashes; validcanonicalcandidate/projection anddetachedsnapshot, malformedintent/key andtamperrefusal; RuntimeStage invalidpath/platform rejection beforeselectednative/IOinterfaces, norealstageclaim. ExistingTPMfixtures retire; stage actualnormal/abort usingnewinstalled84 isnexttask. Monitororiginalprocess/coordinator finitepoll/update <=60sec, keepfailedattempts/resources andneverrelaxlimits. QAmodels, actualinstall/modes/proofs/resource/protectedstate/source checks, docs/selfreview/localcommit; notMB4/fullVPN done.
 
 | REQ-188 | Actual dev22 SDK84 isolated installation | Exact84 origins/deps/entry/component andnewcontract | No new controller activation | Five QA/audit/docsfiles | Frozen18786/source118/offlinecache | Wrongorigin/deps/hash/data/stage-input refuse | Original Linux limits andWindowsJobs | Old92_41/86/history unchanged | ExactoriginalJobs/TPMfixture retirement | Preserveunknown/errors/failures |real-product-path component |InstalledStage lifecycle/fullVPN pending |real-product-path |
+
+### REQ-189 / MB-4 actual installed84 RuntimeStage lifecycle
+FiveQA/audit/externaldocsfiles, no frozen18786/source118/SDK/dependency/root/oldreceipt edits. Reuse exact186 boundednativeQA via reviewedseams: common pinsall84new188installedSDKfiles andexactprivate188interpreterhash/boot; directlyimportrealinstalledwindows_runtime_stage andverifyexactpath/hash, noembeddedSTAGE_SOURCE/virtualorigin/execfallback; uniformallloadedSDKmodule installedorigins/hash. Newprivate189root/parent fornormalandabort, exactsixapprovedcorefiles RuntimeStage itselfcreates/pins; originalNativeWindowsProcess/MessagePipe classsameinstalledpackage andexactresumeidentity. Normalactualresume1/receipt/version/0EOF; abortedheldsuspendedoriginal noresume/Noneexit/noEOF/normalFalse. Same21internalpins/copied7448407bytes/123realspacechecks/256MiBfloor, eachPin.close directobservesoriginalchildclosed/exitconfirmed/drained/channelclosed beforeoriginalonce; 97outerSDK/tool/root/Creadpins closeonlyafteralloriginalJobs. Readonlyimmutable184AppIDCJob verifiesfreshpathdistinctandA/B/A replay; nofilter/socket/route/DNS/controllerchanges. Unknownoriginalclose neverretry/adopt, retainowner/boundary; source/native/build/script/coordinator/old17892_41before/eachcase/finally. Seveninheritedmodelsadaptcounts/originfield withnewstrictinstalledoriginnegative; originalscript/seamcounts retained, noassertionrelaxation. Finitemonitor <=30sec andupdates<=60sec throughoriginalcoordinator/nativecleanup/guards; preservefailureattempts. Review/docs/localcommit then durabletarget/filter/controllerintegration; fullVPN/productionsecurity stillopen.
+
+| REQ-189 | Actual installed84 Stage lifecycle | normal/abort exactoriginalresources/prePin observations | No controller/filteractivation | FiveQA/audit/docsfiles | Exact188installed84/tool/boot | Wrongorigin/hash/receipt/types/unknownclose refuse | 64MiBcopy/256MiBfree unchanged | Frozen86/118/history/old92_41 | OriginalJobs21then97pins | Retainunknown/noadopt/noretry |real-product-path component |Durabletarget/filter/controller/fullVPN pending |real-product-path |
 ## Design
 
 
@@ -1279032,8 +1279038,10 @@ Use TASK187 immutable86 source/package andselected118, notoldcurrentmetadata gua
 
 
 
-TASK188 REQ188: new isolated actualdev22 SDK84 fromfrozen187 wheel usingimmutable178 QAfunction templates. Explicit187frozenconsumer, exactAST81->84 atproof/resultonly, newtask/version/namespace counts, source118 unchanged. Newinstalled purecandidate/projection andStage invalid-inputnoactivation contract plusexistingWindows16/Linux13 modes andone newmodeeach. OriginalWFP6/7/Jobs/pins/TPM/nativeforceunknown/resourcepolicies identical. Original178 old92/41 guardbaseline exact before/finally. Approvedprivate178Wininterpreter andfixedLinux/data/offlinedeps; bounded monitoredexecution. FiveQA/audit/docsfiles no productsource/frozen86 edit, no localnative169/reboot/PIDadopt/globalinstall/push. InstalledStage lifecycle nexttask then durable/controller/fullVPN.
+
+TASK189 REQ189 actualnew188installedSDK84Stage normal/abortcomponent. Clone186generator/strictvalidator/sevenmodels withnewapproved188tool/hash/boot/installedSDK84/new189prefix; removeembeddedStage injection anduseexactrealinstalledpath/hash/import; uniformallSDKoriginchecks. Expected84SDK/97outerpins onlycountchanges; original21internalpins/Job/MessagePipe/resume/abortNone/spacecopy/AppID C/cleanupunknown/prePinobserver unchanged. Old17892_41maps before/case/finally; originalcoordinator boundedmonitored. FiveQA/audit/docsfiles no product/frozen18786/source118 changes. Native184readonlyreused no compile/local169/filter/networkconfig/reboot/oldcleanup. Durableownedtarget/filter/controller/fullVPN remainnext.
 ## Implementation Plan
+
 
 
 
@@ -1336136,3 +1336144,33 @@ Done Criteria:
 Planned Verification:
 - source-only: exactgeneratedAST/count/source/native/resource boundaries andnewcontract meaningfulnegatives, Ruff/docs/index.
 - real-product-path: actual85/99 offlineisolatedinstallation, installed84/modes/proofs/TPM/nativefixture/Jobs-before-pins/guards/Linuxstorage/resources andoriginalcoordinator observed; notfullVPN.
+
+### TASK-189: Verify installed84 RuntimeStage original resource lifecycle
+Covers: REQ-189
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task189_installed_stage.py
+- .idea-to-code/continuous-hardening/artifacts/task189-installed-stage-audit.json
+- docs/windows-installed-runtime-stage.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Exact186generatedscript/validator/modelseams toactual188installed84tool/import/origin andnew189roots; removeembeddedmodulefallback, recordexecutioncode andstrictsourcecounts84/outerpins97.
+- Actualnormalandheldsuspendedabort withoriginalchild/channel/21internalpins/directperPinobservations/immutableAppIDCJob/realspacechecks; preserveunknown/noadopt/noretry andold17892_41maps before/case/finally.
+- Monitororiginalcoordinator/Jobs/cleanup/results withfinitepolling, source118/frozen86/history andmodels/Ruff/docs/selfreview/localcommit; nextdurabletarget/filter/controller/fullVPN.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify .idea-to-code/continuous-hardening/artifacts/qa_task186_runtime_stage_native.py common/run_source/validate/remote_run and seven models; task188-installed-audit.json installed84/tool/proofs; clients/desktop/maskproxy_device/windows_runtime_stage.py original21 pins and SDK84+13 outer pins; immutable184 C imports.
+- Assumption Handling: Verify facts: task188-installed-audit.json proves installed84 bytes but actual Stage lifecycle is unverified. Hypothesis: exact installed Stage preserves prior staged lifecycle; test actual installed path/hash, original interpreter/boot, normal/abort and original178 map/frozen86/source118 checks without fallback.
+- Scope Boundary: Verify fiveQA/audit/docsfiles/nativeownedcomponentonly; no product/controller/filter/routeDNS/recovery/local169/reboot/oldcleanup/publish changes.
+- Real Path / Mock Policy: Test actualinstalledStage andexactoriginalinstalledchild/channel withnormal/abort andrealspace/copy, separatedirectQAobserver instrumentation; source-onlymodels explicit, notfullVPN/sandboxproof.
+- Regression Surface: Test inheritedstrictnormal/abort/types/hash/identity/space/unknownnoretry/pinobservermodels, newinstalledorigin rejection/noembeddedfallback, real84/97/21 receipts/old92_41finally/source118/frozen86/history.
+- Security/Safety Notes: Verify credentials stdinonly/RejectPolicy, privateexacttool/runtimeallpins, no assertionlimitrelaxation, actualJobbeforepins andunknownownerretention, newcreateonlyroots/audit/failurespreserved.
+- Shortcut Risk Check: Verify countchangesonly84SDK/97outerpin sites, nobulkresourceintegersubstitution/normalabortzero/absencefabrication; AppIDpath/version/hash notPID/durableauthority, observersnotOSaudit.
+- Reviewer Must Verify: Verify Implementation Quality Contract andsmallerinstalledimportadaptation overreimplementinglifecycle; originalcoordinator/Jobs/cleanup/guards exact, honestcomponentboundary anddurableintegrationnext.
+Done Criteria:
+- Actualinstalled84Stage normal/abort exactreceipts21/97/84/directprePintrace/originalJobordering/realcopyspace andreadonlyAppID pass, originalcoordinator observed0 andold92_41finally exact.
+- Generatedactualinstalledorigin/noembeddedfallback andstrictmodelnegatives; source118/frozen86/history unchanged, failureattemptspreserved.
+- QAmodels/Ruff/docs/review/localcommit pass; no installedStage/fullVPN conflation orownershipauthorityclaim.
+Planned Verification:
+- source-only: exactgeneratedcode/seams/strictvalidator andinheritedmodels plusinstalledorigin/hash negatives, frozen86/source118/history/Ruff/docs/index.
+- real-product-path: Windows85 actualinstalled84Stage normal/abort/originalJobs/21prePinchecks/97pins/copyspace/old92_41/finally/coordinator; notfullVPN.
