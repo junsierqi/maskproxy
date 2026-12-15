@@ -1,5 +1,8 @@
 # 桌面设备工具
 
+TASK202 adds a source/fixture-only original AppID allocation helper:26 models, SDK93/source136, old92/frozen86/history exact. Bounded worker, actual native AppID, installed93 and product parent remain pending. See [application identifier component](windows-application-id.md).
+
+
 > Latest accepted installed snapshot: dev22 / SDK84, TASK188 Windows17/Linux14 and TASK189 Stage lifecycle.
 > Current unpackaged TASK201 SDK92/source134 has actual14-source read-only query/free/Job and22-source policy component acceptance.
 > TASK197 writer, TASK199 worker/quarantine and TASK201 live/parked/retired query/C crosschecks pass; installation92 remains pending.

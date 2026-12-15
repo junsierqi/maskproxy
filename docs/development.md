@@ -1,5 +1,8 @@
 # 开发与验证
 
+TASK202 adds a source/fixture-only original AppID allocation helper:26 models, SDK93/source136, old92/frozen86/history exact. Bounded worker, actual native AppID, installed93 and product parent remain pending. See [application identifier component](windows-application-id.md).
+
+
 > Current unpackaged source: TASK201 SDK92/source134; latest installed snapshot remains dev22 SDK84.
 > Durable UDP writer source/fixtures and TASK197 native component pass; product bounded integration/full VPN remain pending.
 > See [durable writer evidence](windows-durable-udp-writer.md).
