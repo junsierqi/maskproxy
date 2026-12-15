@@ -1278265,6 +1278265,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278316,31 +1278317,32 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK193 committedf5260bf actualStage partial21pins held/native sharing passed. ExistingDynamicWfpSublayer explicitlyno_filters, projection182 inactive; fixednativefilter primitive missing.
+- Trigger: TASK194 committed4dee5fc provides a fixed filter primitive with28 explicit fake-native models; actual native creation and composition remain unverified. TASK193 proves phased Stage pins and TASK191 proves the approved31411 worker/storage context.
 - Constraints:
-  - Ninefiles only newSDKmodule/test/rootsone-registration/QA/audit/threeexternaldocs, working85to86/source120to122 explicitmap. Old85SDK/metadata/frozen86/history/unknown169/foreignstate unchanged; no nativeexecution/controller/routeDNS/reboot/oldcleanup/push.
-  - Primitive has no runtimeapproval/Stage/core/worker/journal integration and cannot claim these; futurefixedwriter must use actualAppID fromits privatelyowned target and commit intent beforeadd, boundedworker originalJob and independentabsence beforeparentpinrelease required.
+  - Five QA/audit/docs files only; current source122/SDK86, old85 SDK, metadata, root scripts, frozen dev22 copies86 and historical archives remain exact. No public client activation, full VPN, route/DNS changes, deletion, PID adoption, local169 execution, reboot, old cleanup or publication.
+  - Exact private188 QA parent, original boot, installed84 dependencies, one fixed current Stage in parent and two fixed journal/filter modules in child; not installed86.
+  - Real filter matches only the newly owned Stage executable, UDP17, test peer10.20.11.99 and port1194. No test forwarding or global killswitch claim. All native mutation happens in the approved embedded31411 original Job, never unbounded in the SSH parent.
 - Planned Scope:
-  - Required Now: TASK194 REQ194 add one fixed four-condition dynamic UDP BLOCK primitive using exact candidate/copiedopaqueAppID data, internalGUIDkeys/currentactor/canonicaljournal-compatibleintent, ownedprojection/nativebuffers andoriginalWfpSession; no callerengine/handle/source/callback/cleanupreceipt.
-  - Deferred: Actualnativeacceptance, actualAppIDsource/Stage/core/journal-composedwriter/boundedworker/independentabsence/controller/install86/retention/fullVPN/MB5.
-  - What READY Will Cover: PreparewithoutWFPDLLload; explicit add once loadsSystem32fixedsignatures, registersoriginalWfpSession beforeinit, fixedsublayer thenownedprojectionfilter/nonzerouint64ID, typedstatus0 only, readydetachedreport withenginekey. Consume addbeforeuncertainty; preserveoriginalbuffers/engine/firstfalse-valuederror/strongowner, closeoriginalengine once, unknownclose no retry/newowner, no DeleteByKey/adoption/nativeforwarding.
+  - Required Now: TASK195 REQ195: verify real fixed UDP filter creation and durable reports in the approved Windows85 original worker Job, then original core retirement, policy retirement and independent absence before releasing parent target pins.
+  - Deferred: Product durable writer/capsule/supervisor, full crash-safe recovery, installed86, retention, controller/default-route/DNS/device-switch/fullVPN and MB5.
+  - What READY Will Cover: Adapt193 original parent Stage/core/channel lifecycle and191 exact37-file worker/44pins. Child commits real UDP calling0 and sends prepared intent/keys/actor before any Add; private parent ack only after exact validation permits one Add and real applied1. Normal/abort core modes pair with policy normal/force. After partial core retirement with21pins held, normal policy closes its original engine and SQL3; force retains actual active1/no fabricated closure. Original worker Job must retire, readonly immutable179C query Jobs independently confirm both filter and sublayer absence, then44 worker-runtime pins,21 Stage pins and98 outer pins close. Owned directory sharing probes and all193 old strict outcomes remain.
 - Options Considered:
-  - Option A: Relaxoldemptyobject no_filters contract; rejectedhistoricalmeaning andjournal mismatch.
-  - Option B: Fullcontroller activation beforefixedexecutor ownershipproof; rejected unboundednative/closure gap.
-  - Option C: Dedicatedfixedprimitive matchingexistingoriginal-engine pattern plusstrictsource/fake-native models, thenboundedcomposition; selected.
+  - Option A: Run new WFP RPC directly in SSH parent; rejected because RPC can block outside original child deadlines.
+  - Option B: Release Stage pins on worker exit alone; rejected because process exit is not independent BFE rundown evidence.
+  - Option C: Approved original worker with prepared/ack and parent-held Stage until bounded independent query; selected.
 - Decision:
-  - Chosen option: C, dedicated fixed original native UDP primitive.
-  - Decision reason: Reusessealed182projection/currentWfpSession andavoidsoldemptyobject semantics orprematureCLIactivation.
-  - Rejected options: Genericfilter/callerhandle/PIDadoption/deletebykey/savedreceiptpermission/arbitrarycallbacks/nativeonlocal169.
-  - Unverified items: Newsource/modelbehavior andactualnativeprimitive pending; no durablewriter/targetapproval/boundedRPC/fullVPN claim.
+  - Chosen option: C, actual bounded worker and parent-held absence barrier.
+  - Decision reason: Uses already accepted original runtime/Job/pin primitives and immutable readonly query artifact while preserving legacy state.
+  - Rejected options: Caller supplied native handles, DeleteByKey, adopting saved keys for mutation, unknown close retries, filter cleanup inferred from worker0/None alone, synthetic closure or installed86 claims.
+  - Unverified items: Actual native filter/SQL/absence outcomes and failure cohorts pending; experiment is QA composition, not the product controller or recovery implementation.
   - Decision adequacy:
-    - Alternatives checked: windows_wfp_session.py72byteoriginalengine/identity/no-retryclose, windows_wfp_sublayer.py72bytes/prepare/add/retention, windows_wfp_udp_projection.py200bytefixedrow/160byteconditions/seals, windows_udp_filter_journal.py exactintent/report, oldwriter/worker/supervisor/capsule and179nativeCimports. MicrosoftFilterAdd/EngineClose/ObjectManagement primarycontracts read.
-    - Why selected path is better under current constraints: Onefixedprimitive/test noexistingproductsource changes exceptrootregistration; data arguments arecopied onlynotadoptedcapabilities; futurewriter stillmustsourceactualAppID/persistintent andownStage/child/control.
-    - Not-proven-optimal boundary: PrivatePythonbuffers nothostilesameaccount sandbox, originalengineclose statusnotindependentabsence, RPC timeoutunboundedwithoutworker. No sourceonly model maypromotetonative/fullVPN.
+    - Alternatives checked: Current194 primitive/projection/session/journal and tests;193 Stage generator/direct21 trace/probes and strict receipt checks;191 fixed child framing/approved31411/44-pin observer;179 immutable C query branch checks exact not-found statuses and closes original reader engine before return.
+    - Why selected path is better under current constraints: No product changes or new native build. Prepared keys reach the original parent before Add ack, so unknown mutation cannot precede parent observation; no deletion/adoption is needed.
+    - Not-proven-optimal boundary: QA method observers are explicit instrumentation, not independent review. Readonly keys are observations, not cleanup authority. Parent crash/reboot and full accounting/traffic remain unproven. Worker source uses existing bounded compression pattern with exact raw length/hash, frame<=65536 and raw<=196608; no arbitrary source accepted.
 - Verification Plan:
-  - Fixture-only: ExistingrealWfpSession class withnativeAPI/actor substitutes andrealprojection/candidate; prepare-noAPI/addsignature/originalpointer/order/status/type/ID/tamper/identity/thread/fork/oneattempt/partialfailure/interrupt/firsterror/GC/no-retryclose models, selectedWinDLL/Popen traps0.
-  - Source-only: Existingengine/sublayer/projection/journal/model regressions, builder11/entry5/Ruff/PSBashsyntax, exactold120+new2/currentSDK86/old85/copies/history/QAexecutedcopies/docs/index/localcommit.
-- Required User Input: none, existingautonomousdevelopment/localcommit authorization.
+  - Source-only: Retain seven strict lifecycle models and generated probe tests, add prepared/ack/parser/actor/typed native report/normal-force SQL/absence/cleanup-order/unknown no-retry/frame counterexamples, exact source122/SDK86/copies/history/artifacts/executed code/Ruff/docs/index.
+  - Real-product-path: Actual Windows85 normal/held-abort core, approved31411 worker native filter and real DPAPI SQL0-before-Add/1-after-Add/normal3 or force1, original identity, original Jobs and readonly179 query absence before44/21/98 pin closure, directory probes,123 space observations and old92Windows41Linux before/case/finally guards. No traffic/fullVPN proof.
+- Required User Input: none; existing test-server and autonomous local-commit authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279024,6 +1279026,16 @@ Meaningfulfake-native negative/order/failure/identity/concurrency/GCmodels andre
 | REQ-194 | FixedoriginalUDPprimitive | Prepare/addonce/closeoriginal | Exactcandidate/copiedAppID/internalkeys | Newmodule/test+QA/docs/roots | ExistingWfpSession/projection | Typedstatus/ID/owner/tamper/unknown refuse | No newlimits relaxed | Old120/85/copies/history | Engineownedbeforeinit/closeattemptonce | Strongunknownretention/noadopt | Fixture/sourceonly | Native/worker/fullVPN pending |fixture-only |
 
 Preparation reuses existing native process identity APIs; no-WFP-API is not a global no-native-call guarantee.
+
+### REQ-195 / MB-4 actual filter and parent-held absence barrier
+TASK195 REQ195: verify real fixed UDP filter creation and durable reports in the approved Windows85 original worker Job, then original core retirement, policy retirement and independent absence before releasing parent target pins.
+Five QA/audit/docs files only; current source122/SDK86, old85 SDK, metadata, root scripts, frozen dev22 copies86 and historical archives remain exact. No public client activation, full VPN, route/DNS changes, deletion, PID adoption, local169 execution, reboot, old cleanup or publication.
+Use exact188 private parent/boot/installed84 dependencies plus fixed Stage SHA, approved37-file Python31411 worker with44 original pins, fixed190 journal and194 filter source hashes. Source frames preserve65536 input bound; fixed compressed source has exact expected raw length/hash, cap196608, canonical base64, bounded decompression/eof/no trailing data. Child is isolated and version/image/hash approved, no credentials/source in argv.
+Actual journal calling0 must commit before prepared intent/keys/current actor is sent; parent validates canonical candidate against its own Stage path/hash and actual184 AppID, actor equals original child HANDLE identity, then private ack permits exactly one native Add and applied1. No ack means no Add. Ready requires actual report/positiveID/original engine key and immutable intent. Parent retains21 Stage pins/approvals throughout original core/channel retirement and normal policy release or forced Job termination. Normal confirms actual engine close and SQL3; force preserves actual SQLactive1, exitNone/noEOF/normalFalse, no invented engine closure. Original child close attemptedonce; partial/unknown child, context, filter or query cleanup retains original owners/pins without retry.
+Use immutable179 C query only, original approved executable/hash/imports, no new compile/socket branch: original bounded read Job queries exact filter/sublayer keys and returns both exact not-found statuses with original reader engine closed. Up to8 new readonly attempts within15seconds may observe asynchronous rundown; preserve each actual exit/EOF/output and original close, no native mutation retry. Final independent absence must precede each44 worker-runtime pin release and final21 Stage pin close; then98 outer pins. On exception the original Stage cleanup is gated by policy closure/absence; no finally bypass. Actual core normal0/357bytes/EOF or heldabort/noresume/None, actual directory sharing32-before/acquired-knownclosed-after, readonly AppID C, copy7448407/123 realfree checks/256MiBfloor unchanged.
+Record exact real SQL/DPAPI/readonly-byte retention, prepared/ready/terminal protocol, original worker/query Job facts and typed per-pin observations. Eight old178 Windows92/Linux41 maps and source/artifact/coordinator/script provenance exact before/finally. Monitor original coordinator and all owned Jobs/cleanup to result, preserve failures, meaningful negative models/Ruff/docs/selfreview/focused localcommit. No synthetic native reports, installed86/product executor/fullVPN or crash-safe recovery claim.
+
+| REQ-195 | Actual native filter barrier | Core then policy then absence then pins | Prepared private ack and owned Stage | Five QA/audit/docs files | Approved31411/original Jobs/immutable179 query | Wrong actor/report/forcezero/absence/unknown refuse | Existing bounds plus finite readonly query budget | Source122/copies/history/old92_41 | Original44/21/98 closure trace | No deletion/adoption/retry | Real-product-path component | Product executor/recovery/fullVPN pending |real-product-path |
 ## Design
 
 
@@ -1279092,12 +1279104,12 @@ Preparation reuses existing native process identity APIs; no-WFP-API is not a gl
 
 
 
-TASK194 REQ194 add one fixed four-condition dynamic UDP BLOCK primitive using exact candidate/copiedopaqueAppID data, internalGUIDkeys/currentactor/canonicaljournal-compatibleintent, ownedprojection/nativebuffers andoriginalWfpSession; no callerengine/handle/source/callback/cleanupreceipt.
-Ninefiles only newSDKmodule/test/rootsone-registration/QA/audit/threeexternaldocs, working85to86/source120to122 explicitmap. Old85SDK/metadata/frozen86/history/unknown169/foreignstate unchanged; no nativeexecution/controller/routeDNS/reboot/oldcleanup/push.
-Preparedowner binding owns canonicalintent/projection/subrow/originalengine registeredbeforeinit; no mutablecallerobject used asresourceauthority. noargadd oneattempt; exactSystem32twoAPIprototypes andoriginalWfpSession fixeddynamicopen, subadd thenfilteradd afterseals, capturepositiveID/originalsessionGUID andreadyonlyallchecks. closeconsumedonce originalengine; knownretiredonly originalstate, neverdeletebykey. Exceptionfirsterror isnotNone, originalbuffers/nativeownersstrongretained, failuremaycloseoriginalreadyengine butnotretry. DataobservationsnotactualAppID/Stageapproval/closurebarrier. Futuredurablewriter+boundedworker mustcompose separately; publicWindowsgateclosed.
 
-Preparation reuses existing native process identity APIs; no-WFP-API is not a global no-native-call guarantee.
+TASK195 REQ195: verify real fixed UDP filter creation and durable reports in the approved Windows85 original worker Job, then original core retirement, policy retirement and independent absence before releasing parent target pins.
+Five QA/audit/docs files only; current source122/SDK86, old85 SDK, metadata, root scripts, frozen dev22 copies86 and historical archives remain exact. No public client activation, full VPN, route/DNS changes, deletion, PID adoption, local169 execution, reboot, old cleanup or publication.
+Adapt original193 parent template with installed84/newStage; child uses approved31411 and fixed190/194 sources only. Real184 AppID for owned target, actual calling0 then prepared intent/private ack then native Add/applied1. Core partial retirement first with21pins, worker normal engine/SQL3 or force active1, original Job retirement, finite readonly179 query absence before44 worker-runtime pins and finalStage21/outer98. Original CoreChild.close observer must allow only registered original worker/query children while counting coreonce. Exception path cannot call finalStage.close until policy known retired and absent. Preserve sources/cohorts/unknowns and strict native outcomes. Actual experiment does not implement product durable writer/controller/crash recovery.
 ## Implementation Plan
+
 
 
 
@@ -1336398,3 +1336410,33 @@ Planned Verification:
 - source-only: Existingrelatedmodels, builder11/entry5/Ruff/rootsyntax, exactsource120plusnew2/SDK86/old85/copies/history/executedQA/docs/index/localcommit.
 
 Preparation uses existing native identity APIs; explicit no-WFP-load/mutation boundary only.
+
+### TASK-195: Verify actual fixed filter and parent-held absence barrier
+Covers: REQ-195
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task195_native_filter_barrier.py
+- .idea-to-code/continuous-hardening/artifacts/task195-native-filter-barrier-audit.json
+- docs/windows-native-filter-barrier.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Adapt193 parent Stage/core/channel lifecycle and191 approved31411 worker: exact190/194 modules, real AppID/calling0/prepared intent/private ack/Add/applied1 with original child identity.
+- Normal core and held-abort/force cases retain21 Stage pins until core retirement, original policy worker retirement and immutable179 readonly query confirms both objects absent. Then44 runtime/21 Stage/98 outer pins, original directory sharing probes and strict old outcomes.
+- Gate exception cleanup on original policy/absence, no retry/deletion/adoption. Preserve all failed cohorts, observe original coordinator/Jobs/cleanup/old92_41finally, source122/artifacts/history/code. Models/Ruff/docs/same-agent review/localcommit, then product durable bounded integration.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify193 original Stage/core/channel generator and direct pin/probe checks,191 approved37-file/44-pin runtime and fixed framed child,194 native primitive and190 journal, immutable179 C query exact statuses/imports/tool trust.
+- Assumption Handling: Verify actual native/SQL/absence outcomes rather than promoting models. Source84 dependencies plus fixed Stage/journal/filter are staged, not installed86. Original process exit or engine status alone is not independent absence; forced SQL remains active.
+- Scope Boundary: Verify TASK-195 REQ-195 planned file scope and reject out-of-scope edits: five QA/audit/docs files only; current source122/SDK86, old85 SDK, metadata, root scripts, frozen dev22 copies86 and historical archives remain exact. No public client activation, full VPN, route/DNS changes, deletion, PID adoption, local169 execution, reboot, old cleanup or publication.
+- Real Path / Mock Policy: Test actual native APIs/DPAPI/SQLite/original Jobs/Stage/approved runtime and readonly C; explicit method/Pin observers call originals, no native report substitution. Models alone cannot prove actual filter or traffic/fullVPN.
+- Regression Surface: Test inherited strict normal/abort/probe/unknown cleanup and new protocol/actor/intent/report/force/absence/close-order/frame parser negatives. Actual44/21/98 before-pin samples and parent exception barrier must be exercised.
+- Security/Safety Notes: Verify prepared intent reaches original parent before Add ack, real calling committed first, source/hash/identity exact, credentials stdinonly/RejectPolicy, no caller code/handles/DeleteByKey/adopt/PID reopen/close retry. Preserve failed states and all legacy resources.
+- Shortcut Risk Check: Verify no finally bypass releases Stage while policy unknown; all readonly query attempts close original Jobs, actual absence required before pins. Compression uses exact approved raw length/hash and bounded output, not relaxed generic source acceptance. No force0/synthetic closure/installed86 claims.
+- Reviewer Must Verify: Verify Implementation Quality Contract, smaller reuse over new native build/product mutation, typed original receipts/provenance/old guards and each branch closure. Actual component not product executor/recovery/fullVPN; localcommit then durable bounded integration.
+Done Criteria:
+- Actual approved worker filter and real durable reports pass normal/force without fabricating force closure; independent absence and original Job retirement precede44/21/98 pins, parent failure cleanup cannot bypass barrier.
+- Original core/AppID/space/probes/old92_41finally/source122/SDK86/copies/history/native artifacts/scripts exact, original coordinator observed result, failures preserved, meaningful models/Ruff/docs/selfreview/localcommit pass.
+- Explicit QA composition only, no installed86/traffic/product controller/crash recovery/fullVPN claim; next durable writer/worker/capsule/parent integration.
+Planned Verification:
+- source-only: Inherited strict lifecycle/probe models and new generated frame/protocol/actor/report/force/absence/cleanup-order/no-retry counterexamples; source122/SDK86/frozen86/history/artifacts/executed code/Ruff/docs/index.
+- real-product-path: Windows85 actual approved31411 native filter/SQL0-before-Add/1-after-Add/normal3 or force1, original core/worker/query Jobs, independent absence before44/21/98 pins, directory sharing probes,123 space checks/256MiBfloor and old92_41 before/case/finally guards; no traffic/fullVPN.

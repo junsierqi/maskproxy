@@ -2271,3 +2271,13 @@ TASK194 / REQ194 新增固定四条件UDP BLOCK原始动态引擎组件，当前
 AppID输入是数据，不是目标批准；未调用真实WFP，未接入公开连接入口。
 实际原生/持久有界worker/父进程目标句柄与独立缺失屏障/安装86/完整VPN继续；
 见[固定UDP过滤组件与边界](windows-fixed-udp-filter.md)。
+
+
+TASK195 / REQ195 真实Windows固定过滤组合通过，task195-stage-1668d0abff原协调器0：
+批准31411原始Job中真实calling0先提交、准备键经父进程确认才Add/applied1；核心先退役且21句柄持有。
+正常策略真实引擎关闭/SQL3；强制策略保留SQLactive1/退出None/无EOF，不伪造关闭。
+两轮独立只读179C Job首次确认filter与sublayer缺失后，逐项观察44运行时/21 Stage句柄关闭，随后98外层关闭；
+旧92/41八次保护映射一致，源码122/SDK86/冻结86/历史保持，19模型/Ruff通过。
+16KiB输出上限未放宽，用具名列和逐次布尔值保留44项完整检查；实际回执11969/11783字节。
+这是实际QA组合，不是已实现的产品持久执行器/控制器或完整VPN；强制活动日志和旧记录保留。
+继续产品writer/worker/capsule/父监督与恢复/安装86，见[真实过滤与独立缺失屏障](windows-native-filter-barrier.md)。
