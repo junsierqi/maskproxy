@@ -3,7 +3,7 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T07:33:12+00:00",
+  "updated_at_utc": "2026-12-15T07:33:39+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
@@ -15,8 +15,8 @@
   "ready_task_output_id": "continuous-hardening-r867-20261215073057",
   "ready_task_output_plan_revision": 867,
   "ready_task_output_at_utc": "2026-12-15T07:30:57+00:00",
-  "current_focus": "implementation plan changed; rerun implementation ready",
-  "next_gate": "Plan exact-byte checkpoint policy without touchingfrozen82, scanstage andcommit safe source/docs/ledger only; no ignoredprivateevidence orpublication",
+  "current_focus": "MB4 incomplete; TASK176 localrollbackbaseline saved, nextcurrentproductionpathgap exploration",
+  "next_gate": "Inspectproductionclienttransport/authorization integration withoutreactivatingunsafehostnetworking; preservefrozen82/173source untilnewscopedversion or repair",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2081,6 +2081,18 @@
       "covers": [
         "REQ-175"
       ]
+    },
+    {
+      "name": "TASK-176 exact-byte local baseline committed",
+      "timestamp_utc": "2026-12-15T07:33:39+00:00",
+      "event_sequence": 2901,
+      "delivered": "Threepolicyfiles persistuseractiveoriginaltestmonitoring andreviewedimportantnode localcommits; byteexactGit -text; initial405file safe reviewedsource/docs/ledger baseline commit cd878d9",
+      "verified": "source-only/manual-inspection:13scoped175models andrealpositive_wrongname coreproof/sourcefinalcheck/frozen82history/89links retained. Explicit405allowlist/privatepatternscan0/excludedlocal/ignoredartifacts; everyactualindexblob byteequal currentfiles, effectiveattributes textunset, scopedpolicydiffcheck pass. Actualinitialrootcommit cd878d9 andHEADtree405 equalsreviewedindex; worktreeonlyunrelatedlocal untracked beforeledgerreceipt. No push/globalidentity/reset/newnative/fullroot/fullVPNacceptance. Ignoredraw/privateQA preservedworkspaceonly.",
+      "next": "Continue MB4 production authorization/core integration and fullnetworklifecycle; make focusedlocalcommit aftereachimportantreviewednode andmonitororiginaltests throughterminal",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-176"
+      ]
     }
   ],
   "blocks": [
@@ -3341,7 +3353,7 @@
     }
   ],
   "plan_revision": 867,
-  "event_sequence": 2900,
+  "event_sequence": 2902,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -11672,9 +11684,9 @@
   "current_task_entered_at_utc": "2026-12-15T07:31:00+00:00",
   "current_task_event_sequence": 2894,
   "current_task_ready_output_id": "continuous-hardening-r867-20261215073057",
-  "current_task_status": "in_progress",
-  "current_task_closed_at_utc": null,
-  "current_task_closure_event_sequence": null,
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-15T07:33:39+00:00",
+  "current_task_closure_event_sequence": 2902,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -13455,6 +13467,16 @@
       "event_sequence": 2888,
       "entry_event_sequence": 2880,
       "ready_task_output_id": "continuous-hardening-r863-20261215072306"
+    },
+    {
+      "task_id": "TASK-176",
+      "status": "verified",
+      "reason": "checkpoint TASK-176 exact-byte local baseline committed: Threepolicyfiles persistuseractiveoriginaltestmonitoring andreviewedimportantnode localcommits; byteexactGit -text; initial405file safe reviewedsource/docs/ledger baseline commit cd878d9",
+      "next": "Continue MB4 production authorization/core integration and fullnetworklifecycle; make focusedlocalcommit aftereachimportantreviewednode andmonitororiginaltests throughterminal",
+      "timestamp_utc": "2026-12-15T07:33:39+00:00",
+      "event_sequence": 2902,
+      "entry_event_sequence": 2894,
+      "ready_task_output_id": "continuous-hardening-r867-20261215073057"
     }
   ],
   "pre_edit_guard_required": true,

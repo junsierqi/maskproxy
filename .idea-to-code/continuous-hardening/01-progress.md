@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 incomplete; TASK175 scopedgenuinecore proof accepted, userauthorized localcheckpoint next
-- Next gate: Plan exact-byte checkpoint policy without touchingfrozen82, scanstage andcommit safe source/docs/ledger only; no ignoredprivateevidence orpublication
+- Current focus: MB4 incomplete; TASK176 localrollbackbaseline saved, nextcurrentproductionpathgap exploration
+- Next gate: Inspectproductionclienttransport/authorization integration withoutreactivatingunsafehostnetworking; preservefrozen82/173source untilnewscopedversion or repair
 
 ## Local Records
 
@@ -15606,5 +15606,24 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-15T07:33:12+00:00 - role-reviewer
 
 - Detail: TASK-176 REQ-176 same-agent review by root, no independent reviewer. Checked Implementation Quality Contract/userexplicitcommit+monitorrequest/threepolicyfile scope. Considered the obvious better alternative: a smaller, simpler -text policy plus exactallowlist/indexparity over massreformatting frozeninputs or blindgitaddall/forceignoredartifacts; selected. All405actualblobs currentlybyteequal; onlyknownpatterns scanned not universalabsenceofsecrets, manualsource/pathreview excludesunrelatedlocal/build/data/.env/rawartifacts. Existingfrozen82/173history and175proofs unchanged; baseline labeledcurrentincompletedevelopment, notproductionrelease orfullVPN. No pushauthorized, localcheckpointnotremotebackup, ignoredraw/privateQA notpartofGitclone. Approve userauthorized initiallocalbaseline afterrefreshingonlyrolechangedledgerfiles/repeatingindexparity, then recordactualcommit/checkpoint andcontinueMB4; no sourcechange ornativeoperation needed.
+- Covers: REQ-176
+
+## TASK-176 exact-byte local baseline committed (gate: pass)
+
+- Timestamp: 2026-12-15T07:33:39+00:00
+- Delivered: Threepolicyfiles persistuseractiveoriginaltestmonitoring andreviewedimportantnode localcommits; byteexactGit -text; initial405file safe reviewedsource/docs/ledger baseline commit cd878d9
+- Verified: source-only/manual-inspection:13scoped175models andrealpositive_wrongname coreproof/sourcefinalcheck/frozen82history/89links retained. Explicit405allowlist/privatepatternscan0/excludedlocal/ignoredartifacts; everyactualindexblob byteequal currentfiles, effectiveattributes textunset, scopedpolicydiffcheck pass. Actualinitialrootcommit cd878d9 andHEADtree405 equalsreviewedindex; worktreeonlyunrelatedlocal untracked beforeledgerreceipt. No push/globalidentity/reset/newnative/fullroot/fullVPNacceptance. Ignoredraw/privateQA preservedworkspaceonly.
+- Next: Continue MB4 production authorization/core integration and fullnetworklifecycle; make focusedlocalcommit aftereachimportantreviewednode andmonitororiginaltests throughterminal
+- Covers: REQ-176
+
+### Verification - TASK-176 exact-byte local baseline committed (gate: pass)
+
+- Timestamp: 2026-12-15T07:33:39+00:00
+- Verified: source-only/manual-inspection:13scoped175models andrealpositive_wrongname coreproof/sourcefinalcheck/frozen82history/89links retained. Explicit405allowlist/privatepatternscan0/excludedlocal/ignoredartifacts; everyactualindexblob byteequal currentfiles, effectiveattributes textunset, scopedpolicydiffcheck pass. Actualinitialrootcommit cd878d9 andHEADtree405 equalsreviewedindex; worktreeonlyunrelatedlocal untracked beforeledgerreceipt. No push/globalidentity/reset/newnative/fullroot/fullVPNacceptance. Ignoredraw/privateQA preservedworkspaceonly.
+- Covers: REQ-176
+
+### 2026-12-15T07:33:40+00:00 - checkpoint
+
+- Detail: TASK-176 exact-byte local baseline committed: Threepolicyfiles persistuseractiveoriginaltestmonitoring andreviewedimportantnode localcommits; byteexactGit -text; initial405file safe reviewedsource/docs/ledger baseline commit cd878d9; verified: source-only/manual-inspection:13scoped175models andrealpositive_wrongname coreproof/sourcefinalcheck/frozen82history/89links retained. Explicit405allowlist/privatepatternscan0/excludedlocal/ignoredartifacts; everyactualindexblob byteequal currentfiles, effectiveattributes textunset, scopedpolicydiffcheck pass. Actualinitialrootcommit cd878d9 andHEADtree405 equalsreviewedindex; worktreeonlyunrelatedlocal untracked beforeledgerreceipt. No push/globalidentity/reset/newnative/fullroot/fullVPNacceptance. Ignoredraw/privateQA preservedworkspaceonly.; gate: pass
 - Covers: REQ-176
 
