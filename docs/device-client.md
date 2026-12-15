@@ -1,5 +1,8 @@
 # 桌面设备工具
 
+TASK203 adds the fixed AppID worker and exact14-source capsule:18 protocol/16 capsule tests, SDK95/source140; old93/frozen86/history exact. Actual native AppID/approved product parent/installed95 remain pending. See [fixed AppID worker](windows-application-id-worker.md).
+
+
 TASK202 adds a source/fixture-only original AppID allocation helper:26 models, SDK93/source136, old92/frozen86/history exact. Bounded worker, actual native AppID, installed93 and product parent remain pending. See [application identifier component](windows-application-id.md).
 
 

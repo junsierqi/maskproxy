@@ -1278277,6 +1278277,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278328,30 +1278329,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK201 committed80832d0 observes actual product query jobs, but its parent still obtains AppID from immutable QA C184 artifact, not product SDK.
+- Trigger: TASK202 committedd8d511c adds real native allocation logic with explicit fixtures, but parent still lacks fixed bounded-process entry and approved source closure.
 - Constraints:
-  - Eight files only; new SDK module/test and one registration in each root; SDK92 to93 and source134 to136. Preserve every old SDK/test/metadata/frozen86/history byte except root registrations. No actual native calls, installed93, worker/capsule/parent activation, old199/169 resource action, adoption, deletion, reboot or publication.
+  - Ten files, two new SDK modules/tests and one registration each per root; SDK93 to95/source136 to140. All old93 SDK/tests/metadata/frozen86/history unchanged except roots registrations. No native execution, arbitrary interpreter/source/command/path approval, public connect, old199/169 action, reboot or publication.
 - Planned Scope:
-  - Required Now: TASK202 REQ202: add a product one-shot FwpmGetAppIdFromFileName0 component with exact original returned blob ownership, bounded detached bytes and one consumed free attempt; no policy engine or filesystem approval.
-  - Deferred: Fixed worker/capsule, actual native AppID and A/B/A crosscheck, approved product parent/no-ack startup failure/crash ordering, installed93, retention/recovery/controller/default route/DNS/fullVPN and MB5 remain open.
-  - What READY Will Cover: ApplicationIdFromPath(path) accepts strict canonical local .exe path <=512 characters and <=255 UTF16 units per component, lexical only. Internally registered original c_void_p output before API; System32 DLL with only GetAppId and void FreeMemory. Register original actor/process/main thread before call and recheck before dereference/free. Exact int0/nonnull is the only owned allocation; no guessing or freeing unknown status outputs. Known returned FWP_BYTE_BLOB uses exact x64 size16/dataoffset8; only size1..2048 plus nonnull data permits bounded string_at copy. Invalid known blob or copy error still permits exactly one original free if original identity remains known. Consume native acquisition/free attempts before call; normal void return retires own slot without assuming API zeroing. Unknown native/identity/free retains original output, first false-valued error and later cleanup errors strongly; no destructor/close/retry/adoption. Successful immutable path/bytes observation only after free, no handles or approval claims. Process identity checks do not prove thread impersonation, path/file approval, malicious same-process sandbox or universal RPC deadline. Future fixed approved worker/Job and parent original file pins required.
+  - Required Now: TASK203 REQ203: fixed one-shot AppID worker and exact14-source memory capsule for original approved parent Job supervision.
+  - Deferred: Actual Windows AppID/native A-B-A and independent C crosscheck,approved product parent/startup/no-ack/crash integration,installed95,retention/controller/recovery/default-route/DNS/devices/fullVPN and MB5.
+  - What READY Will Cover: Reuse exact query-worker startup5s and read<=4096 adapter contract, exact v1/run32hex/path schema with request8192 and output12288. Path remains strict lexical512/.exe; no source/command/context/timeout override. Register original ApplicationIdFromPath object in State before its constructor, never adopt exception owner. Accept only original known closed owner, exact ApplicationId and exact request path,original _Output attempted/owned/free_attempted/freed true and pointerNone. Emit one bounded observed v/run/path/app_id_hex/allocation_freed true record; consume attempt before write and refuse partial/nonint writes/flush uncertainty without second output. Errors redacted app_id_uncertain/exit2 or KBI130; separate AppID child owns no policy and may exit unknown, but parent must observe original Job retirement and refuse error as release proof. Empty fixture EOF creates no owner and emits no free witness. Add exact14-source capsule by old13 closure minus empty worker plus AppID/helper worker;reuse exact original compressed decoder/importer,196608 frame,all hash/length/inventory validation before import and no disk fallback. Actual cold -I -B -S source import must have no native calls/children. Future parent retains approved runtime/target pins and original Jobs; successful one-shot data never authorizes core/policy cleanup.
 - Options Considered:
-  - Option A: Ship the QA C184 executable; rejected platform build/provenance and extra binary packaging for two APIs.
-  - Option B: Open a WFP policy engine only to borrow identity checks; rejected unnecessary engine authority and singleton coupling.
-  - Option C: Dedicated one-shot native AppID allocation component with existing process identity and lexical path checks; selected.
+  - Option A: Reuse1024 query-worker schema by adding generic operation selector; rejected mixed capability and insufficient bounded AppID/path payload.
+  - Option B: Direct native call in controller; rejected caller thread RPC hang and unsupported cleanup ownership.
+  - Option C: Dedicated AppID fixed worker with independently bounded profile and original capsule importer; selected.
 - Decision:
-  - Chosen option: C, minimal product native data allocation and bounded copy.
-  - Decision reason: Product parent needs real path-derived bytes, while runtime pins and policy ownership remain separate responsibilities.
-  - Rejected options: Caller blob/pointer, unknown-status free, assumed pointer nulling, guessed byte size, arbitrary command/source, process-exit-as-free or path-as-approval.
-  - Unverified items: Actual native/AppID worker/parent and full VPN pending.
+  - Chosen option: C, separate fixed AppID entry and exact14 source closure.
+  - Decision reason: Keep old query/policy contracts exact while future original Job supervisor can bound child lifetime.
+  - Rejected options: Generic command/source/timeout overrides, adopting exception-owner fields, inferring native free from process exit, duplicate output or early target/runtime pin release.
+  - Unverified items: Actual nativeAppID/parent/installed95/fullVPN pending.
   - Decision adequacy:
-    - Alternatives checked: windows_wfp_udp_query.py original slot/void free/error retention, windows_wfp_session.py _identity, private_storage.local_windows_path lexical validation, Microsoft GetAppId/byte blob documentation inspected2026-12-15.
-    - Why selected path is better under current constraints: Reuse lexical and actor primitives, no engine or mutable QA binary, only one bounded allocation result.
-    - Not-proven-optimal boundary: Trusted successful native output is dereferenced; arbitrary invalid OS pointers are not safely recoverable in Python. 2048 returned payload bound is not a bound on OS allocation or RPC time.
+    - Alternatives checked: windows_wfp_udp_query_worker.py one-shot read/write/registration,windows_wfp_udp_query_capsule.py exact14 closure and cold import tests,windows_wfp_app_id.py original _Output release flags.
+    - Why selected path is better under current constraints: Same strict importer and one-shot protocol with only necessary payload/schema/entry changes;no generic runner or old schema expansion.
+    - Not-proven-optimal boundary: Protocol caps bound copied bytes,not OS RPC/allocation;worker source tests are not native or approved parent supervision.
 - Verification Plan:
-  - Fixture-only: Exact original output slot, successful known allocation bounded copy/free, invalid size/data/status/types, acquisition/copy/free/actor/interrupt/GC/first-error/singleton/no retry, explicit native substitutions only.
-  - Source-only: API layout/signatures, path/schema bounds, old92/source136/frozen86/history/roots, related regressions/builder/entry/Ruff/docs/index.
-- Required User Input: none; continuous autonomous development and focused local commits authorized.
+  - Fixture-only: Protocol/path/run/schema/startup/chunking/empty EOF,original owner before constructor,original release flags,first exception/output uncertainty and redaction,partial/oversize/no output retry.
+  - Source-only: Exact14 inventory/hash/length/importer/no fallback/cold import/optional edges,source140/SDK95/old93/frozen86/history/roots,regressions/Ruff/builder/entry/docs/index.
+- Required User Input: none; existing continuous development/testing/local checkpoint authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279107,6 +1279108,13 @@ Eight files only; new SDK module/test and one registration in each root; SDK92 t
 ApplicationIdFromPath(path) accepts strict canonical local .exe path <=512 characters and <=255 UTF16 units per component, lexical only. Internally registered original c_void_p output before API; System32 DLL with only GetAppId and void FreeMemory. Register original actor/process/main thread before call and recheck before dereference/free. Exact int0/nonnull is the only owned allocation; no guessing or freeing unknown status outputs. Known returned FWP_BYTE_BLOB uses exact x64 size16/dataoffset8; only size1..2048 plus nonnull data permits bounded string_at copy. Invalid known blob or copy error still permits exactly one original free if original identity remains known. Consume native acquisition/free attempts before call; normal void return retires own slot without assuming API zeroing. Unknown native/identity/free retains original output, first false-valued error and later cleanup errors strongly; no destructor/close/retry/adoption. Successful immutable path/bytes observation only after free, no handles or approval claims. Process identity checks do not prove thread impersonation, path/file approval, malicious same-process sandbox or universal RPC deadline. Future fixed approved worker/Job and parent original file pins required.
 
 | REQ-202 | One original AppID allocation | Strict path/status/blob and single free | Data only | Eight files | Existing lexical/actor/void free patterns | Unknown retains/refuses |512 path/2048 copy |Old92/frozen86/history exact | Original output before API |No retry or guessed free |Explicit native fixtures |Native/worker/parent pending |fixture-only |
+
+### REQ-203 / MB-4 fixed bounded AppID worker source
+TASK203 REQ203: fixed one-shot AppID worker and exact14-source memory capsule for original approved parent Job supervision.
+Ten files, two new SDK modules/tests and one registration each per root; SDK93 to95/source136 to140. All old93 SDK/tests/metadata/frozen86/history unchanged except roots registrations. No native execution, arbitrary interpreter/source/command/path approval, public connect, old199/169 action, reboot or publication.
+Reuse exact query-worker startup5s and read<=4096 adapter contract, exact v1/run32hex/path schema with request8192 and output12288. Path remains strict lexical512/.exe; no source/command/context/timeout override. Register original ApplicationIdFromPath object in State before its constructor, never adopt exception owner. Accept only original known closed owner, exact ApplicationId and exact request path,original _Output attempted/owned/free_attempted/freed true and pointerNone. Emit one bounded observed v/run/path/app_id_hex/allocation_freed true record; consume attempt before write and refuse partial/nonint writes/flush uncertainty without second output. Errors redacted app_id_uncertain/exit2 or KBI130; separate AppID child owns no policy and may exit unknown, but parent must observe original Job retirement and refuse error as release proof. Empty fixture EOF creates no owner and emits no free witness. Add exact14-source capsule by old13 closure minus empty worker plus AppID/helper worker;reuse exact original compressed decoder/importer,196608 frame,all hash/length/inventory validation before import and no disk fallback. Actual cold -I -B -S source import must have no native calls/children. Future parent retains approved runtime/target pins and original Jobs; successful one-shot data never authorizes core/policy cleanup.
+
+| REQ-203 | Fixed AppID worker/capsule | Original known free before data | No policy/approval authority | Ten files | Query one-shot and strict importer | Original State/no retry/redacted error |8192in/12288out/196608frame |Old93/frozen86/history |Original Job remains parent responsibility |No process-exit-as-free |Source/fixtures |Native/parent pending |fixture-only |
 ## Design
 
 
@@ -1279186,11 +1279194,14 @@ ApplicationIdFromPath(path) accepts strict canonical local .exe path <=512 chara
 
 
 
-TASK202 REQ202: add a product one-shot FwpmGetAppIdFromFileName0 component with exact original returned blob ownership, bounded detached bytes and one consumed free attempt; no policy engine or filesystem approval.
-Eight files only; new SDK module/test and one registration in each root; SDK92 to93 and source134 to136. Preserve every old SDK/test/metadata/frozen86/history byte except root registrations. No actual native calls, installed93, worker/capsule/parent activation, old199/169 resource action, adoption, deletion, reboot or publication.
-ApplicationIdFromPath(path) accepts strict canonical local .exe path <=512 characters and <=255 UTF16 units per component, lexical only. Internally registered original c_void_p output before API; System32 DLL with only GetAppId and void FreeMemory. Register original actor/process/main thread before call and recheck before dereference/free. Exact int0/nonnull is the only owned allocation; no guessing or freeing unknown status outputs. Known returned FWP_BYTE_BLOB uses exact x64 size16/dataoffset8; only size1..2048 plus nonnull data permits bounded string_at copy. Invalid known blob or copy error still permits exactly one original free if original identity remains known. Consume native acquisition/free attempts before call; normal void return retires own slot without assuming API zeroing. Unknown native/identity/free retains original output, first false-valued error and later cleanup errors strongly; no destructor/close/retry/adoption. Successful immutable path/bytes observation only after free, no handles or approval claims. Process identity checks do not prove thread impersonation, path/file approval, malicious same-process sandbox or universal RPC deadline. Future fixed approved worker/Job and parent original file pins required.
-Deferred: Fixed worker/capsule, actual native AppID and A/B/A crosscheck, approved product parent/no-ack startup failure/crash ordering, installed93, retention/recovery/controller/default route/DNS/fullVPN and MB5 remain open.
+
+TASK203 REQ203: fixed one-shot AppID worker and exact14-source memory capsule for original approved parent Job supervision.
+Ten files, two new SDK modules/tests and one registration each per root; SDK93 to95/source136 to140. All old93 SDK/tests/metadata/frozen86/history unchanged except roots registrations. No native execution, arbitrary interpreter/source/command/path approval, public connect, old199/169 action, reboot or publication.
+Reuse exact query-worker startup5s and read<=4096 adapter contract, exact v1/run32hex/path schema with request8192 and output12288. Path remains strict lexical512/.exe; no source/command/context/timeout override. Register original ApplicationIdFromPath object in State before its constructor, never adopt exception owner. Accept only original known closed owner, exact ApplicationId and exact request path,original _Output attempted/owned/free_attempted/freed true and pointerNone. Emit one bounded observed v/run/path/app_id_hex/allocation_freed true record; consume attempt before write and refuse partial/nonint writes/flush uncertainty without second output. Errors redacted app_id_uncertain/exit2 or KBI130; separate AppID child owns no policy and may exit unknown, but parent must observe original Job retirement and refuse error as release proof. Empty fixture EOF creates no owner and emits no free witness. Add exact14-source capsule by old13 closure minus empty worker plus AppID/helper worker;reuse exact original compressed decoder/importer,196608 frame,all hash/length/inventory validation before import and no disk fallback. Actual cold -I -B -S source import must have no native calls/children. Future parent retains approved runtime/target pins and original Jobs; successful one-shot data never authorizes core/policy cleanup.
+Deferred: Actual Windows AppID/native A-B-A and independent C crosscheck,approved product parent/startup/no-ack/crash integration,installed95,retention/controller/recovery/default-route/DNS/devices/fullVPN and MB5.
 ## Implementation Plan
+
+
 
 
 
@@ -1336782,3 +1336793,36 @@ Done Criteria:
 Planned Verification:
 - fixture-only: Actual ctypes blob/copy and owner lifecycle with explicit Win32/actor substitutions, successful allocation/free and all uncertainty/GC/first-error/no retry cases.
 - source-only: SDK93/source136/old92/frozen86/history and exact root seam, API layout/native surface, related regressions/builder11/entry5/Ruff/docs/index.
+
+### TASK-203: Add fixed AppID worker and memory source capsule
+Covers: REQ-203
+Gate Status: READY
+Files:
+- clients/desktop/maskproxy_device/windows_wfp_app_id_worker.py
+- clients/desktop/test_windows_wfp_app_id_worker.py
+- clients/desktop/maskproxy_device/windows_wfp_app_id_capsule.py
+- clients/desktop/test_windows_wfp_app_id_capsule.py
+- scripts/check.ps1
+- scripts/check.sh
+- docs/windows-application-id-worker.md
+- docs/development.md
+- docs/security.md
+- docs/device-client.md
+Execution Details:
+- Reuse exact query-worker startup5s and read<=4096 adapter contract, exact v1/run32hex/path schema with request8192 and output12288. Path remains strict lexical512/.exe; no source/command/context/timeout override. Register original ApplicationIdFromPath object in State before its constructor, never adopt exception owner. Accept only original known closed owner, exact ApplicationId and exact request path,original _Output attempted/owned/free_attempted/freed true and pointerNone. Emit one bounded observed v/run/path/app_id_hex/allocation_freed true record; consume attempt before write and refuse partial/nonint writes/flush uncertainty without second output. Errors redacted app_id_uncertain/exit2 or KBI130; separate AppID child owns no policy and may exit unknown, but parent must observe original Job retirement and refuse error as release proof. Empty fixture EOF creates no owner and emits no free witness. Add exact14-source capsule by old13 closure minus empty worker plus AppID/helper worker;reuse exact original compressed decoder/importer,196608 frame,all hash/length/inventory validation before import and no disk fallback. Actual cold -I -B -S source import must have no native calls/children. Future parent retains approved runtime/target pins and original Jobs; successful one-shot data never authorizes core/policy cleanup.
+- Add meaningful permanent protocol/capsule tests,source provenance and docs;review/localcommit then actual nativeAppID.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify windows_wfp_udp_query_worker.py exact one-shot protocol and windows_wfp_udp_query_capsule.py importer;windows_wfp_app_id.py original output lifetime.
+- Assumption Handling: Verify hypothesis that8192 request/12288 output cover strict512 path including surrogate pairs plus2048 byte hex payload using an executed maximum-path/max-payload serialization fixture. Existing fact: query worker remains1024/1024. These are independent new AppID profile limits; native allocation/RPC deadline remains unverified.
+- Scope Boundary: Ten files, two new SDK modules/tests and one registration each per root; SDK93 to95/source136 to140. All old93 SDK/tests/metadata/frozen86/history unchanged except roots registrations. No native execution, arbitrary interpreter/source/command/path approval, public connect, old199/169 action, reboot or publication.
+- Real Path / Mock Policy: Test actual JSON/path/capsule/hash/decompression/importer with explicit AppID/pipe/clock substitutes;isolated cold import no actual native Get/free/child policy.
+- Regression Surface: Test malformed/duplicate/oversize/trailing/partial input,adapter4096/startup deadline,unknown owner/init error/false release flags/wrong path,output attempt and partial write/flush,strict capsule mutations and exact optional import branches.
+- Security/Safety Notes: Verify original State owner registered before constructor;no exception owner adoption,native cleanup retries or fallback;only exact original known freed observation yields release flag. No arbitrary source/commands or installed SDK injection.
+- Shortcut Risk Check: Verify empty EOF not free witness;Job exit not allocation-free proof;output failure no second record;all sources verified before code compile/cold import;old caps/hashes untouched.
+- Reviewer Must Verify: Verify Implementation Quality Contract, dedicated profile versus generic operation selector, original output ownership/redaction and source140/SDK95/frozen86/history,all branches and residual native/parent/crash limits.
+Done Criteria:
+- Fixed worker and exact14 capsule positive/negative/cold import tests pass,original registration and single output proof hold,old93/frozen86/history exact and roots each once,regression/build/entry/Ruff/docs/index/localcommit pass.
+- No actual nativeAppID/installed95/approved parent/fullVPN claim;continue actual bounded native AppID acceptance.
+Planned Verification:
+- fixture-only: Explicit AppID/pipe/clock substitutions for original owner registration,strict protocol and result/release flags,partial/unknown output/errors;no native DLL or policy effects.
+- source-only: Exact14 capsule/decoder/importer/cold -I -B -S/no native effects and malformed frame tests,source140/SDK95/old93/frozen86/history/roots/regressions/builder/entry/Ruff/docs/index.

@@ -80,6 +80,8 @@ ctest --preset linux
 "$manager_python" clients/desktop/test_windows_wfp_udp_query_worker.py
 "$manager_python" clients/desktop/test_windows_wfp_udp_query_capsule.py
 "$manager_python" clients/desktop/test_windows_wfp_app_id.py
+"$manager_python" clients/desktop/test_windows_wfp_app_id_worker.py
+"$manager_python" clients/desktop/test_windows_wfp_app_id_capsule.py
 "$manager_python" clients/desktop/test_windows_wfp_journal.py
 "$manager_python" clients/desktop/test_windows_wfp_writer.py
 "$manager_python" clients/desktop/test_windows_wfp_durable_capsule.py

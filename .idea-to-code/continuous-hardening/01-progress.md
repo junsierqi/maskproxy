@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 bounded AppID product dependency
-- Next gate: TASK202 component accepted only;native/worker/parent/crash/installed93/fullVPN open
+- Current focus: MB-4 actual AppID native acceptance
+- Next gate: TASK203 source component accepted;native/parent/crash/installed95/fullVPN open
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-202 REQ-202 requirements and acceptance matrix define eight files, SDK93/source136, original AppID output registration before Get, strict success/blob/size, exact one free, sticky actor uncertainty and first error retention. Existing lexical/process and void-free patterns; dedicated two-API helper selected over QA binary or unnecessary engine. Explicit fixture-only native substitutions and source-only provenance, native/worker/parent/fullVPN deferred. Next fixed worker and native component after local checkpoint. | REQ-202 |
-| Implementer | Implemented TASK-202 eight scoped files: new product ApplicationIdFromPath and26 permanent tests,added one test registration per root and updated four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1008-20261215180841; PRE_EDIT_OK_ID continuous-hardening-preedit-r1008-20261215181619 latest docs, earlier source guards in ledger. Added original output before Get,strict exact0/nonnull ownership and bounded2048 copy,single consumed void free,original actor checks/sticky uncertainty/first and later errors/no retry. SDK93/source136 no oldSDK changes or public activation. Source fixture preparation refusals retained. | REQ-202 |
-| Validator | Validated TASK-202 REQ-202 fixture-only:26 AppID tests current0skip,real ctypes memory/lexical logic with explicit native/actor substitutes,binary/maxpayload/path/status/output/copy/free/interrupt/GC/firsterror/singleton/thread/layout negatives. Validated source-only:324 related0skip15.153s,builder11/entry5,Ruff/format,PowerShell/Bash syntax,diff,218 links. verify.py checks source136/currentSDK93/95inputs,old92 and frozen84/86/history exact,roots once. All original coordinator/fixture children observed exit0 and no active native test. Preparation errors retained not hidden. No actual nativeAppID/bounded worker/installed93/productparent/crash/fullVPN acceptance. | REQ-202 |
-| Reviewer | TASK-202 REQ-202 same-agent review checked Implementation Quality Contract,all scoped source/diff/records and counterexamples. Accepted exact native success then bounded detached copy and original one free before immutable data. Unknown status/allocation/free/actor never becomes read/free or retry authority; original false first/later refs survive GC. Considered the obvious better alternative: a smaller, simpler dedicated twoAPI helper is used instead of a shipped QA C binary or unnecessary policy engine; old actor/lexical primitives reused without opening engine. Returned AppID/path do not approve file/physical device/policy or release live pins; valid native OS pointers trusted,2048 copy is not OS allocation/RPC quota,process identity is not impersonation or malicious Python sandbox. Preparation root generator defect caught by unchanged exact verifier and fixed against committed baseline,failures preserved. No separate supervisor or subagent;independent review absent. Branch closure only source/fixture component; next fixed worker/capsule and actual native AppID before approved parent/startup/crash/installed93/fullVPN. Public Windows gate remains refused,old199/169 unknown resources preserved. | REQ-202 |
+| Planner | TASK-203 REQ-203 requirements and acceptance matrix cover ten files,SDK95/source140,original State before ctor and exact free proof before data. Dedicated8192/12288 profile worst-path/max-payload is a hypothesis requiring explicit serialization fixture;old query1024/1024 is a source fact. Exact14 closure/unchanged importer and known optional branches,cold isolated import/no native effects,negative protocol and frozen/history checks. No generic operation selector/old cap expansion/exception adoption/output retry. Native/parent/crash/fullVPN remain next. | REQ-203 |
+| Implementer | Implemented TASK-203 REQ-203 ten scoped files: added fixed AppID worker/exact14 capsule,18 protocol and16 capsule permanent tests,two root registrations each and four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1013-20261215182136; PRE_EDIT_OK_ID continuous-hardening-preedit-r1013-20261215182724 latest docs and earlier source guards retained. State holds original owner before constructor;strict schema/profile,typed original free proof,one attempted output/redacted error,no cleanup/adoption/retry. Capsule decoder/importer reused exact,SDK95/source140 preserves old93/frozen86/history. Native/parent/fullVPN pending. | REQ-203 |
+| Validator | Validated TASK-203 REQ-203 fixture-only18 protocol tests and source-only16 capsule tests0skip;related358/0skip16.336s,builder11/entry5,Ruff/format/PS+Bashsyntax/diff and all document links pass. Actual cold isolated14-source import0 native effects,strict source hash/decompression/frame mutations and original owner/release/partial IO negatives. Executed512char/502astral+2048byte fixture:6102request/10252output,old query/policy caps unchanged. source140/SDK95/package97/old93/frozen86/history and root once exact,unchanged importer AST,frame42948/raw119468. All original local coordinators/fixture children observed ended;no native remote test in this task. build/task203-plan audit/logs/frame. Actual nativeAppID/installed95/productparent/crash/fullVPN remain unverified. | REQ-203 |
+| Reviewer | TASK-203 REQ-203 same-agent review checked Implementation Quality Contract,full scoped diff/permanent tests and source provenance. Accepted original owner registration before constructor,typed original free before detacheddata,strict run/path and one attempted record;counterexamples alias flags/wrong path/unknown allocation/partial write/flush/error never create free witness or cleanup retry. Considered the obvious better alternative: a smaller, simpler dedicated AppID profile reuses exact query startup/emitter and capsule importer instead of generic operation selector or controller-thread RPC;independent8192/12288 caps demonstrated worst fixture and old1024/16384 contracts unchanged. AST comparison and14 cold import preserve decoder/no fallback/optional branches. EmptyEOF/process exit not nativefree or policy/core retirement;future original approved parent must hold runtime/target pins and supervise Job. Process identity/private fields not impersonation/malicious Python sandbox or universal native deadline. No separate supervisor or subagent;independent review absent. Branch closure source/fixture only,next actual nativeAppID/C crosscheck then parent/startup/crash/installed95/controller/fullVPN. Old199/169 unknown protected;no public activation. | REQ-203 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -18711,4 +18711,114 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-202 original AppID allocation source component: Eight scoped files,SDK93/source136;exact Get/blob/copy/free/original actor ownership and26 fixtures; verified: 26 AppID and324 related0skip,builder11/entry5,source136/old92/frozen86/history,218 links,Ruff/format/syntax/diff;source-only preparation failures preserved; gate: pass
 - Covers: REQ-202
+
+### 2026-12-15T18:20:11+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1008-20261215182010: new-related-scope TASK203 fixed AppID worker/capsule after committed202
+
+### 2026-12-15T18:20:11+00:00 - requirement-add
+
+- Detail: REQ-203: MB-4 fixed AppID worker and exact memory capsule with original release proof and bounded protocol
+- Covers: REQ-203
+
+### 2026-12-15T18:20:15+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T18:20:16+00:00 - role-planner
+
+- Detail: TASK-203 REQ-203 requirements and acceptance matrix cover ten files,SDK95/source140 and dedicated AppID8192/12288 profile,original State before ctor and exact free proof before data. Exact14 closure and unchanged strict importer,known old optional branches,cold isolated import/no native effects,source/frozen/history and protocol negative coverage. No generic operation selector/old query cap expansion/exception adoption or output retry. Native/parent/startup/crash/fullVPN remain next.
+- Covers: REQ-203
+
+### 2026-12-15T18:21:33+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T18:21:34+00:00 - role-planner
+
+- Detail: TASK-203 REQ-203 requirements and acceptance matrix cover ten files,SDK95/source140,original State before ctor and exact free proof before data. Dedicated8192/12288 profile worst-path/max-payload is a hypothesis requiring explicit serialization fixture;old query1024/1024 is a source fact. Exact14 closure/unchanged importer and known optional branches,cold isolated import/no native effects,negative protocol and frozen/history checks. No generic operation selector/old cap expansion/exception adoption/output retry. Native/parent/crash/fullVPN remain next.
+- Covers: REQ-203
+
+### 2026-12-15T18:21:36+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1013-20261215182136
+
+### 2026-12-15T18:21:37+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-203; ready_output=continuous-hardening-r1013-20261215182136
+
+### 2026-12-15T18:23:50+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1013-20261215182350 for TASK-203
+
+### 2026-12-15T18:23:51+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1013-20261215182351: agent owns TASK-203
+
+### 2026-12-15T18:23:52+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1013-20261215182352 for TASK-203
+
+### 2026-12-15T18:23:58+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1013-20261215182357 for TASK-203
+
+### 2026-12-15T18:23:58+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-203: clients/desktop/maskproxy_device/windows_wfp_app_id_capsule.py, clients/desktop/maskproxy_device/windows_wfp_app_id_worker.py, clients/desktop/test_windows_wfp_app_id_capsule.py, clients/desktop/test_windows_wfp_app_id_worker.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T18:25:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1013-20261215182503 for TASK-203
+
+### 2026-12-15T18:25:04+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-203: clients/desktop/test_windows_wfp_app_id_worker.py
+
+### 2026-12-15T18:27:24+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1013-20261215182724 for TASK-203
+
+### 2026-12-15T18:27:24+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-203: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-application-id-worker.md
+
+### 2026-12-15T18:28:08+00:00 - record-V
+
+- Detail: V-203-fixed-app-id-worker: TASK203 fixture-only18 protocol/0skip plus source-only16 capsule/0skip,including actual cold-I-B-S import0native DLL/child effects. Refined exact512char/502astral/max2048 AppID request6102/output10252 within independent8192/12288;exact8193 rejects4096/4096/1. Related358/0skip16.336s,builder11/entry5,Ruff/format/PS+Bashsyntax/diff pass. Exact source140/SDK95/package97/old93/frozen86/history/roots once;14source raw119468/frame42948 SHA289892802a1b0cc78b3fd59830ff27c208afed8658f583879a036c4e5286dbf9,AST unchanged importer except inventory/entry/origin/title/error. build/task203-plan logs/verifier/audit/frame preserve. No failed product/native run; initial plan quality gate required explicit cap hypothesis and executed fixture before READY. Native AppID/installed95/productparent/fullVPN remain open.
+- Covers: REQ-203
+
+### 2026-12-15T18:28:09+00:00 - role-implementer
+
+- Detail: Implemented TASK-203 REQ-203 ten scoped files: added fixed AppID worker/exact14 capsule,18 protocol and16 capsule permanent tests,two root registrations each and four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1013-20261215182136; PRE_EDIT_OK_ID continuous-hardening-preedit-r1013-20261215182724 latest docs and earlier source guards retained. State holds original owner before constructor;strict schema/profile,typed original free proof,one attempted output/redacted error,no cleanup/adoption/retry. Capsule decoder/importer reused exact,SDK95/source140 preserves old93/frozen86/history. Native/parent/fullVPN pending.
+- Covers: REQ-203
+
+### 2026-12-15T18:28:10+00:00 - role-validator
+
+- Detail: Validated TASK-203 REQ-203 fixture-only18 protocol tests and source-only16 capsule tests0skip;related358/0skip16.336s,builder11/entry5,Ruff/format/PS+Bashsyntax/diff and all document links pass. Actual cold isolated14-source import0 native effects,strict source hash/decompression/frame mutations and original owner/release/partial IO negatives. Executed512char/502astral+2048byte fixture:6102request/10252output,old query/policy caps unchanged. source140/SDK95/package97/old93/frozen86/history and root once exact,unchanged importer AST,frame42948/raw119468. All original local coordinators/fixture children observed ended;no native remote test in this task. build/task203-plan audit/logs/frame. Actual nativeAppID/installed95/productparent/crash/fullVPN remain unverified.
+- Covers: REQ-203
+
+### 2026-12-15T18:28:10+00:00 - role-reviewer
+
+- Detail: TASK-203 REQ-203 same-agent review checked Implementation Quality Contract,full scoped diff/permanent tests and source provenance. Accepted original owner registration before constructor,typed original free before detacheddata,strict run/path and one attempted record;counterexamples alias flags/wrong path/unknown allocation/partial write/flush/error never create free witness or cleanup retry. Considered the obvious better alternative: a smaller, simpler dedicated AppID profile reuses exact query startup/emitter and capsule importer instead of generic operation selector or controller-thread RPC;independent8192/12288 caps demonstrated worst fixture and old1024/16384 contracts unchanged. AST comparison and14 cold import preserve decoder/no fallback/optional branches. EmptyEOF/process exit not nativefree or policy/core retirement;future original approved parent must hold runtime/target pins and supervise Job. Process identity/private fields not impersonation/malicious Python sandbox or universal native deadline. No separate supervisor or subagent;independent review absent. Branch closure source/fixture only,next actual nativeAppID/C crosscheck then parent/startup/crash/installed95/controller/fullVPN. Old199/169 unknown protected;no public activation.
+- Covers: REQ-203
+
+## TASK-203 fixed AppID worker and source capsule (gate: pass)
+
+- Timestamp: 2026-12-15T18:28:39+00:00
+- Delivered: Ten scoped files,SDK95/source140;original release proof in bounded one-shot protocol and exact14 memory capsule
+- Verified: fixture-only:18protocol/16capsule/358related0skip,builder11/entry5;source-only:Ruff/format/syntax/diff/221links,source140/old93/frozen86/history;6102in10252out and42948frame,all original test processes ended
+- Next: Focused localcommit then actual Windows approved Job AppID and independent staged A-B-A C crosscheck
+- Covers: REQ-203
+
+### Verification - TASK-203 fixed AppID worker and source capsule (gate: pass)
+
+- Timestamp: 2026-12-15T18:28:39+00:00
+- Verified: fixture-only:18protocol/16capsule/358related0skip,builder11/entry5;source-only:Ruff/format/syntax/diff/221links,source140/old93/frozen86/history;6102in10252out and42948frame,all original test processes ended
+- Covers: REQ-203
+
+### 2026-12-15T18:28:40+00:00 - checkpoint
+
+- Detail: TASK-203 fixed AppID worker and source capsule: Ten scoped files,SDK95/source140;original release proof in bounded one-shot protocol and exact14 memory capsule; verified: fixture-only:18protocol/16capsule/358related0skip,builder11/entry5;source-only:Ruff/format/syntax/diff/221links,source140/old93/frozen86/history;6102in10252out and42948frame,all original test processes ended; gate: pass
+- Covers: REQ-203
 
