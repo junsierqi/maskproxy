@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T12:25:44+00:00",
+  "updated_at_utc": "2026-12-15T12:38:23+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r927-20261215121152",
-  "exploration_output_plan_revision": 927,
-  "exploration_output_at_utc": "2026-12-15T12:11:52+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
+  "exploration_output_plan_revision": 931,
+  "exploration_output_at_utc": "2026-12-15T12:28:37+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r927-20261215121153",
-  "ready_task_output_plan_revision": 927,
-  "ready_task_output_at_utc": "2026-12-15T12:11:53+00:00",
-  "current_focus": "MB-4 installed84 then durable owned target/filter/controller/recovery remains incomplete",
-  "next_gate": "Scoped TASK187 source-only build accepted; installed84/fullVPN pending",
+  "ready_task_output_id": "continuous-hardening-r931-20261215122838",
+  "ready_task_output_plan_revision": 931,
+  "ready_task_output_at_utc": "2026-12-15T12:28:38+00:00",
+  "current_focus": "MB4 remains incomplete: installedStage/durableownership/filter/controller/routesDNS/recovery/fullVPN",
+  "next_gate": "Scoped installed84 component acceptance passed; Stage/fullVPN pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2225,6 +2225,18 @@
       "covers": [
         "REQ-187"
       ]
+    },
+    {
+      "name": "TASK-188 actual installed dev22 SDK84 component acceptance",
+      "timestamp_utc": "2026-12-15T12:38:23+00:00",
+      "event_sequence": 3167,
+      "delivered": "REQ-188 five scoped QA/audit/docsfiles; Windows17/Linux14 newofflineinstalled84 withnewinactivecontract, unchangednativeWFP6_7/TPM/entry/sourceproofs; frozen86/source118/history unchanged. Component-only.",
+      "verified": "real-product-path: originalcoordinator0 observed, originalJobs beforepins, TPMkeys retired, old17892_41 before/finally exact,37Linuxresourcechecks withinoriginalfloors. source-only: sixmodels/Ruff/final_check.py exactcode/proofs/archive/guards and128links. Failedfirstcohort preserved F-188-1; no realStage/fullVPN claim.",
+      "next": "Focused local Git checkpoint then TASK189 actual installed84 RuntimeStage normal/suspended-abort lifecycle withoriginalobjects andprotectedstate, then durabletarget/filter/controller integration",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-188"
+      ]
     }
   ],
   "blocks": [
@@ -3559,10 +3571,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T12:11:45+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-188",
+      "description": "MB4 actual isolated dev22 SDK84 installation and component proofs from frozen187 package with original resource/guard policy",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T12:28:12+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 927,
-  "event_sequence": 3152,
+  "plan_revision": 931,
+  "event_sequence": 3168,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6269,6 +6288,16 @@
           "REQ-187"
         ],
         "plan_revision": 927
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:28:35+00:00",
+        "event_sequence": 3155,
+        "role": "planner",
+        "evidence": "Same-agent REQ-188/TASK-188 requirements/acceptance matrix and design cover five QA/audit/docsfiles only. ActualSDK84 install using frozen18786/source118, reviewed effective178 AST setup/install/checker/resource/namespace/oldguards. Exacttwo81 integer result/proof sites andnewprefix/version/setupcounts, explicit187 consumer; no oldsourceguards edits or frozen86 delta. Newinactivecontract, prior modes/nativeWFP/TPM/resource semantics preserved. Original17892_41 maps/knownhosts/privateWin178Python/Linuxdata floors required. Monitor originalcoordinator/children/cleanup/guards to bounded result, source-only andreal-product-path component types; actualinstalledStage lifecycle nexttask, fullVPN/durable/controller open. No separate supervisor or delegated role; no product decision needed.",
+        "covers": [
+          "REQ-188"
+        ],
+        "plan_revision": 931
       }
     ],
     "implementer": [
@@ -8382,6 +8411,16 @@
           "REQ-187"
         ],
         "plan_revision": 927
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:37:53+00:00",
+        "event_sequence": 3164,
+        "role": "implementer",
+        "evidence": "Implemented five scoped QA/audit/docsfiles for REQ-188/TASK-188. READY_TASK_OUTPUT_ID continuous-hardening-r931-20261215122838; PRE_EDIT_OK_ID continuous-hardening-preedit-r931-20261215123735. Ignored QA native edit under full approved preedit; docs guardedapply. ExacttwoAST SDKcountsites, explicit187 frozenconsumer/118source andnewprivate85_99offlineinstalls; unchangednative/resourcefixtures andold17892_41baseline. Final task188-35d8a91b14 original proc188b exit0 observed, log build/task188-installed-fixed-1797338034687.log; Windows17/Linux14. Firstfailed188-bc6c307c47 originalexit1 preserved, stagealias correction plusgeneratedsymboltable model, no assertion/limit/source relaxation. Newcontract inactive only, no realStage/fullVPN; originalchild/Job beforepins andTPMfixture retirement observed. No separate supervisor orsubagent; installedStage lifecycle next.",
+        "covers": [
+          "REQ-188"
+        ],
+        "plan_revision": 931
       }
     ],
     "validator": [
@@ -10284,6 +10323,16 @@
           "REQ-187"
         ],
         "plan_revision": 927
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:38:08+00:00",
+        "event_sequence": 3165,
+        "role": "validator",
+        "evidence": "Validated REQ-188/TASK-188 real-product-path: task188-35d8a91b14 originalcoordinator0, Windows17/Linux14 proofs actualofflineinstalled84/exactorigins/dependencyclosure/entrypolicy/newcontract; sixempty/sevendurable actualWFP nativecases originalJobs beforepins, normalindependentabsence andforceexitNone/SQLactive semantics preserved; twoownedTPMfixtures retired. Old17892Windows/41Linux maps matchbefore/after/finally, approvedtoolhash/boot andLinuxdata storage unchanged. 37resourcesamples peak62191464/minroot234311680/scratch1876123648/memory2523205632 meetoriginalfloors. source-only: sixmodels/Ruffcheckformat/final_check.py verifyoriginalexecutedQA/scripts/nativefixturecode againstactual178checker, proofs/guards/source118/frozen86/history and128links. F-188-1 originalfailure/code/log/root preserved; firstWindows92finally exact. NewStage contract invalidinputonly, actualStage/fullVPN pending; no localnative/publication.",
+        "covers": [
+          "REQ-188"
+        ],
+        "plan_revision": 931
       }
     ],
     "reviewer": [
@@ -12156,6 +12205,16 @@
           "REQ-187"
         ],
         "plan_revision": 927
+      },
+      {
+        "timestamp_utc": "2026-12-15T12:38:10+00:00",
+        "event_sequence": 3166,
+        "role": "reviewer",
+        "evidence": "REQ-188/TASK-188 Implementation Quality Contract same-agent review: monitoredactualinstallation meets user checkpoint intent andfivefile scope. Considered the obvious better alternative: a smaller, simpler reuse of accepted installation/native/resource functions with explicit187 package consumer instead of genericinstaller/productchanges; chosen exactcountsites/newnames andnewpurecontract. VerifiedSDK84 origins/deps/entry/newdata refusals, WFP6_7 originalresources/unknownsemantics, TPMretirement, source118/frozen86/history andold92_41 againstoriginal178baseline. Firstoriginnegative exposed QAvariable shadowing before native; fixedalias andactualgeneratedsymboltable regression withnewexclusivecohort, preservingfailure/noassertionrelaxation. Sixmodels plusactual17_14proofs and37resourcechecks arecomponent evidence, not fullVPN oractualStage lifecycle. Mainresidual: durabletarget cleanup/filter/controller/routes/DNS/recovery andactualinstalledStage stillopen; no stage/hash/path authority orhostileadmin protection claim. No separate reviewer/subagent; rawQA ignored andlocalcommit only, no publication. Workflow finding: compile success alone misses wholefunction localname capture; symboltable negative nowguards it. All scopedbranches closed, nextlocalcheckpoint theninstalledStage task.",
+        "covers": [
+          "REQ-188"
+        ],
+        "plan_revision": 931
       }
     ],
     "closer": []
@@ -12163,22 +12222,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3137,
+  "exploration_output_event_sequence": 3156,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3138,
+  "ready_task_output_event_sequence": 3157,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r857-20261215063139",
-      "timestamp_utc": "2026-12-15T06:31:39+00:00",
-      "plan_revision": 857,
-      "event_sequence": 2861,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-175"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r860-20261215064551",
       "timestamp_utc": "2026-12-15T06:45:51+00:00",
@@ -12387,15 +12435,26 @@
         "TASK-187"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r931-20261215122838",
+      "timestamp_utc": "2026-12-15T12:28:38+00:00",
+      "plan_revision": 931,
+      "event_sequence": 3157,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-188"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-187",
-  "current_task_entered_at_utc": "2026-12-15T12:11:54+00:00",
-  "current_task_event_sequence": 3139,
-  "current_task_ready_output_id": "continuous-hardening-r927-20261215121153",
+  "current_task_id": "TASK-188",
+  "current_task_entered_at_utc": "2026-12-15T12:28:39+00:00",
+  "current_task_event_sequence": 3158,
+  "current_task_ready_output_id": "continuous-hardening-r931-20261215122838",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T12:25:44+00:00",
-  "current_task_closure_event_sequence": 3152,
+  "current_task_closed_at_utc": "2026-12-15T12:38:23+00:00",
+  "current_task_closure_event_sequence": 3168,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -14296,22 +14355,32 @@
       "event_sequence": 3152,
       "entry_event_sequence": 3139,
       "ready_task_output_id": "continuous-hardening-r927-20261215121153"
+    },
+    {
+      "task_id": "TASK-188",
+      "status": "verified",
+      "reason": "checkpoint TASK-188 actual installed dev22 SDK84 component acceptance: REQ-188 five scoped QA/audit/docsfiles; Windows17/Linux14 newofflineinstalled84 withnewinactivecontract, unchangednativeWFP6_7/TPM/entry/sourceproofs; frozen86/source118/history unchanged. Component-only.",
+      "next": "Focused local Git checkpoint then TASK189 actual installed84 RuntimeStage normal/suspended-abort lifecycle withoriginalobjects andprotectedstate, then durabletarget/filter/controller integration",
+      "timestamp_utc": "2026-12-15T12:38:23+00:00",
+      "event_sequence": 3168,
+      "entry_event_sequence": 3158,
+      "ready_task_output_id": "continuous-hardening-r931-20261215122838"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r927-20261215122425",
-  "pre_edit_plan_revision": 927,
-  "pre_edit_at_utc": "2026-12-15T12:24:25+00:00",
-  "pre_edit_event_sequence": 3146,
-  "pre_edit_task_id": "TASK-187",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r931-20261215123735",
+  "pre_edit_plan_revision": 931,
+  "pre_edit_at_utc": "2026-12-15T12:37:35+00:00",
+  "pre_edit_event_sequence": 3162,
+  "pre_edit_task_id": "TASK-188",
   "pre_edit_files": [
     "docs/desktop-package-dev22.md",
     "docs/development.md",
     "docs/security.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r927-20261215121153",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r927-20261215121152",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r931-20261215122838",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -19758,6 +19827,40 @@
       "plan_revision": 927,
       "event_sequence": 3146,
       "at_utc": "2026-12-15T12:24:25+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r931-20261215122916",
+      "task_id": "TASK-188",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task188_package.py",
+        ".idea-to-code/continuous-hardening/artifacts/task188-installed-audit.json",
+        "docs/desktop-package-dev22.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r931-20261215122838",
+      "exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
+      "visible_output_id": "continuous-hardening-visible-r931-20261215122914",
+      "plan_revision": 931,
+      "event_sequence": 3161,
+      "at_utc": "2026-12-15T12:29:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r931-20261215123735",
+      "task_id": "TASK-188",
+      "owner": "agent",
+      "files": [
+        "docs/desktop-package-dev22.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r931-20261215122838",
+      "exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
+      "visible_output_id": "continuous-hardening-visible-r931-20261215122914",
+      "plan_revision": 931,
+      "event_sequence": 3162,
+      "at_utc": "2026-12-15T12:37:35+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -20206,6 +20309,25 @@
       "plan_revision": 927,
       "event_sequence": 3147,
       "at_utc": "2026-12-15T12:24:25+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r931-20261215123735",
+      "task_id": "TASK-188",
+      "owner": "agent",
+      "files": [
+        "docs/desktop-package-dev22.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task188-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r931-20261215123735",
+      "ready_task_output_id": "continuous-hardening-r931-20261215122838",
+      "exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
+      "visible_output_id": "continuous-hardening-visible-r931-20261215122914",
+      "plan_revision": 931,
+      "event_sequence": 3163,
+      "at_utc": "2026-12-15T12:37:35+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -24771,6 +24893,23 @@
       "exploration_output_id": "continuous-hardening-explore-r927-20261215121152",
       "event_sequence": 3141,
       "acquired_at_utc": "2026-12-15T12:12:26+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r931-20261215122915",
+      "owner": "agent",
+      "task_id": "TASK-188",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task188_package.py",
+        ".idea-to-code/continuous-hardening/artifacts/task188-installed-audit.json",
+        "docs/desktop-package-dev22.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "plan_revision": 931,
+      "ready_task_output_id": "continuous-hardening-r931-20261215122838",
+      "exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
+      "event_sequence": 3160,
+      "acquired_at_utc": "2026-12-15T12:29:15+00:00"
     }
   ],
   "delegation_records": [
@@ -25939,6 +26078,16 @@
       "plan_revision": 923,
       "event_sequence": 3134,
       "recorded_at_utc": "2026-12-15T12:11:45+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r927-20261215122812",
+      "classification": "same-scope",
+      "summary": "Continue installed dev22 SDK84 acceptance after TASK187 commit1a8a5c3",
+      "rationale": "Active MB4 next action is actual new package installation; product source and frozen86 unchanged",
+      "action": "Plan REQ188 TASK188 isolated85_99 package/component acceptance with original guards and monitored cleanup",
+      "plan_revision": 927,
+      "event_sequence": 3153,
+      "recorded_at_utc": "2026-12-15T12:28:12+00:00"
     }
   ],
   "scope_override_records": [
@@ -26854,7 +27003,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r927-20261215121224",
+  "visible_output_id": "continuous-hardening-visible-r931-20261215122914",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -29921,6 +30070,20 @@
       "at_utc": "2026-12-15T12:12:24+00:00",
       "assistant_body_sha256": "0789f241be5e85307f526e30a68478b43b2aa91cc4c2b07272527164ab5fc480",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r931-20261215122914",
+      "task_id": "TASK-188",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r931-20261215122838",
+      "exploration_output_id": "continuous-hardening-explore-r931-20261215122837",
+      "plan_revision": 931,
+      "event_sequence": 3159,
+      "at_utc": "2026-12-15T12:29:14+00:00",
+      "assistant_body_sha256": "4507c474dc201b0c438a8a0a815c8d57b6f18ccf0d1462085b846d076db451be",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -30202,9 +30365,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T12:11:50+00:00",
-  "master_backlog_plan_revision": 927,
-  "master_backlog_event_sequence": 3135,
+  "master_backlog_synced_at_utc": "2026-12-15T12:28:33+00:00",
+  "master_backlog_plan_revision": 931,
+  "master_backlog_event_sequence": 3154,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -31732,6 +31895,17 @@
         "REQ-181"
       ],
       "plan_revision": 896
+    },
+    {
+      "timestamp_utc": "2026-12-15T12:33:53+00:00",
+      "id": "F-188-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "TASK188 first cohort task188-bc6c307c47 coordinator1, original Node proc188 observedexit1/log build/task188-installed-1797337914122.log. Exact executedQA SHA2c4af98bf6dc002743da1026b403f73a6944b4fbe2266f89d89e2a893d53b79c preserved. Windows private SDK84 install completed; first origin-negative failed from UnboundLocalError because newcontract import alias stage shadowed existingglobal path throughout invoke. No nativeWFP/componentTPM modes entered; originalguard-before/after exact92 unchanged. Correct only QA alias runtime_stage and add actualgenerated symbol-table assertion stage remainsglobal; no assertion/limit/product/frozen86 edits. Preserve failed installroot/records, freshcohort next; Linux notstarted. Earlier UTF16 Display export refusal corrected toUTF8 before visible/lease/preedit, no gate bypass.",
+      "covers": [
+        "REQ-188"
+      ],
+      "plan_revision": 931
     }
   ],
   "pending_plan_update_sections": [],
@@ -32269,8 +32443,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "407686f92f835f6d385efcdd4f57f41642fda8cb95f1a930a04633ff622152dc",
-  "ready_task_output_plan_fingerprint": "407686f92f835f6d385efcdd4f57f41642fda8cb95f1a930a04633ff622152dc",
+  "exploration_output_plan_fingerprint": "16a7d449912cb1319d9337d7f708eb3e7c249d6202d1abf0207f9e7fac84a22e",
+  "ready_task_output_plan_fingerprint": "16a7d449912cb1319d9337d7f708eb3e7c249d6202d1abf0207f9e7fac84a22e",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

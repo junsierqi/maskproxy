@@ -1,7 +1,7 @@
 # 开发与验证
 
 > Current source/build: TASK187 dev22 / SDK84, frozen package86, wheel89/sdist94.
-> Windows/Linux installed SDK84 acceptance is pending; installed dev21/SDK81 remains historical.
+> TASK188 installed SDK84: Windows17/Linux14 component acceptance passed; dev21/SDK81 is historical.
 > See [dev22 exact build and provenance](desktop-package-dev22.md).
 
 
@@ -2611,3 +2611,10 @@ TASK186 / REQ186 实际Windows85新RuntimeStage正常/挂起中止通过：原re
 退役，随后内部21/外层94句柄关闭，旧92/41一致。源码111/SDK84/冻结83不变；
 安装依赖81加一个固定暂存模块，不是安装84或完整VPN。初轮与逐次观测v2均保留，
 见[真实组件资源生命周期](windows-runtime-stage-native.md)，继续持久归属/过滤/控制器。
+
+TASK188 / REQ188 实际dev22 SDK84安装Windows17/Linux14通过，原协调器0；
+新三模块纯数据/拒绝契约、原WFP6空/7持久/TPM退役及旧92/41一致，
+Linux37次资源采样保持原限额。首轮QA局部变量遮蔽导致错误来源负例失败已保留，
+修正命名并增加符号表回归后全新队列通过；冻结86/source118/历史包不变。
+实际安装Stage正常/中止生命周期及持久归属/过滤/控制器/完整VPN仍待继续。
+见[dev22安装回执、失败和边界](desktop-package-dev22.md)。
