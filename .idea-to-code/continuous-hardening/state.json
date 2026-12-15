@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T19:51:18+00:00",
+  "updated_at_utc": "2026-12-15T20:21:19+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1026-20261215194352",
-  "exploration_output_plan_revision": 1026,
-  "exploration_output_at_utc": "2026-12-15T19:43:52+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+  "exploration_output_plan_revision": 1031,
+  "exploration_output_at_utc": "2026-12-15T19:58:34+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1026-20261215194352",
-  "ready_task_output_plan_revision": 1026,
-  "ready_task_output_at_utc": "2026-12-15T19:43:52+00:00",
-  "current_focus": "MB-4 actual product parent acceptance",
-  "next_gate": "TASK206 source repair accepted,not native/installed96/crash/fullVPN",
+  "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+  "ready_task_output_plan_revision": 1031,
+  "ready_task_output_at_utc": "2026-12-15T19:58:34+00:00",
+  "current_focus": "MB-4 scoped source parent accepted;full client incomplete",
+  "next_gate": "Explicit dev23 packaging plan and source freeze before artifact build",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2453,6 +2453,18 @@
       "covers": [
         "REQ-206"
       ]
+    },
+    {
+      "name": "TASK-207 actual scoped source96 parent graph accepted",
+      "timestamp_utc": "2026-12-15T20:21:19+00:00",
+      "event_sequence": 3655,
+      "delivered": "REQ-207 normal resume,activeEOF parked-presence and pending-history noack;20 original Jobs,71product/110outer pins per case,22 historical maps;source142 unchanged;failures and all original coordinator exits/log closures retained.",
+      "verified": "real-product-path: qa_task207_native_parent.py final task207-parent-ef10775e0b coordinator51068 exit0;three actual Windows85 paths pass. source-only: four preflight models0skip,final_check.py36 receipt mutation refusals/233 links/source142 SDK96 frozen86 history exact;Ruff/format/diff pass. Same-agent Implementation Quality Contract review recorded.",
+      "next": "Prepare explicit dev23 SDK96 frozen package from accepted source142,then separate installed parity;continue MB4 global policy/crash/route/DNS/recovery and later MB5,without public activation.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-207"
+      ]
     }
   ],
   "blocks": [
@@ -3920,10 +3932,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T19:43:24+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-207",
+      "description": "MB-4 actual native source96 scoped parent/Stage graph normal EOF noack with original classes/resources/pins/guards",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T19:57:39+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1026,
-  "event_sequence": 3628,
+  "plan_revision": 1031,
+  "event_sequence": 3656,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6940,6 +6959,26 @@
           "REQ-206"
         ],
         "plan_revision": 1026
+      },
+      {
+        "timestamp_utc": "2026-12-15T19:57:43+00:00",
+        "event_sequence": 3631,
+        "role": "planner",
+        "evidence": "TASK-207 REQ-207 requirements and acceptance matrix cover six QA/docs files,source142/SDK96 unchanged. Exact full96 payload source root under original pins before imports,one product namespace for core/message/Stage/parent;fixed QA9 outer/tool classes distinct,no alias/capsule substitution or installed fallback. Approved188/31411/immutable184+179 tools,normal actual typed resume/version0,activeEOF core-first force pending1,noack explicit data-only pending0 no savedkey adoption. Complete graph Job/pin/source/SQL/outcome receipts and historical before/after/finally maps,source budgets/old caps/lossless protocol negative coverage. Hypothesis native graph pending,not installed96/parentcrash/global policy/fullVPN;monitor all original test objects then local checkpoint.",
+        "covers": [
+          "REQ-207"
+        ],
+        "plan_revision": 1030
+      },
+      {
+        "timestamp_utc": "2026-12-15T19:58:32+00:00",
+        "event_sequence": 3633,
+        "role": "planner",
+        "evidence": "TASK-207 REQ-207 requirements and acceptance matrix cover six QA/docs files,source142/SDK96 unchanged. Explicit inspected Parent/Stage source and186/204 QA/build_desktop.py patterns registered. Exact96 source root pinned before import,one product namespace/core/message/Stage/parent;distinct fixedQA9 outer/tool classes,no alias/capsule override/fallback. Approved188/31411/immutableC tools,normal typed resume/version0,EOF core-first force SQLactive1,noack data-only calling0 no savedkeys. Complete typed graph/source/pin/Job/SQL/guard records and unchanged caps/resource bounds,source negative models and continuous original-object monitoring. Actual graph hypothesis pending;no installation/crash/globalVPN claim. Local checkpoint then remaining package/policy work.",
+        "covers": [
+          "REQ-207"
+        ],
+        "plan_revision": 1031
       }
     ],
     "implementer": [
@@ -9243,6 +9282,16 @@
           "REQ-206"
         ],
         "plan_revision": 1026
+      },
+      {
+        "timestamp_utc": "2026-12-15T20:20:44+00:00",
+        "event_sequence": 3652,
+        "role": "implementer",
+        "evidence": "Implemented TASK-207 REQ-207 six-file evidence/docs scope with exact private SDK96 source cohort,actual original parent/Stage/core/message/worker types,faithful pin/disk/exchange observers,full native normal/EOF/noack receipts and strict source/transport checks. Product source142 unchanged. READY_TASK_OUTPUT_ID continuous-hardening-r1031-20261215195834; PRE_EDIT_OK_ID continuous-hardening-preedit-r1031-20261215202012. Earlier final QA guard201624/docs201847 also retained. Original coordinator source and all failures retained;three real cases pass and all4 original coordinators/log handles retired.",
+        "covers": [
+          "REQ-207"
+        ],
+        "plan_revision": 1031
       }
     ],
     "validator": [
@@ -11335,6 +11384,16 @@
           "REQ-206"
         ],
         "plan_revision": 1026
+      },
+      {
+        "timestamp_utc": "2026-12-15T20:20:45+00:00",
+        "event_sequence": 3653,
+        "role": "validator",
+        "evidence": "Validated TASK-207 REQ-207 real-product-path via qa_task207_native_parent.py original coordinator51068 exit0 final cohort task207-parent-ef10775e0b. Normal/EOF/noack all pass,20 original Jobs known retired,71 product and110 outer pins each,22 old guard maps exact. Actual source96 namespace and original source_capsule paths,normal fresh resume receipt/core357bytes0EOF/SQLclosed3,postEOF real present query then exact absence/active1 unchanged,noack calling0 unchanged/no a/no adopted keys. source-only: four QA models0skip,final_check.py36 actual-receipt corruption refusals,source142/SDK96/frozen86/history/capsule/origins/source budgets,233 docslinks,Ruff/format/diff. Logs/artifacts/hashes in docs/windows-native-udp-parent.md. Native version-only core is not installed96/global policy/parent-crash/fullVPN acceptance.",
+        "covers": [
+          "REQ-207"
+        ],
+        "plan_revision": 1031
       }
     ],
     "reviewer": [
@@ -13397,6 +13456,16 @@
           "REQ-206"
         ],
         "plan_revision": 1026
+      },
+      {
+        "timestamp_utc": "2026-12-15T20:20:46+00:00",
+        "event_sequence": 3654,
+        "role": "reviewer",
+        "evidence": "TASK-207 REQ-207 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler private source96 cohort instead of premature packaging or aliasing product and QA classes;selected exact source namespace and unchanged original methods. User fit: real normal resume and original resource/guard retirement,explicit activeEOF/noack counterexamples and durable versus forced outcomes. All six allowed files/source142 unchanged,actual commands/cohort/hashes and20 Jobs/71+110 pins/22 guards checked. Strengthened missing postEOF presence evidence before scoped acceptance,retaining first passing audit and failed patch/ACL cases.36 mutated real receipts refuse;typed SQL/counter aliases checked separately. No lowered caps/assertions,no saved row/PID/exception adoption,public gate remains refused. Residual risks: source cohort not installed96;version-only core not packets;global policy/parent-death/route/DNS/recovery/device switch/fullVPN and MB5 open. Branch closure is scoped REQ207 only. No separate supervisor or subagent;no independent review. Next focused local commit then explicit dev23 packaging scope before later installed validation.",
+        "covers": [
+          "REQ-207"
+        ],
+        "plan_revision": 1031
       }
     ],
     "closer": []
@@ -13404,22 +13473,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3612,
+  "exploration_output_event_sequence": 3634,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3613,
+  "ready_task_output_event_sequence": 3635,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r952-20261215134440",
-      "timestamp_utc": "2026-12-15T13:44:40+00:00",
-      "plan_revision": 952,
-      "event_sequence": 3244,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-192"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r956-20261215140804",
       "timestamp_utc": "2026-12-15T14:08:04+00:00",
@@ -13628,15 +13686,26 @@
         "TASK-206"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1031-20261215195834",
+      "timestamp_utc": "2026-12-15T19:58:34+00:00",
+      "plan_revision": 1031,
+      "event_sequence": 3635,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-207"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-206",
-  "current_task_entered_at_utc": "2026-12-15T19:43:53+00:00",
-  "current_task_event_sequence": 3614,
-  "current_task_ready_output_id": "continuous-hardening-r1026-20261215194352",
+  "current_task_id": "TASK-207",
+  "current_task_entered_at_utc": "2026-12-15T19:58:36+00:00",
+  "current_task_event_sequence": 3636,
+  "current_task_ready_output_id": "continuous-hardening-r1031-20261215195834",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T19:51:18+00:00",
-  "current_task_closure_event_sequence": 3628,
+  "current_task_closed_at_utc": "2026-12-15T20:21:19+00:00",
+  "current_task_closure_event_sequence": 3656,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -15727,23 +15796,30 @@
       "event_sequence": 3628,
       "entry_event_sequence": 3614,
       "ready_task_output_id": "continuous-hardening-r1026-20261215194352"
+    },
+    {
+      "task_id": "TASK-207",
+      "status": "verified",
+      "reason": "checkpoint TASK-207 actual scoped source96 parent graph accepted: REQ-207 normal resume,activeEOF parked-presence and pending-history noack;20 original Jobs,71product/110outer pins per case,22 historical maps;source142 unchanged;failures and all original coordinator exits/log closures retained.",
+      "next": "Prepare explicit dev23 SDK96 frozen package from accepted source142,then separate installed parity;continue MB4 global policy/crash/route/DNS/recovery and later MB5,without public activation.",
+      "timestamp_utc": "2026-12-15T20:21:19+00:00",
+      "event_sequence": 3656,
+      "entry_event_sequence": 3636,
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1026-20261215195006",
-  "pre_edit_plan_revision": 1026,
-  "pre_edit_at_utc": "2026-12-15T19:50:06+00:00",
-  "pre_edit_event_sequence": 3622,
-  "pre_edit_task_id": "TASK-206",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1031-20261215202012",
+  "pre_edit_plan_revision": 1031,
+  "pre_edit_at_utc": "2026-12-15T20:20:12+00:00",
+  "pre_edit_event_sequence": 3650,
+  "pre_edit_task_id": "TASK-207",
   "pre_edit_files": [
-    "docs/development.md",
-    "docs/device-client.md",
-    "docs/security.md",
-    "docs/windows-udp-parent-resume.md"
+    "docs/windows-native-udp-parent.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1026-20261215194352",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1026-20261215194352",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -22929,6 +23005,112 @@
       "plan_revision": 1026,
       "event_sequence": 3622,
       "at_utc": "2026-12-15T19:50:06+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1031-20261215195928",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py",
+        ".idea-to-code/continuous-hardening/artifacts/task207-native-parent-audit.json",
+        "docs/windows-native-udp-parent.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/device-client.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3639,
+      "at_utc": "2026-12-15T19:59:28+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1031-20261215201023",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3640,
+      "at_utc": "2026-12-15T20:10:23+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1031-20261215201200",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3642,
+      "at_utc": "2026-12-15T20:12:00+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1031-20261215201357",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3644,
+      "at_utc": "2026-12-15T20:13:57+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1031-20261215201624",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3646,
+      "at_utc": "2026-12-15T20:16:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1031-20261215201847",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-native-udp-parent.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3648,
+      "at_utc": "2026-12-15T20:18:47+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1031-20261215202012",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        "docs/windows-native-udp-parent.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3650,
+      "at_utc": "2026-12-15T20:20:12+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -24705,6 +24887,111 @@
       "plan_revision": 1026,
       "event_sequence": 3623,
       "at_utc": "2026-12-15T19:50:06+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1031-20261215201023",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task207-plan\\qa.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1031-20261215201023",
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3641,
+      "at_utc": "2026-12-15T20:10:23+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1031-20261215201200",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task207-plan\\qa-correct-path.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1031-20261215201200",
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3643,
+      "at_utc": "2026-12-15T20:12:00+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1031-20261215201357",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task207-plan\\outer-ancestry.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1031-20261215201357",
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3645,
+      "at_utc": "2026-12-15T20:13:57+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1031-20261215201624",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task207-plan\\actual-live-query.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1031-20261215201624",
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3647,
+      "at_utc": "2026-12-15T20:16:24+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1031-20261215201847",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-native-udp-parent.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task207-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1031-20261215201847",
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3649,
+      "at_utc": "2026-12-15T20:18:47+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1031-20261215202012",
+      "task_id": "TASK-207",
+      "owner": "agent",
+      "files": [
+        "docs/windows-native-udp-parent.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task207-plan\\doc-reproduction.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1031-20261215202012",
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
+      "plan_revision": 1031,
+      "event_sequence": 3651,
+      "at_utc": "2026-12-15T20:20:12+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -29740,6 +30027,24 @@
       "exploration_output_id": "continuous-hardening-explore-r1026-20261215194352",
       "event_sequence": 3616,
       "acquired_at_utc": "2026-12-15T19:44:56+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1031-20261215195926",
+      "owner": "agent",
+      "task_id": "TASK-207",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py",
+        ".idea-to-code/continuous-hardening/artifacts/task207-native-parent-audit.json",
+        "docs/windows-native-udp-parent.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/device-client.md"
+      ],
+      "plan_revision": 1031,
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "event_sequence": 3638,
+      "acquired_at_utc": "2026-12-15T19:59:26+00:00"
     }
   ],
   "delegation_records": [
@@ -31118,6 +31423,16 @@
       "plan_revision": 1021,
       "event_sequence": 3607,
       "recorded_at_utc": "2026-12-15T19:43:23+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1026-20261215195738",
+      "classification": "new-related-scope",
+      "summary": "TASK207 actual scoped native parent after repaired206",
+      "rationale": "Need consistent full96 product class graph/native original lifetime;old84/QA9 aliases cannot substitute",
+      "action": "Six QA/docs files;create-only pinned96 source cohort with approved contexts and three native modes",
+      "plan_revision": 1026,
+      "event_sequence": 3629,
+      "recorded_at_utc": "2026-12-15T19:57:38+00:00"
     }
   ],
   "scope_override_records": [
@@ -32033,7 +32348,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1026-20261215194454",
+  "visible_output_id": "continuous-hardening-visible-r1031-20261215195925",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -35422,6 +35737,20 @@
       "at_utc": "2026-12-15T19:44:54+00:00",
       "assistant_body_sha256": "e167e48dcd174fd9ef5335381566d7e49b566f5166871e56f8af061614e068e6",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1031-20261215195925",
+      "task_id": "TASK-207",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "8fdfa7263cb8fb1065728e83edf49fa9a81174a957dc7ca260ec8a4a67bf65f0",
+      "ready_task_output_id": "continuous-hardening-r1031-20261215195834",
+      "exploration_output_id": "continuous-hardening-explore-r1031-20261215195834",
+      "plan_revision": 1031,
+      "event_sequence": 3637,
+      "at_utc": "2026-12-15T19:59:25+00:00",
+      "assistant_body_sha256": "c42a9429ef49d6fc004beee5e8eed82ac0883d11fb165f4d22a6a952cab2af0d",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -35565,7 +35894,8 @@
         "TASK-203 fixed AppID worker and source capsule",
         "TASK-204 native product AppID and original Job pin barriers",
         "TASK-205 original scoped UDP policy parent and Stage fence",
-        "TASK-206 fresh original resume adapter and receipt repair"
+        "TASK-206 fresh original resume adapter and receipt repair",
+        "TASK-207 actual scoped source96 parent graph accepted"
       ],
       "covered_requirements": [
         "REQ-8",
@@ -35652,7 +35982,8 @@
         "REQ-203",
         "REQ-204",
         "REQ-205",
-        "REQ-206"
+        "REQ-206",
+        "REQ-207"
       ],
       "deferred_reason": "",
       "exploration_evidence": "MB-3 actual900second accounting/resource/fault/restore/cleanup accepted and QA removed. User explicitly selected standard OpenVPN plus registration tool, stable shared config owner self-service unbind distinct from certificate revoke, Windows/Linux first then macOS/Android/iOS. Independently explore existing identity/session/policy/admission/client code and mature extra-auth/local-key approaches before choosing executable requirements; same-IP oldTLS revival fence is required.",
@@ -35713,9 +36044,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T19:43:50+00:00",
-  "master_backlog_plan_revision": 1026,
-  "master_backlog_event_sequence": 3610,
+  "master_backlog_synced_at_utc": "2026-12-15T19:58:31+00:00",
+  "master_backlog_plan_revision": 1031,
+  "master_backlog_event_sequence": 3632,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -37617,6 +37948,50 @@
         "REQ-206"
       ],
       "plan_revision": 1026
+    },
+    {
+      "timestamp_utc": "2026-12-15T20:11:47+00:00",
+      "id": "F207-preflight-path",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "TASK-207 source-only preflight first overbroad ModuleType assertion included the immutable QA9 bootstrap; narrowed it to forbidden product namespace replacement without changing original product methods or limits. First guarded patch omitted b/ prefix: Git applied the owned QA to continuous-hardening/artifacts instead of the approved path. Coordinator40728 observed exit2 before opening any remote connection; original log closed. Exact misplaced bytes retained at build/task207-plan/misapplied-original-qa.py and original patch preserved. Corrected b/ target and verified actual filesystem before retry; no product or remote state changed.",
+      "covers": [
+        "REQ-207"
+      ],
+      "plan_revision": 1031
+    },
+    {
+      "timestamp_utc": "2026-12-15T20:13:58+00:00",
+      "id": "F207-outer-ancestry",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "TASK-207 first remote cohort task207-parent-0211809c0f failed at QA check_code_ancestor on C drive root before first pins.own/Stage/core/product import or WFP mutation. The copied public-code leaf ACL checker was incorrectly applied to system ancestors, unlike original186 pin recipe. Original coordinator49580 observed exit1/log closed; eight historical setup/before/finally guard maps exact. Retained executed source/raw failure. Use original186 ancestor read-pin recipe and existing private_directory checks for fresh SDK/root/private file leaves; product security unchanged. Outer empty-graph boundary now starts known until immediately before original Stage construction, so early QA failures do not falsely retain an empty graph. No remote adoption/retry of old resources.",
+      "covers": [
+        "REQ-207"
+      ],
+      "plan_revision": 1031
+    },
+    {
+      "timestamp_utc": "2026-12-15T20:16:25+00:00",
+      "id": "R207-first-native",
+      "kind": "R",
+      "kind_label": "risk",
+      "text": "TASK-207 first scoped native cohort task207-parent-a98d36a7a9 passes all three cases; original coordinator26060 observed exit0/log closed. Per case71 product/110 outer pins closed;22 guard maps exact. Same-agent review identified missing retained post-EOF presence query despite successful parked-worker and SQL evidence. Original accepted audit retained byte-exact as cohort/audit-before-live-query.json. Strengthen within planned scope with faithful original _exchange observer retaining full request/response and actual post-EOF product presence query, then rerun a fresh cohort before scoped checkpoint. No source142 change or assertion/cap relaxation.",
+      "covers": [
+        "REQ-207"
+      ],
+      "plan_revision": 1031
+    },
+    {
+      "timestamp_utc": "2026-12-15T20:20:13+00:00",
+      "id": "V207-native",
+      "kind": "V",
+      "kind_label": "validation",
+      "text": "TASK-207 REQ-207 real-product-path: final cohort task207-parent-ef10775e0b passes actual normal resume/activeEOF parked-presence/DPAPI pending noack on Windows85. Original51068 observed exit0/log closed, all4 original coordinators ended.20 original Jobs known retired;71 original product/110 outer pins each case;22 selected historical92Windows/41Linux maps exact. Normal SQL3/357byte7line core0EOF;EOF SQLactive1 bytes retained and true parked-presence query before core-first force;noack calling0 bytes unchanged/no prepared/a/key adoption. Four preflight models0skip2.213s;build/task207-plan/final_check.py source-only rejects36 actual-receipt mutations,233 docslinks;Ruff/format/diff pass. Source142/SDK96/frozen86/history exact. QA50d5b5bd2553cead876355d48c44051b77ad5e55d2e89bc6524d3b5fcd41b732 auditdf4b040d137152111c6fc409bd34eb681bef790e33a6cf2432e1918af44ea02d. Installed96/crash/globalpolicy/fullVPN remain unverified.",
+      "covers": [
+        "REQ-207"
+      ],
+      "plan_revision": 1031
     }
   ],
   "pending_plan_update_sections": [],
@@ -38154,8 +38529,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "4aca1b48cacc0ca8c5628fb1225bebe2f13f1990d0e9d2851ca43c72ddf484aa",
-  "ready_task_output_plan_fingerprint": "4aca1b48cacc0ca8c5628fb1225bebe2f13f1990d0e9d2851ca43c72ddf484aa",
+  "exploration_output_plan_fingerprint": "665b855806f9ebe65e17be93778c64f9f10c92a55e2c6bd009b66bad8f1afaec",
+  "ready_task_output_plan_fingerprint": "665b855806f9ebe65e17be93778c64f9f10c92a55e2c6bd009b66bad8f1afaec",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

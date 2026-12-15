@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 actual product parent acceptance
-- Next gate: TASK206 source repair accepted,not native/installed96/crash/fullVPN
+- Current focus: MB-4 scoped source parent accepted;full client incomplete
+- Next gate: Explicit dev23 packaging plan and source freeze before artifact build
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-206 REQ-206 requirements and acceptance matrix cover eight files,two selected hash advances only,SDK96/source142 unchanged. Actual Native.resume(self,expected) and typed ResumeReceipt differ from205 noarg caller/fake. Source before-probe yieldsTypeError with0DLL,not native. Fresh original ChildIdentity after latest core/presence check,exact typed receipt/identity/int1/result/suspended/thread states;native function unchanged. Actual method under explicit APIs,old29 assertions/new return negatives,other95/Stage/roots/capsules/frozen/history. Minimal caller/fixture repair over native optionaldefault or savedproof. Option comparison gate uses supported mode;local checkpoint then native parent,global policy/crash/fullVPN open. | REQ-206 |
-| Implementer | Implemented TASK-206 REQ-206 eight scoped files:parent fresh typed observation return and original resume(identity),exact typed receipt/count/state checks;fixture required signature/actual identities/receipt and five meaningful tests;QA/audit/four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1026-20261215194352;PRE_EDIT_OK_ID continuous-hardening-preedit-r1026-20261215195006 latest docs with source guards retained. Native API and other95SDK/Stage/roots/capsules/metadata/frozen/history unchanged,SDK96/source142 stable. No native execution/public activation or resource adoption. | REQ-206 |
-| Validator | Validated TASK-206 REQ-206 fixture-only75/0skip,34parent/41Stage including actual native resume body under explicit APIs/one ResumeThread33/one CloseHandle33,typed receipt/state and wrong/no evidence,old29 assertion ASTs preserved. Validated source-only:QA4/0skip1.232s,related394/0skip19.117s,builder11/entry5,Ruff/format/diff229links,source142/SDK96/other95/native/Stage/roots/capsules/frozen86/history exact,two executed source copies and original75log. Actual before-probe confirms old TypeError0DLL,not real thread execution. build/task206-plan final-check/audit5adaff53d7bc43042c1e1d496224492fcb5f0a3dd554a2875c4744d6874069e8. All original local test coordinators/children observed ended;native parent/installed96/crash/globalVPN remain pending. | REQ-206 |
-| Reviewer | TASK-206 REQ-206 same-agent review checked Implementation Quality Contract,actual native signature/body and corrected source/diff. Confirmed205 fixture interface gap is retained,not hidden as environment failure. Acceptance fresh original typed ChildIdentity and exact returned Receipt/int1/core flags;counterexamples missing/default identity,foreign/copydata/nonreceipt/bool count/result cannot confirm or retry resume. Considered the obvious better alternative: a smaller, simpler caller fix is used instead of optional expected/default or weakening native identity checks;actual original method body fixture adds necessary integration evidence rather than another permissive fake. Core-first cleanup/attempt-versus-confirmed unchanged;old29 assertion trees remain,other95/native/Stage/roots/capsules/frozen/history exact. Source141 count not advanced;actual source142/SDK96 stable. No separate supervisor or subagent;independent review absent. Branch closure source repair only,next real native parent/Stage with consistent original classes and approved contexts;no installed96/controller/globalkillswitch/parentcrash/fullVPN. Old205 evidence and199/169/204 unknowns/option1 remain preserved. | REQ-206 |
+| Planner | TASK-207 REQ-207 requirements and acceptance matrix cover six QA/docs files,source142/SDK96 unchanged. Explicit inspected Parent/Stage source and186/204 QA/build_desktop.py patterns registered. Exact96 source root pinned before import,one product namespace/core/message/Stage/parent;distinct fixedQA9 outer/tool classes,no alias/capsule override/fallback. Approved188/31411/immutableC tools,normal typed resume/version0,EOF core-first force SQLactive1,noack data-only calling0 no savedkeys. Complete typed graph/source/pin/Job/SQL/guard records and unchanged caps/resource bounds,source negative models and continuous original-object monitoring. Actual graph hypothesis pending;no installation/crash/globalVPN claim. Local checkpoint then remaining package/policy work. | REQ-207 |
+| Implementer | Implemented TASK-207 REQ-207 six-file evidence/docs scope with exact private SDK96 source cohort,actual original parent/Stage/core/message/worker types,faithful pin/disk/exchange observers,full native normal/EOF/noack receipts and strict source/transport checks. Product source142 unchanged. READY_TASK_OUTPUT_ID continuous-hardening-r1031-20261215195834; PRE_EDIT_OK_ID continuous-hardening-preedit-r1031-20261215202012. Earlier final QA guard201624/docs201847 also retained. Original coordinator source and all failures retained;three real cases pass and all4 original coordinators/log handles retired. | REQ-207 |
+| Validator | Validated TASK-207 REQ-207 real-product-path via qa_task207_native_parent.py original coordinator51068 exit0 final cohort task207-parent-ef10775e0b. Normal/EOF/noack all pass,20 original Jobs known retired,71 product and110 outer pins each,22 old guard maps exact. Actual source96 namespace and original source_capsule paths,normal fresh resume receipt/core357bytes0EOF/SQLclosed3,postEOF real present query then exact absence/active1 unchanged,noack calling0 unchanged/no a/no adopted keys. source-only: four QA models0skip,final_check.py36 actual-receipt corruption refusals,source142/SDK96/frozen86/history/capsule/origins/source budgets,233 docslinks,Ruff/format/diff. Logs/artifacts/hashes in docs/windows-native-udp-parent.md. Native version-only core is not installed96/global policy/parent-crash/fullVPN acceptance. | REQ-207 |
+| Reviewer | TASK-207 REQ-207 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler private source96 cohort instead of premature packaging or aliasing product and QA classes;selected exact source namespace and unchanged original methods. User fit: real normal resume and original resource/guard retirement,explicit activeEOF/noack counterexamples and durable versus forced outcomes. All six allowed files/source142 unchanged,actual commands/cohort/hashes and20 Jobs/71+110 pins/22 guards checked. Strengthened missing postEOF presence evidence before scoped acceptance,retaining first passing audit and failed patch/ACL cases.36 mutated real receipts refuse;typed SQL/counter aliases checked separately. No lowered caps/assertions,no saved row/PID/exception adoption,public gate remains refused. Residual risks: source cohort not installed96;version-only core not packets;global policy/parent-death/route/DNS/recovery/device switch/fullVPN and MB5 open. Branch closure is scoped REQ207 only. No separate supervisor or subagent;no independent review. Next focused local commit then explicit dev23 packaging scope before later installed validation. | REQ-207 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -19195,4 +19195,153 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-206 fresh original resume adapter and receipt repair: Eight scoped files;parent passes fresh ChildIdentity/requires typed receipt/state,34parent+41Stage and actual-method fixture;native API unchanged; verified: fixture-only:75models0skip;source-only:QA4/394related0skip,builder11/entry5,Ruff/diff229links,source142/SDK96/other95/Stage/capsules/frozen86/history/old29assertions exact;before TypeError0DLL preserved; gate: pass
 - Covers: REQ-206
+
+### 2026-12-15T19:57:38+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1026-20261215195738: new-related-scope TASK207 actual scoped native parent after repaired206
+
+### 2026-12-15T19:57:39+00:00 - requirement-add
+
+- Detail: REQ-207: MB-4 actual native source96 scoped parent/Stage graph normal EOF noack with original classes/resources/pins/guards
+- Covers: REQ-207
+
+### 2026-12-15T19:57:43+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T19:57:43+00:00 - role-planner
+
+- Detail: TASK-207 REQ-207 requirements and acceptance matrix cover six QA/docs files,source142/SDK96 unchanged. Exact full96 payload source root under original pins before imports,one product namespace for core/message/Stage/parent;fixed QA9 outer/tool classes distinct,no alias/capsule substitution or installed fallback. Approved188/31411/immutable184+179 tools,normal actual typed resume/version0,activeEOF core-first force pending1,noack explicit data-only pending0 no savedkey adoption. Complete graph Job/pin/source/SQL/outcome receipts and historical before/after/finally maps,source budgets/old caps/lossless protocol negative coverage. Hypothesis native graph pending,not installed96/parentcrash/global policy/fullVPN;monitor all original test objects then local checkpoint.
+- Covers: REQ-207
+
+### 2026-12-15T19:58:31+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T19:58:32+00:00 - role-planner
+
+- Detail: TASK-207 REQ-207 requirements and acceptance matrix cover six QA/docs files,source142/SDK96 unchanged. Explicit inspected Parent/Stage source and186/204 QA/build_desktop.py patterns registered. Exact96 source root pinned before import,one product namespace/core/message/Stage/parent;distinct fixedQA9 outer/tool classes,no alias/capsule override/fallback. Approved188/31411/immutableC tools,normal typed resume/version0,EOF core-first force SQLactive1,noack data-only calling0 no savedkeys. Complete typed graph/source/pin/Job/SQL/guard records and unchanged caps/resource bounds,source negative models and continuous original-object monitoring. Actual graph hypothesis pending;no installation/crash/globalVPN claim. Local checkpoint then remaining package/policy work.
+- Covers: REQ-207
+
+### 2026-12-15T19:58:35+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1031-20261215195834
+
+### 2026-12-15T19:58:36+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-207; ready_output=continuous-hardening-r1031-20261215195834
+
+### 2026-12-15T19:59:25+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1031-20261215195925 for TASK-207
+
+### 2026-12-15T19:59:26+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1031-20261215195926: agent owns TASK-207
+
+### 2026-12-15T19:59:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1031-20261215195928 for TASK-207
+
+### 2026-12-15T20:10:23+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1031-20261215201023 for TASK-207
+
+### 2026-12-15T20:10:23+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-207: .idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py
+
+### 2026-12-15T20:11:47+00:00 - record-F
+
+- Detail: F207-preflight-path: TASK-207 source-only preflight first overbroad ModuleType assertion included the immutable QA9 bootstrap; narrowed it to forbidden product namespace replacement without changing original product methods or limits. First guarded patch omitted b/ prefix: Git applied the owned QA to continuous-hardening/artifacts instead of the approved path. Coordinator40728 observed exit2 before opening any remote connection; original log closed. Exact misplaced bytes retained at build/task207-plan/misapplied-original-qa.py and original patch preserved. Corrected b/ target and verified actual filesystem before retry; no product or remote state changed.
+- Covers: REQ-207
+
+### 2026-12-15T20:12:00+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1031-20261215201200 for TASK-207
+
+### 2026-12-15T20:12:00+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-207: .idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py
+
+### 2026-12-15T20:13:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1031-20261215201357 for TASK-207
+
+### 2026-12-15T20:13:57+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-207: .idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py
+
+### 2026-12-15T20:13:58+00:00 - record-F
+
+- Detail: F207-outer-ancestry: TASK-207 first remote cohort task207-parent-0211809c0f failed at QA check_code_ancestor on C drive root before first pins.own/Stage/core/product import or WFP mutation. The copied public-code leaf ACL checker was incorrectly applied to system ancestors, unlike original186 pin recipe. Original coordinator49580 observed exit1/log closed; eight historical setup/before/finally guard maps exact. Retained executed source/raw failure. Use original186 ancestor read-pin recipe and existing private_directory checks for fresh SDK/root/private file leaves; product security unchanged. Outer empty-graph boundary now starts known until immediately before original Stage construction, so early QA failures do not falsely retain an empty graph. No remote adoption/retry of old resources.
+- Covers: REQ-207
+
+### 2026-12-15T20:16:24+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1031-20261215201624 for TASK-207
+
+### 2026-12-15T20:16:25+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-207: .idea-to-code/continuous-hardening/artifacts/qa_task207_native_parent.py
+
+### 2026-12-15T20:16:25+00:00 - record-R
+
+- Detail: R207-first-native: TASK-207 first scoped native cohort task207-parent-a98d36a7a9 passes all three cases; original coordinator26060 observed exit0/log closed. Per case71 product/110 outer pins closed;22 guard maps exact. Same-agent review identified missing retained post-EOF presence query despite successful parked-worker and SQL evidence. Original accepted audit retained byte-exact as cohort/audit-before-live-query.json. Strengthen within planned scope with faithful original _exchange observer retaining full request/response and actual post-EOF product presence query, then rerun a fresh cohort before scoped checkpoint. No source142 change or assertion/cap relaxation.
+- Covers: REQ-207
+
+### 2026-12-15T20:18:47+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1031-20261215201847 for TASK-207
+
+### 2026-12-15T20:18:47+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-207: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-native-udp-parent.md
+
+### 2026-12-15T20:20:12+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1031-20261215202012 for TASK-207
+
+### 2026-12-15T20:20:12+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-207: docs/windows-native-udp-parent.md
+
+### 2026-12-15T20:20:13+00:00 - record-V
+
+- Detail: V207-native: TASK-207 REQ-207 real-product-path: final cohort task207-parent-ef10775e0b passes actual normal resume/activeEOF parked-presence/DPAPI pending noack on Windows85. Original51068 observed exit0/log closed, all4 original coordinators ended.20 original Jobs known retired;71 original product/110 outer pins each case;22 selected historical92Windows/41Linux maps exact. Normal SQL3/357byte7line core0EOF;EOF SQLactive1 bytes retained and true parked-presence query before core-first force;noack calling0 bytes unchanged/no prepared/a/key adoption. Four preflight models0skip2.213s;build/task207-plan/final_check.py source-only rejects36 actual-receipt mutations,233 docslinks;Ruff/format/diff pass. Source142/SDK96/frozen86/history exact. QA50d5b5bd2553cead876355d48c44051b77ad5e55d2e89bc6524d3b5fcd41b732 auditdf4b040d137152111c6fc409bd34eb681bef790e33a6cf2432e1918af44ea02d. Installed96/crash/globalpolicy/fullVPN remain unverified.
+- Covers: REQ-207
+
+### 2026-12-15T20:20:44+00:00 - role-implementer
+
+- Detail: Implemented TASK-207 REQ-207 six-file evidence/docs scope with exact private SDK96 source cohort,actual original parent/Stage/core/message/worker types,faithful pin/disk/exchange observers,full native normal/EOF/noack receipts and strict source/transport checks. Product source142 unchanged. READY_TASK_OUTPUT_ID continuous-hardening-r1031-20261215195834; PRE_EDIT_OK_ID continuous-hardening-preedit-r1031-20261215202012. Earlier final QA guard201624/docs201847 also retained. Original coordinator source and all failures retained;three real cases pass and all4 original coordinators/log handles retired.
+- Covers: REQ-207
+
+### 2026-12-15T20:20:45+00:00 - role-validator
+
+- Detail: Validated TASK-207 REQ-207 real-product-path via qa_task207_native_parent.py original coordinator51068 exit0 final cohort task207-parent-ef10775e0b. Normal/EOF/noack all pass,20 original Jobs known retired,71 product and110 outer pins each,22 old guard maps exact. Actual source96 namespace and original source_capsule paths,normal fresh resume receipt/core357bytes0EOF/SQLclosed3,postEOF real present query then exact absence/active1 unchanged,noack calling0 unchanged/no a/no adopted keys. source-only: four QA models0skip,final_check.py36 actual-receipt corruption refusals,source142/SDK96/frozen86/history/capsule/origins/source budgets,233 docslinks,Ruff/format/diff. Logs/artifacts/hashes in docs/windows-native-udp-parent.md. Native version-only core is not installed96/global policy/parent-crash/fullVPN acceptance.
+- Covers: REQ-207
+
+### 2026-12-15T20:20:46+00:00 - role-reviewer
+
+- Detail: TASK-207 REQ-207 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler private source96 cohort instead of premature packaging or aliasing product and QA classes;selected exact source namespace and unchanged original methods. User fit: real normal resume and original resource/guard retirement,explicit activeEOF/noack counterexamples and durable versus forced outcomes. All six allowed files/source142 unchanged,actual commands/cohort/hashes and20 Jobs/71+110 pins/22 guards checked. Strengthened missing postEOF presence evidence before scoped acceptance,retaining first passing audit and failed patch/ACL cases.36 mutated real receipts refuse;typed SQL/counter aliases checked separately. No lowered caps/assertions,no saved row/PID/exception adoption,public gate remains refused. Residual risks: source cohort not installed96;version-only core not packets;global policy/parent-death/route/DNS/recovery/device switch/fullVPN and MB5 open. Branch closure is scoped REQ207 only. No separate supervisor or subagent;no independent review. Next focused local commit then explicit dev23 packaging scope before later installed validation.
+- Covers: REQ-207
+
+## TASK-207 actual scoped source96 parent graph accepted (gate: pass)
+
+- Timestamp: 2026-12-15T20:21:19+00:00
+- Delivered: REQ-207 normal resume,activeEOF parked-presence and pending-history noack;20 original Jobs,71product/110outer pins per case,22 historical maps;source142 unchanged;failures and all original coordinator exits/log closures retained.
+- Verified: real-product-path: qa_task207_native_parent.py final task207-parent-ef10775e0b coordinator51068 exit0;three actual Windows85 paths pass. source-only: four preflight models0skip,final_check.py36 receipt mutation refusals/233 links/source142 SDK96 frozen86 history exact;Ruff/format/diff pass. Same-agent Implementation Quality Contract review recorded.
+- Next: Prepare explicit dev23 SDK96 frozen package from accepted source142,then separate installed parity;continue MB4 global policy/crash/route/DNS/recovery and later MB5,without public activation.
+- Covers: REQ-207
+
+### Verification - TASK-207 actual scoped source96 parent graph accepted (gate: pass)
+
+- Timestamp: 2026-12-15T20:21:19+00:00
+- Verified: real-product-path: qa_task207_native_parent.py final task207-parent-ef10775e0b coordinator51068 exit0;three actual Windows85 paths pass. source-only: four preflight models0skip,final_check.py36 receipt mutation refusals/233 links/source142 SDK96 frozen86 history exact;Ruff/format/diff pass. Same-agent Implementation Quality Contract review recorded.
+- Covers: REQ-207
+
+### 2026-12-15T20:21:19+00:00 - checkpoint
+
+- Detail: TASK-207 actual scoped source96 parent graph accepted: REQ-207 normal resume,activeEOF parked-presence and pending-history noack;20 original Jobs,71product/110outer pins per case,22 historical maps;source142 unchanged;failures and all original coordinator exits/log closures retained.; verified: real-product-path: qa_task207_native_parent.py final task207-parent-ef10775e0b coordinator51068 exit0;three actual Windows85 paths pass. source-only: four preflight models0skip,final_check.py36 receipt mutation refusals/233 links/source142 SDK96 frozen86 history exact;Ruff/format/diff pass. Same-agent Implementation Quality Contract review recorded.; gate: pass
+- Covers: REQ-207
 

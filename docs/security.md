@@ -1,5 +1,8 @@
 # 安全设计与部署边界
 
+TASK207 actual scoped source96 parent/Stage graph passes normal, active EOF and pending-history no-ack:20 original Jobs retire,71 product/110 outer pins per case close in order,22 old guard maps match. Product source142/SDK96 unchanged; installed96/crash/global policy/fullVPN remain open. See [native parent evidence](windows-native-udp-parent.md).
+
+
 TASK206 fixes the scoped parent resume adapter: fresh original ChildIdentity and exact ResumeReceipt/state required;75 models/QA4/related394 pass. SDK96/source142 unchanged; actual native parent/installed96/crash/global VPN policy remain pending. See [resume contract repair](windows-udp-parent-resume.md).
 
 
