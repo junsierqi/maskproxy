@@ -2600,3 +2600,9 @@ TASK185 / REQ185 新RuntimeStage源码组件以新私有目录、代码批准六
 入口5/构建11/Ruff/格式/语法通过。工作SDK84/source111，旧包83/历史原字节保持。
 原生Approval/ACL/Pin在本轮测试明确替换，不是新组件原生或安装验收；正式Windows
 门禁和完整VPN仍未完成。见[暂存API、错误和后续验收](windows-runtime-stage.md)。
+
+TASK186 / REQ186 实际Windows85新RuntimeStage正常/挂起中止通过：原resume1/0EOF
+与未resume/退出码None分别保留；每轮21次原Pin.close前直接采到原child/channel
+退役，随后内部21/外层94句柄关闭，旧92/41一致。源码111/SDK84/冻结83不变；
+安装依赖81加一个固定暂存模块，不是安装84或完整VPN。初轮与逐次观测v2均保留，
+见[真实组件资源生命周期](windows-runtime-stage-native.md)，继续持久归属/过滤/控制器。

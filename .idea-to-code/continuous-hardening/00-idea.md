@@ -1278253,6 +1278253,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278304,31 +1278306,32 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK185 preliminary23models/audit passed, but code review found source-ancestor pins can precede source token-profile rejection. Tighten both input profile scopes before any target probes and retain nested private-security uncertainty; old preliminary audit preserved, no actual newcomponent native call occurred.
+- Trigger: Actual186 normal/abort cohort81e1a84935 passed originaltypes/identity/resume/forceNone/21+94closure/guards. Review strengthens temporal order from exactsource/endstates to direct observation beforeeach original internalPin.close; preserve preliminaryaudit andrun distinct finalv2.
 - Constraints:
-  - Old SDK81/frozen83 inputs/history untouched; working SDK83 may grow to84 by one new module only, source109 to111 withmodule/test andtwo exactroot insertions.
-  - No native/local/remote execution inthissource task, no core/controller/filter/package activation, no deletion/adoption/recovery or oldrecord cleanup.
+  - Preserve source111/SDK84/frozen83/history/old92_41, no product/root edits or local native execution, no WFPfilter/network/driver/controller/install/durable/delete activation.
+  - Use approved85 private178 interpreter/boot/installed81 dependencies and exactlyone staged module; reused immutable184 readonly AppID C isnot newSDK installation.
 - Planned Scope:
-  - Required Now: TASK185 REQ185 Windows-only single original RuntimeStage(source_root,parent_root), code-approved manifest, exclusive internally named fresh private target, bounded copy and retained original approval/pins/child affiliation with terminal unknown handling.
-  - Deferred: Actual new component native/staged/installed validation, durable target ownership/deletion/recovery, controller/filter/fullVPN integration.
-  - What READY Will Cover: Ten source/test/root/QA/two-audit/docs files, SDK84/source111, frozen83 unchanged.
+  - Required Now: TASK186 REQ186 actual RuntimeStage normal and suspended-abort modes with installed original child/channel classes and freshcopy, actual identity/ResumeReceipt ornoresume, readonly AppID contrast andresource closure.
+  - Deferred: InstalledSDK84 package, durable target ownership/cleanup, original filter/log/controller andfullVPN integration.
+  - What READY Will Cover: Six QA/two-audit/docsfiles, acceptedsource111/SDK84 unchanged.
 - Options Considered:
-  - Option A: Generic copy/runtime/cache adoption or path-based cleanup; rejected old-object ownership ambiguity and caller trust.
-  - Option B: Edit frozen ApprovedRuntime or installer to share mutable runtime; rejected provenance disruption/shared-path effects.
-  - Option C: New finite create-only context composing original ApprovedRuntime/private helpers/pins, no deletion API; selected.
+  - Option A: Call184 QA copy success newcomponent acceptance; rejected distinct code/lifetime.
+  - Option B: Use bootstrap-class child for product affiliation or infer success fromexit alone; rejected exact installed class checks andunknown-state confusion.
+  - Option C: Exact staged RuntimeStage plus installed81 original suspended child/MessagePipe, actual normal/abort andtyped original facts; selected.
 - Decision:
-  - Chosen option: C, one owned staging context composed from existing approved resources.
-  - Decision reason: Converts the tested concrete copy path into bounded product behavior while retaining failure ownership and frozen interfaces.
-  - Rejected options: Caller manifest/target name/command/cleanup callback, PATH/oldcopy fallback, retries after uncertain close or automatic recursive deletion.
-  - Unverified items: Product/test/lineage pending, actual new context runtime/install/durable/controller/fullVPN unverified.
+  - Chosen option: C, actual staged product context lifecycle with original installed resource types.
+  - Decision reason: Exercises profile/copy/native approval/identity/affiliation anddependency cleanup together before persistentnetwork integration.
+  - Rejected options: PATH/runtime fallback, generic caller source/command/context, local169native reuse, savedPID ownership, fakeforcezero or delete old artifacts.
+  - Unverified items: Actualnewcomponentnormal/abort/profile-negative/native pins pending; installed84/durable/filter/controller/fullVPN remainunverified.
   - Decision adequacy:
-    - Alternatives checked: qa_task184_runtime_paths.py actual copyhelper and original contexts/pins; private_storage.py exclusive create/private lexicalWindows paths, vpn_runtime.py code manifest/child affiliation/close, vpn_runtime_windows.py pins andkey_process deferral.
-    - Why selected path is better under current constraints: Newresponsibilitymodule, bounded dedicatedparent capacity32/64MiBcopy/256MiBreserve, originalresources registered beforeinit, no oldschema orsystempolicy edits.
-    - Not-proven-optimal boundary: Private unique paths are not same-account/admin sandbox; finite disk observations not reservations, no durable journal/delete/recovery or universal OS call deadline. Path observations are not general execution authority.
+    - Alternatives checked: windows_runtime_stage.py correctedcurrenthash, vpn_process_windows.py exactclass/atomicJob/observe_identity/resume/normal predicate, windows_message_pipe.py original capability, ApprovedRuntime affiliation/childfirstclose and184 readonly AppID exe.
+    - Why selected path is better under current constraints: One fixed stagedmodule, exact installeddependencies/classes andoriginalJobs, normal versusabort observedproperties, no policy mutation needed.
+    - Not-proven-optimal boundary: Stagedmodule not installed84, readonlyAppID notexclusiveprocess/PID proof, suspendedflag/no fixture resume nothostile-admin exclusion, no durable/resume/wholeVPN claim.
 - Verification Plan:
-  - Source-only: Meaningful explicit substitution models for actual filecopy/hash/space/capacity/shortwrite/fsync/constructor/cancellation/close errors/strongretention/child affiliation and refusal beforeeffects; no actual native calls.
-  - Source-only: Exact source111 (old109 exceptroot additions/new2), old81SDK/frozen83/history, roots LF/CRLF/entry5/builder11/Ruff/format/syntax/docs/index.
-- Required User Input: none; product components/local checkpoints already authorized.
+  - Source-only: Strict QA normal/abort facts/type/mismatch/provenance models andactualgenerated source AST/executeddefinitions; exact111/frozen83/history/184 Cbuild/exe/tool/import pin andRuff/docs/index.
+  - Fixture-only: Approved85 newprivate root/parent, actual token-profile rejection with selected targetprobe traps, real RuntimeStage source/copy/native approvals/internal21pins; correctinstalled original child/channel, heldsuspendedidentity thennormal resume receipt1/observed0EOF versusabortnoresume/codeNone.
+  - Fixture-only: Reused184 readonly C AppID target/source/target originalJob0/EOF whilecopypins held; coreJob/MessagePipe retire through RuntimeStage beforeinternal21pins then94QA pins. Old92Windows41Linux before/finally exact, no oldcleanup/adoption.
+- Required User Input: none; existing approvedcontext/host/test/localcommit authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278947,6 +1278950,15 @@ Expose live root/executable/version/hash observations and exact original child/c
 | REQ-185 | Owned runtime stage source | Fresh fixed6file boundedcopy/originalresources | No delete/adopt/nativeactivation | Ninefiles/SDK84/source111 | ApprovedRuntime/privatehelpers/pins | Badinput/path/hash/space/capacity/close unknown refuse |32parententries/64MiB/256MiB/65536chunks |Old81/frozen83/history |Child/channel then target/source approvals/pins |Originalstrongowner terminalunknown |source-only explicitfake/native boundaries |Actualcomponent/install/fullVPN pending |source-only |
 
 REQ-185 security review correction: Before private_directory or any source/parent target probing/pinning, obtain WindowsSecurity(with_profile=True) in original owned field and verify both exact paths are strictly below its actual token profile. Unsupported outside-profile inputs refuse before any target probe. This adds no callertrusted token/profile. On constructor failure query existing process-local _security_ready; uncertain nested security allocations retain original stage/firsterror and all dependencies, without retries or closed claim. Test profile rejection with zero path/pin calls, original profile object registered beforeinit, and nested-security pending refusal/no cleanup retry. Preliminary audit SHA3a40b9fc6d61ffa89eababd602f178c149a18c57af02fc188e9eb0c70b0bccf8 and copiedsources remain immutable; final distinct task185-runtime-stage-audit-v2.json required. WorkingSDK84/source111 unchangedcounts. No native activation or old SDK change.
+
+### REQ-186 / MB-4 actual RuntimeStage component lifetime
+Keep accepted185 source111/SDK84/frozen83/history unchanged. ApprovedWindows85 private178 interpreter exacthash/boot andinstalled81 sourcepins/origins, fixed9 bootstrap andexactone stagedRuntimeStage sourcehash. Create newprivate QAroot andparent, actualoutside-tokenprofile negative calls realprofile API with explicitprivate_directory/PinnedPath probes trapped and0attempts, fixedtypedClientError/globalstage registry empty. MainRuntimeStage usesfixed approvedCORE/rootparent, realexclusive6filecopy/approval/profile andretains original source+target approvals/ancestorroot pins21total.
+Normal/abort-suspended each fixed original installedMessagePipe andinstalledNativeWindowsProcess(start_suspended,capturestdout), exactmsgchannel/version command. Stage.retain_windows_child originaltypes, identity exactfreshcopy path; directfresh identity andheld originals. Normal actualResumeReceipt exactidentity/previous_count1, thenobservedexit0/EOF/strictapprovedWindowsheader; abortno fixture resume/receipt, preserveexitCodeNone/normalFalse/emptybeforeFalse afterforcedoriginalJob close. Nevermode-derivedactualproperties. BeforeStageclose readonly independent184 CAppID target/source/target inownbootstrapJob withexactimmutableexe/source/build/SDK/tool/import lineage; copied pathdifferent/repeat same, nofilter.
+Originalcore child/channel close viaStage before internal21source/target/root/ancestorpins, allknownclosed andregistryempty; originalCJob0/normal closes first, then94baseQA source/runtime/root/exe pinsclose. Onfailure retire unassociatedoriginal child beforeStage; unknownchild/channel/stage retainsoriginalobjects/dependencies andbasepins, no savedPIDadoption/no guessed0/noretry/delete. Four closedstagepropertiesrefuse; exactstaged/installedorigin/source/boot/frozen83/history andold92_41before/finally. StrictQA models/generatedsource/provenance/Ruff/docs, preservefailedcohorts, review/localcommit thenactualdurableowned-target/filter design.
+
+| REQ-186 | ActualRuntimeStage lifecycle | Normal resume1/0EOF andsuspendedabortNone/originalresources | No filter/install84/fullVPN | FiveQA/docsfiles | Approved85/installed81+stagedone/fixed9QA | Wrongtype/state/provenance/profileprobe/mismatch refuse |10s16KiB/coreandC |source111/frozen83/history |Core/channel theninternal21 then94pins |ForceNone not0/unknownretain |fixture-only actual85 |No hostileadmin/PID/durableproof |source-only, fixture-only |
+
+REQ-186 direct-order evidence refinement: Original186 audit9f1a86230d864563385ec9113bae217cb6eccff1c6193f23e9fea25a9e06b9ce andexecutedsources retained as preliminary nativecomponent result; source185 order plus finalnative states was not an independent per-pin trace. Finalv2 wraps only exact installed PinnedPath.close duringStage.close, records actual core.closed/exit_confirmed/job_drained/channel.closed beforeeach of21 original pin closes, requires true theninvokes originalmethod exactlyonce, restoresclassmethod infinally. No child state changes, nativeargument substitutions orproduct edits. Exact21records/count andalltypedfacts required; model executes actualgenerated observer onlive/notclosed andclosed fakeoriginals toprove no firstpinrelease onunsafeorder. Final task186-runtime-stage-native-audit-v2.json, unchangedsource111/SDK84/frozen83. Pinobserver isexplicitQA instrumentation, notuninstrumented timing/globalOS audit.
 ## Design
 
 
@@ -1279084,7 +1279096,12 @@ TASK184 REQ184: QA-only fixed source approved Windows OpenVPN2.7.10 six-file run
 TASK185 REQ185 new RuntimeStage owned staging context, Windows64/singlethread/exactcanonicalstr/nonoverlap inputs beforetarget probes. Strong singletonregistry beforeacquisition; private dedicatedparent bounded32entries, originalancestor/parentpins, sourceApprovedRuntime registeredbeforeinit/code6manifest, internalrandomexclusiveprivatetarget/rootpinbeforewrite, eachxbwriter registeredunderinterruptdeferral. Exact bounded64MiB/65536chunks/SHA/length/shortwrite/fsync/privateACL and256MiBadmission/ongoingfree; finaltargetApprovedRuntime ownbeforeinit. Alive root/exe/version/hash observations and delegated exactoriginalchild/channel affiliation; no generallaunch/filter orcleanup/adoption/recovery. Close target originalchildfirst viaApproval, then source/root/ancestorpins; unknownwriter/context/pin terminalstrongretained/firsterror/no secondclose; constructorpartialfiles remain. Source-only explicitnativefake tests andrealowned tinycopy fixtures, SDK84/source111 exacttwo rootdeltas, old81/frozen83/history immutable. Native/staged/install/durableownership/fullVPN future; no oldfrozenmodule/metadata/controller changes.
 
 TASK185 REQ185 review correction: both canonical paths must be strict descendants of original WindowsSecurity token profile before any targetprobes or ancestorpins; register security objectbeforeinit, no callerprofile. Existing process-local _security_ready check on constructorfailure identifies nested unknownallocation; terminalstrongstage/firsterror/dependencies retained without close/retry or closed claim. Keep preliminaryaudit/copiedsources immutable, use distinct finalv2audit andprofile-before-probe/nestedunknown tests. Source111/SDK84/frozen83 counts/policy unchanged; no activation. Planning helper must lstrip only extracted ImplementationPlan leading newlines before replacement because bundle heading regex already retains thatprefix; avoid repeated leadingblank insertion, preserve historical substantive tasktext, no installed skill modification.
+
+TASK186 REQ186 actual newRuntimeStage component onapproved85 private178 Python/boot/installed81pinned origins, fixed9QA bootstrap andexactonestaged source, noinstalled84claim. Newprivate QAroot/parent; actualprofile negative withselected targetprobe traps0, trueconstructor source/copy/Approval/internal21pins. Correctinstalled NativeWindowsProcess+MessagePipe exactmsgchannel/version command heldsuspended; Stageaffiliation+actualfreshidentity. Normal ResumeReceipt1+0EOF/Windowsversion, abortnoresume/None/normalFalse/emptybeforeFalse, actualpropertiesnotmodefilled. Immutable184readonlyAppIDexe/source/build/import/tool reused inoriginalseparateJob0, target/source/targetcontrastwhilecopypins held. CJob closesfirst, Stage closesoriginalcore/channel theninternal21, finallybase94QA pins; unassociatedchild/channel cleanupbeforeStageonfailure, unknownoriginals retained/noPIDadopt/retry/delete. Source111/frozen83/history/old92_41finally/executedscript/provenance/Ruff/docs/modelchecks, localcommit; durabletarget/filter/controller/fullVPNnext.
+
+TASK186 REQ186 validationrefinement afterfirstactualnative0. Preserve preliminary9f1a8623audit/sourcecopies. Exact installed PinnedPath.close temporaryQA observer onlyduringStage.close, exactidentity membership inoriginal21pins, actualreadonly coreclosed/exitconfirmed/jobdrained/channelclosed sampled beforeoriginalcloseonce; rejectunsafefactsbeforeanypinrelease, record21typeddicts/count, restoreclassmethod finally. No product/source111 edit ornativeargs/timingbound relaxation; newfinalv2audit andactualgenerated observer positive/negative model. Clearlyinstrumented proof versus earlier source/endstate correlation; notglobalOS/trust/PID/fullVPN proof.
 ## Implementation Plan
+
 
 
 
@@ -1336090,3 +1336107,35 @@ Done Criteria:
 Planned Verification:
 - source-only: profile-before-probe andnested-security-unknown regressions; python clients/desktop/test_windows_runtime_stage.py; python qa_task185_runtime_stage.py; explicitnativefake/copy/owner/unknown/order/negative tests, no actual native calls.
 - source-only: scripts/check_entry_test.py; scripts/build_desktop_test.py; scopedRuff/format/rootPSBashsyntax/source111/frozen83/history/docs/index bytechecks.
+
+### TASK-186: Verify actual staged runtime original child lifetime
+Covers: REQ-186
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task186_runtime_stage_native.py
+- .idea-to-code/continuous-hardening/artifacts/task186-runtime-stage-native-audit.json
+- .idea-to-code/continuous-hardening/artifacts/task186-runtime-stage-native-audit-v2.json
+- docs/windows-runtime-stage-native.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Preserve preliminary186nativeaudit/scripts; add actualreadonly preclose observer onexact21internalPin objects duringStage.close, calloriginalmethod once/restoreclass finally, negative actualgenerated observer models anddistinct finalv2audit.
+- Generate exactapproved85 fixedparent usinginstalled81 origins/fixed9QA andonestagedmodule, actualprofile-negative0targetprobe andrealRuntimeStage/freshcopy.
+- Correctinstalled originalchild/channel suspended/version normalresume1+0EOF andabortnoresume/None; independent184readonlyCtarget/source/targetJobwhilecopypins held; observe actualresourceproperties/closure beforeinternal21/base94pins.
+- StrictQA models/provenance/source111/frozen83/history/old92_41finally/Ruff/docs, preservefailures, review/localcommit thenownedtargetdurable/filterdesign.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify clients/desktop/maskproxy_device/windows_runtime_stage.py currenta753hash, vpn_process_windows.py original suspended identity/resume/normal predicate, windows_message_pipe.py capability, vpn_runtime.py affiliation andqa_task184_runtime_paths.py immutable readonlyC plus185finalv2source111.
+- Assumption Handling: Verify stagedone notinstalled84, originalinstalled classes versusbootstrap exactclass difference, forceNone not0 andactualjobproperties, noresume byfixture nothostileadmin exclusion, AppIDpath notPID/ownership orlivevulnerabilityclearance.
+- Scope Boundary: Verify sixQA/two-audit/docsfiles only/source111SDK84/frozen83/history unchanged, newowned QAroot/copystage only. No localnative169reuse/filter/network/driver/controller/install/durablecleanup/oldresource changes.
+- Real Path / Mock Policy: Verify actualapproved85 realRuntimeStage/privateprofile/approval/pins/originalchild/channel/identity/ResumeReceipt andCJob; selected profile-negative probe traps explicit, QA models notnative evidence. Exactembeddedone source andinstalled81 origins pinned.
+- Regression Surface: Test normal/abort schema/types/properties/receipt/version/AppID/pins/closedrefusals/provenance andactualgeneratedfunctions; actualtwo modes/coreandCJobs/profile-negative0probes/internal21/base94closure/old92_41finally/source111/history.
+- Security/Safety Notes: Verify credentialsstdinonly, exactprivate interpreter/boot/source81/stagedone, codeapprovedCORE/Cexe; alloriginalresources heldbeforeinit, unassociatedchildbeforeStageonfailure, unknownretainsdependencies, noPID/name/keyadoption/retry/delete.
+- Shortcut Risk Check: Verify installed normalpredicate usedforinstalledcore andbootstrap predicateforC, no mode-derivedreported facts, no source/frozen/tool/assertion/timebound relaxation, no selectiveguards or stagedasinstalled/fullVPN claim.
+- Reviewer Must Verify: Verify Implementation Quality Contract, smaller actualnormal/abort originalresource check overfilteractivation, genuinebyte/origin/identity/job/pin/guard/provenance evidence andfailedcohortpreservation, scopedlocalcommit andremainingdurable/installer/fullVPN.
+Done Criteria:
+- Actualapproved85 RuntimeStage normal andsuspended-abort/profile-negative0probe/CAppIDcontrast pass withgenuineoriginaltypedresources/receipt/properties andunknownNone preserved.
+- Originalcore/channel beforeinternal21 and94QA pinsclose; old92_41finally/source111/frozen83/history exact, generated/executedsource/nativeartifact provenance/QAmodels/Ruff/docs pass.
+- Docs/ledger/review/localcommit distinguish stagedcomponent frominstalled84/durable/filter/controller/fullVPN andretainfailures.
+Planned Verification:
+- source-only: QA selftests/generatedactualdefinitions/provenance/source111/frozen83/history/immutable184Cbuild/source/exe/import/tool/Ruff/docs/index.
+- fixture-only: actualapproved85 stagedone/installed81 profile-negative traps0, RuntimeStage normalresume1/0EOF versusabortnoresume/None, readonlyCJob0/AppIDtarget-source-target, originalcore/channel/internal21/base94pins andold92_41before/finally.

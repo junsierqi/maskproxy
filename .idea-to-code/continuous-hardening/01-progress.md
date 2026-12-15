@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 remains incomplete; actual RuntimeStage component acceptance next anddurable owned-target lifecycle after.
-- Next gate: Actual new stage resource/identity/lifetime before durable/filter/controller integration.
+- Current focus: MB4 incomplete; real new stage component accepted, package84/durable/filter/controller full lifecycle stillrequired.
+- Next gate: Concrete package/source lineage anddurable ownedtarget contract before controller/filter activation.
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-185 REQ-185 requirements and acceptance matrix refreshed for security scope correction, same-agent/no separate supervisor or subagent. Both canonical paths below original token profile before targetprobes; original WindowsSecurity registered beforeinit and existing process-local security pending guard retains stage/firsterror on nestedunknown. Preserve preliminary23models/audit/copiedsources; distinct v2finalaudit andnewnegative tests required. Tenfiles/SDK84/source111/frozen83 unchangedcounts, no native activation. Planninghelper leadingblank handling corrected without historical content or skill changes. | REQ-185 |
-| Implementer | Implemented ten scoped files TASK-185 REQ-185 including RuntimeStage/test, exact two rootinsertions, QA/preliminary/finalv2audit anddocs. READY_TASK_OUTPUT_ID continuous-hardening-r916-20261215112640; PRE_EDIT_OK_ID continuous-hardening-preedit-r916-20261215113034; source guard15112808, ignoredQA/v2 guard15112909. All tracked source/test/root/docs changes guarded-apply; first r913 guards preserve initial implementation before r916 security correction. New module composes original profile/privateapproval/pins, exclusive boundedcopy/strongoriginalregistry/childaffiliation/terminalunknown. Both token-profile scopes beforeprobes andexisting securityregistry nestedunknown retention added after code review. Preliminary23model audit/copiedsources immutable; finalv2 a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d covers corrected source111/SDK84/frozen83. | REQ-185 |
-| Validator | Validated TASK-185 REQ-185 source-only: final product26 plus QA3 actual29 zero skips, API/root duplication negatives and source111/workingSDK84/old81/frozen83/history. Meaningful tinycopy/hash/shortwrite/fsync/capacity31-32/freefloor/cancellation/init/closeunknown/strongGC/firsterror/originalchild identity anddependency tests; profile-before-probes andnestedsecurity-unknown no-release/no-retry negatives. Explicit fake profile/ACL/approval/pins/nativeidentity, WinDLL/Popen attempted0 asserted pertest. No actual newcomponent native call. Entry5/builder11/scopedRuff/format/PSBashsyntax and final-check124doclinks/executedQA-module-test bytes/preliminarycopy andhistoricalnonblankplan pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d; actual staged/native/install84/fullVPN unverified. | REQ-185 |
-| Reviewer | TASK-185 REQ-185 Implementation Quality Contract: same-agent review of complete module/test/QA/rootdiff/docs andfixedlineage. Considered the obvious better alternative: a smaller, simpler new bounded context composing original approvals/pins instead of mutablecache/genericinstaller/adoption; selected. Profile security original registered beforeinit, both scopes before targetprobes; originalresources beforeeachacquisition, exactsixfile code manifest/hash andprivatecreate/readpins, 32parent/64MiB/256MiB constraints. Reader/writer/scanner unknowns andfirsterror retained; targetApproval closes exact originalchild/channel beforetarget/source/root/ancestor pins, no unknown retry/delete. Affiliation retains before actual freshpath identity query. Corrected pre-profile sourceancestor probe gap with refreshedscope/READY andnewnegatives; old preliminary audit retained andv2 proves onlynewmodule/test differ. Fake native evidence not actual runtime; copiedQA184 is separate historical proof. Privatepaths not hostile same-account sandbox; finite space observations notreservations, no durable targetcleanup/controller/filter/fullVPN. Workflow finding resolved: helper extraction kept leading ImplementationPlan newlines that bundle regex already preserves, causing earlier blank duplication; lstrip extracted prefix fixes helper, linear historic nonblank equality passes and currentdiff70/20, no skill change/historical normalization. Focused localcommit thenactual component normal/abort native proof. | REQ-185 |
+| Planner | TASK-186 REQ-186 requirements and acceptance matrix refined, same-agent/no separate supervisor/subagent. Preliminaryactual normal/abort passed; preserve9f1a8623audit/scripts, addreadonly observer foractualcore/channel state beforeeach original21Pin.close withoriginalmethodonce/finallyrestore, exactrecords andactualgenerated observer negatives, finalv2audit. Source111/SDK84/frozen83 unchanged; QAinstrumented order proof notuninstrumented/global/fullVPN claim. | REQ-186 |
+| Implementer | Implemented six scoped QA/two-audit/docs files TASK-186 REQ-186. READY_TASK_OUTPUT_ID continuous-hardening-r923-20261215115041; PRE_EDIT_OK_ID continuous-hardening-preedit-r923-20261215115903; ignoredQA/v2artifact within full15115112 guard. Tracked docs guarded-apply; originalsource111/SDK84/frozen83 unchanged. Actual correctinstalled originalchild/channel andstagedone RuntimeStage, normalresume1/0EOF versusabortnoresume/None, readonly184CJob. Directobserver records beforeeach21originalPin.close, delegatesonce/restoresclassfinally; boundary marker retainsbasepins forunknown partialresources andno retries. Preliminary81e1audit/scripts preserved; finalec596d356f coordinator0/auditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. | REQ-186 |
+| Validator | Validated TASK-186 REQ-186 source-only: sevenQA models including actualgenerated fact/cleanup/Pinobserver definitions; unknownclose flags refuse retry, unsafe core/channel states prevent originalPin.close. Ruff check/format andfinal-check source111/SDK84/frozen83/history/reusedCbuild-exe-import-tools/actualscripts/preliminary/scripts/docs126links pass. fixture-only: actual approved85 finalec596d356f normal/abort coordinator0; normal originalResumeReceipt1/357byteversion/0EOF/normal/emptybeforeclose versusabortnoresume/None/noEOF/normalFalse/emptyFalse. Actualcore/CJobs allclosed/drained; originalchannelclosed, beforeeach21Pin.close directfourtrueflags, then21internal+94basepins closed percase, profile-negative0targetprobes. Eachcopy7448407/123freechecks/min2133098496-2125205504, readonlyC1424bytes/AppIDcontrast. Old92_41before/eachafter/finally bothcohorts exact; finalauditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. Stagedone+installed81 notinstalled84/fullVPN. | REQ-186 |
+| Reviewer | TASK-186 REQ-186 Implementation Quality Contract: same-agent review of complete actualparent source/typedrecords/models/nativeartifact lineage/docs. Considered the obvious better alternative: a smaller, simpler actual normal/abort lifecycle test instead of activating filters; selected. Correct installed exactclasses forcore/channel andnormalpredicate versusseparatebootstrap Ctype avoids falsecompletion. Originalheld identity/currentSID/freshcopypath andResumeReceipt tested; abortNone/no resume notmanufactured0. Preliminaryorder source/endstate correlation explicitlylimited, refreshedplan/v2directobserver samples allfour actualcore/channel retirement fields beforeeachoriginalPin.close; guardsunsafeorderbeforeclose, delegatesoriginal once/restoresclassmethod, no child manipulation orproduct edit. Thisis explicitQA instrumentation, notuninstrumented timing/globalOS audit. Source111/SDK84/frozen83/history/old92_41 allpreserved; newprivatefiles retained andnoPID/path/keyadoption orunknownretries. PublicWindowsgate unchanged; device/accounting/tunnel/routes/DNS/durable/installed84/fullVPN remain open. First localgeneratedcleanup model omitted require, corrected actualdependency before native execution, no remote failedcohort. Scoped localcommit then assess SDK84 packaging/version lineage anddurable ownedtarget/filter integration. | REQ-186 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -16628,4 +16628,117 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-185 create-only approved runtime stage source: RuntimeStage/source111/SDK84 fixed privatecopy/profile-before-probes/originalresource lifecycle/childaffiliation/terminalunknown withtests/QA/docs. Old81SDK/frozen83/history untouched; preliminaryaudit preserved andfinalv2 distinct.; verified: source-only: product26+QA3=29/0skips, entry5/builder11/Ruff/format/PSBashsyntax, final-check executed3sources/source111/frozen83/history/rootbytes/preliminary/historyplan/docs124links pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d. Actual newcomponent native/install84/fullVPN nottested.; gate: pass
 - Covers: REQ-185
+
+### 2026-12-15T11:37:18+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r916-20261215113718: same-scope Continue MB4 actual RuntimeStage normal and suspended-abort after185 commit
+
+### 2026-12-15T11:37:19+00:00 - requirement-add
+
+- Detail: REQ-186: MB-4 actual staged RuntimeStage normal/abort original child/channel/identity/pin lifetime, no installed84/fullVPN claim
+- Covers: REQ-186
+
+### 2026-12-15T11:37:23+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T11:37:24+00:00 - role-planner
+
+- Detail: TASK-186 REQ-186 requirements and acceptance matrix, same-agent/no separate supervisor/subagent. Actualapproved85 RuntimeStage stagedone/installed81 exacttypes/profile-firstnegative, normal suspendedchild resumeReceipt1/0EOF versusabortnoresume/None; immutable184readonlyCAppIDJob andoriginalcore/channel/internal21/base94pinclosure, old92_41/source111/frozen83. No nativefilter/install84/fullVPN claim.
+- Covers: REQ-186
+
+### 2026-12-15T11:37:26+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r920-20261215113726
+
+### 2026-12-15T11:37:28+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-186; ready_output=continuous-hardening-r920-20261215113726
+
+### 2026-12-15T11:37:54+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r920-20261215113754 for TASK-186
+
+### 2026-12-15T11:37:55+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r920-20261215113755: agent owns TASK-186
+
+### 2026-12-15T11:37:56+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r920-20261215113756 for TASK-186
+
+### 2026-12-15T11:50:34+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r920-20261215115034: same-scope TASK186 direct original pin-close observation after preliminary actual success
+
+### 2026-12-15T11:50:38+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T11:50:39+00:00 - role-planner
+
+- Detail: TASK-186 REQ-186 requirements and acceptance matrix refined, same-agent/no separate supervisor/subagent. Preliminaryactual normal/abort passed; preserve9f1a8623audit/scripts, addreadonly observer foractualcore/channel state beforeeach original21Pin.close withoriginalmethodonce/finallyrestore, exactrecords andactualgenerated observer negatives, finalv2audit. Source111/SDK84/frozen83 unchanged; QAinstrumented order proof notuninstrumented/global/fullVPN claim.
+- Covers: REQ-186
+
+### 2026-12-15T11:50:41+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r923-20261215115041
+
+### 2026-12-15T11:50:42+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-186; ready_output=continuous-hardening-r923-20261215115041
+
+### 2026-12-15T11:51:10+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r923-20261215115110 for TASK-186
+
+### 2026-12-15T11:51:11+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r923-20261215115111: agent owns TASK-186
+
+### 2026-12-15T11:51:12+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r923-20261215115112 for TASK-186
+
+### 2026-12-15T11:59:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r923-20261215115903 for TASK-186
+
+### 2026-12-15T11:59:03+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-186: docs/development.md, docs/security.md, docs/windows-runtime-stage-native.md
+
+### 2026-12-15T12:03:07+00:00 - role-implementer
+
+- Detail: Implemented six scoped QA/two-audit/docs files TASK-186 REQ-186. READY_TASK_OUTPUT_ID continuous-hardening-r923-20261215115041; PRE_EDIT_OK_ID continuous-hardening-preedit-r923-20261215115903; ignoredQA/v2artifact within full15115112 guard. Tracked docs guarded-apply; originalsource111/SDK84/frozen83 unchanged. Actual correctinstalled originalchild/channel andstagedone RuntimeStage, normalresume1/0EOF versusabortnoresume/None, readonly184CJob. Directobserver records beforeeach21originalPin.close, delegatesonce/restoresclassfinally; boundary marker retainsbasepins forunknown partialresources andno retries. Preliminary81e1audit/scripts preserved; finalec596d356f coordinator0/auditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae.
+- Covers: REQ-186
+
+### 2026-12-15T12:03:08+00:00 - role-validator
+
+- Detail: Validated TASK-186 REQ-186 source-only: sevenQA models including actualgenerated fact/cleanup/Pinobserver definitions; unknownclose flags refuse retry, unsafe core/channel states prevent originalPin.close. Ruff check/format andfinal-check source111/SDK84/frozen83/history/reusedCbuild-exe-import-tools/actualscripts/preliminary/scripts/docs126links pass. fixture-only: actual approved85 finalec596d356f normal/abort coordinator0; normal originalResumeReceipt1/357byteversion/0EOF/normal/emptybeforeclose versusabortnoresume/None/noEOF/normalFalse/emptyFalse. Actualcore/CJobs allclosed/drained; originalchannelclosed, beforeeach21Pin.close directfourtrueflags, then21internal+94basepins closed percase, profile-negative0targetprobes. Eachcopy7448407/123freechecks/min2133098496-2125205504, readonlyC1424bytes/AppIDcontrast. Old92_41before/eachafter/finally bothcohorts exact; finalauditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. Stagedone+installed81 notinstalled84/fullVPN.
+- Covers: REQ-186
+
+### 2026-12-15T12:03:08+00:00 - role-reviewer
+
+- Detail: TASK-186 REQ-186 Implementation Quality Contract: same-agent review of complete actualparent source/typedrecords/models/nativeartifact lineage/docs. Considered the obvious better alternative: a smaller, simpler actual normal/abort lifecycle test instead of activating filters; selected. Correct installed exactclasses forcore/channel andnormalpredicate versusseparatebootstrap Ctype avoids falsecompletion. Originalheld identity/currentSID/freshcopypath andResumeReceipt tested; abortNone/no resume notmanufactured0. Preliminaryorder source/endstate correlation explicitlylimited, refreshedplan/v2directobserver samples allfour actualcore/channel retirement fields beforeeachoriginalPin.close; guardsunsafeorderbeforeclose, delegatesoriginal once/restoresclassmethod, no child manipulation orproduct edit. Thisis explicitQA instrumentation, notuninstrumented timing/globalOS audit. Source111/SDK84/frozen83/history/old92_41 allpreserved; newprivatefiles retained andnoPID/path/keyadoption orunknownretries. PublicWindowsgate unchanged; device/accounting/tunnel/routes/DNS/durable/installed84/fullVPN remain open. First localgeneratedcleanup model omitted require, corrected actualdependency before native execution, no remote failedcohort. Scoped localcommit then assess SDK84 packaging/version lineage anddurable ownedtarget/filter integration.
+- Covers: REQ-186
+
+## TASK-186 actual RuntimeStage original resource lifetime (gate: pass)
+
+- Timestamp: 2026-12-15T12:03:09+00:00
+- Delivered: Actual normal/abort staged RuntimeStage with installed original child/channel classes, tokenprofile negative, readonly AppID, direct perPin retirement observations, QA/docs andpreserved preliminaryevidence. Product source111/SDK84/frozen83 unchanged.
+- Verified: source-only: sevenQA/Ruff/provenance/source111/frozen83/history/exact bothcohort scripts/docs126links pass. fixture-only: finalec596d356f coordinator0 normalresume1/0EOF versusabortnoresume/None, each21directpreclosechecks and21internal+94basepins closed, old92_41before/eachafter/finally exact. Auditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. No installed84/filter/fullVPN acceptance.
+- Next: Review exact files/secrets/index bytes/localcommit, then assess concrete SDK84 packaging/version provenance and durable owned-target/filter integration prerequisites; choose next scoped MB4 task without activation.
+- Covers: REQ-186
+
+### Verification - TASK-186 actual RuntimeStage original resource lifetime (gate: pass)
+
+- Timestamp: 2026-12-15T12:03:09+00:00
+- Verified: source-only: sevenQA/Ruff/provenance/source111/frozen83/history/exact bothcohort scripts/docs126links pass. fixture-only: finalec596d356f coordinator0 normalresume1/0EOF versusabortnoresume/None, each21directpreclosechecks and21internal+94basepins closed, old92_41before/eachafter/finally exact. Auditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. No installed84/filter/fullVPN acceptance.
+- Covers: REQ-186
+
+### 2026-12-15T12:03:09+00:00 - checkpoint
+
+- Detail: TASK-186 actual RuntimeStage original resource lifetime: Actual normal/abort staged RuntimeStage with installed original child/channel classes, tokenprofile negative, readonly AppID, direct perPin retirement observations, QA/docs andpreserved preliminaryevidence. Product source111/SDK84/frozen83 unchanged.; verified: source-only: sevenQA/Ruff/provenance/source111/frozen83/history/exact bothcohort scripts/docs126links pass. fixture-only: finalec596d356f coordinator0 normalresume1/0EOF versusabortnoresume/None, each21directpreclosechecks and21internal+94basepins closed, old92_41before/eachafter/finally exact. Auditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. No installed84/filter/fullVPN acceptance.; gate: pass
+- Covers: REQ-186
 
