@@ -1278263,6 +1278263,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278314,31 +1278316,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK192 committeda11f905 phasedStage39models+3QA passed; newnativeAPI notyetaccepted. Needactualnormal/suspendedabort/corechannelretire while21pinsheld beforefinalclose.
+- Trigger: TASK193 committedf5260bf actualStage partial21pins held/native sharing passed. ExistingDynamicWfpSublayer explicitlyno_filters, projection182 inactive; fixednativefilter primitive missing.
 - Constraints:
-  - FiveQA/audit/docsfiles only, product/source120/SDK85/newStage/hash/roots/metadata/copied86/history unchanged. Exact188parenttool/boot/installed84dependencies+onefixednewStage module; notinstalled85.
-  - No actualpolicyengine/filter/socket/routeDNS/controller/native169/reboot/oldcleanup/publish. Syntheticpolicyclose marker notnativeWFPwitness; NTFSprobes onlyopen/closeexactnewownedroot handles, no DeleteFile/disposition/rename.
+  - Ninefiles only newSDKmodule/test/rootsone-registration/QA/audit/threeexternaldocs, working85to86/source120to122 explicitmap. Old85SDK/metadata/frozen86/history/unknown169/foreignstate unchanged; no nativeexecution/controller/routeDNS/reboot/oldcleanup/push.
+  - Primitive has no runtimeapproval/Stage/core/worker/journal integration and cannot claim these; futurefixedwriter must use actualAppID fromits privatelyowned target and commit intent beforeadd, boundedworker originalJob and independentabsence beforeparentpinrelease required.
 - Planned Scope:
-  - Required Now: TASK193 REQ193 actualWindows85 phasedStage normalandheld-suspendedabort usingoriginalinstalledCoreChild/MessagePipe andnewfixedStage, verify21internalpins/approvalsheldafterretire/idempotentAPI/getters/child-channelcloseonce, thenfinal21pinclosure before97outerpins.
-  - Deferred: Realoriginalpolicyclose/absence barrier/boundedfilterexecutor/install85/retention/targetcleanup/controller/recovery/fullVPN.
-  - What READY Will Cover: Reuseexact186lifecycle/script/validator models withnewStageSHA/SDK84/outer97/new193roots, addactualpartialphase/closedgetter5/direct21Pinobservations/closecallinstrumentation andownedNTFSrootsharing probes. BeforefinalStageclose openDELETE|READ_ATTRIBUTES fails32 whilepinsheld; afterclose handleacquires/closes andmetadata volume/index/creation matches originalrootobservation. No deletion orrecoveryownershipauthority frommetadata.
+  - Required Now: TASK194 REQ194 add one fixed four-condition dynamic UDP BLOCK primitive using exact candidate/copiedopaqueAppID data, internalGUIDkeys/currentactor/canonicaljournal-compatibleintent, ownedprojection/nativebuffers andoriginalWfpSession; no callerengine/handle/source/callback/cleanupreceipt.
+  - Deferred: Actualnativeacceptance, actualAppIDsource/Stage/core/journal-composedwriter/boundedworker/independentabsence/controller/install86/retention/fullVPN/MB5.
+  - What READY Will Cover: PreparewithoutWFPDLLload; explicit add once loadsSystem32fixedsignatures, registersoriginalWfpSession beforeinit, fixedsublayer thenownedprojectionfilter/nonzerouint64ID, typedstatus0 only, readydetachedreport withenginekey. Consume addbeforeuncertainty; preserveoriginalbuffers/engine/firstfalse-valuederror/strongowner, closeoriginalengine once, unknownclose no retry/newowner, no DeleteByKey/adoption/nativeforwarding.
 - Options Considered:
-  - Option A: Promote39explicitfake models tonative; rejectedactualcontext gap.
-  - Option B: Activatepolicyexecutor withoutpartial-lifecycle proof; rejectedunsafecloseorder risk.
-  - Option C: Newboundedactualnativecomponentcohort withsameoriginalobjects/freshroots andexplicitNTFSprobe; selected.
+  - Option A: Relaxoldemptyobject no_filters contract; rejectedhistoricalmeaning andjournal mismatch.
+  - Option B: Fullcontroller activation beforefixedexecutor ownershipproof; rejected unboundednative/closure gap.
+  - Option C: Dedicatedfixedprimitive matchingexistingoriginal-engine pattern plusstrictsource/fake-native models, thenboundedcomposition; selected.
 - Decision:
-  - Chosen option: C, actualphasedStage/resourceacceptance beforepolicycomposition.
-  - Decision reason: VerifiesnewAPI inrealapprovedruntime/Job/channel/pin context withoutproductchanges ornewpolicyactivation.
-  - Rejected options: Genericcallerhandle/pathcleanup, relaxedsharingfailure/PIDadoption, stage85claimedinstalled, syntheticmarkerclaimedengineclosure, nativefilter/networkwrites.
-  - Unverified items: Actualnewphase/21pins/rootprobe/source/output outcomes pending; installed85/policy/fullVPN open.
+  - Chosen option: C, dedicated fixed original native UDP primitive.
+  - Decision reason: Reusessealed182projection/currentWfpSession andavoidsoldemptyobject semantics orprematureCLIactivation.
+  - Rejected options: Genericfilter/callerhandle/PIDadoption/deletebykey/savedreceiptpermission/arbitrarycallbacks/nativeonlocal169.
+  - Unverified items: Newsource/modelbehavior andactualnativeprimitive pending; no durablewriter/targetapproval/boundedRPC/fullVPN claim.
   - Decision adequacy:
-    - Alternatives checked: clients/desktop/maskproxy_device/windows_runtime_stage.py newphase, vpn_runtime.py pendingaliases, NativeProcess/MessagePipe.close; qa_task186_runtime_stage_native.py templates/strictmodels andqa_task189_installed_stage.py84/97countsites; immutable184AppIDbuild; actual188checker rootsharingprobe.
-    - Why selected path is better under current constraints: Exactacceptedcore/runtime/child/channel plusnewfixedStage source, no newcompile/product/API exposure, strictoriginaloutcomes retained; probe confirmsheld-versus-releasedshare state onownedroot only.
-    - Not-proven-optimal boundary: PerPin/methodwrappers explicitQAinstrumentation; directorymetadatacomparison onlysamecohorttargetobservation, notpermanentgeneration/recovery/deletionauthority. Normalzero notfullVPN/securityclearance; syntheticpolicy marker noengineproof.
+    - Alternatives checked: windows_wfp_session.py72byteoriginalengine/identity/no-retryclose, windows_wfp_sublayer.py72bytes/prepare/add/retention, windows_wfp_udp_projection.py200bytefixedrow/160byteconditions/seals, windows_udp_filter_journal.py exactintent/report, oldwriter/worker/supervisor/capsule and179nativeCimports. MicrosoftFilterAdd/EngineClose/ObjectManagement primarycontracts read.
+    - Why selected path is better under current constraints: Onefixedprimitive/test noexistingproductsource changes exceptrootregistration; data arguments arecopied onlynotadoptedcapabilities; futurewriter stillmustsourceactualAppID/persistintent andownStage/child/control.
+    - Not-proven-optimal boundary: PrivatePythonbuffers nothostilesameaccount sandbox, originalengineclose statusnotindependentabsence, RPC timeoutunboundedwithoutworker. No sourceonly model maypromotetonative/fullVPN.
 - Verification Plan:
-  - Source-only: Existingstrictnativepositive/abort/unknownnoretry/prePin models adaptedcounts/source plusnewpartial/probe/closecounts/type/counterexample models, fixedscripts/probeownedhandlecleanup/Ruff/docs/source120/copied86/history/index.
-  - Real-product-path: Windows85 actualnormal/suspendedabort newStage retirecore/channel once with21pinsheld, getters/idempotence androotbefore32/afteracquiredclose/sameobservedmetadata; actualoriginalCAppIDJob0EOF, final21pintrace then97outerpins, 123spacechecks/256MiBfloor andold17892_41before/case/finally/originalcoordinator observed. Policyclose marker fixture-only.
-- Required User Input: none; existingserver/strategy1/localcommit authorization, no destructiveoperation.
+  - Fixture-only: ExistingrealWfpSession class withnativeAPI/actor substitutes andrealprojection/candidate; prepare-noAPI/addsignature/originalpointer/order/status/type/ID/tamper/identity/thread/fork/oneattempt/partialfailure/interrupt/firsterror/GC/no-retryclose models, selectedWinDLL/Popen traps0.
+  - Source-only: Existingengine/sublayer/projection/journal/model regressions, builder11/entry5/Ruff/PSBashsyntax, exactold120+new2/currentSDK86/old85/copies/history/QAexecutedcopies/docs/index/localcommit.
+- Required User Input: none, existingautonomousdevelopment/localcommit authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279012,6 +1279014,16 @@ Rootprobe readstargetoriginalpin handle metadata (volume/index/creation) through
 Normalactualresume1/receipt/0EOF/version versusabortnoresume/None/noEOF/normalFalse unchanged; newclosedgetterrefusals5. Actual21internal/97outerpin closure, twoCJobs/outputs/identity/AppIDfresh/source/replay/123freechecks/7448407copy/256MiBfloor, old17892Windows41Linux maps before/aftereach/finally andsource/coordinator/scripts/nativeartifact provenance. Boundedmonitor<=30secpoll/60secupdates throughoriginalJobs/cleanup/coordinator, preservefailures/unknowns, no assertion/limitrelaxation/PIDadoption. Models/Ruff/docs/selfreview/localcommit thenrealpolicybarrier/fixedexecutor/install85/retention/fullVPN.
 
 | REQ-193 | ActualphasedStage native | Core/channel once then21pinsheld/NTFSprobe thenfinal21/97 | Syntheticpolicymarker only | FiveQA/audit/docsfiles | Exact188tool84+newStage/184C | Wrongtype/unknown/probe/fields/forcezero refuse | Existingcopy/space/deadlines unchanged | Source120/copied86/history/old92_41 | OriginalJobs beforepins/probehandleonce | Retainunknown/noadopt/noretry |real-product-path component |Realpolicy/executor/install85/fullVPN pending |real-product-path |
+
+### REQ-194 / MB-4 fixed original UDP filter primitive
+TASK194 REQ194 add one fixed four-condition dynamic UDP BLOCK primitive using exact candidate/copiedopaqueAppID data, internalGUIDkeys/currentactor/canonicaljournal-compatibleintent, ownedprojection/nativebuffers andoriginalWfpSession; no callerengine/handle/source/callback/cleanupreceipt.
+Prepareexactoriginalcandidate/copiedAppID1..65536 andnonzerodistinctGUIDkeys/currentactor, immutablecanonicalintent validatedagainstexistingUDPjournal contract, own182projection/seals andoriginalsubrow. Prepare hasnoWFPDLLload/engine/add. Explicitnoargaddonce registersoriginalenginebeforeinit; System32onlySubLayerAdd/FilterAdd exactprototypes, no delete/query/socket/process APIs; originaldynamicengine thenfixedsub0/weight0/providerabsent thensealedfourconditionBLOCKfilter, positiveuint64outputID/status0 typedint (bool/floatrefused), reportincludesoriginalsessionkey. Returnedintent/report/snapshot detacheddata notauthority. Wrongowner/process/thread/actor/subclass/reinit/corruptedbuffers refuse; consumedattemptbeforeuncertainty, originalengine/buffers/errors stronglyretained. Closeoriginalengineonce only, preparednoengine closureexplicitlynotengineconfirmation; unknownclose/interrupt cannotretry/newowner. Knownclosedidempotent noactivegetter afterclose; no resume/forward/targetcleanup/adopt.
+Ninefiles only newSDKmodule/test/rootsone-registration/QA/audit/threeexternaldocs, working85to86/source120to122 explicitmap. Old85SDK/metadata/frozen86/history/unknown169/foreignstate unchanged; no nativeexecution/controller/routeDNS/reboot/oldcleanup/push.
+Meaningfulfake-native negative/order/failure/identity/concurrency/GCmodels andregressions/currentmap/packagechecks/localcommit; actualnative/boundedworker/durablewriter/AppIDsource/Stage/core/independentabsence/installation86/fullVPN remainunfinished.
+
+| REQ-194 | FixedoriginalUDPprimitive | Prepare/addonce/closeoriginal | Exactcandidate/copiedAppID/internalkeys | Newmodule/test+QA/docs/roots | ExistingWfpSession/projection | Typedstatus/ID/owner/tamper/unknown refuse | No newlimits relaxed | Old120/85/copies/history | Engineownedbeforeinit/closeattemptonce | Strongunknownretention/noadopt | Fixture/sourceonly | Native/worker/fullVPN pending |fixture-only |
+
+Preparation reuses existing native process identity APIs; no-WFP-API is not a global no-native-call guarantee.
 ## Design
 
 
@@ -1279078,8 +1279090,15 @@ Normalactualresume1/receipt/0EOF/version versusabortnoresume/None/noEOF/normalFa
 
 
 
-TASK193 REQ193 actualWindows85newphasedStage normal/heldabort: same186originalobjects/lifecycle/coreversion/CAppID/strictunknown semantics, installed84dependencies+newfixedStageSHA/currentsource120 immutable, parent188tool/boot/new193roots. PartialAPI core/channelcloseonce/idempotent/livegetters/21pins+approvalsheld; syntheticpolicymarkeronly thenfinal21directprePintrace/97outerpins. Exactownedroot DELETE|READ_ATTRIBUTES openprobe beforemust32/afteracquiredclosed andsamevolume/index/creation observation throughapprovedpinAPI52byteInfo; no delete/disposition/rename/recoveryauthority, rawLastErrorpreservednotusedonsuccess, closeuncertainty retainedno retry. Strictnativevalidator/legacy7models adapted84/97/closed5 plusnewpartial/probe models, old17892_41before/case/finally andsource/native/code receipts, boundedoriginalcoordinator monitor. FiveQA/audit/docsfiles no product/policyengine/filter/networkconfig/native169/reboot/oldcleanup/publish. Actualpolicybarrier/fixedexecutor/installed85/retention/fullVPN next.
+
+
+TASK194 REQ194 add one fixed four-condition dynamic UDP BLOCK primitive using exact candidate/copiedopaqueAppID data, internalGUIDkeys/currentactor/canonicaljournal-compatibleintent, ownedprojection/nativebuffers andoriginalWfpSession; no callerengine/handle/source/callback/cleanupreceipt.
+Ninefiles only newSDKmodule/test/rootsone-registration/QA/audit/threeexternaldocs, working85to86/source120to122 explicitmap. Old85SDK/metadata/frozen86/history/unknown169/foreignstate unchanged; no nativeexecution/controller/routeDNS/reboot/oldcleanup/push.
+Preparedowner binding owns canonicalintent/projection/subrow/originalengine registeredbeforeinit; no mutablecallerobject used asresourceauthority. noargadd oneattempt; exactSystem32twoAPIprototypes andoriginalWfpSession fixeddynamicopen, subadd thenfilteradd afterseals, capturepositiveID/originalsessionGUID andreadyonlyallchecks. closeconsumedonce originalengine; knownretiredonly originalstate, neverdeletebykey. Exceptionfirsterror isnotNone, originalbuffers/nativeownersstrongretained, failuremaycloseoriginalreadyengine butnotretry. DataobservationsnotactualAppID/Stageapproval/closurebarrier. Futuredurablewriter+boundedworker mustcompose separately; publicWindowsgateclosed.
+
+Preparation reuses existing native process identity APIs; no-WFP-API is not a global no-native-call guarantee.
 ## Implementation Plan
+
 
 
 
@@ -1336344,3 +1336363,38 @@ Planned Verification:
 - source-only: Existingstrictnative/models plusnewpartial/probe/ownedhandle/closecounts/fieldcounterexamples, fixedcode/source120/copied86/history/Ruff/docs/index.
 - real-product-path: ActualWindows85normal/suspendedabort/partial21pinsheld/NTFSprobe/final21/97/Jobs/channel/space/old92_41/coordinator; notfullVPN.
 - fixture-only: Syntheticpolicyclose marker modelsordering only, notactualWFPengineclosure; nativeprobes/objectsremainreal.
+
+### TASK-194: Add fixed original dynamic UDP filter primitive
+Covers: REQ-194
+Gate Status: READY
+Files:
+- clients/desktop/maskproxy_device/windows_wfp_udp_filter.py
+- clients/desktop/test_windows_wfp_udp_filter.py
+- scripts/check.ps1
+- scripts/check.sh
+- .idea-to-code/continuous-hardening/artifacts/qa_task194_udp_filter.py
+- .idea-to-code/continuous-hardening/artifacts/task194-udp-filter-audit.json
+- docs/windows-fixed-udp-filter.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Addnewwindows_wfp_udp_filter.py/test usingexistingcandidate/projection/WfpSession; preparecanonicaljournal-compatibleintent/internalkeys/ownedbuffers withoutWFPAPI, noargaddonce originalengine thenfixedsub/filter andstrictID/report.
+- Closeoriginalengineonce withstrongowner/firsterror/unknownretention, no cleanupbykey/handleadoption; data observations detached andtyped. ExistingoldemptySDK codeunchanged.
+- Registernewtestonceroots preservingPSCRLF/ShLF, QAmap/source122SDK86/frozen86/history/modeltraps/provenance, docsactualbounds, selfreview/localcommit; thenactualnativeanddurableboundedcomposition.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify currentWfpSession/Sublayer prepare/add/close/strongretention, fixed182projection/candidate,190journal exactintent/report and193nativeStage lifetime; Microsoftprimarynativecontracts.
+- Assumption Handling: Test facts oldemptywriter cannotfilter andprojectionnoexecution. Newprimitive isdeliberatecapability notcompletion: callerAppIDdata notobservedtargetproof, no journalcommit/worker/Stage/absence claim.
+- Scope Boundary: Ninefiles only newSDKmodule/test/rootsone-registration/QA/audit/threeexternaldocs, working85to86/source120to122 explicitmap. Old85SDK/metadata/frozen86/history/unknown169/foreignstate unchanged; no nativeexecution/controller/routeDNS/reboot/oldcleanup/push.
+- Real Path / Mock Policy: Test realcandidate/projection/WfpSession implementation withfakeWin32 APIs/actor, explicittraps0 andno actualnativeactivation. Do notclaimtraffic/filteracceptance orindependentreview.
+- Regression Surface: Test prepare/addonce/order/status boolfloat/positiveID/intent/reportdetach/projectiontamper/ownerthreadfork/engineopen-sub-filter-closefailures/interrupt/GC/firstfalseerror/no retry andexistingrelatedmodels/builder/entry.
+- Security/Safety Notes: Verify no genericfilter/nativehandle/PID/source/callback/deletion API, fixedBLOCKonlynoALLOW, bufferslivebeforeAPI andthroughunknownclose; System32prototypes, originalengineownedbeforeinit, onecloseattempt/noadopt. No credentials or169 effects.
+- Shortcut Risk Check: Verify oldemptycontracts/copies/history notrewritten, no passingbuild/model/nativefixture conflation; originalengineclosed notindependentabsence, copiedopaqueAppIDnotactualtargetproof; actualboundedwriter/controller remainsrequired.
+- Reviewer Must Verify: Verify Implementation Quality Contract andsmallerdedicatedfixedprimitive thanbroadoldwriterchanges, allnegative/unknownbranchclosure, originalownerstrongretention andscopemap/localcommit, disclosefake-native/unboundedRPC/non-goals.
+Done Criteria:
+- Fixedprimitive prepare/add/close semantics andmeaningfulfailure/negative/GCmodels passwithselectednativeeffecttraps0; originalold120/SDK85 unchangedexceptrootone-registration andnew2current122SDK86.
+- Existingrelatedmodels/builder11/entry5/Ruff/PSBashsyntax/source/copies/history/QAexecutedcode/docs/index/localcommit pass, no actualnative/worker/journal/Stage/controller/fullVPN claim.
+Planned Verification:
+- fixture-only: Actualnewprimitive/currentcandidate/projection/originalWfpSession exercisedwithfakeWin32/actor, originalAPIpointers/attempt/order/typedfailure/identity/interrupt/GC/unknown-close assertions andselectedWinDLL/Popen0.
+- source-only: Existingrelatedmodels, builder11/entry5/Ruff/rootsyntax, exactsource120plusnew2/SDK86/old85/copies/history/executedQA/docs/index/localcommit.
+
+Preparation uses existing native identity APIs; explicit no-WFP-load/mutation boundary only.

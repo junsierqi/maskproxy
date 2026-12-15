@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 real policy ownership and shutdown ordering
-- Next gate: Actual policy barrier and executor need new scoped exploration and native acceptance; no release/fullVPN claim.
+- Current focus: MB4 actual fixedfilter ownership and bounded composition
+- Next gate: New scoped native acceptance and durable worker/parent barrier required; public Windows connect/recover remains refused.
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Same-agent REQ-193/TASK-193 requirements/acceptance matrix/design fiveQA/audit/docsfiles. Planning inspected newStagephase/legacyRuntime/NativeProcess/MessagePipe,186nativecode/strictreceiptchecker/sevenmodels,18984_97 countsites,188rootsharingprobe, immutable184C andMicrosoftprimaryfileAPI contracts. Planactualnormal/suspendedabort core/channelonce then21pinsheld/approvals/getters/idempotent, ownedrootopenDELETE_READATTRprobe before32/afterknownhandleclosed/samecohortmetadata, final21trace/97outerpins. PreserveoriginalJob/C/version/AppID/space/unknownsemantics. RawLastError preservednotusedonsuccess; metadata notdeletionauthority, syntheticpolicymarker fixtureonly/noactualengine. Exact188parenttool/boot/installed84+fixednewStage/source120/copied86/history/old92_41finally andboundedmonitoring. No product/controller/native169/reboot/oldcleanup/publish; No separate supervisor or subagent, localcommit thenrealpolicy/executor/install85/fullVPN. | REQ-193 |
-| Implementer | Implemented five scoped files for TASK-193 REQ-193: qa_task193_native_retirement.py, task193-native-retirement-audit.json, docs/windows-native-stage-retirement.md, docs/development.md, docs/security.md. READY_TASK_OUTPUT_ID continuous-hardening-r956-20261215140804; PRE_EDIT_OK_ID continuous-hardening-preedit-r956-20261215142121. Exact186 original native lifecycle templates and seven strict models adapted to installed84/new fixed Stage/97 outer pins/five closed getters. New partial retirement checks retain21 internal pins and approvals, original child/channel close wrappers invoke originals exactlyonce, getter/idempotence and original-handle directory sharing probes before32/afterknownclosed/samecohortmetadata. Explicit synthetic policy marker only; no product/filter/controller changes. Preserved initial local count/coordinator uuid failures and pre-import-sort accepted cohort, final exact current code cohort task193-stage-702aed2fb7. Original coordinator/Jobs/cleanup/guards monitored to exit0. No separate supervisor or subagent; source120/SDK85/frozen86/history and unknown169 unchanged. | REQ-193 |
-| Validator | Validated TASK-193 REQ-193 real-product-path: original coordinator qa_task193_native_retirement.py final task193-stage-702aed2fb7 exit0 observed in build/task193-native-final-1797344399209.log, actual Windows85 normal resume1/357bytes/zeroEOF and suspendedabort noresume/None/noEOF/normalFalse. Each original child/channel closedonce, partial21pins and approvalsheld/getters/idempotent, root DELETE_READATTR probe sharing32 then afterfinalclose acquired/metadataequal/originalhandleclosedonce,21 directprePin observations then97outerpins. Original readonly184C Job0EOF/AppID,123 realspacechecks/7448407copy/256MiBfloor, eight old92Windows41Linux before/case/finally maps exact. source-only: thirteen QA models0skip include seven old strict lifecycle cases, actual generated helper ownership/invalidhandle/metadatafailure/uncertainclose/no retry/rawsuccess87 and recursive coordinatorbindings; Ruff check/format pass. build/task193-plan/final_check.py passed current source120/SDK85/copied86/history/nativeartifact/executedcode/provenance/140doclinks and preserved prior attempts. fixture-only: syntheticpolicyclose marker, no actualWFPengine/fullVPN/installed85. Credentials stdinonly, unknown169/foreignstate/legacyhistory unchanged. Same-agent evidence, no independent claim. | REQ-193 |
-| Reviewer | TASK-193 REQ-193 Implementation Quality Contract same-agent review completed against five files, exact final current-code native cohort task193-stage-702aed2fb7 and final_check.py receipts. Considered the obvious better alternative: a smaller, simpler promotion of previous39 Stage models cannot establish actual Job/channel/NTFS sharing; adapted accepted186 original lifecycle and immutable184readonlyC is smaller than product/executor changes or new native compilation. Acceptance examples normal/abort keep all21pins afterpartial, child/channel originals once and final21 then97outer; counterexamples reject wrongtypes/closecounts/engineclaims/forcezero/identity/probeuncertainty/unknownretry. Actual generated helper registers original owner beforeacquire, consumesclose beforeAPI, preserves firsterror and unknownhandle; no delete/disposition/rename/DELETE_ON_CLOSE. Volume/index/creation samecohort observation is not durablegeneration or recoverypermission. Native wrappers disclosed, syntheticpolicyclose cannot establish actualengineclose; public Windowsgate remains closed. Exact currentcode/source120/copied86/history/old92_41 preserved, priorfailed coordinator and prelintsuccessful cohort retained. Ruff and140doclinks passed. User-intent monitoring/localcommit supported; no separate supervisor or subagent. Branch closure is this nativecomponent only; realpolicybarrier/boundedexecutor/parentpins acrossforcedworker/installation85/retention/controller/default-routeDNS/restore/deviceswitch/fullVPN/MB5 remain open, no release or security-clearance claim. | REQ-193 |
+| Planner | Same-agent REQ-194 TASK-194 requirements/acceptance matrix/design current clarification D-194-identity-boundary: prepare uses existing Windows process identity APIs but no WFP DLL/engine/add. Existing WfpSession/Sublayer/projection/candidate/journal/worker and Microsoft primary contracts inspected. Plan ninefiles fixedinternalGUID/currentactor/canonicalintent/copiedopaqueAppID/ownedprojection originalengine beforeinit, noargaddonce subthenfixedfilter/strictstatus0/positiveID/detachedreport, closeoriginalonce/strongfirsterror/unknownnoretry. Existingold85/current120/copies/history preserved exceptrootsone-registration plusnew2 toSDK86/source122; models explicitfakeWin32/actor, originalWfpSession/projection, selectedWFP/Popen traps0, relatedregressions/builder/entry/Ruff/syntax/docs/localcommit. AppIDdata nottargetapproval orsavedresourceadoption; boundedwriter/journalcommit/Stage/core/independentabsence/native/install86/controller/fullVPN deferred. No separate supervisor or subagent; no native169/reboot/oldcleanup/push. | REQ-194 |
+| Implementer | Implemented nine scoped files TASK-194 REQ-194: new windows_wfp_udp_filter.py/test, scripts/check.ps1/check.sh one registration, qa_task194_udp_filter.py/audit and docs/windows-fixed-udp-filter.md/development.md/security.md. READY_TASK_OUTPUT_ID continuous-hardening-r963-20261215142851; PRE_EDIT_OK_ID continuous-hardening-preedit-r963-20261215143919. DynamicUdpBlock prepares copiedcandidate/AppID/internalGUID/currentactor/canonical190intent and182sealedprojection withoutWFPload, originalowner registeredbefore nativeidentity. Explicitaddonce ownsWfpSession beforeinit, fixedSystem32subthenfourconditionBLOCKfilter/typedstatus0/positiveuint64ID/detachedreport. Closeoriginalengineonce, noadopt/DeleteByKey/callback/handle/PID/sourceoverride; strongfirstfalseerror/finitephase nestederrors/unknownidentitynorequery/noclose/noretry. Initial24successful sources/audit preserved; final28models+3QA executedcopies andcurrent122SDK86/old85/frozen86/history checks. PublicWindowsgate unchanged; actualnative/durablewriter/boundedworker/Stage/core/absence/fullVPN stillpending. No separate supervisor or subagent; no169effects/reboot/oldcleanup/push. | REQ-194 |
+| Validator | Validated TASK-194 REQ-194 fixture-only: qa_task194_udp_filter.py original coordinator0 and original productprocess0, final28models0skip plus3QA0skip; copiedexecutedsources/log in audit.stage. Realcandidate/projection/WfpSession code with explicitfakeWin32/actor, selectedWinDLL/Popen traps0, nativeAPI signatures deliberatelyfake. Cases coverprepare/originalregistration/pointers/subthenfilter/detachedintentreport/statusboolfloat/zero-maxID/ownerthreadPID/subclass/tamperatallboundaries/nativefailures/interrupt/no retry/firstfalseerror/GC/laternestedidentityerror/no requery/GUIDcollision. source-only: 140 relatedmodels0skip passed afterfinalchanges, builder11/entry5 passed, Ruff check/format andPowerShellparser/Bashsyntax pass. build/task194-plan/final_check.py passedsource122SDK86/old85/copies86/history/executedcode/initial24preserved/146doclinks. RootPSCRLF/ShLF exactone addition; old120sourceallunchanged exceptexplicitrootregistration plusnew2. No actualnative/filteracceptance/installed86/durablewriter/Stage/core/absence/controller/fullVPN claim. Same-agent evidence, originalprocesses monitored to observedresults, unknown169/foreignstate/legacyrecords preserved. | REQ-194 |
+| Reviewer | TASK-194 REQ-194 Implementation Quality Contract same-agent review of ninefiles/current28model executedcopies and initial24preserved revision complete. Considered the obvious better alternative: a smaller, simpler extension of old empty WFP writer would invalidate no_filters/history/capsule contracts; dedicatedfixedprimitive reuses currentWfpSession/182projection/190intent validation without changingold85SDKfiles. Acceptance fixedsubthenfourconditionBLOCK/typed0/positiveID/originalengineclose, counterexamples includeboolfloat/zeroID/foreignactor/threadPID/reinit/subclass/tamper/preparationnestederror/liveidentityuncertainty/firstfalseerror/laternestederror/GC/unknownclose. Review strengthenedownerregistration beforefirstnativeidentity andfinitephase errorretention; no nativeidentityquery orclose retry afteruncertainty, oldsuccessful24 keptseparate. No genericfilter/ALLOW/deletebykey/handleadoption/callback/sourceoverride ornativeactivation. InputAppID/path/hash remain data nottargetapproval; ready/report/engineclose notdurablecommit/originalcore retirement/independentabsence. Alloriginalbuffers heldthroughuncertainty; RPC unboundedneedsfixedapprovedworker/Job andparent-held targetpins. Source122SDK86/old85/copies86/history/rootsbytes/146doclinks andRuffpass, selectedeffects0 explicitfixtures notglobalnoIO/nativeproof. No separate supervisor or subagent. Branchclosure onlysourceprimitive; next actualboundednativeacceptance/durablewriter/capsule/parentabsencebarrier/installation86/retention/controller/default-routeDNS/recovery/deviceswitch/fullVPN/MB5 remainopen; publicgateclosed/no productionsecurityclaim. | REQ-194 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -17494,4 +17494,163 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-193 native phased Stage retirement accepted: Five QA/audit/docs files; actual partial child/channel once with21pins and approvalsheld, final21prePintrace/97outer, readonly original-directory sharingprobe before32/afterknownclose/samecohortmetadata, no actualpolicyengine.; verified: real-product-path: final task193-stage-702aed2fb7 original coordinator0 bothactualcases/Jobs/eightold92_41guards/123spacechecks. source-only: thirteenmodels0skip, Ruff and final_check.py source120/SDK85/copied86/history/executedcode/140links exact. fixture-only: syntheticpolicymarker only. Earlier failures/prelintsuccess preserved.; gate: pass
 - Covers: REQ-193
+
+### 2026-12-15T14:25:41+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r956-20261215142541: new-related-scope TASK194 fixed original dynamic UDP filter primitive
+
+### 2026-12-15T14:26:45+00:00 - requirement-add
+
+- Detail: REQ-194: MB4 dedicated original dynamic fixed four-condition UDP BLOCK primitive; prepare data/addonce/originalengineclose with meaningful fake-native ownership/failure evidence. Not targetapproval/durablewriter/boundedworker/controller/fullVPN.
+- Covers: REQ-194
+
+### 2026-12-15T14:26:59+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T14:27:12+00:00 - role-planner
+
+- Detail: Same-agent REQ-194 TASK-194 requirements/acceptance matrix/design: dedicatedfixedoriginalUDPprimitive after193commitf5260bf. Planning inspected72byteWfpSession originalengine/identity/closephase, DynamicWfpSublayer prepare/add/ownership,200byte182sealedprojection andcandidate,190journal canonicalintent/report, olddurablewriter/worker/supervisor/capsule and179CAPIimports; readMicrosoftFilterAdd/EngineClose/ObjectManagement primarycontracts. Ninefiles newmodule/test/rootsregistration/QA/audit/threedocs. PreparewithoutDLLload internaldistinctGUIDs/currentactor/copiedAppID/canonicalintent/ownedprojection; noargaddonce originalengine registeredbeforeinit thenfixedsub0/fourconditionBLOCKfilter/typedstatus0/positiveID/report. Strongowner/originalbuffers/firstfalseerror andunknown-close noretry, noadopt/deletebykey. Plans explicitfakeWin32/actor withrealprojection/WfpSession, meaningfultyped/order/tamper/failure/interrupt/GC regressions/traps0; source122SDK86 andold85/copies/history exact, builder/entry/Ruff/syntax/docs/localcommit. NativeAppIDtargetsource/Stage/core/journalcommit/boundedworker/independentabsence/controller/install86/retention/fullVPN deferred; publicgateclosed. No separate supervisor or subagent; no native169/reboot/oldcleanup/push.
+- Covers: REQ-194
+
+### 2026-12-15T14:27:20+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r960-20261215142720
+
+### 2026-12-15T14:27:21+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-194; ready_output=continuous-hardening-r960-20261215142720
+
+### 2026-12-15T14:27:47+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r960-20261215142747 for TASK-194
+
+### 2026-12-15T14:27:49+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r960-20261215142749: agent owns TASK-194
+
+### 2026-12-15T14:27:51+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r960-20261215142751 for TASK-194
+
+### 2026-12-15T14:28:17+00:00 - record-D
+
+- Detail: D-194-identity-boundary: Preimplementation contract clarification: existing _identity/process_identity uses native Windows identity APIs during preparation, as old DynamicWfpSublayer does. Prepare-no-API refers to no WFP DLL load/engine/add, not a system-wide no-native-call claim. Clarify plan before source edits and regenerate current gates; selected WFP/Popen traps remain meaningful and actual identity substitution disclosed.
+- Covers: REQ-194
+
+### 2026-12-15T14:28:30+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T14:28:46+00:00 - role-planner
+
+- Detail: Same-agent REQ-194 TASK-194 requirements/acceptance matrix/design current clarification D-194-identity-boundary: prepare uses existing Windows process identity APIs but no WFP DLL/engine/add. Existing WfpSession/Sublayer/projection/candidate/journal/worker and Microsoft primary contracts inspected. Plan ninefiles fixedinternalGUID/currentactor/canonicalintent/copiedopaqueAppID/ownedprojection originalengine beforeinit, noargaddonce subthenfixedfilter/strictstatus0/positiveID/detachedreport, closeoriginalonce/strongfirsterror/unknownnoretry. Existingold85/current120/copies/history preserved exceptrootsone-registration plusnew2 toSDK86/source122; models explicitfakeWin32/actor, originalWfpSession/projection, selectedWFP/Popen traps0, relatedregressions/builder/entry/Ruff/syntax/docs/localcommit. AppIDdata nottargetapproval orsavedresourceadoption; boundedwriter/journalcommit/Stage/core/independentabsence/native/install86/controller/fullVPN deferred. No separate supervisor or subagent; no native169/reboot/oldcleanup/push.
+- Covers: REQ-194
+
+### 2026-12-15T14:28:51+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r963-20261215142851
+
+### 2026-12-15T14:28:53+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-194; ready_output=continuous-hardening-r963-20261215142851
+
+### 2026-12-15T14:29:19+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r963-20261215142919 for TASK-194
+
+### 2026-12-15T14:29:21+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r963-20261215142921: agent owns TASK-194
+
+### 2026-12-15T14:29:23+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r963-20261215142923 for TASK-194
+
+### 2026-12-15T14:32:20+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r963-20261215143220 for TASK-194
+
+### 2026-12-15T14:32:20+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-194: clients/desktop/maskproxy_device/windows_wfp_udp_filter.py, clients/desktop/test_windows_wfp_udp_filter.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T14:34:17+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r963-20261215143417 for TASK-194
+
+### 2026-12-15T14:34:17+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-194: .idea-to-code/continuous-hardening/artifacts/qa_task194_udp_filter.py
+
+### 2026-12-15T14:34:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r963-20261215143425 for TASK-194
+
+### 2026-12-15T14:37:04+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r963-20261215143704 for TASK-194
+
+### 2026-12-15T14:37:05+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-194: clients/desktop/maskproxy_device/windows_wfp_udp_filter.py, clients/desktop/test_windows_wfp_udp_filter.py
+
+### 2026-12-15T14:37:31+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r963-20261215143731 for TASK-194
+
+### 2026-12-15T14:37:32+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-194: .idea-to-code/continuous-hardening/artifacts/qa_task194_udp_filter.py, clients/desktop/test_windows_wfp_udp_filter.py
+
+### 2026-12-15T14:37:50+00:00 - record-D
+
+- Detail: D-194-nested-identity-retention: Same-scope source review strengthened new primitive before acceptance: register strong original owner before first native identity query, retain original errors by finite phase even after later diagnostics, identity uncertainty blocks all further identity/effect/close attempts, readiness false after any failure. Added constructor identity/nested reference GC, live query uncertainty/no-requery, later nested error with first-error preservation and internalGUIDcollision-before-query cases. First24model accepted source/audit preserved under build/task194-udp-models-ltl309ak including accepted24-before-identity-retention.json; current28models passed. No actualnative effects, no oldSDK/security assertions relaxed. Initial plan noAPI wording clarified to noWFPmutation, nativeidentity remains explicitly substituted.
+- Covers: REQ-194
+
+### 2026-12-15T14:37:51+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r963-20261215143751 for TASK-194
+
+### 2026-12-15T14:39:19+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r963-20261215143919 for TASK-194
+
+### 2026-12-15T14:39:19+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-194: docs/development.md, docs/security.md, docs/windows-fixed-udp-filter.md
+
+### 2026-12-15T14:40:13+00:00 - role-implementer
+
+- Detail: Implemented nine scoped files TASK-194 REQ-194: new windows_wfp_udp_filter.py/test, scripts/check.ps1/check.sh one registration, qa_task194_udp_filter.py/audit and docs/windows-fixed-udp-filter.md/development.md/security.md. READY_TASK_OUTPUT_ID continuous-hardening-r963-20261215142851; PRE_EDIT_OK_ID continuous-hardening-preedit-r963-20261215143919. DynamicUdpBlock prepares copiedcandidate/AppID/internalGUID/currentactor/canonical190intent and182sealedprojection withoutWFPload, originalowner registeredbefore nativeidentity. Explicitaddonce ownsWfpSession beforeinit, fixedSystem32subthenfourconditionBLOCKfilter/typedstatus0/positiveuint64ID/detachedreport. Closeoriginalengineonce, noadopt/DeleteByKey/callback/handle/PID/sourceoverride; strongfirstfalseerror/finitephase nestederrors/unknownidentitynorequery/noclose/noretry. Initial24successful sources/audit preserved; final28models+3QA executedcopies andcurrent122SDK86/old85/frozen86/history checks. PublicWindowsgate unchanged; actualnative/durablewriter/boundedworker/Stage/core/absence/fullVPN stillpending. No separate supervisor or subagent; no169effects/reboot/oldcleanup/push.
+- Covers: REQ-194
+
+### 2026-12-15T14:40:23+00:00 - role-validator
+
+- Detail: Validated TASK-194 REQ-194 fixture-only: qa_task194_udp_filter.py original coordinator0 and original productprocess0, final28models0skip plus3QA0skip; copiedexecutedsources/log in audit.stage. Realcandidate/projection/WfpSession code with explicitfakeWin32/actor, selectedWinDLL/Popen traps0, nativeAPI signatures deliberatelyfake. Cases coverprepare/originalregistration/pointers/subthenfilter/detachedintentreport/statusboolfloat/zero-maxID/ownerthreadPID/subclass/tamperatallboundaries/nativefailures/interrupt/no retry/firstfalseerror/GC/laternestedidentityerror/no requery/GUIDcollision. source-only: 140 relatedmodels0skip passed afterfinalchanges, builder11/entry5 passed, Ruff check/format andPowerShellparser/Bashsyntax pass. build/task194-plan/final_check.py passedsource122SDK86/old85/copies86/history/executedcode/initial24preserved/146doclinks. RootPSCRLF/ShLF exactone addition; old120sourceallunchanged exceptexplicitrootregistration plusnew2. No actualnative/filteracceptance/installed86/durablewriter/Stage/core/absence/controller/fullVPN claim. Same-agent evidence, originalprocesses monitored to observedresults, unknown169/foreignstate/legacyrecords preserved.
+- Covers: REQ-194
+
+### 2026-12-15T14:40:35+00:00 - role-reviewer
+
+- Detail: TASK-194 REQ-194 Implementation Quality Contract same-agent review of ninefiles/current28model executedcopies and initial24preserved revision complete. Considered the obvious better alternative: a smaller, simpler extension of old empty WFP writer would invalidate no_filters/history/capsule contracts; dedicatedfixedprimitive reuses currentWfpSession/182projection/190intent validation without changingold85SDKfiles. Acceptance fixedsubthenfourconditionBLOCK/typed0/positiveID/originalengineclose, counterexamples includeboolfloat/zeroID/foreignactor/threadPID/reinit/subclass/tamper/preparationnestederror/liveidentityuncertainty/firstfalseerror/laternestederror/GC/unknownclose. Review strengthenedownerregistration beforefirstnativeidentity andfinitephase errorretention; no nativeidentityquery orclose retry afteruncertainty, oldsuccessful24 keptseparate. No genericfilter/ALLOW/deletebykey/handleadoption/callback/sourceoverride ornativeactivation. InputAppID/path/hash remain data nottargetapproval; ready/report/engineclose notdurablecommit/originalcore retirement/independentabsence. Alloriginalbuffers heldthroughuncertainty; RPC unboundedneedsfixedapprovedworker/Job andparent-held targetpins. Source122SDK86/old85/copies86/history/rootsbytes/146doclinks andRuffpass, selectedeffects0 explicitfixtures notglobalnoIO/nativeproof. No separate supervisor or subagent. Branchclosure onlysourceprimitive; next actualboundednativeacceptance/durablewriter/capsule/parentabsencebarrier/installation86/retention/controller/default-routeDNS/recovery/deviceswitch/fullVPN/MB5 remainopen; publicgateclosed/no productionsecurityclaim.
+- Covers: REQ-194
+
+## TASK-194 fixed original UDP primitive source accepted (gate: pass)
+
+- Timestamp: 2026-12-15T14:40:51+00:00
+- Delivered: Ninefiles new fixedBLOCK originalengine primitive/test/roots/QA/audit/docs, source122SDK86 old85 preserved. Prepare copieddata/internalkeys/currentactor/intent, addonce originalsub/filter, strictoutputID, strongnestederrors/identityuncertain noquery/noeffect/noclose retry.
+- Verified: fixture-only: original coordinator/product0,28product+3QA0skip selectednativeeffects0, first24successfulrevision preserved. source-only: related140models0skip/builder11/entry5/Ruff/PSBashsyntax, final_check.py exactsource122/SDK86/copied86/history/executedcode/146links. No actualnative/durablewriter/targetapproval/fullVPN claim.
+- Next: Inspect focused diff and localcommit, then actual original-filter primitive acceptance inside approved bounded originalJob with realAppID and independently observed absence beforetargetpins release; compose durablewriter/worker and parent barrier. Installation86/retention/controller/default-routeDNS/recovery/device-switch/fullVPN/MB5 remainunfinished.
+- Covers: REQ-194
+
+### Verification - TASK-194 fixed original UDP primitive source accepted (gate: pass)
+
+- Timestamp: 2026-12-15T14:40:51+00:00
+- Verified: fixture-only: original coordinator/product0,28product+3QA0skip selectednativeeffects0, first24successfulrevision preserved. source-only: related140models0skip/builder11/entry5/Ruff/PSBashsyntax, final_check.py exactsource122/SDK86/copied86/history/executedcode/146links. No actualnative/durablewriter/targetapproval/fullVPN claim.
+- Covers: REQ-194
+
+### 2026-12-15T14:40:51+00:00 - checkpoint
+
+- Detail: TASK-194 fixed original UDP primitive source accepted: Ninefiles new fixedBLOCK originalengine primitive/test/roots/QA/audit/docs, source122SDK86 old85 preserved. Prepare copieddata/internalkeys/currentactor/intent, addonce originalsub/filter, strictoutputID, strongnestederrors/identityuncertain noquery/noeffect/noclose retry.; verified: fixture-only: original coordinator/product0,28product+3QA0skip selectednativeeffects0, first24successfulrevision preserved. source-only: related140models0skip/builder11/entry5/Ruff/PSBashsyntax, final_check.py exactsource122/SDK86/copied86/history/executedcode/146links. No actualnative/durablewriter/targetapproval/fullVPN claim.; gate: pass
+- Covers: REQ-194
 
