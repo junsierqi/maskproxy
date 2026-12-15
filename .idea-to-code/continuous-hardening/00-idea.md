@@ -1278262,6 +1278262,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278313,31 +1278314,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK191 committedb596034 actualnativejournal passed. windows_runtime_stage.py close delegatesApprovedRuntime.close, whichretireschild/channel andimmediatelyreleasesruntimepins. Futurefilterowner needs originalchild retirement thenoriginalpolicyclose/absence thenprivatepins; currentcombinedclosecannotexpress thatordering.
+- Trigger: TASK192 committeda11f905 phasedStage39models+3QA passed; newnativeAPI notyetaccepted. Needactualnormal/suspendedabort/corechannelretire while21pinsheld beforefinalclose.
 - Constraints:
-  - Eightfiles onlyStage/test/QA/audit/fourdocs; SDK85/source120 countunchanged, explicitcurrentStage/test twohashadvance. Preserveother83oldSDKfiles/newjournal/roots/metadata/copied86/archive/history, neverretrofitoldQAguards.
-  - No nativeWFP/policy/controller/routeDNS/installed85/reboot/oldcleanup/PIDadoption/native169/publish. Partialretirement isnotpolicyclose/cleanupauthority orfullVPN.
+  - FiveQA/audit/docsfiles only, product/source120/SDK85/newStage/hash/roots/metadata/copied86/history unchanged. Exact188parenttool/boot/installed84dependencies+onefixednewStage module; notinstalled85.
+  - No actualpolicyengine/filter/socket/routeDNS/controller/native169/reboot/oldcleanup/publish. Syntheticpolicyclose marker notnativeWFPwitness; NTFSprobes onlyopen/closeexactnewownedroot handles, no DeleteFile/disposition/rename.
 - Planned Scope:
-  - Required Now: TASK192 REQ192 RuntimeStage.retire_windows_child andreadonlywindows_child_retired; exactoriginalaffiliatedpair/ApprovedRuntime/installedNativeWindowsProcess/MessagePipe types andownershiptokens, closeoriginalchild thenchannelonce, verifyclosed/exitconfirmed/drained/channelclosed, keepall21internalpins/liveapprovals.
-  - Deferred: ActualnewStage nativeacceptance, boundedfilterowner/worker andoriginalpolicyclose/absence barrier, installed85/retention/cleanup/controller/fullVPN.
-  - What READY Will Cover: Trackoriginalpair beforeidentityobservation, oneaffiliation/onepartialattempt, successidempotentknownstate/no reaffiliation, clearApprovalpendingaliases onlyafterbothoriginals knownretired whileStagekeepsoriginalpair. Unknownpartialclose retained/firsterror/newstageblocked/finalclose refuseswithoutretry; existingordinaryStage.close path retained andknownpartialstate recheckedbeforeanypins. Explicitfakes withrealownedtinycopy, noNativeAPI effect; currentdocs correctstaleinstalled81header toinstalled84/source85.
+  - Required Now: TASK193 REQ193 actualWindows85 phasedStage normalandheld-suspendedabort usingoriginalinstalledCoreChild/MessagePipe andnewfixedStage, verify21internalpins/approvalsheldafterretire/idempotentAPI/getters/child-channelcloseonce, thenfinal21pinclosure before97outerpins.
+  - Deferred: Realoriginalpolicyclose/absence barrier/boundedfilterexecutor/install85/retention/targetcleanup/controller/recovery/fullVPN.
+  - What READY Will Cover: Reuseexact186lifecycle/script/validator models withnewStageSHA/SDK84/outer97/new193roots, addactualpartialphase/closedgetter5/direct21Pinobservations/closecallinstrumentation andownedNTFSrootsharing probes. BeforefinalStageclose openDELETE|READ_ATTRIBUTES fails32 whilepinsheld; afterclose handleacquires/closes andmetadata volume/index/creation matches originalrootobservation. No deletion orrecoveryownershipauthority frommetadata.
 - Options Considered:
-  - Option A: ReleaseStagepins immediatelythenclosefilter; rejectedpathreuse gap whilefilter maystillmatch.
-  - Option B: Closepolicy beforestoppingoriginalcore; rejectedpossibleunaccountedforwarding gap.
-  - Option C: Addexactoriginalchild-only retirement preservingpins, futureowner suppliesrealpolicybarrier beforefinalStage.close; selected.
+  - Option A: Promote39explicitfake models tonative; rejectedactualcontext gap.
+  - Option B: Activatepolicyexecutor withoutpartial-lifecycle proof; rejectedunsafecloseorder risk.
+  - Option C: Newboundedactualnativecomponentcohort withsameoriginalobjects/freshroots andexplicitNTFSprobe; selected.
 - Decision:
-  - Chosen option: C, phasedoriginalresource retirement API withno nativepolicyactivation.
-  - Decision reason: Expresses requiredchild->policy->pins orderingwithoutgenericcallbacks/savedreceipts orchangingApprovedRuntime implementation.
-  - Rejected options: Callerprovidedchildren/booleans asnewownership, unconditionalforcecleanup, retryafterunknownclose, arbitraryengine/filter/delete API, sourcefreeze rewriting.
-  - Unverified items: Newsource/unitmodel outcomes andnativefollowup pending; noactualpolicybarrier/executor/install85/fullVPN claim.
+  - Chosen option: C, actualphasedStage/resourceacceptance beforepolicycomposition.
+  - Decision reason: VerifiesnewAPI inrealapprovedruntime/Job/channel/pin context withoutproductchanges ornewpolicyactivation.
+  - Rejected options: Genericcallerhandle/pathcleanup, relaxedsharingfailure/PIDadoption, stage85claimedinstalled, syntheticmarkerclaimedengineclosure, nativefilter/networkwrites.
+  - Unverified items: Actualnewphase/21pins/rootprobe/source/output outcomes pending; installed85/policy/fullVPN open.
   - Decision adequacy:
-    - Alternatives checked: clients/desktop/maskproxy_device/windows_runtime_stage.py retain/close/_live, vpn_runtime.py ApprovedRuntime.retain_windows_child/close, vpn_process_windows.py close/identity flags, windows_message_pipe.py close/token, existing26 Stage tests/fakeRuntime, docs/device-client.md staleheader andcurrentinstalled188_189.
-    - Why selected path is better under current constraints: OnecurrentSDKfile API extension andits existingtest withoutbroadApprovedRuntime changes ornewnativeexecutor; old26testmethods preserved, fixedsource120/SDK85 count andhistoricalcopied86 retained.
-    - Not-proven-optimal boundary: Pythonprivateobject identity notmalicioussameaccount sandbox. Boolproperty data notpolicyapproval; caller/integratingowner mustactuallyconfirmoriginalpolicyclose/absence beforefinalpinrelease. Current Windowspublicconnect gate unchanged.
+    - Alternatives checked: clients/desktop/maskproxy_device/windows_runtime_stage.py newphase, vpn_runtime.py pendingaliases, NativeProcess/MessagePipe.close; qa_task186_runtime_stage_native.py templates/strictmodels andqa_task189_installed_stage.py84/97countsites; immutable184AppIDbuild; actual188checker rootsharingprobe.
+    - Why selected path is better under current constraints: Exactacceptedcore/runtime/child/channel plusnewfixedStage source, no newcompile/product/API exposure, strictoriginaloutcomes retained; probe confirmsheld-versus-releasedshare state onownedroot only.
+    - Not-proven-optimal boundary: PerPin/methodwrappers explicitQAinstrumentation; directorymetadatacomparison onlysamecohorttargetobservation, notpermanentgeneration/recovery/deletionauthority. Normalzero notfullVPN/securityclearance; syntheticpolicy marker noengineproof.
 - Verification Plan:
-  - Fixture-only: Existing26models plusmeaningful phasedretirement/order/idempotence/no reaffiliation/exacttypes/unknownchild-channel/drainedbool/interrupt/firsterror/GC/noaffiliation/state-drift tests; actualNativeAPI/privateACL/approval replacedexplicitly, realownedtinyfiles, selectedWinDLL/Popen traps0.
-  - Source-only: ASTpreserveoldtestmethods/allowedStagechanges only, oldsource120 excepttwohashes/currentotherSDK83/newjournal/roots/metadata/copied86/history, SDK85count, builder11/entry5/Ruff/docs/index/localcommit; nativefollowup separate.
-- Required User Input: none; authorizeddevelopment/localcheckpoint andselectedstrategy1.
+  - Source-only: Existingstrictnativepositive/abort/unknownnoretry/prePin models adaptedcounts/source plusnewpartial/probe/closecounts/type/counterexample models, fixedscripts/probeownedhandlecleanup/Ruff/docs/source120/copied86/history/index.
+  - Real-product-path: Windows85 actualnormal/suspendedabort newStage retirecore/channel once with21pinsheld, getters/idempotence androotbefore32/afteracquiredclose/sameobservedmetadata; actualoriginalCAppIDJob0EOF, final21pintrace then97outerpins, 123spacechecks/256MiBfloor andold17892_41before/case/finally/originalcoordinator observed. Policyclose marker fixture-only.
+- Required User Input: none; existingserver/strategy1/localcommit authorization, no destructiveoperation.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279004,6 +1279005,13 @@ Anyambiguous/failedpartialchild/channelclose, wrongaffiliation/type/ownership, f
 Preserveexisting26Stage testmethods/meaningfulassertions; extendexplicitfakeApproval/nativeChild/channel fixtures andnewnegative/order/counterexample tests withrealownedtinycopy/WinDLL/Popen traps0. Recordsource-only/fixture-only scope, hash/provenance/QA/executedsources, docs/Ruff/builder11/entry5/selfreview/localcommit. ActualnewnativeStage followup andfilterexecutor/install85/retention/controller/fullVPN pending, no actualnativepolicy/routeDNS/oldcleanup/reboot/native169/publish.
 
 | REQ-192 | PhasedStageoriginalchildretirement | Originalchild/channel once while21pinsheld | No policyauthority | Eightfiles/twoSourcehashadvance | ExistingexactApproval/child/channel ownership | Unknown/type/alias/bool/drift/interrupt refuse | Existing64MiB256MiB32parent unchanged | OtherSDK83/newjournal/copied86/history exact | Child thenfuturepolicy thenpins | Strongunknown/no retry/newstageblocked |fixture-only andsource-only |Nativefollowup/policy/installed85/fullVPN pending |fixture-only |
+
+### REQ-193 / MB-4 actual phased Stage native retirement
+FiveQA/audit/externaldocsfiles only, currentStage d8de41219853bc1dce5866a72878fb6bc5bce82eb429ecaa7dbb2465db0b3db4 andsource120/SDK85/copied86/history unchanged. Exact188privateparentinterpreter/boot/installed84sources+onefixednewStage virtualorigin, noinstalled85claim. Reuse186strictoriginalJob/core/channel/Stage/sourcepin/space/AppIDnative path and184readonlyC exactartifact; new193freshroot/parent normalandheld-suspendedabort. ActualStage.retire_windows_child closesoriginalCoreChild andMessagePipeonce; actualclosed/exitconfirmed/drained/channelclosed, readonlyretireTrue andlivegetters/idempotence. Source/targetApproval contextsclosedFalse andall21pins handlelive afterpartialretire, no earlypinclosure. FinalStage.close onlyafterexplicitsyntheticpolicy marker (noactualengine); directbeforeeach21Pin.close observesoriginalcore/channelretired, final97outerpins afteralloriginalJobs. Coreclose/channelclose wrappers calloriginalmethods/count1 andrestorefinally; no source/productoverrideorunknownretry.
+Rootprobe readstargetoriginalpin handle metadata (volume/index/creation) throughalreadydeclaredGetFileInformationByHandle type, validates52-bytelayout/directory/noreparse. OnlynewownedStageRuntimeRoot internalpath used; registerprobeowner beforeCreateFileW DELETE|FILE_READ_ATTRIBUTES/SHARE7/OPEN_EXISTING/BACKUP_SEMANTICS|OPEN_REPARSE_POINT, no DELETE_ON_CLOSE/DeleteFile/SetDisposition/rename. While21pinsheld requirefailedhandle/ERROR_SHARING_VIOLATION32; afterfinalclose requireacquiredhandle, metadataequaloriginalshortcohort andoriginalCloseHandleknownsuccess. Preserve rawGetLastError butdo notinferfailurefromit onsuccess. Probehandle closeattempt consumedonce/unknownownerretained andnoimplicitretry; nativefixturemodeltests meaningful. Metadata/probe observation notlongtermgeneration/deletionauthority, no oldresourcecleanup.
+Normalactualresume1/receipt/0EOF/version versusabortnoresume/None/noEOF/normalFalse unchanged; newclosedgetterrefusals5. Actual21internal/97outerpin closure, twoCJobs/outputs/identity/AppIDfresh/source/replay/123freechecks/7448407copy/256MiBfloor, old17892Windows41Linux maps before/aftereach/finally andsource/coordinator/scripts/nativeartifact provenance. Boundedmonitor<=30secpoll/60secupdates throughoriginalJobs/cleanup/coordinator, preservefailures/unknowns, no assertion/limitrelaxation/PIDadoption. Models/Ruff/docs/selfreview/localcommit thenrealpolicybarrier/fixedexecutor/install85/retention/fullVPN.
+
+| REQ-193 | ActualphasedStage native | Core/channel once then21pinsheld/NTFSprobe thenfinal21/97 | Syntheticpolicymarker only | FiveQA/audit/docsfiles | Exact188tool84+newStage/184C | Wrongtype/unknown/probe/fields/forcezero refuse | Existingcopy/space/deadlines unchanged | Source120/copied86/history/old92_41 | OriginalJobs beforepins/probehandleonce | Retainunknown/noadopt/noretry |real-product-path component |Realpolicy/executor/install85/fullVPN pending |real-product-path |
 ## Design
 
 
@@ -1279069,7 +1279077,8 @@ Preserveexisting26Stage testmethods/meaningfulassertions; extendexplicitfakeAppr
 
 
 
-TASK192 REQ192 extendonlycurrentRuntimeStage/test withretire_windows_child/windows_child_retired data observation. Captureoriginalpair afterApprovalaffil beforeidentity, exacttypes/owner tokens, onepartialattempt/childthenchannelknownretired, keep21pins/approvals andstrongpair, no reaffiliation. ClearApprovalpendingaliases onlyafteroriginalpair knownclosed; finalStage.close rechecksclosedstate thenordinaryclose; unknownpartial failure/interrupt retainsfirsterror/pair/pins/registry, blocksallretries/newstage. Missingpair earlyrefuse ordinarycloseallowed. No policycloseauthority/enginecall: futureowner needs child->policyclose/absence->pins. Existing26testmethods retained; newexplicitfakeownership/order/unknown/idempotent/GC/state/typednegative fixtures realtinycopy effects0. Source120SDK85 samecount butStage/test twohashadvance, oldother83SDK/newjournal/roots/metadata/copied86/history immutable. Eightfiles includingdocsdeviceclientstaleheaderfix; QA/models/Ruff/builder/entry/docs/index/localcommit, nativefollowup/filter/install85/fullVPN future.
+
+TASK193 REQ193 actualWindows85newphasedStage normal/heldabort: same186originalobjects/lifecycle/coreversion/CAppID/strictunknown semantics, installed84dependencies+newfixedStageSHA/currentsource120 immutable, parent188tool/boot/new193roots. PartialAPI core/channelcloseonce/idempotent/livegetters/21pins+approvalsheld; syntheticpolicymarkeronly thenfinal21directprePintrace/97outerpins. Exactownedroot DELETE|READ_ATTRIBUTES openprobe beforemust32/afteracquiredclosed andsamevolume/index/creation observation throughapprovedpinAPI52byteInfo; no delete/disposition/rename/recoveryauthority, rawLastErrorpreservednotusedonsuccess, closeuncertainty retainedno retry. Strictnativevalidator/legacy7models adapted84/97/closed5 plusnewpartial/probe models, old17892_41before/case/finally andsource/native/code receipts, boundedoriginalcoordinator monitor. FiveQA/audit/docsfiles no product/policyengine/filter/networkconfig/native169/reboot/oldcleanup/publish. Actualpolicybarrier/fixedexecutor/installed85/retention/fullVPN next.
 ## Implementation Plan
 
 
@@ -1336304,3 +1336313,34 @@ Done Criteria:
 Planned Verification:
 - fixture-only: Existing26Stage models plusphasedretirement/order/idempotent/unknown/type/interrupt/GC/state negatives withexplicitprivate/nativeApproval/child/channel fakes, realtinycopy andselectedeffects0; notnativeacceptance.
 - source-only: ExactASToldtests/allowedStagechanges/source120twohash/SDK85/other83SDK/copied86/history/roots/metadata/builder11/entry5/Ruff/docs/index/localcommit.
+
+### TASK-193: Verify phased Stage native retirement while target pins remain held
+Covers: REQ-193
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task193_native_retirement.py
+- .idea-to-code/continuous-hardening/artifacts/task193-native-retirement-audit.json
+- docs/windows-native-stage-retirement.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Reuse186nativeoriginalresource templates/strictmodels withcurrentStageSHA/installed84/outer97/new193roots/closedgetter5; actualpartialAPI core/channel once/idempotent/livegetters/21pinsheld.
+- Addownedroot readmetadatasharingprobes before32/afteracquiredknownclosed andsameobservedtarget, originalhandleowners/noretry; syntheticpolicy marker thenfinal21directPinobservations/97outerpins, no actualfilter.
+- Boundedmonitororiginalcoordinator/Jobs/cleanup/old92_41finally/source120/copied86/history/nativeartifact, models/Ruff/docs/selfreview/localcommit thenrealpolicy/executor/nativeintegration.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify windows_runtime_stage.py phasedAPI andvpn_runtime.py/NativeProcess/MessagePipe.close, qa_task186_runtime_stage_native.py templates/validator/sevenmodels, qa_task189_installed_stage.py84/97sites, actual188checker rootsharingprobe, immutable184C artifact andMicrosoftCreateFileW/GetFileInformationByHandle contract.
+- Assumption Handling: Verify facts:192source39models noactualnewphase, old189nativepreviousAPI. Hypothesis: newpartialAPI holdsreal21pins whilecore/channelretire; testactualnormal/abort/source/pins/sharing/closecounts andoldguard receipts, no assumptionofpolicyclosure orlongtermfilegeneration.
+- Scope Boundary: Verify fiveQA/audit/docsfiles only, source120/SDK85/old83SDK/newjournal/metadata/roots/copied86/history immutable; actualownedcore/readonlyC/handleprobes only, no filter/policy/controller/routeDNS/native169/reboot/oldcleanup/publish.
+- Real Path / Mock Policy: Test actualapprovedcore/Stage/originalJobs/channel/pins/sharing withsource84+onefixednewStage, explicitmethod/PinobserverQAinstrumentation; syntheticpolicy marker isfixture only, no actualengine/fullVPN/installed85claim.
+- Regression Surface: Test strictnormal/abort/identity/version/space/unknowncleanup/prePin models andnewpartial/type/probeacquire-fail-close/firsterror/closecounts/fields; actual21held/21closed/97outer/closedgetter5, rootbefore32/afteracquire/sameobservedmetadata, source/native/old92_41finally.
+- Security/Safety Notes: Verify credentials stdinonly/RejectPolicy, exactapprovedtool/boot/runtime/exe/source, originalresourceproberegisterbeforeacquire/oneclose/unknownretain, no DELETE_ON_CLOSE/delete/disposition/rename/PIDadoption; preservefailures andoldresources.
+- Shortcut Risk Check: Verify probe usesonlyinternallycreatedownedroot; metadata isobservation notcleanupauthority, successLastError notnormalizingnativeerror, no stage85installed/syntheticengineclaim, no assertion/limitrelaxation orhiddenretries.
+- Reviewer Must Verify: Verify Implementation Quality Contract andsmalleradaptednativecohort overnewproduct/executor changes; actualoriginalresource/pin/probe/guards/source receipts andlocalcommit, realpolicybarrier/executor/installed85/fullVPN open.
+Done Criteria:
+- Actualnormal/heldabort newStage partialretiresoriginalcore/channelonce while21pins+approvalsheld, idempotent/getters/rootprobe32thenacquiredclosed/sameobservedmetadata andfinal21trace/97pins pass; actualforceNone preserved.
+- OriginalCJob/version/identity/AppID/space/old92_41finally/source120/copied86/history/code/nativeartifact exact, originalcoordinator observedresult andfailedattemptspreserved.
+- Models/Ruff/docs/selfreview/localcommit andexplicitno actualpolicy/installed85/fullVPN; nextfixedexecutor/realbarrier.
+Planned Verification:
+- source-only: Existingstrictnative/models plusnewpartial/probe/ownedhandle/closecounts/fieldcounterexamples, fixedcode/source120/copied86/history/Ruff/docs/index.
+- real-product-path: ActualWindows85normal/suspendedabort/partial21pinsheld/NTFSprobe/final21/97/Jobs/channel/space/old92_41/coordinator; notfullVPN.
+- fixture-only: Syntheticpolicyclose marker modelsordering only, notactualWFPengineclosure; nativeprobes/objectsremainreal.

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actualphasednativeStage thenoriginalpolicybarrier/boundedexecutor/retention/controller/recovery/fullVPN
-- Next gate: ScopedphasedStage source/model accepted; nativefollowup andpolicy/fullVPN pending
+- Current focus: MB4 real policy ownership and shutdown ordering
+- Next gate: Actual policy barrier and executor need new scoped exploration and native acceptance; no release/fullVPN claim.
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Same-agent REQ-192/TASK-192 requirements/acceptance matrix/design eightfiles Stage/test/QA/audit/fourdocs. Inspectedwindows_runtime_stage.py/vpn_runtime.py combinedoriginalchild+pins close, vpn_process_windows.py closed/drained, windows_message_pipe.py pairtokens, existing26Stage tests anddevice-client.md staleheader. Newnoargretire_windows_child/readOnlybool exactoriginalstrongpair/owner tokens, consumeonepartialattempt, childthenchannelknownretired andall21pinslive, no reaffiliation; unknownfailure/interrupt firsterror/pair/pins/newstageblock/noretries, finalclose rechecksknownstate. Existingordinaryclose/26methods retained; explicitnative/ACL/approval fakes withrealownedtinycopy/effects0 andsource-only proofs. Twohashadvance only Stage/test; source120SDK85 stablecount/other83SDK/newjournal/roots/metadata/copied86/history exact. No policybarrierauthority/nativeactivation/fullVPN, nativefollowup andfixedowner next. No separate supervisor or subagent; localcheckpointauthorized. | REQ-192 |
-| Implementer | Implemented eight scoped files for REQ-192/TASK-192. READY_TASK_OUTPUT_ID continuous-hardening-r952-20261215134440; PRE_EDIT_OK_ID continuous-hardening-preedit-r952-20261215135538. TrackedStage/test/docs guardedapply, ignoredQA nativeedit insideapprovedscope. Addedoriginalstrongpair/onepartialattempt/noargretire_windows_child/readonlywindows_child_retired, exacttypes/owner/channel tokens; originalchild thenchannel knownretired, keepallruntimepins/approvals andclearpendingaliasesonlyafterknownclosure. Unknownpreexisting/partial close/type/drained/interrupt retainsfirsterror/pair/pins/registry andblocksretire/finalclose/newstage; knownsuccessidempotent/recheckedbeforepins, no reaffiliation. Existing26testmethods ASTunchanged,39fixturetests+3sourceQA/coordinator0, builder11/entry5/Ruff pass; source120twohashadvance/SDK85count/other83SDK/newjournal/roots/metadata/copied86/history exact. Deviceclientstaleinstalledheader corrected84/source85. No actualnative/policy/controller/oldcleanup/native169/reboot/publish; no separate supervisor or subagent. Nativefollowup/realpolicybarrier/fullVPN next. | REQ-192 |
-| Validator | Validated REQ-192/TASK-192 fixture-only:39Stage tests0skips actualPythonlogic/realownedtinycopy withexplicitprivateACL/Approval/pins/nativechild/channel fakes, selectedWinDLL/Popen0. Existing26testmethods/assertions ASTidentical; new13case order/retiredpinsheld/syntheticpolicymarker/idempotence/alreadyclosed/missingpair/no reaffiliation/subclass/preexistinguncertainclose/typeddrained/wrongaffil/child-channelerrors/interrupt/firsterror/GC/statedrift pass. Originalcoordinator andownedproductprocess0, executedcopies/base/logs in task192audit stage. source-only:3QAmodels preserveunrelatedStageAST andnoarg/no pin-policy calls inpartialmethod, builder11/entry5/Ruffcheckformat/final_check.py197links/source120twohash/SDK85/other83SDK/newjournal/roots/metadata/copied86/history exact. No actualnewnativeStage orpolicyclose/installed85/fullVPN claim, nativefollowup remains. | REQ-192 |
-| Reviewer | REQ-192/TASK-192 Implementation Quality Contract same-agent review: phasedchild->futurepolicy->pins requirement matchesuserquality/autonomouscheckpoint intent, eightfiles andtwohashdelta scoped. Considered the obvious better alternative: a smaller, simpler Stageextension retainingexistingApprovedRuntime implementation ratherthangenericcallbacks orbroadruntimerefactor; selected. Exactoriginalstrongpair/types/owner/message-pipe tokens andoneattempt preserveauthority, typedclosed/exitconfirmed/drained beforechannel, aliasesclearonlyafterknownclosure; knownstate recheckedbeforefinalpins. Unknownchild/channel/preexistingclose/subclass/alias/drained/interrupt retainsfirsterror/resources/registry withoutretry, newstage denied. Existing26methods/otherStageAST/copy/path/space unchanged,39fixturetests+3QA/source120twohash/other83SDK/newjournal/metadata/roots/copied86/history and197links supportsource/modelscope. Nativefakes explicit, no policyenginebarrier/actualnewnative/installed85/fullVPN claim; readonlybool isdata notpermission. Futureowner mustprivatelyholdStage andconfirmoriginalpolicyclosure/absence beforefinalclose; publicWindowsgate remainsunchanged. No separate supervisor or subagent, no native169/reboot/oldcleanup/publish; localcommit thenactualnativefollowup/fixedexecutor/retention/controller/recovery/fullVPN. Branchclosure/evidencediscipline andfocusedindexscope checked. | REQ-192 |
+| Planner | Same-agent REQ-193/TASK-193 requirements/acceptance matrix/design fiveQA/audit/docsfiles. Planning inspected newStagephase/legacyRuntime/NativeProcess/MessagePipe,186nativecode/strictreceiptchecker/sevenmodels,18984_97 countsites,188rootsharingprobe, immutable184C andMicrosoftprimaryfileAPI contracts. Planactualnormal/suspendedabort core/channelonce then21pinsheld/approvals/getters/idempotent, ownedrootopenDELETE_READATTRprobe before32/afterknownhandleclosed/samecohortmetadata, final21trace/97outerpins. PreserveoriginalJob/C/version/AppID/space/unknownsemantics. RawLastError preservednotusedonsuccess; metadata notdeletionauthority, syntheticpolicymarker fixtureonly/noactualengine. Exact188parenttool/boot/installed84+fixednewStage/source120/copied86/history/old92_41finally andboundedmonitoring. No product/controller/native169/reboot/oldcleanup/publish; No separate supervisor or subagent, localcommit thenrealpolicy/executor/install85/fullVPN. | REQ-193 |
+| Implementer | Implemented five scoped files for TASK-193 REQ-193: qa_task193_native_retirement.py, task193-native-retirement-audit.json, docs/windows-native-stage-retirement.md, docs/development.md, docs/security.md. READY_TASK_OUTPUT_ID continuous-hardening-r956-20261215140804; PRE_EDIT_OK_ID continuous-hardening-preedit-r956-20261215142121. Exact186 original native lifecycle templates and seven strict models adapted to installed84/new fixed Stage/97 outer pins/five closed getters. New partial retirement checks retain21 internal pins and approvals, original child/channel close wrappers invoke originals exactlyonce, getter/idempotence and original-handle directory sharing probes before32/afterknownclosed/samecohortmetadata. Explicit synthetic policy marker only; no product/filter/controller changes. Preserved initial local count/coordinator uuid failures and pre-import-sort accepted cohort, final exact current code cohort task193-stage-702aed2fb7. Original coordinator/Jobs/cleanup/guards monitored to exit0. No separate supervisor or subagent; source120/SDK85/frozen86/history and unknown169 unchanged. | REQ-193 |
+| Validator | Validated TASK-193 REQ-193 real-product-path: original coordinator qa_task193_native_retirement.py final task193-stage-702aed2fb7 exit0 observed in build/task193-native-final-1797344399209.log, actual Windows85 normal resume1/357bytes/zeroEOF and suspendedabort noresume/None/noEOF/normalFalse. Each original child/channel closedonce, partial21pins and approvalsheld/getters/idempotent, root DELETE_READATTR probe sharing32 then afterfinalclose acquired/metadataequal/originalhandleclosedonce,21 directprePin observations then97outerpins. Original readonly184C Job0EOF/AppID,123 realspacechecks/7448407copy/256MiBfloor, eight old92Windows41Linux before/case/finally maps exact. source-only: thirteen QA models0skip include seven old strict lifecycle cases, actual generated helper ownership/invalidhandle/metadatafailure/uncertainclose/no retry/rawsuccess87 and recursive coordinatorbindings; Ruff check/format pass. build/task193-plan/final_check.py passed current source120/SDK85/copied86/history/nativeartifact/executedcode/provenance/140doclinks and preserved prior attempts. fixture-only: syntheticpolicyclose marker, no actualWFPengine/fullVPN/installed85. Credentials stdinonly, unknown169/foreignstate/legacyhistory unchanged. Same-agent evidence, no independent claim. | REQ-193 |
+| Reviewer | TASK-193 REQ-193 Implementation Quality Contract same-agent review completed against five files, exact final current-code native cohort task193-stage-702aed2fb7 and final_check.py receipts. Considered the obvious better alternative: a smaller, simpler promotion of previous39 Stage models cannot establish actual Job/channel/NTFS sharing; adapted accepted186 original lifecycle and immutable184readonlyC is smaller than product/executor changes or new native compilation. Acceptance examples normal/abort keep all21pins afterpartial, child/channel originals once and final21 then97outer; counterexamples reject wrongtypes/closecounts/engineclaims/forcezero/identity/probeuncertainty/unknownretry. Actual generated helper registers original owner beforeacquire, consumesclose beforeAPI, preserves firsterror and unknownhandle; no delete/disposition/rename/DELETE_ON_CLOSE. Volume/index/creation samecohort observation is not durablegeneration or recoverypermission. Native wrappers disclosed, syntheticpolicyclose cannot establish actualengineclose; public Windowsgate remains closed. Exact currentcode/source120/copied86/history/old92_41 preserved, priorfailed coordinator and prelintsuccessful cohort retained. Ruff and140doclinks passed. User-intent monitoring/localcommit supported; no separate supervisor or subagent. Branch closure is this nativecomponent only; realpolicybarrier/boundedexecutor/parentpins acrossforcedworker/installation85/retention/controller/default-routeDNS/restore/deviceswitch/fullVPN/MB5 remain open, no release or security-clearance claim. | REQ-193 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -17353,4 +17353,145 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-192 phased original Stage child retirement source: REQ-192 eight scoped files Stage/test/QA/audit/fourdocs; noarg originalchild/channel retirement retainsprivatepins, readonlyretiredata, exactownership/oneattempt/unknownstrongretention/noretry/no reaffiliation andknownstatefinalrecheck. Source120SDK85 countstable withtwohashadvance, installed84/copies historical.; verified: fixture-only:39Stage models0skips explicitnative/ACL/Approval/child/channel fakes withrealownedtinycopy andselectedWinDLL/Popen0; original26testmethods/assertions ASTidentical, new13order/unknown/type/interrupt/GC/state negatives. Originalcoordinator/ownedtest0 observed. source-only:3QAmodels/builder11/entry5/Ruff/final_check.py197links/other83SDK/newjournal/roots/metadata/copied86/history exact. No actualnewnativeStage/policybarrier/installed85/fullVPN claim.; gate: pass
 - Covers: REQ-192
+
+### 2026-12-15T14:07:55+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r952-20261215140755: same-scope After192commita11f905 actualnativephasedStage normalandheldabort
+
+### 2026-12-15T14:07:56+00:00 - requirement-add
+
+- Detail: REQ-193: MB4 actualphasedStage originalcore/channel retirement while21privatepinsheld, NTFSsharing/ownedhandlechecks andfinaloriginalretirement
+- Covers: REQ-193
+
+### 2026-12-15T14:08:00+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T14:08:04+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r956-20261215140804
+
+### 2026-12-15T14:08:05+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-193; ready_output=continuous-hardening-r956-20261215140804
+
+### 2026-12-15T14:08:19+00:00 - role-planner
+
+- Detail: Same-agent REQ-193/TASK-193 requirements/acceptance matrix/design fiveQA/audit/docsfiles. Planning inspected newStagephase/legacyRuntime/NativeProcess/MessagePipe,186nativecode/strictreceiptchecker/sevenmodels,18984_97 countsites,188rootsharingprobe, immutable184C andMicrosoftprimaryfileAPI contracts. Planactualnormal/suspendedabort core/channelonce then21pinsheld/approvals/getters/idempotent, ownedrootopenDELETE_READATTRprobe before32/afterknownhandleclosed/samecohortmetadata, final21trace/97outerpins. PreserveoriginalJob/C/version/AppID/space/unknownsemantics. RawLastError preservednotusedonsuccess; metadata notdeletionauthority, syntheticpolicymarker fixtureonly/noactualengine. Exact188parenttool/boot/installed84+fixednewStage/source120/copied86/history/old92_41finally andboundedmonitoring. No product/controller/native169/reboot/oldcleanup/publish; No separate supervisor or subagent, localcommit thenrealpolicy/executor/install85/fullVPN.
+- Covers: REQ-193
+
+### 2026-12-15T14:13:35+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r956-20261215141335 for TASK-193
+
+### 2026-12-15T14:13:40+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r956-20261215141340: agent owns TASK-193
+
+### 2026-12-15T14:13:47+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141347 for TASK-193
+
+### 2026-12-15T14:16:16+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141616 for TASK-193
+
+### 2026-12-15T14:16:16+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-193: .idea-to-code/continuous-hardening/artifacts/qa_task193_native_retirement.py
+
+### 2026-12-15T14:16:56+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141656 for TASK-193
+
+### 2026-12-15T14:16:57+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-193: .idea-to-code/continuous-hardening/artifacts/qa_task193_native_retirement.py
+
+### 2026-12-15T14:17:04+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141704 for TASK-193
+
+### 2026-12-15T14:17:16+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141716 for TASK-193
+
+### 2026-12-15T14:17:16+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-193: .idea-to-code/continuous-hardening/artifacts/qa_task193_native_retirement.py
+
+### 2026-12-15T14:17:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141728 for TASK-193
+
+### 2026-12-15T14:18:11+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141811 for TASK-193
+
+### 2026-12-15T14:18:11+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-193: .idea-to-code/continuous-hardening/artifacts/qa_task193_native_retirement.py
+
+### 2026-12-15T14:18:27+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141827 for TASK-193
+
+### 2026-12-15T14:19:26+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141926 for TASK-193
+
+### 2026-12-15T14:19:26+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-193: .idea-to-code/continuous-hardening/artifacts/qa_task193_native_retirement.py
+
+### 2026-12-15T14:19:41+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215141941 for TASK-193
+
+### 2026-12-15T14:19:59+00:00 - record-F
+
+- Detail: F-193-coordinator-binding: Local initial11models passed but exact12count refused; preserved pre-extra-probe-model.py and added actual metadata-failure cleanup counterexample. First original coordinator log build/task193-native-1797344258252.log ran12models then exit1 before cohort creation or server connection: cloned coordinator lacked uuid global. Preserved exact source build/task193-plan/pre-coordinator-binding-failure.py, added explicit import and actual generated recursive symbol-table binding model;13 passed. Second original coordinator exit0 actual task193-stage-85105c9cd9 both cases and eight guards accepted. Import-sort lint correction changes QA bytes only; preserved entire accepted audit in that original cohort accepted-before-import-sort.json and all executed code/logs, require fresh final current-code cohort before acceptance. No product/assertion/space/security limit relaxation, no failed remote native cohort or cleanup retry.
+- Covers: REQ-193
+
+### 2026-12-15T14:21:22+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r956-20261215142121 for TASK-193
+
+### 2026-12-15T14:21:22+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-193: docs/development.md, docs/security.md, docs/windows-native-stage-retirement.md
+
+### 2026-12-15T14:22:11+00:00 - role-implementer
+
+- Detail: Implemented five scoped files for TASK-193 REQ-193: qa_task193_native_retirement.py, task193-native-retirement-audit.json, docs/windows-native-stage-retirement.md, docs/development.md, docs/security.md. READY_TASK_OUTPUT_ID continuous-hardening-r956-20261215140804; PRE_EDIT_OK_ID continuous-hardening-preedit-r956-20261215142121. Exact186 original native lifecycle templates and seven strict models adapted to installed84/new fixed Stage/97 outer pins/five closed getters. New partial retirement checks retain21 internal pins and approvals, original child/channel close wrappers invoke originals exactlyonce, getter/idempotence and original-handle directory sharing probes before32/afterknownclosed/samecohortmetadata. Explicit synthetic policy marker only; no product/filter/controller changes. Preserved initial local count/coordinator uuid failures and pre-import-sort accepted cohort, final exact current code cohort task193-stage-702aed2fb7. Original coordinator/Jobs/cleanup/guards monitored to exit0. No separate supervisor or subagent; source120/SDK85/frozen86/history and unknown169 unchanged.
+- Covers: REQ-193
+
+### 2026-12-15T14:22:22+00:00 - role-validator
+
+- Detail: Validated TASK-193 REQ-193 real-product-path: original coordinator qa_task193_native_retirement.py final task193-stage-702aed2fb7 exit0 observed in build/task193-native-final-1797344399209.log, actual Windows85 normal resume1/357bytes/zeroEOF and suspendedabort noresume/None/noEOF/normalFalse. Each original child/channel closedonce, partial21pins and approvalsheld/getters/idempotent, root DELETE_READATTR probe sharing32 then afterfinalclose acquired/metadataequal/originalhandleclosedonce,21 directprePin observations then97outerpins. Original readonly184C Job0EOF/AppID,123 realspacechecks/7448407copy/256MiBfloor, eight old92Windows41Linux before/case/finally maps exact. source-only: thirteen QA models0skip include seven old strict lifecycle cases, actual generated helper ownership/invalidhandle/metadatafailure/uncertainclose/no retry/rawsuccess87 and recursive coordinatorbindings; Ruff check/format pass. build/task193-plan/final_check.py passed current source120/SDK85/copied86/history/nativeartifact/executedcode/provenance/140doclinks and preserved prior attempts. fixture-only: syntheticpolicyclose marker, no actualWFPengine/fullVPN/installed85. Credentials stdinonly, unknown169/foreignstate/legacyhistory unchanged. Same-agent evidence, no independent claim.
+- Covers: REQ-193
+
+### 2026-12-15T14:22:33+00:00 - role-reviewer
+
+- Detail: TASK-193 REQ-193 Implementation Quality Contract same-agent review completed against five files, exact final current-code native cohort task193-stage-702aed2fb7 and final_check.py receipts. Considered the obvious better alternative: a smaller, simpler promotion of previous39 Stage models cannot establish actual Job/channel/NTFS sharing; adapted accepted186 original lifecycle and immutable184readonlyC is smaller than product/executor changes or new native compilation. Acceptance examples normal/abort keep all21pins afterpartial, child/channel originals once and final21 then97outer; counterexamples reject wrongtypes/closecounts/engineclaims/forcezero/identity/probeuncertainty/unknownretry. Actual generated helper registers original owner beforeacquire, consumesclose beforeAPI, preserves firsterror and unknownhandle; no delete/disposition/rename/DELETE_ON_CLOSE. Volume/index/creation samecohort observation is not durablegeneration or recoverypermission. Native wrappers disclosed, syntheticpolicyclose cannot establish actualengineclose; public Windowsgate remains closed. Exact currentcode/source120/copied86/history/old92_41 preserved, priorfailed coordinator and prelintsuccessful cohort retained. Ruff and140doclinks passed. User-intent monitoring/localcommit supported; no separate supervisor or subagent. Branch closure is this nativecomponent only; realpolicybarrier/boundedexecutor/parentpins acrossforcedworker/installation85/retention/controller/default-routeDNS/restore/deviceswitch/fullVPN/MB5 remain open, no release or security-clearance claim.
+- Covers: REQ-193
+
+## TASK-193 native phased Stage retirement accepted (gate: pass)
+
+- Timestamp: 2026-12-15T14:22:43+00:00
+- Delivered: Five QA/audit/docs files; actual partial child/channel once with21pins and approvalsheld, final21prePintrace/97outer, readonly original-directory sharingprobe before32/afterknownclose/samecohortmetadata, no actualpolicyengine.
+- Verified: real-product-path: final task193-stage-702aed2fb7 original coordinator0 bothactualcases/Jobs/eightold92_41guards/123spacechecks. source-only: thirteenmodels0skip, Ruff and final_check.py source120/SDK85/copied86/history/executedcode/140links exact. fixture-only: syntheticpolicymarker only. Earlier failures/prelintsuccess preserved.
+- Next: Review and create focused local commit; then design actual original-policy close and independent-absence barrier with parent-held target pins before bounded fixedfilter executor. Installed85/retention/controller/default-routeDNS/recovery/deviceswitch/fullVPN and MB5 remain unfinished.
+- Covers: REQ-193
+
+### Verification - TASK-193 native phased Stage retirement accepted (gate: pass)
+
+- Timestamp: 2026-12-15T14:22:43+00:00
+- Verified: real-product-path: final task193-stage-702aed2fb7 original coordinator0 bothactualcases/Jobs/eightold92_41guards/123spacechecks. source-only: thirteenmodels0skip, Ruff and final_check.py source120/SDK85/copied86/history/executedcode/140links exact. fixture-only: syntheticpolicymarker only. Earlier failures/prelintsuccess preserved.
+- Covers: REQ-193
+
+### 2026-12-15T14:22:44+00:00 - checkpoint
+
+- Detail: TASK-193 native phased Stage retirement accepted: Five QA/audit/docs files; actual partial child/channel once with21pins and approvalsheld, final21prePintrace/97outer, readonly original-directory sharingprobe before32/afterknownclose/samecohortmetadata, no actualpolicyengine.; verified: real-product-path: final task193-stage-702aed2fb7 original coordinator0 bothactualcases/Jobs/eightold92_41guards/123spacechecks. source-only: thirteenmodels0skip, Ruff and final_check.py source120/SDK85/copied86/history/executedcode/140links exact. fixture-only: syntheticpolicymarker only. Earlier failures/prelintsuccess preserved.; gate: pass
+- Covers: REQ-193
 
