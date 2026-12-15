@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T09:26:53+00:00",
+  "updated_at_utc": "2026-12-15T10:08:51+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
-  "exploration_output_plan_revision": 892,
-  "exploration_output_at_utc": "2026-12-15T09:12:09+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+  "exploration_output_plan_revision": 896,
+  "exploration_output_at_utc": "2026-12-15T09:42:31+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r892-20261215091209",
-  "ready_task_output_plan_revision": 892,
-  "ready_task_output_at_utc": "2026-12-15T09:12:09+00:00",
-  "current_focus": "MB4 integrated Windows lifecycle remains incomplete",
-  "next_gate": "Inactive data contract scoped acceptance passed; production/native/durable filter integration and fullVPN remain unverified",
+  "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+  "ready_task_output_plan_revision": 896,
+  "ready_task_output_at_utc": "2026-12-15T09:42:31+00:00",
+  "current_focus": "MB4 integrated Windows filter and network lifecycle incomplete",
+  "next_gate": "Scoped Linux entrypoint repair passed; desktop native/durable filter integration and fullVPN remain unverified",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2141,6 +2141,18 @@
       "covers": [
         "REQ-180"
       ]
+    },
+    {
+      "name": "TASK181 POSIX root launch portability repaired",
+      "timestamp_utc": "2026-12-15T10:08:51+00:00",
+      "event_sequence": 3011,
+      "delivered": "REQ-181: narrow LF attributes exception/check.sh fix, portable regression/root registrations and QA/docs/rules; all other frozen SDK/package bytes preserved.",
+      "verified": "source-only: 5 portable tests, 6 QA models, Ruff/format/PS and Bash syntax, source107/82SDK/frozen83/history/72links. fixture-only: actual Linux original coordinator0/6case exits2,0,0,7,1,1, bounded traces/args/env/failstop/original groups before95FDs allclosed/old92_41same; separateGitindex autocrlf=true checkout87 byteequal incl83frozen inputs/mainindexunchanged. No actual fullroot/CI/native/network/TPM/npm/browser/build/fullVPN acceptance.",
+      "next": "Commit reviewed entrypoint milestone locally, then resume MB4 fixed filter ownership/execution integration after inspecting existing WFP original-owner and ABI patterns; no public network activation or frozen package overwrite.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-181"
+      ]
     }
   ],
   "blocks": [
@@ -3426,10 +3438,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T09:10:26+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-181",
+      "description": "Restore Linux root check entry: current CRLF set-eu fails actual /bin/sh before any project check. Narrow scripts/check.sh LF attribute exception, preserve default raw-byte policy and frozen SDK/package, add portable regression and rootcheck/Ruff registration. Verify real Linux old-prefix failure/LF success plus exact shell orchestration with no-write stubs and /bin/true, default/all-options/failfast/missing-python/invalid-option; original bounded process groups/known shell/tool context/guards before-finally. Source107 equals old105 except authorized2root deltas plus policy/test selection. No actual fullroot/native/network/TPM/browser/build acceptance or production activation.",
+      "type": "nonfunctional",
+      "created_at_utc": "2026-12-15T09:36:27+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 892,
-  "event_sequence": 2992,
+  "plan_revision": 896,
+  "event_sequence": 3012,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6036,6 +6055,16 @@
           "REQ-180"
         ],
         "plan_revision": 892
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:42:29+00:00",
+        "event_sequence": 2995,
+        "role": "planner",
+        "evidence": "Planned TASK-181 REQ-181 requirements/acceptance matrix/implementationplan, same-agent mode/no separate supervisor/subagent. ActualLinux99 oldprefix2/LF0 versusWinGitBashboth0 establishes defect; ninefiles narrowLFexception/check.sh normalization, earlycommitted portabletest/Ruffregistrations, source107 old105+attrs/newtest/2rootdeltas with82SDK83frozen immutable. ExistingGuardedProcess WNOWAIT/group and approvedLinux3.12/SHA/boot/installed81source patterns; root-controlledshell/true/selectpkgcontextbefore-finally. SeparatetempGitindexcheckoutautocrlftrue/83rawinputs, actualLinux stdin/sealedmemfd/emptyPATH/fixednoopfunctions/managertrue/6cases originalboundedgroupFDorder/92_41finally. No actualroot/native/network/TPM/browser/builds orhostfilewrites; fixturetrace provesonlyorchestration. Plannedsource/models/Ruff/format/syntax/Git/actualLinux/docs/index/localcommit thenresumeMB4.",
+        "covers": [
+          "REQ-181"
+        ],
+        "plan_revision": 896
       }
     ],
     "implementer": [
@@ -8079,6 +8108,16 @@
           "REQ-180"
         ],
         "plan_revision": 892
+      },
+      {
+        "timestamp_utc": "2026-12-15T10:07:58+00:00",
+        "event_sequence": 3008,
+        "role": "implementer",
+        "evidence": "Implemented nine scoped files for TASK-181 REQ-181. READY_TASK_OUTPUT_ID continuous-hardening-r896-20261215094231; PRE_EDIT_OK_ID continuous-hardening-preedit-r896-20261215100720. Narrow .gitattributes LFexception, scripts/check.sh normalizedLF and bothroots early scripts/check_entry_test.py/Ruffregistrations, QA/audit and docs/rules. Guarded applies continuous-hardening-guarded-apply-r896-20261215094410, continuous-hardening-guarded-apply-r896-20261215100423 and continuous-hardening-guarded-apply-r896-20261215100720 cover alltracked edits; ignoredQA/receipt scopedguard. ActualLinux no-write sourcefixture sealedmemfd/emptyPATH/no-opfunctions/managertrue, source107/frozen83/history/exactrootdeltas and separateGitindexcheckout. Original6 bounded childgroups before95FDs; allactualexit/closurefields, no mode-to-zero. No SDK/controller/package/native/network/hardware/globalpolicy changes or fullrootclaim.",
+        "covers": [
+          "REQ-181"
+        ],
+        "plan_revision": 896
       }
     ],
     "validator": [
@@ -9911,6 +9950,16 @@
           "REQ-180"
         ],
         "plan_revision": 892
+      },
+      {
+        "timestamp_utc": "2026-12-15T10:07:59+00:00",
+        "event_sequence": 3009,
+        "role": "validator",
+        "evidence": "Validated TASK-181 REQ-181 with python scripts/check_entry_test.py (5), python .idea-to-code/continuous-hardening/artifacts/qa_task181_posix_entry.py --self-test (6), scoped Ruff check/format and PS/Bashsyntax. Fixture-only actualLinux task181-posix-f500f71854 coordinator0: observed2/0/0/7/1/1 acrossoldprefix/default/allopts/failfast/missing/invalid; max8252bytes/177ms, strictargs/env/order/failstop, originalWNOWAIT/EOF/closed before95readonlyFDs allclosed, selectedrootcontrolledtool/version/source81contextsamebefore-finally. SeparateGitindexautocrlftrue actualcheckout87 including83frozen allbytesmatch/mainindexunchanged. python build/task181-final-check.py confirms107sources/82SDK/frozen83/history/2executedcodeAST/72links/old92_41exact. QA7d22c527609c7c925660a2056014d570499cb108bd39eb6b7a5e5261d28e129b/audit221c5529586d5cf84836038785b1c85738ebaa05933463232d2c91b51068d497. Source/fixture scope only, no actualfullroot/native/TPM/network/npm/browser/build orOSsyscall-writeaudit/fullVPN acceptance.",
+        "covers": [
+          "REQ-181"
+        ],
+        "plan_revision": 896
       }
     ],
     "reviewer": [
@@ -11713,6 +11762,16 @@
           "REQ-180"
         ],
         "plan_revision": 892
+      },
+      {
+        "timestamp_utc": "2026-12-15T10:08:50+00:00",
+        "event_sequence": 3010,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-181 REQ-181 Implementation Quality Contract by same-agent review, no independent check claimed. Considered the obvious better alternative: a smaller, simpler one-file LF exception over broad repository normalization; selected this and preserved default -text/82SDK/83frozen bytes. Inspected actual README/CI invocation sh scripts/check.sh, normalized rootcommand-byte delta, earlyportabletest/Ruff registrations and PSCRLF, existingCMake/module structure unchanged. ActualLinux evidence oldprefix2/LFflow0 avoids misleading WinGitBash/syntax; exact6case traces/args/env/failstop/nonzero codes distinguish no-op fixture from actualchecks. OriginalWNOWAIT owner/EOF/closure before95readonlyFDs, tool/source hashes/rootpermissions/selectedversionsbefore-finally, old92_41 andsource107/frozen83/history verified. TemporaryGitindex actualautocrlftrue checkout87 rawmatch andrealindexunchanged, no untrackedlocal/reset/cleanup. 5portable/6QA models/Ruff/syntax/72links and2executedAST pass. No fullroot/CI run, no native/network/TPM/browser/build/OSwriteaudit/livevulnerability orimmutableFDexec claim; MB4fullVPN stillopen. Focusedlocalcommit thencontinuefilterintegration.",
+        "covers": [
+          "REQ-181"
+        ],
+        "plan_revision": 896
       }
     ],
     "closer": []
@@ -11720,22 +11779,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 2975,
+  "exploration_output_event_sequence": 2996,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 2976,
+  "ready_task_output_event_sequence": 2997,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r821-20261215034409",
-      "timestamp_utc": "2026-12-15T03:44:09+00:00",
-      "plan_revision": 821,
-      "event_sequence": 2745,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-169"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r824-20261215040033",
       "timestamp_utc": "2026-12-15T04:00:33+00:00",
@@ -11944,15 +11992,26 @@
         "TASK-180"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r896-20261215094231",
+      "timestamp_utc": "2026-12-15T09:42:31+00:00",
+      "plan_revision": 896,
+      "event_sequence": 2997,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-181"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-180",
-  "current_task_entered_at_utc": "2026-12-15T09:12:10+00:00",
-  "current_task_event_sequence": 2977,
-  "current_task_ready_output_id": "continuous-hardening-r892-20261215091209",
+  "current_task_id": "TASK-181",
+  "current_task_entered_at_utc": "2026-12-15T09:42:32+00:00",
+  "current_task_event_sequence": 2998,
+  "current_task_ready_output_id": "continuous-hardening-r896-20261215094231",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T09:26:53+00:00",
-  "current_task_closure_event_sequence": 2992,
+  "current_task_closed_at_utc": "2026-12-15T10:08:51+00:00",
+  "current_task_closure_event_sequence": 3012,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -13783,24 +13842,30 @@
       "event_sequence": 2992,
       "entry_event_sequence": 2977,
       "ready_task_output_id": "continuous-hardening-r892-20261215091209"
+    },
+    {
+      "task_id": "TASK-181",
+      "status": "verified",
+      "reason": "checkpoint TASK181 POSIX root launch portability repaired: REQ-181: narrow LF attributes exception/check.sh fix, portable regression/root registrations and QA/docs/rules; all other frozen SDK/package bytes preserved.",
+      "next": "Commit reviewed entrypoint milestone locally, then resume MB4 fixed filter ownership/execution integration after inspecting existing WFP original-owner and ABI patterns; no public network activation or frozen package overwrite.",
+      "timestamp_utc": "2026-12-15T10:08:51+00:00",
+      "event_sequence": 3012,
+      "entry_event_sequence": 2998,
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r892-20261215092436",
-  "pre_edit_plan_revision": 892,
-  "pre_edit_at_utc": "2026-12-15T09:24:36+00:00",
-  "pre_edit_event_sequence": 2986,
-  "pre_edit_task_id": "TASK-180",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r896-20261215100720",
+  "pre_edit_plan_revision": 896,
+  "pre_edit_at_utc": "2026-12-15T10:07:20+00:00",
+  "pre_edit_event_sequence": 3006,
+  "pre_edit_task_id": "TASK-181",
   "pre_edit_files": [
-    "docs/development.md",
-    "docs/device-client.md",
-    "docs/security.md",
-    "docs/windows-network-execution.md",
-    "docs/windows-wfp-udp-intent.md"
+    "docs/posix-check-entry.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r892-20261215091209",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r896-20261215094231",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -18717,6 +18782,75 @@
       "plan_revision": 892,
       "event_sequence": 2986,
       "at_utc": "2026-12-15T09:24:36+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r896-20261215094302",
+      "task_id": "TASK-181",
+      "owner": "agent",
+      "files": [
+        ".gitattributes",
+        "scripts/check.sh",
+        "scripts/check.ps1",
+        "scripts/check_entry_test.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task181_posix_entry.py",
+        ".idea-to-code/continuous-hardening/artifacts/task181-posix-entry-audit.json",
+        "docs/posix-check-entry.md",
+        "docs/development.md",
+        "docs/development-rules.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "visible_output_id": "continuous-hardening-visible-r896-20261215094300",
+      "plan_revision": 896,
+      "event_sequence": 3001,
+      "at_utc": "2026-12-15T09:43:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r896-20261215094409",
+      "task_id": "TASK-181",
+      "owner": "agent",
+      "files": [
+        ".gitattributes",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        "scripts/check_entry_test.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "visible_output_id": "continuous-hardening-visible-r896-20261215094300",
+      "plan_revision": 896,
+      "event_sequence": 3002,
+      "at_utc": "2026-12-15T09:44:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r896-20261215100423",
+      "task_id": "TASK-181",
+      "owner": "agent",
+      "files": [
+        "docs/development-rules.md",
+        "docs/development.md",
+        "docs/posix-check-entry.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "visible_output_id": "continuous-hardening-visible-r896-20261215094300",
+      "plan_revision": 896,
+      "event_sequence": 3004,
+      "at_utc": "2026-12-15T10:04:23+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r896-20261215100720",
+      "task_id": "TASK-181",
+      "owner": "agent",
+      "files": [
+        "docs/posix-check-entry.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "visible_output_id": "continuous-hardening-visible-r896-20261215094300",
+      "plan_revision": 896,
+      "event_sequence": 3006,
+      "at_utc": "2026-12-15T10:07:20+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -18795,6 +18929,62 @@
       "plan_revision": 892,
       "event_sequence": 2987,
       "at_utc": "2026-12-15T09:24:36+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r896-20261215094410",
+      "task_id": "TASK-181",
+      "owner": "agent",
+      "files": [
+        ".gitattributes",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        "scripts/check_entry_test.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task181-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r896-20261215094409",
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "visible_output_id": "continuous-hardening-visible-r896-20261215094300",
+      "plan_revision": 896,
+      "event_sequence": 3003,
+      "at_utc": "2026-12-15T09:44:10+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r896-20261215100423",
+      "task_id": "TASK-181",
+      "owner": "agent",
+      "files": [
+        "docs/development-rules.md",
+        "docs/development.md",
+        "docs/posix-check-entry.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task181-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r896-20261215100423",
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "visible_output_id": "continuous-hardening-visible-r896-20261215094300",
+      "plan_revision": 896,
+      "event_sequence": 3005,
+      "at_utc": "2026-12-15T10:04:23+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r896-20261215100720",
+      "task_id": "TASK-181",
+      "owner": "agent",
+      "files": [
+        "docs/posix-check-entry.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task181-plan\\doc-boundary.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r896-20261215100720",
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "visible_output_id": "continuous-hardening-visible-r896-20261215094300",
+      "plan_revision": 896,
+      "event_sequence": 3007,
+      "at_utc": "2026-12-15T10:07:20+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -23180,6 +23370,27 @@
       "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
       "event_sequence": 2979,
       "acquired_at_utc": "2026-12-15T09:12:37+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r896-20261215094301",
+      "owner": "agent",
+      "task_id": "TASK-181",
+      "files": [
+        ".gitattributes",
+        "scripts/check.sh",
+        "scripts/check.ps1",
+        "scripts/check_entry_test.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task181_posix_entry.py",
+        ".idea-to-code/continuous-hardening/artifacts/task181-posix-entry-audit.json",
+        "docs/posix-check-entry.md",
+        "docs/development.md",
+        "docs/development-rules.md"
+      ],
+      "plan_revision": 896,
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "event_sequence": 3000,
+      "acquired_at_utc": "2026-12-15T09:43:01+00:00"
     }
   ],
   "delegation_records": [
@@ -24258,6 +24469,16 @@
       "plan_revision": 888,
       "event_sequence": 2972,
       "recorded_at_utc": "2026-12-15T09:10:25+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r892-20261215093625",
+      "classification": "new-related-scope",
+      "summary": "TASK181 fix confirmed CRLF POSIX root check entry and add scoped LF policy regression",
+      "rationale": "Actual Linux99 approved Python/sh source-prefix probe: exact current two lines exit2 Illegal option CR, LF control0; WindowsGitBash misleadingly accepts both. No project commands executed. Root check.sh is the only tracked .sh and default -text records CRLF; fix narrow entry without normalizing frozen SDK/package.",
+      "action": "Plan scripts/check.sh LF, exact .gitattributes exception, small committed regression script and root registrations/Ruff entries, QA actualLinux no-write stubbed orchestration and explicit source107/frozen83 lineage, docs/rules/localcommit. Preserve default -text and all82SDK/83oldpackage inputs, no whole test/native/network/TPM/browser execution.",
+      "plan_revision": 892,
+      "event_sequence": 2993,
+      "recorded_at_utc": "2026-12-15T09:36:25+00:00"
     }
   ],
   "scope_override_records": [
@@ -25173,7 +25394,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+  "visible_output_id": "continuous-hardening-visible-r896-20261215094300",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -28114,6 +28335,20 @@
       "at_utc": "2026-12-15T09:12:36+00:00",
       "assistant_body_sha256": "16a8edd50447a8e05342a4a8e65b20e57cae3e18db9ac3951d410abdb77930cf",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r896-20261215094300",
+      "task_id": "TASK-181",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r896-20261215094231",
+      "exploration_output_id": "continuous-hardening-explore-r896-20261215094231",
+      "plan_revision": 896,
+      "event_sequence": 2999,
+      "at_utc": "2026-12-15T09:43:00+00:00",
+      "assistant_body_sha256": "c29591b71d297d60b72d2eb1aee7f416c375d9e3e8e5f197ac3c619abc61a376",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -28383,9 +28618,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T09:12:06+00:00",
-  "master_backlog_plan_revision": 892,
-  "master_backlog_event_sequence": 2973,
+  "master_backlog_synced_at_utc": "2026-12-15T09:42:29+00:00",
+  "master_backlog_plan_revision": 896,
+  "master_backlog_event_sequence": 2994,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -29891,6 +30126,28 @@
         "REQ-180"
       ],
       "plan_revision": 892
+    },
+    {
+      "timestamp_utc": "2026-12-15T09:36:28+00:00",
+      "id": "F-POSIX-ENTRY-CRLF",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Confirmed after TASK180commit5705d2d: scripts/check.sh rawheader #!/bin/sh CRLF set-eu CRLF. Local GitBash stdin accepts bothCRLF/LF so first expected-failure model refused; do not infer Linux behavior. Actual Linux99 original approved QA Python3.12/exacthash and boot ran only2lines via /bin/sh: currentexit2 Illegal option CR; LFcontrol0. No project commands, config/network writes or full checks. Originalcoordinator0 logfile build/task181-prefix-1797326932603.log, public evidence build/task181-plan/prefix-before.json; SSHclosed. Need explicit LF exception without changing frozen83 bytes, meaningful actualshell/no-op orchestration/negative cases and portable policy regression.",
+      "covers": [
+        "REQ-181"
+      ],
+      "plan_revision": 893
+    },
+    {
+      "timestamp_utc": "2026-12-15T10:07:21+00:00",
+      "id": "V-TASK181-POSIX",
+      "kind": "V",
+      "kind_label": "validation",
+      "text": "Actual task181-posix-f500f71854 originalcoordinator0 log build/task181-posix-1797328912735.log. source-only portable5/QA6models0skips/Ruff/format/PSBashsyntax/source107/frozen83/history/72links; fixture-only separateGitindexautocrlftrue checkout87 byte-equal including83frozen inputs andLFshell, mainindexunchanged. Linux6cases actual2/0/0/7/1/1, max8252tracebytes/max177ms, originalWNOWAIT/group/EOF/closure before95FDs, all95closed, old92Windows41Linux finally exact. ApprovedPython3.12SHA6aadb.../boot, readonlyinstalled81sources, rootcontrolleddash0.5.12-6ubuntu5/coreutils9.4-3ubuntu6.3 before-finally context. Fixedsealedmemfd/emptyPATH/no-opfunctions/managertrue, no actualfullroot/native/network/TPM/npm/browser/formatter/build acceptance. QA7d22c527609c7c925660a2056014d570499cb108bd39eb6b7a5e5261d28e129b/audit221c5529586d5cf84836038785b1c85738ebaa05933463232d2c91b51068d497. InitialQA wronglyassumed attributesCRLF; corrected toactualexistingLF beforecohort. POSIX -s argument separator andfixedcombinedenv trace grammar explicitlychecked, no assertion/limit relaxation.",
+      "covers": [
+        "REQ-181"
+      ],
+      "plan_revision": 896
     }
   ],
   "pending_plan_update_sections": [],
@@ -30428,8 +30685,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "6f5e7b6594c56300ae8b6f69aff71029405cf427d217418395241236b1cc21c4",
-  "ready_task_output_plan_fingerprint": "6f5e7b6594c56300ae8b6f69aff71029405cf427d217418395241236b1cc21c4",
+  "exploration_output_plan_fingerprint": "43d130b0ba600d8e0326e80cd96acc45e91e7e6af88ec448069d48a4c9c7e5f0",
+  "ready_task_output_plan_fingerprint": "43d130b0ba600d8e0326e80cd96acc45e91e7e6af88ec448069d48a4c9c7e5f0",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

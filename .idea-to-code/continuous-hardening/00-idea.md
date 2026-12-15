@@ -1278247,6 +1278247,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278298,31 +1278299,32 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Accepted TASK179 actual fixed native filter/packet feasibility committed43c9dfe; production SDK has only empty WFP contracts, not typed bounded filter input. Complete this prerequisite before native/durable production execution.
+- Trigger: Actual Linux99 approved QA prefix probe confirms old CRLF check.sh exits2 on set-eu before any project command, LF control0. Local GitBash accepts both, so syntax/local-shell checks did not establish Linux launchability. TASK180 committed5705d2d.
 - Constraints:
-  - Preserve all81existingSDK and83dev21 frozen inputs, old copied archives/receipts/guards. Newmodule+test, exactlyone registration per root script; source105 differs from179source103 only those2rootinsertions and2newfiles.
-  - No filesystem/nativeDLL/socket/process/journal call during candidate construction/serialization/parse, no ownership/execution authority, no SDKoldmodule/metadata/controller/capsule/worker/schema changes or localnative.
+  - Preserve default raw-byte -text and all82SDK/83frozen package inputs, oldarchives/receipts/guards. Only scripts/check.sh gets explicit LF; no massnormalization, rootCMake/module moves or dependencies.
+  - No actual fullroot/native/network/TPM/browser/formatter/build commands. Remote source fixture has fixed shell functions for find/cmake/ctest/npm, manager=/bin/true, emptyPATH, no filesystem staging; actual controlflow only.
 - Planned Scope:
-  - Required Now: TASK180 REQ180 frozen dataclass UdpBlockCandidate with exact Windows lexical application path/expectedSHA256/canonicalunicastIPv4/intport, fixed dynamic BLOCK/ALE_AUTH_CONNECT_V4/UDP17/fourconditions/flags0/no-provider; strict canonicalJSON <=4096 and detached values.
-  - Deferred: Actual filter executor/approval targetpins/originalownership/journal/durableworker/capsule/package/nativeacceptance/globalkill-switch/controller/fullVPN/IPv6.
-  - What READY Will Cover: Eleven newSDK/test/QA/audit/rootcheck/externaldoc files; no existing81SDK or frozenmetadata edits.
+  - Required Now: TASK181 REQ181 narrow .gitattributes scripts/check.sh text eol=lf; normalize only thatscript and add portable committed entry regression once early in both roots plus2Ruff registrations each. Exact oldcommand bytes otherwise retained.
+  - Deferred: Full real root suite, dependencies/platform security clearance and MB4 filter/native/controller/fullVPN integration.
+  - What READY Will Cover: Nine attributes/root/test/QA/audit/docs/rules files, source107 (old105 with2rootdeltas plusselectedattributes/newtest), frozen83/history unchanged.
 - Options Considered:
-  - Option A: Expose arbitrary filter expressions/rawAppID blob/dynamic execution from JSON; rejected unbounded capability and ownership ambiguity.
-  - Option B: Extend old v1 empty-sublayer journal to accept filter candidate; rejected incompatible durable/native authorization and false activation.
-  - Option C: Separate inactive bounded typed candidate, reuse shared lexicalWindowsPath/strictJSON, strict no-effect negative/replay tests; selected.
+  - Option A: Claim syntax/GitBash success meansLinux works; rejected actualLinux counterexample.
+  - Option B: Normalize entire repo or change default -text; rejected frozenbyte/provenance disruption.
+  - Option C: One explicit LF exception plus portable regression/Git checkout proof and actualLinux shell orchestration with no-op tools; selected.
 - Decision:
-  - Chosen option: C, explicit data prerequisite with fixed policy and no authority.
-  - Decision reason: Encodes only the actually tested4condition subset, keeps bytehash/path expectations separate from BFE path identity and actualpins, preserves old schema and public activation gate.
-  - Rejected options: Callerfilterflags/layers/actions/protocols, implicitnativeprobe/approval, hash-as-physicalproof or journaladoption, frozen83 input edits and generic framework.
-  - Unverified items: Newmodule/tests/sourceaudit not yet executed; native executor, target ownership, journal integration/fullVPN remain unverified.
+  - Chosen option: C, narrow functional entry fix preserving unrelated frozen bytes.
+  - Decision reason: Corrects the actual failing POSIX input and ensures Windows checkout does not reintroduce CRLF; localbyte/Gitattributes checks plus realLinux controlflow challenge avoid false fulltest claims.
+  - Rejected options: Run whole native rootcheck locally after169unknown, realnetwork/hardware to validate shell formatting, normalize packageinputs, stash/reset or alter unrelatedfiles.
+  - Unverified items: LFsource/policy/regression/Gitcheckout/actualLinux6cases pending; full real suites and desktop/native/fullVPN remain unverified.
   - Decision adequacy:
-    - Alternatives checked: windows_finite_address.py frozenpurecandidate/strictcanonical replay pattern; private_storage.local_windows_path lexicalonly helper; json_contract.decode_json duplicate/depth/type guard; oldWfpJournalvalidate_intent fixedempty schema;179 nativeC4condition/provenance.
-    - Why selected path is better under current constraints: Smallresponsibility module and tests using existing sharedhelpers without rewriting frozen SDK or introducing network APIs.
-    - Not-proven-optimal boundary: Candidate bytes, expectedhash/path and equality do not prove private ACL/filecontent/process identity, nativeAppID, durableintent or cleanup authority.
+    - Alternatives checked: Exact5705d2d rootbytes/source105; onlytracked .sh check.sh;176rawbytepolicy; existing rootInvokeCheck/POSIXset-eu/testregistration patterns and original Linux GuardedProcess WNOWAIT/groupretirement.
+    - Why selected path is better under current constraints: Minimal fileexception, knowncommandbyte preservation exceptearlyregression+Rufflist entries, no remote fixture files/dependencies/globalchanges.
+    - Not-proven-optimal boundary: Fixture usesno-op manager/tools and virtualscriptroot, not actualcompiler/tests/browser/hardware. Linux system shell/root-controlled path execution is not immutable FD execution or live vulnerability clearance.
 - Verification Plan:
-  - Source-only: Newbehavior/type/subclass/tamper/path/Unicode/JSON/schema/canonical/bounds/detached replay/noeffect tests, oldempty-journal rejection, scoped Ruff/format, rootPS/Bash syntax, builder11, source105/frozen83/history and doclinks/indexbytes.
-  - Fixture-only: No new hostnative acceptance;179 unchanged actual fixture remains historical. New data operations audited afterimports with filesystem/DLL/socket/process/storage attempts0.
-- Required User Input: none; inactive prerequisite within authorized MB4.
+  - Source-only: Portable new regression and QA schema/source/delta/trace/bounds models, scopedRuff/format/PSsyntax/Bashsyntax, exact107/83/history/doclinks/indexbytes.
+  - Fixture-only: Temporary separate Gitindex with autocrlf=true checks LFentry and all83 rawcopiedinput bytes without touching realindex; actualLinux approvedcontext, pinned root-controlled shell/true+exactpackageversions and81installed QA sources,6cases oldprefix/default/allopts/failfast/missingmanager/invalidoption.
+  - Fixture-only: Source stdin via sealedanonymous memfd, emptyPATH/no-op functions and /bin/true only, originalbounded GuardedProcess/group closes before input readFDs; no host files written, old92Windows41Linux before/finally exact.
+- Required User Input: none; existing host/read/test authorization, no actual destructive commands.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278908,6 +1278910,13 @@ Canonical ensureASCII/sorted/compact JSON <=4096 exactbytes; strict shareddecode
 Eleven scoped files, meaningful new tests and rootregistrations onceeach, sourceQA no-effect audit and strictconsumer negatives,105sources equals179103 except2exactrootinsertions plus2newfiles; old81SDK and83frozen inputs/copiedhistoricalarchives remain exact. RootCMake structure unchanged. Builder11/Ruff/format/rootPSBashsyntax/docslinks/sourcehash/checkpoint/localcommit. NewworkingSDK82 not packaged/nativeaccepted; no native packet/globalkill-switch/IPv6/fullVPN/MB4 completion claim.
 
 | REQ-180 | Fixed bounded filter data contract | Typed4condition candidate canonical4096 replay | No arbitrarynativepolicy or authority | Elevenfiles/2newSDKtestsources | SharedlexicalJSONhelpers | Type/path/hash/schema/tamper/sideeffects refuse |512pathchars/4096bytes/depth16 | Old81SDK83frozen/history exact | No native resources created | No journal migration/adoption | Meaningful source/noeffect tests | Inactive source notfullVPN | source-only |
+
+### REQ-181 / MB-4 POSIX root launch portability
+Actual Linux current2lineprefix exit2 IllegaloptionCR, LF0; fix only scripts/check.sh LF with explicit /scripts/check.sh text eol=lf after default -text, preserve remainingattributes and all82SDK/83frozen bytes. Add scripts/check_entry_test.py portable byte/policy regressions, early call once per rootscript before nativechecks and include newtest in2Ruff argumentlists each. Baseline allothercommandtokens/order/options unchanged; PS retainsoriginalCRLF. NewQA exactsource107 equalsold105 exceptauthorized2rootdeltas plusattributes/newtestselection, hashes/copies/history preserved.
+Local Git separate temporaryindex/autocrlf=true checkout verifiesLFshell and raw83inputs; no realindex/stash/reset/untrackedlocal access or blanketnormalize. Newcommitted tests runwithoutGit/server/native prerequisites; rejectBOM/CR/nonUTF8/malformedheader/policywidening. Rootscriptonly thisknownLFexception, not genericallfiles text normalization.
+ActualLinux source fixture starts explicitapprovedQA Python3.12/exacthash/boot; readonly installed81SDK origins androot-controlled /bin/sh resolveddash and/bin/true withobservedselectedpackageversions/filehashesbefore/finally. Original GuardedProcess capturespublicsource via boundedstdin/whitelistedhashes into sealedanonymousmemfd, thenexecs fixed /bin/sh; no tmp/datafilesystem artifacts. EmptyPATH, fixed dirname/find/cmake/ctest/npm functions and manager=/bin/true ensureproject commands arenot executed. Sixbounded cases old2lineprefixfail2/newdefault0/alloptions0/failfast7/missingmanager1/invalidoption1; trace proves forwarding ofcriticalargs/env/earlytest/order/failstop ratherthan actualtestsuccess. Original WNOWAIT child/group andmemfd retirebefore explicitfileFDpinsrelease; exactnonzeroexitcodesnotzeroed. Output<=16384/case5s/input<=65536; no deadlinefallback or unknownretirementadoption. Independent selected92Windows41Linux before/finally equal andsource/frozen/toolcontextrechecks. Recordallskips/failures/fixtureboundaries, review/localcommit, thenresume MB4 filterintegration.
+
+| REQ-181 | POSIX root portability | Linuxold2/LF0, LFattribute/checkout,6no-op orchestration cases | No whole realroot or massnormalize | Ninefiles/knownrootexception | ExistingGuardedProcess/approvedQA+root-controlledOSshell | Wrongschema/source/trace/exit/attribute/bounds refuse |5scase/16384output/65536input |82SDK83frozen/history unchanged | Originalchildgroup beforeFDs | Nonzero/unknown neverzero | ActualLinux fixture/Gitcheckout | Notrealbuild/native/fullVPN | source-only, fixture-only |
 ## Design
 
 
@@ -1279033,6 +1279042,8 @@ Second correction: NonblockingFIONBIO for all fresh UDP probes; one sendto, sele
 Receipt correction: capture actual originalJob fields via fixed helper, do not derive APIcalled frommode. OriginalAPI always TerminateJobObject onclose, observedzero+emptybeforeclose establishes normal independently. Forcepath has no terminalengine witness; stdinEOF mayrace. Preserve provisionalaudit and new finalv2, no C/buildchange.
 
 TASK180/REQ180 inactive UdpBlockCandidate follows FiniteIpv4Address frozen data pattern, reuses lexical local_windows_path and strict decode_json. Four input fields exact types/path<=512 canonicalWindows .exe safeUTF8/hashlowernonzero64/IPv4canonicalunicast/portint; fixedkind/layer/action/protocol17/conditions4/dynamicTrue/flags0/providerNone. JSON sortedcompactensureASCII<=4096 exactreplay, constructor/output revalidate/classidentity/tamperreject/detacheddict. NoNativeIO/approval/ownership; dataexpectations notpins/processidentity/AppIDverification. Existing WfpJournal empty schema rejects candidate; no oldSDK/capsule/controller/package changes. SourceQA audits operationeffects afterimports and malformed consumers; newSDK82/current105 vsold81frozen83 exact except2rootregistrations/new2sources, archiveproof179historical. Rootsyntax/builder11/Ruff/format/doclinks/indexbytes/localcommit. No newnativepacket/fullVPN/globalkill-switch/IPv6 claim.
+
+TASK181/REQ181 fixes actual CRLF POSIXentry failure with one attributesLFexception. Preserve default-textdisabling/allfrozenSDKbytes; check.sh normalizedLF plus earlyregressioncall/Rufflists, PS onlysameadditions CRLFpreserved. Newportable scripts/check_entry_test.py noGit/serverdependency tests byte/policynegativecases. QA pins180source105/SDK82/frozen83/history, source107 withattrs/newtest+2rootdeltas. SeparateGIT_INDEX_FILE/readtree/addexplicit4files/autocrlf=true checkoutLFshell+83inputs, realindexunchanged/no deletion. ActualLinux no-hostfilewrites sourcefixture uses approved3.12/SHA/boot, installed81sourceorigins/FDCLOEXEC androot-controlledshell/true+selectedpkgversioncontextbefore/finally. OriginalGuardedProcess -I -S fixedhashwhitelist bootstrap boundedJSONstdin->sealedmemfd->/bin/sh publicsource; emptyPATH/fixednoopfunctions/managertrue/virtualargv0, sixcases observedprefix2/default0/allopts0/fail7/missing1/invalid1 andboundedtracechecks. Original WNOWAIT leader/group/memfd closurebeforeFDpins, no oldPID/native Windows orrealproject commands. Guards92_41/source/frozen/tool rechecks andexplicit fixtureonly/no-vuln/FDexec-guarantee limits; docs/rules/focusedlocalcommit thenresumeMB4.
 ## Implementation Plan
 
 
@@ -1307706,3 +1307717,37 @@ Done Criteria:
 Planned Verification:
 - source-only: python clients/desktop/test_windows_wfp_udp_intent.py; python .idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py --self-test; python scripts/build_desktop_test.py; scopedRuff/format/rootPSBashsyntax/source105/frozen83/history/docslinks/indexbytes.
 - source-only: operationaudithookafterimports plus explicittrap mocks prove intended dataonly paths, realsharedlexical/JSON helpers andoldjournal refusal; no hostnative orpacket acceptance.
+
+### TASK-181: Repair POSIX root check launch bytes and regression
+Covers: REQ-181
+Gate Status: READY
+Files:
+- .gitattributes
+- scripts/check.sh
+- scripts/check.ps1
+- scripts/check_entry_test.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task181_posix_entry.py
+- .idea-to-code/continuous-hardening/artifacts/task181-posix-entry-audit.json
+- docs/posix-check-entry.md
+- docs/development.md
+- docs/development-rules.md
+Execution Details:
+- Add narrowLFattributeexception, normalizecheck.sh andregisterearlyportablebyte/policy test plusRuffentries inbothroots, retainallothercommandbytes andPSCRLF/default-textpolicy.
+- ImplementQA source107/frozen83/history/strictmodels andseparateGitindexcheckout, actualLinuxfixednoop/memfd/originalGuardedProcess6caseorchestration underexplicittoolcontext/guardsfinally; neverrunrealrootcommands.
+- Checkoriginalresults/failures/FDorder/exitcodes/protectedfacts/docslinks, documentpolicyexception andfixturelimits, review/localcommit thenresumeMB4.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify actualprefix evidence build/task181-plan/prefix-before.json (Linux2/LF0,localGitBashboth0),5705d2d rootbytes and180sourceaudit,176attributesrule, rootInvokeCheck/set-eu registrations and originalGuardedProcess WNOWAIT/groupretirement. Test actualGitattr/checkout and actualLinuxsourcefixture.
+- Assumption Handling: Verify syntax/WinGitBash notLinuxlaunch proof; fixture no-op manager/tools notrealtests, versions/hashes notliveclearance, Linuxpath notimmutableFDexec. No sourcepackage normalization or fullVPN claim.
+- Scope Boundary: Verify ninefiles only, narrow LFexception/shellnormalization plusnewtest earlycall/Rufflists; retain default -text/PSrawCRLF/82SDK83frozen/currentmodulebytes. No fullroot/native/network/hardware/browser orhostfilesystemstaging.
+- Real Path / Mock Policy: Verify actualLinux /bin/sh reads old2lineprefix2/newLFsource6cases; fixed no-op functions,/bin/true/emptyPATH make dependenciesexplicit fixtures. OriginalGuardedProcess/memfd/FDpins/guards/exitcodesactual; no artifactprose as fullsuiteacceptance.
+- Regression Surface: Test portablebytes/policy positive/negative, exactrootdiff/source107/history, Gitautocrlftrue checkoutLF+83frozen rawbytes,6case trace/exit/order/env/failstop/bounds/unknownschema models; scopedRuff/format/rootPSBashsyntax/docs/index.
+- Security/Safety Notes: Verify privatecredentialsstdin/memory only; explicitapprovedLinuxQA/root-controlledshelltrue/pkgcontext and81installedsources, fixedhashstdin/sealedmemfd/nofilestaging, originalWNOWAITgroup beforeFDpins/noPIDADOPTION/unknownretry; old92_41finally andfrozen83 immutable.
+- Shortcut Risk Check: Verify no broad eol conversion, no realindex/stash/reset/cleanup/untrackedlocal, no true-as-realtestpass, no unsupportedWindowsnative/local169reuse, no count/timeout/guard relaxation andnonzeroexpectedcodes preserved.
+- Reviewer Must Verify: Verify Implementation Quality Contract andsmallerLFexception over repowidenormalization, actualLinux+Gitcheckout evidence/fixtureboundaries, commandbytesonlyauthorizeddeltas, source107/frozen83/tool/guardfinally, no rawinputcredentials and focusedlocalcommit.
+Done Criteria:
+- ActualLinuxCRLFprefixdefect fixedbyLFentry, explicitGitcheckoutpolicyretainsLF underautocrlftrue and83frozen inputsraw; portable regression/rootRuff+calls integrated, commandlogicotherwiseunchanged.
+- Source107/frozen83/history/delta/models/Ruff/format/syntax pass; actualLinux6fixturecases/trace/env/failstop/nonzeroexit/originalgroupFDorder/92_41finally/source/toolcontexts pass, no realtestsclaim.
+- Docs/rules/ledger/review/localcommit preservefailedprefix/localGitBashlimitation anddesktop/fullVPN remainingwork.
+Planned Verification:
+- source-only: python scripts/check_entry_test.py; python qa_task181_posix_entry.py --self-test; scopedRuff/format/PSBashsyntax/source107/frozen83/history/docslinks/indexbytes.
+- fixture-only: separatetempGitindexcheckoutautocrlftrue; actualLinuxapproved3.12/root-controlledshelltrue/81sources/memfd/originalgroups/6cases/guards92_41finally, explicitno actualformatter/compiler/tests/npm/network/TPM/browser execution.

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 integrated Windows lifecycle remains incomplete
-- Next gate: Inactive data contract scoped acceptance passed; production/native/durable filter integration and fullVPN remain unverified
+- Current focus: MB4 integrated Windows filter and network lifecycle incomplete
+- Next gate: Scoped Linux entrypoint repair passed; desktop native/durable filter integration and fullVPN remain unverified
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-180 REQ-180 requirements/acceptance matrix and implementation plan, same-agent mode/no separate supervisor/subagents. Native179 committed43c9dfe proves only fixedfixture; SDKemptyWFP lacks boundedcandidate. Elevenfiles newpuremodule/test/sharedlexicalJSON reuse, fixed4condition typed intent4096/path512, noIO/ownership/nativeapproval; rootregistrations onceeach/source105 versusold103 only2roots+2newfiles, all81SDK/83frozen/history preserved. Existing FiniteIpv4Address/local_windows_path/decode_json/WfpJournalempty patterns. Plannedcommands newunittests/QAauditednoeffect/oldjournalnegative/builder11/Ruff/format/rootPSBashsyntax/docs/source/index/localcommit. Stronginvalidtype/path/Unicode/schema/subclass/tamper/canonical/detached negatives; no package/native/controller/globalkill-switch/fullVPN claim. | REQ-180 |
-| Implementer | Implemented eleven scoped files for TASK-180 REQ-180. READY_TASK_OUTPUT_ID continuous-hardening-r892-20261215091209; PRE_EDIT_OK_ID continuous-hardening-preedit-r892-20261215092436. New clients/desktop/maskproxy_device/windows_wfp_udp_intent.py and test_windows_wfp_udp_intent.py, exactlyone rootregistration each, qa_task180_filter_intent.py/sourceaudit and five docs. Guarded apply IDs continuous-hardening-guarded-apply-r892-20261215091628, continuous-hardening-guarded-apply-r892-20261215092133 and continuous-hardening-guarded-apply-r892-20261215092436 cover all tracked edits; ignored generated QA/receipt use current scoped guard. Fixed4condition/canonical4096/path512+UTF16component bounds, strict types/subclass/forged/tamper/detached behavior, no operations/ownership authority and unchanged oldjournal. WorkingSDK82/source105, old81SDK/83frozen exact; no metadata/controller/native activation changes. | REQ-180 |
-| Validator | Validated TASK-180 REQ-180 with commands python clients/desktop/test_windows_wfp_udp_intent.py (17), python .idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py --self-test and default (4), python scripts/build_desktop_test.py (11), scoped Ruff check/format, PowerShell Parser and bash -n scripts/check.sh. No skips. python build/task180-final-check.py verifies105sources/82working/old81SDK83frozen/archivecopies/exact2rootinsertions/rawlineendings/210doclinks. Actual coldafterimport data operations audit0, stat/lstat/resolve/exists/open/DLL/socket/Popen/SQLite traps0;7syntheticguards separate,8malformed/tamper/detached/oldemptyjournal rejects. Canonicale86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. QAc608550e757c2ffbfd461902675cdadda6af92348b2abba118cd72393328545f/auditdcd4b7ea0aea5fda237d99c71930e53af3db4e4325ef272efbdb715de47c324e. source-only, no installed/native/remote/fullroot/fullVPN claim. | REQ-180 |
-| Reviewer | Reviewed TASK-180 REQ-180 Implementation Quality Contract by same-agent review, no independent acceptance claimed. Considered the obvious better alternative: a smaller, simpler separate frozen data candidate reusing lexicalWindowsPath/strictJSON over a generic filter executor or migration of emptyjournal; selected that. Inspected source/test/rootdiff and docs: fixed4condition/BLOCK/v4/UDP17/dynamicflags0/providerNone, no arbitraryexpression/native call/ownership authority, strict canonical4096 and detachedvalues, class/type/forged/missingfield/tamper negatives. UTF16unit counting avoids lazycodec filesystem import. Cold operationaudits0 and explicitresource traps0, separate7synthetic challenges, oldjournal stillrefuses candidate. Source105 only2rootinsertions+2newfiles versus179103; old81SDK/83frozen/copiedarchives unchanged and runtimeJSON included ininventory. Alltrackedchanges guardedapply. Actual17/4/11checks/root syntax/210links pass; fullroot/installed/nativefilter/nativeownership/IPv6/globalkill-switch/fullVPN remain open. CurrentSDK82 notnewdev21archive, datahash/path notactualruntimeproof; commitfocus and continue MB4. | REQ-180 |
+| Planner | Planned TASK-181 REQ-181 requirements/acceptance matrix/implementationplan, same-agent mode/no separate supervisor/subagent. ActualLinux99 oldprefix2/LF0 versusWinGitBashboth0 establishes defect; ninefiles narrowLFexception/check.sh normalization, earlycommitted portabletest/Ruffregistrations, source107 old105+attrs/newtest/2rootdeltas with82SDK83frozen immutable. ExistingGuardedProcess WNOWAIT/group and approvedLinux3.12/SHA/boot/installed81source patterns; root-controlledshell/true/selectpkgcontextbefore-finally. SeparatetempGitindexcheckoutautocrlftrue/83rawinputs, actualLinux stdin/sealedmemfd/emptyPATH/fixednoopfunctions/managertrue/6cases originalboundedgroupFDorder/92_41finally. No actualroot/native/network/TPM/browser/builds orhostfilewrites; fixturetrace provesonlyorchestration. Plannedsource/models/Ruff/format/syntax/Git/actualLinux/docs/index/localcommit thenresumeMB4. | REQ-181 |
+| Implementer | Implemented nine scoped files for TASK-181 REQ-181. READY_TASK_OUTPUT_ID continuous-hardening-r896-20261215094231; PRE_EDIT_OK_ID continuous-hardening-preedit-r896-20261215100720. Narrow .gitattributes LFexception, scripts/check.sh normalizedLF and bothroots early scripts/check_entry_test.py/Ruffregistrations, QA/audit and docs/rules. Guarded applies continuous-hardening-guarded-apply-r896-20261215094410, continuous-hardening-guarded-apply-r896-20261215100423 and continuous-hardening-guarded-apply-r896-20261215100720 cover alltracked edits; ignoredQA/receipt scopedguard. ActualLinux no-write sourcefixture sealedmemfd/emptyPATH/no-opfunctions/managertrue, source107/frozen83/history/exactrootdeltas and separateGitindexcheckout. Original6 bounded childgroups before95FDs; allactualexit/closurefields, no mode-to-zero. No SDK/controller/package/native/network/hardware/globalpolicy changes or fullrootclaim. | REQ-181 |
+| Validator | Validated TASK-181 REQ-181 with python scripts/check_entry_test.py (5), python .idea-to-code/continuous-hardening/artifacts/qa_task181_posix_entry.py --self-test (6), scoped Ruff check/format and PS/Bashsyntax. Fixture-only actualLinux task181-posix-f500f71854 coordinator0: observed2/0/0/7/1/1 acrossoldprefix/default/allopts/failfast/missing/invalid; max8252bytes/177ms, strictargs/env/order/failstop, originalWNOWAIT/EOF/closed before95readonlyFDs allclosed, selectedrootcontrolledtool/version/source81contextsamebefore-finally. SeparateGitindexautocrlftrue actualcheckout87 including83frozen allbytesmatch/mainindexunchanged. python build/task181-final-check.py confirms107sources/82SDK/frozen83/history/2executedcodeAST/72links/old92_41exact. QA7d22c527609c7c925660a2056014d570499cb108bd39eb6b7a5e5261d28e129b/audit221c5529586d5cf84836038785b1c85738ebaa05933463232d2c91b51068d497. Source/fixture scope only, no actualfullroot/native/TPM/network/npm/browser/build orOSsyscall-writeaudit/fullVPN acceptance. | REQ-181 |
+| Reviewer | Reviewed TASK-181 REQ-181 Implementation Quality Contract by same-agent review, no independent check claimed. Considered the obvious better alternative: a smaller, simpler one-file LF exception over broad repository normalization; selected this and preserved default -text/82SDK/83frozen bytes. Inspected actual README/CI invocation sh scripts/check.sh, normalized rootcommand-byte delta, earlyportabletest/Ruff registrations and PSCRLF, existingCMake/module structure unchanged. ActualLinux evidence oldprefix2/LFflow0 avoids misleading WinGitBash/syntax; exact6case traces/args/env/failstop/nonzero codes distinguish no-op fixture from actualchecks. OriginalWNOWAIT owner/EOF/closure before95readonlyFDs, tool/source hashes/rootpermissions/selectedversionsbefore-finally, old92_41 andsource107/frozen83/history verified. TemporaryGitindex actualautocrlftrue checkout87 rawmatch andrealindexunchanged, no untrackedlocal/reset/cleanup. 5portable/6QA models/Ruff/syntax/72links and2executedAST pass. No fullroot/CI run, no native/network/TPM/browser/build/OSwriteaudit/livevulnerability orimmutableFDexec claim; MB4fullVPN stillopen. Focusedlocalcommit thencontinuefilterintegration. | REQ-181 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -16076,4 +16076,110 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK180 bounded inactive fixed UDP filtering candidate: REQ-180: pure UdpBlockCandidate, new tests, root registrations, source105 audit and external docs; working SDK82 without changing old81SDK/83 frozen package.; verified: source-only: 17 unit tests, 4 QA models, 11 builder tests, no skips. Ruff/format/root PS and Bash syntax/210links/source105/exact root delta/frozen83/history pass. Cold after-import data operations audit0, resource traps0, separate7synthetic challenges; canonical e86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. No native/installed/fullroot/fullVPN acceptance.; gate: pass
 - Covers: REQ-180
+
+### 2026-12-15T09:36:25+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r892-20261215093625: new-related-scope TASK181 fix confirmed CRLF POSIX root check entry and add scoped LF policy regression
+
+### 2026-12-15T09:36:27+00:00 - requirement-add
+
+- Detail: REQ-181: Restore Linux root check entry: current CRLF set-eu fails actual /bin/sh before any project check. Narrow scripts/check.sh LF attribute exception, preserve default raw-byte policy and frozen SDK/package, add portable regression and rootcheck/Ruff registration. Verify real Linux old-prefix failure/LF success plus exact shell orchestration with no-write stubs and /bin/true, default/all-options/failfast/missing-python/invalid-option; original bounded process groups/known shell/tool context/guards before-finally. Source107 equals old105 except authorized2root deltas plus policy/test selection. No actual fullroot/native/network/TPM/browser/build acceptance or production activation.
+- Covers: REQ-181
+
+### 2026-12-15T09:36:28+00:00 - record-F
+
+- Detail: F-POSIX-ENTRY-CRLF: Confirmed after TASK180commit5705d2d: scripts/check.sh rawheader #!/bin/sh CRLF set-eu CRLF. Local GitBash stdin accepts bothCRLF/LF so first expected-failure model refused; do not infer Linux behavior. Actual Linux99 original approved QA Python3.12/exacthash and boot ran only2lines via /bin/sh: currentexit2 Illegal option CR; LFcontrol0. No project commands, config/network writes or full checks. Originalcoordinator0 logfile build/task181-prefix-1797326932603.log, public evidence build/task181-plan/prefix-before.json; SSHclosed. Need explicit LF exception without changing frozen83 bytes, meaningful actualshell/no-op orchestration/negative cases and portable policy regression.
+- Covers: REQ-181
+
+### 2026-12-15T09:42:29+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T09:42:29+00:00 - role-planner
+
+- Detail: Planned TASK-181 REQ-181 requirements/acceptance matrix/implementationplan, same-agent mode/no separate supervisor/subagent. ActualLinux99 oldprefix2/LF0 versusWinGitBashboth0 establishes defect; ninefiles narrowLFexception/check.sh normalization, earlycommitted portabletest/Ruffregistrations, source107 old105+attrs/newtest/2rootdeltas with82SDK83frozen immutable. ExistingGuardedProcess WNOWAIT/group and approvedLinux3.12/SHA/boot/installed81source patterns; root-controlledshell/true/selectpkgcontextbefore-finally. SeparatetempGitindexcheckoutautocrlftrue/83rawinputs, actualLinux stdin/sealedmemfd/emptyPATH/fixednoopfunctions/managertrue/6cases originalboundedgroupFDorder/92_41finally. No actualroot/native/network/TPM/browser/builds orhostfilewrites; fixturetrace provesonlyorchestration. Plannedsource/models/Ruff/format/syntax/Git/actualLinux/docs/index/localcommit thenresumeMB4.
+- Covers: REQ-181
+
+### 2026-12-15T09:42:31+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r896-20261215094231
+
+### 2026-12-15T09:42:32+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-181; ready_output=continuous-hardening-r896-20261215094231
+
+### 2026-12-15T09:43:00+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r896-20261215094300 for TASK-181
+
+### 2026-12-15T09:43:01+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r896-20261215094301: agent owns TASK-181
+
+### 2026-12-15T09:43:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r896-20261215094302 for TASK-181
+
+### 2026-12-15T09:44:09+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r896-20261215094409 for TASK-181
+
+### 2026-12-15T09:44:10+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-181: .gitattributes, scripts/check.ps1, scripts/check.sh, scripts/check_entry_test.py
+
+### 2026-12-15T10:04:23+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r896-20261215100423 for TASK-181
+
+### 2026-12-15T10:04:24+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-181: docs/development-rules.md, docs/development.md, docs/posix-check-entry.md
+
+### 2026-12-15T10:07:20+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r896-20261215100720 for TASK-181
+
+### 2026-12-15T10:07:20+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-181: docs/posix-check-entry.md
+
+### 2026-12-15T10:07:21+00:00 - record-V
+
+- Detail: V-TASK181-POSIX: Actual task181-posix-f500f71854 originalcoordinator0 log build/task181-posix-1797328912735.log. source-only portable5/QA6models0skips/Ruff/format/PSBashsyntax/source107/frozen83/history/72links; fixture-only separateGitindexautocrlftrue checkout87 byte-equal including83frozen inputs andLFshell, mainindexunchanged. Linux6cases actual2/0/0/7/1/1, max8252tracebytes/max177ms, originalWNOWAIT/group/EOF/closure before95FDs, all95closed, old92Windows41Linux finally exact. ApprovedPython3.12SHA6aadb.../boot, readonlyinstalled81sources, rootcontrolleddash0.5.12-6ubuntu5/coreutils9.4-3ubuntu6.3 before-finally context. Fixedsealedmemfd/emptyPATH/no-opfunctions/managertrue, no actualfullroot/native/network/TPM/npm/browser/formatter/build acceptance. QA7d22c527609c7c925660a2056014d570499cb108bd39eb6b7a5e5261d28e129b/audit221c5529586d5cf84836038785b1c85738ebaa05933463232d2c91b51068d497. InitialQA wronglyassumed attributesCRLF; corrected toactualexistingLF beforecohort. POSIX -s argument separator andfixedcombinedenv trace grammar explicitlychecked, no assertion/limit relaxation.
+- Covers: REQ-181
+
+### 2026-12-15T10:07:58+00:00 - role-implementer
+
+- Detail: Implemented nine scoped files for TASK-181 REQ-181. READY_TASK_OUTPUT_ID continuous-hardening-r896-20261215094231; PRE_EDIT_OK_ID continuous-hardening-preedit-r896-20261215100720. Narrow .gitattributes LFexception, scripts/check.sh normalizedLF and bothroots early scripts/check_entry_test.py/Ruffregistrations, QA/audit and docs/rules. Guarded applies continuous-hardening-guarded-apply-r896-20261215094410, continuous-hardening-guarded-apply-r896-20261215100423 and continuous-hardening-guarded-apply-r896-20261215100720 cover alltracked edits; ignoredQA/receipt scopedguard. ActualLinux no-write sourcefixture sealedmemfd/emptyPATH/no-opfunctions/managertrue, source107/frozen83/history/exactrootdeltas and separateGitindexcheckout. Original6 bounded childgroups before95FDs; allactualexit/closurefields, no mode-to-zero. No SDK/controller/package/native/network/hardware/globalpolicy changes or fullrootclaim.
+- Covers: REQ-181
+
+### 2026-12-15T10:07:59+00:00 - role-validator
+
+- Detail: Validated TASK-181 REQ-181 with python scripts/check_entry_test.py (5), python .idea-to-code/continuous-hardening/artifacts/qa_task181_posix_entry.py --self-test (6), scoped Ruff check/format and PS/Bashsyntax. Fixture-only actualLinux task181-posix-f500f71854 coordinator0: observed2/0/0/7/1/1 acrossoldprefix/default/allopts/failfast/missing/invalid; max8252bytes/177ms, strictargs/env/order/failstop, originalWNOWAIT/EOF/closed before95readonlyFDs allclosed, selectedrootcontrolledtool/version/source81contextsamebefore-finally. SeparateGitindexautocrlftrue actualcheckout87 including83frozen allbytesmatch/mainindexunchanged. python build/task181-final-check.py confirms107sources/82SDK/frozen83/history/2executedcodeAST/72links/old92_41exact. QA7d22c527609c7c925660a2056014d570499cb108bd39eb6b7a5e5261d28e129b/audit221c5529586d5cf84836038785b1c85738ebaa05933463232d2c91b51068d497. Source/fixture scope only, no actualfullroot/native/TPM/network/npm/browser/build orOSsyscall-writeaudit/fullVPN acceptance.
+- Covers: REQ-181
+
+### 2026-12-15T10:08:50+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-181 REQ-181 Implementation Quality Contract by same-agent review, no independent check claimed. Considered the obvious better alternative: a smaller, simpler one-file LF exception over broad repository normalization; selected this and preserved default -text/82SDK/83frozen bytes. Inspected actual README/CI invocation sh scripts/check.sh, normalized rootcommand-byte delta, earlyportabletest/Ruff registrations and PSCRLF, existingCMake/module structure unchanged. ActualLinux evidence oldprefix2/LFflow0 avoids misleading WinGitBash/syntax; exact6case traces/args/env/failstop/nonzero codes distinguish no-op fixture from actualchecks. OriginalWNOWAIT owner/EOF/closure before95readonlyFDs, tool/source hashes/rootpermissions/selectedversionsbefore-finally, old92_41 andsource107/frozen83/history verified. TemporaryGitindex actualautocrlftrue checkout87 rawmatch andrealindexunchanged, no untrackedlocal/reset/cleanup. 5portable/6QA models/Ruff/syntax/72links and2executedAST pass. No fullroot/CI run, no native/network/TPM/browser/build/OSwriteaudit/livevulnerability orimmutableFDexec claim; MB4fullVPN stillopen. Focusedlocalcommit thencontinuefilterintegration.
+- Covers: REQ-181
+
+## TASK181 POSIX root launch portability repaired (gate: pass)
+
+- Timestamp: 2026-12-15T10:08:51+00:00
+- Delivered: REQ-181: narrow LF attributes exception/check.sh fix, portable regression/root registrations and QA/docs/rules; all other frozen SDK/package bytes preserved.
+- Verified: source-only: 5 portable tests, 6 QA models, Ruff/format/PS and Bash syntax, source107/82SDK/frozen83/history/72links. fixture-only: actual Linux original coordinator0/6case exits2,0,0,7,1,1, bounded traces/args/env/failstop/original groups before95FDs allclosed/old92_41same; separateGitindex autocrlf=true checkout87 byteequal incl83frozen inputs/mainindexunchanged. No actual fullroot/CI/native/network/TPM/npm/browser/build/fullVPN acceptance.
+- Next: Commit reviewed entrypoint milestone locally, then resume MB4 fixed filter ownership/execution integration after inspecting existing WFP original-owner and ABI patterns; no public network activation or frozen package overwrite.
+- Covers: REQ-181
+
+### Verification - TASK181 POSIX root launch portability repaired (gate: pass)
+
+- Timestamp: 2026-12-15T10:08:51+00:00
+- Verified: source-only: 5 portable tests, 6 QA models, Ruff/format/PS and Bash syntax, source107/82SDK/frozen83/history/72links. fixture-only: actual Linux original coordinator0/6case exits2,0,0,7,1,1, bounded traces/args/env/failstop/original groups before95FDs allclosed/old92_41same; separateGitindex autocrlf=true checkout87 byteequal incl83frozen inputs/mainindexunchanged. No actual fullroot/CI/native/network/TPM/npm/browser/build/fullVPN acceptance.
+- Covers: REQ-181
+
+### 2026-12-15T10:08:51+00:00 - checkpoint
+
+- Detail: TASK181 POSIX root launch portability repaired: REQ-181: narrow LF attributes exception/check.sh fix, portable regression/root registrations and QA/docs/rules; all other frozen SDK/package bytes preserved.; verified: source-only: 5 portable tests, 6 QA models, Ruff/format/PS and Bash syntax, source107/82SDK/frozen83/history/72links. fixture-only: actual Linux original coordinator0/6case exits2,0,0,7,1,1, bounded traces/args/env/failstop/original groups before95FDs allclosed/old92_41same; separateGitindex autocrlf=true checkout87 byteequal incl83frozen inputs/mainindexunchanged. No actual fullroot/CI/native/network/TPM/npm/browser/build/fullVPN acceptance.; gate: pass
+- Covers: REQ-181
 

@@ -5,6 +5,11 @@
 > Full VPN and MB-4 remain incomplete; historical results retain their scope.
 > See [dev21 installation evidence](desktop-package-dev21.md).
 
+TASK181 / REQ181 修复Linux根入口CRLF导致set-eu退出2的问题：只有check.sh设置
+LF属性例外，旧83项冻结包输入仍原字节；便携回归5项和QA6项通过。真实Linux6个
+有界分支及Git自动换行检出验证通过，但编译/测试/npm/网络/硬件为明确空操作，
+不是完整根检查通过。见[入口修复与证据边界](posix-check-entry.md)。
+
 TASK180 / REQ180 工作源码新增纯数据UdpBlockCandidate，固定程序路径/预期哈希/
 IPv4 UDP四条件及动态BLOCK，严格4096字节规范重放；17项测试/4项QA/11项构建
 模型通过，数据操作审计效果尝试0。工作SDK82尚未打包，旧安装SDK81/冻结83输入

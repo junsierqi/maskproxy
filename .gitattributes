@@ -2,3 +2,5 @@
 # -text disables newline conversion, while ordinary text diffs remain available.
 * -text
 *.png binary
+# Keep the POSIX entry executable across Windows and Linux checkouts.
+/scripts/check.sh text eol=lf
