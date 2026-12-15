@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T11:03:49+00:00",
+  "updated_at_utc": "2026-12-15T11:32:38+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r909-20261215105245",
-  "exploration_output_plan_revision": 909,
-  "exploration_output_at_utc": "2026-12-15T10:52:45+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+  "exploration_output_plan_revision": 916,
+  "exploration_output_at_utc": "2026-12-15T11:26:40+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r909-20261215105245",
-  "ready_task_output_plan_revision": 909,
-  "ready_task_output_at_utc": "2026-12-15T10:52:45+00:00",
-  "current_focus": "MB4 incomplete; production runtime owner/staging/durable lifecycle next, original tests monitored.",
-  "next_gate": "Production source/test/native owned-target contract before filter/controller integration.",
+  "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+  "ready_task_output_plan_revision": 916,
+  "ready_task_output_at_utc": "2026-12-15T11:26:40+00:00",
+  "current_focus": "MB4 remains incomplete; actual RuntimeStage component acceptance next anddurable owned-target lifecycle after.",
+  "next_gate": "Actual new stage resource/identity/lifetime before durable/filter/controller integration.",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2189,6 +2189,18 @@
       "covers": [
         "REQ-184"
       ]
+    },
+    {
+      "name": "TASK-185 create-only approved runtime stage source",
+      "timestamp_utc": "2026-12-15T11:32:38+00:00",
+      "event_sequence": 3107,
+      "delivered": "RuntimeStage/source111/SDK84 fixed privatecopy/profile-before-probes/originalresource lifecycle/childaffiliation/terminalunknown withtests/QA/docs. Old81SDK/frozen83/history untouched; preliminaryaudit preserved andfinalv2 distinct.",
+      "verified": "source-only: product26+QA3=29/0skips, entry5/builder11/Ruff/format/PSBashsyntax, final-check executed3sources/source111/frozen83/history/rootbytes/preliminary/historyplan/docs124links pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d. Actual newcomponent native/install84/fullVPN nottested.",
+      "next": "Inspect exact files/secrets/index bytes/localcommit, then actual approved85 RuntimeStage normal and suspended-abort originalchild/channel/identity/pin lifetime validation; no filter/controller activation.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-185"
+      ]
     }
   ],
   "blocks": [
@@ -3502,10 +3514,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T10:52:38+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-185",
+      "description": "MB-4 product create-only finite approved Windows runtime stage with original ownership/terminal unknown; no deletion or activation",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T11:08:16+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 909,
-  "event_sequence": 3068,
+  "plan_revision": 916,
+  "event_sequence": 3108,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6162,6 +6181,26 @@
           "REQ-184"
         ],
         "plan_revision": 909
+      },
+      {
+        "timestamp_utc": "2026-12-15T11:08:21+00:00",
+        "event_sequence": 3071,
+        "role": "planner",
+        "evidence": "TASK-185 REQ-185 requirements and acceptance matrix; same-agent mode/no separate supervisor/subagent. New finite create-only RuntimeStage using existing ApprovedRuntime/privatehelpers/pins; strong originalowners beforeinit, bounded parent32/copy64MiB/free256MiB, originalchild affiliation/childfirstclose andterminal unknown/no retry. Source-only explicitfake native tests, source111/SDK84/frozen83 lineage; actualnative/installed/durable/filter/controller/fullVPN remain open.",
+        "covers": [
+          "REQ-185"
+        ],
+        "plan_revision": 913
+      },
+      {
+        "timestamp_utc": "2026-12-15T11:26:38+00:00",
+        "event_sequence": 3092,
+        "role": "planner",
+        "evidence": "TASK-185 REQ-185 requirements and acceptance matrix refreshed for security scope correction, same-agent/no separate supervisor or subagent. Both canonical paths below original token profile before targetprobes; original WindowsSecurity registered beforeinit and existing process-local security pending guard retains stage/firsterror on nestedunknown. Preserve preliminary23models/audit/copiedsources; distinct v2finalaudit andnewnegative tests required. Tenfiles/SDK84/source111/frozen83 unchangedcounts, no native activation. Planninghelper leadingblank handling corrected without historical content or skill changes.",
+        "covers": [
+          "REQ-185"
+        ],
+        "plan_revision": 916
       }
     ],
     "implementer": [
@@ -8245,6 +8284,16 @@
           "REQ-184"
         ],
         "plan_revision": 909
+      },
+      {
+        "timestamp_utc": "2026-12-15T11:32:35+00:00",
+        "event_sequence": 3104,
+        "role": "implementer",
+        "evidence": "Implemented ten scoped files TASK-185 REQ-185 including RuntimeStage/test, exact two rootinsertions, QA/preliminary/finalv2audit anddocs. READY_TASK_OUTPUT_ID continuous-hardening-r916-20261215112640; PRE_EDIT_OK_ID continuous-hardening-preedit-r916-20261215113034; source guard15112808, ignoredQA/v2 guard15112909. All tracked source/test/root/docs changes guarded-apply; first r913 guards preserve initial implementation before r916 security correction. New module composes original profile/privateapproval/pins, exclusive boundedcopy/strongoriginalregistry/childaffiliation/terminalunknown. Both token-profile scopes beforeprobes andexisting securityregistry nestedunknown retention added after code review. Preliminary23model audit/copiedsources immutable; finalv2 a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d covers corrected source111/SDK84/frozen83.",
+        "covers": [
+          "REQ-185"
+        ],
+        "plan_revision": 916
       }
     ],
     "validator": [
@@ -10117,6 +10166,16 @@
           "REQ-184"
         ],
         "plan_revision": 909
+      },
+      {
+        "timestamp_utc": "2026-12-15T11:32:36+00:00",
+        "event_sequence": 3105,
+        "role": "validator",
+        "evidence": "Validated TASK-185 REQ-185 source-only: final product26 plus QA3 actual29 zero skips, API/root duplication negatives and source111/workingSDK84/old81/frozen83/history. Meaningful tinycopy/hash/shortwrite/fsync/capacity31-32/freefloor/cancellation/init/closeunknown/strongGC/firsterror/originalchild identity anddependency tests; profile-before-probes andnestedsecurity-unknown no-release/no-retry negatives. Explicit fake profile/ACL/approval/pins/nativeidentity, WinDLL/Popen attempted0 asserted pertest. No actual newcomponent native call. Entry5/builder11/scopedRuff/format/PSBashsyntax and final-check124doclinks/executedQA-module-test bytes/preliminarycopy andhistoricalnonblankplan pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d; actual staged/native/install84/fullVPN unverified.",
+        "covers": [
+          "REQ-185"
+        ],
+        "plan_revision": 916
       }
     ],
     "reviewer": [
@@ -11959,6 +12018,16 @@
           "REQ-184"
         ],
         "plan_revision": 909
+      },
+      {
+        "timestamp_utc": "2026-12-15T11:32:37+00:00",
+        "event_sequence": 3106,
+        "role": "reviewer",
+        "evidence": "TASK-185 REQ-185 Implementation Quality Contract: same-agent review of complete module/test/QA/rootdiff/docs andfixedlineage. Considered the obvious better alternative: a smaller, simpler new bounded context composing original approvals/pins instead of mutablecache/genericinstaller/adoption; selected. Profile security original registered beforeinit, both scopes before targetprobes; originalresources beforeeachacquisition, exactsixfile code manifest/hash andprivatecreate/readpins, 32parent/64MiB/256MiB constraints. Reader/writer/scanner unknowns andfirsterror retained; targetApproval closes exact originalchild/channel beforetarget/source/root/ancestor pins, no unknown retry/delete. Affiliation retains before actual freshpath identity query. Corrected pre-profile sourceancestor probe gap with refreshedscope/READY andnewnegatives; old preliminary audit retained andv2 proves onlynewmodule/test differ. Fake native evidence not actual runtime; copiedQA184 is separate historical proof. Privatepaths not hostile same-account sandbox; finite space observations notreservations, no durable targetcleanup/controller/filter/fullVPN. Workflow finding resolved: helper extraction kept leading ImplementationPlan newlines that bundle regex already preserves, causing earlier blank duplication; lstrip extracted prefix fixes helper, linear historic nonblank equality passes and currentdiff70/20, no skill change/historical normalization. Focused localcommit thenactual component normal/abort native proof.",
+        "covers": [
+          "REQ-185"
+        ],
+        "plan_revision": 916
       }
     ],
     "closer": []
@@ -11966,33 +12035,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3056,
+  "exploration_output_event_sequence": 3093,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3057,
+  "ready_task_output_event_sequence": 3094,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r838-20261215044740",
-      "timestamp_utc": "2026-12-15T04:47:40+00:00",
-      "plan_revision": 838,
-      "event_sequence": 2800,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-172"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r841-20261215053328",
-      "timestamp_utc": "2026-12-15T05:33:28+00:00",
-      "plan_revision": 841,
-      "event_sequence": 2809,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-172"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r846-20261215060414",
       "timestamp_utc": "2026-12-15T06:04:14+00:00",
@@ -12190,15 +12237,37 @@
         "TASK-184"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r913-20261215110823",
+      "timestamp_utc": "2026-12-15T11:08:23+00:00",
+      "plan_revision": 913,
+      "event_sequence": 3073,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-185"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r916-20261215112640",
+      "timestamp_utc": "2026-12-15T11:26:40+00:00",
+      "plan_revision": 916,
+      "event_sequence": 3094,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-185"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-184",
-  "current_task_entered_at_utc": "2026-12-15T10:52:46+00:00",
-  "current_task_event_sequence": 3058,
-  "current_task_ready_output_id": "continuous-hardening-r909-20261215105245",
+  "current_task_id": "TASK-185",
+  "current_task_entered_at_utc": "2026-12-15T11:26:41+00:00",
+  "current_task_event_sequence": 3095,
+  "current_task_ready_output_id": "continuous-hardening-r916-20261215112640",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T11:03:49+00:00",
-  "current_task_closure_event_sequence": 3068,
+  "current_task_closed_at_utc": "2026-12-15T11:32:38+00:00",
+  "current_task_closure_event_sequence": 3108,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -14069,22 +14138,32 @@
       "event_sequence": 3068,
       "entry_event_sequence": 3058,
       "ready_task_output_id": "continuous-hardening-r909-20261215105245"
+    },
+    {
+      "task_id": "TASK-185",
+      "status": "verified",
+      "reason": "checkpoint TASK-185 create-only approved runtime stage source: RuntimeStage/source111/SDK84 fixed privatecopy/profile-before-probes/originalresource lifecycle/childaffiliation/terminalunknown withtests/QA/docs. Old81SDK/frozen83/history untouched; preliminaryaudit preserved andfinalv2 distinct.",
+      "next": "Inspect exact files/secrets/index bytes/localcommit, then actual approved85 RuntimeStage normal and suspended-abort originalchild/channel/identity/pin lifetime validation; no filter/controller activation.",
+      "timestamp_utc": "2026-12-15T11:32:38+00:00",
+      "event_sequence": 3108,
+      "entry_event_sequence": 3095,
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r909-20261215110240",
-  "pre_edit_plan_revision": 909,
-  "pre_edit_at_utc": "2026-12-15T11:02:40+00:00",
-  "pre_edit_event_sequence": 3062,
-  "pre_edit_task_id": "TASK-184",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r916-20261215113034",
+  "pre_edit_plan_revision": 916,
+  "pre_edit_at_utc": "2026-12-15T11:30:34+00:00",
+  "pre_edit_event_sequence": 3102,
+  "pre_edit_task_id": "TASK-185",
   "pre_edit_files": [
     "docs/development.md",
     "docs/security.md",
-    "docs/windows-owned-runtime-paths.md"
+    "docs/windows-runtime-stage.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r909-20261215105245",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r909-20261215105245",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r916-20261215112640",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -19229,6 +19308,186 @@
       "plan_revision": 909,
       "event_sequence": 3062,
       "at_utc": "2026-12-15T11:02:40+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r913-20261215110853",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py",
+        "clients/desktop/test_windows_runtime_stage.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task185_runtime_stage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit.json",
+        "docs/windows-runtime-stage.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3077,
+      "at_utc": "2026-12-15T11:08:53+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r913-20261215111257",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3078,
+      "at_utc": "2026-12-15T11:12:57+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r913-20261215111534",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_runtime_stage.py",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3080,
+      "at_utc": "2026-12-15T11:15:34+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r913-20261215111635",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_runtime_stage.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3082,
+      "at_utc": "2026-12-15T11:16:35+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r913-20261215111814",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py",
+        "clients/desktop/test_windows_runtime_stage.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3084,
+      "at_utc": "2026-12-15T11:18:14+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r913-20261215111950",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_runtime_stage.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3086,
+      "at_utc": "2026-12-15T11:19:50+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r913-20261215112325",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-runtime-stage.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3088,
+      "at_utc": "2026-12-15T11:23:25+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r916-20261215112710",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py",
+        "clients/desktop/test_windows_runtime_stage.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task185_runtime_stage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit.json",
+        ".idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit-v2.json",
+        "docs/windows-runtime-stage.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+      "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+      "visible_output_id": "continuous-hardening-visible-r916-20261215112707",
+      "plan_revision": 916,
+      "event_sequence": 3098,
+      "at_utc": "2026-12-15T11:27:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r916-20261215112808",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py",
+        "clients/desktop/test_windows_runtime_stage.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+      "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+      "visible_output_id": "continuous-hardening-visible-r916-20261215112707",
+      "plan_revision": 916,
+      "event_sequence": 3099,
+      "at_utc": "2026-12-15T11:28:08+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r916-20261215112909",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task185_runtime_stage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit-v2.json"
+      ],
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+      "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+      "visible_output_id": "continuous-hardening-visible-r916-20261215112707",
+      "plan_revision": 916,
+      "event_sequence": 3101,
+      "at_utc": "2026-12-15T11:29:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r916-20261215113034",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-runtime-stage.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+      "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+      "visible_output_id": "continuous-hardening-visible-r916-20261215112707",
+      "plan_revision": 916,
+      "event_sequence": 3102,
+      "at_utc": "2026-12-15T11:30:34+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -19477,6 +19736,150 @@
       "plan_revision": 909,
       "event_sequence": 3063,
       "at_utc": "2026-12-15T11:02:40+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r913-20261215111257",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task185-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r913-20261215111257",
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3079,
+      "at_utc": "2026-12-15T11:12:57+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r913-20261215111535",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_runtime_stage.py",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task185-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r913-20261215111534",
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3081,
+      "at_utc": "2026-12-15T11:15:35+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r913-20261215111635",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_runtime_stage.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task185-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r913-20261215111635",
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3083,
+      "at_utc": "2026-12-15T11:16:35+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r913-20261215111814",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py",
+        "clients/desktop/test_windows_runtime_stage.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task185-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r913-20261215111814",
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3085,
+      "at_utc": "2026-12-15T11:18:14+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r913-20261215111950",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_runtime_stage.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task185-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r913-20261215111950",
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3087,
+      "at_utc": "2026-12-15T11:19:50+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r913-20261215112325",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-runtime-stage.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task185-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r913-20261215112325",
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "visible_output_id": "continuous-hardening-visible-r913-20261215110850",
+      "plan_revision": 913,
+      "event_sequence": 3089,
+      "at_utc": "2026-12-15T11:23:25+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r916-20261215112808",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py",
+        "clients/desktop/test_windows_runtime_stage.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task185-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r916-20261215112808",
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+      "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+      "visible_output_id": "continuous-hardening-visible-r916-20261215112707",
+      "plan_revision": 916,
+      "event_sequence": 3100,
+      "at_utc": "2026-12-15T11:28:08+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r916-20261215113034",
+      "task_id": "TASK-185",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-runtime-stage.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task185-plan\\docs-v2.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r916-20261215113034",
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+      "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+      "visible_output_id": "continuous-hardening-visible-r916-20261215112707",
+      "plan_revision": 916,
+      "event_sequence": 3103,
+      "at_utc": "2026-12-15T11:30:34+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -23943,6 +24346,49 @@
       "exploration_output_id": "continuous-hardening-explore-r909-20261215105245",
       "event_sequence": 3060,
       "acquired_at_utc": "2026-12-15T10:53:27+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r913-20261215110852",
+      "owner": "agent",
+      "task_id": "TASK-185",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py",
+        "clients/desktop/test_windows_runtime_stage.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task185_runtime_stage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit.json",
+        "docs/windows-runtime-stage.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "plan_revision": 913,
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "event_sequence": 3076,
+      "acquired_at_utc": "2026-12-15T11:08:52+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r916-20261215112709",
+      "owner": "agent",
+      "task_id": "TASK-185",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_runtime_stage.py",
+        "clients/desktop/test_windows_runtime_stage.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task185_runtime_stage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit.json",
+        ".idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit-v2.json",
+        "docs/windows-runtime-stage.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "plan_revision": 916,
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+      "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+      "event_sequence": 3097,
+      "acquired_at_utc": "2026-12-15T11:27:09+00:00"
     }
   ],
   "delegation_records": [
@@ -25061,6 +25507,26 @@
       "plan_revision": 905,
       "event_sequence": 3053,
       "recorded_at_utc": "2026-12-15T10:52:37+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r909-20261215110815",
+      "classification": "same-scope",
+      "summary": "Continue MB4 product owned runtime stage after committed TASK184",
+      "rationale": "Actual private copy feasibility confirmed; new finite owned product context needed before filter target integration",
+      "action": "TASK185 new create-only stage source/tests, frozen provenance preserved",
+      "plan_revision": 909,
+      "event_sequence": 3069,
+      "recorded_at_utc": "2026-12-15T11:08:15+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r913-20261215112633",
+      "classification": "scope-correction",
+      "summary": "TASK185 review tightens token-profile preflight and nested security uncertainty",
+      "rationale": "Source ancestor pins could occur before source token-profile rejection; both paths must be scoped before probes",
+      "action": "Refresh requirements/design/TASK185 and final v2 audit, preserve preliminary evidence",
+      "plan_revision": 913,
+      "event_sequence": 3090,
+      "recorded_at_utc": "2026-12-15T11:26:33+00:00"
     }
   ],
   "scope_override_records": [
@@ -25976,7 +26442,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r909-20261215105326",
+  "visible_output_id": "continuous-hardening-visible-r916-20261215112707",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -28973,6 +29439,34 @@
       "at_utc": "2026-12-15T10:53:26+00:00",
       "assistant_body_sha256": "cd26323e04eafe0d24f7f2e632bf3455b6d8f11a788b9ee552d5c43c4be74db8",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r913-20261215110850",
+      "task_id": "TASK-185",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r913-20261215110823",
+      "exploration_output_id": "continuous-hardening-explore-r913-20261215110823",
+      "plan_revision": 913,
+      "event_sequence": 3075,
+      "at_utc": "2026-12-15T11:08:50+00:00",
+      "assistant_body_sha256": "e7c51ba7ea1a861e0e42f70b517163f5be9cf6f73dada6eba646113d2dfc8b6a",
+      "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r916-20261215112707",
+      "task_id": "TASK-185",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r916-20261215112640",
+      "exploration_output_id": "continuous-hardening-explore-r916-20261215112640",
+      "plan_revision": 916,
+      "event_sequence": 3096,
+      "at_utc": "2026-12-15T11:27:07+00:00",
+      "assistant_body_sha256": "3f48f01098245844baffad2e31e6efa76fb3c2fcf6ac454f335535159498d5aa",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -29108,7 +29602,8 @@
         "TASK-167 REQ-167 pure finite IPv4 candidate and constructor ABI",
         "TASK-182 inactive fixed UDP memory projection",
         "TASK-183 actual remote UDP SDK initializer comparison",
-        "TASK-184 fresh approved runtime path feasibility"
+        "TASK-184 fresh approved runtime path feasibility",
+        "TASK-185 create-only approved runtime stage source"
       ],
       "covered_requirements": [
         "REQ-8",
@@ -29187,7 +29682,8 @@
         "REQ-167",
         "REQ-182",
         "REQ-183",
-        "REQ-184"
+        "REQ-184",
+        "REQ-185"
       ],
       "deferred_reason": "",
       "exploration_evidence": "MB-3 actual900second accounting/resource/fault/restore/cleanup accepted and QA removed. User explicitly selected standard OpenVPN plus registration tool, stable shared config owner self-service unbind distinct from certificate revoke, Windows/Linux first then macOS/Android/iOS. Independently explore existing identity/session/policy/admission/client code and mature extra-auth/local-key approaches before choosing executable requirements; same-IP oldTLS revival fence is required.",
@@ -29248,9 +29744,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T10:52:42+00:00",
-  "master_backlog_plan_revision": 909,
-  "master_backlog_event_sequence": 3054,
+  "master_backlog_synced_at_utc": "2026-12-15T11:26:37+00:00",
+  "master_backlog_plan_revision": 916,
+  "master_backlog_event_sequence": 3091,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -31315,8 +31811,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "9ed5280886f5c19606671b89f759bf540501b674568501ed5f55b68a0782ac8c",
-  "ready_task_output_plan_fingerprint": "9ed5280886f5c19606671b89f759bf540501b674568501ed5f55b68a0782ac8c",
+  "exploration_output_plan_fingerprint": "7203af42d7b886f14fd5e16b6c8300a7aac9d14245e1fae3cec57db6cafb9103",
+  "ready_task_output_plan_fingerprint": "7203af42d7b886f14fd5e16b6c8300a7aac9d14245e1fae3cec57db6cafb9103",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

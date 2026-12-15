@@ -1278251,6 +1278251,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278302,32 +1278304,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK183 committed83fc61b actual initializer passes. Shared approved executable path remains unsuitable as assumed session-exclusive AppID target; per-session private six-file copy feasibility and path separation need actual proof.
+- Trigger: TASK185 preliminary23models/audit passed, but code review found source-ancestor pins can precede source token-profile rejection. Tighten both input profile scopes before any target probes and retain nested private-security uncertainty; old preliminary audit preserved, no actual newcomponent native call occurred.
 - Constraints:
-  - Preserve source109/SDK83/frozen83/history and old92_41; no local native execution, host networking/WFP filters, old logs/resources or shared runtime writes.
-  - Fresh QA private root/two exclusive subdirectories only; bounded two-copy writes atmost64MiB,256MiB free reserve rechecked, no recursive cleanup or copy reuse.
+  - Old SDK81/frozen83 inputs/history untouched; working SDK83 may grow to84 by one new module only, source109 to111 withmodule/test andtwo exactroot insertions.
+  - No native/local/remote execution inthissource task, no core/controller/filter/package activation, no deletion/adoption/recovery or oldrecord cleanup.
 - Planned Scope:
-  - Required Now: TASK184 REQ184 actual approved85 two exclusively created private approved OpenVPN six-file copies, exacthash/ACL/readpins and original --version Jobs, independent readonly native AppID A/B/A comparison.
-  - Deferred: Production runtime staging/cleanup/durable ownership, filters and original engine/durable/controller/fullVPN activation.
-  - What READY Will Cover: Seven QA/C/build/audit/docs files; unchangedsource109 and frozen83.
+  - Required Now: TASK185 REQ185 Windows-only single original RuntimeStage(source_root,parent_root), code-approved manifest, exclusive internally named fresh private target, bounded copy and retained original approval/pins/child affiliation with terminal unknown handling.
+  - Deferred: Actual new component native/staged/installed validation, durable target ownership/deletion/recovery, controller/filter/fullVPN integration.
+  - What READY Will Cover: Ten source/test/root/QA/two-audit/docs files, SDK84/source111, frozen83 unchanged.
 - Options Considered:
-  - Option A: Treat shared approved runtime as session-exclusive; rejected byte/ACL pins are not session-specific path ownership.
-  - Option B: Hardlink/rename/adopt existing copies or delete unknown old roots; rejected identity/cleanup/trust ambiguity.
-  - Option C: Fresh private create-only bounded byte copies, independently approved and pinned, actual core versions and readonly AppID contrast; selected.
+  - Option A: Generic copy/runtime/cache adoption or path-based cleanup; rejected old-object ownership ambiguity and caller trust.
+  - Option B: Edit frozen ApprovedRuntime or installer to share mutable runtime; rejected provenance disruption/shared-path effects.
+  - Option C: New finite create-only context composing original ApprovedRuntime/private helpers/pins, no deletion API; selected.
 - Decision:
-  - Chosen option: C, prove owned-copy feasibility and path separation before designing production authority.
-  - Decision reason: Tests the concrete alternative with real approved core/DLL load and original resources without changing system policy.
-  - Rejected options: Caller manifest, PATH/runtime fallback, generic copier/executor, old-path overwrite/adoption, AppID as PID identity or deletion by saved path.
-  - Unverified items: Copy/approval/version/AppID separation pending; same-account hostile-code exclusion and production crash cleanup/ownership remain unverified.
+  - Chosen option: C, one owned staging context composed from existing approved resources.
+  - Decision reason: Converts the tested concrete copy path into bounded product behavior while retaining failure ownership and frozen interfaces.
+  - Rejected options: Caller manifest/target name/command/cleanup callback, PATH/oldcopy fallback, retries after uncertain close or automatic recursive deletion.
+  - Unverified items: Product/test/lineage pending, actual new context runtime/install/durable/controller/fullVPN unverified.
   - Decision adequacy:
-    - Alternatives checked: vpn_runtime.py exact six code-approved files and child-first close; private_storage.py exclusive CreateDirectoryW/private ACL; vpn_runtime_windows.py read-share-only pins; actual183 originalJob/pins/guards and179 AppID oracle.
-    - Why selected path is better under current constraints: Only new owned QA files, checked finite resource writes and actual SDK approvals/readonly AppID observations, no persistent filter changes.
-    - Not-proven-optimal boundary: Unique copies isolate this tool's planned paths, not malicious same-account/admin launches; retained QA copies are evidence, not implemented cleanup or production durable ownership.
+    - Alternatives checked: qa_task184_runtime_paths.py actual copyhelper and original contexts/pins; private_storage.py exclusive create/private lexicalWindows paths, vpn_runtime.py code manifest/child affiliation/close, vpn_runtime_windows.py pins andkey_process deferral.
+    - Why selected path is better under current constraints: Newresponsibilitymodule, bounded dedicatedparent capacity32/64MiBcopy/256MiBreserve, originalresources registered beforeinit, no oldschema orsystempolicy edits.
+    - Not-proven-optimal boundary: Private unique paths are not same-account/admin sandbox; finite disk observations not reservations, no durable journal/delete/recovery or universal OS call deadline. Path observations are not general execution authority.
 - Verification Plan:
-  - Source-only: Strict QA copy/path/AppID/version/originalJob/resource bounds models; fixed C tools/headers/library/imports, source109/frozen83/history, generatedcode/provenance/Ruff/docs/index.
-  - Fixture-only: Approved85 exact boot/interpreter/installed81 sources; fresh private two copies, source runtime7 and eachcopy7 readpins, bounded create-only SHA/ACL checks, original version2 and AppID1 Jobs0/EOF/normal/drained before contexts and94source/tool pins release.
-  - Fixture-only: AppID A/B/A exact boundedbytes differentpaths differ and samepath repeats; no WFP engine/filter/socket call; old92Windows41Linux before/finally exact, all new QA evidence retained.
-- Required User Input: none; existing host/file/test/control/localcommit authorization.
+  - Source-only: Meaningful explicit substitution models for actual filecopy/hash/space/capacity/shortwrite/fsync/constructor/cancellation/close errors/strongretention/child affiliation and refusal beforeeffects; no actual native calls.
+  - Source-only: Exact source111 (old109 exceptroot additions/new2), old81SDK/frozen83/history, roots LF/CRLF/entry5/builder11/Ruff/format/syntax/docs/index.
+- Required User Input: none; product components/local checkpoints already authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278938,6 +1278939,14 @@ Keep source109/SDK83/oldSDK81 frozen83/history unchanged. On approved Windows85 
 Independent C readonly AppID oracle receives only A/B approved paths from fixed parent, calls GetAppId A/B/A once each and FreeMemory on original allocations, copies bound2048bytes before release, compares different A/B and repeated A equality; no engine/filter/socket/process API. Code approval/path observation is not PID/exclusive runtime authority or same-account hostile-code isolation. Local compile/link/import metadata only exact tools/headers/fwpuclnt; actual C only remote original atomicJob. Parent holds original3Jobs and all3contexts until knownretirement, then closes contexts21pins before94source/tool/root pins; never report unknown as0. QA strict bounds/schema/copy/equality/Job/resource models plus actual source/provenance andold92_41before/finally. Document source/path trust, new retained copies/limits, review/localcommit and continue production owned staging/durable lifecycle design.
 
 | REQ-184 | Owned runtime path feasibility | Fresh bounded sixfileA/B, actual core versions andAppIDA/B/A | No production cleanup/filters | SevenQA/C/docsfiles | Approved85/currentcode manifest/sourcepins | Wrongbytes/path/reuse/bounds/Job unknown refuse |64MiB/256MiBreserve/10s16KiB |source109/frozen83/history |Original3Jobs thencontexts21pins then94pins |No guessed cleanup/PIDADOPTION |fixture-only actual85 |Not same-account sandbox/fullVPN |source-only, fixture-only |
+
+### REQ-185 / MB-4 product create-only approved runtime stage
+Add RuntimeStage(source_root,parent_root) in new windows_runtime_stage.py. Only exactclass/original process mainthread/singlethread Windows64, exactstr canonical lexicalprivateWindows paths <=512 and neither source/parent ancestry overlap; unsupported inputs/platform refuse before target probes. One strong process registry owner before acquisition; unresolved or active owner refuses newstage. Existing dedicated private parent, ancestor/parent readpins, atmost31existing entries (bounded enumeration32) before addingone internalrandomtarget; no callertrustedmanifest/name/command/handle/callback. Exclusive private directory creation, originaltargetroot pinbeforewrites, source ApprovedRuntime registered beforeinit andexactcode-approved sixfile manifest. Eachfile sourceprivate check, target exclusive xb, writer recorded underinterruptdeferral beforewrite, exactlength/hash/shortwrite/flush/fsync/privateACL; chunk65536, totalmanifest<=64MiB, admission256MiB+expectedbytes andongoing256MiBfree observations. Target ApprovedRuntime originalregistered beforeinit, no sourcewrites/reuse/hardlinks/renames/deletion.
+Expose live root/executable/version/hash observations and exact original child/channel affiliation delegated to internal ApprovedRuntime; no generic launcher/filter API. Close affiliated original child/channel via target approval before target pins, source approval then targetroot/ancestorpins. Every owned object registered beforeinit; unknown writer/context/pin close is terminal, retains originalowner/firsterror, no second attempt/reused handle/adoption. Constructor failures close knownowned resources in dependency order, retain partialfiles andunknownobjects; repeated close after knownclosed idempotent, unknown refuses fixed error withoriginalowner. No automatic cleanup/recovery API or durable claim. New meaningful tests explicit fake native approvals/pins/privateACL; real localnewowned smallfilecopy only whereappropriate, no localnative execution. Roottest registration once each, SDK84/source111 exactlineage andfrozen83/history, docs/review/localcommit thenactualnewcomponent validation.
+
+| REQ-185 | Owned runtime stage source | Fresh fixed6file boundedcopy/originalresources | No delete/adopt/nativeactivation | Ninefiles/SDK84/source111 | ApprovedRuntime/privatehelpers/pins | Badinput/path/hash/space/capacity/close unknown refuse |32parententries/64MiB/256MiB/65536chunks |Old81/frozen83/history |Child/channel then target/source approvals/pins |Originalstrongowner terminalunknown |source-only explicitfake/native boundaries |Actualcomponent/install/fullVPN pending |source-only |
+
+REQ-185 security review correction: Before private_directory or any source/parent target probing/pinning, obtain WindowsSecurity(with_profile=True) in original owned field and verify both exact paths are strictly below its actual token profile. Unsupported outside-profile inputs refuse before any target probe. This adds no callertrusted token/profile. On constructor failure query existing process-local _security_ready; uncertain nested security allocations retain original stage/firsterror and all dependencies, without retries or closed claim. Test profile rejection with zero path/pin calls, original profile object registered beforeinit, and nested-security pending refusal/no cleanup retry. Preliminary audit SHA3a40b9fc6d61ffa89eababd602f178c149a18c57af02fc188e9eb0c70b0bccf8 and copiedsources remain immutable; final distinct task185-runtime-stage-audit-v2.json required. WorkingSDK84/source111 unchangedcounts. No native activation or old SDK change.
 ## Design
 
 
@@ -1279071,7 +1279080,12 @@ TASK182 REQ182: Fixed inactive Windows x64 little-endian ctypes projection of va
 TASK183 REQ183: Independent Windows SDK C memory initializer, no BFE/network APIs, locally build staticCRT/W4WX under pinned headers/tools/UUIDlib and inspect imports. Fixed sample C and actual staged Python projection independently initialize raw memory, check own pointer relations then normalize only pointer addresses before complete byte comparison. Parent approved178 private85 interpreter/boot/source81 origins, fixed9 memory bootstrap, embedded exactly candidate/projection reviewed bytes (not installed83). New private root/exe only; original atomic NativeWindowsProcess/readpipe 10s/16KiB/0EOF/normal/drained; child before94 read pins close and unknown retained. Exact old92Windows41Linux before/finally, unchangedsource109/frozen83/history, generatedcode/provenance and strictQA models. No local native execution, real filters/shared-path target, runtime copy/install/package/controller/durable activation or fullVPN claim.
 
 TASK184 REQ184: QA-only fixed source approved Windows OpenVPN2.7.10 six-file runtime copied twice into exclusive private A/B under new owned root. Source ApprovedRuntime7pins retained while65536byte create-only streams SHA/size/fsync verified with64MiBtotal/256MiBfree checks; no oldpath/manifest/PATH input. Bothcopies actual ApprovedRuntime7pins and --version originalJobs; independent pinned C readonly GetAppId A/B/A (2048bytesbounded, FreeMemory original allocations) originalJob proves path distinction/replay only. Three originalJobs known0/EOF/normal/drained before runtimecontexts21pins then94QA source/tool/root readpins; unknown retainsoriginalobjects andfiles, no delete. Installed81dependencies/fixed9bootstrap/approvedprivate178 interpreter+boot, no product source/package/filter/controller activation. Exactsource109/frozen83/history/92_41finally andprovenance/Ruff/docs/modelchecks, review/localcommit; production staging/cleanup/durabletargetownership remain next work.
+
+TASK185 REQ185 new RuntimeStage owned staging context, Windows64/singlethread/exactcanonicalstr/nonoverlap inputs beforetarget probes. Strong singletonregistry beforeacquisition; private dedicatedparent bounded32entries, originalancestor/parentpins, sourceApprovedRuntime registeredbeforeinit/code6manifest, internalrandomexclusiveprivatetarget/rootpinbeforewrite, eachxbwriter registeredunderinterruptdeferral. Exact bounded64MiB/65536chunks/SHA/length/shortwrite/fsync/privateACL and256MiBadmission/ongoingfree; finaltargetApprovedRuntime ownbeforeinit. Alive root/exe/version/hash observations and delegated exactoriginalchild/channel affiliation; no generallaunch/filter orcleanup/adoption/recovery. Close target originalchildfirst viaApproval, then source/root/ancestorpins; unknownwriter/context/pin terminalstrongretained/firsterror/no secondclose; constructorpartialfiles remain. Source-only explicitnativefake tests andrealowned tinycopy fixtures, SDK84/source111 exacttwo rootdeltas, old81/frozen83/history immutable. Native/staged/install/durableownership/fullVPN future; no oldfrozenmodule/metadata/controller changes.
+
+TASK185 REQ185 review correction: both canonical paths must be strict descendants of original WindowsSecurity token profile before any targetprobes or ancestorpins; register security objectbeforeinit, no callerprofile. Existing process-local _security_ready check on constructorfailure identifies nested unknownallocation; terminalstrongstage/firsterror/dependencies retained without close/retry or closed claim. Keep preliminaryaudit/copiedsources immutable, use distinct finalv2audit andprofile-before-probe/nestedunknown tests. Source111/SDK84/frozen83 counts/policy unchanged; no activation. Planning helper must lstrip only extracted ImplementationPlan leading newlines before replacement because bundle heading regex already retains thatprefix; avoid repeated leadingblank insertion, preserve historical substantive tasktext, no installed skill modification.
 ## Implementation Plan
+
 
 
 
@@ -1336040,3 +1336054,39 @@ Done Criteria:
 Planned Verification:
 - source-only: QA selftests, pinned C11 W4WX staticCRT localbuild/imports (no localexecution), source109/frozen83/history/manifest/generatedAST/provenance/Ruff/docs/index bytes.
 - fixture-only: actualapproved85 exclusiveprivatecopy/source andcopycontexts/2version+1readonlyAppID originalJobs, finitewrite64MiB/free256MiB checks, originalresourcesbeforepins andold92_41before/finally.
+
+### TASK-185: Add create-only approved Windows runtime stage
+Covers: REQ-185
+Gate Status: READY
+Files:
+- clients/desktop/maskproxy_device/windows_runtime_stage.py
+- clients/desktop/test_windows_runtime_stage.py
+- scripts/check.ps1
+- scripts/check.sh
+- .idea-to-code/continuous-hardening/artifacts/qa_task185_runtime_stage.py
+- .idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit.json
+- .idea-to-code/continuous-hardening/artifacts/task185-runtime-stage-audit-v2.json
+- docs/windows-runtime-stage.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Tighten token-profile scope for both paths before any target filesystem probes, register original WindowsSecurity beforeinit, andretain stage on nested _security_ready failure; preserve preliminaryaudit/copiedsources andnewv2 finalaudit.
+- Implement fixed finite RuntimeStage constructor/observations/originalchildaffiliation/terminalunknown lifecycle using originalapproval/privatehelpers/pins, no delete ornativeactivation API.
+- Add meaningful negative/retention/copy/order tests with explicitfake native contexts andown tinyfilefixtures, rootregistration once; QA source111/frozen83/history andnoactivation audit.
+- Run scopedtests/entry5/builder11/Ruff/format/PSBashsyntax/source/provenance/docs, review/localcommit thenactualnewcomponentnativevalidation.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify clients/desktop/maskproxy_device/vpn_runtime.py originalapproval/retain_windows_child/close, private_storage.py exclusiveprivatepath andvpn_runtime_windows.py pins; qa_task184_runtime_paths.py actualboundedcopy/originalJobs andsource109.
+- Assumption Handling: Verify freshpath not same-account/adminsandbox, no durable ownership/delete/recovery/OSdeadline; freeobservations notreservations, selectedthreadcheck notnative-threadsandbox. Fake approvals/pins/ACL explicit; actualnewcomponent runtime notclaimed.
+- Scope Boundary: Verify tenfiles/newmodule/test/two rootinsertions, old81SDK/frozen83/history immutable; no metadata/package/controller/filter/launcher/runtimeinstall/oldrecord/nativeeffects.
+- Real Path / Mock Policy: Test actualcopy/hash/size/shortwrite/fsync throughfinitefixtures with explicitnativeapproval/pin/ACL substitutions; record failures andstrongownerretention. No mocked result called realWindows acceptance.
+- Regression Surface: Test badplatform/type/subclass/paths/overlap/parentcapacity, source/copy manifest andhash/space/bounds failures, writer/approval/pin init/close/cancellation, originalchildaffiliation/dependency closeorder/unknown noretry, liveobservations/closedrefusal; source111/frozen83/rootentry5/builder11/Ruff/syntax.
+- Security/Safety Notes: Verify no callertrustedmanifest/name/command/cleanup handle or fallback, lexicalbeforeprobes, ownbeforeinit, one registry, target privatecreate/rootpinbeforewrites, originalwriters/contexts retained andchildfirstclose, no deletion or pathbasedadoption.
+- Shortcut Risk Check: Verify no broadDirectorycleanup/sharedpathreuse/oldSDKediting, diskfloor/count/sizeassertion relaxation, unknownclose retry/originalerrorloss or genericexecutor; docs distinguish source-only from184previousQA native proof.
+- Reviewer Must Verify: Verify Implementation Quality Contract, smaller newcontext composingexistingapproval rather than mutablecache/adoption, exactcopy/resource/ownership/cleanupdependency andnegativeevidence, source111/frozen83 andimportantlocalcommit; actualnewcomponent/durable/fullVPN open.
+Done Criteria:
+- Fixed private create-only exact6file boundedstage/ownerregistry/dependencyclose/unknownnoretry andobservations/affiliation with meaningfulnegative/recovery models pass, no cleanup/deletion/activation.
+- SDK84/source111 onlynewmodule/test+twoexactrootdeltas, old81/frozen83/history androots LF/CRLF unchanged; entry5/builder11/Ruff/format/syntax/docs/sourceaudit pass.
+- Docs/ledger/review/localcommit distinguish newsource/fake native models from prior184actualQA, andretain actualnewcomponent/nativeinstall/durable/controller/fullVPN gaps.
+Planned Verification:
+- source-only: profile-before-probe andnested-security-unknown regressions; python clients/desktop/test_windows_runtime_stage.py; python qa_task185_runtime_stage.py; explicitnativefake/copy/owner/unknown/order/negative tests, no actual native calls.
+- source-only: scripts/check_entry_test.py; scripts/build_desktop_test.py; scopedRuff/format/rootPSBashsyntax/source111/frozen83/history/docs/index bytechecks.

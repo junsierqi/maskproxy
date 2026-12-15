@@ -2195,3 +2195,9 @@ TASK184 / REQ184 实际Windows85新私有批准运行时A/B复制与两个核心
 原始3Jobs先于21运行时及94源码等读句柄关闭，旧92/41一致。源码109/冻结83保持。
 两轮QA误用Linux版本校验失败保留，严格Windows构建/架构反例后全新轮通过。
 生产暂存/归属恢复/清理、过滤和完整VPN仍待实现，见[路径实验和边界](windows-owned-runtime-paths.md)。
+
+TASK185 / REQ185 新RuntimeStage源码组件以新私有目录、代码批准六文件、有界复制、
+两路径token-profile先于探测、原始Approval/child/Pin及嵌套安全未知终态保留；26项产品+3项QA、
+入口5/构建11/Ruff/格式/语法通过。工作SDK84/source111，旧包83/历史原字节保持。
+原生Approval/ACL/Pin在本轮测试明确替换，不是新组件原生或安装验收；正式Windows
+门禁和完整VPN仍未完成。见[暂存API、错误和后续验收](windows-runtime-stage.md)。

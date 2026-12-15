@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 incomplete; production runtime owner/staging/durable lifecycle next, original tests monitored.
-- Next gate: Production source/test/native owned-target contract before filter/controller integration.
+- Current focus: MB4 remains incomplete; actual RuntimeStage component acceptance next anddurable owned-target lifecycle after.
+- Next gate: Actual new stage resource/identity/lifetime before durable/filter/controller integration.
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-184 REQ-184 requirements and acceptance matrix, same-agent mode/no separate supervisor/subagent. Fixed exclusive private bounded two runtime copies, exact sixfile approval/source pins, actual core versions and readonly AppID A/B/A original3Jobs beforecontexts21pins and94QA pins, old92_41/source109/frozen83 preserved. No production cleanup/filter/ownership authority claim. | REQ-184 |
-| Implementer | Implemented seven scoped QA/C/build/audit/docs files TASK-184 REQ-184. READY_TASK_OUTPUT_ID continuous-hardening-r909-20261215105245; PRE_EDIT_OK_ID continuous-hardening-preedit-r909-20261215110240; ignoredQA/C under initial15105328 scopedguard; tracked docs guarded-apply. Fixed source sixfile approved contexts, bounded exclusive private copyA/B and independent readonly AppID C, original3Jobs before21runtime+94sourcepins. source109/frozen83 unchanged. Two failed cohorts retained; QA Windows-specific version oracle corrected after actual bounded diagnosis, frozen Linux helper unchanged. Final task184-paths-4c8b1935dd coordinator0. | REQ-184 |
-| Validator | Validated TASK-184 REQ-184 source-only: seven QA tests including actual copy helper hash/space/cap/existing-target negatives, Windows build/git/platform/arch/size negatives, Job/resource unknowns; Ruff check/format, pinned C tools/headers/fwpuclnt/imports and source109/frozen83/history/provenance/docs. fixture-only: actual approved85 final4c8b1935dd original coordinator0, copied14896814/244checks/minfree2323935232; two core versionJobs357bytes each and one AppIDJob1196bytes all0/EOF/normal/drained/emptybeforeclose. A/B/A190bytes different/replay same; API andvoidrelease-return counts3. Jobs before21runtimepins then94sourcepins allclosed. Old92_41finally all3cohorts exact, finalcheck replays actualscripts/diagrawversion/hash. Audit03f8c001c31369590f5f8db02ac11222d809e8ceb90e3c4156f2e0e0287fe99a. No localnative/filter/productionstaging/fullVPN. | REQ-184 |
-| Reviewer | TASK-184 REQ-184 Implementation Quality Contract: same-agent review. Considered the obvious better alternative: a smaller, simpler create-only private bytecopy experiment rather than hardlinks, shared-path activation or generic installer; selected. Exact source code manifest/hash/ACL/readpins, two fresh paths/sourcecopy approval/coreDLLloading, finite bytes/free reserve and originalJobs/context/pin order verified. Samepath AppID repeat is not PID proof; distinct privatepaths isolate planned tool paths, not malicious same-account/admin execution. Retained QA files not durable production cleanup/ownership. Initial failure0eab lacked rawversion; diagnosis e01 captures actual357Windowsheader/Job0/context21closure. QA misused Linux-only caller check_version; strictly pinned Windows firstline/git/build andamd64 corrected inQA withnegative cases, no product assertion relaxed/frozen code changed. Native C allocationreleasevoid no additional kernelwitness claim. All3 old92_41finally/source109/frozen83/history/executedsource preserved. Production staging/durableownership/filter/controller/fullVPN remain next work; focused localcommit follows. | REQ-184 |
+| Planner | TASK-185 REQ-185 requirements and acceptance matrix refreshed for security scope correction, same-agent/no separate supervisor or subagent. Both canonical paths below original token profile before targetprobes; original WindowsSecurity registered beforeinit and existing process-local security pending guard retains stage/firsterror on nestedunknown. Preserve preliminary23models/audit/copiedsources; distinct v2finalaudit andnewnegative tests required. Tenfiles/SDK84/source111/frozen83 unchangedcounts, no native activation. Planninghelper leadingblank handling corrected without historical content or skill changes. | REQ-185 |
+| Implementer | Implemented ten scoped files TASK-185 REQ-185 including RuntimeStage/test, exact two rootinsertions, QA/preliminary/finalv2audit anddocs. READY_TASK_OUTPUT_ID continuous-hardening-r916-20261215112640; PRE_EDIT_OK_ID continuous-hardening-preedit-r916-20261215113034; source guard15112808, ignoredQA/v2 guard15112909. All tracked source/test/root/docs changes guarded-apply; first r913 guards preserve initial implementation before r916 security correction. New module composes original profile/privateapproval/pins, exclusive boundedcopy/strongoriginalregistry/childaffiliation/terminalunknown. Both token-profile scopes beforeprobes andexisting securityregistry nestedunknown retention added after code review. Preliminary23model audit/copiedsources immutable; finalv2 a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d covers corrected source111/SDK84/frozen83. | REQ-185 |
+| Validator | Validated TASK-185 REQ-185 source-only: final product26 plus QA3 actual29 zero skips, API/root duplication negatives and source111/workingSDK84/old81/frozen83/history. Meaningful tinycopy/hash/shortwrite/fsync/capacity31-32/freefloor/cancellation/init/closeunknown/strongGC/firsterror/originalchild identity anddependency tests; profile-before-probes andnestedsecurity-unknown no-release/no-retry negatives. Explicit fake profile/ACL/approval/pins/nativeidentity, WinDLL/Popen attempted0 asserted pertest. No actual newcomponent native call. Entry5/builder11/scopedRuff/format/PSBashsyntax and final-check124doclinks/executedQA-module-test bytes/preliminarycopy andhistoricalnonblankplan pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d; actual staged/native/install84/fullVPN unverified. | REQ-185 |
+| Reviewer | TASK-185 REQ-185 Implementation Quality Contract: same-agent review of complete module/test/QA/rootdiff/docs andfixedlineage. Considered the obvious better alternative: a smaller, simpler new bounded context composing original approvals/pins instead of mutablecache/genericinstaller/adoption; selected. Profile security original registered beforeinit, both scopes before targetprobes; originalresources beforeeachacquisition, exactsixfile code manifest/hash andprivatecreate/readpins, 32parent/64MiB/256MiB constraints. Reader/writer/scanner unknowns andfirsterror retained; targetApproval closes exact originalchild/channel beforetarget/source/root/ancestor pins, no unknown retry/delete. Affiliation retains before actual freshpath identity query. Corrected pre-profile sourceancestor probe gap with refreshedscope/READY andnewnegatives; old preliminary audit retained andv2 proves onlynewmodule/test differ. Fake native evidence not actual runtime; copiedQA184 is separate historical proof. Privatepaths not hostile same-account sandbox; finite space observations notreservations, no durable targetcleanup/controller/filter/fullVPN. Workflow finding resolved: helper extraction kept leading ImplementationPlan newlines that bundle regex already preserves, causing earlier blank duplication; lstrip extracted prefix fixes helper, linear historic nonblank equality passes and currentdiff70/20, no skill change/historical normalization. Focused localcommit thenactual component normal/abort native proof. | REQ-185 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -16455,4 +16455,177 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-184 fresh approved runtime path feasibility: QA-only fresh private sixfile runtimeA/B copies, actual two core versionJobs and readonly AppID A/B/A comparison, strict Windows version oracle, docs and retained failures. Product source109/frozen83 unchanged.; verified: source-only: sevenQA/Ruff/pinnedbuild/import/source109/frozen83/history/provenance/finalcheck/docs pass. fixture-only: actual4c8b1935dd coordinator0/copy14896814/244checks/minfree2323935232/threeJobs0EOFnormal before21runtime+94sourcepins closed; AppIDA/B/A190bytes contrast/replay; old92_41finally all3cohorts exact. Audit03f8c001c31369590f5f8db02ac11222d809e8ceb90e3c4156f2e0e0287fe99a.; gate: pass
 - Covers: REQ-184
+
+### 2026-12-15T11:08:15+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r909-20261215110815: same-scope Continue MB4 product owned runtime stage after committed TASK184
+
+### 2026-12-15T11:08:16+00:00 - requirement-add
+
+- Detail: REQ-185: MB-4 product create-only finite approved Windows runtime stage with original ownership/terminal unknown; no deletion or activation
+- Covers: REQ-185
+
+### 2026-12-15T11:08:20+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T11:08:21+00:00 - role-planner
+
+- Detail: TASK-185 REQ-185 requirements and acceptance matrix; same-agent mode/no separate supervisor/subagent. New finite create-only RuntimeStage using existing ApprovedRuntime/privatehelpers/pins; strong originalowners beforeinit, bounded parent32/copy64MiB/free256MiB, originalchild affiliation/childfirstclose andterminal unknown/no retry. Source-only explicitfake native tests, source111/SDK84/frozen83 lineage; actualnative/installed/durable/filter/controller/fullVPN remain open.
+- Covers: REQ-185
+
+### 2026-12-15T11:08:23+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r913-20261215110823
+
+### 2026-12-15T11:08:24+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-185; ready_output=continuous-hardening-r913-20261215110823
+
+### 2026-12-15T11:08:50+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r913-20261215110850 for TASK-185
+
+### 2026-12-15T11:08:52+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r913-20261215110852: agent owns TASK-185
+
+### 2026-12-15T11:08:53+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r913-20261215110853 for TASK-185
+
+### 2026-12-15T11:12:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r913-20261215111257 for TASK-185
+
+### 2026-12-15T11:12:57+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-185: clients/desktop/maskproxy_device/windows_runtime_stage.py
+
+### 2026-12-15T11:15:34+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r913-20261215111534 for TASK-185
+
+### 2026-12-15T11:15:35+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-185: clients/desktop/test_windows_runtime_stage.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T11:16:35+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r913-20261215111635 for TASK-185
+
+### 2026-12-15T11:16:35+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-185: clients/desktop/test_windows_runtime_stage.py
+
+### 2026-12-15T11:18:14+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r913-20261215111814 for TASK-185
+
+### 2026-12-15T11:18:14+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-185: clients/desktop/maskproxy_device/windows_runtime_stage.py, clients/desktop/test_windows_runtime_stage.py
+
+### 2026-12-15T11:19:50+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r913-20261215111950 for TASK-185
+
+### 2026-12-15T11:19:50+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-185: clients/desktop/test_windows_runtime_stage.py
+
+### 2026-12-15T11:23:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r913-20261215112325 for TASK-185
+
+### 2026-12-15T11:23:25+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-185: docs/development.md, docs/security.md, docs/windows-runtime-stage.md
+
+### 2026-12-15T11:26:33+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r913-20261215112633: scope-correction TASK185 review tightens token-profile preflight and nested security uncertainty
+
+### 2026-12-15T11:26:37+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T11:26:38+00:00 - role-planner
+
+- Detail: TASK-185 REQ-185 requirements and acceptance matrix refreshed for security scope correction, same-agent/no separate supervisor or subagent. Both canonical paths below original token profile before targetprobes; original WindowsSecurity registered beforeinit and existing process-local security pending guard retains stage/firsterror on nestedunknown. Preserve preliminary23models/audit/copiedsources; distinct v2finalaudit andnewnegative tests required. Tenfiles/SDK84/source111/frozen83 unchangedcounts, no native activation. Planninghelper leadingblank handling corrected without historical content or skill changes.
+- Covers: REQ-185
+
+### 2026-12-15T11:26:40+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r916-20261215112640
+
+### 2026-12-15T11:26:42+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-185; ready_output=continuous-hardening-r916-20261215112640
+
+### 2026-12-15T11:27:07+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r916-20261215112707 for TASK-185
+
+### 2026-12-15T11:27:09+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r916-20261215112709: agent owns TASK-185
+
+### 2026-12-15T11:27:10+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r916-20261215112710 for TASK-185
+
+### 2026-12-15T11:28:08+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r916-20261215112808 for TASK-185
+
+### 2026-12-15T11:28:08+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-185: clients/desktop/maskproxy_device/windows_runtime_stage.py, clients/desktop/test_windows_runtime_stage.py
+
+### 2026-12-15T11:29:09+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r916-20261215112909 for TASK-185
+
+### 2026-12-15T11:30:34+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r916-20261215113034 for TASK-185
+
+### 2026-12-15T11:30:34+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-185: docs/development.md, docs/security.md, docs/windows-runtime-stage.md
+
+### 2026-12-15T11:32:36+00:00 - role-implementer
+
+- Detail: Implemented ten scoped files TASK-185 REQ-185 including RuntimeStage/test, exact two rootinsertions, QA/preliminary/finalv2audit anddocs. READY_TASK_OUTPUT_ID continuous-hardening-r916-20261215112640; PRE_EDIT_OK_ID continuous-hardening-preedit-r916-20261215113034; source guard15112808, ignoredQA/v2 guard15112909. All tracked source/test/root/docs changes guarded-apply; first r913 guards preserve initial implementation before r916 security correction. New module composes original profile/privateapproval/pins, exclusive boundedcopy/strongoriginalregistry/childaffiliation/terminalunknown. Both token-profile scopes beforeprobes andexisting securityregistry nestedunknown retention added after code review. Preliminary23model audit/copiedsources immutable; finalv2 a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d covers corrected source111/SDK84/frozen83.
+- Covers: REQ-185
+
+### 2026-12-15T11:32:36+00:00 - role-validator
+
+- Detail: Validated TASK-185 REQ-185 source-only: final product26 plus QA3 actual29 zero skips, API/root duplication negatives and source111/workingSDK84/old81/frozen83/history. Meaningful tinycopy/hash/shortwrite/fsync/capacity31-32/freefloor/cancellation/init/closeunknown/strongGC/firsterror/originalchild identity anddependency tests; profile-before-probes andnestedsecurity-unknown no-release/no-retry negatives. Explicit fake profile/ACL/approval/pins/nativeidentity, WinDLL/Popen attempted0 asserted pertest. No actual newcomponent native call. Entry5/builder11/scopedRuff/format/PSBashsyntax and final-check124doclinks/executedQA-module-test bytes/preliminarycopy andhistoricalnonblankplan pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d; actual staged/native/install84/fullVPN unverified.
+- Covers: REQ-185
+
+### 2026-12-15T11:32:37+00:00 - role-reviewer
+
+- Detail: TASK-185 REQ-185 Implementation Quality Contract: same-agent review of complete module/test/QA/rootdiff/docs andfixedlineage. Considered the obvious better alternative: a smaller, simpler new bounded context composing original approvals/pins instead of mutablecache/genericinstaller/adoption; selected. Profile security original registered beforeinit, both scopes before targetprobes; originalresources beforeeachacquisition, exactsixfile code manifest/hash andprivatecreate/readpins, 32parent/64MiB/256MiB constraints. Reader/writer/scanner unknowns andfirsterror retained; targetApproval closes exact originalchild/channel beforetarget/source/root/ancestor pins, no unknown retry/delete. Affiliation retains before actual freshpath identity query. Corrected pre-profile sourceancestor probe gap with refreshedscope/READY andnewnegatives; old preliminary audit retained andv2 proves onlynewmodule/test differ. Fake native evidence not actual runtime; copiedQA184 is separate historical proof. Privatepaths not hostile same-account sandbox; finite space observations notreservations, no durable targetcleanup/controller/filter/fullVPN. Workflow finding resolved: helper extraction kept leading ImplementationPlan newlines that bundle regex already preserves, causing earlier blank duplication; lstrip extracted prefix fixes helper, linear historic nonblank equality passes and currentdiff70/20, no skill change/historical normalization. Focused localcommit thenactual component normal/abort native proof.
+- Covers: REQ-185
+
+## TASK-185 create-only approved runtime stage source (gate: pass)
+
+- Timestamp: 2026-12-15T11:32:38+00:00
+- Delivered: RuntimeStage/source111/SDK84 fixed privatecopy/profile-before-probes/originalresource lifecycle/childaffiliation/terminalunknown withtests/QA/docs. Old81SDK/frozen83/history untouched; preliminaryaudit preserved andfinalv2 distinct.
+- Verified: source-only: product26+QA3=29/0skips, entry5/builder11/Ruff/format/PSBashsyntax, final-check executed3sources/source111/frozen83/history/rootbytes/preliminary/historyplan/docs124links pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d. Actual newcomponent native/install84/fullVPN nottested.
+- Next: Inspect exact files/secrets/index bytes/localcommit, then actual approved85 RuntimeStage normal and suspended-abort originalchild/channel/identity/pin lifetime validation; no filter/controller activation.
+- Covers: REQ-185
+
+### Verification - TASK-185 create-only approved runtime stage source (gate: pass)
+
+- Timestamp: 2026-12-15T11:32:38+00:00
+- Verified: source-only: product26+QA3=29/0skips, entry5/builder11/Ruff/format/PSBashsyntax, final-check executed3sources/source111/frozen83/history/rootbytes/preliminary/historyplan/docs124links pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d. Actual newcomponent native/install84/fullVPN nottested.
+- Covers: REQ-185
+
+### 2026-12-15T11:32:38+00:00 - checkpoint
+
+- Detail: TASK-185 create-only approved runtime stage source: RuntimeStage/source111/SDK84 fixed privatecopy/profile-before-probes/originalresource lifecycle/childaffiliation/terminalunknown withtests/QA/docs. Old81SDK/frozen83/history untouched; preliminaryaudit preserved andfinalv2 distinct.; verified: source-only: product26+QA3=29/0skips, entry5/builder11/Ruff/format/PSBashsyntax, final-check executed3sources/source111/frozen83/history/rootbytes/preliminary/historyplan/docs124links pass. Final audit a20a7dcfb6f063e57c038de16639f607ecbf2fd882dc6df738aaba000f0c694d. Actual newcomponent native/install84/fullVPN nottested.; gate: pass
+- Covers: REQ-185
 

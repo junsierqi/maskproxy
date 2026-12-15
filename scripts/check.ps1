@@ -82,6 +82,7 @@ Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_sup
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_sublayer.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_udp_intent.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_udp_projection.py')
+Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_runtime_stage.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_journal.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_writer.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_wfp_durable_capsule.py')
