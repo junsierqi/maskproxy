@@ -1,5 +1,8 @@
 # Windows 持久规则：限定原生实验
 
+TASK213 native QA-only exact DACL conflict/refusal and owned restoration/positive cleanup passes:4Jobs/115pins/10oldmaps;retained72289/72296 read-only guards pass. Product persistent ownership/global policy/fullVPN remain open. See [security conflict evidence](windows-persistent-policy.md#task213-security-conflict).
+
+
 TASK212 native QA-only same-key replacement refusal passes:old originalID72294 versus replacement72295,observer zero Delete calls,replacement independently preserved then its original owner removes it;5Jobs/116pins/10oldmaps and retained72289 guards pass. Product persistent ownership/DACL conflict/global policy/fullVPN remain open. See [persistent conflict evidence](windows-persistent-policy.md#task212-same-key-replacement-refusal).
 
 
@@ -155,3 +158,37 @@ SDK复制字节为0。新C镜像165376字节。最低剩余空间1408212992字�
 运行时ID只表示原上下文回执，不证明跨BFE代次不可复用。
 下一节点验证DACL冲突/受控恢复；服务SID、生产持久所有者/日志、
 策略或父进程崩溃后的全局保护、路由/DNS、设备切换和完整VPN仍未完成。
+
+## TASK213 security conflict
+
+TASK-213 / REQ-213，fixture-only。最终原协调器6176退出0、日志关闭；
+实验目录task213-persistent-9aebea4bdc，8项源码模型通过、无跳过（4.491秒）。
+原创建者持有原始Add ID 72297，只将自己的保护DACL从用户GA/SYSTEM GA
+改为用户GR/SYSTEM GA。观察器确认完整规则及精确受限SD，在事务内拒绝并中止，
+删除调用数0。负例刻意在受控写入者仍活跃时提出，不授权产品提前清理。
+原创建者仅恢复自己已记录的改动，验证完整原SD并正常退出/Job退役。
+之后观察器重新核对原ID/规则/SD，首次DeleteById、commit0，确认ID/键特定NOTFOUND。
+创建者Set计数2/Delete计数0，观察器Set计数0/Delete计数最终1。
+4个原Job均正常0/EOF/排空，115读句柄在规则缺失及全部Job退役后逆序关闭。
+10组旧92Windows/41Linux保护映射一致，两个只读进程前后均核对72289及72296，
+没有清理、运行或认领旧资源。最低可用空间1406689280字节，保持256MiB门槛。
+完整回执原始11538字节、编码1961字节，原有容量限制保持。
+
+首轮task213-persistent-967fd4cd30使用DACL字段与PROTECTED高位组合，
+返回0x8032001E INVALID_FLAGS。50700退出1、日志关闭，3原Job关闭/排空；
+ID72296、目录t213-persistent-f627e61fc7c0、意图/镜像/日志及外层115句柄未验收状态保留。
+没有重试旧写入或按保存ID清理。独立只读元数据诊断2824退出0。
+新实验只请求DACL_SECURITY_INFORMATION字段，仍严格要求protected位、两ACE、
+用户/SYSTEM精确权限；没有掩盖SD差异、接受继承放宽或强制夺取所有权。
+两次成功写入都在显式事务之外。Set接口按键且存在读写间隙，
+本实验不证明对任意外部写入具备原子CAS、服务SID隔离或持久恢复能力。
+
+- [QA](../.idea-to-code/continuous-hardening/artifacts/qa_task213_persistent_security.py)，SHA256 e66f97a345d308d0f5deb0b742e1c6867e09c67b9c7e75c793c4596de0de2957。
+- [C源码](../.idea-to-code/continuous-hardening/artifacts/task213-persistent-creator.c)，SHA256 356f71f691356d37961240e24423ddb9c8150dc935b9a2096985ae7a96b481e6。
+- [构建](../.idea-to-code/continuous-hardening/artifacts/task213-persistent-build.json)。
+- [原始审计](../.idea-to-code/continuous-hardening/artifacts/task213-persistent-security-audit.json)，SHA256 b9e2c3437506b0892aac0373f8d397aed0577642730cbaf870e58e0bfb46f78f。
+- [官方接口检查](../.idea-to-code/continuous-hardening/artifacts/task213-security-sources.json)。
+
+离线11种真实回执变异拒绝，已固定的142产品来源/SDK96/冻结98/历史9组及211/212保持。
+无本地169原生、发包、全局规则或宿主重启。后续转入生产持久所有者/权限/恢复架构；
+全局崩溃保护、路由/DNS、完整VPN、设备切换和MB5仍未完成，公开Windows入口保持拒绝。

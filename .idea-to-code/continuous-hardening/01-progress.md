@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 original persistent ownership/global policy still incomplete
-- Next gate: TASK212 same-key fixture only
+- Current focus: MB4 production ownership incomplete
+- Next gate: Scoped native fixture
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-212 REQ-212 Controlled Exploration option-comparison/requirements acceptance matrix against immutable211 native C inspect/policy_equal/security_equal and original QA common/run_source/validate. One controlled same-key conflict plus fixed read-only retained72289 guard,not unconditional deny;five original Jobs and no SDK change. Executor agent same-agent,no separate supervisor/subagent. | REQ-212 |
-| Implementer | Implemented TASK-212 REQ-212 eight-file scope;READY_TASK_OUTPUT_ID continuous-hardening-r1057-20261215223902;PRE_EDIT_OK_ID continuous-hardening-preedit-r1057-20261215224903. New fixed C same-key original-ID preflight/refusal and one-shot counted Delete wrapper,controlled original/replacement owners and fixed read-only retained72289 branch;five original Jobs/two immutable calling0 intents/116pins/bounded complete receipts;new QA8 models and docs. Accepted211/artifacts/product142/SDK96/frozen98 remain unchanged. No product recovery authority. | REQ-212 |
-| Validator | Validated TASK-212 REQ-212 source-only:qa_task212_persistent_aba.py8models0skip4.839s,static /W4 /WX approved toolchain/12WFP imports,Ruff/format;final_check.py30 corrupted actual receipts refused,513doclinks/all olddocbytes and product142/SDK96/frozen98/history9/accepted211 exact. fixture-only:task212-persistent-a1894da8c5 original52420 exit0/logclosed;originalID72294 retired before same-key/tag/SD/policy replacementID72295;old observer actual RW read/abort refusal with0Delete calls,replacement original owner independently probes still-present then removes ownID;5 original normal0/EOF/empty-before/drainedJobs and116pins retire,10old92/41 maps and fixed retained72289 before/after guards pass. Raw12645/encoded2069 originalcaps;minfree1408212992 preserves256MiB. No local169native/packets/global/BFErestart/product activation. | REQ-212 |
-| Reviewer | Reviewed TASK-212 REQ-212 Implementation Quality Contract by same-agent review;no separate supervisor/subagent or independent review. Considered the obvious better alternative: a smaller,simpler controlled same-key native counterexample versus unconditionally denying deletion or trusting matching key/SD/tag;selected actual preflight keeps real present-ID branch and measures zero native Delete calls on conflict. Original creators clean only saved in-memory AddIDs;replacement survives old observer refusal and its original writer confirms independently;all5Jobs/116pins/oldmaps observed. Retained72289 branch is fixed read-only property observation,not old binary/retirement/cleanup authority. New mirror positive observer branch and DACL conflict are not executed here;next TASK must cover them. No BFE epoch/hostile same-account/service ownership/globalVPN claim;142/96/98/accepted211 exact,30 corruption cases refuse. Bounded constructor-failure paths remain limited to their actual evidence,not universal fault clearance. Branch closes one same-key fixture only;continue DACL/production ownership/global policy. | REQ-212 |
+| Planner | Planned TASK-213 REQ-213 Controlled Exploration/requirements acceptance matrix from immutable212 C inspect/security_equal/delete_once and actual original QA runtime/receipts. Official SetSecurityByKey requires no transaction;owned creator only records original AddID/two protected SD states,zeroDelete known-conflict request then owned restore/Job retirement before positive cleanup. Nine-file fixture scope,no production CAS or old cleanup authority. Executor agent same-agent,no separate supervisor/subagent. | REQ-213 |
+| Implementer | Implemented TASK-213 REQ-213 fixed original-owner DACL conflict/restore and observer cleanup,dual old readonly guards and docs;READY_TASK_OUTPUT_ID continuous-hardening-r1061-20261215225444;PRE_EDIT_OK_ID continuous-hardening-preedit-r1061-20261215231206. Preserved first failure and frozen product sources. | REQ-213 |
+| Validator | Validated TASK-213 REQ-213 source-only8models0skip4.491s/13imports/11actualreceipt corruptions/frozen142/96/98/history9/211212 exact. fixture-only task213-persistent-9aebea4bdc original6176exit0/logclosed,exact protected GA/GR/GA,conflict0Delete,creator2Set/0Delete retires thenobserver firstDelete/commit/ID+keyNOTFOUND;4Jobs/115pins/10oldmaps/dual retainedguards. Old72289/72296 UNKNOWN preserved,no fullVPN claim. | REQ-213 |
+| Reviewer | Reviewed TASK-213 REQ-213 Implementation Quality Contract by same-agent review,no independent review/subagent. Considered the obvious better alternative: a smaller,simpler original-owner controlled fixture versus generic foreign repair. Actual conflict and positive cleanup observed;field-only request fixes invalid flags without relaxing protected twoACE checks. By-key setter is non-atomic;known conflict differs from unknown write. Original Jobs/pins and dual retained guards inspected;first failed context never adopted. Product service ownership/globalVPN remains open,next production architecture. | REQ-213 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20011,4 +20011,118 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK212 persistent same-key conflict refusal: Original runtime-ID refusal preserves same-key replacement,original creators alone clean their AddIDs;retained old-policy read-only guard; verified: source-only:8models0skip,Ruff/format,30actualreceipt corruptions,513links,source142/96/frozen98/history9/211 exact;fixture-only:original52420exit0,72294versus72295,observer0Delete,5Jobs/116pins/10oldmaps and retained72289 beforeafter; gate: pass
 - Covers: REQ-212
+
+### 2026-12-15T22:54:11+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1057-20261215225410: new-related-scope TASK213 original DACL conflict and positive cleanup
+
+### 2026-12-15T22:54:11+00:00 - requirement-add
+
+- Detail: REQ-213: Verify original creator DACL change/refusal/restoration then post-retirement positive observer cleanup
+- Covers: REQ-213
+
+### 2026-12-15T22:54:41+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T22:54:42+00:00 - role-planner
+
+- Detail: Planned TASK-213 REQ-213 Controlled Exploration/requirements acceptance matrix from immutable212 C inspect/security_equal/delete_once and actual original QA runtime/receipts. Official SetSecurityByKey requires no transaction;owned creator only records original AddID/two protected SD states,zeroDelete known-conflict request then owned restore/Job retirement before positive cleanup. Nine-file fixture scope,no production CAS or old cleanup authority. Executor agent same-agent,no separate supervisor/subagent.
+- Covers: REQ-213
+
+### 2026-12-15T22:54:44+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1061-20261215225444
+
+### 2026-12-15T22:54:46+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-213; ready_output=continuous-hardening-r1061-20261215225444
+
+### 2026-12-15T22:55:30+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1061-20261215225530 for TASK-213
+
+### 2026-12-15T22:55:32+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1061-20261215225532: agent owns TASK-213
+
+### 2026-12-15T22:55:33+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1061-20261215225533 for TASK-213
+
+### 2026-12-15T22:58:34+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1061-20261215225834 for TASK-213
+
+### 2026-12-15T22:58:34+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-213: .idea-to-code/continuous-hardening/artifacts/qa_task213_persistent_security.py, .idea-to-code/continuous-hardening/artifacts/task213-persistent-creator.c
+
+### 2026-12-15T22:59:49+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1061-20261215225949 for TASK-213
+
+### 2026-12-15T23:02:20+00:00 - record-F
+
+- Detail: F-213-1: First TASK213 task213-persistent-967fd4cd30 original50700 exit1/logclosed. Original AddID72296 created at t213-persistent-f627e61fc7c0;first DACL setter DACL_SECURITY_INFORMATION|PROTECTED_DACL_SECURITY_INFORMATION returned2150760478/0x8032001E FWP_E_INVALID_FLAGS (pinned winerror.h). No Set/Delete retry or cleanup from savedID. Native diagnosis confirms3originalJobs closed/drained (retained normal0;observer/creator forced null/nonempty-before);policy_absent false and115outer pins UNKNOWN/retained,all old finally guards preserved. Keep new72296 rule/root/intents/logs as protected UNKNOWN in addition to72289;read-only diagnosis permitted only. Fresh corrected API flag experiment must retain exact protected2ACE postcondition,no masking or permissive inherited fallback.
+- Covers: REQ-213
+
+### 2026-12-15T23:09:26+00:00 - record-D
+
+- Detail: D-213-1: Fresh fixture uses documented DACL_SECURITY_INFORMATION only after first invalid-flags rejection;exact protected twoACE GA/GR/GA postconditions unchanged,no permissive fallback. Old72296 setter never retried/adopted. Readonly2824 exit0 unique intent-readonly-405b7ea222 observes metadata only. Add fixed read-only72296 alongside72289 beforeafter;still4Jobs/nine-file scope. Preserve initial build/source/executable and first unknown root/115pins;fresh roots only.
+- Covers: REQ-213
+
+### 2026-12-15T23:09:27+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1061-20261215230927 for TASK-213
+
+### 2026-12-15T23:09:27+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-213: .idea-to-code/continuous-hardening/artifacts/qa_task213_persistent_security.py, .idea-to-code/continuous-hardening/artifacts/task213-persistent-creator.c
+
+### 2026-12-15T23:09:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1061-20261215230928 for TASK-213
+
+### 2026-12-15T23:12:06+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1061-20261215231206 for TASK-213
+
+### 2026-12-15T23:12:06+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-213: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-persistent-policy.md
+
+### 2026-12-15T23:12:43+00:00 - role-implementer
+
+- Detail: Implemented TASK-213 REQ-213 fixed original-owner DACL conflict/restore and observer cleanup,dual old readonly guards and docs;READY_TASK_OUTPUT_ID continuous-hardening-r1061-20261215225444;PRE_EDIT_OK_ID continuous-hardening-preedit-r1061-20261215231206. Preserved first failure and frozen product sources.
+- Covers: REQ-213
+
+### 2026-12-15T23:12:44+00:00 - role-validator
+
+- Detail: Validated TASK-213 REQ-213 source-only8models0skip4.491s/13imports/11actualreceipt corruptions/frozen142/96/98/history9/211212 exact. fixture-only task213-persistent-9aebea4bdc original6176exit0/logclosed,exact protected GA/GR/GA,conflict0Delete,creator2Set/0Delete retires thenobserver firstDelete/commit/ID+keyNOTFOUND;4Jobs/115pins/10oldmaps/dual retainedguards. Old72289/72296 UNKNOWN preserved,no fullVPN claim.
+- Covers: REQ-213
+
+### 2026-12-15T23:12:45+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-213 REQ-213 Implementation Quality Contract by same-agent review,no independent review/subagent. Considered the obvious better alternative: a smaller,simpler original-owner controlled fixture versus generic foreign repair. Actual conflict and positive cleanup observed;field-only request fixes invalid flags without relaxing protected twoACE checks. By-key setter is non-atomic;known conflict differs from unknown write. Original Jobs/pins and dual retained guards inspected;first failed context never adopted. Product service ownership/globalVPN remains open,next production architecture.
+- Covers: REQ-213
+
+## TASK213 owned DACL conflict (gate: pass)
+
+- Timestamp: 2026-12-15T23:12:56+00:00
+- Delivered: Controlled original SD restoration and post-retirement positive cleanup
+- Verified: source-only:8models/11receipt corruptions/frozen sources;fixture-only:6176exit0/4Jobs/115pins/10maps/dual retainedguards
+- Next: Commit TASK213 then production persistent ownership/privilege/recovery architecture;preserve old UNKNOWN resources and logs
+- Covers: REQ-213
+
+### Verification - TASK213 owned DACL conflict (gate: pass)
+
+- Timestamp: 2026-12-15T23:12:56+00:00
+- Verified: source-only:8models/11receipt corruptions/frozen sources;fixture-only:6176exit0/4Jobs/115pins/10maps/dual retainedguards
+- Covers: REQ-213
+
+### 2026-12-15T23:12:57+00:00 - checkpoint
+
+- Detail: TASK213 owned DACL conflict: Controlled original SD restoration and post-retirement positive cleanup; verified: source-only:8models/11receipt corruptions/frozen sources;fixture-only:6176exit0/4Jobs/115pins/10maps/dual retainedguards; gate: pass
+- Covers: REQ-213
 

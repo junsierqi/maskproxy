@@ -1,5 +1,8 @@
 # 安全设计与部署边界
 
+TASK213 native QA-only exact DACL conflict/refusal and owned restoration/positive cleanup passes:4Jobs/115pins/10oldmaps;retained72289/72296 read-only guards pass. Product persistent ownership/global policy/fullVPN remain open. See [security conflict evidence](windows-persistent-policy.md#task213-security-conflict).
+
+
 TASK212 native QA-only same-key replacement refusal passes:old originalID72294 versus replacement72295,observer zero Delete calls,replacement independently preserved then its original owner removes it;5Jobs/116pins/10oldmaps and retained72289 guards pass. Product persistent ownership/DACL conflict/global policy/fullVPN remain open. See [persistent conflict evidence](windows-persistent-policy.md#task212-same-key-replacement-refusal).
 
 
