@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 durable Windows policy writer and bounded integration
-- Next gate: Product fixed worker/capsule/parent before public controller activation; no local169/reboot/old cleanup
+- Current focus: MB-4 fixed UDP worker supervision and safe policy lifetime
+- Next gate: Approved parent must retire original core before q/force and independent absence before pins;no public activation/local169/reboot/old cleanup
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned REQ-197 TASK-197 under confirmed MB-4 requirements and acceptance matrix. Controlled Exploration compares obsolete proof,generic runner and selected fixed195 reuse with actual current196 writer. Five QA/audit/docs files only;source124/SDK87,copied86/history exact. Execute same-agent;No separate supervisor or subagent. Require actual calling0 before prepared and ack/Add/applied1,normal writer native+durable close3 or forcedactive1,original core/worker/query retirement and absence before44/21/98 pins,eight old92/41 guards and localcommit. Product fixed capsule/parent,installed87,recovery and fullVPN remain later. | REQ-197 |
-| Implementer | Implemented TASK-197 REQ-197 five scoped QA/audit/docs files. READY_TASK_OUTPUT_ID continuous-hardening-r981-20261215161700; PRE_EDIT_OK_ID continuous-hardening-preedit-r981-20261215162658. Reused fixed195 original core/Stage/Job/absence harness with exact current journal,Session,sub-layer,primitive,writer staged sources. Product constructor/Add/close own SQL transitions; parent requires original resources_retired/durable_closed/never_started flags for normal,force keeps active.21 strict models,four executed scripts,actual two-mode receipts and evidence docs retained. Source124/SDK87/frozen86/history unchanged; no product public activation or old cleanup. | REQ-197 |
-| Validator | Validated TASK-197 REQ-197. real-product-path: task197-stage-7ee2c31608 Windows85 approved31411 actual writer calling0-before-ack/Add/applied1/normal3 or forced1,real filters72273/72274 and separate exact-key absence,original core/worker/query Jobs before44/21/98 pins,eight old92/41 guards pass. Original coordinator34160 exit0 observed and log closed. source-only:21 models0skip,final_check.py source124/SDK87/frozen86/history/native artifacts/four executed scripts/128142byteworker/148docslinks pass;Ruff/format/diff pass. Receipt12037/11787 below16KiB,123spacechecks/minfree1580158976/1572175872 above256MiB. Local harness failure source preserved. Installed87,fixed product capsule/parent,traffic/fullVPN unverified. | REQ-197 |
-| Reviewer | TASK-197 REQ-197 same-agent review checked Implementation Quality Contract, actual generated source and executed four-script hashes,strict terminal flags and two native receipts. Fits user continuous monitored testing and milestone commits; source/current native acceptance advanced without activating public network path. Acceptance: product calling-before-Add and ready-after-commit,normal actual resource/durable closure,force active history retained. Counterexamples: wrong actor/report/types/closure flags,extra protocol,unknown policy/absence and early pin release refuse; no retries of original unknown close or old-state adoption. Considered the obvious better alternative: a smaller, simpler reuse of accepted195 lifecycle is used instead of a new generic runner/native binary;five fixed source dependencies are necessary for changed Session and writer. Preserved original21-model failure and exact correction,not softened assertions. All native Jobs/coordinator/cleanup/guards observed; no unattended process. Residual limits: staged sources with installed84, no installed87,product bounded worker/capsule/parent,retention/recovery,packet delivery or fullVPN. No separate supervisor or subagent;independent review absent. | REQ-197 |
+| Planner | Planned REQ-198 TASK-198 requirements and acceptance matrix under confirmed MB-4. Controlled Exploration selects dedicated fixed worker/capsule and retained active-policy quarantine;explicit inspected writer/durable-worker/capsule file paths anchor the quality contract. Twelve files,source128/SDK89,old87 exact. Same-agent execution;No separate supervisor or subagent. Require strict request/emitter/ack/Add/ready/q,original allocation,pre-ready cleanup,active EOF/timeout/invalid/read/output/interrupt never auto-close or exit,exact22-source capsule and negative fixtures. Parent must own core and retire it before q/force;no parent crash or public activation guarantee. Native parent/installed89/fullVPN later. | REQ-198 |
+| Implementer | Implemented TASK-198 REQ-198 twelve scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r986-20261215163211; PRE_EDIT_OK_ID continuous-hardening-preedit-r986-20261215164232. Added fixed worker with original writer allocation,prepared/ack/Add/ready/q,pre-ready cleanup and post-ready retained quarantine without close/exit on uncertainty. Added fixed22-source compressed capsule with exact shared dependencies and no disk fallback,two persistent tests,roots once each,QA/audit/four docs. SDK89/source128,all old87 and frozen86/history unchanged.36 product fixtures,4 QA and actual isolated memory cold import;no native activation or approved parent. | REQ-198 |
+| Validator | Validated TASK-198 REQ-198. fixture-only: original36 worker20/capsule16 plus4 QA exit0/no skips,active EOF/invalid/timeout/read/interrupt/partial-output never closes,unknown q-close retains,no retry,original constructor/GC/first-error/redacted park cases pass. source-only: actual isolated cold memory import0 DLL/child effects,22 exact sources195501bytes,strict decompression/importer tests,source128/SDK89/old87/old100/copied86/history/executed copies pass. Combined290 tests exit0 observed, builder11/entry5,Ruff5/format,PowerShell/Bash syntax,diff and208 links pass. final_check.py verifies audit and executed source copies. Preserved both faulty test-oracle sources/logs. real-product-path: native worker,approved parent,installed89,parent crash ordering/fullVPN unverified;public gate remains closed. No test process left unattended. | REQ-198 |
+| Reviewer | TASK-198 REQ-198 same-agent review checked Implementation Quality Contract,user intent,scoped diff and original resource refs. Acceptance examples:prepared calling before ack/Add,committed active before ready,exact q and typed resource/durable close. Counterexamples:active EOF/timeout/invalid control/interrupt/output uncertainty never becomes close permission,unknown cleanup retained,terminal aliases rejected,no exception-owner adoption. Considered the obvious better alternative: a smaller, simpler copy of old empty-worker automatic expiry would remove live protection before core retirement;dedicated worker with quarantine is necessary. New capsule reuses strict original decoder/importer and changes only exact22 inventory/entrypoint/origin/error,old13/20 remain unchanged. Test oracle defects are preserved and replaced with exact branch evidence and actual isolated cold import,not native or security-limit relaxation. All fixtures and source proofs observed;no native parent or global crash guarantee. Branch closure:approved parent/independent absence/native worker/installed89/retention/controller/fullVPN remain next,public gate refused. No separate supervisor or subagent;independent review absent. | REQ-198 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -18074,4 +18074,135 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-197 actual durable UDP writer native lifecycle: REQ-197 actual new writer normal/force,source-pinned harness and docs; staged component acceptance; verified: real-product-path: original coordinator0,two actual writer cases,normal3/force1,independent absence before44/21/98pins and eight old92/41guards. source-only:21 models,source124/SDK87/copied86/history/four scripts/Ruff/diff/148links pass; original test processes observed exited; gate: pass
 - Covers: REQ-197
+
+### 2026-12-15T16:31:22+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r981-20261215163122: same-scope Actual writer197 committed a141e08;continue fixed product worker/capsule
+
+### 2026-12-15T16:31:23+00:00 - requirement-add
+
+- Detail: REQ-198: Fixed durable UDP worker and exact source capsule,prepared-before-ack/Add and active fault quarantine without premature policy close
+- Covers: REQ-198
+
+### 2026-12-15T16:31:27+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T16:31:28+00:00 - role-planner
+
+- Detail: Planned REQ-198 TASK-198 requirements and acceptance matrix under confirmed MB-4. Controlled Exploration selected dedicated fixed worker/capsule and retained active-policy quarantine over unsafe copying of empty-worker automatic close or caller receipt authority. Twelve files,source128/SDK89,old87 exact. Same-agent execution;No separate supervisor or subagent. Require strict request/emitter/ack/Add/ready/q,original owner allocation,pre-ready cleanup,active EOF/timeout/invalid/read/output/interrupt never auto-close or exit,exact22-source capsule and negative fixtures. Parent must own core and retire it before q/force;current task does not solve parent crash ordering or activate public path. Native parent/installed89/fullVPN remain later.
+- Covers: REQ-198
+
+### 2026-12-15T16:31:59+00:00 - role-planner
+
+- Detail: Planned REQ-198 TASK-198 requirements and acceptance matrix under confirmed MB-4. Controlled Exploration selects dedicated fixed worker/capsule and retained active-policy quarantine;explicit inspected writer/durable-worker/capsule file paths anchor the quality contract. Twelve files,source128/SDK89,old87 exact. Same-agent execution;No separate supervisor or subagent. Require strict request/emitter/ack/Add/ready/q,original allocation,pre-ready cleanup,active EOF/timeout/invalid/read/output/interrupt never auto-close or exit,exact22-source capsule and negative fixtures. Parent must own core and retire it before q/force;no parent crash or public activation guarantee. Native parent/installed89/fullVPN later.
+- Covers: REQ-198
+
+### 2026-12-15T16:32:10+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T16:32:11+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r986-20261215163211
+
+### 2026-12-15T16:32:13+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-198; ready_output=continuous-hardening-r986-20261215163211
+
+### 2026-12-15T16:32:41+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r986-20261215163241 for TASK-198
+
+### 2026-12-15T16:32:42+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r986-20261215163242: agent owns TASK-198
+
+### 2026-12-15T16:32:44+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r986-20261215163243 for TASK-198
+
+### 2026-12-15T16:36:48+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r986-20261215163648 for TASK-198
+
+### 2026-12-15T16:36:48+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-198: clients/desktop/maskproxy_device/windows_wfp_udp_capsule.py, clients/desktop/maskproxy_device/windows_wfp_udp_worker.py, clients/desktop/test_windows_wfp_udp_capsule.py, clients/desktop/test_windows_wfp_udp_worker.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T16:37:08+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r986-20261215163708 for TASK-198
+
+### 2026-12-15T16:37:08+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-198: clients/desktop/test_windows_wfp_udp_worker.py
+
+### 2026-12-15T16:38:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r986-20261215163828 for TASK-198
+
+### 2026-12-15T16:38:28+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-198: clients/desktop/test_windows_wfp_udp_capsule.py
+
+### 2026-12-15T16:40:09+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r986-20261215164009 for TASK-198
+
+### 2026-12-15T16:40:09+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-198: .idea-to-code/continuous-hardening/artifacts/qa_task198_udp_worker.py
+
+### 2026-12-15T16:42:32+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r986-20261215164232 for TASK-198
+
+### 2026-12-15T16:42:32+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-198: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-fixed-udp-worker.md
+
+### 2026-12-15T16:43:30+00:00 - record-D
+
+- Detail: D-198-active-quarantine: Active UDP policy EOF/timeout/invalid control does not prove original core retired. Dedicated worker sets ready_possible before ready output and never closes in active uncertainty branch; main retains original state/errors and parks without native/pipe replay. Fixed hold1000/60000 is monitoring deadline,not removal permission. Approved original parent must retire core before q/force,confirm original Job and independent absence before pins. Parent crash can remove dynamic policy before independent core; not solved or activated. Old empty-object worker semantics remain valid for its old scope and unchanged. New22-source capsule has195501 raw bytes and unchanged196608 frame bound; optional private_storage POSIX tpm2 and BoundedWorker.start native-child imports remain unavailable, exact optional edges plus actual isolated cold import verified.
+- Covers: REQ-198
+
+### 2026-12-15T16:43:30+00:00 - record-F
+
+- Detail: F-198-test-oracles: fixture-only: first worker20 cases had1 root-negative failure because header helper called fixture actor Path.resolve under no-probe trap; preserved pre-header-fixture-fix.py/header-fixture-failure.log, pure candidate construction removes fixture probe without weakening trap. source-only: first capsule15 had1 failure from requiring optional shared-function imports as cold closure. Preserved pre-optional-import-model-fix.py/optional-import-model-failure.log; exact two optional edges,Windows return branch and unused provider path checked plus actual isolated memory cold import with0 DLL/child effects added. No inventory/fallback expansion. Final worker20/capsule16/QA4 and combined290 pass.
+- Covers: REQ-198
+
+### 2026-12-15T16:43:31+00:00 - role-implementer
+
+- Detail: Implemented TASK-198 REQ-198 twelve scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r986-20261215163211; PRE_EDIT_OK_ID continuous-hardening-preedit-r986-20261215164232. Added fixed worker with original writer allocation,prepared/ack/Add/ready/q,pre-ready cleanup and post-ready retained quarantine without close/exit on uncertainty. Added fixed22-source compressed capsule with exact shared dependencies and no disk fallback,two persistent tests,roots once each,QA/audit/four docs. SDK89/source128,all old87 and frozen86/history unchanged.36 product fixtures,4 QA and actual isolated memory cold import;no native activation or approved parent.
+- Covers: REQ-198
+
+### 2026-12-15T16:43:32+00:00 - role-validator
+
+- Detail: Validated TASK-198 REQ-198. fixture-only: original36 worker20/capsule16 plus4 QA exit0/no skips,active EOF/invalid/timeout/read/interrupt/partial-output never closes,unknown q-close retains,no retry,original constructor/GC/first-error/redacted park cases pass. source-only: actual isolated cold memory import0 DLL/child effects,22 exact sources195501bytes,strict decompression/importer tests,source128/SDK89/old87/old100/copied86/history/executed copies pass. Combined290 tests exit0 observed, builder11/entry5,Ruff5/format,PowerShell/Bash syntax,diff and208 links pass. final_check.py verifies audit and executed source copies. Preserved both faulty test-oracle sources/logs. real-product-path: native worker,approved parent,installed89,parent crash ordering/fullVPN unverified;public gate remains closed. No test process left unattended.
+- Covers: REQ-198
+
+### 2026-12-15T16:43:32+00:00 - role-reviewer
+
+- Detail: TASK-198 REQ-198 same-agent review checked Implementation Quality Contract,user intent,scoped diff and original resource refs. Acceptance examples:prepared calling before ack/Add,committed active before ready,exact q and typed resource/durable close. Counterexamples:active EOF/timeout/invalid control/interrupt/output uncertainty never becomes close permission,unknown cleanup retained,terminal aliases rejected,no exception-owner adoption. Considered the obvious better alternative: a smaller, simpler copy of old empty-worker automatic expiry would remove live protection before core retirement;dedicated worker with quarantine is necessary. New capsule reuses strict original decoder/importer and changes only exact22 inventory/entrypoint/origin/error,old13/20 remain unchanged. Test oracle defects are preserved and replaced with exact branch evidence and actual isolated cold import,not native or security-limit relaxation. All fixtures and source proofs observed;no native parent or global crash guarantee. Branch closure:approved parent/independent absence/native worker/installed89/retention/controller/fullVPN remain next,public gate refused. No separate supervisor or subagent;independent review absent.
+- Covers: REQ-198
+
+## TASK-198 fixed durable UDP worker and capsule source (gate: pass)
+
+- Timestamp: 2026-12-15T16:43:33+00:00
+- Delivered: REQ-198 fixed prepare/ack/Add/ready/q protocol,active uncertainty quarantine,exact22-source capsule,tests and docs;source component only
+- Verified: fixture-only:36 product+4 QA and combined290 exit0/no skips. source-only:source128/SDK89/old87/old100/copied86/history/executed copies/cold import0effects/builder11/entry5/Ruff5/syntax/diff/208links pass;original test processes observed exited,failures preserved
+- Next: Create focused localcommit then actual worker/capsule and approved parent/independent absence integration;retain explicit parent crash/fullVPN gaps
+- Covers: REQ-198
+
+### Verification - TASK-198 fixed durable UDP worker and capsule source (gate: pass)
+
+- Timestamp: 2026-12-15T16:43:33+00:00
+- Verified: fixture-only:36 product+4 QA and combined290 exit0/no skips. source-only:source128/SDK89/old87/old100/copied86/history/executed copies/cold import0effects/builder11/entry5/Ruff5/syntax/diff/208links pass;original test processes observed exited,failures preserved
+- Covers: REQ-198
+
+### 2026-12-15T16:43:34+00:00 - checkpoint
+
+- Detail: TASK-198 fixed durable UDP worker and capsule source: REQ-198 fixed prepare/ack/Add/ready/q protocol,active uncertainty quarantine,exact22-source capsule,tests and docs;source component only; verified: fixture-only:36 product+4 QA and combined290 exit0/no skips. source-only:source128/SDK89/old87/old100/copied86/history/executed copies/cold import0effects/builder11/entry5/Ruff5/syntax/diff/208links pass;original test processes observed exited,failures preserved; gate: pass
+- Covers: REQ-198
 

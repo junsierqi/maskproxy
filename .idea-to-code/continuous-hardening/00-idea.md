@@ -1278270,6 +1278270,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278321,31 +1278322,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK196 committed afedd1e provides135 explicit fixtures and a confirmed empty-session fact repair; actual new writer/native source dependency execution remains unverified after source hashes changed.
+- Trigger: TASK197 committed a141e08 proves actual original writer; product worker/capsule missing. Existing empty-object worker closes on EOF/timeout/invalid input, which is not safe to copy for a live protective filter while core may still run.
 - Constraints:
-  - Verify TASK-197 REQ-197 planned five QA/audit/docs files only; source124/SDK87, metadata, roots, frozen86 and historical sources/archives remain exact. No public activation, old database changes, deletion/adoption, local169 execution, reboot or publication.
-  - Forced original writer active history remains protected; no old actor cleanup or false native closure.
+  - Verify TASK-198 REQ-198 twelve planned files only. Add worker/capsule and their tests, root registration once each, QA/audit and four docs. SDK87 to89/source124 to128; all old87 SDK/metadata/frozen86/history exact. No public activation, old state rewrite, local169/native execution, PID adoption, deletion, reboot or publication.
+  - Unexpected active control is not original-core retirement; refuse any shortcut that removes protection from an active core. Fixed future parent, not caller-supplied receipt, must own core/worker/pins and absence.
 - Planned Scope:
-  - Required Now: TASK197 REQ197: exercise the new original DurableUdpBlock writer with actual Windows WFP/DPAPI/SQLite in the approved bounded Job and retain original core/target pins until worker retirement and independent exact-key absence.
-  - Deferred: Product fixed worker/capsule/supervisor, installed87, retention/cross-process recovery, target cleanup, controller/default-route/DNS/device-switch/fullVPN, MB5.
-  - What READY Will Cover: Adapt fixed195 native harness to current196 Session/sub-layer/journal/primitive/writer exact sources. Writer constructor alone commits calling0 before prepared, private parent ack precedes one add and actual applied1. Normal close requires resources_retired/durable_closed/real engine-close and SQL3; force keeps actual active1 with no fabricated completion. Preserve core normal/held-abort,44 runtime/21 Stage/98 outer direct pin observations, independent179 query, original root probes and eight old92/41 guards. Native new-source acceptance is a component, not a product bounded worker/capsule/controller.
+  - Required Now: TASK198 REQ198: implement a fixed durable UDP worker and exact source capsule, with prepared-before-ack/Add, ready-after-commit, safe pre-Add cleanup and retained active-policy quarantine on unexpected control.
+  - Deferred: Approved product parent supervising core/worker/quarantine/independent absence, actual native new worker/capsule, installed89, retention/recovery, crash/reboot ordering, controller/default-route/DNS/device switch/fullVPN and MB5.
+  - What READY Will Cover: Use actual197 writer as sole native/data owner, allocated before init. Strict8192-byte request/line,16384 total output/three records, candidate canonical4096,AppID1..2048bytes lowercase hex,root lexical512,run32hex and hold1000/60000ms. Emit prepared calling0, accept exact private a within15s, then one Add and committed active1 ready. Only exact private q permits active close; parent must first prove original core retirement. Active EOF/invalid control/timeout/read or output exception must not auto-close or exit: retain original state/errors and park with policy held for original parent retirement/force. Main has no successful terminal on uncertainty. Hold is monitoring deadline, not cleanup permission. Before any possible ready output, failures may close original writer because trusted parent must keep core suspended. New fixed22-source compressed capsule excludes obsolete empty-worker/history/journal/writer, includes current UDP journal/intent/projection/primitive/writer/worker and actual dependencies; preserve196608 frame bound and fixed importer/no filesystem fallback. All unknown ownership remains diagnostic; parent crash ordering is not solved or claimed.
 - Options Considered:
-  - Option A: Treat old195 native success as new-writer acceptance; rejected changed executable source and missing product composition.
-  - Option B: Build another generic native runner or duplicate resources; rejected unnecessary trust and cleanup surface.
-  - Option C: Reuse exact195 original lifecycle/absence harness, replacing only fixed current dependency closure and using the product writer API; selected.
+  - Option A: Copy empty-object automatic timeout/EOF close; rejected premature policy removal while core might be active.
+  - Option B: Accept arbitrary parent cleanup receipt/callback; rejected caller data as original-resource proof.
+  - Option C: Fixed prepare/add/release protocol with active uncertainty quarantine, consumed original ownership and fixed compressed capsule; selected.
 - Decision:
-  - Chosen option: C, actual new original writer in established bounded native harness.
-  - Decision reason: Directly validates the changed source and product journal ordering while preserving known original ownership and independent absence barriers.
-  - Rejected options: Source model success as native acceptance, force closure fabrication, old reader/source hash retrofit, local native execution or saved PID adoption.
-  - Unverified items: Native new writer pending; actual new worker capsule/controller and fullVPN remain separate.
+  - Chosen option: C, retained active policy on unexpected control.
+  - Decision reason: Preserves policy until trusted original parent retires core before q/force; avoids treating EOF/timeout as cleanup authority.
+  - Rejected options: Automatic active exit, false closure, protocol retry, generic source injection, caller native owner or unbounded resource creation.
+  - Unverified items: New product parent and native worker/capsule not implemented/accepted; parent crash can terminate dynamic policy before core, so public controller stays refused.
   - Decision adequacy:
-    - Alternatives checked: Current356-line writer and journal/current actor/Session flags, actual195 prepared/ready/close protocol, approved31411 context and root/Stage/Job/query/pin exception barriers.
-    - Why selected path is better under current constraints: Existing two-case original lifecycle with fixed inline sources and strict parent validation; no new native binary or SDK mutation.
-    - Not-proven-optimal boundary: Inline current source is staged against installed84 dependencies, not installed87; native component success cannot accept physical power loss, retention, all faults or arbitrary network/controller behavior.
+    - Alternatives checked: Actual197 prepared/add/normal/force and44/21/98 pin barriers; existing durable empty worker startup/emitter/timeout branches and20-source capsule strict importer/decompression.
+    - Why selected path is better under current constraints: One fixed worker/capsule, no old module hash changes or generic lifecycle inheritance; explicit quarantine strengthens the new live-filter boundary without modifying accepted empty workers.
+    - Not-proven-optimal boundary: Quarantine intentionally parks rather than claiming an autonomous end-to-end deadline. An approved original bounded parent must retire core then Job-kill quarantined worker; this task alone cannot enforce parent crash ordering or independent absence.
 - Verification Plan:
-  - Source-only: Inherited19 strict native harness models plus new fixed dependency/actual writer call ordering/final flags/namespace checks, source124/SDK87/frozen86/history/native artifacts and executed scripts.
-  - Real-product-path: Windows85 approved31411 original Job, actual calling0/add/applied1/normal3 or forced1, original core retirement, independent exact-key query before44/21/98 pins, space floor/probes and eight old92/41 protections.
-- Required User Input: none; existing autonomous testing and local-commit authorization.
+  - Fixture-only: Strict schema/types/duplicate/nonfinite/bounds/root negatives, no writer before valid input, prep-before-ack/Add/ready, original refs before ctor, pre-ready failure cleanup/unstarted, q-close fact checks, post-ready EOF/invalid/timeout/interrupt/read/output fault retention without close; redacted error/main quarantine.
+  - Source-only: Exact22-source closure/hash/lengths/compression/importer, cold request bytes unread/no filesystem fallback, malformed/tampered/extra/oversized/trailing source refusal, source128/SDK89/old87/copies/history/roots/endings/Ruff/builder11/entry5/docs/index.
+- Required User Input: none; existing autonomous development and local checkpoints.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279060,6 +1279061,14 @@ Adapt fixed195 native harness to current196 Session/sub-layer/journal/primitive/
 Original policy owner allocated before initialization; parent keeps target/runtime pins and original worker identity, never adopts saved records. New source injection must load exact Session/sub-layer before primitive, exact journal and writer, verify virtual origins/hashes and preserve installed dependencies. Parent also uses current fixed data journal, never policy writer. Compression retains exact raw length/hash,196608 raw/65536 input/16384 output limits. Child ready only after actual applied1; normal original writer closed flags independently checked, force receipts remain unknown and SQLactive. No traffic/fullVPN/native model substitution. All failures/cohorts preserved and original coordinator/children/Jobs/guards monitored to observed result or bounded diagnosis; focused localcommit after review.
 
 | REQ-197 | Actual new durable UDP writer | Real SQL intent-before-Add/ready and original close | No force closure fiction | Five planned files | Approved188/31411 and fixed current source | Wrong protocol/actor/report/namespace/pin guard refuse | Original finite bounds unchanged | source124/SDK87/frozen86/history | Original core then policy/absence then pins | Unknown retained/no retry/adopt | Native component | Product bounded integration/fullVPN pending |real-product-path |
+
+### REQ-198 / MB-4 fixed durable UDP worker and capsule
+TASK198 REQ198: implement a fixed durable UDP worker and exact source capsule, with prepared-before-ack/Add, ready-after-commit, safe pre-Add cleanup and retained active-policy quarantine on unexpected control.
+Verify TASK-198 REQ-198 twelve planned files only. Add worker/capsule and their tests, root registration once each, QA/audit and four docs. SDK87 to89/source124 to128; all old87 SDK/metadata/frozen86/history exact. No public activation, old state rewrite, local169/native execution, PID adoption, deletion, reboot or publication.
+Use actual197 writer as sole native/data owner, allocated before init. Strict8192-byte request/line,16384 total output/three records, candidate canonical4096,AppID1..2048bytes lowercase hex,root lexical512,run32hex and hold1000/60000ms. Emit prepared calling0, accept exact private a within15s, then one Add and committed active1 ready. Only exact private q permits active close; parent must first prove original core retirement. Active EOF/invalid control/timeout/read or output exception must not auto-close or exit: retain original state/errors and park with policy held for original parent retirement/force. Main has no successful terminal on uncertainty. Hold is monitoring deadline, not cleanup permission. Before any possible ready output, failures may close original writer because trusted parent must keep core suspended. New fixed22-source compressed capsule excludes obsolete empty-worker/history/journal/writer, includes current UDP journal/intent/projection/primitive/writer/worker and actual dependencies; preserve196608 frame bound and fixed importer/no filesystem fallback. All unknown ownership remains diagnostic; parent crash ordering is not solved or claimed.
+The worker is an unactivated component requiring an original approved supervisor. Never infer core retirement from EOF, timeout, data flags or closed handles belonging to another object. Startup and acknowledgement are finite; active unexpected input enters retained quarantine, not native close or process success. Fixed private q is legal only from a future parent that owns and proves original core/channel retirement; this module does not verify that parent itself. Preserve original writer/error even constructor fails; no saved receipt/exception owner adoption. No data or close replay after unknown control. Fixed bounds require native AppID above2048bytes refuse rather than truncate, while primitive's larger contract stays unchanged. Existing trusted parent must keep core unresumed until ready. Main park retains original owner/errors without repeated I/O/native calls, and its loop swallows interruption without silently exiting; original parent must bound and retire it. All source fixtures distinguish fake writer/clock/native pipe from real native tests, and capsule payload/import decoding itself is real. Public Windows gate remains closed.
+
+| REQ-198 | Fixed UDP worker/capsule | Prepare-ack-add-ready-q order and active quarantine | Original live refs/no caller authority | Twelve planned files | Current actual197 writer | EOF/timeout/invalid/unknown never unsafe close | 8192/16384/196608 fixed bounds | Old87/copies/history/root endings | Pre-ready cleanup or original-core-before-q | Retained quarantine/no automatic active exit | Source/fixtures | Native parent/crash/fullVPN pending |fixture-only |
 ## Design
 
 
@@ -1279132,11 +1279141,14 @@ Original policy owner allocated before initialization; parent keeps target/runti
 
 
 
-TASK197 REQ197: exercise the new original DurableUdpBlock writer with actual Windows WFP/DPAPI/SQLite in the approved bounded Job and retain original core/target pins until worker retirement and independent exact-key absence.
-Verify TASK-197 REQ-197 planned five QA/audit/docs files only; source124/SDK87, metadata, roots, frozen86 and historical sources/archives remain exact. No public activation, old database changes, deletion/adoption, local169 execution, reboot or publication.
-Adapt fixed195 native harness to current196 Session/sub-layer/journal/primitive/writer exact sources. Writer constructor alone commits calling0 before prepared, private parent ack precedes one add and actual applied1. Normal close requires resources_retired/durable_closed/real engine-close and SQL3; force keeps actual active1 with no fabricated completion. Preserve core normal/held-abort,44 runtime/21 Stage/98 outer direct pin observations, independent179 query, original root probes and eight old92/41 guards. Native new-source acceptance is a component, not a product bounded worker/capsule/controller.
-Deferred: Product fixed worker/capsule/supervisor, installed87, retention/cross-process recovery, target cleanup, controller/default-route/DNS/device-switch/fullVPN, MB5.
+
+TASK198 REQ198: implement a fixed durable UDP worker and exact source capsule, with prepared-before-ack/Add, ready-after-commit, safe pre-Add cleanup and retained active-policy quarantine on unexpected control.
+Verify TASK-198 REQ-198 twelve planned files only. Add worker/capsule and their tests, root registration once each, QA/audit and four docs. SDK87 to89/source124 to128; all old87 SDK/metadata/frozen86/history exact. No public activation, old state rewrite, local169/native execution, PID adoption, deletion, reboot or publication.
+Use actual197 writer as sole native/data owner, allocated before init. Strict8192-byte request/line,16384 total output/three records, candidate canonical4096,AppID1..2048bytes lowercase hex,root lexical512,run32hex and hold1000/60000ms. Emit prepared calling0, accept exact private a within15s, then one Add and committed active1 ready. Only exact private q permits active close; parent must first prove original core retirement. Active EOF/invalid control/timeout/read or output exception must not auto-close or exit: retain original state/errors and park with policy held for original parent retirement/force. Main has no successful terminal on uncertainty. Hold is monitoring deadline, not cleanup permission. Before any possible ready output, failures may close original writer because trusted parent must keep core suspended. New fixed22-source compressed capsule excludes obsolete empty-worker/history/journal/writer, includes current UDP journal/intent/projection/primitive/writer/worker and actual dependencies; preserve196608 frame bound and fixed importer/no filesystem fallback. All unknown ownership remains diagnostic; parent crash ordering is not solved or claimed.
+Deferred: Approved product parent supervising core/worker/quarantine/independent absence, actual native new worker/capsule, installed89, retention/recovery, crash/reboot ordering, controller/default-route/DNS/device switch/fullVPN and MB5.
 ## Implementation Plan
+
+
 
 
 
@@ -1336550,3 +1336562,39 @@ Done Criteria:
 Planned Verification:
 - source-only: Inherited19 models and new generated source/call-order/flag/namespace/frame checks, exact current124/SDK87/copied86/history/native artifacts/Ruff/docs/index.
 - real-product-path: Windows85 approved31411 real new writer WFP/DPAPI/SQLite original Jobs/Stage/readonly absence before44/21/98 pins,123 space samples/256MiB floor/root probes and old92/41 before/case/finally.
+
+### TASK-198: Add fixed durable UDP worker and source capsule
+Covers: REQ-198
+Gate Status: READY
+Files:
+- clients/desktop/maskproxy_device/windows_wfp_udp_worker.py
+- clients/desktop/test_windows_wfp_udp_worker.py
+- clients/desktop/maskproxy_device/windows_wfp_udp_capsule.py
+- clients/desktop/test_windows_wfp_udp_capsule.py
+- scripts/check.ps1
+- scripts/check.sh
+- .idea-to-code/continuous-hardening/artifacts/qa_task198_udp_worker.py
+- .idea-to-code/continuous-hardening/artifacts/task198-udp-worker-audit.json
+- docs/windows-fixed-udp-worker.md
+- docs/development.md
+- docs/security.md
+- docs/device-client.md
+Execution Details:
+- Use actual197 writer as sole native/data owner, allocated before init. Strict8192-byte request/line,16384 total output/three records, candidate canonical4096,AppID1..2048bytes lowercase hex,root lexical512,run32hex and hold1000/60000ms. Emit prepared calling0, accept exact private a within15s, then one Add and committed active1 ready. Only exact private q permits active close; parent must first prove original core retirement. Active EOF/invalid control/timeout/read or output exception must not auto-close or exit: retain original state/errors and park with policy held for original parent retirement/force. Main has no successful terminal on uncertainty. Hold is monitoring deadline, not cleanup permission. Before any possible ready output, failures may close original writer because trusted parent must keep core suspended. New fixed22-source compressed capsule excludes obsolete empty-worker/history/journal/writer, includes current UDP journal/intent/projection/primitive/writer/worker and actual dependencies; preserve196608 frame bound and fixed importer/no filesystem fallback. All unknown ownership remains diagnostic; parent crash ordering is not solved or claimed.
+- Add persistent meaningful worker/capsule tests and root registrations, exact provenance QA and docs; source fixture acceptance then focused localcommit and product parent/native work.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify clients/desktop/maskproxy_device/windows_wfp_udp_writer.py actual197 ownership/SQL beforeAdd, windows_wfp_durable_worker.py request/emitter and windows_wfp_durable_capsule.py importer bounds; preserve196 exact87 sources and do not copy unsafe active timeout close.
+- Assumption Handling: Verify worker quarantine is a retained service state requiring approved bounded parent, not universal deadline or crash safety. Parent must keep core suspended before ready and retire original core before q/force.
+- Scope Boundary: Verify TASK-198 REQ-198 twelve planned files only. Add worker/capsule and their tests, root registration once each, QA/audit and four docs. SDK87 to89/source124 to128; all old87 SDK/metadata/frozen86/history exact. No public activation, old state rewrite, local169/native execution, PID adoption, deletion, reboot or publication.
+- Real Path / Mock Policy: Test actual JSON/canonical/capsule/compression/importer, explicit fake native reader/clock/writer. No native activation; actual worker requires separate native acceptance.
+- Regression Surface: Test startup/ack/active/close phases, aliases/extra/trailing/duplicate inputs, prepare ordering, cached entry facts, unknown close and every active fault without original close. Test full source closure and bootstrap request boundary.
+- Security/Safety Notes: Verify original owner allocated before ctor, strong retained state/first errors, no exception-owner adoption or active fault cleanup, no caller sources/handles/timeouts, private data redacted, original finite resource limits and fullVPN gate.
+- Shortcut Risk Check: Verify no finally owner.close after ready uncertainty, no return from main while active policy uncertain, no broadened old source hashes or generic capsule fallback; quarantine needs original supervisor rather than claiming self-contained security.
+- Reviewer Must Verify: Verify Implementation Quality Contract, smaller dedicated worker/capsule over altering old empty-worker behavior, typed protocol and original refs, all fault branches/source/hash/bounds, no native/parent/crash/fullVPN claims and localcommit.
+Done Criteria:
+- Fixed worker and exact22-source capsule pass expected/negative/control/failure/quarantine fixtures and strict bootstrap/source refusal tests; active faults never auto-remove policy.
+- SDK89/source128 and all old87/metadata/frozen86/history exact, roots single additions/line endings, related regressions/builder11/entry5/Ruff/syntax/docs and localcommit pass.
+- No new native/approved parent/installed89/fullVPN acceptance; continue parent orchestration and actual execution.
+Planned Verification:
+- fixture-only: Persistent worker protocol/order/fault/quarantine/original reference tests with explicit native/writer/clock substitutes and unexpected WinDLL/Popen traps0.
+- source-only: Exact22-source hashes/lengths,real compressed importer/payload/byte-boundary models,source128/SDK89/old87/copies/history,roots/endings/related regressions/builder11/entry5/Ruff/syntax/docs/index.

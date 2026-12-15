@@ -74,6 +74,8 @@ ctest --preset linux
 "$manager_python" clients/desktop/test_windows_udp_filter_journal.py
 "$manager_python" clients/desktop/test_windows_wfp_udp_filter.py
 "$manager_python" clients/desktop/test_windows_wfp_udp_writer.py
+"$manager_python" clients/desktop/test_windows_wfp_udp_worker.py
+"$manager_python" clients/desktop/test_windows_wfp_udp_capsule.py
 "$manager_python" clients/desktop/test_windows_wfp_journal.py
 "$manager_python" clients/desktop/test_windows_wfp_writer.py
 "$manager_python" clients/desktop/test_windows_wfp_durable_capsule.py

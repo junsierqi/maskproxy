@@ -1,6 +1,6 @@
 # 开发与验证
 
-> Current unpackaged source: TASK196 SDK87/source124; latest installed snapshot remains dev22 SDK84.
+> Current unpackaged source: TASK198 SDK89/source128; latest installed snapshot remains dev22 SDK84.
 > Durable UDP writer source/fixtures and TASK197 native component pass; product bounded integration/full VPN remain pending.
 > See [durable writer evidence](windows-durable-udp-writer.md).
 
@@ -2700,3 +2700,11 @@ resources_retired与durable_closed/SQL3，强制保留active1与未知退出，�
 21模型/Ruff/来源与执行代码核对通过；源码124/SDK87/冻结86不变，固定五模块配合
 已安装84依赖，不是安装87。继续产品有界worker/capsule/父监督/恢复和完整VPN，
 见[原生写入器、失败记录与边界](windows-durable-udp-writer-native.md)。
+
+
+TASK198 / REQ198 新增固定UDP worker和22源capsule，工作SDK89/source128，旧87源码/
+metadata/冻结86/历史保持。先prepared/calling0，私有a后Add/active1才ready；
+ready可能被读取后遇EOF/超时/错误输入/异常保留策略并隔离等待，不能自动撤策略。
+仅原始父监督确认核心退役后q/force；当前没有该产品监督或父崩溃顺序保证。
+worker20/capsule16/QA4及相关290、构建11/入口5通过；真实隔离冷导入无原生DLL调用，
+不等于原生worker/安装89/完整VPN。继续父监督和原生组合，见[契约与故障证据](windows-fixed-udp-worker.md)。
