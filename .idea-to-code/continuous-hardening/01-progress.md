@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 product independent policy query and original parent ownership
-- Next gate: Actual fixed read-only query before parent cleanup authority;no local169/reboot/old cleanup/public activation
+- Current focus: MB-4 product original policy supervision and complete lifecycle
+- Next gate: Product parent cannot trust caller AppID or pre-prepared keys;retain original resources and public gate until complete
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned REQ-200 TASK-200 requirements/acceptance matrix and Controlled Exploration under confirmed MB-4. Selected minimal readonly twoGet/free query over mutable QA oracle or process-exit-as-absence. Fourteen files,three new SDK/tests,fixed14-source worker capsule,source134/SDK92,old89/metadata/frozen86/history unchanged;roots once each. Original Session/output slots before native,exact statuses/non-null owned free once,unknown never absence or retry,typed immutable data only;fixed1024 protocol/196608 capsule and adapter cap. Microsoft GetByKey/FreeMemory/error docs inspected. Same-agent;No separate supervisor or subagent. Source/fixture scope only,actual native/approved parent/startup cleanup/crash/fullVPN remain open. | REQ-200 |
-| Implementer | Implemented TASK-200 REQ-200 fourteen scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r1000-20261215171423; PRE_EDIT_OK_ID continuous-hardening-preedit-r1000-20261215173211. New ReadOnlyUdpKeys original Session/two opaque outputs,strict Get/not-found/owned one-free/one original-engine-close,retained unknown refs and typed detached observation. Fixed1024 one-shot worker and exact14-source capsule121959raw bytes,no generic source/owner. Six new module/test files,roots three registrations each,QA/audit/four docs. SDK92/source134,all old89/metadata/frozen86/history exact. No native/public activation or old cleanup. | REQ-200 |
-| Validator | Validated TASK-200 REQ-200. fixture-only: original56 query24/worker16/capsule16 and5 QA exit0/no skips;actual Session code with explicit Win32/actor/pipe/clock substitutes covers absent/found/mixed,status/pointer/void-free/unknown/identity/PID/thread/GC/first-error/no-retry and strict protocol. source-only: actual isolated14-source memory cold import0 DLL/child effects,readonly three-function surface/no opaque dereference,source134/SDK92/old89/old100/copied86/history/executed copies/roots/endings pass. Combined347 exit0 observed,builder11/entry5,Ruff7/format,PowerShell/Bash syntax,diff and211 links pass;final_check.py verifies audit/source copies. Bad fixture source/log retained and correction preserves assertions. real-product-path: actual native Get/free/worker/capsule,installed92,approved parent/startup/crash/fullVPN unverified. No active test left unattended. | REQ-200 |
-| Reviewer | TASK-200 REQ-200 same-agent review checked Implementation Quality Contract,source/diff/API documentation and original ownership. Fits user product parent dependency without policy mutation. Acceptance:exact not-found/null versus successful nonnull/one owned free,own engine known closed before data;found/mixed are valid observations. Counterexamples:generic/wrong statuses,aliases,unknown output/free/close/identity never absence or retry;first/nested original refs survive GC. Considered the obvious better alternative: a smaller, simpler dedicated twoGet/free component is used instead of shipping mutable QA oracle or treating process exit as absence. Shared89 sources stay unchanged;14-source capsule reuses strict decoder/importer. Void free has no nulling promise,so only own slot retires after normal return;never free guessed pointers. Two Gets are not atomic and native allocation bytes/RPC lack OS-wide quota/deadline;future approved parent must bind keys and retire original core/policy before absence/pins. Failed199 retirement remains unknown/protected. Source/fixture acceptance is not native/installed92/global killswitch/crash/fullVPN proof. No separate supervisor or subagent;independent review absent. | REQ-200 |
+| Planner | Planned REQ-201 TASK-201 requirements/acceptance matrix and Controlled Exploration under MB-4. Actual product14-source Get/free query Jobs before/during/after existing199 four policy cases,keep independent C absence and original44/21/98 pin barriers. Six QA/audit/docs files,source134/SDK92 and all SDK/roots/copies/history unchanged. Approved31411,original query object before init,known0/EOF/normal/one close,strict run/keys/phase/results and first-error retention. Measure full262144 RPC input and16384 output with all8 C attempts;no cap enlargement. Same-agent;No separate supervisor or subagent. Preserve failed199 unknown retirement and local169. Approved parent/startup/crash/installed92/fullVPN remain separate. | REQ-201 |
+| Implementer | Implemented TASK-201 REQ-201 six scoped QA/audit/docs files. READY_TASK_OUTPUT_ID continuous-hardening-r1004-20261215173908; PRE_EDIT_OK_ID continuous-hardening-preedit-r1004-20261215175640. Exact product14 query Jobs added to unchanged22 policy/four-case original199 core/Stage/C/pin harness,before resume/while parked/after retirement. Original child refs before init,one close with preserved first failure,strict request/run/key/typed result/actor/normal0/EOF and all Jobs before pins. Lossless complete query/Stage/runtime tables retain original caps. Six executed scripts/two frames,actual four-case audit and four docs retained. Source134/SDK92/frozen86/history unchanged;no SDK mutation or public activation. | REQ-201 |
+| Validator | Validated TASK-201 REQ-201. real-product-path: original49740 exit0 observed,task201-stage-9a30b13c48 four policy cases/11 actual fixed query Jobs,seven live/parked present and four post-retirement absent,real Get/free/query-engine close and normal0/EOF;original core/policy/C/query Jobs before44/21/98pins,all12 old92/41guards. Normal3/fault1 unchanged. source-only:28 models0skip,executed early-pin/first-error tests,source134/SDK92/copies/history/native artifacts/six scripts/two frames/input files exact;Ruff/format/diff/215links pass. Fullactual input251341max below262144,output13593max below16384,worst8C15096. First local fixture failures preserved/corrected without validator relaxation;no failed remote201 cohort. Product parent/startup/crash/install92/fullVPN unverified and old199 retirement remains unknown. | REQ-201 |
+| Reviewer | TASK-201 REQ-201 same-agent review checked Implementation Quality Contract,all native records/lossless tables/executed source and source134 equality. Fits user monitored continuous milestone saves. Accepted:actual product14 Get/free observes live/parked policy before core resume and absent after original core/policy/C retirement;all11 query Jobs retire before pins. Counterexamples:run/key/schema/bool aliases/unknown Job/early-pin refuse,one original close preserves false-valued IO error and later cleanup reference. Considered the obvious better alternative: a smaller, simpler extension of accepted199 harness is used instead of another native binary or SDK changes;complete fixed columns keep original262144/16384 caps without dropped rows. All original coordinator/owned Jobs/cleanup/guards observed. Source-only fixture mistakes retained,not fabricated native success. Result is separate successive observations and finite component samples,no atomic global generation or global killswitch/traffic/accounting proof. Approved product parent must still bind original ownership,derive actual AppID and handle pre-prepared failures/crash ordering. Installed92/fullVPN remain open;failed199/local169 unknowns preserved. No separate supervisor or subagent;independent review absent. | REQ-201 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -18483,4 +18483,118 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-200 product read-only exact UDP query source components: REQ-200 read-only original query/memory/session ownership,fixed one-shot worker and14-source capsule,tests/docs;source component acceptance; verified: fixture-only:56 product+5 QA and combined347 exit0/no skips. source-only:source134/SDK92/old89/old100/copies/history/14-source cold import/readonly API/builder11/entry5/Ruff7/syntax/diff/211links pass;original test processes observed ended,faulty fixture retained; gate: pass
 - Covers: REQ-200
+
+### 2026-12-15T17:39:01+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1000-20261215173901: same-scope TASK200 committed66f470b;continue actual product query/Get/free native validation
+
+### 2026-12-15T17:39:02+00:00 - requirement-add
+
+- Detail: REQ-201: Actual fixed14-source product read-only Get/free/query engine against live/parked/retired22-source policy with independent C and original query Job/pin barriers
+- Covers: REQ-201
+
+### 2026-12-15T17:39:06+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T17:39:06+00:00 - role-planner
+
+- Detail: Planned REQ-201 TASK-201 requirements/acceptance matrix and Controlled Exploration under MB-4. Actual product14-source Get/free query Jobs before/during/after existing199 four policy cases,keep independent C absence and original44/21/98 pin barriers. Six QA/audit/docs files,source134/SDK92 and all SDK/roots/copies/history unchanged. Approved31411,original query object before init,known0/EOF/normal/one close,strict run/keys/phase/results and first-error retention. Measure full262144 RPC input and16384 output with all8 C attempts;no cap enlargement. Same-agent;No separate supervisor or subagent. Preserve failed199 unknown retirement and local169. Approved parent/startup/crash/installed92/fullVPN remain separate.
+- Covers: REQ-201
+
+### 2026-12-15T17:39:09+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1004-20261215173908
+
+### 2026-12-15T17:39:10+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-201; ready_output=continuous-hardening-r1004-20261215173908
+
+### 2026-12-15T17:39:45+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1004-20261215173945 for TASK-201
+
+### 2026-12-15T17:39:46+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1004-20261215173946: agent owns TASK-201
+
+### 2026-12-15T17:39:47+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1004-20261215173947 for TASK-201
+
+### 2026-12-15T17:45:14+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1004-20261215174514 for TASK-201
+
+### 2026-12-15T17:45:14+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-201: .idea-to-code/continuous-hardening/artifacts/qa_task201_native_udp_query.py
+
+### 2026-12-15T17:47:14+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1004-20261215174714 for TASK-201
+
+### 2026-12-15T17:47:14+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-201: .idea-to-code/continuous-hardening/artifacts/qa_task201_native_udp_query.py
+
+### 2026-12-15T17:48:48+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1004-20261215174848 for TASK-201
+
+### 2026-12-15T17:48:48+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-201: .idea-to-code/continuous-hardening/artifacts/qa_task201_native_udp_query.py
+
+### 2026-12-15T17:50:02+00:00 - record-F
+
+- Detail: F-201-query-trace-fixtures: source-only: first28 preflight had3 fixture errors before any remote run:one cloned pin observer lacked the new product-query retirement method,positive native trace fixture retained old5 runtime columns while validator requires6. Preserved pre-query-trace-fixture-fix.py and query-trace-fixture-failure.log. Added explicit fake query-retirement observer and complete sixth column;strict validator unchanged,28 models then pass. Review strengthened two existing methods to execute early-pin rejection and original false-valued IO error plus later close failure;focused2 pass,28 count unchanged. Initial28-before-strengthening copy retained. No native failure/SDK change.
+- Covers: REQ-201
+
+### 2026-12-15T17:56:40+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1004-20261215175640 for TASK-201
+
+### 2026-12-15T17:56:40+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-201: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-native-udp-query.md
+
+### 2026-12-15T18:00:08+00:00 - record-V
+
+- Detail: V-201-native-readonly-query: real-product-path: task201-stage-9a30b13c48 original coordinator49740 observed exit0,log build/task201-native-1797357083572.log closed. Four actual normal/EOF/timeout/invalid policy cases and11 product14-source query Jobs pass:seven both-present observations traverse actual Get/owned-free paths,two outputs each;four post-core/policy/C-retirement observations both absent,all query engines and query Jobs normal0/EOF/known retired before44/21/98pins. Filter IDs72279..72282,normalSQL3/faultactive1. All12 old92/41maps exact,123 samples/minfree>=1704222720. source-only:28 final models including executed early-pin/false-first-error negatives,source134/SDK92/all SDK/root/copies/history/native artifacts/six scripts/two capsule frames/case inputs exact;full actual RPC input<=251341/262144,actual output<=13593/16384 and worst8C<=15096. Lossless26-column query request/result/actor/Job rows plus6runtime/4Stage columns preserve all data. Ruff/format/diff/215links/final_check.py pass. QA8d40d93b1a003cf12bdd6805b3af99032d4a267c96f04f12266ce83db5320b4e,auditfb18182208aa7137fa33106abff0ac16eab9afa85059fd437e09bb567714d094. Product parent/startup/crash/install92/fullVPN remain open.
+- Covers: REQ-201
+
+### 2026-12-15T18:00:09+00:00 - role-implementer
+
+- Detail: Implemented TASK-201 REQ-201 six scoped QA/audit/docs files. READY_TASK_OUTPUT_ID continuous-hardening-r1004-20261215173908; PRE_EDIT_OK_ID continuous-hardening-preedit-r1004-20261215175640. Exact product14 query Jobs added to unchanged22 policy/four-case original199 core/Stage/C/pin harness,before resume/while parked/after retirement. Original child refs before init,one close with preserved first failure,strict request/run/key/typed result/actor/normal0/EOF and all Jobs before pins. Lossless complete query/Stage/runtime tables retain original caps. Six executed scripts/two frames,actual four-case audit and four docs retained. Source134/SDK92/frozen86/history unchanged;no SDK mutation or public activation.
+- Covers: REQ-201
+
+### 2026-12-15T18:00:10+00:00 - role-validator
+
+- Detail: Validated TASK-201 REQ-201. real-product-path: original49740 exit0 observed,task201-stage-9a30b13c48 four policy cases/11 actual fixed query Jobs,seven live/parked present and four post-retirement absent,real Get/free/query-engine close and normal0/EOF;original core/policy/C/query Jobs before44/21/98pins,all12 old92/41guards. Normal3/fault1 unchanged. source-only:28 models0skip,executed early-pin/first-error tests,source134/SDK92/copies/history/native artifacts/six scripts/two frames/input files exact;Ruff/format/diff/215links pass. Fullactual input251341max below262144,output13593max below16384,worst8C15096. First local fixture failures preserved/corrected without validator relaxation;no failed remote201 cohort. Product parent/startup/crash/install92/fullVPN unverified and old199 retirement remains unknown.
+- Covers: REQ-201
+
+### 2026-12-15T18:00:10+00:00 - role-reviewer
+
+- Detail: TASK-201 REQ-201 same-agent review checked Implementation Quality Contract,all native records/lossless tables/executed source and source134 equality. Fits user monitored continuous milestone saves. Accepted:actual product14 Get/free observes live/parked policy before core resume and absent after original core/policy/C retirement;all11 query Jobs retire before pins. Counterexamples:run/key/schema/bool aliases/unknown Job/early-pin refuse,one original close preserves false-valued IO error and later cleanup reference. Considered the obvious better alternative: a smaller, simpler extension of accepted199 harness is used instead of another native binary or SDK changes;complete fixed columns keep original262144/16384 caps without dropped rows. All original coordinator/owned Jobs/cleanup/guards observed. Source-only fixture mistakes retained,not fabricated native success. Result is separate successive observations and finite component samples,no atomic global generation or global killswitch/traffic/accounting proof. Approved product parent must still bind original ownership,derive actual AppID and handle pre-prepared failures/crash ordering. Installed92/fullVPN remain open;failed199/local169 unknowns preserved. No separate supervisor or subagent;independent review absent.
+- Covers: REQ-201
+
+## TASK-201 actual product read-only UDP query and native cleanup (gate: pass)
+
+- Timestamp: 2026-12-15T18:00:11+00:00
+- Delivered: REQ-201 actual14-source query with22-source policy/four native cases,11 original query Jobs,memory/engine cleanup and independent C/pin barriers;component acceptance
+- Verified: real-product-path: original49740 exit0,seven present/four absent query paths,all original Jobs before44/21/98pins,twelve guards pass. source-only:28 models/source134/SDK92/copies/history/six scripts/two frames/input-output caps/Ruff/diff/215links pass;all tests observed ended,local fixture failures retained
+- Next: Create focused localcommit;continue approved product parent dependencies including actual AppID derivation,original core/worker/startup cleanup and crash ordering,then installed delivery/fullVPN/MB5
+- Covers: REQ-201
+
+### Verification - TASK-201 actual product read-only UDP query and native cleanup (gate: pass)
+
+- Timestamp: 2026-12-15T18:00:11+00:00
+- Verified: real-product-path: original49740 exit0,seven present/four absent query paths,all original Jobs before44/21/98pins,twelve guards pass. source-only:28 models/source134/SDK92/copies/history/six scripts/two frames/input-output caps/Ruff/diff/215links pass;all tests observed ended,local fixture failures retained
+- Covers: REQ-201
+
+### 2026-12-15T18:00:11+00:00 - checkpoint
+
+- Detail: TASK-201 actual product read-only UDP query and native cleanup: REQ-201 actual14-source query with22-source policy/four native cases,11 original query Jobs,memory/engine cleanup and independent C/pin barriers;component acceptance; verified: real-product-path: original49740 exit0,seven present/four absent query paths,all original Jobs before44/21/98pins,twelve guards pass. source-only:28 models/source134/SDK92/copies/history/six scripts/two frames/input-output caps/Ruff/diff/215links pass;all tests observed ended,local fixture failures retained; gate: pass
+- Covers: REQ-201
 

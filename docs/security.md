@@ -1,6 +1,6 @@
 # 安全设计与部署边界
 
-> Current unpackaged source: TASK200 SDK92/source134; latest installed snapshot remains dev22 SDK84.
+> Current unpackaged source: TASK201 SDK92/source134; latest installed snapshot remains dev22 SDK84.
 > Durable UDP writer source/fixtures and TASK197 native component pass; product bounded integration/full VPN remain pending.
 > See [durable writer evidence](windows-durable-udp-writer.md).
 
@@ -2328,3 +2328,12 @@ TASK200 / REQ200 新增只读精确键查询、单次worker和14源capsule，工
 56产品模型/QA5/相关347/构建11/入口5通过，隔离冷导入0原生调用；尚未原生Get/free/
 安装92或完整VPN。旧89SDK/metadata/冻结86/历史保持，根入口各加三测试一次。
 继续实际只读查询和产品父监督，见[契约、API来源与证据](windows-readonly-udp-query.md)。
+
+
+TASK201 / REQ201 真实批准31411上执行产品14源只读查询，配合未改22源策略四轮通过。
+11个原始查询Job均0/EOF/正常退役；策略活跃/三隔离等待时均确认两对象存在并走原生
+Get/Free路径，核心/策略退役且独立C缺失后产品查询均确认缺失/查询引擎关闭。
+所有查询Job先于44运行时/21Stage/98外层句柄，旧92/41十二份保护一致，原协调器0。
+28模型及当前源码/六执行脚本/两Frame/完整表格和RPC/输出原上限核对通过。
+SDK92/source134/冻结86/历史不变；不是安装92或已实现产品父监督/崩溃顺序/完整VPN，
+见[真实只读查询及完整证据](windows-native-udp-query.md)。继续父监督和启动失败退役。
