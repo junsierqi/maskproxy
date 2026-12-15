@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 installed scoped parent accepted;global network policy and full client incomplete
-- Next gate: Evidence-backed architecture/ownership/crash boundary for actual full network policy before public Windows activation
+- Current focus: MB-4 persistent ownership/global policy remains incomplete
+- Next gate: TASK211 scoped lifetime only;no product/globalVPN acceptance
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-210 REQ-210 Controlled Exploration/requirements/design/acceptance matrix and six-file scope finalized:exact207 original graph against accepted209 installed96 context,zero SDKcopy/no overlay. All142/96/frozen98/history unchanged;96 SDK and4immutable own-wheel metadata file pins plus directory/approved launcher before actual distribution/origin check. Planned native normal/EOF/noack,typed identity/coreversion/SQL71unique per-kind pins/derived outerpins/22guards/Ctools/full bounded receipts and original monitoring;six source context/pin-label/receipt models/static/docs/index. Scope Boundary explicitly verifies TASK/REQ six paths and rejects out-of-scope edits after plan-check wording refusal;no engineering edits occurred. Executor agent,no separate supervisor/subagent;version-only scoped BLOCK not fullVPN/crash/globalpolicy,localcommit then architecture continuation. | REQ-210 |
-| Implementer | Implemented TASK-210 REQ-210 six-file evidence/docs scope:fixed accepted209 installed96 context,actual original207 graph recipe with zero SDK overlay/copy,96source+4own immutable metadata file/directory/launcher pins,actual distribution/prefix/entrypoint and full installed origins. Added unique71 per-kind pin labels,strict alias/context/metadata/receipt models and full native original resource/exchange/SQL/guard evidence. Restored original186 code-ancestor checks for inherited installed code while preserving strict state roots and100 private files/hash pins. READY_TASK_OUTPUT_ID continuous-hardening-r1049-20261215210046;PRE_EDIT_OK_ID continuous-hardening-preedit-r1049-20261215211751. SDK96/source142/frozen98 unchanged;failed cohort/read-only diagnosis/original exits retained. | REQ-210 |
-| Validator | Validated TASK-210 REQ-210 real-product-path actual installed96 final task210-parent-af39de01d8 normal/activeEOF/pending-noack. Original42156 exit0/log closed,20 original Jobs retire;71unique product/115outer pins percase with original ordering,22 old92/41 maps exact. Actual installed96+metadata4/prefix/entrypoint/origins,typed fresh normal resume/core357bytes7lines0EOF/SQLclosed3;EOF real parked-present query then core-first force/exact absence/active1 bytes retained;noack calling0 unchanged/no prepared/a/operation adoption. Zero SDKcopy,SDK971831 observed,Stage7448407/123freechecks percase/minfree1411088384,original caps preserved. source-only: six QA0skip3.542s,final_check.py48actual-receipt mutation refusals/242links/source142/96/frozen98/9history/metadata/context/unique labels/scripts/full compression;Ruff/format/diff pass. QA942772345169ae777f9a2969e51f563b86c9e422f981027c93c469c74929d8af audit13850c337fd2c9cda2589fce95e3bdc9f55a61accc961ba6b93983e9aa873277. Failed51624 ended before graph;readonly diagnosis52928 exit0/query resources retired/no ACL mutation;all3 originals ended. FullVPN/packets/globalpolicy/crash unverified. | REQ-210 |
-| Reviewer | TASK-210 REQ-210 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler installed-context adaptation of exact207 graph instead of source overlay,repackaging or new supervisor;selected real accepted209 classes and full96/metadata pins. User fit: actual installed parent composition and monitored original closure,local rollback checkpoint. Normal fresh typed resume/SQL3 and EOF/noack counterexamples meet scoped examples;48mutations reject false/aliased closure,metadata,old root,SDKcopy and trace labels. Six paths/source142/96/frozen98/9history exact,actual71unique/115pins/20Jobs/22guards and full bounded receipts verified. First installed code ACL misclassification corrected only after readonly diagnostic of100strict files/valid inherited code ancestors;no permission/API/cap/assertion weakening or old-resource adoption. All originals exit/log closure known. Non-goals/residuals explicit:version-only destination BLOCK not packets/fullVPN/global killswitch,public gate,crash ordering,routes/DNS/owned recovery/retention/device switch/installer. No separate supervisor or subagent,no independent review. Close only REQ210;localcommit then remaining network-policy architecture rather than another packaging-only cycle. | REQ-210 |
+| Planner | Planned TASK-211 REQ-211 Controlled Exploration option-comparison and requirements acceptance matrix; examined original dynamic session/UDP projection/parent and qa_task179_filter_native.py/qa_task210_installed_parent.py; two-case exact-target QA fixture only, preserves source142 SDK96/frozen98 and production gate. Executor agent same-agent; no separate supervisor or subagent. | REQ-211 |
+| Implementer | Implemented TASK-211 REQ-211 eleven-file QA/native/docs scope; READY_TASK_OUTPUT_ID continuous-hardening-r1053-20261215220628; PRE_EDIT_OK_ID continuous-hardening-preedit-r1053-20261215222831. Added fixed C static observer/creator,exact persistent+indexed65,original identity/go/calling0 flush/Job/pin and ID removal protocol,bounded lossless receipt runner and8source models. Source142/SDK96/frozen98 and product gate unchanged. Preserved failed cohorts and retained first72289 policy;no product recovery authority/fullVPN claim. | REQ-211 |
+| Validator | Validated TASK-211 REQ-211 source-only: qa_task211_persistent_policy.py8models/0skip4.475s;pinned MSVC /W4 /WX static build+12WFPimports;Ruff/format pass;build/task211-plan/final_check.py42 actual-receipt corruptions refused,505doclinks/preexisting doc bytes exact,source142/SDK96/frozen98/9history exact. fixture-only:task211-persistent-28394efc3e original coordinator52448 exit0/logclosed,normalID72292/forceID72293 persistent after creator retirement then exact policy/SD/DeleteById/commit/ID+keyNOTFOUND;4originalJobs/115pins percase retire in order;16old92/41maps;raw9026/8994 encoded1604/1616 originalcaps,minfree1409118208/1408880640 preserve256MiB. Readonly31492/42384 zero/engine+106pins retired,first72289 present/no adoption. Prior failures recorded;no local169native/packets/globalpolicy/BFErestart/fullVPN. | REQ-211 |
+| Reviewer | Reviewed TASK-211 REQ-211 Implementation Quality Contract by same-agent review;no separate supervisor/subagent or independent review. Considered the obvious better alternative: a smaller,simpler two-case exact-target experiment versus flipping product dynamic flags or prematurely installing privileged global service;selected fixture fits process-death question,preserves frozen96. Inspected C trusted0/nonnull outputs/one-shot close/free/commit,explicit65/protected twoACE SD and original Job/pin/intent/order/force-null receipts;42actual counterexamples refuse. QA observer receives runtime ID over original live orchestrator pipe only,not shipping cleanup capability. Old-context adoption,cross-BFE ID generation,atomic SD CAS,service SID isolation/global crash protection unproven. First72289 remains protected and first Job/pin retirement UNKNOWN. Fixed-name readonly diagnostic overwrite/CRLF patch issues disclosed;original coordinator outputs/historical doc bodies preserved. Branch closes lifetime feasibility only;next ABA/DACL conflict/production ownership architecture,route/DNS/fullVPN remain open. | REQ-211 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -19719,4 +19719,186 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-210 actual installed96 original scoped parent accepted: REQ-210 actual installed96 original Stage/core/message/UDPparent graph normal/EOF/noack;20 original Jobs,71unique product/115outer pins percase,22oldmaps,metadata4/SDK96 pinned andzero SDKcopy;all failures and diagnostic evidence retained.; verified: real-product-path: final task210-parent-af39de01d8 original42156 exit0/log closed,three original native installed paths and correct SQL3/1/0/absence/resume/force distinctions;all resources retired. source-only: QA6/0skip,48actual receipt mutations/242docslinks/source142/96/frozen98/9history/metadata/context/unique pin trace/full cap checks,Ruff/format/diff pass. Same-agent quality review;no packet/global/crash/fullVPN acceptance.; gate: pass
 - Covers: REQ-210
+
+### 2026-12-15T22:06:05+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1049-20261215220605: new-related-scope TASK211 persistent native lifetime experiment
+
+### 2026-12-15T22:06:06+00:00 - requirement-add
+
+- Detail: REQ-211: Observe scoped persistent WFP exact-target lifetime after normal/forced original creator retirement with original receipt cleanup
+- Covers: REQ-211
+
+### 2026-12-15T22:06:25+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T22:06:25+00:00 - role-planner
+
+- Detail: Planned TASK-211 REQ-211 Controlled Exploration option-comparison and requirements acceptance matrix; examined original dynamic session/UDP projection/parent and qa_task179_filter_native.py/qa_task210_installed_parent.py; two-case exact-target QA fixture only, preserves source142 SDK96/frozen98 and production gate. Executor agent same-agent; no separate supervisor or subagent.
+- Covers: REQ-211
+
+### 2026-12-15T22:06:28+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1053-20261215220628
+
+### 2026-12-15T22:06:29+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-211; ready_output=continuous-hardening-r1053-20261215220628
+
+### 2026-12-15T22:07:15+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1053-20261215220715 for TASK-211
+
+### 2026-12-15T22:07:16+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1053-20261215220716: agent owns TASK-211
+
+### 2026-12-15T22:07:17+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215220717 for TASK-211
+
+### 2026-12-15T22:14:38+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215221438 for TASK-211
+
+### 2026-12-15T22:14:38+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-211: .idea-to-code/continuous-hardening/artifacts/qa_task211_persistent_policy.py, .idea-to-code/continuous-hardening/artifacts/task211-persistent-creator.c
+
+### 2026-12-15T22:15:41+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215221541 for TASK-211
+
+### 2026-12-15T22:15:41+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-211: .idea-to-code/continuous-hardening/artifacts/qa_task211_persistent_policy.py
+
+### 2026-12-15T22:16:50+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215221650 for TASK-211
+
+### 2026-12-15T22:16:50+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-211: .idea-to-code/continuous-hardening/artifacts/qa_task211_persistent_policy.py, .idea-to-code/continuous-hardening/artifacts/task211-persistent-creator.c
+
+### 2026-12-15T22:16:51+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215221651 for TASK-211
+
+### 2026-12-15T22:18:02+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215221802 for TASK-211
+
+### 2026-12-15T22:18:02+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-211: .idea-to-code/continuous-hardening/artifacts/qa_task211_persistent_policy.py
+
+### 2026-12-15T22:18:32+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215221832 for TASK-211
+
+### 2026-12-15T22:20:28+00:00 - record-F
+
+- Detail: F-211-1: TASK211 first preflight guessed um/sddl.h but actual pinned SDK has shared/sddl.h; corrected after file discovery. First C build was local static only; exact initial record and exe preserved in build/task211-plan and original build directory before trusted-output hardening/rebuild. Eight source models pass; Ruff dict/SIM117 findings corrected before remote. No product142/SDK96 changes.
+- Covers: REQ-211
+
+### 2026-12-15T22:20:29+00:00 - record-F
+
+- Detail: F-211-2: TASK211 original coordinator37328 exit1/log closed build/task211-native-1797373112568.log. First normal root t211-persistent-a913c2b4a792 native Add0 returned originalID72289 but created-proof rejected with status0 before a created receipt. Persistent policy absence unproven; no deletion/adoption/retry from saved ID/key. Original Python graph exception retained pins before later strong-reference child close; final Job/outer pin retirement lacks accepted receipt and remains UNKNOWN. Preserve first cohort/intent/logs. Read-only new observer diagnosis may inspect metadata only, never grant cleanup authority. Old selected guard finally maps retained.
+- Covers: REQ-211
+
+### 2026-12-15T22:22:25+00:00 - record-D
+
+- Detail: D-211-1: Readonly new observer31492 completed0 with106 original read pins/engine closed. Saved-ID72289 metadata only, no cleanup authority: Add requested PERSISTENT1 but actual flags65 include documented INDEXED64; other observed fixed policy fields and protected current-user/SYSTEM twoACE SD match. Correct fresh fixture by explicitly requesting PERSISTENT|INDEXED and still requiring exact65, not masking/allowlisting unknown bits or accepting old failure. Preserve first UNKNOWN persistent object and all logs. New tests fresh roots/keys only. Official FWPM_FILTER0 INDEXED is lookup indexing; DISABLED/BOOTTIME/PERMIT fallbacks remain rejected. Initial and second local-only builds/records retained before new source build.
+- Covers: REQ-211
+
+### 2026-12-15T22:22:27+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215222227 for TASK-211
+
+### 2026-12-15T22:22:27+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-211: .idea-to-code/continuous-hardening/artifacts/task211-persistent-creator.c
+
+### 2026-12-15T22:22:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215222228 for TASK-211
+
+### 2026-12-15T22:24:11+00:00 - record-F
+
+- Detail: F-211-3: Second native cohort task211-persistent-97c45ccf69 coordinator52716 exit1/logclosed after both actual cases completed exact native removal/absence and4Jobs/115pins percase retired; normal local check passed but force local validator misspelled actual job_drained as drained. Both full decoded/raw receipts preserved;14guard maps exact (force inner-after not reached). Correct validator to original exact wire.check_job(force,None), adding false drain/normal-zero/false-empty/misnamed-field negatives. No native assertion/API/security/source142 relaxation. Fresh final run follows; this does not clear first cohort UNKNOWN object/pins.
+- Covers: REQ-211
+
+### 2026-12-15T22:24:12+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215222412 for TASK-211
+
+### 2026-12-15T22:24:12+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-211: .idea-to-code/continuous-hardening/artifacts/qa_task211_persistent_policy.py
+
+### 2026-12-15T22:24:34+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215222434 for TASK-211
+
+### 2026-12-15T22:24:34+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-211: .idea-to-code/continuous-hardening/artifacts/qa_task211_persistent_policy.py
+
+### 2026-12-15T22:28:06+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215222805 for TASK-211
+
+### 2026-12-15T22:28:31+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1053-20261215222831 for TASK-211
+
+### 2026-12-15T22:28:31+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-211: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-network-execution.md, docs/windows-network-upstream-audit.md, docs/windows-persistent-policy.md
+
+### 2026-12-15T22:31:46+00:00 - role-implementer
+
+- Detail: Implemented TASK-211 REQ-211 eleven-file QA/native/docs scope; READY_TASK_OUTPUT_ID continuous-hardening-r1053-20261215220628; PRE_EDIT_OK_ID continuous-hardening-preedit-r1053-20261215222831. Added fixed C static observer/creator,exact persistent+indexed65,original identity/go/calling0 flush/Job/pin and ID removal protocol,bounded lossless receipt runner and8source models. Source142/SDK96/frozen98 and product gate unchanged. Preserved failed cohorts and retained first72289 policy;no product recovery authority/fullVPN claim.
+- Covers: REQ-211
+
+### 2026-12-15T22:31:46+00:00 - role-validator
+
+- Detail: Validated TASK-211 REQ-211 source-only: qa_task211_persistent_policy.py8models/0skip4.475s;pinned MSVC /W4 /WX static build+12WFPimports;Ruff/format pass;build/task211-plan/final_check.py42 actual-receipt corruptions refused,505doclinks/preexisting doc bytes exact,source142/SDK96/frozen98/9history exact. fixture-only:task211-persistent-28394efc3e original coordinator52448 exit0/logclosed,normalID72292/forceID72293 persistent after creator retirement then exact policy/SD/DeleteById/commit/ID+keyNOTFOUND;4originalJobs/115pins percase retire in order;16old92/41maps;raw9026/8994 encoded1604/1616 originalcaps,minfree1409118208/1408880640 preserve256MiB. Readonly31492/42384 zero/engine+106pins retired,first72289 present/no adoption. Prior failures recorded;no local169native/packets/globalpolicy/BFErestart/fullVPN.
+- Covers: REQ-211
+
+### 2026-12-15T22:31:47+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-211 REQ-211 Implementation Quality Contract by same-agent review;no separate supervisor/subagent or independent review. Considered the obvious better alternative: a smaller,simpler two-case exact-target experiment versus flipping product dynamic flags or prematurely installing privileged global service;selected fixture fits process-death question,preserves frozen96. Inspected C trusted0/nonnull outputs/one-shot close/free/commit,explicit65/protected twoACE SD and original Job/pin/intent/order/force-null receipts;42actual counterexamples refuse. QA observer receives runtime ID over original live orchestrator pipe only,not shipping cleanup capability. Old-context adoption,cross-BFE ID generation,atomic SD CAS,service SID isolation/global crash protection unproven. First72289 remains protected and first Job/pin retirement UNKNOWN. Fixed-name readonly diagnostic overwrite/CRLF patch issues disclosed;original coordinator outputs/historical doc bodies preserved. Branch closes lifetime feasibility only;next ABA/DACL conflict/production ownership architecture,route/DNS/fullVPN remain open.
+- Covers: REQ-211
+
+### 2026-12-15T22:32:09+00:00 - record-V
+
+- Detail: V-211: TASK211 fixture-only final task211-persistent-28394efc3e normal+force passes;original52448 exit0/fdclosed,4Jobs/115pins percase/16oldmaps/8models0skip/42corruptions/505links. QA SHA3ebe9d59c30dd0a0e98e7ad13894996c82dd62fe8bfe50b7fcdb81608a56cd7c;C a808d08367660ee5afc1ef9421055d21d5d618a6de806d9012947e213d07da2e;build6375db8f485c4de0a4fd27015b239e490715500ca903046aa82f2421d27abe02;auditad31e0835a22dcaff2fa96d6160f6abed7319cb2b7c881c99cbd66a561d9ae4f;sources46d401dad47b3140d9e85773d0780cf1e044bf69af6fd41ea9fd99e2959c9f8a. Source142/SDK96/frozen98/history9 exact. First72289 policy remains present/protected with old-context retirement UNKNOWN;not adopted/cleaned. Native lifetime acceptance is not product persistent recovery/global killswitch/fullVPN.
+- Covers: REQ-211
+
+### 2026-12-15T22:32:09+00:00 - record-I
+
+- Detail: I-211: Workflow learning: readonly diagnostic must use unique exclusive output paths. Second diagnostic42384 reused first31492 convenience output names;both full original coordinator logs retained and metadata compared directly,never call reconstructed copy original bytes. Guarded docs patch initially refused mixed CRLF (no doc edits applied);rebuilt byte-preserving insertion and all five old doc bodies exact. Git whitespace checker must explicitly recognize CRLF via cr-at-eol while retaining blank-at-eol/blank-at-eof/space-before-tab,not normalize frozen bytes. Initial checker failure output preserved. No skill installation/change proposed.
+- Covers: REQ-211
+
+## TASK211 scoped persistent native lifetime (gate: pass)
+
+- Timestamp: 2026-12-15T22:32:10+00:00
+- Delivered: QA-only original static creator/observer normal+force lifetime and explicit ID removal with docs/failed-context retention
+- Verified: source-only:8models0skip,pinned compiler/imports,Ruff/format,42receipt corruptions,505doclinks,source142/SDK96/frozen98/history9 exact;fixture-only:original52448 exit0,2cases/4Jobs/115pins percase/16oldmaps,first retained policy read-only present,no adoption
+- Next: Review exact staging/byte blobs and local commit TASK211,then scoped same-key ABA/DACL conflict and persistent ownership architecture;preserve first72289 and old UNKNOWN resources. No further packaging-only loop.
+- Covers: REQ-211
+
+### Verification - TASK211 scoped persistent native lifetime (gate: pass)
+
+- Timestamp: 2026-12-15T22:32:10+00:00
+- Verified: source-only:8models0skip,pinned compiler/imports,Ruff/format,42receipt corruptions,505doclinks,source142/SDK96/frozen98/history9 exact;fixture-only:original52448 exit0,2cases/4Jobs/115pins percase/16oldmaps,first retained policy read-only present,no adoption
+- Covers: REQ-211
+
+### 2026-12-15T22:32:10+00:00 - checkpoint
+
+- Detail: TASK211 scoped persistent native lifetime: QA-only original static creator/observer normal+force lifetime and explicit ID removal with docs/failed-context retention; verified: source-only:8models0skip,pinned compiler/imports,Ruff/format,42receipt corruptions,505doclinks,source142/SDK96/frozen98/history9 exact;fixture-only:original52448 exit0,2cases/4Jobs/115pins percase/16oldmaps,first retained policy read-only present,no adoption; gate: pass
+- Covers: REQ-211
 

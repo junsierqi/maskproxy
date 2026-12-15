@@ -1,5 +1,8 @@
 # Windows 网络执行：固定上游源码核对
 
+TASK211 native QA-only persistent exact-target lifetime passes normal/force and explicit ID removal/absence:4 original Jobs,115 read pins per case,16 old maps;source142/SDK96/frozen98/history unchanged. First failed fixture ID72289 remains protected/retained,not adopted. Product persistent ownership/global policy/route/DNS/fullVPN remain open. See [persistent policy experiment](windows-persistent-policy.md).
+
+
 TASK-144 / REQ-145，2026-12-14。此项为 **source-only** 与文档人工检查，
 没有加载 DLL、安装驱动、创建网卡、修改路由或激活控制器。
 本项完成不代表 MB-4、完整 VPN 或恢复路径完成。

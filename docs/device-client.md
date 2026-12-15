@@ -1,5 +1,8 @@
 # 桌面设备工具
 
+TASK211 native QA-only persistent exact-target lifetime passes normal/force and explicit ID removal/absence:4 original Jobs,115 read pins per case,16 old maps;source142/SDK96/frozen98/history unchanged. First failed fixture ID72289 remains protected/retained,not adopted. Product persistent ownership/global policy/route/DNS/fullVPN remain open. See [persistent policy experiment](windows-persistent-policy.md).
+
+
 TASK210 actual installed96 original UDP parent/Stage passes normal/activeEOF/pending-noack:20 original Jobs,71 unique product/115 outer pins per case and22 old maps;zero SDK copy. Source142/frozen98/history exact;global policy/crash/route/DNS/fullVPN remain open. See [installed parent evidence](windows-installed-udp-parent.md).
 
 

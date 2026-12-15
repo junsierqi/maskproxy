@@ -1,5 +1,8 @@
 # Windows network execution contract under development
 
+TASK211 native QA-only persistent exact-target lifetime passes normal/force and explicit ID removal/absence:4 original Jobs,115 read pins per case,16 old maps;source142/SDK96/frozen98/history unchanged. First failed fixture ID72289 remains protected/retained,not adopted. Product persistent ownership/global policy/route/DNS/fullVPN remain open. See [persistent policy experiment](windows-persistent-policy.md).
+
+
 > Latest frozen installed dev21 / SDK81: TASK178 Windows16/Linux13 passed.
 > Actual installed Windows CLI/SDK policy refusals, TPM retirement and native WFP6/7 passed.
 > Full VPN and MB-4 remain incomplete; historical results retain their scope.
