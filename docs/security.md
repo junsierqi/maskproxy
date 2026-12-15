@@ -1,5 +1,10 @@
 # 安全设计与部署边界
 
+> Current unpackaged source: TASK190 SDK85/source120; latest installed snapshot remains dev22 SDK84.
+> New fixed UDP history is inactive; native executor/controller/full VPN remain pending.
+> See [fixed UDP journal evidence](windows-udp-filter-journal.md).
+
+
 > Current source/build: TASK187 dev22 / SDK84, frozen package86, wheel89/sdist94.
 > TASK188 installed SDK84: Windows17/Linux14 component acceptance passed; dev21/SDK81 is historical.
 > See [dev22 exact build and provenance](desktop-package-dev22.md).
@@ -2225,3 +2230,10 @@ TASK189 / REQ189 实际已安装dev22 SDK84 RuntimeStage正常/挂起中止通�
 不再嵌入暂存模块，全部已加载SDK安装来源/哈希核对；冻结86/source118/历史包不变。
 两轮各复制7448407字节/123真实空闲检查，未放宽限额；10项模型/Ruff及来源复核通过。
 原生不是完整VPN，继续持久目标归属/过滤/控制器；见[已安装暂存生命周期](windows-installed-runtime-stage.md)。
+
+TASK190 / REQ190 新增独立固定UDP变更日志，工作SDK85/source120尚未打包；
+旧SDK84/metadata/复制86及历史归档保持，仅根入口新增一次测试注册。
+24项真实SQLite但明确替换ACL/DPAPI/actor/初始化锁的产品测试及3项QA通过，
+覆盖并发/精确重放/提交前后故障/重开/只读/容量与未知关闭保留，未调用WFP。
+32条保留上限拒绝而不清理；原生DPAPI/安装85/执行器/持久归属/完整VPN仍待继续。
+见[固定UDP日志、夹具边界与失败记录](windows-udp-filter-journal.md)。

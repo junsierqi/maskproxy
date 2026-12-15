@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 durabletarget/productionfilter/controller/routesDNS/crashrecovery/device switch/fullVPN
-- Next gate: Scoped installedStage lifecycle passed; durableintegration/fullVPN pending
+- Current focus: MB4 nativefixedUDPexecutor/durabletarget/retention/controller/routesDNS/recovery/fullVPN incomplete
+- Next gate: Scoped journalfixture/source acceptance passed; nativeDPAPI/install85/executor/fullVPN pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Same-agent REQ-189/TASK-189 requirements/acceptance matrix/design currentrevision936 after explicit inspected paths and fact/hypothesis/backlog refresh. Five QA/audit/docsfiles actual188installed84Stage normal/abort, directinstalledorigin/noembeddedfallback, source118/frozen86 immutable, original21internal/97outerpins andoriginalJob/child/channel/resume/abortNone/space/CAppID/unknownnoretry semantics. ExactASTcounts fourpin/twosource sites; explicitold17892_41before/case/finally checks andboundedoriginalcoordinator monitoring. Source-only models andreal-product-path component, localcheckpoint then durableintegration/fullVPN. No product/controller/routeDNS/filter/local169/reboot/oldcleanup/publish. No separate supervisor or subagent; all roles same-agent. | REQ-189 |
-| Implementer | Implemented five scoped QA/audit/docsfiles for REQ-189/TASK-189. READY_TASK_OUTPUT_ID continuous-hardening-r936-20261215124123; PRE_EDIT_OK_ID continuous-hardening-preedit-r936-20261215124550. IgnoredQA native edits insidefullpreedit, guarded externaldocs. Exact186 templatefunction references retained; onlyreviewedinstalledimport/origin/tool/newroot/receiptfield andcount84SDK/97outerpins seams, no embeddedmodule fallback. Final task189-stage-08416c0ec0 originalproc189 observedexit0 logbuild/task189-installed-stage-1797338656809.log, normal/abort,21directprePinchecks each/97outerpins/84sources. Actualnormalresume1/0EOF andheldabortNone/noresume, readonlyC0EOF; old92_41/source118/frozen86 unchanged. Initiallocalrecursivewrapper caughtbeforeanyremote, originalpreserved andalltenmodels passafteroriginalreferencefix. No product/filter/controller/local169/reboot/cleanup/publish. No separate supervisor or subagent; durableintegration/fullVPN next. | REQ-189 |
-| Validator | Validated REQ-189/TASK-189 real-product-path: actual188installed84 Stage directmoduleimport/exacthash/path normalandabort, originalcoordinator0 observed. Eachcopy7448407bytes/123realspacechecks minfree1977491456normal/1969881088abort aboveoriginal256MiBfloor; actual21prePinobservations requireoriginalcoreclosed/exitconfirmed/drained/channelclosed beforeoriginalmethodonce. Original21internal then97outerpins closed, readonlyCJob0/EOF/AppIDfresh/source/replay, normalresume1/0EOF andheldabortnoresume/None/normalFalse preserved. Old17892Windows/41Linux maps eightbefore/caseafter/finallysnapshots exact. source-only: tenmodels0skips/Ruffcheckformat, build/task189-plan/final_check.py originalexecutedcode/receipts/nativeartifact/source118/frozen86/history and131docslinks; noSTAGE_SOURCE/virtualmodulefallback. Localrecursionfailurepreservedbeforeanyremote, no remotenativefailures. NotfullVPN/durableownership/recovery/publication. | REQ-189 |
-| Reviewer | REQ-189/TASK-189 Implementation Quality Contract same-agent review: fivefiles andactualinstalledsource resolve the staged-versus-installed gap, fulfill usermonitoring/localcheckpoint intent. Considered the obvious better alternative: a smaller, simpler direct installed import anduniformorigin validation overrewritinglifecycle/productcomponents; exact186seams retained. Strictvalidator/model sixcountsites andsource84/outer97/internal21, type/hash/path/identity/abort/unknownnoretry negatives, directprePinobserver andoriginalcoordinator0 supportcomponent scope. BothJobs retired beforepins, realspacefloor unchanged, old17892_41 andfrozen86/source118/history exact. Localwrapperrecursion caughtbeforeanyremote, preserved/fixedoriginalfunctionreferences thenall10pass, no assertionrelaxation. ExplicitQA instrumentation notOSaudit/timing/sandbox; AppIDpath/hash notdurable/PIDauthority; abortNone notnormal0. No separate supervisor or subagent; no hostileadmin/livevulnerability/fullVPN/securityclearance. Native169unknown untouched; no filters/controller/routesDNS/reboot/oldcleanup/publication. Remainingdurabletarget/filter/controller/recovery/fullVPN next; localGit checkpoint only. Evidence discipline andbranch closure checked against currentrevision936 scope, notindependent evidence. | REQ-189 |
+| Planner | Same-agent REQ-190/TASK-190 requirements/acceptance matrix/design coversninefiles distinctfixedUDPjournal/newtest/QA/audit/rootregistration/docs. Inspected windows_wfp_journal.py/history/writer/durableworker/private_store.py/process_identity.py/UdpBlockCandidate; existingempty no_filtersTrue protocol cannotservethisoperation. Newstrictcanonicaldata/actor/UdpEntry/CAS/replay/confirmedclosure andbounded32lifetimeSQLite; no nativeauthority. RealSQLitefixture withexplicitACL/DPAPI/process/initlock substitutes, concurrency/commit/reopen/readonly/unknownconnectionclose retention andsource-only evidence. DeliberateworkingSDK85/source120 allowsnewmodule/test andexacttwo rootregistrations; alloldSDK84/metadata/copied86/archives unchanged, oldcurrentcaptureguards historicalrefusewithoutrewrite. No nativefilter/controller/oldcleanup/local169/reboot/publish. Boundedexecutor/nativeDPAPI/install85/retention/fullVPN remainfuture; No separate supervisor or subagent. | REQ-190 |
+| Implementer | Implemented nine scoped files for REQ-190/TASK-190: newwindows_udp_filter_journal.py/test, ignoredQA/audit, exactone rootregistration each andthree externaldocs. READY_TASK_OUTPUT_ID continuous-hardening-r940-20261215125209; PRE_EDIT_OK_ID continuous-hardening-preedit-r940-20261215130557. Trackedsource/docs guardedapply, ignoredQA nativeedit insidefullapprovedscope. Distinctfixedcanonicalintent/UdpEntry/actor/CAS/exactdatareplay/confirmedclosure, bounded32entries/FULLIMMEDIATE/readonly andstrongunknownconnection/descriptor retention; no nativeauthority. Old84SDK/metadata/copied86/history unchanged, working85/source120 deliberateadvance, oldguards unchanged. Originalcoordinator51055 andowned24testprocess observed0, threeQAmodels andbuilder11/entry5/Ruff/PSBashsyntax pass. F-190-fixture twofirstcleanupfailures preserved; explicitrawconnectionclosefix andD-190-review regressions. No separate supervisor or subagent; nativeDPAPI/install85/filterexecutor/retention/fullVPN pending. | REQ-190 |
+| Validator | Validated REQ-190/TASK-190 fixture-only: realownedSQLite24tests0skips withexplicitACL/DPAPI/process/initlock substitutes; equal/differentconcurrentbegin/reportreplay, actor/CAS/type/conflicts, before/aftercommit begin/report faults andexactreopen, pending32capacity, readonlybytes/noCreate/nohotrecovery, schema/header/payload/row/database/sidecarbounds, uncertainoriginalconnection/descriptorretention/noretry/firstFalseError andselectedWinDLL/Popenattempts0. Originalcoordinator51055 observed0 andtestexit0, build/task190-journal-audit-7ihcj4be exactexecutedQA/module/test/logs. source-only: threeprovenancemodels includingrealoldwheel84refusalagainstworking85, selected120/allold84+metadata/copied86/eighthistory/rootonce exact; builder11/entry5/Ruffcheckformat/PSBashsyntax/final_check.py135links. First18twofixturecleanuperrors retained/correctedwithoutassertionrelaxation. No actualnativeDPAPI/ACL/install85/filter/fullVPN claims. | REQ-190 |
+| Reviewer | REQ-190/TASK-190 Implementation Quality Contract same-agent review: userintent autonomousquality/localcheckpoint andMB4 prerequisite match ninefiles; nolegacyemptyhistoryrelaxation ornativeforwarding. Considered the obvious better alternative: a smaller, simpler distinct fixeddatajournal using existingJSON/privateSQLite patterns ratherthan genericfilterframework orchangingacceptedemptyrecords; selected. Strictactor/intent/entry/report/confirmedclosure/CAS/exactdatareplay andonependingblock checked; calling0 mayclose2_3withoutinventingreport, false/unknownengineclosure refuses. Connection/descriptorunknown retainsoriginalfirsterror/owner/path no retries, false-valuedprimary andsidecarbounds addedwithcounterexamples. 24realSQLitefixturetests+3provenancemodels support component scope; security/DPAPI/process/initlock explicitfakes, notnativeWindows/powerloss/fullVPN. Old84SDK/metadata/copied86/history unchanged, working85/source120/rootonce delta explicit oldcaptureguards historicalrefusewithoutrewrite. Firsttestcleanupfailure source/DBs preserved, explicitconnectionclosefixed. Residual32lifetimecapacity requiresarchivebeforeproduction, nativeDPAPI/install85/boundedfilterworker/originalStageaffiliation/targetcleanup/controller/recovery/fullVPN open; data/path/hash/key nevernativeadopt/deleteauthority. No separate supervisor or subagent; native169unknown untouched, no reboot/oldcleanup/publish. Branchclosure/scopedfiles/135links/indexintent checked, focusedlocalcommit next. | REQ-190 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -17012,4 +17012,126 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-189 actual installed84 Stage lifecycle: REQ-189 five scoped QA/audit/docsfiles actual188installedStage normal/abort withuniformorigin/hash checks, noembeddedmodule; exact21internal/97outerpins/84sources anddirectprePinobservations. Component only.; verified: real-product-path: originaltask189-stage-08416c0ec0 coordinator0 observed, normalresume1/0EOF andheldabortnoresume/None preserved, readonlyCJob0EOF, eachcopy7448407bytes/123freechecks above256MiBfloor; old17892_41eightbefore/case/finallymaps exact. source-only: tenmodels0skips/Ruff/final_check.py originalexecutedcode/source118/frozen86/nativeartifact/history and131links.; gate: pass
 - Covers: REQ-189
+
+### 2026-12-15T12:52:01+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r936-20261215125200: same-scope After189 commit456d77f implement dedicated fixedUDP mutation history before nativeexecutor
+
+### 2026-12-15T12:52:01+00:00 - requirement-add
+
+- Detail: REQ-190: MB4 dedicated durable fixedUDP mutation intent/report/closure exactdatareplay/CAS/actor andboundedSQLite recovery evidence before nativeexecution
+- Covers: REQ-190
+
+### 2026-12-15T12:52:05+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T12:52:06+00:00 - role-planner
+
+- Detail: Same-agent REQ-190/TASK-190 requirements/acceptance matrix/design coversninefiles distinctfixedUDPjournal/newtest/QA/audit/rootregistration/docs. Inspected windows_wfp_journal.py/history/writer/durableworker/private_store.py/process_identity.py/UdpBlockCandidate; existingempty no_filtersTrue protocol cannotservethisoperation. Newstrictcanonicaldata/actor/UdpEntry/CAS/replay/confirmedclosure andbounded32lifetimeSQLite; no nativeauthority. RealSQLitefixture withexplicitACL/DPAPI/process/initlock substitutes, concurrency/commit/reopen/readonly/unknownconnectionclose retention andsource-only evidence. DeliberateworkingSDK85/source120 allowsnewmodule/test andexacttwo rootregistrations; alloldSDK84/metadata/copied86/archives unchanged, oldcurrentcaptureguards historicalrefusewithoutrewrite. No nativefilter/controller/oldcleanup/local169/reboot/publish. Boundedexecutor/nativeDPAPI/install85/retention/fullVPN remainfuture; No separate supervisor or subagent.
+- Covers: REQ-190
+
+### 2026-12-15T12:52:09+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r940-20261215125209
+
+### 2026-12-15T12:52:11+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-190; ready_output=continuous-hardening-r940-20261215125209
+
+### 2026-12-15T12:52:36+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r940-20261215125236 for TASK-190
+
+### 2026-12-15T12:52:38+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r940-20261215125238: agent owns TASK-190
+
+### 2026-12-15T12:52:39+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r940-20261215125239 for TASK-190
+
+### 2026-12-15T12:57:50+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r940-20261215125750 for TASK-190
+
+### 2026-12-15T12:57:50+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-190: clients/desktop/maskproxy_device/windows_udp_filter_journal.py, clients/desktop/test_windows_udp_filter_journal.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T12:58:33+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r940-20261215125833 for TASK-190
+
+### 2026-12-15T12:58:33+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-190: clients/desktop/test_windows_udp_filter_journal.py
+
+### 2026-12-15T12:58:51+00:00 - record-F
+
+- Detail: F-190-fixture: TASK190 first18tests reporttwo cleanupErrors, originalexec exit1. Test-only raw sqlite3.connect contextmanagers commit/rollback butdo notclose connections; productionjournal explicitclose path hadpassed. Preserved pre-fixsource build/task190-plan/test-before-explicit-connection-close.py andownedfailedDBs build/task190-sqlite-36t8q933 and task190-sqlite-y_s8zzmb, no retrycleanup/delete. Added explicit contextlib.closing aroundthree rawfixture connections; newtestcohort next. NativeWFP/DPAPI/security remainexplicitfakes; no fullacceptance claim. Patchgenerator roots now derivefixed456d77f baseline toavoidduplicate registration onrepeat; rootregistration stillonce.
+- Covers: REQ-190
+
+### 2026-12-15T12:59:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r940-20261215125957 for TASK-190
+
+### 2026-12-15T12:59:57+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-190: clients/desktop/maskproxy_device/windows_udp_filter_journal.py, clients/desktop/test_windows_udp_filter_journal.py
+
+### 2026-12-15T13:01:22+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r940-20261215130122 for TASK-190
+
+### 2026-12-15T13:01:22+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-190: clients/desktop/maskproxy_device/windows_udp_filter_journal.py, clients/desktop/test_windows_udp_filter_journal.py
+
+### 2026-12-15T13:05:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r940-20261215130557 for TASK-190
+
+### 2026-12-15T13:05:58+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-190: docs/development.md, docs/security.md, docs/windows-udp-filter-journal.md
+
+### 2026-12-15T13:06:56+00:00 - record-D
+
+- Detail: D-190-review: TASK190 source review strengthens firsterror selection using primary is not None (false-valued exception mustnotloseidentity), retainsuncertainexclusivecreate descriptor/path andboundsprivateSQLitesidecars32MiB. Addedregressions includingactualownedSQLite before/aftercommit reportreplay, primary-false/closeunknown/descriptornoretry/oversizedsidecar beforeSQLiterecovery; final24tests pass. Calling0 mayclosevia2then3 withconfirmedoriginalengine andreportNone, intentionallyskipsactive1 withoutinventing successfulreport. These are data records only, no nativeauthority; documentedcomponent32lifetimecapacity andfuturearchive/nativeDPAPI/install85/executor/fullVPN.
+- Covers: REQ-190
+
+### 2026-12-15T13:07:21+00:00 - role-implementer
+
+- Detail: Implemented nine scoped files for REQ-190/TASK-190: newwindows_udp_filter_journal.py/test, ignoredQA/audit, exactone rootregistration each andthree externaldocs. READY_TASK_OUTPUT_ID continuous-hardening-r940-20261215125209; PRE_EDIT_OK_ID continuous-hardening-preedit-r940-20261215130557. Trackedsource/docs guardedapply, ignoredQA nativeedit insidefullapprovedscope. Distinctfixedcanonicalintent/UdpEntry/actor/CAS/exactdatareplay/confirmedclosure, bounded32entries/FULLIMMEDIATE/readonly andstrongunknownconnection/descriptor retention; no nativeauthority. Old84SDK/metadata/copied86/history unchanged, working85/source120 deliberateadvance, oldguards unchanged. Originalcoordinator51055 andowned24testprocess observed0, threeQAmodels andbuilder11/entry5/Ruff/PSBashsyntax pass. F-190-fixture twofirstcleanupfailures preserved; explicitrawconnectionclosefix andD-190-review regressions. No separate supervisor or subagent; nativeDPAPI/install85/filterexecutor/retention/fullVPN pending.
+- Covers: REQ-190
+
+### 2026-12-15T13:07:33+00:00 - role-validator
+
+- Detail: Validated REQ-190/TASK-190 fixture-only: realownedSQLite24tests0skips withexplicitACL/DPAPI/process/initlock substitutes; equal/differentconcurrentbegin/reportreplay, actor/CAS/type/conflicts, before/aftercommit begin/report faults andexactreopen, pending32capacity, readonlybytes/noCreate/nohotrecovery, schema/header/payload/row/database/sidecarbounds, uncertainoriginalconnection/descriptorretention/noretry/firstFalseError andselectedWinDLL/Popenattempts0. Originalcoordinator51055 observed0 andtestexit0, build/task190-journal-audit-7ihcj4be exactexecutedQA/module/test/logs. source-only: threeprovenancemodels includingrealoldwheel84refusalagainstworking85, selected120/allold84+metadata/copied86/eighthistory/rootonce exact; builder11/entry5/Ruffcheckformat/PSBashsyntax/final_check.py135links. First18twofixturecleanuperrors retained/correctedwithoutassertionrelaxation. No actualnativeDPAPI/ACL/install85/filter/fullVPN claims.
+- Covers: REQ-190
+
+### 2026-12-15T13:07:46+00:00 - role-reviewer
+
+- Detail: REQ-190/TASK-190 Implementation Quality Contract same-agent review: userintent autonomousquality/localcheckpoint andMB4 prerequisite match ninefiles; nolegacyemptyhistoryrelaxation ornativeforwarding. Considered the obvious better alternative: a smaller, simpler distinct fixeddatajournal using existingJSON/privateSQLite patterns ratherthan genericfilterframework orchangingacceptedemptyrecords; selected. Strictactor/intent/entry/report/confirmedclosure/CAS/exactdatareplay andonependingblock checked; calling0 mayclose2_3withoutinventingreport, false/unknownengineclosure refuses. Connection/descriptorunknown retainsoriginalfirsterror/owner/path no retries, false-valuedprimary andsidecarbounds addedwithcounterexamples. 24realSQLitefixturetests+3provenancemodels support component scope; security/DPAPI/process/initlock explicitfakes, notnativeWindows/powerloss/fullVPN. Old84SDK/metadata/copied86/history unchanged, working85/source120/rootonce delta explicit oldcaptureguards historicalrefusewithoutrewrite. Firsttestcleanupfailure source/DBs preserved, explicitconnectionclosefixed. Residual32lifetimecapacity requiresarchivebeforeproduction, nativeDPAPI/install85/boundedfilterworker/originalStageaffiliation/targetcleanup/controller/recovery/fullVPN open; data/path/hash/key nevernativeadopt/deleteauthority. No separate supervisor or subagent; native169unknown untouched, no reboot/oldcleanup/publish. Branchclosure/scopedfiles/135links/indexintent checked, focusedlocalcommit next.
+- Covers: REQ-190
+
+## TASK-190 dedicated durable UDP mutation journal component (gate: pass)
+
+- Timestamp: 2026-12-15T13:08:05+00:00
+- Delivered: REQ-190 nine scoped files newstrictfixedUDPdatajournal/UdpEntry/actor/CAS/exactreplay/confirmedclosure/boundedSQLite/readonly/unknownretention, tests/QA/audit/roots/docs. WorkingSDK85/source120 unpackaged; old84/metadata/copied86/history unchanged.
+- Verified: fixture-only: actualownedSQLite24tests0skips explicitACL/DPAPI/process/initlock substitutes, concurrency/commitbeforeafter/reopen/pending/capacity/readonly/schema/bounds/unknownconnectiondescriptor no retry; selectednativeeffectattempts0 andoriginaltest/coordinator0 observed. source-only:3QAmodels/builder11/entry5/Ruff/PSBashsyntax/final_check.py135links/source120/old84copied86/history/rootonce. Failedfirstcleanupfixtures preserved.
+- Next: Focused local Git checkpoint then actual native storage/retention and bounded fixedUDP executor with original staged-target affiliation exploration; preserve source freeze and no nativeauthority from saved records
+- Covers: REQ-190
+
+### Verification - TASK-190 dedicated durable UDP mutation journal component (gate: pass)
+
+- Timestamp: 2026-12-15T13:08:05+00:00
+- Verified: fixture-only: actualownedSQLite24tests0skips explicitACL/DPAPI/process/initlock substitutes, concurrency/commitbeforeafter/reopen/pending/capacity/readonly/schema/bounds/unknownconnectiondescriptor no retry; selectednativeeffectattempts0 andoriginaltest/coordinator0 observed. source-only:3QAmodels/builder11/entry5/Ruff/PSBashsyntax/final_check.py135links/source120/old84copied86/history/rootonce. Failedfirstcleanupfixtures preserved.
+- Covers: REQ-190
+
+### 2026-12-15T13:08:05+00:00 - checkpoint
+
+- Detail: TASK-190 dedicated durable UDP mutation journal component: REQ-190 nine scoped files newstrictfixedUDPdatajournal/UdpEntry/actor/CAS/exactreplay/confirmedclosure/boundedSQLite/readonly/unknownretention, tests/QA/audit/roots/docs. WorkingSDK85/source120 unpackaged; old84/metadata/copied86/history unchanged.; verified: fixture-only: actualownedSQLite24tests0skips explicitACL/DPAPI/process/initlock substitutes, concurrency/commitbeforeafter/reopen/pending/capacity/readonly/schema/bounds/unknownconnectiondescriptor no retry; selectednativeeffectattempts0 andoriginaltest/coordinator0 observed. source-only:3QAmodels/builder11/entry5/Ruff/PSBashsyntax/final_check.py135links/source120/old84copied86/history/rootonce. Failedfirstcleanupfixtures preserved.; gate: pass
+- Covers: REQ-190
 
