@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 durable Windows policy ownership
-- Next gate: Actual original new writer native and parent-held exact absence;no local169/reboot/old log changes
+- Current focus: MB-4 durable Windows policy writer and bounded integration
+- Next gate: Product fixed worker/capsule/parent before public controller activation; no local169/reboot/old cleanup
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Same-agent REQ-196 TASK-196 current requirements/acceptance matrix/design: confirmed F-196 zeroenginecalls/falseengineclosure repaired with Session readonly attempted/confirmed flags and UDP/empty-sublayer consumers, exact13/20 capsule dependency hashes/lengths anddevice header. Twenty-onefiles, source124SDK87, sixSDK/fourtest/root2 advances, other80oldSDK/frozen86/history immutable. Durable writer preparescalling beforeexplicitAdd/privateack, cachesoriginalbinding/engine/report, readyaftercommittedapplied, originalcloseonce independentofstoragefailures andexactdataonlyreplay. Unstarted onlyoriginalknownretired engineNone orknownemptyclosedSession withbothflagsfalse/reportNone; unknown open/identity/close cannotfallback, directclosedfalse/crosskind reject. Preserve100 oldmethodAST including2unexecuted opt-in native; meaningfulrealSQLite/fakeWin32 commit0-3/failure/actor/concurrency/GC/proof/capsule andrelatedchecks/Ruff/syntax/docs/localcommit. No separate supervisor or subagent; limits/refusal remainstrict, currentnative/writerworker/parent/recovery/install87/fullVPN pending. NoCLIactivation/oldDBmigration/prune/169/reboot/adoption/push. | REQ-196 |
-| Implementer | Implemented TASK-196 REQ-196 twenty-one scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r977-20261215154032; PRE_EDIT_OK_ID continuous-hardening-preedit-r977-20261215161250. DurableUdpBlock commits calling before explicit single Add, caches exact report, separates original resource retirement from durable completion and refuses unknown native replay. Session flags repair confirmed false engine-close fact; two consumers and exact13/20 source hashes/lengths updated. Journal typed unstarted variant,24 writer cases,old100 method preservation,source124 QA,root registrations and five documentation files completed. Original data,frozen archives and untracked local untouched. No separate supervisor or subagent. | REQ-196 |
-| Validator | Validated TASK-196 REQ-196. fixture-only: qa_task196_udp_writer.py original135 SQLite/explicit native-substitute cases plus4 provenance models exit0/no skips, audit task196-udp-writer-audit.json and executed copies retained. Related198,builder11,entry5 pass. source-only: final_check.py source124/SDK87, six SDK/four tests/two roots advance, other80 SDK/metadata/copied86/history exact;100 old method bodies exact,2 opt-in native unexecuted. Ruff13/format,PowerShell/Bash syntax,diff and207 document links pass. Preserved false-empty-session probe and both fixture failures. real-product-path: new writer native execution and installed87 unverified; public gate/controller/fullVPN incomplete. Original test coordinator exit0 observed; no background test left unattended. | REQ-196 |
-| Reviewer | TASK-196 REQ-196 same-agent review checked all scoped source,diff,100 retained methods and Implementation Quality Contract. Fits user durable original ownership and milestone-save intent. Accepted examples: calling before Add,ready only after applied commit,exact data replay and truthful empty-session completion. Counterexamples: uncertain open/close,copied binding,old actor,reported unstarted,cross-kind replay and later observation failure refuse without native replay or unsafe policy removal. Considered the obvious better alternative: a smaller, simpler wrapper around old closed flag would reproduce the confirmed false native-close fact; scoped Session flags and exact capsule dependency updates are necessary, broad capsule/inventory or controller changes are unnecessary. First errors and original nested references remain,no weak assertion or capacity relaxation. Branch closure: fixture failures preserved and corrected;new native writer,bounded worker/parent/absence,installed87,retention/recovery and fullVPN remain explicit next scope. Historical native193/195 are not retroactive acceptance. No separate supervisor or subagent;independent review absent. | REQ-196 |
+| Planner | Planned REQ-197 TASK-197 under confirmed MB-4 requirements and acceptance matrix. Controlled Exploration compares obsolete proof,generic runner and selected fixed195 reuse with actual current196 writer. Five QA/audit/docs files only;source124/SDK87,copied86/history exact. Execute same-agent;No separate supervisor or subagent. Require actual calling0 before prepared and ack/Add/applied1,normal writer native+durable close3 or forcedactive1,original core/worker/query retirement and absence before44/21/98 pins,eight old92/41 guards and localcommit. Product fixed capsule/parent,installed87,recovery and fullVPN remain later. | REQ-197 |
+| Implementer | Implemented TASK-197 REQ-197 five scoped QA/audit/docs files. READY_TASK_OUTPUT_ID continuous-hardening-r981-20261215161700; PRE_EDIT_OK_ID continuous-hardening-preedit-r981-20261215162658. Reused fixed195 original core/Stage/Job/absence harness with exact current journal,Session,sub-layer,primitive,writer staged sources. Product constructor/Add/close own SQL transitions; parent requires original resources_retired/durable_closed/never_started flags for normal,force keeps active.21 strict models,four executed scripts,actual two-mode receipts and evidence docs retained. Source124/SDK87/frozen86/history unchanged; no product public activation or old cleanup. | REQ-197 |
+| Validator | Validated TASK-197 REQ-197. real-product-path: task197-stage-7ee2c31608 Windows85 approved31411 actual writer calling0-before-ack/Add/applied1/normal3 or forced1,real filters72273/72274 and separate exact-key absence,original core/worker/query Jobs before44/21/98 pins,eight old92/41 guards pass. Original coordinator34160 exit0 observed and log closed. source-only:21 models0skip,final_check.py source124/SDK87/frozen86/history/native artifacts/four executed scripts/128142byteworker/148docslinks pass;Ruff/format/diff pass. Receipt12037/11787 below16KiB,123spacechecks/minfree1580158976/1572175872 above256MiB. Local harness failure source preserved. Installed87,fixed product capsule/parent,traffic/fullVPN unverified. | REQ-197 |
+| Reviewer | TASK-197 REQ-197 same-agent review checked Implementation Quality Contract, actual generated source and executed four-script hashes,strict terminal flags and two native receipts. Fits user continuous monitored testing and milestone commits; source/current native acceptance advanced without activating public network path. Acceptance: product calling-before-Add and ready-after-commit,normal actual resource/durable closure,force active history retained. Counterexamples: wrong actor/report/types/closure flags,extra protocol,unknown policy/absence and early pin release refuse; no retries of original unknown close or old-state adoption. Considered the obvious better alternative: a smaller, simpler reuse of accepted195 lifecycle is used instead of a new generic runner/native binary;five fixed source dependencies are necessary for changed Session and writer. Preserved original21-model failure and exact correction,not softened assertions. All native Jobs/coordinator/cleanup/guards observed; no unattended process. Residual limits: staged sources with installed84, no installed87,product bounded worker/capsule/parent,retention/recovery,packet delivery or fullVPN. No separate supervisor or subagent;independent review absent. | REQ-197 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -17968,4 +17968,110 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-196 durable UDP writer source and truthful empty completion: REQ-196 scoped writer,journal/session fact repair,exact capsule dependencies,135 fixtures and provenance/docs;source acceptance only; verified: fixture-only:135+4 exit0/no skips,related198,builder11,entry5. source-only:source124/SDK87/old100/other80/copied86/history/Ruff13/syntax/diff/207links pass;original processes observed exited;failures preserved; gate: pass
 - Covers: REQ-196
+
+### 2026-12-15T16:16:47+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r977-20261215161647: same-scope REQ196 component committed afedd1e;continue actual new writer native acceptance
+
+### 2026-12-15T16:16:48+00:00 - requirement-add
+
+- Detail: REQ-197: Actual new original durable UDP writer native lifecycle under approved Job with journal order,independent absence and parent-held target pins
+- Covers: REQ-197
+
+### 2026-12-15T16:16:52+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T16:16:53+00:00 - role-planner
+
+- Detail: Planned REQ-197 TASK-197 under confirmed MB-4 requirements and acceptance matrix. Controlled Exploration compares obsolete proof,generic runner and selected fixed195 reuse with actual current196 writer. Five QA/audit/docs files only;source124/SDK87,copied86/history exact. Execute same-agent;No separate supervisor or subagent. Require actual calling0 before prepared and ack/Add/applied1,normal writer native+durable close3 or forcedactive1,original core/worker/query retirement and absence before44/21/98 pins,eight old92/41 guards and localcommit. Product fixed capsule/parent,installed87,recovery and fullVPN remain later.
+- Covers: REQ-197
+
+### 2026-12-15T16:17:00+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r981-20261215161700
+
+### 2026-12-15T16:17:02+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-197; ready_output=continuous-hardening-r981-20261215161700
+
+### 2026-12-15T16:17:37+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r981-20261215161737 for TASK-197
+
+### 2026-12-15T16:17:38+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r981-20261215161738: agent owns TASK-197
+
+### 2026-12-15T16:17:39+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r981-20261215161739 for TASK-197
+
+### 2026-12-15T16:20:42+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r981-20261215162041 for TASK-197
+
+### 2026-12-15T16:20:42+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-197: .idea-to-code/continuous-hardening/artifacts/qa_task197_native_udp_writer.py
+
+### 2026-12-15T16:22:41+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r981-20261215162241 for TASK-197
+
+### 2026-12-15T16:22:42+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-197: .idea-to-code/continuous-hardening/artifacts/qa_task197_native_udp_writer.py
+
+### 2026-12-15T16:24:52+00:00 - record-F
+
+- Detail: F-197-harness-models: source-only: first native harness self-test observed21 cases/83.894s/exit1 with1 failure and1 error before remote_run. Old text ordering search matched owner.add inside newly embedded writer source; replaced with actual CHILD_BODY AST statement comparison. Positive normal fixture omitted three required terminal flags; populated exact resources_retired/durable_closed/never_started facts, no validator relaxation. pre-model-repair.py and model-failure.txt retained. Final21 self-tests83.668s/exit0,0 skips in build/task197-plan/self-test-final.log. Initial missing Paramiko context refused before tests; explicit existing nonsecret PYTHONPATH restored. No remote/native failure in these attempts.
+- Covers: REQ-197
+
+### 2026-12-15T16:26:58+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r981-20261215162658 for TASK-197
+
+### 2026-12-15T16:26:58+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-197: docs/development.md, docs/security.md, docs/windows-durable-udp-writer-native.md
+
+### 2026-12-15T16:28:08+00:00 - record-V
+
+- Detail: V-197-native-writer: real-product-path: task197-stage-7ee2c31608 original coordinator34160 observed exit0, log build/task197-native-1797351876515.log closed after exit. Actual new five-module writer on approved31411 passes normal and force. Filters72273/72274; SQL3 real resource/durable closure versus forceactive1/no terminal record. Both readonly179 queries absent on attempt1, original Jobs before44 runtime/21Stage/98outer pins; eight old92/41 maps exact. Receipt12037/11787bytes;123 samples and minfree1580158976/1572175872 retain256MiB floor. source-only:21 models0skip,source124/SDK87/frozen86/history/four executed scripts/native artifacts exact, rawworker128142bytes, final_check.py148 links/Ruff/format/diff pass. QA cdcc7f657a4a614c3386716616313a7ad24fd3505b22a5d44ee0afc048bcb0ac; audit ad5d60019d531c47bdcd49b703eeb35e4639c0c56d2a4196592d90ec1d0db09a. Installed87/product bounded integration/traffic/fullVPN remain unverified.
+- Covers: REQ-197
+
+### 2026-12-15T16:28:09+00:00 - role-implementer
+
+- Detail: Implemented TASK-197 REQ-197 five scoped QA/audit/docs files. READY_TASK_OUTPUT_ID continuous-hardening-r981-20261215161700; PRE_EDIT_OK_ID continuous-hardening-preedit-r981-20261215162658. Reused fixed195 original core/Stage/Job/absence harness with exact current journal,Session,sub-layer,primitive,writer staged sources. Product constructor/Add/close own SQL transitions; parent requires original resources_retired/durable_closed/never_started flags for normal,force keeps active.21 strict models,four executed scripts,actual two-mode receipts and evidence docs retained. Source124/SDK87/frozen86/history unchanged; no product public activation or old cleanup.
+- Covers: REQ-197
+
+### 2026-12-15T16:28:09+00:00 - role-validator
+
+- Detail: Validated TASK-197 REQ-197. real-product-path: task197-stage-7ee2c31608 Windows85 approved31411 actual writer calling0-before-ack/Add/applied1/normal3 or forced1,real filters72273/72274 and separate exact-key absence,original core/worker/query Jobs before44/21/98 pins,eight old92/41 guards pass. Original coordinator34160 exit0 observed and log closed. source-only:21 models0skip,final_check.py source124/SDK87/frozen86/history/native artifacts/four executed scripts/128142byteworker/148docslinks pass;Ruff/format/diff pass. Receipt12037/11787 below16KiB,123spacechecks/minfree1580158976/1572175872 above256MiB. Local harness failure source preserved. Installed87,fixed product capsule/parent,traffic/fullVPN unverified.
+- Covers: REQ-197
+
+### 2026-12-15T16:28:10+00:00 - role-reviewer
+
+- Detail: TASK-197 REQ-197 same-agent review checked Implementation Quality Contract, actual generated source and executed four-script hashes,strict terminal flags and two native receipts. Fits user continuous monitored testing and milestone commits; source/current native acceptance advanced without activating public network path. Acceptance: product calling-before-Add and ready-after-commit,normal actual resource/durable closure,force active history retained. Counterexamples: wrong actor/report/types/closure flags,extra protocol,unknown policy/absence and early pin release refuse; no retries of original unknown close or old-state adoption. Considered the obvious better alternative: a smaller, simpler reuse of accepted195 lifecycle is used instead of a new generic runner/native binary;five fixed source dependencies are necessary for changed Session and writer. Preserved original21-model failure and exact correction,not softened assertions. All native Jobs/coordinator/cleanup/guards observed; no unattended process. Residual limits: staged sources with installed84, no installed87,product bounded worker/capsule/parent,retention/recovery,packet delivery or fullVPN. No separate supervisor or subagent;independent review absent.
+- Covers: REQ-197
+
+## TASK-197 actual durable UDP writer native lifecycle (gate: pass)
+
+- Timestamp: 2026-12-15T16:28:11+00:00
+- Delivered: REQ-197 actual new writer normal/force,source-pinned harness and docs; staged component acceptance
+- Verified: real-product-path: original coordinator0,two actual writer cases,normal3/force1,independent absence before44/21/98pins and eight old92/41guards. source-only:21 models,source124/SDK87/copied86/history/four scripts/Ruff/diff/148links pass; original test processes observed exited
+- Next: Create authorized focused local commit,then implement product bounded fixed UDP worker/capsule and parent integration; preserve retained force history and fullVPN gaps
+- Covers: REQ-197
+
+### Verification - TASK-197 actual durable UDP writer native lifecycle (gate: pass)
+
+- Timestamp: 2026-12-15T16:28:11+00:00
+- Verified: real-product-path: original coordinator0,two actual writer cases,normal3/force1,independent absence before44/21/98pins and eight old92/41guards. source-only:21 models,source124/SDK87/copied86/history/four scripts/Ruff/diff/148links pass; original test processes observed exited
+- Covers: REQ-197
+
+### 2026-12-15T16:28:11+00:00 - checkpoint
+
+- Detail: TASK-197 actual durable UDP writer native lifecycle: REQ-197 actual new writer normal/force,source-pinned harness and docs; staged component acceptance; verified: real-product-path: original coordinator0,two actual writer cases,normal3/force1,independent absence before44/21/98pins and eight old92/41guards. source-only:21 models,source124/SDK87/copied86/history/four scripts/Ruff/diff/148links pass; original test processes observed exited; gate: pass
+- Covers: REQ-197
 

@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T16:14:24+00:00",
+  "updated_at_utc": "2026-12-15T16:28:11+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
-  "exploration_output_plan_revision": 977,
-  "exploration_output_at_utc": "2026-12-15T15:40:32+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+  "exploration_output_plan_revision": 981,
+  "exploration_output_at_utc": "2026-12-15T16:17:00+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r977-20261215154032",
-  "ready_task_output_plan_revision": 977,
-  "ready_task_output_at_utc": "2026-12-15T15:40:32+00:00",
-  "current_focus": "MB-4 durable Windows policy ownership",
-  "next_gate": "Actual original new writer native and parent-held exact absence;no local169/reboot/old log changes",
+  "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+  "ready_task_output_plan_revision": 981,
+  "ready_task_output_at_utc": "2026-12-15T16:17:00+00:00",
+  "current_focus": "MB-4 durable Windows policy writer and bounded integration",
+  "next_gate": "Product fixed worker/capsule/parent before public controller activation; no local169/reboot/old cleanup",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2333,6 +2333,18 @@
       "covers": [
         "REQ-196"
       ]
+    },
+    {
+      "name": "TASK-197 actual durable UDP writer native lifecycle",
+      "timestamp_utc": "2026-12-15T16:28:11+00:00",
+      "event_sequence": 3407,
+      "delivered": "REQ-197 actual new writer normal/force,source-pinned harness and docs; staged component acceptance",
+      "verified": "real-product-path: original coordinator0,two actual writer cases,normal3/force1,independent absence before44/21/98pins and eight old92/41guards. source-only:21 models,source124/SDK87/copied86/history/four scripts/Ruff/diff/148links pass; original test processes observed exited",
+      "next": "Create authorized focused local commit,then implement product bounded fixed UDP worker/capsule and parent integration; preserve retained force history and fullVPN gaps",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-197"
+      ]
     }
   ],
   "blocks": [
@@ -3730,10 +3742,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T15:21:15+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-197",
+      "description": "Actual new original durable UDP writer native lifecycle under approved Job with journal order,independent absence and parent-held target pins",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T16:16:48+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 977,
-  "event_sequence": 3388,
+  "plan_revision": 981,
+  "event_sequence": 3408,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6600,6 +6619,16 @@
           "REQ-196"
         ],
         "plan_revision": 977
+      },
+      {
+        "timestamp_utc": "2026-12-15T16:16:53+00:00",
+        "event_sequence": 3391,
+        "role": "planner",
+        "evidence": "Planned REQ-197 TASK-197 under confirmed MB-4 requirements and acceptance matrix. Controlled Exploration compares obsolete proof,generic runner and selected fixed195 reuse with actual current196 writer. Five QA/audit/docs files only;source124/SDK87,copied86/history exact. Execute same-agent;No separate supervisor or subagent. Require actual calling0 before prepared and ack/Add/applied1,normal writer native+durable close3 or forcedactive1,original core/worker/query retirement and absence before44/21/98 pins,eight old92/41 guards and localcommit. Product fixed capsule/parent,installed87,recovery and fullVPN remain later.",
+        "covers": [
+          "REQ-197"
+        ],
+        "plan_revision": 981
       }
     ],
     "implementer": [
@@ -8803,6 +8832,16 @@
           "REQ-196"
         ],
         "plan_revision": 977
+      },
+      {
+        "timestamp_utc": "2026-12-15T16:28:09+00:00",
+        "event_sequence": 3404,
+        "role": "implementer",
+        "evidence": "Implemented TASK-197 REQ-197 five scoped QA/audit/docs files. READY_TASK_OUTPUT_ID continuous-hardening-r981-20261215161700; PRE_EDIT_OK_ID continuous-hardening-preedit-r981-20261215162658. Reused fixed195 original core/Stage/Job/absence harness with exact current journal,Session,sub-layer,primitive,writer staged sources. Product constructor/Add/close own SQL transitions; parent requires original resources_retired/durable_closed/never_started flags for normal,force keeps active.21 strict models,four executed scripts,actual two-mode receipts and evidence docs retained. Source124/SDK87/frozen86/history unchanged; no product public activation or old cleanup.",
+        "covers": [
+          "REQ-197"
+        ],
+        "plan_revision": 981
       }
     ],
     "validator": [
@@ -10795,6 +10834,16 @@
           "REQ-196"
         ],
         "plan_revision": 977
+      },
+      {
+        "timestamp_utc": "2026-12-15T16:28:09+00:00",
+        "event_sequence": 3405,
+        "role": "validator",
+        "evidence": "Validated TASK-197 REQ-197. real-product-path: task197-stage-7ee2c31608 Windows85 approved31411 actual writer calling0-before-ack/Add/applied1/normal3 or forced1,real filters72273/72274 and separate exact-key absence,original core/worker/query Jobs before44/21/98 pins,eight old92/41 guards pass. Original coordinator34160 exit0 observed and log closed. source-only:21 models0skip,final_check.py source124/SDK87/frozen86/history/native artifacts/four executed scripts/128142byteworker/148docslinks pass;Ruff/format/diff pass. Receipt12037/11787 below16KiB,123spacechecks/minfree1580158976/1572175872 above256MiB. Local harness failure source preserved. Installed87,fixed product capsule/parent,traffic/fullVPN unverified.",
+        "covers": [
+          "REQ-197"
+        ],
+        "plan_revision": 981
       }
     ],
     "reviewer": [
@@ -12757,6 +12806,16 @@
           "REQ-196"
         ],
         "plan_revision": 977
+      },
+      {
+        "timestamp_utc": "2026-12-15T16:28:10+00:00",
+        "event_sequence": 3406,
+        "role": "reviewer",
+        "evidence": "TASK-197 REQ-197 same-agent review checked Implementation Quality Contract, actual generated source and executed four-script hashes,strict terminal flags and two native receipts. Fits user continuous monitored testing and milestone commits; source/current native acceptance advanced without activating public network path. Acceptance: product calling-before-Add and ready-after-commit,normal actual resource/durable closure,force active history retained. Counterexamples: wrong actor/report/types/closure flags,extra protocol,unknown policy/absence and early pin release refuse; no retries of original unknown close or old-state adoption. Considered the obvious better alternative: a smaller, simpler reuse of accepted195 lifecycle is used instead of a new generic runner/native binary;five fixed source dependencies are necessary for changed Session and writer. Preserved original21-model failure and exact correction,not softened assertions. All native Jobs/coordinator/cleanup/guards observed; no unattended process. Residual limits: staged sources with installed84, no installed87,product bounded worker/capsule/parent,retention/recovery,packet delivery or fullVPN. No separate supervisor or subagent;independent review absent.",
+        "covers": [
+          "REQ-197"
+        ],
+        "plan_revision": 981
       }
     ],
     "closer": []
@@ -12764,22 +12823,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3364,
+  "exploration_output_event_sequence": 3392,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3365,
+  "ready_task_output_event_sequence": 3393,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r909-20261215105245",
-      "timestamp_utc": "2026-12-15T10:52:45+00:00",
-      "plan_revision": 909,
-      "event_sequence": 3057,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-184"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r913-20261215110823",
       "timestamp_utc": "2026-12-15T11:08:23+00:00",
@@ -12988,15 +13036,26 @@
         "TASK-196"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r981-20261215161700",
+      "timestamp_utc": "2026-12-15T16:17:00+00:00",
+      "plan_revision": 981,
+      "event_sequence": 3393,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-197"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-196",
-  "current_task_entered_at_utc": "2026-12-15T15:40:34+00:00",
-  "current_task_event_sequence": 3366,
-  "current_task_ready_output_id": "continuous-hardening-r977-20261215154032",
+  "current_task_id": "TASK-197",
+  "current_task_entered_at_utc": "2026-12-15T16:17:02+00:00",
+  "current_task_event_sequence": 3394,
+  "current_task_ready_output_id": "continuous-hardening-r981-20261215161700",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T16:14:24+00:00",
-  "current_task_closure_event_sequence": 3388,
+  "current_task_closed_at_utc": "2026-12-15T16:28:11+00:00",
+  "current_task_closure_event_sequence": 3408,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -14987,24 +15046,32 @@
       "event_sequence": 3388,
       "entry_event_sequence": 3366,
       "ready_task_output_id": "continuous-hardening-r977-20261215154032"
+    },
+    {
+      "task_id": "TASK-197",
+      "status": "verified",
+      "reason": "checkpoint TASK-197 actual durable UDP writer native lifecycle: REQ-197 actual new writer normal/force,source-pinned harness and docs; staged component acceptance",
+      "next": "Create authorized focused local commit,then implement product bounded fixed UDP worker/capsule and parent integration; preserve retained force history and fullVPN gaps",
+      "timestamp_utc": "2026-12-15T16:28:11+00:00",
+      "event_sequence": 3408,
+      "entry_event_sequence": 3394,
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215161250",
-  "pre_edit_plan_revision": 977,
-  "pre_edit_at_utc": "2026-12-15T16:12:50+00:00",
-  "pre_edit_event_sequence": 3382,
-  "pre_edit_task_id": "TASK-196",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r981-20261215162658",
+  "pre_edit_plan_revision": 981,
+  "pre_edit_at_utc": "2026-12-15T16:26:58+00:00",
+  "pre_edit_event_sequence": 3402,
+  "pre_edit_task_id": "TASK-197",
   "pre_edit_files": [
     "docs/development.md",
-    "docs/device-client.md",
     "docs/security.md",
-    "docs/windows-durable-udp-writer.md",
-    "docs/windows-udp-filter-journal.md"
+    "docs/windows-durable-udp-writer-native.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r977-20261215154032",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r981-20261215161700",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -21331,6 +21398,68 @@
       "plan_revision": 977,
       "event_sequence": 3382,
       "at_utc": "2026-12-15T16:12:50+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r981-20261215161739",
+      "task_id": "TASK-197",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task197_native_udp_writer.py",
+        ".idea-to-code/continuous-hardening/artifacts/task197-native-udp-writer-audit.json",
+        "docs/windows-durable-udp-writer-native.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "visible_output_id": "continuous-hardening-visible-r981-20261215161737",
+      "plan_revision": 981,
+      "event_sequence": 3397,
+      "at_utc": "2026-12-15T16:17:39+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r981-20261215162041",
+      "task_id": "TASK-197",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task197_native_udp_writer.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "visible_output_id": "continuous-hardening-visible-r981-20261215161737",
+      "plan_revision": 981,
+      "event_sequence": 3398,
+      "at_utc": "2026-12-15T16:20:41+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r981-20261215162241",
+      "task_id": "TASK-197",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task197_native_udp_writer.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "visible_output_id": "continuous-hardening-visible-r981-20261215161737",
+      "plan_revision": 981,
+      "event_sequence": 3400,
+      "at_utc": "2026-12-15T16:22:41+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r981-20261215162658",
+      "task_id": "TASK-197",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-durable-udp-writer-native.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "visible_output_id": "continuous-hardening-visible-r981-20261215161737",
+      "plan_revision": 981,
+      "event_sequence": 3402,
+      "at_utc": "2026-12-15T16:26:58+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -22367,6 +22496,59 @@
       "plan_revision": 977,
       "event_sequence": 3383,
       "at_utc": "2026-12-15T16:12:50+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r981-20261215162042",
+      "task_id": "TASK-197",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task197_native_udp_writer.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task197-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r981-20261215162041",
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "visible_output_id": "continuous-hardening-visible-r981-20261215161737",
+      "plan_revision": 981,
+      "event_sequence": 3399,
+      "at_utc": "2026-12-15T16:20:42+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r981-20261215162241",
+      "task_id": "TASK-197",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task197_native_udp_writer.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task197-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r981-20261215162241",
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "visible_output_id": "continuous-hardening-visible-r981-20261215161737",
+      "plan_revision": 981,
+      "event_sequence": 3401,
+      "at_utc": "2026-12-15T16:22:41+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r981-20261215162658",
+      "task_id": "TASK-197",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-durable-udp-writer-native.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task197-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r981-20261215162658",
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "visible_output_id": "continuous-hardening-visible-r981-20261215161737",
+      "plan_revision": 981,
+      "event_sequence": 3403,
+      "at_utc": "2026-12-15T16:26:58+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -27174,6 +27356,23 @@
       "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
       "event_sequence": 3368,
       "acquired_at_utc": "2026-12-15T15:42:45+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r981-20261215161738",
+      "owner": "agent",
+      "task_id": "TASK-197",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task197_native_udp_writer.py",
+        ".idea-to-code/continuous-hardening/artifacts/task197-native-udp-writer-audit.json",
+        "docs/windows-durable-udp-writer-native.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "plan_revision": 981,
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "event_sequence": 3396,
+      "acquired_at_utc": "2026-12-15T16:17:38+00:00"
     }
   ],
   "delegation_records": [
@@ -28442,6 +28641,16 @@
       "plan_revision": 972,
       "event_sequence": 3356,
       "recorded_at_utc": "2026-12-15T15:37:22+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r977-20261215161647",
+      "classification": "same-scope",
+      "summary": "REQ196 component committed afedd1e;continue actual new writer native acceptance",
+      "rationale": "Required current-source native followup before bounded product integration;old195 does not accept new source",
+      "action": "Plan REQ197 TASK197 five QA/audit/docs files, preserve source124/SDK87 and all old states",
+      "plan_revision": 977,
+      "event_sequence": 3389,
+      "recorded_at_utc": "2026-12-15T16:16:47+00:00"
     }
   ],
   "scope_override_records": [
@@ -29357,7 +29566,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+  "visible_output_id": "continuous-hardening-visible-r981-20261215161737",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -32592,6 +32801,20 @@
       "at_utc": "2026-12-15T15:42:43+00:00",
       "assistant_body_sha256": "5702c00c46fb767adb06711a93b7ce162a0287fa4b5590ff1c12e837b7a4de80",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r981-20261215161737",
+      "task_id": "TASK-197",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "0c0a226599f7e0bc4bbb6fb06d689617c1477df92461e33eae321eead2748e0a",
+      "ready_task_output_id": "continuous-hardening-r981-20261215161700",
+      "exploration_output_id": "continuous-hardening-explore-r981-20261215161700",
+      "plan_revision": 981,
+      "event_sequence": 3395,
+      "at_utc": "2026-12-15T16:17:37+00:00",
+      "assistant_body_sha256": "7212e413f0173d5354aacf60b32a7999e97f60943f656a70f984dcbbfdb3121d",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -32873,9 +33096,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T15:40:13+00:00",
-  "master_backlog_plan_revision": 977,
-  "master_backlog_event_sequence": 3362,
+  "master_backlog_synced_at_utc": "2026-12-15T16:16:52+00:00",
+  "master_backlog_plan_revision": 981,
+  "master_backlog_event_sequence": 3390,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -34535,6 +34758,28 @@
         "REQ-196"
       ],
       "plan_revision": 977
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:24:52+00:00",
+      "id": "F-197-harness-models",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "source-only: first native harness self-test observed21 cases/83.894s/exit1 with1 failure and1 error before remote_run. Old text ordering search matched owner.add inside newly embedded writer source; replaced with actual CHILD_BODY AST statement comparison. Positive normal fixture omitted three required terminal flags; populated exact resources_retired/durable_closed/never_started facts, no validator relaxation. pre-model-repair.py and model-failure.txt retained. Final21 self-tests83.668s/exit0,0 skips in build/task197-plan/self-test-final.log. Initial missing Paramiko context refused before tests; explicit existing nonsecret PYTHONPATH restored. No remote/native failure in these attempts.",
+      "covers": [
+        "REQ-197"
+      ],
+      "plan_revision": 981
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:28:08+00:00",
+      "id": "V-197-native-writer",
+      "kind": "V",
+      "kind_label": "validation",
+      "text": "real-product-path: task197-stage-7ee2c31608 original coordinator34160 observed exit0, log build/task197-native-1797351876515.log closed after exit. Actual new five-module writer on approved31411 passes normal and force. Filters72273/72274; SQL3 real resource/durable closure versus forceactive1/no terminal record. Both readonly179 queries absent on attempt1, original Jobs before44 runtime/21Stage/98outer pins; eight old92/41 maps exact. Receipt12037/11787bytes;123 samples and minfree1580158976/1572175872 retain256MiB floor. source-only:21 models0skip,source124/SDK87/frozen86/history/four executed scripts/native artifacts exact, rawworker128142bytes, final_check.py148 links/Ruff/format/diff pass. QA cdcc7f657a4a614c3386716616313a7ad24fd3505b22a5d44ee0afc048bcb0ac; audit ad5d60019d531c47bdcd49b703eeb35e4639c0c56d2a4196592d90ec1d0db09a. Installed87/product bounded integration/traffic/fullVPN remain unverified.",
+      "covers": [
+        "REQ-197"
+      ],
+      "plan_revision": 981
     }
   ],
   "pending_plan_update_sections": [],
@@ -35072,8 +35317,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "dbb420f404970043c4dc425b7f6f81689bbec37890c14397177e2f87fdecc268",
-  "ready_task_output_plan_fingerprint": "dbb420f404970043c4dc425b7f6f81689bbec37890c14397177e2f87fdecc268",
+  "exploration_output_plan_fingerprint": "354b837db96e77b42c1fe85b3c7752ee56c6ecd96a2d638a324fa4a40e40189f",
+  "ready_task_output_plan_fingerprint": "354b837db96e77b42c1fe85b3c7752ee56c6ecd96a2d638a324fa4a40e40189f",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",
