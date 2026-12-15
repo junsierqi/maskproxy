@@ -1,0 +1,14 @@
+/build/
+/data/
+**/node_modules/
+**/dist/
+**/test-results/
+**/playwright-report/
+**/__pycache__/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+.idea-to-code/**/artifacts/

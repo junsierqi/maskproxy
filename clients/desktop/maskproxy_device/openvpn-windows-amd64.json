@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "version": "2.7.10",
+  "platform": "windows-amd64",
+  "archive": {
+    "url": "https://build.openvpn.net/downloads/releases/OpenVPN-2.7.10-I001-amd64.msi",
+    "size": 5906432,
+    "sha256": "77b20c83628280422ca04d8979ff61e5871592283231b258eec63afd1e8f3bc3"
+  },
+  "source": {
+    "url": "https://build.openvpn.net/downloads/releases/openvpn-2.7.10.tar.gz",
+    "size": 2137076,
+    "sha256": "0584613ade97a5ab67bf3e7b99feaaf6a70d50f8a2600a66cc32ed2458d64d63"
+  },
+  "verification": {
+    "primary_fingerprint": "F554A3687412CFFEBDEFE0A312F5F7B42F2B01E7",
+    "signing_fingerprint": "33DA8C9EAE0EAE8C73172C10822F6DF096D04874",
+    "authenticode_publisher": "OpenVPN Inc",
+    "authenticode_thumbprint": "32BF9F103192726DAA416FEF348066E5F2D831CF",
+    "method": "GPG detached signatures and Windows Authenticode verified during isolated QA preparation; runtime pins these approved hashes offline, not live vulnerability status."
+  },
+  "files": {
+    "libcrypto-3-x64.dll": {
+      "size": 5237168,
+      "sha256": "80ad2b316cbadc0077b839c14a9da3b9ca52ea3262de6465f6267bc030fa49a3"
+    },
+    "libpkcs11-helper-1.dll": {
+      "size": 112048,
+      "sha256": "3d6c0359e43baee4bd86317630aee65e219895253488d51e9dc90917a83ce6f6"
+    },
+    "libssl-3-x64.dll": {
+      "size": 870320,
+      "sha256": "3054560b7b860052f9e8d29b2bd92af79721a80d66b0f20252056bfc88e50e44"
+    },
+    "license.txt": {
+      "size": 48407,
+      "sha256": "d112a2841fddc4bb6f8e4d93b50c9920e04735c240db2bb1416e62d2b9b4d82d"
+    },
+    "openvpn.exe": {
+      "size": 1083312,
+      "sha256": "45c1e0dc48ef98fb6b13b5907f32bc8cecfb58f774218f3232d4ab272e66468c"
+    },
+    "vcruntime140.dll": {
+      "size": 97152,
+      "sha256": "c51c64dfb7c445ecf0001f69c27e13299ddcfba0780efa72b866a7487b7491c7"
+    }
+  }
+}

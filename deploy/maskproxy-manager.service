@@ -1,0 +1,22 @@
+[Unit]
+Description=MaskProxy management and web service
+After=network.target
+
+[Service]
+Type=simple
+User=maskproxy
+Group=maskproxy
+WorkingDirectory=/opt/maskproxy
+Environment=MASKPROXY_DATA_DIR=/var/lib/maskproxy
+EnvironmentFile=/etc/maskproxy/manager.env
+ExecStart=/opt/maskproxy/build/manager-venv/bin/python /opt/maskproxy/manager/manage.py serve --db /var/lib/maskproxy/control.sqlite3
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/maskproxy
+
+[Install]
+WantedBy=multi-user.target

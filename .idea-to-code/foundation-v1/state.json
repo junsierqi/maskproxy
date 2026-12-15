@@ -1,0 +1,479 @@
+{
+  "schema_version": 6,
+  "title": "MaskProxy first working version",
+  "slug": "foundation-v1",
+  "created_at_utc": "2026-12-08T15:31:22+00:00",
+  "updated_at_utc": "2026-12-08T16:13:48+00:00",
+  "state": "completed",
+  "phase": "accepted",
+  "implementation_ready": true,
+  "exploration_output_required": true,
+  "exploration_output_id": "foundation-v1-explore-r6-20261208153555",
+  "exploration_output_plan_revision": 6,
+  "exploration_output_at_utc": "2026-12-08T15:35:55+00:00",
+  "ready_task_output_required": true,
+  "ready_task_output_id": "foundation-v1-r6-20261208153555",
+  "ready_task_output_plan_revision": 6,
+  "ready_task_output_at_utc": "2026-12-08T15:35:55+00:00",
+  "current_focus": "TASK-1 REQ-1 REQ-2 REQ-3",
+  "next_gate": "local-acceptance",
+  "finalized_at_utc": "2026-12-08T16:13:48+00:00",
+  "milestones": [
+    {
+      "name": "TASK-1 integrated management foundation",
+      "timestamp_utc": "2026-12-08T16:12:38+00:00",
+      "event_sequence": 13,
+      "delivered": "REQ-1 persistent C++ API; REQ-2 real Vue public user and admin UI; REQ-3 build quality gates and engineering docs",
+      "verified": "real-product-path: CTest core and four API cases passed; four Playwright Edge scenarios passed. source-only: scripts/check.ps1 and OpenAPI validation passed; manual-inspection: desktop and mobile screenshots checked; npm audit reported zero vulnerabilities.",
+      "next": "Run pre-close verification and finalize the management-foundation scope; carry data planes and production hardening in docs/roadmap.md.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-1",
+        "REQ-2",
+        "REQ-3"
+      ]
+    }
+  ],
+  "blocks": [],
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "description": "Deliver a persistent C++ management API with registration, sessions, device and proxy credential ownership and administrator authorization.",
+      "type": "functional",
+      "created_at_utc": "2026-12-08T15:33:49+00:00",
+      "state": "open"
+    },
+    {
+      "id": "REQ-2",
+      "description": "Deliver a responsive Vue TypeScript website, user console and administrator pages connected to the real API with truthful service status.",
+      "type": "functional",
+      "created_at_utc": "2026-12-08T15:33:49+00:00",
+      "state": "open"
+    },
+    {
+      "id": "REQ-3",
+      "description": "Deliver reproducible builds, cross-language style controls, security and regression checks, and documented architecture, API, decisions and acceptance.",
+      "type": "functional",
+      "created_at_utc": "2026-12-08T15:33:50+00:00",
+      "state": "open"
+    }
+  ],
+  "plan_revision": 6,
+  "event_sequence": 18,
+  "last_verified_event_sequence": 18,
+  "last_verify_ok": true,
+  "last_verified_plan_revision": 6,
+  "user_input_decisions": [
+    {
+      "timestamp_utc": "2026-12-08T15:31:22+00:00",
+      "summary": "Build a maintainable C++ backend and Vue TypeScript website, user console and admin with consistent conventions, quality gates and durable architecture and development documentation.",
+      "classification": "continue",
+      "rationale": "Initial idea created the active delivery bundle.",
+      "action": "Initialized bundle and entered planning.",
+      "changes_plan": true,
+      "plan_revision": 0
+    }
+  ],
+  "pending_plan_update": false,
+  "role_evidence": {
+    "planner": [
+      {
+        "timestamp_utc": "2026-12-08T15:34:31+00:00",
+        "event_sequence": 1,
+        "role": "planner",
+        "evidence": "TASK-1 maps REQ-1 REQ-2 REQ-3 in 00-idea.md requirements and acceptance matrix; Controlled Exploration selects modular C++ SQLite API and Vue UI; preserve AGENTS.md.",
+        "covers": [
+          "REQ-1",
+          "REQ-2",
+          "REQ-3"
+        ],
+        "plan_revision": 0
+      },
+      {
+        "timestamp_utc": "2026-12-08T15:35:31+00:00",
+        "event_sequence": 2,
+        "role": "planner",
+        "evidence": "TASK-1 maps REQ-1 REQ-2 REQ-3 in 00-idea.md requirements and acceptance matrix; Controlled Exploration selects modular C++ SQLite and Vue with real-product-path API and browser verification.",
+        "covers": [
+          "REQ-1",
+          "REQ-2",
+          "REQ-3"
+        ],
+        "plan_revision": 3
+      },
+      {
+        "timestamp_utc": "2026-12-08T15:35:54+00:00",
+        "event_sequence": 3,
+        "role": "planner",
+        "evidence": "TASK-1 maps REQ-1 REQ-2 REQ-3 in 00-idea.md requirements and acceptance matrix; Controlled Exploration selects modular C++ SQLite and Vue with real-product-path API and browser verification.",
+        "covers": [
+          "REQ-1",
+          "REQ-2",
+          "REQ-3"
+        ],
+        "plan_revision": 6
+      }
+    ],
+    "implementer": [
+      {
+        "timestamp_utc": "2026-12-08T16:10:43+00:00",
+        "event_sequence": 10,
+        "role": "implementer",
+        "evidence": "TASK-1 implemented backend/src/store.cpp server.cpp crypto.cpp, Vue web/src routes and pages, CMake and web quality gates, tests/api_test.py and docs. PRE_EDIT_OK_ID foundation-v1-preedit-r6-20261208153643 and READY_TASK_OUTPUT_ID foundation-v1-r6-20261208153555 covered the file scope. Native apply_patch fallback used because the workspace has no Git repository for guarded-apply; host-required native-tool interception remains external.",
+        "covers": [
+          "REQ-1",
+          "REQ-2",
+          "REQ-3"
+        ],
+        "plan_revision": 6
+      }
+    ],
+    "validator": [
+      {
+        "timestamp_utc": "2026-12-08T16:11:57+00:00",
+        "event_sequence": 11,
+        "role": "validator",
+        "evidence": "REQ-1 REQ-2 REQ-3 TASK-1 real-product-path: ctest --preset windows passed core and api suites with four HTTP integration cases; npm --prefix web run test:e2e passed four actual Edge browser cases. source-only: scripts/check.ps1 passed C++ format/build, CTest, TypeScript, ESLint, Prettier and web build; OpenAPI 3.0 validation passed 11 paths. manual-inspection: desktop console and mobile home screenshots inspected. Linux and independent security review remain unverified.",
+        "covers": [
+          "REQ-1",
+          "REQ-2",
+          "REQ-3"
+        ],
+        "plan_revision": 6
+      }
+    ],
+    "reviewer": [
+      {
+        "timestamp_utc": "2026-12-08T16:12:38+00:00",
+        "event_sequence": 12,
+        "role": "reviewer",
+        "evidence": "TASK-1 REQ-1 REQ-2 REQ-3 same-agent review checked scope, acceptance matrix, Implementation Quality Contract, account ownership, role protection, input limits, one-time secret storage, session invalidation, dependency hashes and docs against observed behavior. Counterexamples reject foreign resource deletion and ordinary-user admin requests. Obvious better alternative check found no simpler approach than this modular single-instance foundation under current scope; microservices would add unneeded deployment burden. Residual risk: Linux/remote CI and independent security review are unverified; VPN/proxy data planes and production identity hardening remain explicit non-goals.",
+        "covers": [
+          "REQ-1",
+          "REQ-2",
+          "REQ-3"
+        ],
+        "plan_revision": 6
+      }
+    ],
+    "closer": [
+      {
+        "timestamp_utc": "2026-12-08T16:13:47+00:00",
+        "event_sequence": 16,
+        "role": "closer",
+        "evidence": "TASK-1 REQ-1 REQ-2 REQ-3 pre-close verify passed with all three requirements covered by the accepted milestone. Final decision accepts only the local management-foundation scope. No incomplete scoped work remains; actual VPN/proxy engines, Linux execution and independent security evidence remain explicit deferred or unverified boundaries. READY, visible output, lease and PRE_EDIT_OK_ID were aligned before product edits.",
+        "covers": [
+          "REQ-1",
+          "REQ-2",
+          "REQ-3"
+        ],
+        "plan_revision": 6
+      }
+    ]
+  },
+  "gate_status": "pass",
+  "decision": "accepted",
+  "artifact_contract": "compact-v2",
+  "exploration_output_event_sequence": 4,
+  "exploration_output_mode": "autonomous",
+  "ready_task_output_event_sequence": 5,
+  "ready_task_output_scope": "focused",
+  "ready_task_output_history": [
+    {
+      "id": "foundation-v1-r6-20261208153555",
+      "timestamp_utc": "2026-12-08T15:35:55+00:00",
+      "plan_revision": 6,
+      "event_sequence": 5,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-1"
+      ],
+      "full_plan": false
+    }
+  ],
+  "current_task_id": "TASK-1",
+  "current_task_entered_at_utc": "2026-12-08T15:35:55+00:00",
+  "current_task_event_sequence": 6,
+  "current_task_ready_output_id": "foundation-v1-r6-20261208153555",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-08T16:12:38+00:00",
+  "current_task_closure_event_sequence": 14,
+  "task_closure_records": [
+    {
+      "task_id": "TASK-1",
+      "status": "verified",
+      "reason": "checkpoint TASK-1 integrated management foundation: REQ-1 persistent C++ API; REQ-2 real Vue public user and admin UI; REQ-3 build quality gates and engineering docs",
+      "next": "Run pre-close verification and finalize the management-foundation scope; carry data planes and production hardening in docs/roadmap.md.",
+      "timestamp_utc": "2026-12-08T16:12:38+00:00",
+      "event_sequence": 14,
+      "entry_event_sequence": 6,
+      "ready_task_output_id": "foundation-v1-r6-20261208153555"
+    }
+  ],
+  "pre_edit_guard_required": true,
+  "pre_edit_ok_id": "foundation-v1-preedit-r6-20261208153643",
+  "pre_edit_plan_revision": 6,
+  "pre_edit_at_utc": "2026-12-08T15:36:43+00:00",
+  "pre_edit_event_sequence": 9,
+  "pre_edit_task_id": "TASK-1",
+  "pre_edit_files": [
+    "CMakeLists.txt",
+    "CMakePresets.json",
+    ".clang-format",
+    ".editorconfig",
+    ".gitignore",
+    ".gitattributes",
+    "README.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    ".github/workflows/ci.yml",
+    "backend/CMakeLists.txt",
+    "backend/include/maskproxy/crypto.hpp",
+    "backend/include/maskproxy/store.hpp",
+    "backend/include/maskproxy/server.hpp",
+    "backend/src/crypto.cpp",
+    "backend/src/store.cpp",
+    "backend/src/server.cpp",
+    "backend/src/main.cpp",
+    "backend/tests/core_test.cpp",
+    "tests/api_test.py",
+    "web/package.json",
+    "web/package-lock.json",
+    "web/index.html",
+    "web/tsconfig.json",
+    "web/vite.config.ts",
+    "web/eslint.config.js",
+    "web/.prettierrc.json",
+    "web/src/main.ts",
+    "web/src/App.vue",
+    "web/src/style.css",
+    "web/src/env.d.ts",
+    "web/src/lib/api.ts",
+    "web/src/lib/types.ts",
+    "web/src/lib/session.ts",
+    "web/src/router.ts",
+    "web/src/components/AppShell.vue",
+    "web/src/views/HomeView.vue",
+    "web/src/views/AuthView.vue",
+    "web/src/views/OverviewView.vue",
+    "web/src/views/DevicesView.vue",
+    "web/src/views/CredentialsView.vue",
+    "web/src/views/AdminView.vue",
+    "web/src/views/NotFoundView.vue",
+    "web/tests/console.spec.ts",
+    "web/playwright.config.ts",
+    "docs/architecture.md",
+    "docs/development.md",
+    "docs/security.md",
+    "docs/acceptance.md",
+    "docs/roadmap.md",
+    "docs/decisions/0001-foundation.md",
+    "api/openapi.yaml",
+    "scripts/check.ps1",
+    "scripts/check.sh"
+  ],
+  "pre_edit_owner": "agent",
+  "pre_edit_ready_task_output_id": "foundation-v1-r6-20261208153555",
+  "pre_edit_exploration_output_id": "foundation-v1-explore-r6-20261208153555",
+  "pre_edit_records": [
+    {
+      "id": "foundation-v1-preedit-r6-20261208153643",
+      "task_id": "TASK-1",
+      "owner": "agent",
+      "files": [
+        "CMakeLists.txt",
+        "CMakePresets.json",
+        ".clang-format",
+        ".editorconfig",
+        ".gitignore",
+        ".gitattributes",
+        "README.md",
+        "CONTRIBUTING.md",
+        "SECURITY.md",
+        ".github/workflows/ci.yml",
+        "backend/CMakeLists.txt",
+        "backend/include/maskproxy/crypto.hpp",
+        "backend/include/maskproxy/store.hpp",
+        "backend/include/maskproxy/server.hpp",
+        "backend/src/crypto.cpp",
+        "backend/src/store.cpp",
+        "backend/src/server.cpp",
+        "backend/src/main.cpp",
+        "backend/tests/core_test.cpp",
+        "tests/api_test.py",
+        "web/package.json",
+        "web/package-lock.json",
+        "web/index.html",
+        "web/tsconfig.json",
+        "web/vite.config.ts",
+        "web/eslint.config.js",
+        "web/.prettierrc.json",
+        "web/src/main.ts",
+        "web/src/App.vue",
+        "web/src/style.css",
+        "web/src/env.d.ts",
+        "web/src/lib/api.ts",
+        "web/src/lib/types.ts",
+        "web/src/lib/session.ts",
+        "web/src/router.ts",
+        "web/src/components/AppShell.vue",
+        "web/src/views/HomeView.vue",
+        "web/src/views/AuthView.vue",
+        "web/src/views/OverviewView.vue",
+        "web/src/views/DevicesView.vue",
+        "web/src/views/CredentialsView.vue",
+        "web/src/views/AdminView.vue",
+        "web/src/views/NotFoundView.vue",
+        "web/tests/console.spec.ts",
+        "web/playwright.config.ts",
+        "docs/architecture.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/acceptance.md",
+        "docs/roadmap.md",
+        "docs/decisions/0001-foundation.md",
+        "api/openapi.yaml",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "ready_task_output_id": "foundation-v1-r6-20261208153555",
+      "exploration_output_id": "foundation-v1-explore-r6-20261208153555",
+      "visible_output_id": "foundation-v1-visible-r6-20261208153642",
+      "plan_revision": 6,
+      "event_sequence": 9,
+      "at_utc": "2026-12-08T15:36:43+00:00"
+    }
+  ],
+  "pre_edit_noncompliance": [],
+  "guarded_apply_records": [],
+  "implementation_leases": [
+    {
+      "id": "foundation-v1-lease-r6-20261208153643",
+      "owner": "agent",
+      "task_id": "TASK-1",
+      "files": [
+        "CMakeLists.txt",
+        "CMakePresets.json",
+        ".clang-format",
+        ".editorconfig",
+        ".gitignore",
+        ".gitattributes",
+        "README.md",
+        "CONTRIBUTING.md",
+        "SECURITY.md",
+        ".github/workflows/ci.yml",
+        "backend/CMakeLists.txt",
+        "backend/include/maskproxy/crypto.hpp",
+        "backend/include/maskproxy/store.hpp",
+        "backend/include/maskproxy/server.hpp",
+        "backend/src/crypto.cpp",
+        "backend/src/store.cpp",
+        "backend/src/server.cpp",
+        "backend/src/main.cpp",
+        "backend/tests/core_test.cpp",
+        "tests/api_test.py",
+        "web/package.json",
+        "web/package-lock.json",
+        "web/index.html",
+        "web/tsconfig.json",
+        "web/vite.config.ts",
+        "web/eslint.config.js",
+        "web/.prettierrc.json",
+        "web/src/main.ts",
+        "web/src/App.vue",
+        "web/src/style.css",
+        "web/src/env.d.ts",
+        "web/src/lib/api.ts",
+        "web/src/lib/types.ts",
+        "web/src/lib/session.ts",
+        "web/src/router.ts",
+        "web/src/components/AppShell.vue",
+        "web/src/views/HomeView.vue",
+        "web/src/views/AuthView.vue",
+        "web/src/views/OverviewView.vue",
+        "web/src/views/DevicesView.vue",
+        "web/src/views/CredentialsView.vue",
+        "web/src/views/AdminView.vue",
+        "web/src/views/NotFoundView.vue",
+        "web/tests/console.spec.ts",
+        "web/playwright.config.ts",
+        "docs/architecture.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/acceptance.md",
+        "docs/roadmap.md",
+        "docs/decisions/0001-foundation.md",
+        "api/openapi.yaml",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "plan_revision": 6,
+      "ready_task_output_id": "foundation-v1-r6-20261208153555",
+      "exploration_output_id": "foundation-v1-explore-r6-20261208153555",
+      "event_sequence": 8,
+      "acquired_at_utc": "2026-12-08T15:36:43+00:00",
+      "released_at_utc": "2026-12-08T16:13:48+00:00",
+      "release_reason": "bundle finalized; implementation ownership closed",
+      "release_event_sequence": 17
+    }
+  ],
+  "delegation_records": [],
+  "session_continuity_audits": [],
+  "scope_classifications": [],
+  "scope_override_records": [],
+  "visible_output_required": true,
+  "visible_output_id": "foundation-v1-visible-r6-20261208153642",
+  "visible_output_records": [
+    {
+      "id": "foundation-v1-visible-r6-20261208153642",
+      "task_id": "TASK-1",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "8fdfa7263cb8fb1065728e83edf49fa9a81174a957dc7ca260ec8a4a67bf65f0",
+      "ready_task_output_id": "foundation-v1-r6-20261208153555",
+      "exploration_output_id": "foundation-v1-explore-r6-20261208153555",
+      "plan_revision": 6,
+      "event_sequence": 7,
+      "at_utc": "2026-12-08T15:36:42+00:00",
+      "assistant_body_sha256": "15fd905de8cd734f3c8ff5791751c3ac6f37ebe49ba542cacfda22f915c36047",
+      "ok": true
+    }
+  ],
+  "master_backlog_required": false,
+  "master_backlog": [],
+  "master_backlog_synced_at_utc": null,
+  "master_backlog_plan_revision": null,
+  "master_backlog_event_sequence": null,
+  "plan_item_flow_required": false,
+  "current_plan_item_id": null,
+  "local_records": [
+    {
+      "timestamp_utc": "2026-12-08T16:13:13+00:00",
+      "id": "F-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Workflow observation: early CLI section-update misuse caused plan pollution before any product edits; corrected via targeted section updates and a passing plan-check before READY and pre-edit. This was an execution mistake, not evidence of a missing skill rule. No skill modification or installation is proposed. The real test failures exposed local proxy routing and Windows database handle cleanup; fixes are retained in product tests and acceptance docs.",
+      "covers": [
+        "REQ-3"
+      ],
+      "plan_revision": 6
+    }
+  ],
+  "pending_plan_update_sections": [],
+  "idea_records": [],
+  "idea_record_event_sequence": null,
+  "exploration_output_plan_fingerprint": "aca249070e879b89729af761c0111b963a46fb7eb40ac6b00aede22eadf68586",
+  "ready_task_output_plan_fingerprint": "aca249070e879b89729af761c0111b963a46fb7eb40ac6b00aede22eadf68586",
+  "last_verified_at_utc": "2026-12-08T16:13:48+00:00",
+  "closeout_status": {
+    "completed": true,
+    "closed": true,
+    "final_verify_ok": true,
+    "closed_by": "closer",
+    "plan_revision": 6,
+    "preclose_verified_at_utc": "2026-12-08T16:12:39+00:00",
+    "final_verified_at_utc": "2026-12-08T16:13:48+00:00",
+    "gate_status": "pass",
+    "decision": "accepted"
+  }
+}

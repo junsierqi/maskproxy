@@ -1,0 +1,2385 @@
+openapi: 3.0.3
+info:
+  title: MaskProxy management API
+  version: 0.2.0
+  description: 'Single-instance Python management with real C++ Proxy and OpenVPN
+    adapters. Mutations require X-Maskproxy-Request: 1. Online payment is deferred;
+    administrator activation never means payment confirmation. Fresh node status is
+    separate from account entitlement and external reachability. Request bodies must
+    be UTF-8 JSON objects with finite numbers, valid Unicode scalar strings and at
+    most 32 nested containers. Invalid JSON returns 400 invalid_json before mutation;
+    existing portal 8 KiB and authenticated node-sync 256 KiB limits remain in force.'
+servers:
+- url: /api/v1
+security:
+- session: []
+paths:
+  /health:
+    get:
+      operationId: getHealth
+      security: []
+      responses:
+        '200':
+          description: Management health. Proxy capability requires fresh listener
+            heartbeat; VPN requires a fresh changed successful policy-application
+            acknowledgement. Both expire after eight seconds without progress.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - status
+                - version
+                - capabilities
+                properties:
+                  status:
+                    type: string
+                    enum:
+                    - ok
+                  version:
+                    type: string
+                  capabilities:
+                    type: object
+                    required:
+                    - registration
+                    - vpn
+                    - proxy
+                    - billing
+                    properties:
+                      registration:
+                        type: boolean
+                      vpn:
+                        type: boolean
+                      proxy:
+                        type: boolean
+                      billing:
+                        type: boolean
+  /auth/register:
+    post:
+      operationId: registerUser
+      security: []
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        $ref: '#/components/requestBodies/Account'
+      responses:
+        '201':
+          $ref: '#/components/responses/UserEnvelope'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '429':
+          $ref: '#/components/responses/Error'
+  /auth/login:
+    post:
+      operationId: login
+      security: []
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        $ref: '#/components/requestBodies/Account'
+      responses:
+        '200':
+          description: User and opaque HttpOnly session cookie. Session lasts 24 hours.
+          headers:
+            Set-Cookie:
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserEnvelope'
+        '401':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '429':
+          $ref: '#/components/responses/Error'
+  /auth/logout:
+    post:
+      operationId: logout
+      security: []
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      responses:
+        '204':
+          description: Idempotently removes session and expires cookie.
+  /me:
+    get:
+      operationId: getCurrentUser
+      responses:
+        '200':
+          $ref: '#/components/responses/UserEnvelope'
+        '401':
+          $ref: '#/components/responses/Error'
+  /devices:
+    get:
+      operationId: listDevices
+      responses:
+        '200':
+          $ref: '#/components/responses/DeviceList'
+        '401':
+          $ref: '#/components/responses/Error'
+    post:
+      operationId: createDevice
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        $ref: '#/components/requestBodies/NamedResource'
+      responses:
+        '201':
+          description: Device management record, not a provisioned tunnel.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Resource'
+        '401':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /devices/{id}:
+    parameters:
+    - $ref: '#/components/parameters/ResourceId'
+    delete:
+      operationId: deleteDevice
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      responses:
+        '204':
+          description: Record removed.
+        '401':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+  /credentials:
+    get:
+      operationId: listCredentials
+      responses:
+        '200':
+          description: Owned credentials, without secrets. Maximum 20.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - items
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Credential'
+        '401':
+          $ref: '#/components/responses/Error'
+    post:
+      operationId: createCredential
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        $ref: '#/components/requestBodies/NamedResource'
+      responses:
+        '201':
+          description: Credential with one-time secret. Cannot connect until an engine
+            is integrated.
+          content:
+            application/json:
+              schema:
+                allOf:
+                - $ref: '#/components/schemas/Credential'
+                - type: object
+                  required:
+                  - secret
+                  properties:
+                    secret:
+                      type: string
+                      pattern: ^[a-f0-9]{64}$
+        '401':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /credentials/{id}:
+    parameters:
+    - $ref: '#/components/parameters/ResourceId'
+    delete:
+      operationId: deleteCredential
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      responses:
+        '204':
+          description: Credential revoked.
+        '401':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+  /admin/users:
+    get:
+      operationId: listUsers
+      description: Administrator role required.
+      parameters:
+      - name: offset
+        in: query
+        schema:
+          type: integer
+          minimum: 0
+          default: 0
+      - name: q
+        in: query
+        description: Case-insensitive email substring or exact numeric ID. Maximum
+          254 characters.
+        schema:
+          type: string
+          maxLength: 254
+      responses:
+        '200':
+          description: User page ordered by ID, 50 records per page.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - items
+                - total
+                - offset
+                - limit
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/User'
+                  total:
+                    type: integer
+                  offset:
+                    type: integer
+                  limit:
+                    type: integer
+                    enum:
+                    - 50
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /admin/users/{id}:
+    parameters:
+    - name: id
+      in: path
+      required: true
+      schema:
+        type: string
+        pattern: ^[0-9]+$
+    patch:
+      operationId: setUserEnabled
+      description: Administrator only. All administrator accounts are protected; disabling
+        revokes sessions.
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - enabled
+              properties:
+                enabled:
+                  type: boolean
+      responses:
+        '200':
+          $ref: '#/components/responses/UserEnvelope'
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '404':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /plans:
+    get:
+      operationId: listAvailablePlans
+      description: Authenticated account required.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema: &id002
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Plan'
+                required:
+                - items
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /quota:
+    get:
+      operationId: getAccountEntitlement
+      description: Authenticated account required.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  entitlement:
+                    $ref: '#/components/schemas/Entitlement'
+                required:
+                - entitlement
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /orders:
+    get:
+      operationId: listOwnedOrders
+      description: Authenticated account required.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OrderPage'
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - &id005
+        $ref: '#/components/parameters/Offset'
+    post:
+      operationId: createOrder
+      description: Creates a pending_activation order. No payment is taken. Same user/request_id
+        is idempotent; a replay returns 200.
+      responses:
+        '201':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  order:
+                    $ref: '#/components/schemas/Order'
+                required:
+                - order
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '200':
+          description: Previously created order for the same request ID.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  order:
+                    $ref: '#/components/schemas/Order'
+                required:
+                - order
+      parameters:
+      - &id001
+        $ref: '#/components/parameters/Intent'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                plan_id:
+                  type: string
+                request_id:
+                  type: string
+                  format: uuid
+              required:
+              - plan_id
+              - request_id
+  /orders/{id}/cancel:
+    parameters:
+    - &id003
+      $ref: '#/components/parameters/ResourceId'
+    post:
+      operationId: cancelOwnedPendingOrder
+      description: Authenticated account required.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  order:
+                    $ref: '#/components/schemas/Order'
+                required:
+                - order
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - *id001
+  /admin/plans:
+    get:
+      operationId: listAllPlans
+      description: Administrator role required.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema: *id002
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+    post:
+      operationId: createPlan
+      description: Administrator role required.
+      responses:
+        '201':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  plan:
+                    $ref: '#/components/schemas/Plan'
+                required:
+                - plan
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties: &id004
+                name: &id011
+                  type: string
+                  minLength: 1
+                  maxLength: 100
+                description: &id012
+                  type: string
+                  maxLength: 1000
+                price_minor: &id013
+                  type: integer
+                  format: int64
+                  minimum: 0
+                  maximum: 2147483647
+                currency: &id014
+                  type: string
+                  enum:
+                  - CNY
+                quota_bytes: &id015
+                  type: integer
+                  format: int64
+                  minimum: 1024
+                  maximum: 1125899906842624
+                duration_days: &id016
+                  type: integer
+                  format: int64
+                  minimum: 1
+                  maximum: 3650
+                max_devices: &id017
+                  type: integer
+                  format: int64
+                  minimum: 1
+                  maximum: 100
+                max_credentials: &id018
+                  type: integer
+                  format: int64
+                  minimum: 1
+                  maximum: 100
+                rate_limit_kbps: &id019
+                  type: integer
+                  format: int64
+                  minimum: 64
+                  maximum: 10000000
+                enabled: &id020
+                  type: boolean
+                max_proxy_ips:
+                  type: integer
+                  minimum: 1
+                  maximum: 100
+                  description: Concurrent authenticated Proxy source IPs across account
+                    credentials; not physical devices.
+              required:
+              - name
+              - price_minor
+              - quota_bytes
+              - duration_days
+              - max_devices
+              - max_credentials
+              - rate_limit_kbps
+              additionalProperties: false
+  /admin/plans/{id}:
+    parameters:
+    - *id003
+    patch:
+      operationId: updatePlan
+      description: Administrator role required.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  plan:
+                    $ref: '#/components/schemas/Plan'
+                required:
+                - plan
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties: *id004
+              additionalProperties: false
+  /admin/orders:
+    get:
+      operationId: listAllOrders
+      description: Administrator role required.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OrderPage'
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - *id005
+      - name: status
+        in: query
+        schema:
+          type: string
+          enum:
+          - pending_activation
+          - activated
+          - cancelled
+  /admin/orders/{id}/activate:
+    parameters:
+    - *id003
+    post:
+      operationId: authorizeOrderActivation
+      description: Transactional, audited administrator authorization. No online payment
+        occurs; payment_status remains not_integrated. Repeating an activated order
+        does not credit twice. Active renewal adds quota and duration; expired renewal
+        starts a new usage epoch.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  order:
+                    $ref: '#/components/schemas/Order'
+                  entitlement:
+                    $ref: '#/components/schemas/Entitlement'
+                required:
+                - order
+                - entitlement
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - *id001
+  /admin/audit:
+    get:
+      operationId: listAuditEvents
+      description: Administrator role required.
+      responses:
+        '200':
+          description: Successful management operation.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/AuditEvent'
+                  total:
+                    type: integer
+                    format: int64
+                    minimum: 0
+                  offset:
+                    type: integer
+                    format: int64
+                    minimum: 0
+                  limit:
+                    type: integer
+                    enum:
+                    - 50
+                required:
+                - items
+                - total
+                - offset
+                - limit
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+      parameters:
+      - *id005
+  /internal/proxy/auth:
+    post:
+      summary: Trusted node auth
+      description: Private node operation; request intent and bearer key required.
+        Debit counts accepted forwarding bytes before delivery, shared upload/download
+        account total. Retry event IDs idempotently. No public usage mutation.
+      security:
+      - nodeBearer: []
+      parameters:
+      - in: header
+        name: X-Maskproxy-Request
+        required: true
+        schema:
+          type: string
+          enum:
+          - '1'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProxyNodeAuth'
+      responses:
+        '200':
+          description: Accepted
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  credential_id:
+                    type: string
+                  session_id:
+                    type: string
+                    pattern: ^[a-f0-9]{32}$
+                required:
+                - credential_id
+                - session_id
+        '403':
+          description: Invalid node key, credentials or allowance
+        '409':
+          description: Receipt payload conflict
+        '422':
+          description: Invalid input
+        '429':
+          description: Rate queue full, retry same event ID after delay
+  /internal/proxy/check:
+    post:
+      summary: Trusted node check
+      description: Private node operation; request intent and bearer key required.
+        Debit counts accepted forwarding bytes before delivery, shared upload/download
+        account total. Retry event IDs idempotently. No public usage mutation.
+      security:
+      - nodeBearer: []
+      parameters:
+      - in: header
+        name: X-Maskproxy-Request
+        required: true
+        schema:
+          type: string
+          enum:
+          - '1'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProxyNodeCheck'
+      responses:
+        '200':
+          description: Accepted
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  active:
+                    type: boolean
+        '403':
+          description: Invalid node key, credentials or allowance
+        '409':
+          description: Receipt payload conflict
+        '422':
+          description: Invalid input
+        '429':
+          description: Rate queue full, retry same event ID after delay
+  /internal/proxy/debit:
+    post:
+      summary: Trusted node debit
+      description: Private node operation; request intent and bearer key required.
+        Debit counts accepted forwarding bytes before delivery, shared upload/download
+        account total. Retry event IDs idempotently. No public usage mutation.
+      security:
+      - nodeBearer: []
+      parameters:
+      - in: header
+        name: X-Maskproxy-Request
+        required: true
+        schema:
+          type: string
+          enum:
+          - '1'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProxyNodeDebit'
+      responses:
+        '200':
+          description: Accepted
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  accepted_bytes:
+                    type: integer
+                    minimum: 1
+                    maximum: 16384
+                  wait_ms:
+                    type: integer
+                    minimum: 0
+                  exhausted:
+                    type: boolean
+        '403':
+          description: Invalid node key, credentials or allowance
+        '409':
+          description: Receipt payload conflict
+        '422':
+          description: Invalid input
+        '429':
+          description: Rate queue full, retry same event ID after delay
+  /devices/{device_id}/vpn:
+    get:
+      summary: Read owned device VPN public configuration
+      parameters:
+      - &id006
+        in: path
+        name: device_id
+        required: true
+        schema:
+          type: string
+          pattern: ^[a-f0-9]{32}$
+      responses:
+        '200': &id007
+          description: Public device configuration, never contains client private
+            key
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/VpnConfig'
+        '404':
+          description: Owned device or configuration missing
+    put:
+      summary: Provision or rotate owned device public key
+      description: Requires active entitlement and recent node registration. Client
+        creates and keeps private key locally; only public_key is accepted. Unique
+        key/address, device cap and ownership enforced.
+      parameters:
+      - *id006
+      - &id008
+        in: header
+        name: X-Maskproxy-Request
+        required: true
+        schema:
+          type: string
+          enum:
+          - '1'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - public_key
+              properties:
+                public_key:
+                  type: string
+                  minLength: 44
+                  maxLength: 44
+      responses:
+        '200': *id007
+        '403':
+          description: No active entitlement
+        '404':
+          description: Foreign or missing device
+        '409':
+          description: Public key in use or device/address limit
+        '422':
+          description: Invalid canonical key
+        '503':
+          description: VPN node unavailable
+  /internal/vpn/sync:
+    post:
+      summary: Trusted VPN agent budget synchronization
+      description: Single-node baseline. Agent MUST freeze kernel permits before reading
+        counters and reporting closed leases. Atomic settlement and new reservation,
+        <=1MiB per grant, 30-second deadline. Expired uncertain leases conservatively
+        charged separately. Idempotent request replay. Up to256KiB authenticated body.
+        Timed kernel permits expire <=3 seconds. VPN and Proxy each receive half the
+        plan rate when VPN peers exist.
+      security:
+      - nodeBearer: []
+      parameters:
+      - *id008
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - request_id
+              - instance_id
+              - public_key
+              - endpoint
+              - server_address
+              - dns
+              properties:
+                request_id:
+                  type: string
+                  pattern: ^[a-f0-9]{32}$
+                instance_id:
+                  type: string
+                  pattern: ^[a-f0-9]{32}$
+                public_key:
+                  type: string
+                  minLength: 44
+                  maxLength: 44
+                endpoint:
+                  type: string
+                server_address:
+                  type: string
+                  example: 10.77.0.1/24
+                dns:
+                  type: string
+                  format: ipv4
+                settlements:
+                  type: array
+                  maxItems: 1000
+                  items:
+                    $ref: '#/components/schemas/VpnSettlement'
+                applied_request_id:
+                  type: string
+                  description: ID of the last sync whose peers and kernel permits
+                    were successfully installed. Only a changed matching receipt created
+                    within five seconds refreshes readiness. Empty on first boot.
+      responses:
+        '200':
+          description: Server clock, server public_key, registered peers (keys alone
+            grant no data), and bounded grants for permitted peers. Retain registered
+            keys for transport recovery; only grants allow packets. Return the applied
+            request ID in the next sync after successful kernel installation.
+        '403':
+          description: Invalid trusted node key
+        '409':
+          description: Competing node, changed network or replay conflict
+        '413':
+          description: Report too large
+        '422':
+          description: Invalid report or usage exceeds lease
+  /nodes:
+    get:
+      summary: Read current node readiness and public connection endpoints
+      description: Requires a user session. Endpoint is null while unavailable. Fresh
+        liveness is not a measurement of public reachability, latency or user entitlement.
+      responses:
+        '200':
+          description: Current node state
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - nodes
+                properties:
+                  nodes:
+                    $ref: '#/components/schemas/RuntimeNodes'
+        '401':
+          $ref: '#/components/responses/Error'
+  /internal/proxy/heartbeat:
+    post:
+      summary: Trusted bound Proxy listener heartbeat
+      security:
+      - nodeBearer: []
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - endpoint
+              - transport
+              properties:
+                endpoint:
+                  type: string
+                  example: 127.0.0.1:1080
+                transport:
+                  type: string
+                  enum:
+                  - loopback
+                  - tls_tunnel
+      responses:
+        '200':
+          description: Liveness updated
+        '403':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /internal/proxy/close:
+    post:
+      summary: Release authenticated node connection lease
+      description: Idempotent release bound to credential and session. Lost releases
+        expire after at most fifteen seconds.
+      security:
+      - nodeBearer: []
+      parameters:
+      - in: header
+        name: X-Maskproxy-Request
+        required: true
+        schema:
+          type: string
+          enum:
+          - '1'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProxyNodeCheck'
+      responses:
+        '200':
+          description: Accepted
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  closed:
+                    type: boolean
+        '403':
+          description: Invalid node key, credentials or allowance
+        '409':
+          description: Receipt payload conflict
+        '422':
+          description: Invalid input
+        '429':
+          description: Rate queue full, retry same event ID after delay
+  /connections:
+    get:
+      summary: Current account real connection counts
+      responses:
+        '200':
+          description: Live session leases; source IPs are not physical devices
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - connections
+                properties:
+                  connections:
+                    type: object
+                    required:
+                    - proxy_source_ips
+                    - proxy_connections
+                    - vpn_sessions
+                    properties:
+                      proxy_source_ips:
+                        type: integer
+                        minimum: 0
+                      proxy_connections:
+                        type: integer
+                        minimum: 0
+                      vpn_sessions:
+                        type: integer
+                        minimum: 0
+        '401':
+          $ref: '#/components/responses/Error'
+  /internal/openvpn/admit:
+    post:
+      summary: Authorize a verified certificate and registered-device ticket
+      description: Every CONNECT and REAUTH requires a fresh scoped ticket; same session/CID/KID exact retry is idempotent. Stable binding username and fresh password are distinct from the shared profile certificate. Session creation and ticket redemption are one transaction.
+      security:
+      - nodeBearer: []
+      parameters:
+      - &id010
+        in: header
+        name: X-Maskproxy-Request
+        required: true
+        schema:
+          type: string
+          enum:
+          - '1'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                instance_id: &id009
+                  type: string
+                  pattern: ^[a-f0-9]{32}$
+                session_id: *id009
+                client_id:
+                  type: integer
+                  minimum: 0
+                  maximum: 4294967295
+                device_id: *id009
+                serial:
+                  type: string
+                  pattern: ^[a-f0-9]{1,40}$
+                source_ip:
+                  type: string
+                  maxLength: 45
+                key_id:
+                  type: integer
+                  minimum: 0
+                  maximum: 4294967295
+                username:
+                  type: string
+                  pattern: ^mpd_[a-f0-9]{32}$
+                password:
+                  type: string
+                  pattern: ^[a-f0-9]{64}$
+              required:
+              - instance_id
+              - session_id
+              - client_id
+              - device_id
+              - serial
+              - source_ip
+              - key_id
+              - username
+              - password
+      responses:
+        '200':
+          description: Accepted
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [session_id, address, device_auth_version]
+                properties:
+                  session_id: *id009
+                  address: {type: string, format: ipv4}
+                  device_auth_version: {type: integer, enum: [1]}
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /internal/openvpn/close:
+    post:
+      summary: Close an instance-fenced VPN session
+      description: Without explicit disconnected proof this only expires authorization. Only the trusted node may assert actual daemon-side destruction with matching client_id; kill command success or authorization expiry is insufficient.
+      security:
+      - nodeBearer: []
+      parameters:
+      - *id010
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                instance_id: *id009
+                session_id: *id009
+                disconnected:
+                  type: boolean
+                  default: false
+                client_id:
+                  type: integer
+                  minimum: 0
+                  maximum: 4294967295
+                  description: Required when disconnected is true.
+              required:
+              - instance_id
+              - session_id
+      responses:
+        '200':
+          description: Accepted
+          content:
+            application/json:
+              schema:
+                type: object
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /internal/openvpn/sync:
+    post:
+      summary: Settle retired budgets and synchronize registered OpenVPN sessions
+      description: Policy mode supplies the complete known session list. Settlement mode cannot renew sessions or produce revocations/switch fences. Publish an applied policy ID only after installation and any switch quiescence barrier. Exact immutable request retries return the original receipt.
+      security:
+      - nodeBearer: []
+      parameters:
+      - *id010
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                request_id: *id009
+                instance_id: *id009
+                fingerprint:
+                  type: string
+                  pattern: ^[a-f0-9]{64}$
+                endpoint:
+                  type: string
+                protocol:
+                  type: string
+                  enum:
+                  - udp
+                  - tcp
+                server_address:
+                  type: string
+                dns:
+                  type: string
+                sessions:
+                  type: array
+                  maxItems: 1000
+                  items: *id009
+                settlements:
+                  type: array
+                  maxItems: 1000
+                  items:
+                    type: object
+                applied_request_id:
+                  type: string
+                stopping:
+                  type: boolean
+                  default: false
+                mode:
+                  type: string
+                  enum: [policy, settlement]
+                  default: policy
+                daemon_reset:
+                  type: boolean
+                  default: false
+                  description: Trusted agent verified every precisely owned old daemon exited before starting this instance. A new instance ID alone is not death proof.
+                closed_sessions:
+                  type: array
+                  maxItems: 1000
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required: [id, client_id]
+                    properties:
+                      id: *id009
+                      client_id:
+                        type: integer
+                        minimum: 0
+                        maximum: 4294967295
+              required:
+              - request_id
+              - instance_id
+              - fingerprint
+              - endpoint
+              - protocol
+              - server_address
+              - dns
+      responses:
+        '200':
+          description: Accepted
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OpenVpnSyncResponse'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+  /devices/{device_id}/openvpn:
+    parameters:
+    - in: path
+      name: device_id
+      required: true
+      schema: *id009
+    get:
+      summary: Read owned active OpenVPN public profile
+      responses:
+        '200':
+          description: Public certificates and endpoint; client private key is never
+            returned
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OpenVpnProfile'
+        '404':
+          $ref: '#/components/responses/Error'
+        '503':
+          $ref: '#/components/responses/Error'
+    put:
+      summary: Issue or rotate device certificate from local-key CSR
+      parameters:
+      - *id010
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required:
+              - csr
+              properties:
+                csr:
+                  type: string
+                  maxLength: 4096
+      responses:
+        '200':
+          description: Public OpenVPN profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OpenVpnProfile'
+        '403':
+          $ref: '#/components/responses/Error'
+        '409':
+          $ref: '#/components/responses/Error'
+        '422':
+          $ref: '#/components/responses/Error'
+        '503':
+          $ref: '#/components/responses/Error'
+  /admin/overview:
+    get:
+      operationId: getAdminOverview
+      description: Administrator only. Actual business totals, active protocol sessions
+        and oldest five pending orders. Source IPs are distinct per account.
+      responses:
+        '200':
+          description: Current operator overview.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                - users
+                - active_subscriptions
+                - pending_orders
+                - enabled_plans
+                - connections
+                - nodes
+                - recent_orders
+                - updated_at
+                properties:
+                  users:
+                    type: integer
+                    minimum: 0
+                  active_subscriptions:
+                    type: integer
+                    minimum: 0
+                  pending_orders:
+                    type: integer
+                    minimum: 0
+                  enabled_plans:
+                    type: integer
+                    minimum: 0
+                  connections:
+                    $ref: '#/components/schemas/ConnectionCounts'
+                  nodes:
+                    $ref: '#/components/schemas/RuntimeNodes'
+                  recent_orders:
+                    type: array
+                    maxItems: 5
+                    items:
+                      $ref: '#/components/schemas/Order'
+                  updated_at:
+                    type: integer
+                    format: int64
+        '401':
+          $ref: '#/components/responses/Error'
+        '403':
+          $ref: '#/components/responses/Error'
+  /device-auth/challenge:
+    post:
+      operationId: createDeviceChallenge
+      description: Public proof endpoint; actual-source limit300 per minute, no portal session required. Dual-key signatures required for enrollment and tickets. Staged API does not establish completed VPN enforcement. Responses are no-store.
+      security: []
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DeviceChallengeRequest'
+      responses:
+        '200':
+          description: Operation completed; pending state is explicit.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeviceChallenge'
+        default:
+          $ref: '#/components/responses/Error'
+  /device-auth/enroll:
+    post:
+      operationId: enrollDeviceKey
+      description: Public proof endpoint; actual-source limit300 per minute, no portal session required. Dual-key signatures required for enrollment and tickets. Staged API does not establish completed VPN enforcement. Responses are no-store.
+      security: []
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DeviceProofRequest'
+      responses:
+        '200':
+          description: Operation completed; pending state is explicit.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeviceEnrollment'
+        default:
+          $ref: '#/components/responses/Error'
+  /device-auth/ticket:
+    post:
+      operationId: issueDeviceTicket
+      description: Public proof endpoint; actual-source limit300 per minute, no portal session required. Dual-key signatures required for enrollment and tickets. Staged API does not establish completed VPN enforcement. Responses are no-store.
+      security: []
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DeviceProofRequest'
+      responses:
+        '200':
+          description: Operation completed; pending state is explicit.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeviceTicket'
+        default:
+          $ref: '#/components/responses/Error'
+  /devices/{device_id}/binding:
+    get:
+      operationId: getDeviceBinding
+      description: Account-owner control; administrator status does not grant access to another account. Staged API does not establish completed VPN enforcement. Responses are no-store.
+      parameters:
+      - name: device_id
+        in: path
+        required: true
+        schema: {type: string, pattern: '^[a-f0-9]{32}$'}
+      responses:
+        '200':
+          description: Operation completed; pending state is explicit.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeviceBindingState'
+        default:
+          $ref: '#/components/responses/Error'
+  /devices/{device_id}/binding/unbind:
+    post:
+      operationId: unbindDeviceKey
+      description: Account-owner control; administrator status does not grant access to another account. Staged API does not establish completed VPN enforcement. Responses are no-store.
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      - name: device_id
+        in: path
+        required: true
+        schema: {type: string, pattern: '^[a-f0-9]{32}$'}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [binding_id]
+              properties:
+                binding_id: {type: string, pattern: '^[a-f0-9]{32}$'}
+      responses:
+        '200':
+          description: Authorization revoked; shared certificate and ledger preserved; pending destruction barrier remains.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeviceBindingState'
+        default:
+          $ref: '#/components/responses/Error'
+  /devices/{device_id}/binding/approve:
+    post:
+      operationId: approveDeviceRebind
+      description: Account owner explicitly confirms the target P256 SHA256 fingerprint after prior binding and completed withdrawal. Approval expires after 600 seconds and is consumed atomically by enrollment. Revision is a compare-and-swap value from binding state; retries never extend expiry. First-ever binding requires no approval.
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      - name: device_id
+        in: path
+        required: true
+        schema: {type: string, pattern: '^[a-f0-9]{32}$'}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [serial, generation, public_key_hash, approval_revision]
+              properties:
+                serial: {type: string, pattern: '^[a-f0-9]{1,40}$'}
+                generation: {type: integer, format: int64, minimum: 0, maximum: 9223372036854775807}
+                public_key_hash: {type: string, pattern: '^[a-f0-9]{64}$'}
+                approval_revision: {type: integer, format: int64, minimum: 0, maximum: 9223372036854775807}
+      responses:
+        '200':
+          description: Current public owner approval metadata; not a bearer credential or a connection authorization.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeviceBindingState'
+        default:
+          $ref: '#/components/responses/Error'
+  /devices/{device_id}/openvpn/revoke:
+    post:
+      operationId: revokeDeviceCertificate
+      description: Account-owner control; administrator status does not grant access to another account. Staged API does not establish completed VPN enforcement. Responses are no-store.
+      parameters:
+      - $ref: '#/components/parameters/Intent'
+      - name: device_id
+        in: path
+        required: true
+        schema: {type: string, pattern: '^[a-f0-9]{32}$'}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [serial]
+              properties:
+                serial: {type: string, pattern: '^[a-f0-9]{1,40}$'}
+      responses:
+        '200':
+          description: Specified certificate revoked separately; old configuration copies invalid.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeviceCertificateRevocation'
+        default:
+          $ref: '#/components/responses/Error'
+components:
+  securitySchemes:
+    session:
+      type: apiKey
+      in: cookie
+      name: mp_session
+    nodeBearer:
+      type: http
+      scheme: bearer
+      description: Private trusted-node key. Never expose to browser. Requires TLS
+        transport outside loopback.
+  parameters:
+    Intent:
+      name: X-Maskproxy-Request
+      in: header
+      required: true
+      schema:
+        type: string
+        enum:
+        - '1'
+    ResourceId:
+      name: id
+      in: path
+      required: true
+      schema:
+        type: string
+        pattern: ^[a-f0-9]{32}$
+    Offset:
+      name: offset
+      in: query
+      schema:
+        type: integer
+        minimum: 0
+        default: 0
+  requestBodies:
+    Account:
+      required: true
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+            - email
+            - password
+            properties:
+              email:
+                type: string
+                format: email
+                maxLength: 254
+                description: ASCII email normalized to lowercase; ownership is not
+                  verified.
+              password:
+                type: string
+                format: password
+                description: UTF-8 encoded length must be 12 to 128 bytes.
+    NamedResource:
+      required: true
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+            - name
+            properties:
+              name:
+                type: string
+                description: Nonblank name, 1 to 80 UTF-8 bytes, without control characters.
+  responses:
+    Error:
+      description: Structured error. All operations may also return 400 invalid_json,
+        403 request_intent_required, 413 payload too large, 415 unsupported_media_type
+        or 500 internal_error.
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+            - error
+            properties:
+              error:
+                type: object
+                required:
+                - code
+                - message
+                properties:
+                  code:
+                    type: string
+                  message:
+                    type: string
+    UserEnvelope:
+      description: Public account fields, never password or session hash.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/UserEnvelope'
+    DeviceList:
+      description: Owned device management records. Maximum 20.
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+            - items
+            properties:
+              items:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Resource'
+  schemas:
+    UserEnvelope:
+      type: object
+      required:
+      - user
+      properties:
+        user:
+          $ref: '#/components/schemas/User'
+    User:
+      type: object
+      required:
+      - id
+      - email
+      - role
+      - enabled
+      - created_at
+      - device_count
+      - bound_device_count
+      - connections
+      properties:
+        id:
+          type: string
+        email:
+          type: string
+        role:
+          type: string
+          enum:
+          - user
+          - admin
+        enabled:
+          type: boolean
+        created_at:
+          type: integer
+          format: int64
+        entitlement:
+          $ref: '#/components/schemas/Entitlement'
+        device_count:
+          type: integer
+          minimum: 0
+        bound_device_count:
+          type: integer
+          minimum: 0
+        connections:
+          $ref: '#/components/schemas/ConnectionCounts'
+    Resource:
+      type: object
+      required:
+      - id
+      - name
+      - created_at
+      - status
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        created_at:
+          type: integer
+          format: int64
+        status:
+          type: string
+          enum:
+          - pending_engine
+          - configured
+        online_connections:
+          type: integer
+          minimum: 0
+          description: Proxy TCP sessions for this credential.
+        vpn:
+          type: object
+          nullable: true
+          properties:
+            serial:
+              type: string
+            expires_at:
+              type: integer
+              format: int64
+            expired:
+              type: boolean
+            online:
+              type: boolean
+    Credential:
+      allOf:
+      - $ref: '#/components/schemas/Resource'
+      - type: object
+        required:
+        - username
+        properties:
+          username:
+            type: string
+    Plan:
+      type: object
+      properties:
+        id:
+          type: string
+        name: *id011
+        description: *id012
+        price_minor: *id013
+        currency: *id014
+        quota_bytes: *id015
+        duration_days: *id016
+        max_devices: *id017
+        max_credentials: *id018
+        rate_limit_kbps: *id019
+        enabled: *id020
+        max_proxy_ips:
+          type: integer
+          minimum: 1
+          maximum: 100
+          description: Concurrent authenticated Proxy source IPs across account credentials;
+            not physical devices.
+      required:
+      - id
+      - name
+      - description
+      - price_minor
+      - currency
+      - quota_bytes
+      - duration_days
+      - max_devices
+      - max_credentials
+      - rate_limit_kbps
+      - enabled
+      - max_proxy_ips
+    Entitlement:
+      type: object
+      properties:
+        status:
+          type: string
+          enum:
+          - no_subscription
+          - active
+          - allocated
+          - expired
+          - exhausted
+          - disabled
+        plan_name:
+          type: string
+        quota_bytes:
+          type: integer
+          format: int64
+          minimum: 0
+          maximum: 9007199254740991
+        upload_bytes:
+          type: integer
+          format: int64
+          minimum: 0
+          maximum: 9007199254740991
+        download_bytes:
+          type: integer
+          format: int64
+          minimum: 0
+          maximum: 9007199254740991
+        used_bytes:
+          type: integer
+          format: int64
+          minimum: 0
+          maximum: 9007199254740991
+        remaining_bytes:
+          type: integer
+          format: int64
+          minimum: 0
+          maximum: 9007199254740991
+        reserved_bytes:
+          type: integer
+          format: int64
+          minimum: 0
+          maximum: 9007199254740991
+        valid_until:
+          type: integer
+          format: int64
+          nullable: true
+        max_devices:
+          type: integer
+          format: int64
+          minimum: 1
+          maximum: 100
+        max_credentials:
+          type: integer
+          format: int64
+          minimum: 1
+          maximum: 100
+        rate_limit_kbps:
+          type: integer
+          format: int64
+          minimum: 0
+        epoch:
+          type: string
+        unconfirmed_bytes:
+          type: integer
+          format: int64
+          minimum: 0
+          description: Conservative charge for unconfirmed expired leases or unusable
+            final packet budget. Not measured upload/download.
+        max_proxy_ips:
+          type: integer
+          minimum: 0
+          maximum: 100
+          description: Concurrent authenticated Proxy source IPs across account credentials;
+            not physical devices.
+      required:
+      - status
+      - plan_name
+      - quota_bytes
+      - upload_bytes
+      - download_bytes
+      - used_bytes
+      - remaining_bytes
+      - reserved_bytes
+      - valid_until
+      - max_devices
+      - max_credentials
+      - rate_limit_kbps
+      - epoch
+      - unconfirmed_bytes
+      - max_proxy_ips
+    Order:
+      type: object
+      properties:
+        id:
+          type: string
+        plan:
+          $ref: '#/components/schemas/Plan'
+        status:
+          type: string
+          enum:
+          - pending_activation
+          - activated
+          - cancelled
+        payment_status:
+          type: string
+          enum:
+          - not_integrated
+        created_at:
+          type: integer
+          format: int64
+          minimum: 0
+        activated_at:
+          type: integer
+          format: int64
+          nullable: true
+        user:
+          type: object
+          properties:
+            id:
+              type: string
+            email:
+              type: string
+              format: email
+          required:
+          - id
+          - email
+      required:
+      - id
+      - plan
+      - status
+      - payment_status
+      - created_at
+      - activated_at
+    OrderPage:
+      type: object
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/Order'
+        total:
+          type: integer
+          format: int64
+          minimum: 0
+        offset:
+          type: integer
+          format: int64
+          minimum: 0
+        limit:
+          type: integer
+          enum:
+          - 50
+      required:
+      - items
+      - total
+      - offset
+      - limit
+    AuditEvent:
+      type: object
+      properties:
+        id:
+          type: string
+        actor_id:
+          type: string
+          nullable: true
+        subject_id:
+          type: string
+          nullable: true
+        action:
+          type: string
+        object_id:
+          type: string
+        details:
+          type: object
+          additionalProperties: true
+        created_at:
+          type: integer
+          format: int64
+          minimum: 0
+      required:
+      - id
+      - actor_id
+      - subject_id
+      - action
+      - object_id
+      - details
+      - created_at
+    ProxyNodeAuth:
+      type: object
+      required:
+      - username
+      - password
+      - source_ip
+      properties:
+        username:
+          type: string
+          maxLength: 64
+        password:
+          type: string
+          maxLength: 128
+        source_ip:
+          type: string
+          maxLength: 45
+          description: Actual accepted socket peer, or source from trusted loopback
+            PROXY v1 TLS ingress. Never a browser header.
+    ProxyNodeCheck:
+      type: object
+      required:
+      - credential_id
+      - session_id
+      properties:
+        credential_id:
+          type: string
+          minLength: 32
+          maxLength: 32
+        finishing:
+          type: boolean
+          default: false
+          description: Permit delivery of already debited bytes at exact exhaustion;
+            still rejects disabled, expired or revoked.
+        session_id:
+          type: string
+          pattern: ^[a-f0-9]{32}$
+    ProxyNodeDebit:
+      type: object
+      required:
+      - credential_id
+      - event_id
+      - direction
+      - bytes
+      - session_id
+      properties:
+        credential_id:
+          type: string
+          minLength: 32
+          maxLength: 32
+        event_id:
+          type: string
+          pattern: ^[a-f0-9]{64}$
+        direction:
+          type: string
+          enum:
+          - upload
+          - download
+        bytes:
+          type: integer
+          minimum: 1
+          maximum: 16384
+        session_id:
+          type: string
+          pattern: ^[a-f0-9]{32}$
+    VpnConfig:
+      type: object
+      required:
+      - device_id
+      - public_key
+      - address
+      - server_public_key
+      - endpoint
+      - dns
+      - allowed_ips
+      - mtu
+      properties:
+        device_id:
+          type: string
+        public_key:
+          type: string
+          minLength: 44
+          maxLength: 44
+        address:
+          type: string
+          example: 10.77.0.2/32
+        server_public_key:
+          type: string
+          minLength: 44
+          maxLength: 44
+        endpoint:
+          type: string
+          example: vpn.example.com:51820
+        dns:
+          type: string
+          format: ipv4
+        allowed_ips:
+          type: string
+          example: 0.0.0.0/0, ::/0
+        mtu:
+          type: integer
+          enum:
+          - 1280
+    VpnSettlement:
+      type: object
+      required:
+      - id
+      - upload_bytes
+      - download_bytes
+      properties:
+        id:
+          type: string
+          pattern: ^[a-f0-9]{32}$
+        upload_bytes:
+          type: integer
+          minimum: 0
+          maximum: 1048576
+        download_bytes:
+          type: integer
+          minimum: 0
+          maximum: 1048576
+        unconfirmed_bytes:
+          type: integer
+          minimum: 0
+          maximum: 1048576
+          default: 0
+    RuntimeNodes:
+      type: object
+      required:
+      - proxy
+      - vpn
+      properties:
+        proxy:
+          type: object
+          required:
+          - online
+          - endpoint
+          - transport
+          - protocols
+          - last_seen
+          properties:
+            online:
+              type: boolean
+            endpoint: &id021
+              type: string
+              nullable: true
+            transport:
+              type: string
+              enum:
+              - loopback
+              - tls_tunnel
+              - null
+              nullable: true
+            protocols:
+              type: array
+              items:
+                type: string
+                enum:
+                - http_connect
+                - socks5_tcp
+            last_seen: &id022
+              type: integer
+              format: int64
+              nullable: true
+        vpn:
+          type: object
+          required:
+          - online
+          - endpoint
+          - last_seen
+          - protocol
+          properties:
+            online:
+              type: boolean
+            endpoint: *id021
+            last_seen: *id022
+            protocol:
+              type: string
+              enum:
+              - openvpn
+              - wireguard
+    OpenVpnProfile:
+      type: object
+      required:
+      - device_id
+      - serial
+      - certificate_pem
+      - ca_certificate_pem
+      - endpoint
+      - protocol
+      - dns
+      - expires_at
+      properties:
+        device_id: *id009
+        serial:
+          type: string
+          pattern: ^[a-f0-9]{1,40}$
+        certificate_pem:
+          type: string
+        ca_certificate_pem:
+          type: string
+        endpoint:
+          type: string
+        protocol:
+          type: string
+          enum:
+          - udp
+          - tcp
+        dns:
+          type: string
+        expires_at:
+          type: integer
+          format: int64
+    ConnectionCounts:
+      type: object
+      required:
+      - vpn_sessions
+      - proxy_source_ips
+      - proxy_connections
+      properties:
+        vpn_sessions:
+          type: integer
+          minimum: 0
+        proxy_source_ips:
+          type: integer
+          minimum: 0
+        proxy_connections:
+          type: integer
+          minimum: 0
+    DeviceProofRequest:
+      type: object
+      additionalProperties: false
+      required: [challenge, profile_signature, device_signature]
+      properties:
+        challenge: {type: string, maxLength: 4096}
+        profile_signature: {type: string, minLength: 1, maxLength: 128, description: Canonical Base64 DER P256 SHA256 signature over domain prefix and challenge.}
+        device_signature: {type: string, minLength: 1, maxLength: 128, description: Independent registered device key signature over the same bytes.}
+    DeviceChallengeRequest:
+      type: object
+      additionalProperties: false
+      required: [device_id, serial, purpose, public_key, label, platform, key_protection]
+      properties:
+        device_id: {type: string, pattern: '^[a-f0-9]{32}$'}
+        serial: {type: string, pattern: '^[a-f0-9]{1,40}$'}
+        purpose: {type: string, enum: [enroll, ticket]}
+        public_key: {type: string, maxLength: 1024, description: One canonical public P256 SPKI PEM. Never send a private key.}
+        label: {type: string, minLength: 1, maxLength: 80, description: Nonblank no controls; maximum80 UTF8 bytes.}
+        platform: {type: string, enum: [windows, linux, macos, android, ios]}
+        key_protection: {type: string, enum: [windows-tpm, linux-tpm2, os-keystore, software], description: Signed client assertion; not verified hardware attestation.}
+        binding_id: {type: string, pattern: '^[a-f0-9]{32}$', description: Required for ticket purpose and rejected for enrollment.}
+    DeviceChallenge:
+      type: object
+      description: Signed opaque challenge payload includes integer approval_revision, zero for initial/existing binding and tickets, exact current owner approval revision for post-unbind enrollment. Superseded or renewed approvals invalidate earlier challenges even when selecting the same key again. Old payloads without this field are rejected; update manager and desktop together.
+      required: [challenge, expires_at, purpose, device_id, public_key_hash]
+      properties:
+        challenge: {type: string}
+        expires_at: {type: integer, format: int64}
+        purpose: {type: string, enum: [enroll, ticket]}
+        device_id: {type: string}
+        public_key_hash: {type: string, pattern: '^[a-f0-9]{64}$'}
+    DeviceBinding:
+      type: object
+      required: [id, device_id, generation, label, platform, public_key_hash, asserted_key_protection, assurance, hardware_attestation_verified, revoked]
+      properties:
+        id: {type: string, pattern: '^[a-f0-9]{32}$'}
+        device_id: {type: string, pattern: '^[a-f0-9]{32}$'}
+        generation: {type: integer, format: int64, minimum: 0}
+        label: {type: string}
+        platform: {type: string}
+        public_key_hash: {type: string}
+        asserted_key_protection: {type: string}
+        assurance: {type: string, enum: [registered-key-possession]}
+        hardware_attestation_verified: {type: boolean, enum: [false]}
+        revoked: {type: boolean}
+    DeviceBindingState:
+      type: object
+      required: [state, generation, binding, switch_id, approval_required, approval_revision, rebind_approval]
+      properties:
+        state: {type: string, enum: [unbound, bound, revoking]}
+        generation: {type: integer, format: int64, minimum: 0}
+        binding:
+          oneOf:
+          - $ref: '#/components/schemas/DeviceBinding'
+          - type: object
+            nullable: true
+            enum: [null]
+        switch_id: {type: string, nullable: true}
+        approval_required: {type: boolean}
+        approval_revision: {type: integer, format: int64, minimum: 0}
+        rebind_approval:
+          oneOf:
+          - type: object
+            additionalProperties: false
+            required: [serial, generation, public_key_hash, expires_at, consumed]
+            properties:
+              serial: {type: string, pattern: '^[a-f0-9]{1,40}$'}
+              generation: {type: integer, format: int64, minimum: 0}
+              public_key_hash: {type: string, pattern: '^[a-f0-9]{64}$'}
+              expires_at: {type: integer, format: int64}
+              consumed: {type: boolean}
+          - type: object
+            nullable: true
+            enum: [null]
+    DeviceEnrollment:
+      type: object
+      required: [state, binding]
+      properties:
+        state: {type: string, enum: [bound, revoking]}
+        binding:
+          oneOf:
+          - $ref: '#/components/schemas/DeviceBinding'
+          - type: object
+            nullable: true
+            enum: [null]
+        already_bound: {type: boolean}
+        switch_id: {type: string}
+    DeviceTicket:
+      type: object
+      required: [username, password, expires_at, binding_id, generation]
+      properties:
+        username: {type: string, pattern: '^mpd_[a-f0-9]{32}$'}
+        password: {type: string, pattern: '^[a-f0-9]{64}$', description: Short-lived secret returned once; never persist in logs or ordinary configuration.}
+        expires_at: {type: integer, format: int64}
+        binding_id: {type: string}
+        generation: {type: integer, format: int64}
+    DeviceCertificateRevocation:
+      allOf:
+      - $ref: '#/components/schemas/DeviceBindingState'
+      - type: object
+        required: [serial, revoked]
+        properties:
+          serial: {type: string}
+          revoked: {type: boolean, enum: [true]}
+    OpenVpnSyncResponse:
+      type: object
+      required: [server_time, fingerprint, grants, sessions]
+      properties:
+        device_auth_version:
+          type: integer
+          enum: [1]
+          description: Required by a new Agent before activation; older immutable receipts may only be drained, never activate a new instance.
+        server_time: {type: number}
+        fingerprint: {type: string, pattern: '^[a-f0-9]{64}$'}
+        mode: {type: string, enum: [policy, settlement], description: Absent on immutable receipts created by older versions.}
+        grants:
+          type: array
+          maxItems: 1000
+          items:
+            type: object
+            required: [id, user_id, bytes, rate_limit_kbps, deadline, peers]
+            properties:
+              id: {type: string, pattern: '^[a-f0-9]{32}$'}
+              user_id: {type: string}
+              bytes: {type: integer, minimum: 1}
+              rate_limit_kbps: {type: integer, minimum: 1}
+              deadline: {type: number}
+              peers:
+                type: array
+                maxItems: 1000
+                items:
+                  type: object
+                  required: [address]
+                  properties:
+                    address: {type: string, format: ipv4}
+        sessions:
+          type: array
+          maxItems: 1000
+          items:
+            $ref: '#/components/schemas/OpenVpnSessionTuple'
+        revocations:
+          type: array
+          maxItems: 1000
+          description: Policy-only old or unaccepted CID identities; keep mappings until full actual closure evidence.
+          items:
+            $ref: '#/components/schemas/OpenVpnSessionTuple'
+        switch_fences:
+          type: array
+          maxItems: 1000
+          description: Policy-only withdrawal intents; not proof of kernel application until Agent installs and quiesces then acknowledges receipt.
+          items:
+            type: object
+            required: [device_id, generation, switch_id]
+            properties:
+              device_id: {type: string, pattern: '^[a-f0-9]{32}$'}
+              generation: {type: integer, format: int64, minimum: 0}
+              switch_id: {type: string, pattern: '^[a-f0-9]{32}$'}
+    OpenVpnSessionTuple:
+      type: object
+      required: [id, client_id]
+      properties:
+        id: {type: string, pattern: '^[a-f0-9]{32}$'}
+        client_id: {type: integer, minimum: 0, maximum: 4294967295}

@@ -1,0 +1,28 @@
+[Unit]
+Description=MaskProxy privileged OpenVPN adapter
+After=network.target maskproxy-manager.service
+Wants=maskproxy-manager.service
+Conflicts=maskproxy-wireguard.service
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/opt/maskproxy
+ExecStart=/opt/maskproxy/build/manager-venv/bin/python /opt/maskproxy/nodes/openvpn/agent.py /etc/maskproxy/openvpn.json
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=15
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_BIND_SERVICE
+ReadWritePaths=/etc/maskproxy
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+
+[Install]
+WantedBy=multi-user.target

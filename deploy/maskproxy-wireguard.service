@@ -1,0 +1,26 @@
+[Unit]
+Description=MaskProxy legacy WireGuard adapter (migration only)
+Conflicts=maskproxy-openvpn.service
+After=network.target maskproxy-manager.service
+Wants=maskproxy-manager.service
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/opt/maskproxy
+ExecStart=/opt/maskproxy/build/manager-venv/bin/python /opt/maskproxy/nodes/wireguard/agent.py /etc/maskproxy/wireguard.json
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=CAP_NET_ADMIN
+ReadWritePaths=/etc/maskproxy
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+
+[Install]
+WantedBy=multi-user.target

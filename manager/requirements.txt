@@ -1,0 +1,4 @@
+Django==5.2.20
+waitress==3.0.2
+ruff==0.17.6
+cryptography==51.0.1

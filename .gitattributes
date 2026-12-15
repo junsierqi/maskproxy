@@ -1,0 +1,4 @@
+# Preserve accepted source bytes across checkpoints and rollback.
+# -text disables newline conversion, while ordinary text diffs remain available.
+* -text
+*.png binary

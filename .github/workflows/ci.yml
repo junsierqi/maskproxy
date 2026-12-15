@@ -1,0 +1,45 @@
+name: quality
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    strategy:
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install clang-format==19.1.7
+      - run: python -m venv build/manager-venv
+      - if: runner.os == 'Linux'
+        run: build/manager-venv/bin/python -m pip install -r manager/requirements-dev.txt
+      - if: runner.os == 'Windows'
+        run: build/manager-venv/Scripts/python.exe -m pip install -r manager/requirements-dev.txt
+      - run: npm --prefix web ci
+      - run: npm --prefix web audit --audit-level=moderate
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ninja-build libssl-dev openvpn nftables iproute2
+      - if: runner.os == 'Linux'
+        working-directory: web
+        run: npx playwright install --with-deps chromium
+      - if: runner.os == 'Linux'
+        run: sh scripts/check.sh --browser
+      - if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./scripts/check.ps1 -Browser
+      - if: runner.os == 'Linux'
+        run: |
+          sudo modprobe tun
+          sudo modprobe nft_quota
+          sudo build/manager-venv/bin/python tests/proxy_test.py build/linux/backend/maskproxy-node
+          sudo build/manager-venv/bin/python nodes/wireguard/test_firewall.py FirewallTests
+          sudo build/manager-venv/bin/python tests/openvpn_test.py

@@ -1,0 +1,47 @@
+from django.urls import path, re_path
+
+from . import admin_views, commerce_views, device_views, node_views, openvpn_views, views, vpn_views
+
+urlpatterns = [
+    path("admin/overview", admin_views.overview),
+    path("internal/openvpn/sync", openvpn_views.sync),
+    path("internal/openvpn/admit", openvpn_views.admit),
+    path("internal/openvpn/close", openvpn_views.close),
+    path("devices/<str:device_id>/openvpn", openvpn_views.device_profile),
+    path("device-auth/challenge", device_views.challenge),
+    path("device-auth/enroll", device_views.enroll),
+    path("device-auth/ticket", device_views.ticket),
+    path("devices/<str:device_id>/binding", device_views.binding_state),
+    path("devices/<str:device_id>/binding/unbind", device_views.unbind),
+    path("devices/<str:device_id>/binding/approve", device_views.approve_rebind),
+    path("devices/<str:device_id>/openvpn/revoke", device_views.revoke_certificate),
+    path("nodes", node_views.nodes),
+    path("connections", node_views.connections),
+    path("internal/proxy/close", node_views.proxy_close),
+    path("internal/proxy/heartbeat", node_views.proxy_heartbeat),
+    path("internal/vpn/sync", vpn_views.sync),
+    path("devices/<str:device_id>/vpn", vpn_views.device_config),
+    path("internal/proxy/auth", node_views.proxy_auth),
+    path("internal/proxy/check", node_views.proxy_check),
+    path("internal/proxy/debit", node_views.proxy_debit),
+    path("health", views.health),
+    path("auth/register", views.register),
+    path("auth/login", views.login),
+    path("auth/logout", views.logout),
+    path("me", views.me),
+    re_path(r"^(?P<kind>devices|credentials)$", views.resources),
+    re_path(
+        r"^(?P<kind>devices|credentials)/(?P<resource_id>[a-f0-9]{32})$", views.delete_resource
+    ),
+    path("admin/users", views.users),
+    path("admin/users/<int:user_id>", views.set_user_enabled),
+    path("plans", commerce_views.catalog),
+    path("quota", commerce_views.quota),
+    path("orders", commerce_views.orders),
+    path("orders/<str:order_id>/cancel", commerce_views.cancel),
+    path("admin/plans", commerce_views.admin_plans),
+    path("admin/plans/<str:plan_id>", commerce_views.admin_plan),
+    path("admin/orders", commerce_views.admin_orders),
+    path("admin/orders/<str:order_id>/activate", commerce_views.admin_activate),
+    path("admin/audit", commerce_views.audit),
+]
