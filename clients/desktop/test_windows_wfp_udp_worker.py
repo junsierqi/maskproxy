@@ -49,6 +49,8 @@ class Reader:
         self.values = list(values)
 
     def read(self, size):
+        if type(size) is not int or not 0 < size <= 4096:
+            raise AssertionError("NativeReadPipe permits at most4096 bytes per read")
         value = self.values.pop(0) if self.values else None
         if isinstance(value, BaseException):
             raise value
@@ -438,6 +440,26 @@ class Models(unittest.TestCase):
             json.loads(sink.getvalue().splitlines()[-1]),
             dict(v=1, stage="error", code="udp_worker_uncertain"),
         )
+
+    def test_startup_large_request_uses_adapter_chunks_and_refuses_8193_bytes(self):
+        raw = header(application_id="01" * 2048)
+        self.assertGreater(len(raw), 4096)
+        self.assertLessEqual(len(raw), module.MAX_REQUEST)
+        limits = []
+
+        class StrictChunks(Reader):
+            def read(self, size):
+                limits.append(size)
+                return super().read(size)
+
+        result = module._startup(StrictChunks([raw[:4096], raw[4096:]]))
+        self.assertEqual(result["application_id"], "01" * 2048)
+        self.assertEqual(limits, [4096, 4096])
+        limits.clear()
+        with self.assertRaises(ClientError):
+            module._startup(StrictChunks([b"x" * 4096, b"x" * 4096, b"x"]))
+        self.assertEqual(limits, [4096, 4096, 1])
+        self.assertEqual(self.instances, [])
 
     def test_park_loop_has_no_native_or_output_and_retains_interruptions(self):
         import inspect

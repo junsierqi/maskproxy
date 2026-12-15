@@ -1,6 +1,6 @@
 # 开发与验证
 
-> Current unpackaged source: TASK198 SDK89/source128; latest installed snapshot remains dev22 SDK84.
+> Current unpackaged source: TASK199 SDK89/source128; latest installed snapshot remains dev22 SDK84.
 > Durable UDP writer source/fixtures and TASK197 native component pass; product bounded integration/full VPN remain pending.
 > See [durable writer evidence](windows-durable-udp-writer.md).
 
@@ -2708,3 +2708,13 @@ ready可能被读取后遇EOF/超时/错误输入/异常保留策略并隔离等
 仅原始父监督确认核心退役后q/force；当前没有该产品监督或父崩溃顺序保证。
 worker20/capsule16/QA4及相关290、构建11/入口5通过；真实隔离冷导入无原生DLL调用，
 不等于原生worker/安装89/完整VPN。继续父监督和原生组合，见[契约与故障证据](windows-fixed-udp-worker.md)。
+
+
+TASK199 / REQ199 修复真实worker启动单次8193超过NativeReadPipe4096契约的问题：
+分块min4096读取，8192总请求/8193超限拒绝保持；旧20测试方法保留，严格Reader加新回归。
+实际产品22源capsule/BOOTSTRAP四轮正常与EOF/超时/错误控制通过；三故障下核心仍挂起、
+worker存活且SQLactive1，核心先退役后原Job终止，独立缺失后44/21/98句柄关闭。
+旧92/41十二份保护一致，原协调器0；23模型/相关291/构建11/入口5通过。
+首轮启动失败和缺失的原始退役回执明确保留未知；未认领旧PID、补造关闭或清日志。
+源码128/SDK89仅worker/capsule/test三哈希推进，其他125输入/旧87SDK/冻结86/历史保持。
+继续产品父监督、启动失败退役和崩溃顺序/安装89/完整VPN，见[原生worker及修复证据](windows-fixed-udp-worker-native.md)。

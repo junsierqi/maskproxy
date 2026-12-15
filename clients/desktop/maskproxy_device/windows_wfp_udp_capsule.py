@@ -77,8 +77,8 @@ _APPROVED = {
         7976,
     ),
     "windows_wfp_udp_worker.py": (
-        "c3fb89f8b9d20aecdc4f2f8a34f306e2f09a7b1366d82e74f66b8b1dcfa5ef31",
-        8798,
+        "c2fbd18bbaa4eff917baa50915855037d8c4281cd3a7d46012675676bb50adc9",
+        8809,
     ),
     "windows_wfp_udp_writer.py": (
         "cb9654529f85f96d7f429fe99f291fda0eefe4262862df021341144b1f0da09b",

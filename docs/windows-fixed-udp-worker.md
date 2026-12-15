@@ -129,3 +129,17 @@ pass. Same-agent review and focused localcommit preserve this component node.
 Next: approved product parent integration and actual worker/capsule native
 acceptance, then installer/recovery/controller/device/fullVPN work. No old data
 cleanup, native169 execution, reboot, publication or strategy change.
+
+
+## TASK199 native repair and actual follow-up
+
+TASK198 above is historical source acceptance. TASK199 confirmed its missing
+native-reader contract: startup asked8193 while NativeReadPipe permits4096.
+Only the worker read argument now uses min4096, strict Reader/new fragmented
+and oversize regression covers it, and current capsule updates only the worker
+hash/length. Old20 worker method bodies and22-source inventory/bootstrap remain.
+Worker21/capsule16 plus actual normal/EOF/timeout/invalid cases now pass with
+the product capsule/main; see [native evidence and retained failed cohort](windows-fixed-udp-worker-native.md).
+The first failed original retirement remains unknown. Product parent/startup
+cleanup and abrupt parent-death ordering are still incomplete; no public
+activation, installed89 or fullVPN acceptance follows from these components.

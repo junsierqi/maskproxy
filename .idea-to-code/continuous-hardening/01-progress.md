@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 fixed UDP worker supervision and safe policy lifetime
-- Next gate: Approved parent must retire original core before q/force and independent absence before pins;no public activation/local169/reboot/old cleanup
+- Current focus: MB-4 product policy supervision and safe resource ownership
+- Next gate: Product parent must own core/worker and handle pre-prepared failure without fake absence;no local169/reboot/old cleanup
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned REQ-198 TASK-198 requirements and acceptance matrix under confirmed MB-4. Controlled Exploration selects dedicated fixed worker/capsule and retained active-policy quarantine;explicit inspected writer/durable-worker/capsule file paths anchor the quality contract. Twelve files,source128/SDK89,old87 exact. Same-agent execution;No separate supervisor or subagent. Require strict request/emitter/ack/Add/ready/q,original allocation,pre-ready cleanup,active EOF/timeout/invalid/read/output/interrupt never auto-close or exit,exact22-source capsule and negative fixtures. Parent must own core and retire it before q/force;no parent crash or public activation guarantee. Native parent/installed89/fullVPN later. | REQ-198 |
-| Implementer | Implemented TASK-198 REQ-198 twelve scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r986-20261215163211; PRE_EDIT_OK_ID continuous-hardening-preedit-r986-20261215164232. Added fixed worker with original writer allocation,prepared/ack/Add/ready/q,pre-ready cleanup and post-ready retained quarantine without close/exit on uncertainty. Added fixed22-source compressed capsule with exact shared dependencies and no disk fallback,two persistent tests,roots once each,QA/audit/four docs. SDK89/source128,all old87 and frozen86/history unchanged.36 product fixtures,4 QA and actual isolated memory cold import;no native activation or approved parent. | REQ-198 |
-| Validator | Validated TASK-198 REQ-198. fixture-only: original36 worker20/capsule16 plus4 QA exit0/no skips,active EOF/invalid/timeout/read/interrupt/partial-output never closes,unknown q-close retains,no retry,original constructor/GC/first-error/redacted park cases pass. source-only: actual isolated cold memory import0 DLL/child effects,22 exact sources195501bytes,strict decompression/importer tests,source128/SDK89/old87/old100/copied86/history/executed copies pass. Combined290 tests exit0 observed, builder11/entry5,Ruff5/format,PowerShell/Bash syntax,diff and208 links pass. final_check.py verifies audit and executed source copies. Preserved both faulty test-oracle sources/logs. real-product-path: native worker,approved parent,installed89,parent crash ordering/fullVPN unverified;public gate remains closed. No test process left unattended. | REQ-198 |
-| Reviewer | TASK-198 REQ-198 same-agent review checked Implementation Quality Contract,user intent,scoped diff and original resource refs. Acceptance examples:prepared calling before ack/Add,committed active before ready,exact q and typed resource/durable close. Counterexamples:active EOF/timeout/invalid control/interrupt/output uncertainty never becomes close permission,unknown cleanup retained,terminal aliases rejected,no exception-owner adoption. Considered the obvious better alternative: a smaller, simpler copy of old empty-worker automatic expiry would remove live protection before core retirement;dedicated worker with quarantine is necessary. New capsule reuses strict original decoder/importer and changes only exact22 inventory/entrypoint/origin/error,old13/20 remain unchanged. Test oracle defects are preserved and replaced with exact branch evidence and actual isolated cold import,not native or security-limit relaxation. All fixtures and source proofs observed;no native parent or global crash guarantee. Branch closure:approved parent/independent absence/native worker/installed89/retention/controller/fullVPN remain next,public gate refused. No separate supervisor or subagent;independent review absent. | REQ-198 |
+| Planner | Planned REQ-199 TASK-199 revised requirements/acceptance matrix and Controlled Exploration for F199 native startup8193 versus4096 contract defect. Ten scoped files;explicit worker/capsule/test hash advances only,source128/SDK89 counts unchanged,other125 selections/old87SDK/copies/history exact. Keep adapterlimit4096 and8192 totalrequest,worker bounded chunks,strict Reader,old20 bodies and one new fragmented/oversize case,exact capsule worker hash dependency. Preserve first failed cohort/coordinator1/six equal guards and unknown original retirement,no adoption/retry. QA199 uses pinned198 baseline with explicit advances and saves case inputs,then fresh four native cases and twelve guards. Same-agent;No separate supervisor or subagent. Product parent/crash/fullVPN remain open. | REQ-199 |
+| Implementer | Implemented TASK-199 REQ-199 ten scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r996-20261215170023; PRE_EDIT_OK_ID continuous-hardening-preedit-r996-20261215170627. Confirmed F199 startup8193/adapter4096 repaired with one min4096 expression,strict Reader and one new regression;all20 old methods intact,only capsule worker hash/length update. QA now pins accepted198 baseline with three explicit hash advances,records public case inputs and actual22-source product bootstrap/main. Four native normal/EOF/timeout/invalid receipts and five docs retained. Source128/SDK89 counts unchanged,other125/old87/metadata/roots/frozen86/history exact. Original failed cohort and unknown retirement remain explicit;no old adoption or cleanup. | REQ-199 |
+| Validator | Validated TASK-199 REQ-199. real-product-path: task199-stage-3bb28f001d original coordinator44708 exit0 observed,log closed;four exact product22-source worker cases pass actual filters72275..72278,normal3 versus faultactive1,live worker/suspended unresumed core/21pins before retirement,core then force/independent absence before44/21/98pins,all12 old92/41guards. Receipts12278/12297/12302/12300 below16KiB,each123spacechecks/minfree>=1736888320. source-only:23 models,explicit three hash advances/source128/SDK89/other125/old87/copied86/history/four scripts/capsule70486bytes/caseinputs/old20 methods exact;291 regressions/builder11/entry5/Ruff4/format/diff/152links pass. Actual NativeReadPipe guard before-native defect probe and failed first cohort preserved;its original retirement remains unknown with bounded no-ack/no-Add diagnosis,six equal guards. Approved parent/startup cleanup/crash/fullVPN unverified. | REQ-199 |
+| Reviewer | TASK-199 REQ-199 same-agent review checked Implementation Quality Contract,actual source/diff and all four final native receipts. Fits user continuous monitored development and focused saves. Confirmed product defect came from native read contract absent in fake Reader;fixed one expression,kept native4096 and8192 total limits,old20 assertions and exact capsule dependency update. Considered the obvious better alternative: a smaller, simpler chunk cap is used instead of weakening NativeReadPipe or enlarging limits;dedicated strict fixture/real guard probe exposes the missed integration contract. Accepted normal closure and three parked faults keep core suspended until original core retirement,then original worker/query before pins. Counterexamples:wrong types/run/hold,extra protocol/unknown closure or absent quarantine cannot become success. Current source128/SDK89 changes exactly three approved hashes;old125/87/frozen/history unchanged. First failed native cohort is not erased or promoted:local coordinator1 observed,remote original retirement unknown,bounded diagnosis and six guards retained,no PID adoption/retry. Residual need:approved product parent must handle pre-prepared failures and original no-ack proof,independent absence and crash ordering;no installed89/traffic/fullVPN or global killswitch claim. All current original test processes observed ended. No separate supervisor or subagent;independent review absent. | REQ-199 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -18205,4 +18205,168 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-198 fixed durable UDP worker and capsule source: REQ-198 fixed prepare/ack/Add/ready/q protocol,active uncertainty quarantine,exact22-source capsule,tests and docs;source component only; verified: fixture-only:36 product+4 QA and combined290 exit0/no skips. source-only:source128/SDK89/old87/old100/copied86/history/executed copies/cold import0effects/builder11/entry5/Ruff5/syntax/diff/208links pass;original test processes observed exited,failures preserved; gate: pass
 - Covers: REQ-198
+
+### 2026-12-15T16:47:21+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r986-20261215164721: same-scope TASK198 committed8c22ebf;continue native fixed UDP worker/capsule and active fault quarantine
+
+### 2026-12-15T16:47:22+00:00 - requirement-add
+
+- Detail: REQ-199: Actual fixed22-source UDP worker/capsule normal and active EOF/timeout/invalid quarantine with original core retirement before policy/absence/pin release
+- Covers: REQ-199
+
+### 2026-12-15T16:47:26+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T16:47:27+00:00 - role-planner
+
+- Detail: Planned REQ-199 TASK-199 requirements and acceptance matrix under confirmed MB-4. Controlled Exploration selects exact product198 capsule/BOOTSTRAP/main on approved31411,reusing197 original Stage/core/Job/query/pin harness instead of inline worker code or fake source proof. Five QA/audit/docs files,source128/SDK89/old sources/copies/history exact. Four cases:normal q plus held-core EOF,1000ms timeout and invalid control;require redacted error then original worker still live and SQLactive before core retirement,then original core before force/independent absence and44/21/98pins,twelve old92/41guards. Record source/frame/strict schemas/models/observed coordinator/cleanup and localcommit. Same-agent;No separate supervisor or subagent. No approved product parent,parent crash safety,installed89,traffic or fullVPN claim.
+- Covers: REQ-199
+
+### 2026-12-15T16:47:29+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r990-20261215164729
+
+### 2026-12-15T16:47:30+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-199; ready_output=continuous-hardening-r990-20261215164729
+
+### 2026-12-15T16:48:03+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r990-20261215164803 for TASK-199
+
+### 2026-12-15T16:48:04+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r990-20261215164804: agent owns TASK-199
+
+### 2026-12-15T16:48:05+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r990-20261215164805 for TASK-199
+
+### 2026-12-15T16:51:44+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r990-20261215165143 for TASK-199
+
+### 2026-12-15T16:51:44+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-199: .idea-to-code/continuous-hardening/artifacts/qa_task199_native_udp_worker.py
+
+### 2026-12-15T16:58:02+00:00 - record-F
+
+- Detail: F-199-native-read-contract: Confirmed source defect: worker _startup requests8193 from NativeReadPipe.read which only permits1..4096. Real adapter method with uninitialized stream guard refuses before any native call; build/task199-plan/probe_read_contract.py and read-contract-before.json preserve deterministic before evidence. Existing fake Reader omitted adapter limit. Native cohort task199-stage-039c7a8d0d original coordinator47020 exit1 observed,log task199-native-1797353606357.log closed; prepared validation saw fixed error before ack, no Add authorized. Failed parent cleanup requires prepared policy and refused before worker retirement receipt; original core/worker/Job/pin retirement is unknown,not success. All six available old92/41 before/after/finally maps retained and equal; no saved PID/adoption/close retry/old cleanup. Source/script/capsule bytes retained. Bounded diagnosis: deterministic startup refusal precedes writer and Add,core was created suspended before any resume; no original live handle remains after coordinator, so retirement is not retroactively claimed. Continue only fresh owned cohorts after scoped source/test/capsule repair and acceptance.
+- Covers: REQ-199
+
+### 2026-12-15T16:58:13+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r990-20261215165813: scope-correction F199 confirmed product startup8193 exceeds native adapter4096;expand current TASK199 scoped repair
+
+### 2026-12-15T16:59:47+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T16:59:48+00:00 - role-planner
+
+- Detail: Planned revised REQ-199 TASK-199 requirements,acceptance matrix and Controlled Exploration for confirmed F199 startup read-contract defect. Ten scoped files:existing QA/audit/docs plus worker/test/capsule and two current docs. Keep native adapter4096 unchanged;worker min4096 reads within8192 request,strict reader fixture,old20 bodies and one fragmented/oversize case. Only worker/capsule/test hashes advance from accepted198;source128/SDK89/other87 SDK/frozen86/history exact. Preserve failed native cohort and six equal guards;old original retirement unknown,no old adoption/retry. QA source baseline advances explicitly,case input saved before RPC,then fresh four native normal/EOF/timeout/invalid cases and twelve guards. Same-agent;No separate supervisor or subagent. No approved product parent/crash/fullVPN acceptance.
+- Covers: REQ-199
+
+### 2026-12-15T16:59:50+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r993-20261215165950
+
+### 2026-12-15T16:59:51+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-199; ready_output=continuous-hardening-r993-20261215165950
+
+### 2026-12-15T17:00:21+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T17:00:21+00:00 - role-planner
+
+- Detail: Planned REQ-199 TASK-199 revised requirements/acceptance matrix and Controlled Exploration for F199 native startup8193 versus4096 contract defect. Ten scoped files;explicit worker/capsule/test hash advances only,source128/SDK89 counts unchanged,other125 selections/old87SDK/copies/history exact. Keep adapterlimit4096 and8192 totalrequest,worker bounded chunks,strict Reader,old20 bodies and one new fragmented/oversize case,exact capsule worker hash dependency. Preserve first failed cohort/coordinator1/six equal guards and unknown original retirement,no adoption/retry. QA199 uses pinned198 baseline with explicit advances and saves case inputs,then fresh four native cases and twelve guards. Same-agent;No separate supervisor or subagent. Product parent/crash/fullVPN remain open.
+- Covers: REQ-199
+
+### 2026-12-15T17:00:23+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r996-20261215170023
+
+### 2026-12-15T17:00:24+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-199; ready_output=continuous-hardening-r996-20261215170023
+
+### 2026-12-15T17:01:01+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r996-20261215170101 for TASK-199
+
+### 2026-12-15T17:01:02+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r996-20261215170102: agent owns TASK-199
+
+### 2026-12-15T17:01:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r996-20261215170103 for TASK-199
+
+### 2026-12-15T17:01:41+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r996-20261215170141 for TASK-199
+
+### 2026-12-15T17:01:41+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-199: clients/desktop/maskproxy_device/windows_wfp_udp_capsule.py, clients/desktop/maskproxy_device/windows_wfp_udp_worker.py, clients/desktop/test_windows_wfp_udp_worker.py
+
+### 2026-12-15T17:03:14+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r996-20261215170314 for TASK-199
+
+### 2026-12-15T17:03:15+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-199: .idea-to-code/continuous-hardening/artifacts/qa_task199_native_udp_worker.py
+
+### 2026-12-15T17:06:27+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r996-20261215170627 for TASK-199
+
+### 2026-12-15T17:06:27+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-199: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-fixed-udp-worker-native.md, docs/windows-fixed-udp-worker.md
+
+### 2026-12-15T17:07:42+00:00 - record-V
+
+- Detail: V-199-native-worker-fixed: real-product-path: final task199-stage-3bb28f001d original coordinator44708 exit0 observed/log build/task199-native-fixed-1797354281052.log closed. Actual product22-source capsule70486bytes/main normal,EOF,1000ms timeout,invalid input pass. Filter IDs72275..72278,normalSQL3 versus three active1/no closure. Faults show original worker live/core suspended/no resume/21 pins and identical DB through core then forced Job retirement; elapsed32/1023/30ms. Each independent179 query absent on first attempt before44/21/98 pins;all12 old92/41guard maps exact,123spacechecks/minfree>=1736888320 above256MiB. source-only:23 models,source128/SDK89,explicit worker/capsule/test hashes,other125/old87/copied86/history/four scripts/frame/case inputs exact,old20 worker method bodies preserved;291 regressions/builder11/entry5/Ruff4/format/diff/152links pass. First failed cohort and unknown original retirement remain recorded,not retroactive success. QA12ac9d523dcff5f7aecad7db3205db9e0ba44a41b937d03cdd64a684516591e1;audit658398082055389c7a6ffea1c4f1dbbf9ba8c006f71736cdc4abb46f4e25b3c8. Approved product parent/startup failure/crash/fullVPN pending.
+- Covers: REQ-199
+
+### 2026-12-15T17:08:21+00:00 - role-implementer
+
+- Detail: Implemented TASK-199 REQ-199 ten scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r996-20261215170023; PRE_EDIT_OK_ID continuous-hardening-preedit-r996-20261215170627. Confirmed F199 startup8193/adapter4096 repaired with one min4096 expression,strict Reader and one new regression;all20 old methods intact,only capsule worker hash/length update. QA now pins accepted198 baseline with three explicit hash advances,records public case inputs and actual22-source product bootstrap/main. Four native normal/EOF/timeout/invalid receipts and five docs retained. Source128/SDK89 counts unchanged,other125/old87/metadata/roots/frozen86/history exact. Original failed cohort and unknown retirement remain explicit;no old adoption or cleanup.
+- Covers: REQ-199
+
+### 2026-12-15T17:08:22+00:00 - role-validator
+
+- Detail: Validated TASK-199 REQ-199. real-product-path: task199-stage-3bb28f001d original coordinator44708 exit0 observed,log closed;four exact product22-source worker cases pass actual filters72275..72278,normal3 versus faultactive1,live worker/suspended unresumed core/21pins before retirement,core then force/independent absence before44/21/98pins,all12 old92/41guards. Receipts12278/12297/12302/12300 below16KiB,each123spacechecks/minfree>=1736888320. source-only:23 models,explicit three hash advances/source128/SDK89/other125/old87/copied86/history/four scripts/capsule70486bytes/caseinputs/old20 methods exact;291 regressions/builder11/entry5/Ruff4/format/diff/152links pass. Actual NativeReadPipe guard before-native defect probe and failed first cohort preserved;its original retirement remains unknown with bounded no-ack/no-Add diagnosis,six equal guards. Approved parent/startup cleanup/crash/fullVPN unverified.
+- Covers: REQ-199
+
+### 2026-12-15T17:08:23+00:00 - role-reviewer
+
+- Detail: TASK-199 REQ-199 same-agent review checked Implementation Quality Contract,actual source/diff and all four final native receipts. Fits user continuous monitored development and focused saves. Confirmed product defect came from native read contract absent in fake Reader;fixed one expression,kept native4096 and8192 total limits,old20 assertions and exact capsule dependency update. Considered the obvious better alternative: a smaller, simpler chunk cap is used instead of weakening NativeReadPipe or enlarging limits;dedicated strict fixture/real guard probe exposes the missed integration contract. Accepted normal closure and three parked faults keep core suspended until original core retirement,then original worker/query before pins. Counterexamples:wrong types/run/hold,extra protocol/unknown closure or absent quarantine cannot become success. Current source128/SDK89 changes exactly three approved hashes;old125/87/frozen/history unchanged. First failed native cohort is not erased or promoted:local coordinator1 observed,remote original retirement unknown,bounded diagnosis and six guards retained,no PID adoption/retry. Residual need:approved product parent must handle pre-prepared failures and original no-ack proof,independent absence and crash ordering;no installed89/traffic/fullVPN or global killswitch claim. All current original test processes observed ended. No separate supervisor or subagent;independent review absent.
+- Covers: REQ-199
+
+## TASK-199 native fixed UDP worker and startup read-contract repair (gate: pass)
+
+- Timestamp: 2026-12-15T17:08:23+00:00
+- Delivered: REQ-199 one-expression worker repair,strict adapter regression/exact capsule update and four actual product worker quarantine cases;component acceptance with failed-history boundary
+- Verified: real-product-path: original coordinator0,four actual product cases,normal3/faultactive1,core before worker/absence before44/21/98pins,twelve guards pass. source-only:23 models/291 regressions/builder11/entry5/source128/SDK89/three advances/other125/old87/copies/history/Ruff/diff/152links pass;first failed remote retirement unknown with bounded recorded diagnosis,not accepted
+- Next: Create focused localcommit,then approved product parent and independent absence/startup-failure original retirement/crash ordering;keep public gate/fullVPN/MB5 open
+- Covers: REQ-199
+
+### Verification - TASK-199 native fixed UDP worker and startup read-contract repair (gate: pass)
+
+- Timestamp: 2026-12-15T17:08:23+00:00
+- Verified: real-product-path: original coordinator0,four actual product cases,normal3/faultactive1,core before worker/absence before44/21/98pins,twelve guards pass. source-only:23 models/291 regressions/builder11/entry5/source128/SDK89/three advances/other125/old87/copies/history/Ruff/diff/152links pass;first failed remote retirement unknown with bounded recorded diagnosis,not accepted
+- Covers: REQ-199
+
+### 2026-12-15T17:08:24+00:00 - checkpoint
+
+- Detail: TASK-199 native fixed UDP worker and startup read-contract repair: REQ-199 one-expression worker repair,strict adapter regression/exact capsule update and four actual product worker quarantine cases;component acceptance with failed-history boundary; verified: real-product-path: original coordinator0,four actual product cases,normal3/faultactive1,core before worker/absence before44/21/98pins,twelve guards pass. source-only:23 models/291 regressions/builder11/entry5/source128/SDK89/three advances/other125/old87/copies/history/Ruff/diff/152links pass;first failed remote retirement unknown with bounded recorded diagnosis,not accepted; gate: pass
+- Covers: REQ-199
 

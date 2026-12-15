@@ -1,11 +1,11 @@
 # 桌面设备工具
 
 > Latest accepted installed snapshot: dev22 / SDK84, TASK188 Windows17/Linux14 and TASK189 Stage lifecycle.
-> Current unpackaged TASK198 SDK89/source128 adds fixed UDP worker/capsule with active uncertainty quarantine.
-> TASK197 actual durable writer lifecycle passes for unchanged writer dependencies; TASK198 worker/capsule has source/fixture acceptance only.
-> Approved product parent, native new worker, installation89, parent crash ordering and full VPN/MB-4 remain incomplete.
+> Current unpackaged TASK199 SDK89/source128 repairs the fixed UDP worker single-read limit.
+> TASK197 native writer and TASK199 exact22-source worker/capsule normal plus EOF/timeout/invalid quarantine pass.
+> First failed199 original retirement remains unknown; approved product parent/startup cleanup, installation89, parent crash ordering and full VPN/MB-4 remain incomplete.
 > Historical notes below retain their original scope.
-> See [dev22 installation evidence](desktop-package-dev22.md), [native writer](windows-durable-udp-writer-native.md) and [fixed worker](windows-fixed-udp-worker.md).
+> See [dev22 installation evidence](desktop-package-dev22.md) and [native fixed worker](windows-fixed-udp-worker-native.md).
 
 TASK180 / REQ180 工作源码新增纯数据UdpBlockCandidate，固定程序路径/预期哈希/
 IPv4 UDP四条件及动态BLOCK，严格4096字节规范重放；17项测试/4项QA/11项构建

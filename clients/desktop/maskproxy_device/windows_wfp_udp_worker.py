@@ -95,7 +95,7 @@ def _startup(reader):
     data = bytearray()
     until = time.monotonic() + 5
     while time.monotonic() < until:
-        raw = reader.read(MAX_REQUEST + 1 - len(data))
+        raw = reader.read(min(4096, MAX_REQUEST + 1 - len(data)))
         if raw is None:
             time.sleep(0.005)
             continue
