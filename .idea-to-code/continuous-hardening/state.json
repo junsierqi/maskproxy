@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T07:33:39+00:00",
+  "updated_at_utc": "2026-12-15T08:02:55+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r867-20261215073057",
-  "exploration_output_plan_revision": 867,
-  "exploration_output_at_utc": "2026-12-15T07:30:57+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r871-20261215074817",
+  "exploration_output_plan_revision": 871,
+  "exploration_output_at_utc": "2026-12-15T07:48:17+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r867-20261215073057",
-  "ready_task_output_plan_revision": 867,
-  "ready_task_output_at_utc": "2026-12-15T07:30:57+00:00",
-  "current_focus": "MB4 incomplete; TASK176 localrollbackbaseline saved, nextcurrentproductionpathgap exploration",
-  "next_gate": "Inspectproductionclienttransport/authorization integration withoutreactivatingunsafehostnetworking; preservefrozen82/173source untilnewscopedversion or repair",
+  "ready_task_output_id": "continuous-hardening-r871-20261215074817",
+  "ready_task_output_plan_revision": 871,
+  "ready_task_output_at_utc": "2026-12-15T07:48:17+00:00",
+  "current_focus": "MB4 incomplete, TASK177 sourcefixaccepted; newdev21installedreleasepending",
+  "next_gate": "Pinnew103source and controlledmetadata/old82copiedhistory, freeze83 and verifyactualinstalledgate withsameoriginalsecurity/resourceconstraints",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2093,6 +2093,18 @@
       "covers": [
         "REQ-176"
       ]
+    },
+    {
+      "name": "TASK-177 Windows public network activation gated in dev21 source",
+      "timestamp_utc": "2026-12-15T08:02:55+00:00",
+      "event_sequence": 2915,
+      "delivered": "REQ177 stableWindowsconnect_recoverpreflightbeforestate/locks, preservedLinuxnonnetwork, dev21source81 andexplicit18legacyWindowscompositionplatformskips, source/nativeproof/docs",
+      "verified": "source-only:10gate28pureController34relay24UDP11builder6QA models0skip, scopedRuffformat/rootPS_Bashsyntax/gitdiffcheck/source103SDK81/old82copiedarchiveshistory/narrowAST/Linuxremainingbodies/18legacyassertionsunchanged/CRLF/196links pass. fixture-only actual2c686d81d9 originalcoordinator0, Windows4CLI2SDKpolicyrefusals/0DLL_socket_Popenattempts/signalsrestored, fixedembeddedcontrollerbf1c3+old80deps, child0normalJobbefore93pins/header8925; old92_41successandfailedexact. Failed248/newgenerateddefinitiontest preserved, nooldinstalleddev21/fullVPN/hardwareHOLD/169retirement claim.",
+      "next": "Create focused reviewedlocalcommit then TASK178 immutable dev21SDK81/package83 andactualfreshinstalledWindowsgate/Linuxcomponentverification beforefurtherintegration",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-177"
+      ]
     }
   ],
   "blocks": [
@@ -3350,10 +3362,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T07:30:28+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-177",
+      "description": "MB4 public Windows connect/recover must reject before Controllerconstruction/locks/state/key/runtime/adapter activity until strategy1 lifecycle is integrated. No environment/CLI bypass. SDK methods also gate beforeattrs. PreserveLinux andnonnetworkcommands; advance developmentversiondev21, preserveold82copied/archive/installedsources, explicitlegacyWindowscomposition skips and meaningfulpositive/negative/source/nativeCLI evidence; commitreviewedfix.",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T07:45:05+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 867,
-  "event_sequence": 2902,
+  "plan_revision": 871,
+  "event_sequence": 2916,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -5890,6 +5909,16 @@
           "REQ-176"
         ],
         "plan_revision": 867
+      },
+      {
+        "timestamp_utc": "2026-12-15T07:48:13+00:00",
+        "event_sequence": 2905,
+        "role": "planner",
+        "evidence": "TASK-177 REQ-177 requirements acceptance matrix/fourteenfile plan: source Controller clearjournal stillreacheslegacyTAP/fullsnapshot path, no strategy1readinessgate. ChoosefixedWindowsCLIbeforeconstructor andSDKbeforelocks guard, no bypass. Advanceonlycurrentcontroller/README/pyproject dev21source, preserveoldcopied82/archive/installed80/other79SDK; dedicatedfreshstate/Linuxfakepositives/AST/nativeWin13embeddedcode guardproof and93pins/92_41finally, explicit18legacyWindowscompositionskip notweakeningLinuxassertions. Reviewthenfocusedlocalcommit and178newinstalledrelease planned.",
+        "covers": [
+          "REQ-177"
+        ],
+        "plan_revision": 871
       }
     ],
     "implementer": [
@@ -7893,6 +7922,16 @@
           "REQ-176"
         ],
         "plan_revision": 867
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:02:51+00:00",
+        "event_sequence": 2912,
+        "role": "implementer",
+        "evidence": "TASK-177 REQ-177 READY_TASK_OUTPUT_ID continuous-hardening-r871-20261215074817; PRE_EDIT_OK_ID continuous-hardening-preedit-r871-20261215074919. Implemented fourteen scoped files: Controller platform policy helper andthreeentrypreflights, stableEnglisherror; added ten dedicated tests, dev21 metadata/README,18explicitWindowslegacydecorators/two rootentries andnewQA/audit/externaldocs. PreservedCRLF/old82copiedarchives/installed80/other79SDK/173relay. Created actualfixednewcontrollerembeddedoriginalJob with93pins andold80dependencies; repaired only QAGitpath/missingimport/generateddefinitioncoverage. No fullVPN/installedrelease/coreactivation/push.",
+        "covers": [
+          "REQ-177"
+        ],
+        "plan_revision": 871
       }
     ],
     "validator": [
@@ -9685,6 +9724,16 @@
           "REQ-176"
         ],
         "plan_revision": 867
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:02:52+00:00",
+        "event_sequence": 2913,
+        "role": "validator",
+        "evidence": "TASK-177 REQ-177 source-only ran test_windows_controller_gate.py10, test_controller.py TapStatusDispatchTests CoreStopTests LoopTests28, oldrelay34/UDP24/builders11 allpass0skip. Legacy18Windowsnetworkcompositioncases explicitlyplatformskip, notexecutedfullsuite/hardwareHOLD. Ran qa_task177_windows_gate.py --self-test6models0skip andscopedRuff/format/rootPS_Bashsyntax/gitdiffcheck pass. Ran build/task177-final-check.py source103/SDK81/old82copiesarchives/history/controlledmetadata/oldCRLF/narrowControllerAST/Linuxsame/18originalmethodassertionsunchanged/exactexecutedLF_AST3/196links pass. fixture-only2c686d81d9 monitoredoriginalcoordinator0: actualWindowsCLI4/API2stablepolicyrefusals, afterimportDLL_socket_POpenattempt0/signalsrestored, embeddednewcontrollerbf1c3 withold80dependencies, originalchild0normalJob before93pins/header8925. Old92_41bothsuccessandfailedfinallyexact, noinstalleddev21/controllerfullVPN orold169retirement proof.",
+        "covers": [
+          "REQ-177"
+        ],
+        "plan_revision": 871
       }
     ],
     "reviewer": [
@@ -11447,6 +11496,16 @@
           "REQ-176"
         ],
         "plan_revision": 867
+      },
+      {
+        "timestamp_utc": "2026-12-15T08:02:53+00:00",
+        "event_sequence": 2914,
+        "role": "reviewer",
+        "evidence": "TASK-177 REQ-177 same-agent review by root, no independent reviewer. Checked Implementation Quality Contract/14file scope/fresh-statecounterexample/guardbeforeconstructor_andlocks/noenvbypass andprivacy. Considered the obvious better alternative: a smaller, simpler fixedthreecallpublicgate over activatingunfinishednetworkcomponents or addingunsafeoptinflags; selected. Registration/status/help/TAPinspection/Linuxpositivefake dispatch andASTremainingbodies preserved,18Windowslegacycompositions explicitnotfakepassed, applicable28pureoldmodels unchanged. Olddev20copied82/archive/installed80 remainimmutable, onlyauthorizedcurrentcontroller/README/pyproject newdev21; oldcurrentbytefacts expectedrefuse, stagedembeddednativeproof notinstalledfix. Actual4CLI2SDK/0effects/originalJob93pins/old92_41 andsource10+6models meaningful; QAsourcefailures preserved andnewgenerateddefinitionmodelcatchesmissingimports. Sourceandinstalledboundary prominent, properfuture178actualdev21installation needed. Approvedfocusedlocalcommit after exactstage/secret/indexchecks, fullMB4/recovery/protocols remain.",
+        "covers": [
+          "REQ-177"
+        ],
+        "plan_revision": 871
       }
     ],
     "closer": []
@@ -11454,22 +11513,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 2892,
+  "exploration_output_event_sequence": 2906,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 2893,
+  "ready_task_output_event_sequence": 2907,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r794-20261214235744",
-      "timestamp_utc": "2026-12-14T23:57:44+00:00",
-      "plan_revision": 794,
-      "event_sequence": 2638,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-164"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r799-20261215001713",
       "timestamp_utc": "2026-12-15T00:17:13+00:00",
@@ -11678,15 +11726,26 @@
         "TASK-176"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r871-20261215074817",
+      "timestamp_utc": "2026-12-15T07:48:17+00:00",
+      "plan_revision": 871,
+      "event_sequence": 2907,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-177"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-176",
-  "current_task_entered_at_utc": "2026-12-15T07:31:00+00:00",
-  "current_task_event_sequence": 2894,
-  "current_task_ready_output_id": "continuous-hardening-r867-20261215073057",
+  "current_task_id": "TASK-177",
+  "current_task_entered_at_utc": "2026-12-15T07:48:19+00:00",
+  "current_task_event_sequence": 2908,
+  "current_task_ready_output_id": "continuous-hardening-r871-20261215074817",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T07:33:39+00:00",
-  "current_task_closure_event_sequence": 2902,
+  "current_task_closed_at_utc": "2026-12-15T08:02:55+00:00",
+  "current_task_closure_event_sequence": 2916,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -13477,22 +13536,43 @@
       "event_sequence": 2902,
       "entry_event_sequence": 2894,
       "ready_task_output_id": "continuous-hardening-r867-20261215073057"
+    },
+    {
+      "task_id": "TASK-177",
+      "status": "verified",
+      "reason": "checkpoint TASK-177 Windows public network activation gated in dev21 source: REQ177 stableWindowsconnect_recoverpreflightbeforestate/locks, preservedLinuxnonnetwork, dev21source81 andexplicit18legacyWindowscompositionplatformskips, source/nativeproof/docs",
+      "next": "Create focused reviewedlocalcommit then TASK178 immutable dev21SDK81/package83 andactualfreshinstalledWindowsgate/Linuxcomponentverification beforefurtherintegration",
+      "timestamp_utc": "2026-12-15T08:02:55+00:00",
+      "event_sequence": 2916,
+      "entry_event_sequence": 2908,
+      "ready_task_output_id": "continuous-hardening-r871-20261215074817"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r867-20261215073146",
-  "pre_edit_plan_revision": 867,
-  "pre_edit_at_utc": "2026-12-15T07:31:46+00:00",
-  "pre_edit_event_sequence": 2897,
-  "pre_edit_task_id": "TASK-176",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r871-20261215074919",
+  "pre_edit_plan_revision": 871,
+  "pre_edit_at_utc": "2026-12-15T07:49:19+00:00",
+  "pre_edit_event_sequence": 2911,
+  "pre_edit_task_id": "TASK-177",
   "pre_edit_files": [
-    ".gitattributes",
-    "AGENTS.md",
-    "docs/development-rules.md"
+    "clients/desktop/maskproxy_device/controller.py",
+    "clients/desktop/test_windows_controller_gate.py",
+    "clients/desktop/test_controller.py",
+    "clients/desktop/pyproject.toml",
+    "clients/desktop/README.md",
+    "scripts/check.ps1",
+    "scripts/check.sh",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task177_windows_gate.py",
+    ".idea-to-code/continuous-hardening/artifacts/task177-windows-gate-audit.json",
+    "docs/windows-controller-policy-gate.md",
+    "docs/device-client.md",
+    "docs/development.md",
+    "docs/security.md",
+    "docs/windows-network-execution.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r867-20261215073057",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r867-20261215073057",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r871-20261215074817",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r871-20261215074817",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -18168,6 +18248,33 @@
       "plan_revision": 867,
       "event_sequence": 2897,
       "at_utc": "2026-12-15T07:31:46+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r871-20261215074919",
+      "task_id": "TASK-177",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/controller.py",
+        "clients/desktop/test_windows_controller_gate.py",
+        "clients/desktop/test_controller.py",
+        "clients/desktop/pyproject.toml",
+        "clients/desktop/README.md",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task177_windows_gate.py",
+        ".idea-to-code/continuous-hardening/artifacts/task177-windows-gate-audit.json",
+        "docs/windows-controller-policy-gate.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r871-20261215074817",
+      "exploration_output_id": "continuous-hardening-explore-r871-20261215074817",
+      "visible_output_id": "continuous-hardening-visible-r871-20261215074916",
+      "plan_revision": 871,
+      "event_sequence": 2911,
+      "at_utc": "2026-12-15T07:49:19+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -22412,6 +22519,32 @@
       "exploration_output_id": "continuous-hardening-explore-r867-20261215073057",
       "event_sequence": 2896,
       "acquired_at_utc": "2026-12-15T07:31:44+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r871-20261215074917",
+      "owner": "agent",
+      "task_id": "TASK-177",
+      "files": [
+        "clients/desktop/maskproxy_device/controller.py",
+        "clients/desktop/test_windows_controller_gate.py",
+        "clients/desktop/test_controller.py",
+        "clients/desktop/pyproject.toml",
+        "clients/desktop/README.md",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task177_windows_gate.py",
+        ".idea-to-code/continuous-hardening/artifacts/task177-windows-gate-audit.json",
+        "docs/windows-controller-policy-gate.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "plan_revision": 871,
+      "ready_task_output_id": "continuous-hardening-r871-20261215074817",
+      "exploration_output_id": "continuous-hardening-explore-r871-20261215074817",
+      "event_sequence": 2910,
+      "acquired_at_utc": "2026-12-15T07:49:17+00:00"
     }
   ],
   "delegation_records": [
@@ -23420,6 +23553,16 @@
       "plan_revision": 863,
       "event_sequence": 2889,
       "recorded_at_utc": "2026-12-15T07:30:26+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r867-20261215074504",
+      "classification": "new-related-scope",
+      "summary": "TASK177 fail closed on unintegrated Windows public network path",
+      "rationale": "Sourceinspection Controller.connect/recover still calllegacy TAP/fullsnapshot path when journalsclear; no strategy1 readiness gate. NewUDP/core proofs areinactivecomponents, notsafehostnetwork lifecycle. Freshprofilescanreachlegacy path, so gatebothpublicnetworkcommands/API beforestate/locks whilepreservingnonnetwork/Linux.",
+      "action": "Plan dev21 development-source fix, puregate tests/actualWindowsstagedCLI refusal andhistoricalWindowscomposition skips; preserveolddev20copied82/archive/installedbytes, editonlyenumeratedcurrentfiles, localcommit reviewednode thennewinstalledrelease scope.",
+      "plan_revision": 867,
+      "event_sequence": 2903,
+      "recorded_at_utc": "2026-12-15T07:45:04+00:00"
     }
   ],
   "scope_override_records": [
@@ -24335,7 +24478,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r867-20261215073142",
+  "visible_output_id": "continuous-hardening-visible-r871-20261215074916",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -27178,6 +27321,20 @@
       "at_utc": "2026-12-15T07:31:42+00:00",
       "assistant_body_sha256": "765abb3ef864026a998e398a5026cf0900acf3979c3d81be98cbf164af1aee09",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r871-20261215074916",
+      "task_id": "TASK-177",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r871-20261215074817",
+      "exploration_output_id": "continuous-hardening-explore-r871-20261215074817",
+      "plan_revision": 871,
+      "event_sequence": 2909,
+      "at_utc": "2026-12-15T07:49:16+00:00",
+      "assistant_body_sha256": "e5fade2024f50e149bddbc63a9e56ea314ff5be164d1f24d2c2b7b92ce33e1ea",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -27447,9 +27604,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T07:30:53+00:00",
-  "master_backlog_plan_revision": 867,
-  "master_backlog_event_sequence": 2890,
+  "master_backlog_synced_at_utc": "2026-12-15T07:48:12+00:00",
+  "master_backlog_plan_revision": 871,
+  "master_backlog_event_sequence": 2904,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -28878,6 +29035,28 @@
         "REQ-175"
       ],
       "plan_revision": 863
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:02:19+00:00",
+      "id": "F-TASK177-PUBLIC-ACTIVATION",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Confirmedsourcegap: Controller.connect/recover lackedstrategy1 readiness onclearjournals; oldpending85records werenotfreshinstallation gate. Newdev21source CLIpreflightbeforeControllerconstructor andSDKbeforelocks/attrs refuseWindowsnetworkpath. Linuxbodies/main dispatch otherwise ASTidentical. Publicunsupportedfeature18Windowslegacycompositions explicitlyskipped withLinuxassertionsunchanged, no testbypass orfakefullVPNpass. Oldcopied82/archive/installed80 preserved, currentcontroller/README/pyproject intentionallyadvance; oldcurrent82checkers nowexpectedrefuse, donotretrochangehistoricacceptance.",
+      "covers": [
+        "REQ-177"
+      ],
+      "plan_revision": 871
+    },
+    {
+      "timestamp_utc": "2026-12-15T08:02:20+00:00",
+      "id": "F-TASK177-QA-BOOTSTRAP",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Preaccepthelper firstpartialedit appliedcontroller/metadata/18decorators/PSentry thenstoppedatnonuniqueBashprefixmatchinghardwareline; fixedonlyexactBashline, preservedrawCRLF. DefaultCminiconda lackedDjango foroldpurecontroller suite, usedexistingbuildmanagerenvironment28pass. Firstremote-mode localmodel stoppedbeforeconnectbecausecleanPATHexcludedGit; useexplicitknownGitexe. Actual248c67c9cf failedchild1/no normal0proof, guards92_41finallyexact; generatedscriptomittedre. Addedre plus actualgenerateddefinition/headerexecutionmodel and typedphase/type failurediagnostic, new2c686d81d9 passed originalcoordinator0. Preserve failures/no rawerrortextretroclaim; no productguardrelaxation.",
+      "covers": [
+        "REQ-177"
+      ],
+      "plan_revision": 871
     }
   ],
   "pending_plan_update_sections": [],
@@ -29415,8 +29594,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "720f78bae1c09820ef4d6f33e0b765ff0ac3320a95da6a4d0e2b7165b8646871",
-  "ready_task_output_plan_fingerprint": "720f78bae1c09820ef4d6f33e0b765ff0ac3320a95da6a4d0e2b7165b8646871",
+  "exploration_output_plan_fingerprint": "a60973e627fcd134a79e5cb6190caeb64a6ddf69907ce9dd1cb43e5ecc9712b9",
+  "ready_task_output_plan_fingerprint": "a60973e627fcd134a79e5cb6190caeb64a6ddf69907ce9dd1cb43e5ecc9712b9",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

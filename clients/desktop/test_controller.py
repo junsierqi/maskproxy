@@ -578,6 +578,10 @@ class ControllerTests(unittest.TestCase):
         return runtime
 
     @unittest.skipIf(os.name == "nt", "Linux file-network coordination")
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_network_lock_serializes_different_profiles_and_recovery_before_any_capture(self):
         identity = self.bound()
         with self.client._network_lock():
@@ -591,6 +595,10 @@ class ControllerTests(unittest.TestCase):
         self.network_capture.assert_not_called()
 
     @unittest.skipIf(os.name == "nt", "Linux file-network coordination")
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_pending_network_record_blocks_other_profile_before_provider_or_runtime(self):
         identity = self.bound()
         intent = self.client.journal.begin("b2" * 32, network_baseline=network_baseline())
@@ -606,6 +614,10 @@ class ControllerTests(unittest.TestCase):
         self.complete_fixture_cleanup(intent)  # This model never spawned/input a core.
 
     @unittest.skipIf(os.name == "nt", "Linux file-network coordination")
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_durable_arm_precedes_configuration_eof_and_verification_follows_owned_close(self):
         identity = self.bound()
         runtime = self.runtime_fixture()
@@ -646,6 +658,10 @@ class ControllerTests(unittest.TestCase):
         self.assertIsNone(self.client.journal.load(identity))
 
     @unittest.skipIf(os.name == "nt", "Linux file-network coordination")
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_failed_arm_never_delivers_profile_input(self):
         identity = self.bound()
         runtime = self.runtime_fixture()
@@ -670,6 +686,10 @@ class ControllerTests(unittest.TestCase):
         )  # Never armed or sent any configuration.
 
     @unittest.skipIf(os.name == "nt", "Linux file-network coordination")
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_network_verify_failure_keeps_intent_and_exact_helper_owner_on_original_error(self):
         identity = self.bound()
         runtime = self.runtime_fixture()
@@ -708,6 +728,10 @@ class ControllerTests(unittest.TestCase):
             intent, children[0]
         )  # Explicit successful model verification retry.
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_network_runtime_rejection_precedes_adapter_listener_intent_and_core(self):
         identity = self.bound()
         runtime = self.runtime_fixture()
@@ -781,6 +805,10 @@ class ControllerTests(unittest.TestCase):
         self.assertEqual(result.exception.code, "session_recovery_required")
         self.complete_fixture_cleanup(intent)
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_connect_requires_saved_binding_before_runtime_or_provider(self):
         value = self.initialized()
         with patch("maskproxy_device.controller.ApprovedRuntime") as runtime:
@@ -790,6 +818,10 @@ class ControllerTests(unittest.TestCase):
             runtime.assert_not_called()
         self.provider.open.assert_not_called()
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_actual_child_cleanup_precedes_fixture_runtime_pin_release_on_original_error(self):
         identity = self.bound()
         runtime = self.runtime_fixture()
@@ -831,6 +863,10 @@ class ControllerTests(unittest.TestCase):
         self.assertEqual(order, ["tickets"] if os.name == "nt" else ["dns", "tickets"])
 
     @unittest.skipIf(os.name == "nt", "Windows does not subscribe to Linux DNS results")
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_dns_subscription_failure_precedes_tickets_and_retains_original_cleanup(self):
         identity = self.bound()
         runtime, stream = self.runtime_fixture(), Mock()
@@ -853,6 +889,10 @@ class ControllerTests(unittest.TestCase):
         self.assertTrue(runtime.closed)
         self.assertIsNone(self.client.journal.load(identity))
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_cleanup_failure_retains_actual_child_runtime_and_durable_intent(self):
         identity = self.bound()
         runtime = self.runtime_fixture()
@@ -891,6 +931,10 @@ class ControllerTests(unittest.TestCase):
             runtime.close()
             watch.close()
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_worker_cleanup_failure_closes_actual_core_but_retains_pins_intent_and_owner(self):
         identity = self.bound()
         model, factory = self.adapter_model(identity)
@@ -948,6 +992,10 @@ class ControllerTests(unittest.TestCase):
             runtime.close()
             captured[1].close()
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_dead_ticket_thread_with_live_helper_retains_actual_core_cleanup_resources(self):
         import time
 
@@ -1038,6 +1086,10 @@ class ControllerTests(unittest.TestCase):
         self.assertEqual(selected, [*base, "--dev-node", guid])
         self.assertIn("--disable-dco", selected)
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_adapter_composition_closes_actual_core_before_device_and_runtime_pins(self):
         identity = self.bound()
         model, factory = self.adapter_model(identity)
@@ -1082,6 +1134,10 @@ class ControllerTests(unittest.TestCase):
             self.assertIsNone(self.client.journal.load(identity))
         self.assertIsNone(self.client.adapters.load(identity))
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_uncertain_core_retains_adapter_runtime_and_session_until_exact_retry(self):
         identity = self.bound()
         model, factory = self.adapter_model(identity)
@@ -1124,6 +1180,10 @@ class ControllerTests(unittest.TestCase):
             runtime.close()
             self.complete_fixture_cleanup(self.client.journal.load(identity), child)
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_adapter_close_failure_retains_intent_and_pins_after_actual_core_exit(self):
         identity = self.bound()
         model, factory = self.adapter_model(identity)
@@ -1193,6 +1253,10 @@ class ControllerTests(unittest.TestCase):
         finally:
             adapter.close()
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_core_recovery_failure_never_starts_adapter_recovery(self):
         identity = self.bound()
         original = ClientError("session_spawn_uncertain", "Explicit fixture uncertainty")
@@ -1209,6 +1273,10 @@ class ControllerTests(unittest.TestCase):
         self.assertIs(result.exception, original)
         factory.assert_not_called()
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_adapter_helper_cleanup_owner_is_never_adopted_as_the_vpn_core(self):
         identity = self.bound()
         helper = GuardedProcess(child_fixture.command("block", self.root))
@@ -1252,6 +1320,10 @@ class ControllerTests(unittest.TestCase):
                 adapter.close()
             runtime.close()
 
+    @unittest.skipIf(
+        os.name == "nt",
+        "Windows network policy is gated; historical composition remains Linux-only",
+    )
     def test_adapter_only_dead_creator_recovery_retires_exact_model_device(self):
         import test_windows_adapter as adapter_tests
 

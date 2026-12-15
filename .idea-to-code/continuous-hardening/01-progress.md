@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 incomplete; TASK176 localrollbackbaseline saved, nextcurrentproductionpathgap exploration
-- Next gate: Inspectproductionclienttransport/authorization integration withoutreactivatingunsafehostnetworking; preservefrozen82/173source untilnewscopedversion or repair
+- Current focus: MB4 incomplete, TASK177 sourcefixaccepted; newdev21installedreleasepending
+- Next gate: Pinnew103source and controlledmetadata/old82copiedhistory, freeze83 and verifyactualinstalledgate withsameoriginalsecurity/resourceconstraints
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-176 REQ-176 requirements and acceptance matrix/threepolicyfiles plan, explicituserlocalcommit+monitorinstructions. Sourceevidence .gitattributes normalizesoldCRLFfrozen82, zeroGithistory/currentidentity and405safeallowlistscan0findings. Preserve -text rawbytes; currentincompletebaselineexactfilelist/indexblobchecks/secret/pathreview/localcommit withoutignoredartifacts/push, no newnativecheck orfullacceptance. Existing175models/core andoriginalclosures evidence, policy/runtimeboundaries planned. | REQ-176 |
-| Implementer | TASK-176 REQ-176 READY_TASK_OUTPUT_ID continuous-hardening-r867-20261215073057; PRE_EDIT_OK_ID continuous-hardening-preedit-r867-20261215073146. Implemented only.gitattributes/AGENTS/developmentrules: -text preserves rawbytes withtextdiff, persistentuser originaltestmonitoring andreviewedimportantnode localcommits. Explicitallowlist405source/docs/ledger candidates staged viaNULpathspec, excludedlocal/ignoredartifacts/build/privatecontexts. No app/frozen82/173source edits, newnativeexecution/push/globalidentity changes. | REQ-176 |
-| Validator | TASK-176 REQ-176 source-only ran build/task175-final-check.py fullscoped175source/realreceipts/frozen82/history/source173/89links pass; check-attr textunset/eolunspecified onoldCRLFfrozeninputs. Ran git_candidates.py405paths12930732bytes/privatepassword_PEM_contextpatterns0/excludedlocal. Ran stage_and_verify.py --stage: actual405Gitindexblobs readvia cat-file batch allbyteequalworktree/currentSHA256, no forbiddensecretpattern andno ignoredartifacts. Actualscopedpolicy gitdiff --check withcr-at-eol pass; exactthreepolicychanges inspected. No fullrootnativecheckrerun orallprojectacceptance claim. Localcommit awaits same-agentreview/finalstageledgerrefresh, existingconfiguredidentitynochange. | REQ-176 |
-| Reviewer | TASK-176 REQ-176 same-agent review by root, no independent reviewer. Checked Implementation Quality Contract/userexplicitcommit+monitorrequest/threepolicyfile scope. Considered the obvious better alternative: a smaller, simpler -text policy plus exactallowlist/indexparity over massreformatting frozeninputs or blindgitaddall/forceignoredartifacts; selected. All405actualblobs currentlybyteequal; onlyknownpatterns scanned not universalabsenceofsecrets, manualsource/pathreview excludesunrelatedlocal/build/data/.env/rawartifacts. Existingfrozen82/173history and175proofs unchanged; baseline labeledcurrentincompletedevelopment, notproductionrelease orfullVPN. No pushauthorized, localcheckpointnotremotebackup, ignoredraw/privateQA notpartofGitclone. Approve userauthorized initiallocalbaseline afterrefreshingonlyrolechangedledgerfiles/repeatingindexparity, then recordactualcommit/checkpoint andcontinueMB4; no sourcechange ornativeoperation needed. | REQ-176 |
+| Planner | TASK-177 REQ-177 requirements acceptance matrix/fourteenfile plan: source Controller clearjournal stillreacheslegacyTAP/fullsnapshot path, no strategy1readinessgate. ChoosefixedWindowsCLIbeforeconstructor andSDKbeforelocks guard, no bypass. Advanceonlycurrentcontroller/README/pyproject dev21source, preserveoldcopied82/archive/installed80/other79SDK; dedicatedfreshstate/Linuxfakepositives/AST/nativeWin13embeddedcode guardproof and93pins/92_41finally, explicit18legacyWindowscompositionskip notweakeningLinuxassertions. Reviewthenfocusedlocalcommit and178newinstalledrelease planned. | REQ-177 |
+| Implementer | TASK-177 REQ-177 READY_TASK_OUTPUT_ID continuous-hardening-r871-20261215074817; PRE_EDIT_OK_ID continuous-hardening-preedit-r871-20261215074919. Implemented fourteen scoped files: Controller platform policy helper andthreeentrypreflights, stableEnglisherror; added ten dedicated tests, dev21 metadata/README,18explicitWindowslegacydecorators/two rootentries andnewQA/audit/externaldocs. PreservedCRLF/old82copiedarchives/installed80/other79SDK/173relay. Created actualfixednewcontrollerembeddedoriginalJob with93pins andold80dependencies; repaired only QAGitpath/missingimport/generateddefinitioncoverage. No fullVPN/installedrelease/coreactivation/push. | REQ-177 |
+| Validator | TASK-177 REQ-177 source-only ran test_windows_controller_gate.py10, test_controller.py TapStatusDispatchTests CoreStopTests LoopTests28, oldrelay34/UDP24/builders11 allpass0skip. Legacy18Windowsnetworkcompositioncases explicitlyplatformskip, notexecutedfullsuite/hardwareHOLD. Ran qa_task177_windows_gate.py --self-test6models0skip andscopedRuff/format/rootPS_Bashsyntax/gitdiffcheck pass. Ran build/task177-final-check.py source103/SDK81/old82copiesarchives/history/controlledmetadata/oldCRLF/narrowControllerAST/Linuxsame/18originalmethodassertionsunchanged/exactexecutedLF_AST3/196links pass. fixture-only2c686d81d9 monitoredoriginalcoordinator0: actualWindowsCLI4/API2stablepolicyrefusals, afterimportDLL_socket_POpenattempt0/signalsrestored, embeddednewcontrollerbf1c3 withold80dependencies, originalchild0normalJob before93pins/header8925. Old92_41bothsuccessandfailedfinallyexact, noinstalleddev21/controllerfullVPN orold169retirement proof. | REQ-177 |
+| Reviewer | TASK-177 REQ-177 same-agent review by root, no independent reviewer. Checked Implementation Quality Contract/14file scope/fresh-statecounterexample/guardbeforeconstructor_andlocks/noenvbypass andprivacy. Considered the obvious better alternative: a smaller, simpler fixedthreecallpublicgate over activatingunfinishednetworkcomponents or addingunsafeoptinflags; selected. Registration/status/help/TAPinspection/Linuxpositivefake dispatch andASTremainingbodies preserved,18Windowslegacycompositions explicitnotfakepassed, applicable28pureoldmodels unchanged. Olddev20copied82/archive/installed80 remainimmutable, onlyauthorizedcurrentcontroller/README/pyproject newdev21; oldcurrentbytefacts expectedrefuse, stagedembeddednativeproof notinstalledfix. Actual4CLI2SDK/0effects/originalJob93pins/old92_41 andsource10+6models meaningful; QAsourcefailures preserved andnewgenerateddefinitionmodelcatchesmissingimports. Sourceandinstalledboundary prominent, properfuture178actualdev21installation needed. Approvedfocusedlocalcommit after exactstage/secret/indexchecks, fullMB4/recovery/protocols remain. | REQ-177 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -15626,4 +15626,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-176 exact-byte local baseline committed: Threepolicyfiles persistuseractiveoriginaltestmonitoring andreviewedimportantnode localcommits; byteexactGit -text; initial405file safe reviewedsource/docs/ledger baseline commit cd878d9; verified: source-only/manual-inspection:13scoped175models andrealpositive_wrongname coreproof/sourcefinalcheck/frozen82history/89links retained. Explicit405allowlist/privatepatternscan0/excludedlocal/ignoredartifacts; everyactualindexblob byteequal currentfiles, effectiveattributes textunset, scopedpolicydiffcheck pass. Actualinitialrootcommit cd878d9 andHEADtree405 equalsreviewedindex; worktreeonlyunrelatedlocal untracked beforeledgerreceipt. No push/globalidentity/reset/newnative/fullroot/fullVPNacceptance. Ignoredraw/privateQA preservedworkspaceonly.; gate: pass
 - Covers: REQ-176
+
+### 2026-12-15T07:45:04+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r867-20261215074504: new-related-scope TASK177 fail closed on unintegrated Windows public network path
+
+### 2026-12-15T07:45:05+00:00 - requirement-add
+
+- Detail: REQ-177: MB4 public Windows connect/recover must reject before Controllerconstruction/locks/state/key/runtime/adapter activity until strategy1 lifecycle is integrated. No environment/CLI bypass. SDK methods also gate beforeattrs. PreserveLinux andnonnetworkcommands; advance developmentversiondev21, preserveold82copied/archive/installedsources, explicitlegacyWindowscomposition skips and meaningfulpositive/negative/source/nativeCLI evidence; commitreviewedfix.
+- Covers: REQ-177
+
+### 2026-12-15T07:48:12+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T07:48:13+00:00 - role-planner
+
+- Detail: TASK-177 REQ-177 requirements acceptance matrix/fourteenfile plan: source Controller clearjournal stillreacheslegacyTAP/fullsnapshot path, no strategy1readinessgate. ChoosefixedWindowsCLIbeforeconstructor andSDKbeforelocks guard, no bypass. Advanceonlycurrentcontroller/README/pyproject dev21source, preserveoldcopied82/archive/installed80/other79SDK; dedicatedfreshstate/Linuxfakepositives/AST/nativeWin13embeddedcode guardproof and93pins/92_41finally, explicit18legacyWindowscompositionskip notweakeningLinuxassertions. Reviewthenfocusedlocalcommit and178newinstalledrelease planned.
+- Covers: REQ-177
+
+### 2026-12-15T07:48:17+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r871-20261215074817
+
+### 2026-12-15T07:48:19+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-177; ready_output=continuous-hardening-r871-20261215074817
+
+### 2026-12-15T07:49:16+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r871-20261215074916 for TASK-177
+
+### 2026-12-15T07:49:17+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r871-20261215074917: agent owns TASK-177
+
+### 2026-12-15T07:49:19+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r871-20261215074919 for TASK-177
+
+### 2026-12-15T08:02:19+00:00 - record-F
+
+- Detail: F-TASK177-PUBLIC-ACTIVATION: Confirmedsourcegap: Controller.connect/recover lackedstrategy1 readiness onclearjournals; oldpending85records werenotfreshinstallation gate. Newdev21source CLIpreflightbeforeControllerconstructor andSDKbeforelocks/attrs refuseWindowsnetworkpath. Linuxbodies/main dispatch otherwise ASTidentical. Publicunsupportedfeature18Windowslegacycompositions explicitlyskipped withLinuxassertionsunchanged, no testbypass orfakefullVPNpass. Oldcopied82/archive/installed80 preserved, currentcontroller/README/pyproject intentionallyadvance; oldcurrent82checkers nowexpectedrefuse, donotretrochangehistoricacceptance.
+- Covers: REQ-177
+
+### 2026-12-15T08:02:20+00:00 - record-F
+
+- Detail: F-TASK177-QA-BOOTSTRAP: Preaccepthelper firstpartialedit appliedcontroller/metadata/18decorators/PSentry thenstoppedatnonuniqueBashprefixmatchinghardwareline; fixedonlyexactBashline, preservedrawCRLF. DefaultCminiconda lackedDjango foroldpurecontroller suite, usedexistingbuildmanagerenvironment28pass. Firstremote-mode localmodel stoppedbeforeconnectbecausecleanPATHexcludedGit; useexplicitknownGitexe. Actual248c67c9cf failedchild1/no normal0proof, guards92_41finallyexact; generatedscriptomittedre. Addedre plus actualgenerateddefinition/headerexecutionmodel and typedphase/type failurediagnostic, new2c686d81d9 passed originalcoordinator0. Preserve failures/no rawerrortextretroclaim; no productguardrelaxation.
+- Covers: REQ-177
+
+### 2026-12-15T08:02:51+00:00 - role-implementer
+
+- Detail: TASK-177 REQ-177 READY_TASK_OUTPUT_ID continuous-hardening-r871-20261215074817; PRE_EDIT_OK_ID continuous-hardening-preedit-r871-20261215074919. Implemented fourteen scoped files: Controller platform policy helper andthreeentrypreflights, stableEnglisherror; added ten dedicated tests, dev21 metadata/README,18explicitWindowslegacydecorators/two rootentries andnewQA/audit/externaldocs. PreservedCRLF/old82copiedarchives/installed80/other79SDK/173relay. Created actualfixednewcontrollerembeddedoriginalJob with93pins andold80dependencies; repaired only QAGitpath/missingimport/generateddefinitioncoverage. No fullVPN/installedrelease/coreactivation/push.
+- Covers: REQ-177
+
+### 2026-12-15T08:02:52+00:00 - role-validator
+
+- Detail: TASK-177 REQ-177 source-only ran test_windows_controller_gate.py10, test_controller.py TapStatusDispatchTests CoreStopTests LoopTests28, oldrelay34/UDP24/builders11 allpass0skip. Legacy18Windowsnetworkcompositioncases explicitlyplatformskip, notexecutedfullsuite/hardwareHOLD. Ran qa_task177_windows_gate.py --self-test6models0skip andscopedRuff/format/rootPS_Bashsyntax/gitdiffcheck pass. Ran build/task177-final-check.py source103/SDK81/old82copiesarchives/history/controlledmetadata/oldCRLF/narrowControllerAST/Linuxsame/18originalmethodassertionsunchanged/exactexecutedLF_AST3/196links pass. fixture-only2c686d81d9 monitoredoriginalcoordinator0: actualWindowsCLI4/API2stablepolicyrefusals, afterimportDLL_socket_POpenattempt0/signalsrestored, embeddednewcontrollerbf1c3 withold80dependencies, originalchild0normalJob before93pins/header8925. Old92_41bothsuccessandfailedfinallyexact, noinstalleddev21/controllerfullVPN orold169retirement proof.
+- Covers: REQ-177
+
+### 2026-12-15T08:02:53+00:00 - role-reviewer
+
+- Detail: TASK-177 REQ-177 same-agent review by root, no independent reviewer. Checked Implementation Quality Contract/14file scope/fresh-statecounterexample/guardbeforeconstructor_andlocks/noenvbypass andprivacy. Considered the obvious better alternative: a smaller, simpler fixedthreecallpublicgate over activatingunfinishednetworkcomponents or addingunsafeoptinflags; selected. Registration/status/help/TAPinspection/Linuxpositivefake dispatch andASTremainingbodies preserved,18Windowslegacycompositions explicitnotfakepassed, applicable28pureoldmodels unchanged. Olddev20copied82/archive/installed80 remainimmutable, onlyauthorizedcurrentcontroller/README/pyproject newdev21; oldcurrentbytefacts expectedrefuse, stagedembeddednativeproof notinstalledfix. Actual4CLI2SDK/0effects/originalJob93pins/old92_41 andsource10+6models meaningful; QAsourcefailures preserved andnewgenerateddefinitionmodelcatchesmissingimports. Sourceandinstalledboundary prominent, properfuture178actualdev21installation needed. Approvedfocusedlocalcommit after exactstage/secret/indexchecks, fullMB4/recovery/protocols remain.
+- Covers: REQ-177
+
+## TASK-177 Windows public network activation gated in dev21 source (gate: pass)
+
+- Timestamp: 2026-12-15T08:02:55+00:00
+- Delivered: REQ177 stableWindowsconnect_recoverpreflightbeforestate/locks, preservedLinuxnonnetwork, dev21source81 andexplicit18legacyWindowscompositionplatformskips, source/nativeproof/docs
+- Verified: source-only:10gate28pureController34relay24UDP11builder6QA models0skip, scopedRuffformat/rootPS_Bashsyntax/gitdiffcheck/source103SDK81/old82copiedarchiveshistory/narrowAST/Linuxremainingbodies/18legacyassertionsunchanged/CRLF/196links pass. fixture-only actual2c686d81d9 originalcoordinator0, Windows4CLI2SDKpolicyrefusals/0DLL_socket_Popenattempts/signalsrestored, fixedembeddedcontrollerbf1c3+old80deps, child0normalJobbefore93pins/header8925; old92_41successandfailedexact. Failed248/newgenerateddefinitiontest preserved, nooldinstalleddev21/fullVPN/hardwareHOLD/169retirement claim.
+- Next: Create focused reviewedlocalcommit then TASK178 immutable dev21SDK81/package83 andactualfreshinstalledWindowsgate/Linuxcomponentverification beforefurtherintegration
+- Covers: REQ-177
+
+### Verification - TASK-177 Windows public network activation gated in dev21 source (gate: pass)
+
+- Timestamp: 2026-12-15T08:02:55+00:00
+- Verified: source-only:10gate28pureController34relay24UDP11builder6QA models0skip, scopedRuffformat/rootPS_Bashsyntax/gitdiffcheck/source103SDK81/old82copiedarchiveshistory/narrowAST/Linuxremainingbodies/18legacyassertionsunchanged/CRLF/196links pass. fixture-only actual2c686d81d9 originalcoordinator0, Windows4CLI2SDKpolicyrefusals/0DLL_socket_Popenattempts/signalsrestored, fixedembeddedcontrollerbf1c3+old80deps, child0normalJobbefore93pins/header8925; old92_41successandfailedexact. Failed248/newgenerateddefinitiontest preserved, nooldinstalleddev21/fullVPN/hardwareHOLD/169retirement claim.
+- Covers: REQ-177
+
+### 2026-12-15T08:02:55+00:00 - checkpoint
+
+- Detail: TASK-177 Windows public network activation gated in dev21 source: REQ177 stableWindowsconnect_recoverpreflightbeforestate/locks, preservedLinuxnonnetwork, dev21source81 andexplicit18legacyWindowscompositionplatformskips, source/nativeproof/docs; verified: source-only:10gate28pureController34relay24UDP11builder6QA models0skip, scopedRuffformat/rootPS_Bashsyntax/gitdiffcheck/source103SDK81/old82copiedarchiveshistory/narrowAST/Linuxremainingbodies/18legacyassertionsunchanged/CRLF/196links pass. fixture-only actual2c686d81d9 originalcoordinator0, Windows4CLI2SDKpolicyrefusals/0DLL_socket_Popenattempts/signalsrestored, fixedembeddedcontrollerbf1c3+old80deps, child0normalJobbefore93pins/header8925; old92_41successandfailedexact. Failed248/newgenerateddefinitiontest preserved, nooldinstalleddev21/fullVPN/hardwareHOLD/169retirement claim.; gate: pass
+- Covers: REQ-177
 

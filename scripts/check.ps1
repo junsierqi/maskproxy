@@ -39,6 +39,7 @@ Invoke-Check -Program $Python -Arguments @('clients/desktop/test_authorization.p
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_state.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_session_journal.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_controller.py')
+Invoke-Check -Program $Python -Arguments @('clients/desktop/test_windows_controller_gate.py')
 Invoke-Check -Program $Python -Arguments @('clients/desktop/test_ticket_buffer.py')
 Invoke-Check -Program $Python -Arguments @('tests/test_desktop_dns_sandbox.py')
 Invoke-Check -Program $Python -Arguments @('tests/test_desktop_routed_vpn.py')

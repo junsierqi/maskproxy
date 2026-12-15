@@ -5,6 +5,12 @@
 > Latest installed cohort: TASK172 Windows15/Linux12 plus native UDP; full VPN remains incomplete.
 > Full VPN and MB-4 completion remain unverified; historical TASK results retain their scope.
 
+当前开发源码为TASK177 dev21/SDK81，尚未生成/验收新版安装包。Windows正式
+connect/recover因方案1完整网络生命周期未接入而在状态访问前拒绝；不提供绕过
+参数。原dev20构建副本/归档/安装SDK80保留原字节，属于历史安装结果。运行
+`python clients/desktop/test_windows_controller_gate.py`检查入口策略；实际源码
+平台组件及显式旧测试跳过范围见[策略检查](windows-controller-policy-gate.md)。
+
 TASK164 / REQ164 accepts new immutable dev18 SDK78/package80 in
 `desktop-package-t164-dev18-d38ef6fb94`. Wheel83/sdist88 match accepted
 TASK163 SDK sources and reviewed README/metadata; all80inputs stay frozen.

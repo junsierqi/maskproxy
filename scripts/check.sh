@@ -27,6 +27,7 @@ ctest --preset linux
 "$manager_python" clients/desktop/test_state.py
 "$manager_python" clients/desktop/test_session_journal.py
 "$manager_python" clients/desktop/test_controller.py
+"$manager_python" clients/desktop/test_windows_controller_gate.py
 "$manager_python" clients/desktop/test_ticket_buffer.py
 "$manager_python" tests/test_desktop_dns_sandbox.py
 "$manager_python" tests/test_desktop_routed_vpn.py

@@ -1278240,6 +1278240,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278291,27 +1278292,27 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: User explicitlyauthorizeslocalmilestonecommits andactiveoriginaltestmonitoring; zeroGitcommits/current405safeallowlistfiles, textautoLFwouldchangeoldCRLFfrozen82onrestore.
+- Trigger: ActualController.connect/recover stillreachlegacyWindowsTAP/fullsnapshotnetworkpath onclearjournals. Newcomponents areinactive, strategy1notintegrated; no fresh-state readiness gate exists. Existingoldpendingguards do notprotectfreshinstallations.
 - Constraints:
-  - Preserve frozen82/80SDK/173source/history/ignoredartifacts/localunrelatedfile/oldguards and169unknown. No app/source formatting or newnative tests required.
-  - LocalGit only, no push/release/publication; configuredexistingidentity retained. Wholebaseline means currentincompleteproject state, notallrequirements accepted.
+  - Preserveolddev20immutablecopied82/archives/installed80 and175/174evidence, oldguards/records/169unknown. Explicitly advance currentdevelopmentmetadata todev21 andeditonlycurrentcontroller/README/pyproject; this isnewsource, notoldfrozenartifact rewrite.
+  - No environment/flag bypass, no OSnetworkexecution innewtests, no controllerforeigncleanup orhardwarefakeacceptance. Linux/nonnetworkcommands unchanged.
 - Planned Scope:
-  - Required Now: TASK176 REQ176 threepolicyfiles: Git -text to preservebyteexactsource, AGENTS and developmentrules usermonitor/importantnodecommit policy; explicitsafeallowlist scan/indexblobverification and initiallocalbaselinecommit.
-  - Deferred: Productionintegration/fullVPN/MB4-9 and isolatedQA artifacts packaging/reproducibility distribution.
-  - What READY Will Cover: Threepolicyedits plususerauthorizedGitstage/commit currentreviewedsource/docs/ledger; no ignored/privatecontext/artifact additions orcleanup.
+  - Required Now: TASK177 REQ177 Windows connect/recover CLIpreflight beforeControllerconstructor andSDKmethodguardbeforelocks/attrs. StrictstableClientError, existingrecords preserved; sourceversiondev21 SDK81 notyetbuilt/installed. Dedicatedgate/source/legacytestboundary evidence and actualWindowsoriginalJob embeddedfixednewcontroller CLIrefusal withoutDLL/socket/Popen effects.
+  - Deferred: SafeWindows networkintegration/productiondevice/corefullVPN, newdev21packageinstalledacceptance in178scope, MB5-9.
+  - What READY Will Cover: Fourteen source/test/metadata/rootcheck/QA/audit/docs files, newprivateQA andlocalreviewedcommit. Old80SDKfilesexceptcontroller unchanged, metadataadvancecontrolled, no productnetworklaunch/recovery.
 - Options Considered:
-  - Option A: Blindgitaddall withcurrentnormalization; rejected riskslocalfile/ignoredcontextandchangesfrozenbytesonrollback.
-  - Option B: Commitonlylasttwofiles withoutdependencies/ledger; rejected zero-historybaseline cannotrestorecoherentproject.
-  - Option C: PreservebyteexactGitpolicy, explicitallowlist/secret scan/sourcehash/index equality theninitialincomplete-sourcebaseline; selected.
+  - Option A: LeavefreshWindowslegacyconnect/recoverenabled becauseold85guardpending; rejected sourceentry lacksglobalpolicygate.
+  - Option B: Integrateunfinishedcomponents oradddevelopmentbypassflag; rejected violatesselectedstrategy1 andallowsunsafeactivation.
+  - Option C: FailclosedpublicWindowsnetworkentrypoints, preservenonnetwork/Linux andreplacelegacytestassumptionswithdedicatedgatecases; selected.
 - Decision:
-  - Chosen option: C, exact-byte localcheckpoint and durablemonitor/commit instruction.
-  - Decision reason: Makesuserrequestedrollback usefulwhilepreservingoriginalacceptancebytes andprivateevidence boundaries.
-  - Rejected options: Reformatfrozenfiles, commiteveryminorlog, push, deleteignoredhistory orrepresentbaselineasrelease.
-  - Unverified items: Indexbyteequality/Gitattributesrestore/localcommit pending, completeprojectacceptance remainsopen.
+  - Chosen option: C, explicitWindowsnetworkpolicygatebeforestate/effects.
+  - Decision reason: Fixesactualentrypointgapwithoutpretending176baseline/175coreproofiscompletehostnetworkownership.
+  - Rejected options: Silentfallback/deletingoldguards/newrootescape, route/DNSwrites, flag/envallowoverride orrewritingoldacceptedartifacts.
+  - Unverified items: Newgate/source/nativeCLIproof/dev21buildnotexecuted; fullsafeWindowsconnection/recovery and169localretirement remainunverified.
   - Decision adequacy:
-    - Alternatives checked: -text disablesnewlineconversion withoutdisablingtextdiff; verifyeveryselected stagedblob equalsworktree, notassume core.autocrlffalse overridesattributes.
-    - Why selected path is better under current constraints: Oneexactsourcebaseline includingcurrentledger, no frozeninputchange or privateartifactmigration.
-    - Not-proven-optimal boundary: Localcommit is notremotebackup; ignoredprivate/rawQA evidence remains workspace-only and laterinstallacceptance stillneeds approvedcontexts.
+    - Alternatives checked: Onepureplatformguard calledbyCLIandbothSDKmethods, stableerror beforeconstructor/networklocks, noteditinglegacyjournal/adapter/providerinternals.
+    - Why selected path is better under current constraints: Smallproductionfix andmeaningfulfresh-state refusal coverage, nosafetyassertion orlimitrelaxation.
+    - Not-proven-optimal boundary: Gateprevents publicentrypointactivation, notOSsandboxagainstadmins/privatehelpercalls; stagednativeproof isnotnewinstalledrelease.
 
 ## Task Classification
 
@@ -1278861,6 +1278862,14 @@ REQ-175 operative runtime correction: only Windows-client fixed ip-win32 manual 
 UserauthorizeslocalGitcommits afterimportant reviewed/verified nodes andcontinuousoriginaltestmonitoring until result/cleanup/guards; no continuequestion and no push. Persist inAGENTS anddevelopmentrules. Replace root *textauto eolLF with *-text (pngbinary retained) so frozen82currentCRLF/LFexactbytes surviveGitstorage/rollback; textdiff remainsavailable. No rewritesofexistingfrozenfiles. Initial0historybaseline usesexistingconfiguredidentity and explicitapprovedrootsallowlist excludingunrelatedlocal, build/data/node_modules/dist/.env/privatecontexts/ignoredartifacts; nevergitadddot/blindforceignoredfiles. Scanallcandidates knowncredential/privatePEM/context patterns andreviewfiles/diff; no assertionthatpatternscanprovesallsecretsabsent. Verify git stagedblob rawbytes equalworktreefor everycandidate and frozen82history/173module unchanged, policy-gitattributes exactchecks andstagecount; commit ascurrentincompletebaseline, noproductioncompleteclaim. Existing13core/34relay/24transport/11builder/scopedreview plusreal174/175accepted evidence retained; fullrootnativechecknotrerun becauseold169localretirementunknown, donotrelaxorimplyitpassed. Recordcommitobject/parents/stagedfiles/evidence andfutureeachimportantreviewednodecommit. Keep trackingoriginalstartedtestcoordinators/children/Jobs/peers through terminalorboundeddiagnosis; pollfinite<=30seconds andgiveprogress<=60seconds, no abandonedbackgroundtesting or PIDadoption. Preserveoriginalerrors/logs/guards andprivateevidence outsideGit. No appbehavior/newnativewrite test neededfor threepolicyfiles.
 
 | REQ-176 | Rollbackreviewed milestones | Exactstageblobs/localbaseline/userpolicypersisted | No blindstaging/privateartifact/push | Threepolicyfiles/Gitactions | Existingidentity | Secret/path/indexmismatchrefuses | Originalbytes/nopostfreezeformat | Ledgertracked/ignoredhistorypreserved | No delete/reset | Baselineincompleteexplicit | PubliccommitID/filecounts | Localcheckpointnotrelease | source-only, manual-inspection |
+
+### REQ-177 / MB-4 failclosed Windows publicnetwork activation
+Source inspection confirms Controller.connect obtainsWindowsNetworkJournal.begin onclearstate thencreatesTAP/core, and recover invokeslegacyjournal/adapterrecovery; no strategy1integration readiness check. Add fixednonconfigurable platformguard raisingstable windows_network_policy_unavailable withEnglishmessage preservingrecords, beforeControllerconstruction inmain forconnect/recover andbeforelock/attributeaccess inbothSDKmethods. Noenv/CLI/testflag bypass, no state/profile/key/runtime/driver/networkprobing orprivateargumentecho onrejection. PreserveCLIerrorJSON/exit1 andsignalhandlerrestore, help/tap-status/init/enroll/open-key/status andLinuxdispatch unchanged. No privatehelper/OSsandbox claim.
+Currentdevelopmentversionbecomes0.1.0.dev21 andREADMEclearlystatesWindowsnetworkcommandsunavailableunderrequiredpolicy, sourceSDK81/newpackage83pending, installeddev20stillold80notfixedrelease. Thisexplicitnewsourcefixsupersedesearliercurrentcheckout82immutabilityonlyforcontroller/README/pyproject; allold82copiedinputs/archives/installed80 remainimmutable. Otherold79SDKmodulebytes and173relay/test remainexact, newsourceQA103=old99exceptcontroller+173relay/moduleTest+newgateTest+test_controller nowpinned, rootscriptstwoexactnewentrychanges. Do notinvokeoldcurrent82checkerandmislabelexpectedmismatchasoldacceptancefailure; preservehistory.
+Adddedicatedfake-onlytests WindowsSDKentry on__new__object/CLIbeforeconstructor/privatepath/providercalls, envbypassrefusal/stablesafeoutput/signalrestore, nonnetworkandLinuxpositivefake dispatch, sourceASToldmethodbodyunchangedexceptguard andmainnarrowpreflight. Existing18Windowslegacyconnect/recovercompositiontestcasesbecomeexplicitplatformskipswithreason (Linuxassertions/bodyunchanged), notbypass/relaxoldalgorithms orclaimzero-skips; no fulllegacyWindowsHOLD/coreacceptance retest. ExistingpureTapStatus/CoreStop/Loopmodels and34relay24UDP11builderregressions applicable. HistoricaloptionalhardwareactiveWindowsHOLDnotapplicable untilreplacement; noreactivateforpassingtests.
+NewQAprotectssource103/old82copied/history/controllednewmetadata andactualWin85originalJob usingapprovedinstalled13interpreter/old80dependencybytes plusfixednewcontrollercode embeddedinoriginalpinnedscript (clearlynotnewinstalledcontroller). CurrentcontrollerstoredSHA/codebound toscript; noarbitrarycallerload/sourceexecutorproduct. Actualmainconnect/recoverwithvalidanduntrustedpatharguments returnsstablepolicy1beforeconstructor, SDKmethodsrefusebeforeattrs, afterimportnativeeventauditDLL/socket/Popen attempts0; nohostnetwork/nativekeyeffects. Originalouterchildexit0/normalJobbefore93source/script/root/interpreterpins, oldWindows92/Linux41before/finallyexact. NooriginalLinuxpeer/networktrafficneeded. StrictJSONconsumer/count/hash/schema/AST/caps/refusalmodels beforetargetrun; preservedfailures. Thenexternaldocs/ledger/sameagentreview/localGitcommitfocusedsourcefix, stageexplicitfiles+ledgeronly withbyteparity/knownsecretscan. Newinstalleddev21validation separate178, notpretendoldinstalledclientcontainsgate.
+
+| REQ-177 | FreshWindowscannotactivateunintegratednetworkpath | CLIbeforeconstructor/SDKbeforelocks/refusalnative | NotcompleteWindowsnetwork orOSsandbox | Fourteenfiles/newQA/localcommit | Oldinstalled80+fixedembeddednewcontroller | Flags/env/privateargs/unknownorigins refuse | Stableexit1/noprobe | Oldrecords/artifactspreserved | OriginalJob93pins | No errorprivateecho | Source/nativeclearlyscoped | dev21sourceonly, installedfixpending | source-only, fixture-only |
 ## Design
 
 
@@ -1278960,6 +1278969,8 @@ TASK175 operative parser correction: exact options.c2426-2431 Windows dev_type_e
 TASK175 operative fixedWindowsmanualmode: exactoptions3259 sets implicitDHCP5sdelay before translatingifconfig-noexec to IPW32_MANUAL/clearingflag. Add onlyfixedWindowsclient ip-win32 manual, retain nullDriver execute/undo gates, fixedmetadata and no route-delay/pull/extendedtimeouts. Strictinitclassifier anchorswholeline and refuses WithErrors. a18f4d0046 TLSpositive bothverified but Windowsnoinit refuses; oldguards exact.
 
 TASK176/REQ176 exact-byteGitcheckpoints. Threepolicyfiles: -text stopsautomaticnewlineconversion while retainingnormaldiff, pngbinaryunchanged; AGENTS/developmentrules persistuser monitoringandpostreview importantnode localcommits. No app/frozen82 edits. Explicitallowlist source/docs/ledger stage afterknownsecret/privatePEM/contextscan andreview; excludedlocal/ignoredartifacts/build/data/secrets retainedoutsideGit. Verifyrawstagedblob equalityallselectedfiles+oldfrozen82/current173 andhistory, commitcurrentincompletebaselineusingexistingidentity. No fullrootnativecheckclaim, no push, releaseorallacceptance assertion. Commitreceiptstoredledgernextnode without selfreferentialcommitID. Every futureimportantnode runrequiredvalidation/review thencommitbeforemovingon; monitororiginalresources<=30sec polling/progress60sec throughterminal/diagnosis, none leftunobserved.
+
+TASK177/REQ177 onefixed require_network_policy() platformguard, no readinessconstant/configbypass. CLIchecksconnect/recoverinsidetrybeforeconstructingController, APIconnect/recoverbeforeanyattrs/locks. FixedEnglishClientError/JSON1/signalsrestored, nonnetwork/Linuxunchanged. Currentcontroller+README+pyproject authorizednewdev21source, preserveold82copied/archives/installedbytes andallother79SDK. SourceSDK81/new83packagepending178, QAnew103pinsnewtest_controller aswell. Newtest purefakes/norealAPIeffects coversWindowsbadprivatepaths/freshstate/env/mainAPI andLinux/nonnetworkpositives; old18Windowslegacycompositioncases explicitskip/Linuxunchanged, no bypassassertions. QAactualapprovedWindows13/oldinstalled80dependencies originalJob/93pins fixednewcontrollerembeddedinoriginalpinnedscript/knownSHA notarbitrarysourceAPI orinstalledfix. AfterimportauditdeniesDLL/socket/Popen andactualCLImain4plusSDK2 stableguardbeforestate, originalchild0/Jobbeforepins/old92_41finally; pureconsumer/source/oldASTbodychecks/models. Existingtap/corestop/loop plus34relay24transport11builder regression, rootchecksentryone/docs sourceinstalledscope. Actualnetwork/table/profile/key/journalactivitynotrun. Preservefailedcohorts/old169unknown, focusedlocalcommit afterreview, then178installedrelease beforeproductionnetworkintegration.
 ## Implementation Plan
 
 
@@ -1307481,3 +1307492,42 @@ Done Criteria:
 Planned Verification:
 - source-only: python build/task175-final-check.py; gitcandidate/path/knownsecret scan/effectiveattributes/everyindexblobbytes andscopedpolicydiff checks.
 - manual-inspection: exactthreepolicychanges/userauthorization andactualGitcommit/tree/filecount/sourceparity, no ignoredprivateartifacts orfullreleaseclaim.
+
+### TASK-177: Gate unsupported Windows public networking before state access
+Covers: REQ-177
+Gate Status: READY
+Files:
+- clients/desktop/maskproxy_device/controller.py
+- clients/desktop/test_windows_controller_gate.py
+- clients/desktop/test_controller.py
+- clients/desktop/pyproject.toml
+- clients/desktop/README.md
+- scripts/check.ps1
+- scripts/check.sh
+- .idea-to-code/continuous-hardening/artifacts/qa_task177_windows_gate.py
+- .idea-to-code/continuous-hardening/artifacts/task177-windows-gate-audit.json
+- docs/windows-controller-policy-gate.md
+- docs/device-client.md
+- docs/development.md
+- docs/security.md
+- docs/windows-network-execution.md
+Execution Details:
+- AddfixedWindowsrequire_network_policy preflightinCLIandconnect/recoverAPI, narrowdev21README/metadataadvance anddedicatedgate/source tests; preserveold82copies/archives andotherSDK.
+- Mark18historicalWindowsnetworkcompositioncasesexplicitplatformskip/Linuxunchanged, wireonegate testentry, runapplicablepuremodels/newQA andactualWindowsoriginalJobstagedgate withnoeffects/oldguardfinally.
+- Updatehonestsourceversusinstalleddocs/ledger, reviewandlocalcommit importantfix; newinstalleddev21future178scope.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify controller.py connect/recover/main and WindowsNetworkJournal.require_clear/begin/recover actualsource; no readinessgate onemptyjournal. Compare baselineGit1535fdf/controller22c9source andnewguardbeforestate, run python clients/desktop/test_windows_controller_gate.py.
+- Assumption Handling: Verify nopendingguard isnotpolicyreadiness, metadataadvancecreatesnewsourceversionnotrewriteold82copy/archive. Stageembeddedcontroller notinstalledfix; publicgate notprivatehelper/OSsandbox.
+- Scope Boundary: Verify fourteenfiles, onlyoldcontroller/README/pyprojectamong82currentinputs advance; oldcopied82/archive/installed80 andother79SDK unchanged; no oldguardreset orhostnetwork/nativekeyoperation.
+- Real Path / Mock Policy: Verify fakepositiveLinux/nonnetworkdispatch versusactualWin85stagedCLI/APIpolicyrefusals underoriginalJob/93pins. SourceSDK81notinstalledrelease/fullVPN;18legacyWindowscompositions explicitplatformskips.
+- Regression Surface: Verify python clients/desktop/test_windows_controller_gate.py Windowsnoeffects/Linuxfakepositives/privateargs/env/signals/AST; test_controller.py TapStatusDispatchTests CoreStopTests LoopTests, test_windows_udp_relay.py34/test_windows_udp_transport.py24/scripts/build_desktop_test.py11; newQA--self-test/actualstage/rootsyntax/Ruff/source103/old82copiedhistory.
+- Security/Safety Notes: Verify secretsstdin/memory andstableerrornoinputecho, guardbeforestate/path/nativeprovider/locks, no flags/envbypass; originalJobbefore93pins, strictapprovedprivatepaths/dependencyhashes/old92_41finally andno savedPIDadoption/localnative.
+- Shortcut Risk Check: Verify no Windowslegacytestbypass toclaimoldfullVPNpass, explicitskipreason/Linuxassertionsretained, gatecannotbeenabledbyuntrustedconfig; no expectedoldcurrenthashmismatch asolddefect orinstalledfixfromstagedcode.
+- Reviewer Must Verify: Verify Implementation Quality Contract, smallerthreeguardcalls overunfinishedcontrolleractivation or envbypass; knownsourcegap/freshstatecounterexample/unchangedLinuxlogic/negativeprivacy, installed178pending andfocusedlocalcommit.
+Done Criteria:
+- CLIWindowsconnect/recoverstableexit1beforeControllerconstruction andSDKbeforelocks/attrs, no privateinputecho/envbypass; nonnetwork/Linuxpositives andoldASTbodyequality hold.
+- Dedicatedfakemodels/applicablepureoldregressions/source103/SDK81/old82copiedhistory/controlledmetadata/Ruff/rootssyntax pass,18Windowslegacycompositions explicitskipnotfakepass.
+- ActualfixedembeddednewcontrollerCLI/APIoriginalWin85platformrefuseswith0nativeeffects, originalchild0normalJobbefore93pins/old92_41finally; sourceonlynotinstalledfix. Docs/ledger/localfocusedcommitcomplete, no hostnetworkoroldrecordmutation.
+Planned Verification:
+- source-only: python clients/desktop/test_windows_controller_gate.py; python clients/desktop/test_controller.py TapStatusDispatchTests CoreStopTests LoopTests; python clients/desktop/test_windows_udp_relay.py; python clients/desktop/test_windows_udp_transport.py; python scripts/build_desktop_test.py; newQA--self-test/sourcehash/AST/rootsyntax/Ruff/docs/explicitGitstage.
+- fixture-only: genuineWindows13originalJob with80installeddependencies+fixedembeddedcontrollernewsource, actualCLI/APIgate noeffectaudit andoriginal93pins/92_41finally; notinstalleddev21/fullVPN.

@@ -45,6 +45,10 @@ def fail(code="client_operation_failed"):
         "vpn_connection_ended": "The VPN connection ended; reconnect explicitly.",
         "unexpected_vpn_state": "The VPN reported an unexpected authorization state.",
         "network_session_busy": "Another protected VPN operation is using this network context.",
+        "windows_network_policy_unavailable": (
+            "The Windows VPN network path cannot satisfy the required recovery policy. "
+            "Existing records are preserved."
+        ),
     }
     raise ClientError(code, messages[code]) from None
 
@@ -97,6 +101,12 @@ def public_status(state):
         generation=state.binding.generation if state.binding else None,
         hardware_attestation_verified=False,
     )
+
+
+def require_network_policy():
+    """No caller-controlled switch may activate the unintegrated Windows path."""
+    if os.name == "nt":
+        fail("windows_network_policy_unavailable")
 
 
 class Controller:
@@ -205,6 +215,7 @@ class Controller:
             return public_status(state)
 
     def recover(self, identity):
+        require_network_policy()
         with self._network_lock(), SessionLock(self.coordination, identity):
             if self.windows_networks is not None:
                 self.windows_networks.recover(identity, self._new_adapter)
@@ -330,6 +341,7 @@ class Controller:
             raise error
 
     def connect(self, identity, runtime_path, *, emit=lambda _event: None):
+        require_network_policy()
         with self._network_lock(), SessionLock(self.coordination, identity):
             self._require_clear(identity)
             if self.windows_networks is not None:
@@ -555,6 +567,8 @@ def main(argv=None):
 
     signal.signal(signal.SIGTERM, interrupt)
     try:
+        if args.operation in ("connect", "recover"):
+            require_network_policy()
         if args.operation == "tap-status":
             if args.state_dir is not None:
                 raise ClientError(

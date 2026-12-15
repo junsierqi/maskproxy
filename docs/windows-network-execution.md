@@ -5,6 +5,11 @@
 > Latest installed cohort: TASK172 Windows15/Linux12 plus native UDP; full VPN remains incomplete.
 > Full VPN and MB-4 completion remain unverified; historical TASK results retain their scope.
 
+TASK177 dev21源码对Windows公开connect/recover增加固定前置拒绝，避免空日志
+新状态进入尚未替换的旧TAP/全快照路径。SDK方法也先于锁/属性访问检查；不清旧
+记录，不允许临时开关。实际Win85固定嵌入新源码4CLI/2SDK拒绝、0原生效果尝试、
+原Job0先于93读句柄和旧92/41通过；不是新版安装/完整恢复。见[策略门禁](windows-controller-policy-gate.md)。
+
 TASK175 / REQ175 实际批准2.7.10核心dev-null TLS正例及错误名称拒绝完成；原嵌套
 Job/运行时和Linux原进程组退役，101父读句柄最后释放，旧92/41一致。Windows解析
 要求固定ifconfig元数据，默认DHCP等待需固定manual；noexec选项会被上游改写，

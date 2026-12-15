@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "maskproxy-device"
-version = "0.1.0.dev20"
+version = "0.1.0.dev21"
 description = "Protected device registration and approved OpenVPN control for Maskproxy"
 readme = "README.md"
 requires-python = ">=3.12"

@@ -1,3 +1,18 @@
+# Development source: dev21 Windows network policy gate
+
+Current source has SDK81; a new dev21 package/build/installed acceptance is pending.
+Windows `connect` and `recover` now reject with `windows_network_policy_unavailable`
+before profile/state access: the required ownership-preserving network lifecycle
+is not yet integrated. There is no flag or environment override. Status, registration,
+key operations and TAP inspection remain separate; Linux behavior is unchanged.
+Existing records are preserved. The latest accepted installed release is still
+dev20/SDK80 and does not contain this source fix. Do not treat core TLS/component
+experiments as full Windows VPN support or a new installed release.
+
+Earlier source-freeze/acceptance sections below are historical. Their immutable
+dev20 inputs and archives remain unchanged; this is a new development source
+version. Fixed-source tests: `python clients/desktop/test_windows_controller_gate.py`.
+
 # Maskproxy device CLI
 
 This staged Windows/Linux Python CLI imports a Maskproxy profile, creates a
@@ -16,7 +31,7 @@ Build from the repository root in a dedicated build environment:
 ```powershell
 python -m venv build/desktop-build-venv
 build/desktop-build-venv/Scripts/python.exe -m pip install -r clients/desktop/requirements-build.txt
-build/desktop-build-venv/Scripts/python.exe scripts/build_desktop.py --output build/desktop-package-0.1.0.dev20
+build/desktop-build-venv/Scripts/python.exe scripts/build_desktop.py --output build/desktop-package-0.1.0.dev21
 ```
 
 On Linux use `build/desktop-build-venv/bin/python` for both commands after
@@ -28,7 +43,7 @@ Install the reviewed wheel into a dedicated environment outside the checkout:
 
 ```sh
 python -m venv /absolute/new/client-environment
-/absolute/new/client-environment/bin/python -m pip install /absolute/reviewed/maskproxy_device-0.1.0.dev20-py3-none-any.whl
+/absolute/new/client-environment/bin/python -m pip install /absolute/reviewed/maskproxy_device-0.1.0.dev21-py3-none-any.whl
 /absolute/new/client-environment/bin/python -I -m maskproxy_device --help
 ```
 
@@ -71,7 +86,7 @@ separate acceptance work; see the active ledger and stability record.
 
 ## Current development distribution
 
-Working version `0.1.0.dev20` has80 SDK inputs. TASK138-142 added the empty
+Working version `0.1.0.dev21` has80 SDK inputs. TASK138-142 added the empty
 WFP session/worker, borrowed pipe reader, fixed source capsule, explicit pinned
 Python3.14.11 runtime and original Job supervisor. These are inactive components:
 no filters, route/DNS changes or controller activation. Engine-close records,
