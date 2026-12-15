@@ -1278248,6 +1278248,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278299,32 +1278300,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Actual Linux99 approved QA prefix probe confirms old CRLF check.sh exits2 on set-eu before any project command, LF control0. Local GitBash accepts both, so syntax/local-shell checks did not establish Linux launchability. TASK180 committed5705d2d.
+- Trigger: TASK181 committed ec960f5. TASK179 actual filter fixture and TASK180 candidate exist, but no production fixed SDK memory projection. AppID is path-based; approved shared runtime bytes do not prove exclusive session target ownership.
 - Constraints:
-  - Preserve default raw-byte -text and all82SDK/83frozen package inputs, oldarchives/receipts/guards. Only scripts/check.sh gets explicit LF; no massnormalization, rootCMake/module moves or dependencies.
-  - No actual fullroot/native/network/TPM/browser/formatter/build commands. Remote source fixture has fixed shell functions for find/cmake/ctest/npm, manager=/bin/true, emptyPATH, no filesystem staging; actual controlflow only.
+  - Preserve old SDK81/package83 frozen bytes, archives and protections; no native execution locally after169 unknown, no host/network writes or general filter executor.
 - Planned Scope:
-  - Required Now: TASK181 REQ181 narrow .gitattributes scripts/check.sh text eol=lf; normalize only thatscript and add portable committed entry regression once early in both roots plus2Ruff registrations each. Exact oldcommand bytes otherwise retained.
-  - Deferred: Full real root suite, dependencies/platform security clearance and MB4 filter/native/controller/fullVPN integration.
-  - What READY Will Cover: Nine attributes/root/test/QA/audit/docs/rules files, source107 (old105 with2rootdeltas plusselectedattributes/newtest), frozen83/history unchanged.
+  - Required Now: TASK182 REQ182 inactive fixed four-condition ctypes projection with owned buffers, detached observations and independent pinned Windows SDK compile-time layout assertions.
+  - Deferred: Actual remote native initializer comparison, original engine integration, exclusive target path ownership, durable filter execution, controller activation and full VPN.
+  - What READY Will Cover: Ten source/test/root/QA/C/audit/docs files, working SDK83 and source109 with two root additions; old frozen83 unchanged.
 - Options Considered:
-  - Option A: Claim syntax/GitBash success meansLinux works; rejected actualLinux counterexample.
-  - Option B: Normalize entire repo or change default -text; rejected frozenbyte/provenance disruption.
-  - Option C: One explicit LF exception plus portable regression/Git checkout proof and actualLinux shell orchestration with no-op tools; selected.
+  - Option A: Execute generic filters against shared approved executable path; rejected because approval does not grant exclusive target ownership.
+  - Option B: Duplicate all Windows types and expose raw pointer executor; rejected unnecessary execution capability and borrowed-pointer risks.
+  - Option C: Reuse Guid/Blob/DisplayData pure ABI definitions, owned finite buffers, fixed BLOCK projection and no native methods; selected.
 - Decision:
-  - Chosen option: C, narrow functional entry fix preserving unrelated frozen bytes.
-  - Decision reason: Corrects the actual failing POSIX input and ensures Windows checkout does not reintroduce CRLF; localbyte/Gitattributes checks plus realLinux controlflow challenge avoid false fulltest claims.
-  - Rejected options: Run whole native rootcheck locally after169unknown, realnetwork/hardware to validate shell formatting, normalize packageinputs, stash/reset or alter unrelatedfiles.
-  - Unverified items: LFsource/policy/regression/Gitcheckout/actualLinux6cases pending; full real suites and desktop/native/fullVPN remain unverified.
+  - Chosen option: C, inactive fixed memory representation before bounded native integration.
+  - Decision reason: Separates auditable data layout from unresolved lifetime/target ownership without activating unsafe shared-path policy.
+  - Rejected options: Generic action/layer/condition input, caller pointers, DLL loading, modifying frozen SDK modules or metadata, local native execution.
+  - Unverified items: Product projection and compile assertions pending; actual Windows native invocation, installation and complete VPN remain unverified.
   - Decision adequacy:
-    - Alternatives checked: Exact5705d2d rootbytes/source105; onlytracked .sh check.sh;176rawbytepolicy; existing rootInvokeCheck/POSIXset-eu/testregistration patterns and original Linux GuardedProcess WNOWAIT/groupretirement.
-    - Why selected path is better under current constraints: Minimal fileexception, knowncommandbyte preservation exceptearlyregression+Rufflist entries, no remote fixture files/dependencies/globalchanges.
-    - Not-proven-optimal boundary: Fixture usesno-op manager/tools and virtualscriptroot, not actualcompiler/tests/browser/hardware. Linux system shell/root-controlled path execution is not immutable FD execution or live vulnerability clearance.
+    - Alternatives checked: Actual TASK179 C initializer; SDK22621 FWPM_FILTER0/CONDITION0 headers and constants; existing Guid/Blob/DisplayData and lazy APIs; ApprovedRuntime six file pins and WFP path identity limitation.
+    - Why selected path is better under current constraints: One new bounded module retains buffers and checks seals before observations; no executing API or package migration.
+    - Not-proven-optimal boundary: Python private state is not a hostile-code sandbox; opaque AppID data grants no ownership; compile-only SDK assertions are not native runtime acceptance.
 - Verification Plan:
-  - Source-only: Portable new regression and QA schema/source/delta/trace/bounds models, scopedRuff/format/PSsyntax/Bashsyntax, exact107/83/history/doclinks/indexbytes.
-  - Fixture-only: Temporary separate Gitindex with autocrlf=true checks LFentry and all83 rawcopiedinput bytes without touching realindex; actualLinux approvedcontext, pinned root-controlled shell/true+exactpackageversions and81installed QA sources,6cases oldprefix/default/allopts/failfast/missingmanager/invalidoption.
-  - Fixture-only: Source stdin via sealedanonymous memfd, emptyPATH/no-op functions and /bin/true only, originalbounded GuardedProcess/group closes before input readFDs; no host files written, old92Windows41Linux before/finally exact.
-- Required User Input: none; existing host/read/test authorization, no actual destructive commands.
+  - Source-only: Actual new pure tests for fixed fields, IPv4 host order, port order, GUID bytes, UTF16 label, lengths/types, tampering and no effects; independent SDK C11 static assertions for sizes/alignments/offsets/data constants, compile only.
+  - Source-only: Source109 lineage against181107, two exact root additions, working83 and frozen83/history copies, scoped Ruff/format/builder11/entry5/root syntax, docs links and Git index byte equality.
+- Required User Input: none; continue within existing local checkpoint and test authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278917,6 +1278916,12 @@ Local Git separate temporaryindex/autocrlf=true checkout verifiesLFshell and raw
 ActualLinux source fixture starts explicitapprovedQA Python3.12/exacthash/boot; readonly installed81SDK origins androot-controlled /bin/sh resolveddash and/bin/true withobservedselectedpackageversions/filehashesbefore/finally. Original GuardedProcess capturespublicsource via boundedstdin/whitelistedhashes into sealedanonymousmemfd, thenexecs fixed /bin/sh; no tmp/datafilesystem artifacts. EmptyPATH, fixed dirname/find/cmake/ctest/npm functions and manager=/bin/true ensureproject commands arenot executed. Sixbounded cases old2lineprefixfail2/newdefault0/alloptions0/failfast7/missingmanager1/invalidoption1; trace proves forwarding ofcriticalargs/env/earlytest/order/failstop ratherthan actualtestsuccess. Original WNOWAIT child/group andmemfd retirebefore explicitfileFDpinsrelease; exactnonzeroexitcodesnotzeroed. Output<=16384/case5s/input<=65536; no deadlinefallback or unknownretirementadoption. Independent selected92Windows41Linux before/finally equal andsource/frozen/toolcontextrechecks. Recordallskips/failures/fixtureboundaries, review/localcommit, thenresume MB4 filterintegration.
 
 | REQ-181 | POSIX root portability | Linuxold2/LF0, LFattribute/checkout,6no-op orchestration cases | No whole realroot or massnormalize | Ninefiles/knownrootexception | ExistingGuardedProcess/approvedQA+root-controlledOSshell | Wrongschema/source/trace/exit/attribute/bounds refuse |5scase/16384output/65536input |82SDK83frozen/history unchanged | Originalchildgroup beforeFDs | Nonzero/unknown neverzero | ActualLinux fixture/Gitcheckout | Notrealbuild/native/fullVPN | source-only, fixture-only |
+
+### REQ-182 / MB-4 inactive fixed UDP filter projection
+Add UdpBlockProjection for exact validated UdpBlockCandidate, exact opaque bytes AppID length1..65536, two exact nonzero distinct16byte GUID keys. Fixed ALE_AUTH_CONNECT_V4 BLOCK with four equality conditions AppID BYTE_BLOB12, protocol UINT8=17, remote IPv4 UINT32 host-order, remote port UINT16 host-order. Zero flags/provider/context/reserved/filterId/effectiveWeight and empty weight; fixed UTF16 label, all buffers internally owned. Support only little-endian pointer64 layout and fail fixed ClientError on malformed or missing/tampered state; no pointer dereference of caller memory, no raw pointer/native execution export. Snapshot returns detached semantic data, never raw addresses. Whole owned buffer bytes and exact ctypes types checked before field observations. This is accidental corruption detection, not a sandbox against Python code changing private seals/globals.
+Reuse existing pure Guid/_Blob/_DisplayData without calling their native APIs. New tests cover boundary AppID, key types/zero/equality, forged/subclass/deleted state, altered row/pointer/blob/condition/app/label, lifetime/GC and detached snapshots. Explicit operation traps verify no network/file/process/DLL API in normal constructor/snapshot. Independent pinned SDK22621 C11 /W4 /WX /MT compile-only static assertions cover all FILTER0 offsets, sizes/alignment and constants; compiler success is source-only evidence, not native execution/installed acceptance. Exact header GUID declarations checked. New SDK83/source109 retains all old81SDK/83package bytes, archives and old protection records. Register test once in both root scripts preserving other command bytes and check.sh LF. Record remaining path ownership issue and native/remote/install/durable/controller work, review and local commit.
+
+| REQ-182 | Inactive UDP projection | Fixed4condition fields/ownedbuffers/seals | No native execution or caller pointers | Tenfiles/SDK83/source109 | Existing ABI types/pinned SDK | Type/size/key/tamper refusal | AppID65536/fourconditions | Frozen83/history unchanged | Owned buffers kept alive | Fixed errors/no pointer following | source-only compile/test | Runtime/install/fullVPN unverified | source-only |
 ## Design
 
 
@@ -1279044,6 +1279049,8 @@ Receipt correction: capture actual originalJob fields via fixed helper, do not d
 TASK180/REQ180 inactive UdpBlockCandidate follows FiniteIpv4Address frozen data pattern, reuses lexical local_windows_path and strict decode_json. Four input fields exact types/path<=512 canonicalWindows .exe safeUTF8/hashlowernonzero64/IPv4canonicalunicast/portint; fixedkind/layer/action/protocol17/conditions4/dynamicTrue/flags0/providerNone. JSON sortedcompactensureASCII<=4096 exactreplay, constructor/output revalidate/classidentity/tamperreject/detacheddict. NoNativeIO/approval/ownership; dataexpectations notpins/processidentity/AppIDverification. Existing WfpJournal empty schema rejects candidate; no oldSDK/capsule/controller/package changes. SourceQA audits operationeffects afterimports and malformed consumers; newSDK82/current105 vsold81frozen83 exact except2rootregistrations/new2sources, archiveproof179historical. Rootsyntax/builder11/Ruff/format/doclinks/indexbytes/localcommit. No newnativepacket/fullVPN/globalkill-switch/IPv6 claim.
 
 TASK181/REQ181 fixes actual CRLF POSIXentry failure with one attributesLFexception. Preserve default-textdisabling/allfrozenSDKbytes; check.sh normalizedLF plus earlyregressioncall/Rufflists, PS onlysameadditions CRLFpreserved. Newportable scripts/check_entry_test.py noGit/serverdependency tests byte/policynegativecases. QA pins180source105/SDK82/frozen83/history, source107 withattrs/newtest+2rootdeltas. SeparateGIT_INDEX_FILE/readtree/addexplicit4files/autocrlf=true checkoutLFshell+83inputs, realindexunchanged/no deletion. ActualLinux no-hostfilewrites sourcefixture uses approved3.12/SHA/boot, installed81sourceorigins/FDCLOEXEC androot-controlledshell/true+selectedpkgversioncontextbefore/finally. OriginalGuardedProcess -I -S fixedhashwhitelist bootstrap boundedJSONstdin->sealedmemfd->/bin/sh publicsource; emptyPATH/fixednoopfunctions/managertrue/virtualargv0, sixcases observedprefix2/default0/allopts0/fail7/missing1/invalid1 andboundedtracechecks. Original WNOWAIT leader/group/memfd closurebeforeFDpins, no oldPID/native Windows orrealproject commands. Guards92_41/source/frozen/tool rechecks andexplicit fixtureonly/no-vuln/FDexec-guarantee limits; docs/rules/focusedlocalcommit thenresumeMB4.
+
+TASK182 REQ182: Fixed inactive Windows x64 little-endian ctypes projection of validated candidate. Reuse pure Guid/Blob/DisplayData, fixed FWP_VALUE union alignment8, conditions40/action20/filter200. Owned label/AppID/blob/condition array/filter retained in slots and byte seals; validate exact types and all sealed bytes before semantic reads, never dereference stored pointers. Snapshot detached/no addresses; no engine/add/delete/export capability. Opaque AppID/path/hash are untrusted data, not ownership or runtime approval. Compile-only independent pinned SDK C11 static assertions prove headers/layout constants at build time, not actual native runtime; GUID declarations checked separately. Pure negative/noeffect/lifetime tests and exact root registrations, source109/frozen83/history/index bytes. Python code can modify private state; no hostile-code sandbox claim. Shared approved core path remains unsafe to target without exclusive session ownership design. No frozen modules/metadata/package activation; remote/native initializer and durable integration remain next work.
 ## Implementation Plan
 
 
@@ -1307751,3 +1307758,38 @@ Done Criteria:
 Planned Verification:
 - source-only: python scripts/check_entry_test.py; python qa_task181_posix_entry.py --self-test; scopedRuff/format/PSBashsyntax/source107/frozen83/history/docslinks/indexbytes.
 - fixture-only: separatetempGitindexcheckoutautocrlftrue; actualLinuxapproved3.12/root-controlledshelltrue/81sources/memfd/originalgroups/6cases/guards92_41finally, explicitno actualformatter/compiler/tests/npm/network/TPM/browser execution.
+
+### TASK-182: Add inactive fixed WFP UDP memory projection
+Covers: REQ-182
+Gate Status: READY
+Files:
+- clients/desktop/maskproxy_device/windows_wfp_udp_projection.py
+- clients/desktop/test_windows_wfp_udp_projection.py
+- scripts/check.ps1
+- scripts/check.sh
+- .idea-to-code/continuous-hardening/artifacts/qa_task182_udp_projection.py
+- .idea-to-code/continuous-hardening/artifacts/task182-sdk-layout.c
+- .idea-to-code/continuous-hardening/artifacts/task182-udp-projection-audit.json
+- docs/windows-wfp-udp-projection.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Implement bounded fixed projection and meaningful pure tests, reuse existing ABI types without APIs; retain and seal all buffers before detached observations.
+- Register test once per root; QA source109/frozen83/history and independent pinned SDK compile-only static assertions, no native execution.
+- Run scoped checks, review/local commit, then continue actual native/target ownership/durable/controller integration.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify TASK179 actual C filter,180 candidate and181 source107; SDK22621 headers; Guid/_Blob/_DisplayData pure definitions and ApprovedRuntime path/byte pins do not prove exclusive AppID target.
+- Assumption Handling: Verify little-endian pointer64 only; typed owned buffers not borrowed pointers; host-order IPv4/port; no native/installed/ownership inference from compile or data. Python private seals not hostile-code sandbox.
+- Scope Boundary: Verify tenfiles/newmodule/test and two root insertions only; preserve old83 frozen inputs/history and local169 unknown; no engine/controller/worker/package/runtime copying or network writes.
+- Real Path / Mock Policy: Test real ctypes memory construction and retained buffers, independent SDK static assertions compile-only; resource traps explicit and no local native executable launch. Remote runtime acceptance deferred explicitly.
+- Regression Surface: Test invalid types/bounds/keys, fixed4condition values/GUID/layout, missing/subclass/tampered state/buffers/pointers, GC lifetime and detachedsnapshot; root entry5/builder11/Ruff/format/syntax/source109/frozen83/history.
+- Security/Safety Notes: Verify no caller pointer dereference, native calls/file/socket/process/DLL or input echo; check seals before observations; no generic action/layer/keys-as-ownership or automatic native activation.
+- Shortcut Risk Check: Verify independent SDK definitions rather than mirrored Python-only oracle; no assertion/count relaxation, no frozen package normalization, no fake installed/native/fullVPN result or private artifacts in Git.
+- Reviewer Must Verify: Verify Implementation Quality Contract, same-agent evidence, smaller inactive fixed projection versus generic executor, pointer/value unions/ownership/lifetime, exactsource/frozen/root deltas and scoped local commit.
+Done Criteria:
+- Fixed4condition representation/strictbounds/ownedbuffer sealing, negative/noeffect/lifetime tests pass, no raw addresses or native execution API.
+- Independent pinned SDK compile-only layout/constants and GUID declaration checks pass; source109/rootdeltas/frozen83/history/entry5/builder11/Ruff/format/root syntax/docs/index checks pass.
+- Docs/ledger/review/localcommit distinguish working SDK83 from installed81 and retain native/exclusive-target/durable/controller/fullVPN incomplete.
+Planned Verification:
+- source-only: python clients/desktop/test_windows_wfp_udp_projection.py; python qa_task182_udp_projection.py; pinned SDK C11 /W4 /WX /MT compile-only static assertions, no native execution.
+- source-only: scripts/check_entry_test.py; scripts/build_desktop_test.py; scoped Ruff/format/PSBashsyntax/source109/frozen83/history/docs links/Git index byte equality.

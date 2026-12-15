@@ -2576,3 +2576,9 @@ TASK171 / REQ171 新增未激活WindowsUdpTransport组件及24个明确替身测
 
 
 TASK172 / REQ172 新不可变dev20 SDK80/82输入及选定99源完成Windows15/Linux12安装组件验收；独立原生队列实际执行新Python UDP组件，两原始socket、九往返与Linux独立序号/源端口一致，错误输入/载荷/跨线程拒绝及Job先于93个读句柄退役通过。原有WFP6空/7持久案例和强制未知状态语义保持，旧92/41保护一致。仅组件，不是完整VPN/核心接入；失败队列及代码祖先角色修正、资源和全部边界见[dev20安装与UDP组件验收](desktop-package-dev20.md)。
+
+TASK182 / REQ182 工作SDK83新增固定WFP UDP自有缓冲区内存投影，14项产品测试、
+独立固定Windows SDK编译断言与故意错误布局拒绝通过；无原生执行或新版安装。
+source109/旧包83输入与历史保持，根入口各注册一次。AppID按路径匹配，批准
+运行时字节不证明会话独占目标；执行器/持久日志/控制器/完整VPN仍待继续。
+见[投影契约、失败修正与证据](windows-wfp-udp-projection.md)。

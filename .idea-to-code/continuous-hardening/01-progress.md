@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 integrated Windows filter and network lifecycle incomplete
-- Next gate: Scoped Linux entrypoint repair passed; desktop native/durable filter integration and fullVPN remain unverified
+- Current focus: MB4 incomplete; active monitoring and important local checkpoints continue.
+- Next gate: Native runtime/target ownership/durable integration still required; no shared-path activation.
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-181 REQ-181 requirements/acceptance matrix/implementationplan, same-agent mode/no separate supervisor/subagent. ActualLinux99 oldprefix2/LF0 versusWinGitBashboth0 establishes defect; ninefiles narrowLFexception/check.sh normalization, earlycommitted portabletest/Ruffregistrations, source107 old105+attrs/newtest/2rootdeltas with82SDK83frozen immutable. ExistingGuardedProcess WNOWAIT/group and approvedLinux3.12/SHA/boot/installed81source patterns; root-controlledshell/true/selectpkgcontextbefore-finally. SeparatetempGitindexcheckoutautocrlftrue/83rawinputs, actualLinux stdin/sealedmemfd/emptyPATH/fixednoopfunctions/managertrue/6cases originalboundedgroupFDorder/92_41finally. No actualroot/native/network/TPM/browser/builds orhostfilewrites; fixturetrace provesonlyorchestration. Plannedsource/models/Ruff/format/syntax/Git/actualLinux/docs/index/localcommit thenresumeMB4. | REQ-181 |
-| Implementer | Implemented nine scoped files for TASK-181 REQ-181. READY_TASK_OUTPUT_ID continuous-hardening-r896-20261215094231; PRE_EDIT_OK_ID continuous-hardening-preedit-r896-20261215100720. Narrow .gitattributes LFexception, scripts/check.sh normalizedLF and bothroots early scripts/check_entry_test.py/Ruffregistrations, QA/audit and docs/rules. Guarded applies continuous-hardening-guarded-apply-r896-20261215094410, continuous-hardening-guarded-apply-r896-20261215100423 and continuous-hardening-guarded-apply-r896-20261215100720 cover alltracked edits; ignoredQA/receipt scopedguard. ActualLinux no-write sourcefixture sealedmemfd/emptyPATH/no-opfunctions/managertrue, source107/frozen83/history/exactrootdeltas and separateGitindexcheckout. Original6 bounded childgroups before95FDs; allactualexit/closurefields, no mode-to-zero. No SDK/controller/package/native/network/hardware/globalpolicy changes or fullrootclaim. | REQ-181 |
-| Validator | Validated TASK-181 REQ-181 with python scripts/check_entry_test.py (5), python .idea-to-code/continuous-hardening/artifacts/qa_task181_posix_entry.py --self-test (6), scoped Ruff check/format and PS/Bashsyntax. Fixture-only actualLinux task181-posix-f500f71854 coordinator0: observed2/0/0/7/1/1 acrossoldprefix/default/allopts/failfast/missing/invalid; max8252bytes/177ms, strictargs/env/order/failstop, originalWNOWAIT/EOF/closed before95readonlyFDs allclosed, selectedrootcontrolledtool/version/source81contextsamebefore-finally. SeparateGitindexautocrlftrue actualcheckout87 including83frozen allbytesmatch/mainindexunchanged. python build/task181-final-check.py confirms107sources/82SDK/frozen83/history/2executedcodeAST/72links/old92_41exact. QA7d22c527609c7c925660a2056014d570499cb108bd39eb6b7a5e5261d28e129b/audit221c5529586d5cf84836038785b1c85738ebaa05933463232d2c91b51068d497. Source/fixture scope only, no actualfullroot/native/TPM/network/npm/browser/build orOSsyscall-writeaudit/fullVPN acceptance. | REQ-181 |
-| Reviewer | Reviewed TASK-181 REQ-181 Implementation Quality Contract by same-agent review, no independent check claimed. Considered the obvious better alternative: a smaller, simpler one-file LF exception over broad repository normalization; selected this and preserved default -text/82SDK/83frozen bytes. Inspected actual README/CI invocation sh scripts/check.sh, normalized rootcommand-byte delta, earlyportabletest/Ruff registrations and PSCRLF, existingCMake/module structure unchanged. ActualLinux evidence oldprefix2/LFflow0 avoids misleading WinGitBash/syntax; exact6case traces/args/env/failstop/nonzero codes distinguish no-op fixture from actualchecks. OriginalWNOWAIT owner/EOF/closure before95readonlyFDs, tool/source hashes/rootpermissions/selectedversionsbefore-finally, old92_41 andsource107/frozen83/history verified. TemporaryGitindex actualautocrlftrue checkout87 rawmatch andrealindexunchanged, no untrackedlocal/reset/cleanup. 5portable/6QA models/Ruff/syntax/72links and2executedAST pass. No fullroot/CI run, no native/network/TPM/browser/build/OSwriteaudit/livevulnerability orimmutableFDexec claim; MB4fullVPN stillopen. Focusedlocalcommit thencontinuefilterintegration. | REQ-181 |
+| Planner | TASK-182 REQ-182 requirements and acceptance matrix; same-agent mode, no separate supervisor or subagent. Fixed owned ctypes projection, strict bounds and corruption refusal, pinned SDK compile-only layout, exact source109/frozen83/root deltas; no native execution. AppID path ownership unresolved; actual runtime/install/durable/controller fullVPN remain open. | REQ-182 |
+| Implementer | Implemented ten scoped files for TASK-182 REQ-182: fixed owned ctypes UDP projection/test, exact root registrations, QA/C/audit and three docs. READY_TASK_OUTPUT_ID continuous-hardening-r900-20261215102613; PRE_EDIT_OK_ID continuous-hardening-preedit-r900-20261215103418; earlier source guard 20261215102856, tests guard15103136 and corrected root guard15103151. All tracked edits guarded-apply; ignored QA/C within scoped initial guard. No native execution, frozen83 preserved. Initial pre-lint audit retained; final source audit build/task182-plan/final-audit.json b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1 captures final109. Lint and duplicate root patch correction documented. | REQ-182 |
+| Validator | Validated TASK-182 REQ-182 source-only: clients/desktop/test_windows_wfp_udp_projection.py14, prior intent17, scripts/check_entry_test.py5, scripts/build_desktop_test.py11; all zero skips. Ruff check/format and PS/Bash syntax pass. Independent pinned SDK compile-only C11 W4 WX MT correct0, intentional filter199 static assertion refusal; five GUID header declarations match. build/task182-post-review.py validates final source109/frozen83/history, exact executed QA/final helper and compile logs, docs links and LF/CRLF. Final audit b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1; no link/native/remote/fullroot/install83/VPN acceptance. | REQ-182 |
+| Reviewer | TASK-182 REQ-182 Implementation Quality Contract: same-agent review of complete new module/test/QA/C and exact two root insertions, source lineage and docs. Considered the obvious better alternative: a smaller, simpler fixed inactive representation reusing existing Guid/Blob/DisplayData rather than a generic native filter executor; selected and checked. Conditions use host-order IPv4/port; UINT64 remains pointer variant; all buffers retained and sealed before non-dereferencing observations, malformed pointers refuse. Independent SDK asserts and negative compiler challenge support layout only. Private seals are not hostile-code sandbox; AppID/hash/approved path do not establish exclusive target ownership. Initial audit precedes lint corrections; final audit and executed sources separately checked. Frozen83/history preserved, no raw QA/private data staging. Native initializer/runtime/install83/ownership/durable/controller/fullVPN remain open. Workflow learning: repeatable patch helpers must use pinned baseline to avoid duplicate root insertion; corrected and exact-delta check passes, no skill modification. | REQ-182 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -16182,4 +16182,108 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK181 POSIX root launch portability repaired: REQ-181: narrow LF attributes exception/check.sh fix, portable regression/root registrations and QA/docs/rules; all other frozen SDK/package bytes preserved.; verified: source-only: 5 portable tests, 6 QA models, Ruff/format/PS and Bash syntax, source107/82SDK/frozen83/history/72links. fixture-only: actual Linux original coordinator0/6case exits2,0,0,7,1,1, bounded traces/args/env/failstop/original groups before95FDs allclosed/old92_41same; separateGitindex autocrlf=true checkout87 byteequal incl83frozen inputs/mainindexunchanged. No actual fullroot/CI/native/network/TPM/npm/browser/build/fullVPN acceptance.; gate: pass
 - Covers: REQ-181
+
+### 2026-12-15T10:25:39+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r896-20261215102539: same-scope Continue MB4 inactive fixed UDP projection after committed TASK181
+
+### 2026-12-15T10:25:55+00:00 - requirement-add
+
+- Detail: REQ-182: MB-4 inactive owned-buffer fixed WFP UDP projection; pinned SDK compile-only layout; no execution or target ownership authority
+- Covers: REQ-182
+
+### 2026-12-15T10:25:59+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T10:26:11+00:00 - role-planner
+
+- Detail: TASK-182 REQ-182 requirements and acceptance matrix; same-agent mode, no separate supervisor or subagent. Fixed owned ctypes projection, strict bounds and corruption refusal, pinned SDK compile-only layout, exact source109/frozen83/root deltas; no native execution. AppID path ownership unresolved; actual runtime/install/durable/controller fullVPN remain open.
+- Covers: REQ-182
+
+### 2026-12-15T10:26:13+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r900-20261215102613
+
+### 2026-12-15T10:26:14+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-182; ready_output=continuous-hardening-r900-20261215102613
+
+### 2026-12-15T10:26:46+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r900-20261215102646 for TASK-182
+
+### 2026-12-15T10:26:47+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r900-20261215102647: agent owns TASK-182
+
+### 2026-12-15T10:26:48+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r900-20261215102648 for TASK-182
+
+### 2026-12-15T10:28:56+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r900-20261215102856 for TASK-182
+
+### 2026-12-15T10:28:57+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-182: clients/desktop/maskproxy_device/windows_wfp_udp_projection.py, clients/desktop/test_windows_wfp_udp_projection.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T10:31:36+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r900-20261215103136 for TASK-182
+
+### 2026-12-15T10:31:36+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-182: clients/desktop/test_windows_wfp_udp_projection.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T10:31:51+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r900-20261215103151 for TASK-182
+
+### 2026-12-15T10:31:51+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-182: scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T10:34:18+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r900-20261215103418 for TASK-182
+
+### 2026-12-15T10:34:18+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-182: docs/development.md, docs/security.md, docs/windows-wfp-udp-projection.md
+
+### 2026-12-15T10:35:07+00:00 - role-implementer
+
+- Detail: Implemented ten scoped files for TASK-182 REQ-182: fixed owned ctypes UDP projection/test, exact root registrations, QA/C/audit and three docs. READY_TASK_OUTPUT_ID continuous-hardening-r900-20261215102613; PRE_EDIT_OK_ID continuous-hardening-preedit-r900-20261215103418; earlier source guard 20261215102856, tests guard15103136 and corrected root guard15103151. All tracked edits guarded-apply; ignored QA/C within scoped initial guard. No native execution, frozen83 preserved. Initial pre-lint audit retained; final source audit build/task182-plan/final-audit.json b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1 captures final109. Lint and duplicate root patch correction documented.
+- Covers: REQ-182
+
+### 2026-12-15T10:35:08+00:00 - role-validator
+
+- Detail: Validated TASK-182 REQ-182 source-only: clients/desktop/test_windows_wfp_udp_projection.py14, prior intent17, scripts/check_entry_test.py5, scripts/build_desktop_test.py11; all zero skips. Ruff check/format and PS/Bash syntax pass. Independent pinned SDK compile-only C11 W4 WX MT correct0, intentional filter199 static assertion refusal; five GUID header declarations match. build/task182-post-review.py validates final source109/frozen83/history, exact executed QA/final helper and compile logs, docs links and LF/CRLF. Final audit b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1; no link/native/remote/fullroot/install83/VPN acceptance.
+- Covers: REQ-182
+
+### 2026-12-15T10:35:09+00:00 - role-reviewer
+
+- Detail: TASK-182 REQ-182 Implementation Quality Contract: same-agent review of complete new module/test/QA/C and exact two root insertions, source lineage and docs. Considered the obvious better alternative: a smaller, simpler fixed inactive representation reusing existing Guid/Blob/DisplayData rather than a generic native filter executor; selected and checked. Conditions use host-order IPv4/port; UINT64 remains pointer variant; all buffers retained and sealed before non-dereferencing observations, malformed pointers refuse. Independent SDK asserts and negative compiler challenge support layout only. Private seals are not hostile-code sandbox; AppID/hash/approved path do not establish exclusive target ownership. Initial audit precedes lint corrections; final audit and executed sources separately checked. Frozen83/history preserved, no raw QA/private data staging. Native initializer/runtime/install83/ownership/durable/controller/fullVPN remain open. Workflow learning: repeatable patch helpers must use pinned baseline to avoid duplicate root insertion; corrected and exact-delta check passes, no skill modification.
+- Covers: REQ-182
+
+## TASK-182 inactive fixed UDP memory projection (gate: pass)
+
+- Timestamp: 2026-12-15T10:35:09+00:00
+- Delivered: Working SDK83/source109 fixed owned-buffer projection, meaningful tests, root registrations, QA/SDK compile-only proof and docs; old frozen83 unchanged.
+- Verified: source-only:14 projection/17 intent/5 entry/11 builder tests, Ruff/format/PSBashsyntax, pinned SDK compile0 and wrong199 staticassert refusal, GUID declarations, final source109/frozen83/history/executedsource/doclinks checks pass; final audit b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1. No native runtime/fullVPN claim.
+- Next: Review/stage exact milestone and local commit, then continue MB4 actual remote initializer comparison and exclusive target ownership exploration before engine/durable/controller activation.
+- Covers: REQ-182
+
+### Verification - TASK-182 inactive fixed UDP memory projection (gate: pass)
+
+- Timestamp: 2026-12-15T10:35:09+00:00
+- Verified: source-only:14 projection/17 intent/5 entry/11 builder tests, Ruff/format/PSBashsyntax, pinned SDK compile0 and wrong199 staticassert refusal, GUID declarations, final source109/frozen83/history/executedsource/doclinks checks pass; final audit b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1. No native runtime/fullVPN claim.
+- Covers: REQ-182
+
+### 2026-12-15T10:35:10+00:00 - checkpoint
+
+- Detail: TASK-182 inactive fixed UDP memory projection: Working SDK83/source109 fixed owned-buffer projection, meaningful tests, root registrations, QA/SDK compile-only proof and docs; old frozen83 unchanged.; verified: source-only:14 projection/17 intent/5 entry/11 builder tests, Ruff/format/PSBashsyntax, pinned SDK compile0 and wrong199 staticassert refusal, GUID declarations, final source109/frozen83/history/executedsource/doclinks checks pass; final audit b5bd321bd6ccad600296a5a109026dfc43a5518fe3f6a3b650540e4bd8e41dc1. No native runtime/fullVPN claim.; gate: pass
+- Covers: REQ-182
 

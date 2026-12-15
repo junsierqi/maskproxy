@@ -69,6 +69,7 @@ ctest --preset linux
 "$manager_python" clients/desktop/test_windows_wfp_supervisor.py
 "$manager_python" clients/desktop/test_windows_wfp_sublayer.py
 "$manager_python" clients/desktop/test_windows_wfp_udp_intent.py
+"$manager_python" clients/desktop/test_windows_wfp_udp_projection.py
 "$manager_python" clients/desktop/test_windows_wfp_journal.py
 "$manager_python" clients/desktop/test_windows_wfp_writer.py
 "$manager_python" clients/desktop/test_windows_wfp_durable_capsule.py
