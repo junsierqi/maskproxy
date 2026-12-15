@@ -1,8 +1,8 @@
 # 安全设计与部署边界
 
-> Current unpackaged source: TASK190 SDK85/source120; latest installed snapshot remains dev22 SDK84.
-> New fixed UDP history is inactive; native executor/controller/full VPN remain pending.
-> See [fixed UDP journal evidence](windows-udp-filter-journal.md).
+> Current unpackaged source: TASK196 SDK87/source124; latest installed snapshot remains dev22 SDK84.
+> Durable UDP writer source/fixtures pass; new native writer/controller/full VPN remain pending.
+> See [durable writer evidence](windows-durable-udp-writer.md).
 
 
 > Current source/build: TASK187 dev22 / SDK84, frozen package86, wheel89/sdist94.
@@ -2281,3 +2281,13 @@ TASK195 / REQ195 真实Windows固定过滤组合通过，task195-stage-1668d0abf
 16KiB输出上限未放宽，用具名列和逐次布尔值保留44项完整检查；实际回执11969/11783字节。
 这是实际QA组合，不是已实现的产品持久执行器/控制器或完整VPN；强制活动日志和旧记录保留。
 继续产品writer/worker/capsule/父监督与恢复/安装86，见[真实过滤与独立缺失屏障](windows-native-filter-barrier.md)。
+
+
+TASK196 / REQ196 当前持久UDP writer先提交calling0，明确add一次并在applied1提交后ready；
+原始资源退役与持久完成分开，存储故障仅精确数据重放，未知原生关闭保留且不重试。
+修复“空Session已关闭”被误报“引擎已关闭”：原始attempted/confirmed布尔值区分真实引擎关闭
+与从未打开；独立unstarted三字段终态不伪造原生关闭，旧记录保留、旧读取器拒绝新变体。
+135项明确替身/真实SQLite组合、4项QA、198项相关回归、构建11/入口5通过；
+100旧测试方法保留，两项opt-in原生未执行。工作SDK87/source124，冻结86/历史包不变。
+193/195原生证据仅对应其原源码，本次新writer原生/有界worker/capsule/父监督/安装87/
+完整VPN仍待继续，见[语义、故障和来源](windows-durable-udp-writer.md)。

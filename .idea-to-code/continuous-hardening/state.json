@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T15:13:40+00:00",
+  "updated_at_utc": "2026-12-15T16:14:24+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r968-20261215144607",
-  "exploration_output_plan_revision": 968,
-  "exploration_output_at_utc": "2026-12-15T14:46:07+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+  "exploration_output_plan_revision": 977,
+  "exploration_output_at_utc": "2026-12-15T15:40:32+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r968-20261215144607",
-  "ready_task_output_plan_revision": 968,
-  "ready_task_output_at_utc": "2026-12-15T14:46:07+00:00",
-  "current_focus": "MB4 product durable bounded filtering composition",
-  "next_gate": "New scoped product writer and worker integration with meaningful fault/replay/recovery evidence; public Windowsgate remains closed.",
+  "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+  "ready_task_output_plan_revision": 977,
+  "ready_task_output_at_utc": "2026-12-15T15:40:32+00:00",
+  "current_focus": "MB-4 durable Windows policy ownership",
+  "next_gate": "Actual original new writer native and parent-held exact absence;no local169/reboot/old log changes",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2321,6 +2321,18 @@
       "covers": [
         "REQ-195"
       ]
+    },
+    {
+      "name": "TASK-196 durable UDP writer source and truthful empty completion",
+      "timestamp_utc": "2026-12-15T16:14:24+00:00",
+      "event_sequence": 3387,
+      "delivered": "REQ-196 scoped writer,journal/session fact repair,exact capsule dependencies,135 fixtures and provenance/docs;source acceptance only",
+      "verified": "fixture-only:135+4 exit0/no skips,related198,builder11,entry5. source-only:source124/SDK87/old100/other80/copied86/history/Ruff13/syntax/diff/207links pass;original processes observed exited;failures preserved",
+      "next": "Review exact staging and create authorized local commit,then actual native new-writer acceptance and bounded fixed worker/capsule/parent integration;keep fullVPN and MB4/5 open",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-196"
+      ]
     }
   ],
   "blocks": [
@@ -3711,10 +3723,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T14:44:54+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-196",
+      "description": "MB4 product durable fixed UDP writer with exact data replay and original cleanup; truthful distinct never-started completion only from original no-engine proof, no fabricated engine closure or unknown fallback.",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T15:21:15+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 968,
-  "event_sequence": 3344,
+  "plan_revision": 977,
+  "event_sequence": 3388,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6551,6 +6570,36 @@
           "REQ-195"
         ],
         "plan_revision": 968
+      },
+      {
+        "timestamp_utc": "2026-12-15T15:23:51+00:00",
+        "event_sequence": 3347,
+        "role": "planner",
+        "evidence": "Same-agent REQ-196 TASK-196 requirements/acceptance matrix/design after195commitee08eba. Planning inspected currentjournal entry/closed/CAS/connection faults andall24tests, original194primitive retiredbinding/28models, oldemptywriter cachedreport/datareplay and195 actualcore-policy-absence ordering. Twelvefiles newDurableUdpBlock/test plusjournal/test/roots/QA/audit/fourdocs. Distinct sameactor unstarted closing2/reportNone completion keeps enginefalse/openattemptfalse explicit; directclosedfalse and cross-kind replay refuse. Writer ownsoriginalprimitive beforeinit and capturesoriginal binding, beginbeforeAdd/cachereport beforeapplied/readyaftercommit; closeoriginalonce independentlyofstoragefault, exactdatareplay nevernative retry. Original retiredbinding engineNone/reportNone/closed/consumedclose only permitsunstarted, unknownengine/object/identity cannotfallback. Preserveold24testmethodAST andnativeprimitive SHA, source124SDK87/twojournalhashes/other85oldSDK/metadata/frozen86/history, meaningfulSQLite/fakeWin32 commit0-3 before-after/actor/concurrency/GC/unknownclose/connection faults andrelatedmodels/Ruff/syntax/docs/localcommit. No separate supervisor or subagent; nativewriter/worker/parent/absence/install87/retention/recovery/fullVPN pending, noCLIactivation/oldDBmigration/prune/169/reboot/adoption/push.",
+        "covers": [
+          "REQ-196"
+        ],
+        "plan_revision": 972
+      },
+      {
+        "timestamp_utc": "2026-12-15T15:39:39+00:00",
+        "event_sequence": 3358,
+        "role": "planner",
+        "evidence": "Same-agent REQ-196 TASK-196 expanded requirements/acceptance matrix/design for confirmed F-196-empty-session-fact: realclass/fakeAPI probe reports0engineopen/0engineclose yetoldprimitive enginecloseTrue. Planning inspected Session token-refusal/close paths, UDP andempty-sublayer consumers, exact13/20 capsule Session/Sublayer hash/length dependencies andstale device-client header. Twenty-one plannedfiles, source124SDK87, sixSDK/fourtest hashes androot2 advances; other80oldSDK/metadata/frozen86/history exact. Readonly openattempt consumedbeforeRPC andopenconfirmed onlyexact0/nonnull; knownemptyclosed session cannotclaim engineclose, mixedunknown refuses. Writer preparescalling beforeexplicitAdd forparentack, cachesreport/datareplay andoriginal engine/binding refs, readyafterappliedcommit, closeonce despiteSQLfault. Unstarted onlyexact originalretired no-engine orknownemptyclosedSession withbothflagsfalse/reportNone; directclosedfalse/crosskind/unknown fallback reject. Preserveall100oldmethodAST including2unexecuted opt-inNative; addmeaningfulSQL/nativefault/actor/concurrency/GC/proof/manifest models andrelatedregressions/Ruff/syntax/docs/localcommit. No separate supervisor or subagent; currentnativeacceptance pending, noCLIactivation/oldDBmigration/prune/169/reboot/adoption/push.",
+        "covers": [
+          "REQ-196"
+        ],
+        "plan_revision": 975
+      },
+      {
+        "timestamp_utc": "2026-12-15T15:40:28+00:00",
+        "event_sequence": 3363,
+        "role": "planner",
+        "evidence": "Same-agent REQ-196 TASK-196 current requirements/acceptance matrix/design: confirmed F-196 zeroenginecalls/falseengineclosure repaired with Session readonly attempted/confirmed flags and UDP/empty-sublayer consumers, exact13/20 capsule dependency hashes/lengths anddevice header. Twenty-onefiles, source124SDK87, sixSDK/fourtest/root2 advances, other80oldSDK/frozen86/history immutable. Durable writer preparescalling beforeexplicitAdd/privateack, cachesoriginalbinding/engine/report, readyaftercommittedapplied, originalcloseonce independentofstoragefailures andexactdataonlyreplay. Unstarted onlyoriginalknownretired engineNone orknownemptyclosedSession withbothflagsfalse/reportNone; unknown open/identity/close cannotfallback, directclosedfalse/crosskind reject. Preserve100 oldmethodAST including2unexecuted opt-in native; meaningfulrealSQLite/fakeWin32 commit0-3/failure/actor/concurrency/GC/proof/capsule andrelatedchecks/Ruff/syntax/docs/localcommit. No separate supervisor or subagent; limits/refusal remainstrict, currentnative/writerworker/parent/recovery/install87/fullVPN pending. NoCLIactivation/oldDBmigration/prune/169/reboot/adoption/push.",
+        "covers": [
+          "REQ-196"
+        ],
+        "plan_revision": 977
       }
     ],
     "implementer": [
@@ -8744,6 +8793,16 @@
           "REQ-195"
         ],
         "plan_revision": 968
+      },
+      {
+        "timestamp_utc": "2026-12-15T16:14:22+00:00",
+        "event_sequence": 3384,
+        "role": "implementer",
+        "evidence": "Implemented TASK-196 REQ-196 twenty-one scoped files. READY_TASK_OUTPUT_ID continuous-hardening-r977-20261215154032; PRE_EDIT_OK_ID continuous-hardening-preedit-r977-20261215161250. DurableUdpBlock commits calling before explicit single Add, caches exact report, separates original resource retirement from durable completion and refuses unknown native replay. Session flags repair confirmed false engine-close fact; two consumers and exact13/20 source hashes/lengths updated. Journal typed unstarted variant,24 writer cases,old100 method preservation,source124 QA,root registrations and five documentation files completed. Original data,frozen archives and untracked local untouched. No separate supervisor or subagent.",
+        "covers": [
+          "REQ-196"
+        ],
+        "plan_revision": 977
       }
     ],
     "validator": [
@@ -10726,6 +10785,16 @@
           "REQ-195"
         ],
         "plan_revision": 968
+      },
+      {
+        "timestamp_utc": "2026-12-15T16:14:22+00:00",
+        "event_sequence": 3385,
+        "role": "validator",
+        "evidence": "Validated TASK-196 REQ-196. fixture-only: qa_task196_udp_writer.py original135 SQLite/explicit native-substitute cases plus4 provenance models exit0/no skips, audit task196-udp-writer-audit.json and executed copies retained. Related198,builder11,entry5 pass. source-only: final_check.py source124/SDK87, six SDK/four tests/two roots advance, other80 SDK/metadata/copied86/history exact;100 old method bodies exact,2 opt-in native unexecuted. Ruff13/format,PowerShell/Bash syntax,diff and207 document links pass. Preserved false-empty-session probe and both fixture failures. real-product-path: new writer native execution and installed87 unverified; public gate/controller/fullVPN incomplete. Original test coordinator exit0 observed; no background test left unattended.",
+        "covers": [
+          "REQ-196"
+        ],
+        "plan_revision": 977
       }
     ],
     "reviewer": [
@@ -12678,6 +12747,16 @@
           "REQ-195"
         ],
         "plan_revision": 968
+      },
+      {
+        "timestamp_utc": "2026-12-15T16:14:23+00:00",
+        "event_sequence": 3386,
+        "role": "reviewer",
+        "evidence": "TASK-196 REQ-196 same-agent review checked all scoped source,diff,100 retained methods and Implementation Quality Contract. Fits user durable original ownership and milestone-save intent. Accepted examples: calling before Add,ready only after applied commit,exact data replay and truthful empty-session completion. Counterexamples: uncertain open/close,copied binding,old actor,reported unstarted,cross-kind replay and later observation failure refuse without native replay or unsafe policy removal. Considered the obvious better alternative: a smaller, simpler wrapper around old closed flag would reproduce the confirmed false native-close fact; scoped Session flags and exact capsule dependency updates are necessary, broad capsule/inventory or controller changes are unnecessary. First errors and original nested references remain,no weak assertion or capacity relaxation. Branch closure: fixture failures preserved and corrected;new native writer,bounded worker/parent/absence,installed87,retention/recovery and fullVPN remain explicit next scope. Historical native193/195 are not retroactive acceptance. No separate supervisor or subagent;independent review absent.",
+        "covers": [
+          "REQ-196"
+        ],
+        "plan_revision": 977
       }
     ],
     "closer": []
@@ -12685,44 +12764,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3327,
+  "exploration_output_event_sequence": 3364,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3328,
+  "ready_task_output_event_sequence": 3365,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r896-20261215094231",
-      "timestamp_utc": "2026-12-15T09:42:31+00:00",
-      "plan_revision": 896,
-      "event_sequence": 2997,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-181"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r900-20261215102613",
-      "timestamp_utc": "2026-12-15T10:26:13+00:00",
-      "plan_revision": 900,
-      "event_sequence": 3017,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-182"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r905-20261215103804",
-      "timestamp_utc": "2026-12-15T10:38:04+00:00",
-      "plan_revision": 905,
-      "event_sequence": 3041,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-183"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r909-20261215105245",
       "timestamp_utc": "2026-12-15T10:52:45+00:00",
@@ -12909,15 +12955,48 @@
         "TASK-195"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r972-20261215152354",
+      "timestamp_utc": "2026-12-15T15:23:54+00:00",
+      "plan_revision": 972,
+      "event_sequence": 3349,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-196"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r975-20261215153942",
+      "timestamp_utc": "2026-12-15T15:39:42+00:00",
+      "plan_revision": 975,
+      "event_sequence": 3360,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-196"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r977-20261215154032",
+      "timestamp_utc": "2026-12-15T15:40:32+00:00",
+      "plan_revision": 977,
+      "event_sequence": 3365,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-196"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-195",
-  "current_task_entered_at_utc": "2026-12-15T14:46:09+00:00",
-  "current_task_event_sequence": 3329,
-  "current_task_ready_output_id": "continuous-hardening-r968-20261215144607",
+  "current_task_id": "TASK-196",
+  "current_task_entered_at_utc": "2026-12-15T15:40:34+00:00",
+  "current_task_event_sequence": 3366,
+  "current_task_ready_output_id": "continuous-hardening-r977-20261215154032",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T15:13:40+00:00",
-  "current_task_closure_event_sequence": 3344,
+  "current_task_closed_at_utc": "2026-12-15T16:14:24+00:00",
+  "current_task_closure_event_sequence": 3388,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -14898,20 +14977,34 @@
       "event_sequence": 3344,
       "entry_event_sequence": 3329,
       "ready_task_output_id": "continuous-hardening-r968-20261215144607"
+    },
+    {
+      "task_id": "TASK-196",
+      "status": "verified",
+      "reason": "checkpoint TASK-196 durable UDP writer source and truthful empty completion: REQ-196 scoped writer,journal/session fact repair,exact capsule dependencies,135 fixtures and provenance/docs;source acceptance only",
+      "next": "Review exact staging and create authorized local commit,then actual native new-writer acceptance and bounded fixed worker/capsule/parent integration;keep fullVPN and MB4/5 open",
+      "timestamp_utc": "2026-12-15T16:14:24+00:00",
+      "event_sequence": 3388,
+      "entry_event_sequence": 3366,
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r968-20261215151248",
-  "pre_edit_plan_revision": 968,
-  "pre_edit_at_utc": "2026-12-15T15:12:48+00:00",
-  "pre_edit_event_sequence": 3338,
-  "pre_edit_task_id": "TASK-195",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215161250",
+  "pre_edit_plan_revision": 977,
+  "pre_edit_at_utc": "2026-12-15T16:12:50+00:00",
+  "pre_edit_event_sequence": 3382,
+  "pre_edit_task_id": "TASK-196",
   "pre_edit_files": [
-    "docs/windows-native-filter-barrier.md"
+    "docs/development.md",
+    "docs/device-client.md",
+    "docs/security.md",
+    "docs/windows-durable-udp-writer.md",
+    "docs/windows-udp-filter-journal.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r968-20261215144607",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r968-20261215144607",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r977-20261215154032",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -21051,6 +21144,193 @@
       "plan_revision": 968,
       "event_sequence": 3338,
       "at_utc": "2026-12-15T15:12:48+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r972-20261215152429",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_udp_filter_journal.py",
+        "clients/desktop/test_windows_udp_filter_journal.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_writer.py",
+        "clients/desktop/test_windows_wfp_udp_writer.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py",
+        ".idea-to-code/continuous-hardening/artifacts/task196-udp-writer-audit.json",
+        "docs/windows-durable-udp-writer.md",
+        "docs/windows-udp-filter-journal.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r972-20261215152354",
+      "exploration_output_id": "continuous-hardening-explore-r972-20261215152354",
+      "visible_output_id": "continuous-hardening-visible-r972-20261215152425",
+      "plan_revision": 972,
+      "event_sequence": 3353,
+      "at_utc": "2026-12-15T15:24:29+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r972-20261215152718",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_udp_filter_journal.py",
+        "clients/desktop/test_windows_udp_filter_journal.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r972-20261215152354",
+      "exploration_output_id": "continuous-hardening-explore-r972-20261215152354",
+      "visible_output_id": "continuous-hardening-visible-r972-20261215152425",
+      "plan_revision": 972,
+      "event_sequence": 3354,
+      "at_utc": "2026-12-15T15:27:18+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r977-20261215154246",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_udp_filter_journal.py",
+        "clients/desktop/test_windows_udp_filter_journal.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_writer.py",
+        "clients/desktop/test_windows_wfp_udp_writer.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py",
+        ".idea-to-code/continuous-hardening/artifacts/task196-udp-writer-audit.json",
+        "docs/windows-durable-udp-writer.md",
+        "docs/windows-udp-filter-journal.md",
+        "docs/development.md",
+        "docs/security.md",
+        "clients/desktop/maskproxy_device/windows_wfp_session.py",
+        "clients/desktop/test_windows_wfp_session.py",
+        "clients/desktop/maskproxy_device/windows_wfp_sublayer.py",
+        "clients/desktop/test_windows_wfp_sublayer.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_filter.py",
+        "clients/desktop/test_windows_wfp_udp_filter.py",
+        "clients/desktop/maskproxy_device/windows_wfp_capsule.py",
+        "clients/desktop/maskproxy_device/windows_wfp_durable_capsule.py",
+        "docs/device-client.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3369,
+      "at_utc": "2026-12-15T15:42:46+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r977-20261215155305",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_capsule.py",
+        "clients/desktop/maskproxy_device/windows_wfp_durable_capsule.py",
+        "clients/desktop/maskproxy_device/windows_wfp_session.py",
+        "clients/desktop/maskproxy_device/windows_wfp_sublayer.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_filter.py",
+        "clients/desktop/test_windows_wfp_session.py",
+        "clients/desktop/test_windows_wfp_sublayer.py",
+        "clients/desktop/test_windows_wfp_udp_filter.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3370,
+      "at_utc": "2026-12-15T15:53:05+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r977-20261215155817",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_writer.py",
+        "clients/desktop/test_windows_wfp_udp_writer.py",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3372,
+      "at_utc": "2026-12-15T15:58:17+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r977-20261215155905",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_wfp_udp_writer.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3374,
+      "at_utc": "2026-12-15T15:59:05+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r977-20261215160409",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_writer.py",
+        "clients/desktop/test_windows_wfp_udp_writer.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3376,
+      "at_utc": "2026-12-15T16:04:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r977-20261215161019",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3378,
+      "at_utc": "2026-12-15T16:10:19+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r977-20261215161054",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3380,
+      "at_utc": "2026-12-15T16:10:54+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r977-20261215161250",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-durable-udp-writer.md",
+        "docs/windows-udp-filter-journal.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3382,
+      "at_utc": "2026-12-15T16:12:50+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -21935,6 +22215,158 @@
       "plan_revision": 968,
       "event_sequence": 3339,
       "at_utc": "2026-12-15T15:12:48+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r972-20261215152718",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_udp_filter_journal.py",
+        "clients/desktop/test_windows_udp_filter_journal.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task196-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r972-20261215152718",
+      "ready_task_output_id": "continuous-hardening-r972-20261215152354",
+      "exploration_output_id": "continuous-hardening-explore-r972-20261215152354",
+      "visible_output_id": "continuous-hardening-visible-r972-20261215152425",
+      "plan_revision": 972,
+      "event_sequence": 3355,
+      "at_utc": "2026-12-15T15:27:18+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r977-20261215155305",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_capsule.py",
+        "clients/desktop/maskproxy_device/windows_wfp_durable_capsule.py",
+        "clients/desktop/maskproxy_device/windows_wfp_session.py",
+        "clients/desktop/maskproxy_device/windows_wfp_sublayer.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_filter.py",
+        "clients/desktop/test_windows_wfp_session.py",
+        "clients/desktop/test_windows_wfp_sublayer.py",
+        "clients/desktop/test_windows_wfp_udp_filter.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task196-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215155305",
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3371,
+      "at_utc": "2026-12-15T15:53:05+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r977-20261215155817",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_writer.py",
+        "clients/desktop/test_windows_wfp_udp_writer.py",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task196-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215155817",
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3373,
+      "at_utc": "2026-12-15T15:58:17+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r977-20261215155905",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/test_windows_wfp_udp_writer.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task196-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215155905",
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3375,
+      "at_utc": "2026-12-15T15:59:05+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r977-20261215160409",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_writer.py",
+        "clients/desktop/test_windows_wfp_udp_writer.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task196-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215160409",
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3377,
+      "at_utc": "2026-12-15T16:04:09+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r977-20261215161019",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task196-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215161019",
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3379,
+      "at_utc": "2026-12-15T16:10:19+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r977-20261215161054",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task196-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215161054",
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3381,
+      "at_utc": "2026-12-15T16:10:54+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r977-20261215161250",
+      "task_id": "TASK-196",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-durable-udp-writer.md",
+        "docs/windows-udp-filter-journal.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task196-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r977-20261215161250",
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
+      "plan_revision": 977,
+      "event_sequence": 3383,
+      "at_utc": "2026-12-15T16:12:50+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -26685,6 +27117,63 @@
       "exploration_output_id": "continuous-hardening-explore-r968-20261215144607",
       "event_sequence": 3331,
       "acquired_at_utc": "2026-12-15T14:46:38+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r972-20261215152427",
+      "owner": "agent",
+      "task_id": "TASK-196",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_udp_filter_journal.py",
+        "clients/desktop/test_windows_udp_filter_journal.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_writer.py",
+        "clients/desktop/test_windows_wfp_udp_writer.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py",
+        ".idea-to-code/continuous-hardening/artifacts/task196-udp-writer-audit.json",
+        "docs/windows-durable-udp-writer.md",
+        "docs/windows-udp-filter-journal.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "plan_revision": 972,
+      "ready_task_output_id": "continuous-hardening-r972-20261215152354",
+      "exploration_output_id": "continuous-hardening-explore-r972-20261215152354",
+      "event_sequence": 3352,
+      "acquired_at_utc": "2026-12-15T15:24:27+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r977-20261215154245",
+      "owner": "agent",
+      "task_id": "TASK-196",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_udp_filter_journal.py",
+        "clients/desktop/test_windows_udp_filter_journal.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_writer.py",
+        "clients/desktop/test_windows_wfp_udp_writer.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py",
+        ".idea-to-code/continuous-hardening/artifacts/task196-udp-writer-audit.json",
+        "docs/windows-durable-udp-writer.md",
+        "docs/windows-udp-filter-journal.md",
+        "docs/development.md",
+        "docs/security.md",
+        "clients/desktop/maskproxy_device/windows_wfp_session.py",
+        "clients/desktop/test_windows_wfp_session.py",
+        "clients/desktop/maskproxy_device/windows_wfp_sublayer.py",
+        "clients/desktop/test_windows_wfp_sublayer.py",
+        "clients/desktop/maskproxy_device/windows_wfp_udp_filter.py",
+        "clients/desktop/test_windows_wfp_udp_filter.py",
+        "clients/desktop/maskproxy_device/windows_wfp_capsule.py",
+        "clients/desktop/maskproxy_device/windows_wfp_durable_capsule.py",
+        "docs/device-client.md"
+      ],
+      "plan_revision": 977,
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "event_sequence": 3368,
+      "acquired_at_utc": "2026-12-15T15:42:45+00:00"
     }
   ],
   "delegation_records": [
@@ -27933,6 +28422,26 @@
       "plan_revision": 963,
       "event_sequence": 3322,
       "recorded_at_utc": "2026-12-15T14:42:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r968-20261215151825",
+      "classification": "new-related-scope",
+      "summary": "TASK196 durable UDP writer and truthful never-started completion",
+      "rationale": "TASK195 committedee08eba actual QA composition passed. Product has no fixed durable writer; journal currently requires engine-close true even when the original primitive provably never created an engine. Data failures must not cause fabricated closure, duplicate Add or permanent calling records solely because no engine ever existed.",
+      "action": "Plan product DurableUdpBlock composing current primitive/journal, exact cached data replay and original cleanup; add distinct typed no-engine-started completion only for unreported calling/closing records with same actor and writer proof from original retired primitive. Keep direct closed(false) refused, unknown engine states retained, all old24 journal tests unchanged, real SQLite plus fake native negative/fault/replay evidence, source124/SDK87 and focusedlocalcommit. No CLI/native activation/oldhistory rewrite.",
+      "plan_revision": 968,
+      "event_sequence": 3345,
+      "recorded_at_utc": "2026-12-15T15:18:25+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r972-20261215153722",
+      "classification": "scope-correction",
+      "summary": "Expand TASK196 for confirmed empty-session false closure and required capsule dependencies",
+      "rationale": "F-196 reproduced false native-closure fact with zero engine calls. Existing source capsule manifests pin Session/Sublayer bytes; fixing ownership facts requires their exact hash/length advances. Device-client latest header is stale after193-195 native acceptance and SDK86 advance.",
+      "action": "Keep same TASK196, expand planned files for Session/SubLayer/UDPprimitive and their tests, two capsule manifests and device-client header. Readonly open-attempt/open-confirmed facts; only real known opened contexts claim engine closure, known empty closed session is distinct unstarted proof, unknown opens remain refused. Preserve100 old test method bodies and six-source/twelve selected hash advances; replan/READY/visibility/lease/preedit before new edits. No native/oldhistorical mutations.",
+      "plan_revision": 972,
+      "event_sequence": 3356,
+      "recorded_at_utc": "2026-12-15T15:37:22+00:00"
     }
   ],
   "scope_override_records": [
@@ -28848,7 +29357,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r968-20261215144636",
+  "visible_output_id": "continuous-hardening-visible-r977-20261215154243",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -32055,6 +32564,34 @@
       "at_utc": "2026-12-15T14:46:36+00:00",
       "assistant_body_sha256": "53cdae4ac704ca5fb8c70aad638b75ca6bbed4090cb5b302b9586d20e3bf1c53",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r972-20261215152425",
+      "task_id": "TASK-196",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r972-20261215152354",
+      "exploration_output_id": "continuous-hardening-explore-r972-20261215152354",
+      "plan_revision": 972,
+      "event_sequence": 3351,
+      "at_utc": "2026-12-15T15:24:25+00:00",
+      "assistant_body_sha256": "698769df229da3bd2354aeb1f8c41bc23011ab64e11aaa469cb26469c65597a0",
+      "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r977-20261215154243",
+      "task_id": "TASK-196",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r977-20261215154032",
+      "exploration_output_id": "continuous-hardening-explore-r977-20261215154032",
+      "plan_revision": 977,
+      "event_sequence": 3367,
+      "at_utc": "2026-12-15T15:42:43+00:00",
+      "assistant_body_sha256": "5702c00c46fb767adb06711a93b7ce162a0287fa4b5590ff1c12e837b7a4de80",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -32336,9 +32873,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T14:45:50+00:00",
-  "master_backlog_plan_revision": 968,
-  "master_backlog_event_sequence": 3325,
+  "master_backlog_synced_at_utc": "2026-12-15T15:40:13+00:00",
+  "master_backlog_plan_revision": 977,
+  "master_backlog_event_sequence": 3362,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -33965,6 +34502,39 @@
         "REQ-195"
       ],
       "plan_revision": 968
+    },
+    {
+      "timestamp_utc": "2026-12-15T15:37:21+00:00",
+      "id": "F-196-empty-session-fact",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Confirmed source defect before writer activation using real primitive/session logic with explicit fake Win32/identity only: build/task196-plan/probe_empty_session.py and empty-session-before.json show engineOpenCalls0/engineCloseCalls0 yet primitive.closedTrue and engine_close_confirmedTrue. Original WfpSession token-refusal path closes its query token and marks the empty object closed before any engine RPC; UDP primitive and old DynamicWfpSublayer inferred engine closure from engine-object existence. Need distinct readonly attempted/confirmed open facts, consumer checks, and exact capsule hash/length dependency updates. No actual native operation or legacy data changed; initial32 journal fixture tests passed, writer draft not applied.",
+      "covers": [
+        "REQ-196"
+      ],
+      "plan_revision": 972
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:13:31+00:00",
+      "id": "F-196-fixture-errors",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "REQ-196 fixture-only: first writer close-uncertainty test supplied boolean True to a helper that raises its argument, causing TypeError; preserved build/task196-plan/writer-test-before-close-fault-fix.py and close-fault-fixture-failure.log. Replaced only injected value with OSError; old assertion unchanged,22 then24 writer cases pass. First QA capsule expected keys omitted .py; preserved qa-before-key-fix.py and qa-key-failure.log, corrected exact filenames without expanding key set; four QA models pass. Neither failure ran native WFP or changed old databases.",
+      "covers": [
+        "REQ-196"
+      ],
+      "plan_revision": 977
+    },
+    {
+      "timestamp_utc": "2026-12-15T16:13:32+00:00",
+      "id": "V-196-source-acceptance",
+      "kind": "V",
+      "kind_label": "validation",
+      "text": "REQ-196 fixture-only: original coordinator qa_task196_udp_writer.py completed exit0,135 real SQLite/explicit native-substitute tests and4 provenance models with0 skips; accepted task196-udp-writer-audit.json preserves executed copies and Git ee08eba baselines. source-only: source124/SDK87, six existing SDK/four existing tests/two roots explicitly advance; other80 SDK,metadata,copied86,history unchanged. All100 prior method AST bodies preserved including2 opt-in native methods not run. Related198/builder11/entry5/Ruff13/format/PS+Bash syntax/diff and final_check.py207 document links pass. No native new-writer/installed87/bounded-worker/fullVPN acceptance. Original test process observed exited; no unattended native work.",
+      "covers": [
+        "REQ-196"
+      ],
+      "plan_revision": 977
     }
   ],
   "pending_plan_update_sections": [],
@@ -34502,8 +35072,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "2b25f71e9ac887a69250f305025febc3ca3827351029ae348a89029cb88cca49",
-  "ready_task_output_plan_fingerprint": "2b25f71e9ac887a69250f305025febc3ca3827351029ae348a89029cb88cca49",
+  "exploration_output_plan_fingerprint": "dbb420f404970043c4dc425b7f6f81689bbec37890c14397177e2f87fdecc268",
+  "ready_task_output_plan_fingerprint": "dbb420f404970043c4dc425b7f6f81689bbec37890c14397177e2f87fdecc268",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

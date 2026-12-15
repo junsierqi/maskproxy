@@ -560,5 +560,148 @@ class StorageTests(unittest.TestCase):
             journal.UdpFilterJournal.inspect_readonly(self.root)
 
 
+class UnstartedContractTests(unittest.TestCase):
+    def value(self):
+        raw = intent()
+        return journal.identity_for(raw), dict(
+            v=1,
+            revision=3,
+            phase="closed",
+            intent=json.loads(raw),
+            report=None,
+            closure=dict(
+                original_closed=True, engine_close_confirmed=False, engine_open_attempted=False
+            ),
+        )
+
+    def test_unstarted_closure_requires_exact_distinct_booleans(self):
+        identity, value = self.value()
+        journal._entry(identity, 3, value)
+        for field, changes in (
+            ("original_closed", (False, 1, None)),
+            ("engine_close_confirmed", (True, 0, None)),
+            ("engine_open_attempted", (True, 0, None)),
+        ):
+            for bad in changes:
+                with self.subTest(field=field, bad=bad), self.assertRaises(ClientError):
+                    journal._entry(
+                        identity, 3, dict(value, closure=dict(value["closure"], **{field: bad}))
+                    )
+        with self.assertRaises(ClientError):
+            journal._entry(
+                identity,
+                3,
+                dict(value, closure=dict(original_closed=True, engine_close_confirmed=False)),
+            )
+        with self.assertRaises(ClientError):
+            journal._entry(identity, 3, dict(value, closure=dict(value["closure"], extra=True)))
+
+    def test_unstarted_cannot_describe_reported_filter_or_nonclosed_phase(self):
+        identity, value = self.value()
+        with self.assertRaises(ClientError):
+            journal._entry(
+                identity,
+                3,
+                dict(value, report=dict(status=0, filter_id=123, engine_key_le="d" * 32)),
+            )
+        for phase, revision in (("calling", 0), ("active", 1), ("closing", 2)):
+            with self.assertRaises(ClientError):
+                journal._entry(identity, revision, dict(value, phase=phase, revision=revision))
+
+
+class UnstartedStorageTests(unittest.TestCase):
+    # Reuse only fixture lifecycle, not the twenty inherited test methods.
+    setUp = StorageTests.setUp
+    tearDown = StorageTests.tearDown
+
+    def test_exact_unstarted_replay_reopen_and_retained_history(self):
+        raw = intent()
+        initial = self.store.begin(raw)
+        with self.assertRaises(ClientError):
+            self.store.unstarted(initial)
+        closing = self.store.closing(initial)
+        final = self.store.unstarted(closing)
+        self.assertEqual(final.revision, 3)
+        self.assertEqual(
+            final.value()["closure"],
+            dict(original_closed=True, engine_close_confirmed=False, engine_open_attempted=False),
+        )
+        self.assertIsNone(final.value()["report"])
+        self.assertEqual(self.store.unstarted(closing), final)
+        self.assertEqual(self.store.closing(final), final)
+        reopened = journal.UdpFilterJournal.open(self.root)
+        self.assertEqual(reopened.snapshot(), (final,))
+        self.assertEqual(reopened.begin(raw), final)
+        second = reopened.begin(intent("e" * 32))
+        self.assertEqual(len(reopened.snapshot()), 2)
+        self.assertIn(final, reopened.snapshot())
+        reopened.unstarted(reopened.closing(second))
+
+    def test_false_native_close_and_cross_kind_replay_remain_refused(self):
+        initial = self.store.begin(intent())
+        closing = self.store.closing(initial)
+        final = self.store.unstarted(closing)
+        before = self.store.path.read_bytes()
+        for proof in (False, True, 0, 1, None):
+            with self.assertRaises(ClientError):
+                self.store.closed(closing, engine_close_confirmed=proof)
+        with self.assertRaises(ClientError):
+            self.store.applied(initial, filter_id=123, engine_key_le="d" * 32)
+        self.assertEqual(self.store.path.read_bytes(), before)
+        self.assertEqual(self.store.snapshot(), (final,))
+
+    def test_true_engine_closure_or_report_never_becomes_unstarted(self):
+        initial = self.store.begin(intent())
+        active = self.store.applied(initial, filter_id=123, engine_key_le="d" * 32)
+        with self.assertRaises(ClientError):
+            self.store.unstarted(active)
+        closing = self.store.closing(active)
+        with self.assertRaises(ClientError):
+            self.store.unstarted(closing)
+        closed = self.store.closed(closing, engine_close_confirmed=True)
+        before = self.store.path.read_bytes()
+        with self.assertRaises(ClientError):
+            self.store.unstarted(closed)
+        self.assertEqual(self.store.path.read_bytes(), before)
+        self.assertEqual(self.store.snapshot(), (closed,))
+
+    def test_old_actor_cannot_complete_unstarted_record(self):
+        initial = self.store.begin(intent())
+        closing = self.store.closing(initial)
+        before = self.store.path.read_bytes()
+        self.actor["start"] = "999999"
+        with self.assertRaises(ClientError) as raised:
+            self.store.unstarted(closing)
+        self.assertEqual(raised.exception.code, "udp_filter_history_actor")
+        self.assertEqual(self.store.path.read_bytes(), before)
+
+    def test_concurrent_equal_unstarted_replay_is_one_exact_fact(self):
+        initial = self.store.begin(intent())
+        closing = self.store.closing(initial)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            results = list(pool.map(lambda _: self.store.unstarted(closing), range(2)))
+        self.assertEqual(results[0], results[1])
+        self.assertEqual(self.store.snapshot(), (results[0],))
+
+    def test_concurrent_opposite_closure_facts_conflict_without_overwrite(self):
+        closing = self.store.closing(self.store.begin(intent()))
+
+        def finish(real):
+            try:
+                return (
+                    self.store.closed(closing, engine_close_confirmed=True)
+                    if real
+                    else self.store.unstarted(closing)
+                )
+            except ClientError:
+                return None
+
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            results = list(pool.map(finish, (True, False)))
+        successful = [entry for entry in results if entry is not None]
+        self.assertEqual(len(successful), 1)
+        self.assertEqual(self.store.snapshot(), (successful[0],))
+
+
 if __name__ == "__main__":
     unittest.main()

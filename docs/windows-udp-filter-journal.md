@@ -117,3 +117,21 @@ Immutable provenance:
 - task190-udp-journal-audit.json: SHA256 962bbb63a785585dfede692d9ff4d6c8ab375b7750c3b7e6fb1f350457437693
 - Product module: SHA256 10ae662dff1b56b912c1136cd70e981e89315796b0c6d23b491ace7892e431f9
 - Product tests: SHA256 48af32562a00dcc80ce9ee5aa2304de6843075ded498083f6db7e5b83819f912
+
+
+## TASK196 truthful never-started extension
+
+Current unpackaged SDK87/source124 adds exact same-actor unstarted(closing)
+for an unreported closing2 row, yielding closed3 with original_closed=true,
+engine_close_confirmed=false and engine_open_attempted=false. Typed booleans,
+exact keys and report=None are mandatory. The existing true-engine two-field
+closure remains unchanged; direct false closed(), cross-kind replay, reported
+unstarted and foreign actor completion refuse. Concurrent opposite facts
+cannot overwrite one another. No schema migration, old database rewrite,
+pruning, authority adoption or capacity relaxation is introduced.
+
+The journal records data; only the original live writer can establish its
+original resource proof. Missing report alone is insufficient. New readers
+accept original rows; older readers reject this new three-field variant.
+The original24 test method bodies remain intact, with8 added cases (32 total).
+See [durable writer proof and complete evidence](windows-durable-udp-writer.md).

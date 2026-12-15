@@ -114,6 +114,7 @@ class WfpSession:
             self._token = ctypes.c_void_p()
             self._failure = None
             self._resource_failure = None
+            self._engine_open_attempted = self._engine_open_confirmed = False
             _OWNERS.add(self)  # Retain even nested native-reference errors.
             try:
                 with defer_worker_interrupt():
@@ -130,11 +131,13 @@ class WfpSession:
                     self._session.flags = 1  # FWPM_SESSION_FLAG_DYNAMIC, no reserved flags.
                     self._session.txnWaitTimeoutInMSec = 1000  # Not a native RPC deadline.
                     self._phase = "open-uncertain"
+                    self._engine_open_attempted = True
                     status = self._api.fwp.FwpmEngineOpen0(
                         None, 10, None, ctypes.byref(self._session), ctypes.byref(self._engine)
                     )
                     if type(status) is not int or status != 0 or not self._engine.value:
                         fail()
+                    self._engine_open_confirmed = True
                     self._phase = "ready"
                     self._check_identity()
             except BaseException as error:
@@ -148,6 +151,20 @@ class WfpSession:
         error.wfp_session_owner = self
         error.wfp_retired = self.closed
         raise error
+
+    @property
+    def engine_open_attempted(self):
+        """Readonly lifetime data, not permission to adopt or close a context."""
+        if type(self) is not WfpSession or type(self._engine_open_attempted) is not bool:
+            fail()
+        return self._engine_open_attempted
+
+    @property
+    def engine_open_confirmed(self):
+        """True only after this original EngineOpen returned exact0/non-null."""
+        if type(self) is not WfpSession or type(self._engine_open_confirmed) is not bool:
+            fail()
+        return self._engine_open_confirmed
 
     def _nonimpersonated(self):
         self._phase = "token-uncertain"
@@ -207,3 +224,26 @@ class WfpSession:
                     _OWNERS.remove(self)
             except BaseException as error:
                 self._raise(error)
+
+
+def _closed_engine_state(engine):
+    """Observe a retained original, without lookup, native calls or adoption.
+
+    True means an opened context is known closed; false means a known empty
+    closed session whose engine-open call was never attempted. Unknown/mixed
+    state refuses rather than becoming a false native close witness.
+    """
+    if (
+        type(engine) is not WfpSession
+        or getattr(engine, "closed", None) is not True
+        or getattr(engine, "_phase", None) != "closed"
+        or type(getattr(engine, "_engine", None)) is not ctypes.c_void_p
+        or engine._engine.value is not None
+        or type(getattr(engine, "_token", None)) is not ctypes.c_void_p
+        or engine._token.value is not None
+    ):
+        fail()
+    attempted, confirmed = engine.engine_open_attempted, engine.engine_open_confirmed
+    if attempted is not confirmed:
+        fail()
+    return confirmed

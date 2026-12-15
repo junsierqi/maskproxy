@@ -65,12 +65,12 @@ _APPROVED = {
         15395,
     ),
     "windows_wfp_session.py": (
-        "44aaf5de500a53f5feb827b9ae7393a66546b84de9d990464cf6632fda8ca98d",
-        7881,
+        "a50082c9ea83256b6d2630796f467fba23faddf4fb05890bcae2eb652e81c57b",
+        9554,
     ),
     "windows_wfp_sublayer.py": (
-        "08043773138e1c13b3504b9a49170afedbea0dab1ebac19d8817da54cb6afa29",
-        8289,
+        "b4043b5b41a4ce628e2b5d2cbf52568e49ff4acb678ce215da253a34821f87c7",
+        8418,
     ),
     "windows_wfp_writer.py": (
         "2f8aca4be8e78722ea4c89b65ecaddcd56b42e38e50c2a16e385e59266e2af5a",

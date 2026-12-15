@@ -142,13 +142,27 @@ def _entry(identity, revision, value):
             or report["engine_key_le"] == "0" * 32
         ):
             fail()
-        if closure is not None and (
-            type(closure) is not dict
-            or set(closure) != {"original_closed", "engine_close_confirmed"}
-            or closure["original_closed"] is not True
-            or closure["engine_close_confirmed"] is not True
-        ):
-            fail()
+        if closure is not None:
+            if type(closure) is not dict or closure.get("original_closed") is not True:
+                fail()
+            if set(closure) == {"original_closed", "engine_close_confirmed"}:
+                if closure["engine_close_confirmed"] is not True:
+                    fail()
+            elif set(closure) == {
+                "original_closed",
+                "engine_close_confirmed",
+                "engine_open_attempted",
+            }:
+                # Separate actor-supplied data, not a false native close witness.
+                # The integrating writer must prove its exact original never opened.
+                if (
+                    closure["engine_close_confirmed"] is not False
+                    or closure["engine_open_attempted"] is not False
+                    or report is not None
+                ):
+                    fail()
+            else:
+                fail()
         if type(phase) is not str or {
             "calling": (0, False, False),
             "active": (1, True, False),
@@ -459,6 +473,33 @@ class UdpFilterJournal:
             if value["report"] != expected.value()["report"]:
                 fail("udp_filter_history_conflict")
             if value["phase"] == "closed":
+                if value["closure"] != closure:
+                    fail("udp_filter_history_conflict")
+                return current
+            if current != expected or value["phase"] != "closing":
+                fail("udp_filter_history_conflict")
+            value.update(revision=3, phase="closed", closure=closure)
+            result = self._save(connection, current.identity, value)
+        return result
+
+    def unstarted(self, expected):
+        """Record a producer's distinct never-opened fact; never native authority.
+
+        The original writer must independently prove its retired primitive never
+        created an engine. Missing reports or unknown opens are not that proof.
+        This method cannot complete another actor's row or a reported operation.
+        """
+        closure = dict(
+            original_closed=True, engine_close_confirmed=False, engine_open_attempted=False
+        )
+        with self._connection() as connection:
+            current = self._current(connection, expected)
+            value = current.value()
+            if value["report"] is not None or expected.value()["report"] is not None:
+                fail("udp_filter_history_conflict")
+            if value["phase"] == "closed":
+                if value["closure"] != closure:
+                    fail("udp_filter_history_conflict")
                 return current
             if current != expected or value["phase"] != "closing":
                 fail("udp_filter_history_conflict")

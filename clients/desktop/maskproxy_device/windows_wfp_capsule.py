@@ -26,7 +26,7 @@ _APPROVED = {
     "windows_adapter_native.py": "0a1ee22ae99462791ede6dc0c1c03648aba4e3ba47036fc3953b4f6dfb2dcefc",
     "windows_interface_ids.py": "2646202c4b71a2e2e939ababd6120e21ea1813ec25af7427868ccb9d76c78800",
     "windows_read_pipe.py": "a8218a164c7affd96af3390eb2ab0171684256a85c12cee992c748dc7704b47f",
-    "windows_wfp_session.py": "44aaf5de500a53f5feb827b9ae7393a66546b84de9d990464cf6632fda8ca98d",
+    "windows_wfp_session.py": "a50082c9ea83256b6d2630796f467fba23faddf4fb05890bcae2eb652e81c57b",
     "windows_wfp_worker.py": "32a79282b4b18250e01f0ff5c6d9db507839b20cc33cb7e18d39c547b09cf627",
 }
 

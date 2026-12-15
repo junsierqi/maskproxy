@@ -15,7 +15,7 @@ from functools import lru_cache
 from .errors import ClientError
 from .key_process import defer_worker_interrupt
 from .windows_interface_ids import Guid
-from .windows_wfp_session import WfpSession, _DisplayData, _identity
+from .windows_wfp_session import WfpSession, _closed_engine_state, _DisplayData, _identity
 
 _OWNERS = {}  # Exact original engine stored before initialization, never adopted.
 _LOCK = threading.RLock()
@@ -218,7 +218,9 @@ class DynamicWfpSublayer:
                             engine.close()  # No key deletion and never another add attempt.
                     finally:
                         if engine is None or engine.closed is True:
-                            self.engine_close_confirmed = engine is not None
+                            self.engine_close_confirmed = (
+                                _closed_engine_state(engine) if engine is not None else False
+                            )
                             self.closed = True
                             self._phase = "closed"
                             del _OWNERS[self]

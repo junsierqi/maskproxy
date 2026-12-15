@@ -499,6 +499,27 @@ class Models(unittest.TestCase):
         self.assertFalse(self.owners)
         self.loader.assert_not_called()
 
+    def test_empty_closed_session_cannot_fabricate_engine_close_confirmation(self):
+        def token(*args):
+            args[-1]._obj.value = 456
+            return 1
+
+        self.base.api.security.OpenThreadToken.side_effect = token
+        owner = self.prepare()
+        with self.assertRaises(ClientError):
+            owner.add()
+        engine = self.owners[owner].engine
+        self.assertIs(engine.closed, True)
+        self.assertIs(engine.engine_open_attempted, False)
+        self.assertIs(engine.engine_open_confirmed, False)
+        owner.close()
+        self.assertIs(owner.closed, True)
+        self.assertIs(owner.engine_close_confirmed, False)
+        self.api.FwpmSubLayerAdd0.assert_not_called()
+        self.api.FwpmFilterAdd0.assert_not_called()
+        self.base.api.fwp.FwpmEngineOpen0.assert_not_called()
+        self.base.api.fwp.FwpmEngineClose0.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

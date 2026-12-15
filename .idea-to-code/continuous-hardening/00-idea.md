@@ -1278266,6 +1278266,9 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278317,32 +1278320,35 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK194 committed4dee5fc provides a fixed filter primitive with28 explicit fake-native models; actual native creation and composition remain unverified. TASK193 proves phased Stage pins and TASK191 proves the approved31411 worker/storage context.
+- Trigger: TASK195 committedee08eba validates actual QA filter/SQL/pin ordering; product durable writer is absent. Current journal only records engine-close true, so a prepared primitive with no engine cannot truthfully complete a failed initial transaction.
 - Constraints:
-  - Five QA/audit/docs files only; current source122/SDK86, old85 SDK, metadata, root scripts, frozen dev22 copies86 and historical archives remain exact. No public client activation, full VPN, route/DNS changes, deletion, PID adoption, local169 execution, reboot, old cleanup or publication.
-  - Exact private188 QA parent, original boot, installed84 dependencies, one fixed current Stage in parent and two fixed journal/filter modules in child; not installed86.
-  - Real filter matches only the newly owned Stage executable, UDP17, test peer10.20.11.99 and port1194. No test forwarding or global killswitch claim. All native mutation happens in the approved embedded31411 original Job, never unbounded in the SSH parent.
+  - Verify TASK-196 REQ-196 planned twenty-one files only and reject out-of-scope changes. Working SDK86 to87/source122 to124, six existing SDK and four existing test hash advances and root one-test registration; all other80 SDK sources, metadata, frozen86/archive/history remain exact. No CLI activation, native acceptance, old database edits, migration/prune, PID adoption, deletion, local169 execution, reboot or publication.
+  - Direct closed(engine_close_confirmed=False) remains refused. Unknown engine/open/add/close is never a never-started fallback. Saved journal data is not native ownership, cleanup or forwarding permission.
 - Planned Scope:
-  - Required Now: TASK195 REQ195: verify real fixed UDP filter creation and durable reports in the approved Windows85 original worker Job, then original core retirement, policy retirement and independent absence before releasing parent target pins.
-  - Deferred: Product durable writer/capsule/supervisor, full crash-safe recovery, installed86, retention, controller/default-route/DNS/device-switch/fullVPN and MB5.
-  - What READY Will Cover: Adapt193 original parent Stage/core/channel lifecycle and191 exact37-file worker/44pins. Child commits real UDP calling0 and sends prepared intent/keys/actor before any Add; private parent ack only after exact validation permits one Add and real applied1. Normal/abort core modes pair with policy normal/force. After partial core retirement with21pins held, normal policy closes its original engine and SQL3; force retains actual active1/no fabricated closure. Original worker Job must retire, readonly immutable179C query Jobs independently confirm both filter and sublayer absence, then44 worker-runtime pins,21 Stage pins and98 outer pins close. Owned directory sharing probes and all193 old strict outcomes remain.
+  - Required Now: TASK196 REQ196: implement the product durable fixed UDP writer, committing intent before one native Add, caching exact report for data-only replay, and completing only after original resources are known retired.
+  - Deferred: Native new-writer acceptance, fixed worker/capsule/parent supervisor, independent absence integration, installed87, capacity/target retention, cross-process recovery, controller/default-route/DNS/device-switch/fullVPN and MB5.
+  - What READY Will Cover: Add DurableUdpBlock(directory,candidate,application_id) owning original DynamicUdpBlock and UdpFilterJournal, with canonical immutable intent/report, begin before Add, ready only after committed applied1; exact replay of uncertain data commits never repeats Add or unknown original close. Add distinct unstarted completion for closing2/reportNone, same current actor, closure original_closed true/engine_close_confirmed false/engine_open_attempted false. Writer may use it only after exact original retired primitive binding proves engineNone or original known-empty closedSession with typed openAttemptedFalse/openConfirmedFalse; reportNone/closed/closeattempt consumed; native engine closure uses existing true variant.
 - Options Considered:
-  - Option A: Run new WFP RPC directly in SSH parent; rejected because RPC can block outside original child deadlines.
-  - Option B: Release Stage pins on worker exit alone; rejected because process exit is not independent BFE rundown evidence.
-  - Option C: Approved original worker with prepared/ack and parent-held Stage until bounded independent query; selected.
+  - Option A: Pretend an absent engine closed successfully; rejected false evidence and permissive fallback.
+  - Option B: Open an extra empty engine solely to manufacture a close witness; rejected unnecessary native RPC/resource before durable intent.
+  - Option C: Explicit typed never-started data completion with strict original writer proof and separate native-close semantics; selected.
 - Decision:
-  - Chosen option: C, actual bounded worker and parent-held absence barrier.
-  - Decision reason: Uses already accepted original runtime/Job/pin primitives and immutable readonly query artifact while preserving legacy state.
-  - Rejected options: Caller supplied native handles, DeleteByKey, adopting saved keys for mutation, unknown close retries, filter cleanup inferred from worker0/None alone, synthetic closure or installed86 claims.
-  - Unverified items: Actual native filter/SQL/absence outcomes and failure cohorts pending; experiment is QA composition, not the product controller or recovery implementation.
+  - Chosen option: C, durable original writer with honest never-started completion.
+  - Decision reason: Represents the actual no-mutation case with the confirmed native closure-fact repair while keeping unknown-state refusal strict; permits exact same-actor data recovery.
+  - Rejected options: Clearing forced active history, accepting bool aliases, adopting saved entries/native owners, generic callbacks, pruning or marking unknown open as unstarted.
+  - Unverified items: New writer/source tests pending; no actual new-writer execution, bounded worker or full VPN proof.
   - Decision adequacy:
-    - Alternatives checked: Current194 primitive/projection/session/journal and tests;193 Stage generator/direct21 trace/probes and strict receipt checks;191 fixed child framing/approved31411/44-pin observer;179 immutable C query branch checks exact not-found statuses and closes original reader engine before return.
-    - Why selected path is better under current constraints: No product changes or new native build. Prepared keys reach the original parent before Add ack, so unknown mutation cannot precede parent observation; no deletion/adoption is needed.
-    - Not-proven-optimal boundary: QA method observers are explicit instrumentation, not independent review. Readonly keys are observations, not cleanup authority. Parent crash/reboot and full accounting/traffic remain unproven. Worker source uses existing bounded compression pattern with exact raw length/hash, frame<=65536 and raw<=196608; no arbitrary source accepted.
+    - Alternatives checked: Current190 journal entry validator/closed/begin/current/CAS/connection uncertainty, all24 journal models;194 exact original primitive/retired binding/engine-before-init/closeattempt and28 models; old empty durable writer caches report and replays only data;195 actual sequence and forcedactive1 preservation.
+    - Why selected path is better under current constraints: One dedicated writer and compatible data variant, preserving historical native evidence while requiring new current-source acceptance and old24 journal assertions. No new native call or fake engine confirmation.
+    - Not-proven-optimal boundary: New journal completion is actor-supplied data only; the writer must prove original state privately, and future supervisor still needs original Job/independent absence before target pins. Older journal readers reject the new variant; existing old rows remain accepted and untouched, no migration.
+- Confirmed Repair and Dependency Closure:
+  - Confirmed repair F-196-empty-session-fact: Session now needs readonly engine_open_attempted and engine_open_confirmed observations, initialized false before native work, attempted consumed before EngineOpen and confirmed true only after exact0/non-null handle. Closed empty token-refusal session must not be called a closed engine. UDP primitive and empty sublayer must distinguish confirmed opened-and-closed engine versus known empty closed session; mixed/unknown flags refuse. The writer may record unstarted only with its exact original binding plus engineNone OR an original known-empty closed Session whose openAttempted/openConfirmed are both typed false. It cannot use missing report or openedFalse alone.
+  - Update only the exact Session/Sublayer hash and length entries in existing13/20 source capsules; preserve inventories, domains, limits and bootstrap behavior. Advance six existing SDK source hashes (journal,Session,Sublayer,UDPprimitive,two capsules) and four existing test hashes plus two root registrations; current source124/SDK87 and other80 old SDK bytes exact. Keep all100 original test method bodies: journal24, session22 including2 opt-in native, sublayer26, UDPprimitive28. Existing opt-in native methods remain unexecuted locally, not accepted by preservation.
+  - Refresh device-client latest header: current unpackaged87/source124, latest installed84,193/195 actual component evidence versus196 source models; no fullVPN claim. New native acceptance is pending after these source changes. Preserve old195 code/scripts/audit and all frozen inputs; do not retrofit historical guards.
 - Verification Plan:
-  - Source-only: Retain seven strict lifecycle models and generated probe tests, add prepared/ack/parser/actor/typed native report/normal-force SQL/absence/cleanup-order/unknown no-retry/frame counterexamples, exact source122/SDK86/copies/history/artifacts/executed code/Ruff/docs/index.
-  - Real-product-path: Actual Windows85 normal/held-abort core, approved31411 worker native filter and real DPAPI SQL0-before-Add/1-after-Add/normal3 or force1, original identity, original Jobs and readonly179 query absence before44/21/98 pin closure, directory probes,123 space observations and old92Windows41Linux before/case/finally guards. No traffic/fullVPN proof.
-- Required User Input: none; existing test-server and autonomous local-commit authorization.
+  - Fixture-only: Real SQLite transactions/current journal/native primitive/session/projection with explicit ACL/DPAPI/actor/Win32 substitutes; old24 journal methods unchanged, new typed/cross-kind/actor/concurrent unstarted replay and writer SQL-before-Add/cache/data commit-before-after/unknown-close/interrupt/first-error/nested-GC/no-adopt/thread/PID faults, selected unexpected WinDLL/Popen0.
+  - Source-only: Exact source124/SDK87, six SDK/four test hash advances/other80 SDK bytes/root additions/PSCRLF-ShLF/frozen86/history; persistent tests/builder11/entry5/Ruff/script syntax/QA executed copies/docs/index/localcommit.
+- Required User Input: none; existing autonomous development and local-commit authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279036,6 +1279042,19 @@ Use immutable179 C query only, original approved executable/hash/imports, no new
 Record exact real SQL/DPAPI/readonly-byte retention, prepared/ready/terminal protocol, original worker/query Job facts and typed per-pin observations. Eight old178 Windows92/Linux41 maps and source/artifact/coordinator/script provenance exact before/finally. Monitor original coordinator and all owned Jobs/cleanup to result, preserve failures, meaningful negative models/Ruff/docs/selfreview/focused localcommit. No synthetic native reports, installed86/product executor/fullVPN or crash-safe recovery claim.
 
 | REQ-195 | Actual native filter barrier | Core then policy then absence then pins | Prepared private ack and owned Stage | Five QA/audit/docs files | Approved31411/original Jobs/immutable179 query | Wrong actor/report/forcezero/absence/unknown refuse | Existing bounds plus finite readonly query budget | Source122/copies/history/old92_41 | Original44/21/98 closure trace | No deletion/adoption/retry | Real-product-path component | Product executor/recovery/fullVPN pending |real-product-path |
+
+### REQ-196 / MB-4 durable UDP writer and truthful never-started completion
+TASK196 REQ196: implement the product durable fixed UDP writer, committing intent before one native Add, caching exact report for data-only replay, and completing only after original resources are known retired.
+Verify TASK-196 REQ-196 planned twenty-one files only and reject out-of-scope changes. Working SDK86 to87/source122 to124, six existing SDK and four existing test hash advances and root one-test registration; all other80 SDK sources, metadata, frozen86/archive/history remain exact. No CLI activation, native acceptance, old database edits, migration/prune, PID adoption, deletion, local169 execution, reboot or publication.
+New writer allocates/retains its original primitive before init and keeps original journal, canonical intent, cached report and immutable entries. Journal begin must succeed as calling0 before Add; ready only after exact successful report/applied1 commit. Constructor and close failure preserve first false-valued error and nested original owners. Close attempts data preparation but always retires original native owner independently of storage failure; native close attempted once and unknown never retried. If native already known closed, repeated close may replay exact durable data only; commits before/after failure cannot repeat Add. Same original process/thread/actor only, singleton and typed private binding; no saved entry/owner/receipt/callback/native handle adoption.
+Extend journal only with unstarted(expected closing2/reportNone) producing retained closed3 with explicit original_closed true/engine_close_confirmed false/engine_open_attempted false. Validate every boolean with exact identity; reported/active/unknown/malformed closures refuse. Direct closed(false) stays forbidden; cross-kind true versus unstarted replay conflicts, exact same-actor unstarted replay idempotent. Only the writer can claim original resource safety, by checking the exact original primitive is known closed with its exact retired binding, no engine OR an original known-empty closed Session with both readonly open flags false, reportNone, consumed close and no cached native report. An attempted/unknown engine open, uncertain resource close or identity uncertainty forbids unstarted. An original known-empty closed Session is allowed only with both readonly open flags false. No saved data grants native cleanup or forwarding permission. Existing true-closure rows retain exact semantics; older readers fail closed on new variant, no old DB migration or rewriting.
+Retain all old24 journal test method bodies/assertions, add meaningful negative/concurrency/recovery fixtures and new writer tests with real owned SQLite. Cover before/after actual commit at0/1/2/3, cached report, no duplicate Add/close, partial native failure, never-opened loader fault versus unknown engine open, actor/thread/PID, false-valued/nested errors/GC, capacity/foreign pending/corruption/connection uncertainty, no relaxed limits. All failure logs/source copies preserved; exact source/archives/roots/provenance/docs/selfreview/localcommit then actual new-writer and bounded supervisor integration. No CLI/native/fullVPN claim.
+
+| REQ-196 | Durable fixed UDP writer | Calling beforeAdd, data-only replay, original close | Same actor/exact original binding | Twenty-one planned files | Current primitive plus real SQLite fixtures | Unknown cannot become unstarted, false closure refused | Existing32/16MiB/limits unchanged | Old24 methods/other80SDK/copies/history | Original close once, cached data replay | No adoption/prune/fallback | Fixture/source component | Native/worker/recovery/fullVPN pending |fixture-only |
+
+Confirmed repair F-196-empty-session-fact: Session now needs readonly engine_open_attempted and engine_open_confirmed observations, initialized false before native work, attempted consumed before EngineOpen and confirmed true only after exact0/non-null handle. Closed empty token-refusal session must not be called a closed engine. UDP primitive and empty sublayer must distinguish confirmed opened-and-closed engine versus known empty closed session; mixed/unknown flags refuse. The writer may record unstarted only with its exact original binding plus engineNone OR an original known-empty closed Session whose openAttempted/openConfirmed are both typed false. It cannot use missing report or openedFalse alone.
+Update only the exact Session/Sublayer hash and length entries in existing13/20 source capsules; preserve inventories, domains, limits and bootstrap behavior. Advance six existing SDK source hashes (journal,Session,Sublayer,UDPprimitive,two capsules) and four existing test hashes plus two root registrations; current source124/SDK87 and other80 old SDK bytes exact. Keep all100 original test method bodies: journal24, session22 including2 opt-in native, sublayer26, UDPprimitive28. Existing opt-in native methods remain unexecuted locally, not accepted by preservation.
+Refresh device-client latest header: current unpackaged87/source124, latest installed84,193/195 actual component evidence versus196 source models; no fullVPN claim. New native acceptance is pending after these source changes. Preserve old195 code/scripts/audit and all frozen inputs; do not retrofit historical guards.
 ## Design
 
 
@@ -1279105,10 +1279124,18 @@ Record exact real SQL/DPAPI/readonly-byte retention, prepared/ready/terminal pro
 
 
 
-TASK195 REQ195: verify real fixed UDP filter creation and durable reports in the approved Windows85 original worker Job, then original core retirement, policy retirement and independent absence before releasing parent target pins.
-Five QA/audit/docs files only; current source122/SDK86, old85 SDK, metadata, root scripts, frozen dev22 copies86 and historical archives remain exact. No public client activation, full VPN, route/DNS changes, deletion, PID adoption, local169 execution, reboot, old cleanup or publication.
-Adapt original193 parent template with installed84/newStage; child uses approved31411 and fixed190/194 sources only. Real184 AppID for owned target, actual calling0 then prepared intent/private ack then native Add/applied1. Core partial retirement first with21pins, worker normal engine/SQL3 or force active1, original Job retirement, finite readonly179 query absence before44 worker-runtime pins and finalStage21/outer98. Original CoreChild.close observer must allow only registered original worker/query children while counting coreonce. Exception path cannot call finalStage.close until policy known retired and absent. Preserve sources/cohorts/unknowns and strict native outcomes. Actual experiment does not implement product durable writer/controller/crash recovery.
+
+
+TASK196 REQ196: implement the product durable fixed UDP writer, committing intent before one native Add, caching exact report for data-only replay, and completing only after original resources are known retired.
+Verify TASK-196 REQ-196 planned twenty-one files only and reject out-of-scope changes. Working SDK86 to87/source122 to124, six existing SDK and four existing test hash advances and root one-test registration; all other80 SDK sources, metadata, frozen86/archive/history remain exact. No CLI activation, native acceptance, old database edits, migration/prune, PID adoption, deletion, local169 execution, reboot or publication.
+Compose existing DynamicUdpBlock plus UdpFilterJournal with the confirmed native closure-fact repair. Begin before Add, cache actual report before applied commit; ready only after durable applied. Close data prep then original native retirement regardless storage errors, finalize true-engine closure or strict original no-engine proof through distinct unstarted data variant. Repeated calls replay data only after known native retirement; unknown native attempt cannot retry. Same actor/process/thread, singleton and original bindings/errors retained. Existing old24 journal assertions unchanged; direct closed(false) still rejects, cross-kind completion conflicts. Variant extends payload validator without SQL schema/domain/filename changes; no migration, older reader refuses new variant. Future bounded worker/parent/absence still separate.
+
+Confirmed repair F-196-empty-session-fact: Session now needs readonly engine_open_attempted and engine_open_confirmed observations, initialized false before native work, attempted consumed before EngineOpen and confirmed true only after exact0/non-null handle. Closed empty token-refusal session must not be called a closed engine. UDP primitive and empty sublayer must distinguish confirmed opened-and-closed engine versus known empty closed session; mixed/unknown flags refuse. The writer may record unstarted only with its exact original binding plus engineNone OR an original known-empty closed Session whose openAttempted/openConfirmed are both typed false. It cannot use missing report or openedFalse alone.
+Update only the exact Session/Sublayer hash and length entries in existing13/20 source capsules; preserve inventories, domains, limits and bootstrap behavior. Advance six existing SDK source hashes (journal,Session,Sublayer,UDPprimitive,two capsules) and four existing test hashes plus two root registrations; current source124/SDK87 and other80 old SDK bytes exact. Keep all100 original test method bodies: journal24, session22 including2 opt-in native, sublayer26, UDPprimitive28. Existing opt-in native methods remain unexecuted locally, not accepted by preservation.
+Refresh device-client latest header: current unpackaged87/source124, latest installed84,193/195 actual component evidence versus196 source models; no fullVPN claim. New native acceptance is pending after these source changes. Preserve old195 code/scripts/audit and all frozen inputs; do not retrofit historical guards.
 ## Implementation Plan
+
+
 
 
 
@@ -1336440,3 +1336467,53 @@ Done Criteria:
 Planned Verification:
 - source-only: Inherited strict lifecycle/probe models and new generated frame/protocol/actor/report/force/absence/cleanup-order/no-retry counterexamples; source122/SDK86/frozen86/history/artifacts/executed code/Ruff/docs/index.
 - real-product-path: Windows85 actual approved31411 native filter/SQL0-before-Add/1-after-Add/normal3 or force1, original core/worker/query Jobs, independent absence before44/21/98 pins, directory sharing probes,123 space checks/256MiBfloor and old92_41 before/case/finally guards; no traffic/fullVPN.
+
+### TASK-196: Add durable fixed UDP writer and truthful unstarted completion
+Covers: REQ-196
+Gate Status: READY
+Files:
+- clients/desktop/maskproxy_device/windows_udp_filter_journal.py
+- clients/desktop/test_windows_udp_filter_journal.py
+- clients/desktop/maskproxy_device/windows_wfp_udp_writer.py
+- clients/desktop/test_windows_wfp_udp_writer.py
+- scripts/check.ps1
+- scripts/check.sh
+- .idea-to-code/continuous-hardening/artifacts/qa_task196_udp_writer.py
+- .idea-to-code/continuous-hardening/artifacts/task196-udp-writer-audit.json
+- docs/windows-durable-udp-writer.md
+- docs/windows-udp-filter-journal.md
+- docs/development.md
+- docs/security.md
+- clients/desktop/maskproxy_device/windows_wfp_session.py
+- clients/desktop/test_windows_wfp_session.py
+- clients/desktop/maskproxy_device/windows_wfp_sublayer.py
+- clients/desktop/test_windows_wfp_sublayer.py
+- clients/desktop/maskproxy_device/windows_wfp_udp_filter.py
+- clients/desktop/test_windows_wfp_udp_filter.py
+- clients/desktop/maskproxy_device/windows_wfp_capsule.py
+- clients/desktop/maskproxy_device/windows_wfp_durable_capsule.py
+- docs/device-client.md
+Execution Details:
+- Repair confirmed empty-session false engine-closure fact using readonly attempted/confirmed flags; update UDP/empty-sublayer consumers and only exact13/20 capsule hash/length dependencies. Preserve100 old methods and refresh device-client header.
+- Extend journal validator and add exact same-actor unstarted completion from unreported closing2; direct false engine closure and cross-kind replay refuse. Preserve all24 old journal test methods.
+- Add original DurableUdpBlock writer with begin-before-Add, immutable cached report/data replay, ready afterappliedcommit, original native cleanup independent of storage errors and one unknown close attempt. Prove never-started only from exact original retired binding.
+- Add real SQLite/fake native fault/concurrency/recovery/GC tests and root registration, QA source124/SDK87/six SDK/four test hashes/other80/copies/history/executed copies, docs compatibility/bounds, selfreview/localcommit then actual writer/worker/supervisor.
+- Confirmed repair F-196-empty-session-fact:Session now needs readonly engine_open_attempted and engine_open_confirmed observations, initialized false before native work, attempted consumed before EngineOpen and confirmed true only after exact0/non-null handle. Closed empty token-refusal session must not be called a closed engine. UDP primitive and empty sublayer must distinguish confirmed opened-and-closed engine versus known empty closed session; mixed/unknown flags refuse. The writer may record unstarted only with its exact original binding plus engineNone OR an original known-empty closed Session whose openAttempted/openConfirmed are both typed false. It cannot use missing report or openedFalse alone.
+  Update only the exact Session/Sublayer hash and length entries in existing13/20 source capsules; preserve inventories, domains, limits and bootstrap behavior. Advance six existing SDK source hashes (journal,Session,Sublayer,UDPprimitive,two capsules) and four existing test hashes plus two root registrations; current source124/SDK87 and other80 old SDK bytes exact. Keep all100 original test method bodies: journal24, session22 including2 opt-in native, sublayer26, UDPprimitive28. Existing opt-in native methods remain unexecuted locally, not accepted by preservation.
+  Refresh device-client latest header: current unpackaged87/source124, latest installed84,193/195 actual component evidence versus196 source models; no fullVPN claim. New native acceptance is pending after these source changes. Preserve old195 code/scripts/audit and all frozen inputs; do not retrofit historical guards.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify190 journal/24 tests and real SQLite fault wrappers,194 native original binding/28 tests, old durable empty writer report caching/cleanup,195 actual protocol and forcedactive1 barrier.
+- Assumption Handling: Test no-engine proof from exact original retired primitive, never from saved booleans or missing report alone. Completion data does not authorize native cleanup/forwarding; old reader compatibility limits explicit.
+- Scope Boundary: Verify TASK-196 REQ-196 planned twenty-one files only and reject out-of-scope changes. Working SDK86 to87/source122 to124, six existing SDK and four existing test hash advances and root one-test registration; all other80 SDK sources, metadata, frozen86/archive/history remain exact. No CLI activation, native acceptance, old database edits, migration/prune, PID adoption, deletion, local169 execution, reboot or publication.
+- Real Path / Mock Policy: Test real journal/SQLite/native primitive/session/projection logic with explicit storage-security/actor/Win32 substitutes. No real WFP/DPAPI/worker/fullVPN claim; selected effect traps0 are not global no-I/O evidence.
+- Regression Surface: Test all100 old journal/session/sublayer/primitive method AST equality (2 opt-in native methods are preserved but unexecuted), new completion types/cross-kind/actor/concurrent replay, writer commit0-3 before/after and originalAdd/close counts, partial/unknown/interrupt/identity/nested-error/GC/connection/capacity/pending cases and related old models.
+- Security/Safety Notes: Verify direct false engine closure rejected, no unknown fallback, native owner allocated before init, original retired binding/no-engine/reportNone proof, data replay never native replay, all old data preserved/no prune/migration/adoption.
+- Shortcut Risk Check: Verify no extra empty engine to manufacture witness, no bool alias or status weakening, ready only after committed report, storage error still triggers original cleanup once, unknown owner blocks new writer. Preserve immutable native evidence and forced history; explicitly advance required current hashes.
+- Reviewer Must Verify: Verify Implementation Quality Contract, smaller explicit data variant versus fake/extra engine, old assertions and all fault branches, exact source124/SDK87/copies/history/docs/localcommit; native/boundedworker/recovery/retention still open.
+Done Criteria:
+- Durable writer and truthful unstarted completion pass expected/negative/concurrency/commit-fault/unknown-cleanup fixtures; all old24 journal assertions and explicit native primitive hash advance, direct falseclosure still refuses.
+- Exact source124/SDK87/six SDK/four test hashes/other80SDK/root endings/frozen86/history/executed QA, related regressions/builder11/entry5/Ruff/syntax/docs/index/localcommit pass, selected unexpected effects0.
+- No native/new installed/worker/targetapproval/fullVPN claim; next actual writer and bounded parent integration/recovery.
+Planned Verification:
+- fixture-only: Real owned SQLite and original primitive/session/projection with explicit ACL/DPAPI/actor/Win32 substitutes, old24 plus new typed/unstarted/actor/concurrent/data-commit/native-order/firsterror/GC/unknown-close/connection/pending cases, selected WinDLL/Popen0.
+- source-only: Exactold100 AST methods/explicit current source hashes/six SDK/four test hash advances/source124/SDK87/other80/rootone-registration/line endings/copied86/history/builder11/entry5/Ruff/script syntax/executedcopies/docs/index/localcommit.

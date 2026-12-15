@@ -17,7 +17,7 @@ from .errors import ClientError
 from .key_process import defer_worker_interrupt
 from .windows_interface_ids import Guid
 from .windows_udp_filter_journal import canonical, validate_intent
-from .windows_wfp_session import WfpSession, _identity
+from .windows_wfp_session import WfpSession, _closed_engine_state, _identity
 from .windows_wfp_sublayer import _Sublayer
 from .windows_wfp_udp_intent import UdpBlockCandidate
 from .windows_wfp_udp_projection import UdpBlockProjection, _Filter
@@ -288,7 +288,7 @@ class DynamicUdpBlock:
                             engine.close()
                         if engine.closed is not True:
                             fail()
-                        self.engine_close_confirmed = True
+                        self.engine_close_confirmed = _closed_engine_state(engine)
                     self._phase, self.closed = "closed", True
                     self._retired = binding
                     del _OWNERS[self]

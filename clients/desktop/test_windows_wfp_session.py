@@ -345,6 +345,54 @@ class Models(unittest.TestCase):
         owner.close()
         self.api.fwp.FwpmEngineClose0.assert_called_once()
 
+    def test_21_readonly_open_facts_and_closed_engine_observation(self):
+        owner = module.WfpSession()
+        self.assertIs(owner.engine_open_attempted, True)
+        self.assertIs(owner.engine_open_confirmed, True)
+        for name in ("engine_open_attempted", "engine_open_confirmed"):
+            with self.assertRaises(AttributeError):
+                setattr(owner, name, False)
+        with self.assertRaises(ClientError):
+            module._closed_engine_state(owner)
+        owner.close()
+        self.assertIs(module._closed_engine_state(owner), True)
+        self.assertIs(owner.engine_open_attempted, True)
+        self.assertIs(owner.engine_open_confirmed, True)
+        self.api.fwp.FwpmEngineOpen0.assert_called_once()
+        self.api.fwp.FwpmEngineClose0.assert_called_once()
+
+    def test_22_empty_token_refusal_is_closed_without_any_engine_attempt(self):
+        def token(*args):
+            args[-1]._obj.value = 456
+            return 1
+
+        self.api.security.OpenThreadToken.side_effect = token
+        owner = self.failed(module.WfpSession)
+        self.assertIs(owner.closed, True)
+        self.assertIs(owner.engine_open_attempted, False)
+        self.assertIs(owner.engine_open_confirmed, False)
+        self.assertIs(module._closed_engine_state(owner), False)
+        owner.close()
+        self.api.fwp.FwpmEngineOpen0.assert_not_called()
+        self.api.fwp.FwpmEngineClose0.assert_not_called()
+
+    def test_23_unknown_open_never_becomes_empty_even_with_closed_lookalike(self):
+        self.api.fwp.FwpmEngineOpen0.side_effect = OSError("Unknown original RPC")
+        owner = self.failed(module.WfpSession)
+        self.assertIs(owner.engine_open_attempted, True)
+        self.assertIs(owner.engine_open_confirmed, False)
+        with self.assertRaises(ClientError):
+            module._closed_engine_state(owner)
+        owner.closed, owner._phase, owner._engine.value = True, "closed", None
+        with self.assertRaises(ClientError):
+            module._closed_engine_state(owner)
+        owner.closed, owner._phase = False, "open-uncertain"
+        owner._engine_open_attempted = 0
+        with self.assertRaises(ClientError):
+            _ = owner.engine_open_attempted
+        owner._engine_open_attempted = True
+        self.api.fwp.FwpmEngineClose0.assert_not_called()
+
 
 @unittest.skipUnless(
     NATIVE and os.name == "nt", "Explicit approved native --native context required"
