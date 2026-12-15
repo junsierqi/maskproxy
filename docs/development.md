@@ -1,5 +1,8 @@
 # 开发与验证
 
+TASK210 actual installed96 original UDP parent/Stage passes normal/activeEOF/pending-noack:20 original Jobs,71 unique product/115 outer pins per case and22 old maps;zero SDK copy. Source142/frozen98/history exact;global policy/crash/route/DNS/fullVPN remain open. See [installed parent evidence](windows-installed-udp-parent.md).
+
+
 TASK209 actual installed dev23 SDK96 passes Windows18/Linux15;both owned TPM keys retired,old native6+7 pass,8 old guard maps match. New17module/3frame/15negative contract preserves Linux refusal of Windows actor records. Installed UDP parent/global policy/fullVPN remain open. See [dev23 installed evidence](desktop-package-dev23.md#task209-actual-installed-dev23-sdk96-components).
 
 

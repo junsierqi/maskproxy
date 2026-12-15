@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 dev23 installed components accepted;new installed parent/full client incomplete
-- Next gate: Actual installed96 parent graph with original same-source class identity and all original resource closure
+- Current focus: MB-4 installed scoped parent accepted;global network policy and full client incomplete
+- Next gate: Evidence-backed architecture/ownership/crash boundary for actual full network policy before public Windows activation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-209 REQ-209 revised Controlled Exploration/requirements/design/acceptance matrix preserve six-file scope/source142/SDK96/frozen98 and original188 native/resource boundaries. Actual first Windows18/oldLinux14 pass;Linux new contract exposed incorrect portability assumption. Selected canonical JSON replay on both,actual Windows intent validation versus strict Linux foreign-Windows-actor refusal;never normalize/adopt saved actor. Keep15 negative cases/eight source models/all numeric caps;fresh18/15 planned until new actual cohort. Original49588 ended/log closed,keys/nativeJobs retired,7 old maps exact. No SDK change. Executor agent,no separate supervisor/subagent;localcommit after final proof. | REQ-209 |
-| Implementer | Implemented TASK-209 REQ-209 six-file QA/audit/docs scope with fresh exact188 namespace,count84to96/version/private-prefix changes,approved188 Windows tool and immutable dev23 package. Added17module/3frame/15negative installed contract,canonical JSON replay,Windows intent validation and Linux foreign-Windows-actor refusal,retaining original native/resource/storage code. Added raw failures/coordinator/generated-source/hash/resource/proof evidence and platform-bound history documentation. READY_TASK_OUTPUT_ID continuous-hardening-r1042-20261215204829;PRE_EDIT_OK_ID continuous-hardening-preedit-r1042-20261215205356. SDK96/source142/frozen98 unchanged;original coordinator logs retained. | REQ-209 |
-| Validator | Validated TASK-209 REQ-209 real-product-path final task209-8d05d89f56 Windows18/Linux15 actual installed modes. Original52300 exit0/log closed,both owned TPM keys retired,all8 old92Windows/41Linux maps exact;actual installed96/dependency/member/origin/CLI/worker/source contracts. New17module/3exact14-14-22frames/15negatives perhost,Windows intent-data validation versus strict Linux foreign-actor refusal;selected operation effects0,no new parent. Old6empty/7durable native outputs exactly188 and original runtime/Job-before-pins;force active/no terminal remains unconfirmed. Linux39resource rows peak62526872,minroot223485952/scratch1742749696/memory2526015488 hold original bounds. source-only: eight QA models0skip,final_check.py241links/source142/96/frozen98/9history/scripts/raw versus UTF8 transport hashes,all proofs/resources;Ruff/format/diff pass. QA10873d7cc812e8728d72dc191642560c7dc8715c76a5981e882aff93bf690228 auditb1ffbb2c9e1cfe4e99a5004c93e16b94e295d16f743c4d2f652c025b6467e126. First failed actual49588 and local/offline failures preserved;all coordinators ended/logs closed. Installed parent/global/fullVPN unverified. | REQ-209 |
-| Reviewer | TASK-209 REQ-209 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler exact188 namespace plus one installed contract instead of installer/native/resource rewrite;selected unchanged original branches. User fit: real new installed96 archive/dependency/origin/CLI/key/worker evidence and local rollback checkpoint. Counterexamples genuine dependency tamper/origin and15pure negatives,strict Linux refusal of foreign Windows actor;first portability assumption corrected with revised plan/gates,not normalized actor or disabled validation. Six scoped files,source142/96/frozen98/9history exact,18/15proofs/6+7native/key retirement/8guards/39resource rows checked;all originals exited/logs closed. Saved Windows-newline scripts distinguished from UTF8 transport hashes. No security/resource/assertion relaxation,no old-state/PID/row adoption. Residuals selected maps not wholehost;TPM fixtures not physical switch;pure new contract and old native cases not new installed parent/globalpolicy/crash/route/DNS/recovery/fullVPN. No separate supervisor or subagent,no independent review. Branch closes installed component parity only;commit then actual installed parent scope. | REQ-209 |
+| Planner | TASK-210 REQ-210 Controlled Exploration/requirements/design/acceptance matrix and six-file scope finalized:exact207 original graph against accepted209 installed96 context,zero SDKcopy/no overlay. All142/96/frozen98/history unchanged;96 SDK and4immutable own-wheel metadata file pins plus directory/approved launcher before actual distribution/origin check. Planned native normal/EOF/noack,typed identity/coreversion/SQL71unique per-kind pins/derived outerpins/22guards/Ctools/full bounded receipts and original monitoring;six source context/pin-label/receipt models/static/docs/index. Scope Boundary explicitly verifies TASK/REQ six paths and rejects out-of-scope edits after plan-check wording refusal;no engineering edits occurred. Executor agent,no separate supervisor/subagent;version-only scoped BLOCK not fullVPN/crash/globalpolicy,localcommit then architecture continuation. | REQ-210 |
+| Implementer | Implemented TASK-210 REQ-210 six-file evidence/docs scope:fixed accepted209 installed96 context,actual original207 graph recipe with zero SDK overlay/copy,96source+4own immutable metadata file/directory/launcher pins,actual distribution/prefix/entrypoint and full installed origins. Added unique71 per-kind pin labels,strict alias/context/metadata/receipt models and full native original resource/exchange/SQL/guard evidence. Restored original186 code-ancestor checks for inherited installed code while preserving strict state roots and100 private files/hash pins. READY_TASK_OUTPUT_ID continuous-hardening-r1049-20261215210046;PRE_EDIT_OK_ID continuous-hardening-preedit-r1049-20261215211751. SDK96/source142/frozen98 unchanged;failed cohort/read-only diagnosis/original exits retained. | REQ-210 |
+| Validator | Validated TASK-210 REQ-210 real-product-path actual installed96 final task210-parent-af39de01d8 normal/activeEOF/pending-noack. Original42156 exit0/log closed,20 original Jobs retire;71unique product/115outer pins percase with original ordering,22 old92/41 maps exact. Actual installed96+metadata4/prefix/entrypoint/origins,typed fresh normal resume/core357bytes7lines0EOF/SQLclosed3;EOF real parked-present query then core-first force/exact absence/active1 bytes retained;noack calling0 unchanged/no prepared/a/operation adoption. Zero SDKcopy,SDK971831 observed,Stage7448407/123freechecks percase/minfree1411088384,original caps preserved. source-only: six QA0skip3.542s,final_check.py48actual-receipt mutation refusals/242links/source142/96/frozen98/9history/metadata/context/unique labels/scripts/full compression;Ruff/format/diff pass. QA942772345169ae777f9a2969e51f563b86c9e422f981027c93c469c74929d8af audit13850c337fd2c9cda2589fce95e3bdc9f55a61accc961ba6b93983e9aa873277. Failed51624 ended before graph;readonly diagnosis52928 exit0/query resources retired/no ACL mutation;all3 originals ended. FullVPN/packets/globalpolicy/crash unverified. | REQ-210 |
+| Reviewer | TASK-210 REQ-210 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler installed-context adaptation of exact207 graph instead of source overlay,repackaging or new supervisor;selected real accepted209 classes and full96/metadata pins. User fit: actual installed parent composition and monitored original closure,local rollback checkpoint. Normal fresh typed resume/SQL3 and EOF/noack counterexamples meet scoped examples;48mutations reject false/aliased closure,metadata,old root,SDKcopy and trace labels. Six paths/source142/96/frozen98/9history exact,actual71unique/115pins/20Jobs/22guards and full bounded receipts verified. First installed code ACL misclassification corrected only after readonly diagnostic of100strict files/valid inherited code ancestors;no permission/API/cap/assertion weakening or old-resource adoption. All originals exit/log closure known. Non-goals/residuals explicit:version-only destination BLOCK not packets/fullVPN/global killswitch,public gate,crash ordering,routes/DNS/owned recovery/retention/device switch/installer. No separate supervisor or subagent,no independent review. Close only REQ210;localcommit then remaining network-policy architecture rather than another packaging-only cycle. | REQ-210 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -19593,4 +19593,130 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-209 actual installed dev23 SDK96 accepted: REQ-209 final actual Windows18/Linux15 installed96/source/dependency/CLI/key/worker paths,new17module/3frames/15negative platform-bound contract,old native6+7 and resource/guard closure;frozen98 unchanged;all failures retained.; verified: real-product-path: task209-8d05d89f56 original52300 exit0/log closed,18/15proofs,both TPM keys retired,8 old guard maps,native6+7 original retirement;Linux39resource rows within unchanged bounds. source-only: QA8/0skip,Ruff/format/diff,final_check.py241links/source142/96/frozen98/9history/proofs/scripts/resources pass;no installed parent/fullVPN acceptance.; gate: pass
 - Covers: REQ-209
+
+### 2026-12-15T20:58:55+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1042-20261215205855: new-related-scope Continue committed209 with actual installed96 original UDP parent graph.
+
+### 2026-12-15T20:58:56+00:00 - requirement-add
+
+- Detail: REQ-210: MB-4 actual installed dev23 SDK96 original scoped UDP parent/Stage normal/EOF/noack graph with fixed accepted context,unique original pin/Job/guard evidence and zero source overlay.
+- Covers: REQ-210
+
+### 2026-12-15T20:59:00+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T20:59:01+00:00 - role-planner
+
+- Detail: TASK-210 REQ-210 Controlled Exploration option-comparison and acceptance matrix select exact207 original graph against accepted209 installed96 context,zero SDKcopy/no overlay. Requirements/design/implementation six QA/audit/docs files;all142/96/frozen98/history unchanged. Actual normal/EOF/noack planned with original same-source classes/typed resume/DPAPI SQL/71unique per-kind pins/derived outerpins/22guards/Ctools/full bounded receipts and original monitoring;source-only six context/pin-label/receipt models/static/docs/index. Version-only scoped BLOCK not fullVPN/crash/globalpolicy. Executor agent,no separate supervisor/subagent;localcommit before architecture continuation.
+- Covers: REQ-210
+
+### 2026-12-15T21:00:44+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T21:00:44+00:00 - role-planner
+
+- Detail: TASK-210 REQ-210 Controlled Exploration/requirements/design/acceptance matrix and six-file scope finalized:exact207 original graph against accepted209 installed96 context,zero SDKcopy/no overlay. All142/96/frozen98/history unchanged;96 SDK and4immutable own-wheel metadata file pins plus directory/approved launcher before actual distribution/origin check. Planned native normal/EOF/noack,typed identity/coreversion/SQL71unique per-kind pins/derived outerpins/22guards/Ctools/full bounded receipts and original monitoring;six source context/pin-label/receipt models/static/docs/index. Scope Boundary explicitly verifies TASK/REQ six paths and rejects out-of-scope edits after plan-check wording refusal;no engineering edits occurred. Executor agent,no separate supervisor/subagent;version-only scoped BLOCK not fullVPN/crash/globalpolicy,localcommit then architecture continuation.
+- Covers: REQ-210
+
+### 2026-12-15T21:00:47+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1049-20261215210046
+
+### 2026-12-15T21:00:48+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-210; ready_output=continuous-hardening-r1049-20261215210046
+
+### 2026-12-15T21:03:04+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1049-20261215210304 for TASK-210
+
+### 2026-12-15T21:03:05+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1049-20261215210305: agent owns TASK-210
+
+### 2026-12-15T21:03:06+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1049-20261215210306 for TASK-210
+
+### 2026-12-15T21:06:39+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1049-20261215210639 for TASK-210
+
+### 2026-12-15T21:06:39+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-210: .idea-to-code/continuous-hardening/artifacts/qa_task210_installed_parent.py
+
+### 2026-12-15T21:08:21+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1049-20261215210821 for TASK-210
+
+### 2026-12-15T21:08:21+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-210: .idea-to-code/continuous-hardening/artifacts/qa_task210_installed_parent.py
+
+### 2026-12-15T21:14:30+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1049-20261215211430 for TASK-210
+
+### 2026-12-15T21:14:30+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-210: .idea-to-code/continuous-hardening/artifacts/qa_task210_installed_parent.py
+
+### 2026-12-15T21:14:31+00:00 - record-F
+
+- Detail: F210-installed-code-acl: TASK-210 first actual cohort task210-parent-ae3569c6e0 fails at private_directory(site) before NativePins/Stage/core/parent/Jobs;all8 setup/before/finally maps equal old92/41. Original51624 exit1/log closed. Read-only original diagnostic52928 exit0 confirms case/installed root strict private-state leaves,site/package/dist-info inherited code ancestors pass existing186 check_code_ancestor while protected-state-leaf check correctly refuses;all100 SDK96+metadata4 files pass strict private_file,query resources known retired,no ACL/file/dir modification. Executed diagnosis/logs/raw failed cohort retained. Restore original186 installed-code ancestor policy plus unchanged strict perfile/hash/readpins;keep actual state/journal roots protected. Six-model source assertion now prevents private-state-leaf check on installed code. No product/API/ACL/numeric-limit change or old-resource adoption.
+- Covers: REQ-210
+
+### 2026-12-15T21:15:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1049-20261215211503 for TASK-210
+
+### 2026-12-15T21:15:03+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-210: .idea-to-code/continuous-hardening/artifacts/qa_task210_installed_parent.py
+
+### 2026-12-15T21:17:51+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1049-20261215211751 for TASK-210
+
+### 2026-12-15T21:17:51+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-210: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-installed-udp-parent.md
+
+### 2026-12-15T21:20:47+00:00 - role-implementer
+
+- Detail: Implemented TASK-210 REQ-210 six-file evidence/docs scope:fixed accepted209 installed96 context,actual original207 graph recipe with zero SDK overlay/copy,96source+4own immutable metadata file/directory/launcher pins,actual distribution/prefix/entrypoint and full installed origins. Added unique71 per-kind pin labels,strict alias/context/metadata/receipt models and full native original resource/exchange/SQL/guard evidence. Restored original186 code-ancestor checks for inherited installed code while preserving strict state roots and100 private files/hash pins. READY_TASK_OUTPUT_ID continuous-hardening-r1049-20261215210046;PRE_EDIT_OK_ID continuous-hardening-preedit-r1049-20261215211751. SDK96/source142/frozen98 unchanged;failed cohort/read-only diagnosis/original exits retained.
+- Covers: REQ-210
+
+### 2026-12-15T21:20:47+00:00 - role-validator
+
+- Detail: Validated TASK-210 REQ-210 real-product-path actual installed96 final task210-parent-af39de01d8 normal/activeEOF/pending-noack. Original42156 exit0/log closed,20 original Jobs retire;71unique product/115outer pins percase with original ordering,22 old92/41 maps exact. Actual installed96+metadata4/prefix/entrypoint/origins,typed fresh normal resume/core357bytes7lines0EOF/SQLclosed3;EOF real parked-present query then core-first force/exact absence/active1 bytes retained;noack calling0 unchanged/no prepared/a/operation adoption. Zero SDKcopy,SDK971831 observed,Stage7448407/123freechecks percase/minfree1411088384,original caps preserved. source-only: six QA0skip3.542s,final_check.py48actual-receipt mutation refusals/242links/source142/96/frozen98/9history/metadata/context/unique labels/scripts/full compression;Ruff/format/diff pass. QA942772345169ae777f9a2969e51f563b86c9e422f981027c93c469c74929d8af audit13850c337fd2c9cda2589fce95e3bdc9f55a61accc961ba6b93983e9aa873277. Failed51624 ended before graph;readonly diagnosis52928 exit0/query resources retired/no ACL mutation;all3 originals ended. FullVPN/packets/globalpolicy/crash unverified.
+- Covers: REQ-210
+
+### 2026-12-15T21:20:48+00:00 - role-reviewer
+
+- Detail: TASK-210 REQ-210 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler installed-context adaptation of exact207 graph instead of source overlay,repackaging or new supervisor;selected real accepted209 classes and full96/metadata pins. User fit: actual installed parent composition and monitored original closure,local rollback checkpoint. Normal fresh typed resume/SQL3 and EOF/noack counterexamples meet scoped examples;48mutations reject false/aliased closure,metadata,old root,SDKcopy and trace labels. Six paths/source142/96/frozen98/9history exact,actual71unique/115pins/20Jobs/22guards and full bounded receipts verified. First installed code ACL misclassification corrected only after readonly diagnostic of100strict files/valid inherited code ancestors;no permission/API/cap/assertion weakening or old-resource adoption. All originals exit/log closure known. Non-goals/residuals explicit:version-only destination BLOCK not packets/fullVPN/global killswitch,public gate,crash ordering,routes/DNS/owned recovery/retention/device switch/installer. No separate supervisor or subagent,no independent review. Close only REQ210;localcommit then remaining network-policy architecture rather than another packaging-only cycle.
+- Covers: REQ-210
+
+## TASK-210 actual installed96 original scoped parent accepted (gate: pass)
+
+- Timestamp: 2026-12-15T21:20:49+00:00
+- Delivered: REQ-210 actual installed96 original Stage/core/message/UDPparent graph normal/EOF/noack;20 original Jobs,71unique product/115outer pins percase,22oldmaps,metadata4/SDK96 pinned andzero SDKcopy;all failures and diagnostic evidence retained.
+- Verified: real-product-path: final task210-parent-af39de01d8 original42156 exit0/log closed,three original native installed paths and correct SQL3/1/0/absence/resume/force distinctions;all resources retired. source-only: QA6/0skip,48actual receipt mutations/242docslinks/source142/96/frozen98/9history/metadata/context/unique pin trace/full cap checks,Ruff/format/diff pass. Same-agent quality review;no packet/global/crash/fullVPN acceptance.
+- Next: Explore remaining Windows global policy,parent/core/policy crash ordering and route/DNS ownership-recovery architecture against current authoritative APIs and existing ledger evidence;choose a bounded implementation path without old-row adoption,policy reask or extra packaging-only milestones.
+- Covers: REQ-210
+
+### Verification - TASK-210 actual installed96 original scoped parent accepted (gate: pass)
+
+- Timestamp: 2026-12-15T21:20:49+00:00
+- Verified: real-product-path: final task210-parent-af39de01d8 original42156 exit0/log closed,three original native installed paths and correct SQL3/1/0/absence/resume/force distinctions;all resources retired. source-only: QA6/0skip,48actual receipt mutations/242docslinks/source142/96/frozen98/9history/metadata/context/unique pin trace/full cap checks,Ruff/format/diff pass. Same-agent quality review;no packet/global/crash/fullVPN acceptance.
+- Covers: REQ-210
+
+### 2026-12-15T21:20:49+00:00 - checkpoint
+
+- Detail: TASK-210 actual installed96 original scoped parent accepted: REQ-210 actual installed96 original Stage/core/message/UDPparent graph normal/EOF/noack;20 original Jobs,71unique product/115outer pins percase,22oldmaps,metadata4/SDK96 pinned andzero SDKcopy;all failures and diagnostic evidence retained.; verified: real-product-path: final task210-parent-af39de01d8 original42156 exit0/log closed,three original native installed paths and correct SQL3/1/0/absence/resume/force distinctions;all resources retired. source-only: QA6/0skip,48actual receipt mutations/242docslinks/source142/96/frozen98/9history/metadata/context/unique pin trace/full cap checks,Ruff/format/diff pass. Same-agent quality review;no packet/global/crash/fullVPN acceptance.; gate: pass
+- Covers: REQ-210
 
