@@ -1,5 +1,8 @@
 # 安全设计与部署边界
 
+TASK208 freezes distinct dev23 SDK96/package98:actual PEP517 wheel101/sdist106 and5 provenance models pass;selected142 changes only2metadata hashes,all96SDK and old9archive pairs exact. Installed96/global policy/fullVPN remain pending. See [dev23 build provenance](desktop-package-dev23.md).
+
+
 TASK207 actual scoped source96 parent/Stage graph passes normal, active EOF and pending-history no-ack:20 original Jobs retire,71 product/110 outer pins per case close in order,22 old guard maps match. Product source142/SDK96 unchanged; installed96/crash/global policy/fullVPN remain open. See [native parent evidence](windows-native-udp-parent.md).
 
 

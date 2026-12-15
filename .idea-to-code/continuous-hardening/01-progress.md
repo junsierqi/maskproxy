@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 scoped source parent accepted;full client incomplete
-- Next gate: Explicit dev23 packaging plan and source freeze before artifact build
+- Current focus: MB-4 dev23 package frozen;installed96 and full client incomplete
+- Next gate: Fresh installed96 provenance/component acceptance with no fallback or old-record adoption
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-207 REQ-207 requirements and acceptance matrix cover six QA/docs files,source142/SDK96 unchanged. Explicit inspected Parent/Stage source and186/204 QA/build_desktop.py patterns registered. Exact96 source root pinned before import,one product namespace/core/message/Stage/parent;distinct fixedQA9 outer/tool classes,no alias/capsule override/fallback. Approved188/31411/immutableC tools,normal typed resume/version0,EOF core-first force SQLactive1,noack data-only calling0 no savedkeys. Complete typed graph/source/pin/Job/SQL/guard records and unchanged caps/resource bounds,source negative models and continuous original-object monitoring. Actual graph hypothesis pending;no installation/crash/globalVPN claim. Local checkpoint then remaining package/policy work. | REQ-207 |
-| Implementer | Implemented TASK-207 REQ-207 six-file evidence/docs scope with exact private SDK96 source cohort,actual original parent/Stage/core/message/worker types,faithful pin/disk/exchange observers,full native normal/EOF/noack receipts and strict source/transport checks. Product source142 unchanged. READY_TASK_OUTPUT_ID continuous-hardening-r1031-20261215195834; PRE_EDIT_OK_ID continuous-hardening-preedit-r1031-20261215202012. Earlier final QA guard201624/docs201847 also retained. Original coordinator source and all failures retained;three real cases pass and all4 original coordinators/log handles retired. | REQ-207 |
-| Validator | Validated TASK-207 REQ-207 real-product-path via qa_task207_native_parent.py original coordinator51068 exit0 final cohort task207-parent-ef10775e0b. Normal/EOF/noack all pass,20 original Jobs known retired,71 product and110 outer pins each,22 old guard maps exact. Actual source96 namespace and original source_capsule paths,normal fresh resume receipt/core357bytes0EOF/SQLclosed3,postEOF real present query then exact absence/active1 unchanged,noack calling0 unchanged/no a/no adopted keys. source-only: four QA models0skip,final_check.py36 actual-receipt corruption refusals,source142/SDK96/frozen86/history/capsule/origins/source budgets,233 docslinks,Ruff/format/diff. Logs/artifacts/hashes in docs/windows-native-udp-parent.md. Native version-only core is not installed96/global policy/parent-crash/fullVPN acceptance. | REQ-207 |
-| Reviewer | TASK-207 REQ-207 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler private source96 cohort instead of premature packaging or aliasing product and QA classes;selected exact source namespace and unchanged original methods. User fit: real normal resume and original resource/guard retirement,explicit activeEOF/noack counterexamples and durable versus forced outcomes. All six allowed files/source142 unchanged,actual commands/cohort/hashes and20 Jobs/71+110 pins/22 guards checked. Strengthened missing postEOF presence evidence before scoped acceptance,retaining first passing audit and failed patch/ACL cases.36 mutated real receipts refuse;typed SQL/counter aliases checked separately. No lowered caps/assertions,no saved row/PID/exception adoption,public gate remains refused. Residual risks: source cohort not installed96;version-only core not packets;global policy/parent-death/route/DNS/recovery/device switch/fullVPN and MB5 open. Branch closure is scoped REQ207 only. No separate supervisor or subagent;no independent review. Next focused local commit then explicit dev23 packaging scope before later installed validation. | REQ-207 |
+| Planner | TASK-208 REQ-208 Controlled Exploration option-comparison and acceptance matrix select distinct dev23 SDK96/package98 before installed parity. Requirements/design/implementation scope ten metadata/QA/receipt/docs files,selected142 exactly2metadata hashes advance;all96 accepted207 SDK bytes preserved. Existing scripts/build_desktop.py and qa_task187_package_build.py patterns plus accepted207 audit establish12added/5changed versus frozen84. Planned five provenance negatives,actual strict PEP517 wheel101/sdist106,old frozen86/history,existing builder11/entry5/static/docs/index and observed original coordinator/builder. Installed96/globalpolicy/crash/fullVPN separate. Executor agent,no separate supervisor or subagent assigned. | REQ-208 |
+| Implementer | Implemented TASK-208 REQ-208 ten-file metadata/QA/receipt/docs scope. Added distinct dev23 version/CRLF README,five-model provenance QA and selected142 metadata2 transition;kept SDK96 and producer exact. Added immutable source98/wheel101/sdist106 tool/command/source/artifact receipts,old9archive provenance and documentation. READY_TASK_OUTPUT_ID continuous-hardening-r1035-20261215202429;PRE_EDIT_OK_ID continuous-hardening-preedit-r1035-20261215203054. Original coordinator/builder logs and frozen inputs retained. PS UTF16 display capture corrected before edits,original bytes retained. | REQ-208 |
+| Validator | Validated TASK-208 REQ-208 source-only actual PEP517 build desktop-package-t208-dev23-9655681768 original coordinator26132/builder exit0,log closed. QA5/0skip2.299s;actual renamed old wheel and metadata/version/dependency/comment/README/CRLF/old-new-payload/source corruption refuse. Existing scripts/build_desktop_test.py11/0skip4.910s and scripts/check_entry_test.py5/0skip0.003s passed in observed tool result ab7c9a. Exact source142 onlymetadata2 changes/SDK96/package98/wheel101/sdist106/old9pairs/toolhashes. build/task208-plan/final_check.py passes236 docslinks;Ruff check/format4files/scoped diff pass. QA62f94c9c433e0dd1ded1dd53b6a2d20a05df2a19d1bffd895c85a5e89b2c26d5 auditcf62bf91257a7a6c698d33535a37f77217db6a52d7fe378807f3cd038d764afa. No local native/remote/installed96/publication/fullVPN validation in this task. | REQ-208 |
+| Reviewer | TASK-208 REQ-208 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler metadata-only dev23 freeze using unchanged strict producer instead of relabeling dev22,new packaging framework or SDK refactor;selected existing pattern. User fit: distinct rollbackable distribution of accepted96 SDK,explicit immutable98 inputs and exact old history. Acceptance examples real build/member/metadata/entrypoint/resource provenance;counterexamples actual renamed old wheel,wrong old/new labels,payload/dependency/README drift rejected. All ten allowed files and only2selected142 changes checked,5QA/11builder/5entry/static/236links/original0exit evidence adequate for source-build scope. No assertions/caps relaxed,no secrets or old artifacts changed. Residuals: no installed96/nativeinstaller/publicVPN/parent-crash/globalpolicy/route/DNS/recovery/fullVPN or live vulnerability claim. No separate supervisor or subagent,no independent review. Branch closes scoped package build only;local commit then new installed parity task. | REQ-208 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -19344,4 +19344,105 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-207 actual scoped source96 parent graph accepted: REQ-207 normal resume,activeEOF parked-presence and pending-history noack;20 original Jobs,71product/110outer pins per case,22 historical maps;source142 unchanged;failures and all original coordinator exits/log closures retained.; verified: real-product-path: qa_task207_native_parent.py final task207-parent-ef10775e0b coordinator51068 exit0;three actual Windows85 paths pass. source-only: four preflight models0skip,final_check.py36 receipt mutation refusals/233 links/source142 SDK96 frozen86 history exact;Ruff/format/diff pass. Same-agent Implementation Quality Contract review recorded.; gate: pass
 - Covers: REQ-207
+
+### 2026-12-15T20:24:11+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1031-20261215202411: new-related-scope Continue after committed TASK-207 with distinct dev23 SDK96 package freeze.
+
+### 2026-12-15T20:24:11+00:00 - requirement-add
+
+- Detail: REQ-208: MB-4 distinct immutable dev23 SDK96/package98 distribution from accepted207 source142,exact metadata-only advance and strict archive/source provenance before installed validation.
+- Covers: REQ-208
+
+### 2026-12-15T20:24:16+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T20:24:27+00:00 - role-planner
+
+- Detail: TASK-208 REQ-208 Controlled Exploration option-comparison and acceptance matrix select distinct dev23 SDK96/package98 before installed parity. Requirements/design/implementation scope ten metadata/QA/receipt/docs files,selected142 exactly2metadata hashes advance;all96 accepted207 SDK bytes preserved. Existing scripts/build_desktop.py and qa_task187_package_build.py patterns plus accepted207 audit establish12added/5changed versus frozen84. Planned five provenance negatives,actual strict PEP517 wheel101/sdist106,old frozen86/history,existing builder11/entry5/static/docs/index and observed original coordinator/builder. Installed96/globalpolicy/crash/fullVPN separate. Executor agent,no separate supervisor or subagent assigned.
+- Covers: REQ-208
+
+### 2026-12-15T20:24:30+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1035-20261215202429
+
+### 2026-12-15T20:24:31+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-208; ready_output=continuous-hardening-r1035-20261215202429
+
+### 2026-12-15T20:25:23+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1035-20261215202523 for TASK-208
+
+### 2026-12-15T20:25:24+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1035-20261215202524: agent owns TASK-208
+
+### 2026-12-15T20:25:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1035-20261215202525 for TASK-208
+
+### 2026-12-15T20:26:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1035-20261215202628 for TASK-208
+
+### 2026-12-15T20:26:28+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-208: clients/desktop/README.md, clients/desktop/pyproject.toml
+
+### 2026-12-15T20:28:26+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1035-20261215202826 for TASK-208
+
+### 2026-12-15T20:28:26+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-208: .idea-to-code/continuous-hardening/artifacts/qa_task208_package_build.py
+
+### 2026-12-15T20:30:54+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1035-20261215203054 for TASK-208
+
+### 2026-12-15T20:30:54+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-208: docs/desktop-package-dev23.md, docs/development.md, docs/device-client.md, docs/security.md
+
+### 2026-12-15T20:31:41+00:00 - record-D
+
+- Detail: D208-freeze: TASK-208 REQ-208 freezes actual dev23 SDK96/package98 in build/desktop-package-t208-dev23-9655681768. Current/copied98 inputs immutable after build;only README2450916f08b4b3a9df16ab9c45a47ea24b93e0d261bbff4a9c5784195e988b5c and pyprojectf253e0d462246124b609a2f1fc2f81ab3c09a5644df342dd7efa5bf963f7c2cb advance from selected142. All96 SDK bytes exact207;12added/5changed versus old84,old copied86 and9 archive pairs exact. Historical207 current-root verifier intentionally pins old metadata;new208 QA handles only explicit2metadata difference. No SDK/API/dependency/root algorithm change or publication.
+- Covers: REQ-208
+
+### 2026-12-15T20:32:16+00:00 - role-implementer
+
+- Detail: Implemented TASK-208 REQ-208 ten-file metadata/QA/receipt/docs scope. Added distinct dev23 version/CRLF README,five-model provenance QA and selected142 metadata2 transition;kept SDK96 and producer exact. Added immutable source98/wheel101/sdist106 tool/command/source/artifact receipts,old9archive provenance and documentation. READY_TASK_OUTPUT_ID continuous-hardening-r1035-20261215202429;PRE_EDIT_OK_ID continuous-hardening-preedit-r1035-20261215203054. Original coordinator/builder logs and frozen inputs retained. PS UTF16 display capture corrected before edits,original bytes retained.
+- Covers: REQ-208
+
+### 2026-12-15T20:32:17+00:00 - role-validator
+
+- Detail: Validated TASK-208 REQ-208 source-only actual PEP517 build desktop-package-t208-dev23-9655681768 original coordinator26132/builder exit0,log closed. QA5/0skip2.299s;actual renamed old wheel and metadata/version/dependency/comment/README/CRLF/old-new-payload/source corruption refuse. Existing scripts/build_desktop_test.py11/0skip4.910s and scripts/check_entry_test.py5/0skip0.003s passed in observed tool result ab7c9a. Exact source142 onlymetadata2 changes/SDK96/package98/wheel101/sdist106/old9pairs/toolhashes. build/task208-plan/final_check.py passes236 docslinks;Ruff check/format4files/scoped diff pass. QA62f94c9c433e0dd1ded1dd53b6a2d20a05df2a19d1bffd895c85a5e89b2c26d5 auditcf62bf91257a7a6c698d33535a37f77217db6a52d7fe378807f3cd038d764afa. No local native/remote/installed96/publication/fullVPN validation in this task.
+- Covers: REQ-208
+
+### 2026-12-15T20:32:17+00:00 - role-reviewer
+
+- Detail: TASK-208 REQ-208 Implementation Quality Contract same-agent review. Considered the obvious better alternative: a smaller,simpler metadata-only dev23 freeze using unchanged strict producer instead of relabeling dev22,new packaging framework or SDK refactor;selected existing pattern. User fit: distinct rollbackable distribution of accepted96 SDK,explicit immutable98 inputs and exact old history. Acceptance examples real build/member/metadata/entrypoint/resource provenance;counterexamples actual renamed old wheel,wrong old/new labels,payload/dependency/README drift rejected. All ten allowed files and only2selected142 changes checked,5QA/11builder/5entry/static/236links/original0exit evidence adequate for source-build scope. No assertions/caps relaxed,no secrets or old artifacts changed. Residuals: no installed96/nativeinstaller/publicVPN/parent-crash/globalpolicy/route/DNS/recovery/fullVPN or live vulnerability claim. No separate supervisor or subagent,no independent review. Branch closes scoped package build only;local commit then new installed parity task.
+- Covers: REQ-208
+
+## TASK-208 dev23 SDK96 immutable distribution accepted (gate: pass)
+
+- Timestamp: 2026-12-15T20:32:18+00:00
+- Delivered: REQ-208 metadata-only distinct dev23 source142/SDK96/package98,actual wheel101/sdist106 and full frozen provenance;old86/dev22 and9historical pairs exact;observed original coordinator/builder0 and log closure.
+- Verified: source-only: QA5/0skip,actual strict PEP517 build desktop-package-t208-dev23-9655681768;builder11/entry5/0skip,Ruff/format4files,diff and final_check.py236links/source142 onlymetadata2/SDK96/frozen98/history/tool/hash checks pass. Same-agent Implementation Quality Contract review recorded;installed96/fullVPN not implied.
+- Next: Plan and execute fresh actual installed dev23 SDK96 Windows/Linux parity with current fixed components and original runtime/pin/resource/guard boundaries;continue MB4 global policy/crash/route/DNS/recovery afterward.
+- Covers: REQ-208
+
+### Verification - TASK-208 dev23 SDK96 immutable distribution accepted (gate: pass)
+
+- Timestamp: 2026-12-15T20:32:18+00:00
+- Verified: source-only: QA5/0skip,actual strict PEP517 build desktop-package-t208-dev23-9655681768;builder11/entry5/0skip,Ruff/format4files,diff and final_check.py236links/source142 onlymetadata2/SDK96/frozen98/history/tool/hash checks pass. Same-agent Implementation Quality Contract review recorded;installed96/fullVPN not implied.
+- Covers: REQ-208
+
+### 2026-12-15T20:32:19+00:00 - checkpoint
+
+- Detail: TASK-208 dev23 SDK96 immutable distribution accepted: REQ-208 metadata-only distinct dev23 source142/SDK96/package98,actual wheel101/sdist106 and full frozen provenance;old86/dev22 and9historical pairs exact;observed original coordinator/builder0 and log closure.; verified: source-only: QA5/0skip,actual strict PEP517 build desktop-package-t208-dev23-9655681768;builder11/entry5/0skip,Ruff/format4files,diff and final_check.py236links/source142 onlymetadata2/SDK96/frozen98/history/tool/hash checks pass. Same-agent Implementation Quality Contract review recorded;installed96/fullVPN not implied.; gate: pass
+- Covers: REQ-208
 
