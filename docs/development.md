@@ -1,5 +1,8 @@
 # 开发与验证
 
+TASK212 native QA-only same-key replacement refusal passes:old originalID72294 versus replacement72295,observer zero Delete calls,replacement independently preserved then its original owner removes it;5Jobs/116pins/10oldmaps and retained72289 guards pass. Product persistent ownership/DACL conflict/global policy/fullVPN remain open. See [persistent conflict evidence](windows-persistent-policy.md#task212-same-key-replacement-refusal).
+
+
 TASK211 native QA-only persistent exact-target lifetime passes normal/force and explicit ID removal/absence:4 original Jobs,115 read pins per case,16 old maps;source142/SDK96/frozen98/history unchanged. First failed fixture ID72289 remains protected/retained,not adopted. Product persistent ownership/global policy/route/DNS/fullVPN remain open. See [persistent policy experiment](windows-persistent-policy.md).
 
 

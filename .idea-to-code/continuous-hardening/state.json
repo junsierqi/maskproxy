@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T22:32:10+00:00",
+  "updated_at_utc": "2026-12-15T22:51:30+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1053-20261215220628",
-  "exploration_output_plan_revision": 1053,
-  "exploration_output_at_utc": "2026-12-15T22:06:28+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+  "exploration_output_plan_revision": 1057,
+  "exploration_output_at_utc": "2026-12-15T22:39:02+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1053-20261215220628",
-  "ready_task_output_plan_revision": 1053,
-  "ready_task_output_at_utc": "2026-12-15T22:06:28+00:00",
-  "current_focus": "MB-4 persistent ownership/global policy remains incomplete",
-  "next_gate": "TASK211 scoped lifetime only;no product/globalVPN acceptance",
+  "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+  "ready_task_output_plan_revision": 1057,
+  "ready_task_output_at_utc": "2026-12-15T22:39:02+00:00",
+  "current_focus": "MB-4 original persistent ownership/global policy still incomplete",
+  "next_gate": "TASK212 same-key fixture only",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2513,6 +2513,18 @@
       "covers": [
         "REQ-211"
       ]
+    },
+    {
+      "name": "TASK212 persistent same-key conflict refusal",
+      "timestamp_utc": "2026-12-15T22:51:29+00:00",
+      "event_sequence": 3786,
+      "delivered": "Original runtime-ID refusal preserves same-key replacement,original creators alone clean their AddIDs;retained old-policy read-only guard",
+      "verified": "source-only:8models0skip,Ruff/format,30actualreceipt corruptions,513links,source142/96/frozen98/history9/211 exact;fixture-only:original52420exit0,72294versus72295,observer0Delete,5Jobs/116pins/10oldmaps and retained72289 beforeafter",
+      "next": "Inspect exact stage/index and localcommit TASK212;then TASK213 DACL-conflict refusal/controlled original owner restoration and actual positive original observer cleanup. Preserve first211 policy/unknown resources and old logs;no packaging-only loop.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-212"
+      ]
     }
   ],
   "blocks": [
@@ -4015,10 +4027,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T22:06:06+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-212",
+      "description": "Prove same-key replacement preserved when original persistent runtime-ID observer refuses before native Delete",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T22:38:24+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1053,
-  "event_sequence": 3766,
+  "plan_revision": 1057,
+  "event_sequence": 3787,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7115,6 +7134,16 @@
           "REQ-211"
         ],
         "plan_revision": 1053
+      },
+      {
+        "timestamp_utc": "2026-12-15T22:39:00+00:00",
+        "event_sequence": 3769,
+        "role": "planner",
+        "evidence": "Planned TASK-212 REQ-212 Controlled Exploration option-comparison/requirements acceptance matrix against immutable211 native C inspect/policy_equal/security_equal and original QA common/run_source/validate. One controlled same-key conflict plus fixed read-only retained72289 guard,not unconditional deny;five original Jobs and no SDK change. Executor agent same-agent,no separate supervisor/subagent.",
+        "covers": [
+          "REQ-212"
+        ],
+        "plan_revision": 1057
       }
     ],
     "implementer": [
@@ -9468,6 +9497,16 @@
           "REQ-211"
         ],
         "plan_revision": 1053
+      },
+      {
+        "timestamp_utc": "2026-12-15T22:50:23+00:00",
+        "event_sequence": 3783,
+        "role": "implementer",
+        "evidence": "Implemented TASK-212 REQ-212 eight-file scope;READY_TASK_OUTPUT_ID continuous-hardening-r1057-20261215223902;PRE_EDIT_OK_ID continuous-hardening-preedit-r1057-20261215224903. New fixed C same-key original-ID preflight/refusal and one-shot counted Delete wrapper,controlled original/replacement owners and fixed read-only retained72289 branch;five original Jobs/two immutable calling0 intents/116pins/bounded complete receipts;new QA8 models and docs. Accepted211/artifacts/product142/SDK96/frozen98 remain unchanged. No product recovery authority.",
+        "covers": [
+          "REQ-212"
+        ],
+        "plan_revision": 1057
       }
     ],
     "validator": [
@@ -11610,6 +11649,16 @@
           "REQ-211"
         ],
         "plan_revision": 1053
+      },
+      {
+        "timestamp_utc": "2026-12-15T22:50:24+00:00",
+        "event_sequence": 3784,
+        "role": "validator",
+        "evidence": "Validated TASK-212 REQ-212 source-only:qa_task212_persistent_aba.py8models0skip4.839s,static /W4 /WX approved toolchain/12WFP imports,Ruff/format;final_check.py30 corrupted actual receipts refused,513doclinks/all olddocbytes and product142/SDK96/frozen98/history9/accepted211 exact. fixture-only:task212-persistent-a1894da8c5 original52420 exit0/logclosed;originalID72294 retired before same-key/tag/SD/policy replacementID72295;old observer actual RW read/abort refusal with0Delete calls,replacement original owner independently probes still-present then removes ownID;5 original normal0/EOF/empty-before/drainedJobs and116pins retire,10old92/41 maps and fixed retained72289 before/after guards pass. Raw12645/encoded2069 originalcaps;minfree1408212992 preserves256MiB. No local169native/packets/global/BFErestart/product activation.",
+        "covers": [
+          "REQ-212"
+        ],
+        "plan_revision": 1057
       }
     ],
     "reviewer": [
@@ -13722,6 +13771,16 @@
           "REQ-211"
         ],
         "plan_revision": 1053
+      },
+      {
+        "timestamp_utc": "2026-12-15T22:50:25+00:00",
+        "event_sequence": 3785,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-212 REQ-212 Implementation Quality Contract by same-agent review;no separate supervisor/subagent or independent review. Considered the obvious better alternative: a smaller,simpler controlled same-key native counterexample versus unconditionally denying deletion or trusting matching key/SD/tag;selected actual preflight keeps real present-ID branch and measures zero native Delete calls on conflict. Original creators clean only saved in-memory AddIDs;replacement survives old observer refusal and its original writer confirms independently;all5Jobs/116pins/oldmaps observed. Retained72289 branch is fixed read-only property observation,not old binary/retirement/cleanup authority. New mirror positive observer branch and DACL conflict are not executed here;next TASK must cover them. No BFE epoch/hostile same-account/service ownership/globalVPN claim;142/96/98/accepted211 exact,30 corruption cases refuse. Bounded constructor-failure paths remain limited to their actual evidence,not universal fault clearance. Branch closes one same-key fixture only;continue DACL/production ownership/global policy.",
+        "covers": [
+          "REQ-212"
+        ],
+        "plan_revision": 1057
       }
     ],
     "closer": []
@@ -13729,22 +13788,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3736,
+  "exploration_output_event_sequence": 3770,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3737,
+  "ready_task_output_event_sequence": 3771,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r975-20261215153942",
-      "timestamp_utc": "2026-12-15T15:39:42+00:00",
-      "plan_revision": 975,
-      "event_sequence": 3360,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-196"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r977-20261215154032",
       "timestamp_utc": "2026-12-15T15:40:32+00:00",
@@ -13953,15 +14001,26 @@
         "TASK-211"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1057-20261215223902",
+      "timestamp_utc": "2026-12-15T22:39:02+00:00",
+      "plan_revision": 1057,
+      "event_sequence": 3771,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-212"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-211",
-  "current_task_entered_at_utc": "2026-12-15T22:06:29+00:00",
-  "current_task_event_sequence": 3738,
-  "current_task_ready_output_id": "continuous-hardening-r1053-20261215220628",
+  "current_task_id": "TASK-212",
+  "current_task_entered_at_utc": "2026-12-15T22:39:03+00:00",
+  "current_task_event_sequence": 3772,
+  "current_task_ready_output_id": "continuous-hardening-r1057-20261215223902",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T22:32:10+00:00",
-  "current_task_closure_event_sequence": 3766,
+  "current_task_closed_at_utc": "2026-12-15T22:51:30+00:00",
+  "current_task_closure_event_sequence": 3787,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -16102,25 +16161,30 @@
       "event_sequence": 3766,
       "entry_event_sequence": 3738,
       "ready_task_output_id": "continuous-hardening-r1053-20261215220628"
+    },
+    {
+      "task_id": "TASK-212",
+      "status": "verified",
+      "reason": "checkpoint TASK212 persistent same-key conflict refusal: Original runtime-ID refusal preserves same-key replacement,original creators alone clean their AddIDs;retained old-policy read-only guard",
+      "next": "Inspect exact stage/index and localcommit TASK212;then TASK213 DACL-conflict refusal/controlled original owner restoration and actual positive original observer cleanup. Preserve first211 policy/unknown resources and old logs;no packaging-only loop.",
+      "timestamp_utc": "2026-12-15T22:51:30+00:00",
+      "event_sequence": 3787,
+      "entry_event_sequence": 3772,
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1053-20261215222831",
-  "pre_edit_plan_revision": 1053,
-  "pre_edit_at_utc": "2026-12-15T22:28:31+00:00",
-  "pre_edit_event_sequence": 3760,
-  "pre_edit_task_id": "TASK-211",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1057-20261215224903",
+  "pre_edit_plan_revision": 1057,
+  "pre_edit_at_utc": "2026-12-15T22:49:03+00:00",
+  "pre_edit_event_sequence": 3781,
+  "pre_edit_task_id": "TASK-212",
   "pre_edit_files": [
-    "docs/development.md",
-    "docs/device-client.md",
-    "docs/security.md",
-    "docs/windows-network-execution.md",
-    "docs/windows-network-upstream-audit.md",
     "docs/windows-persistent-policy.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1053-20261215220628",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1053-20261215220628",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -23876,6 +23940,87 @@
       "plan_revision": 1053,
       "event_sequence": 3760,
       "at_utc": "2026-12-15T22:28:31+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1057-20261215223945",
+      "task_id": "TASK-212",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task212_persistent_aba.py",
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-creator.c",
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-aba-audit.json",
+        "docs/windows-persistent-policy.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/device-client.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
+      "plan_revision": 1057,
+      "event_sequence": 3775,
+      "at_utc": "2026-12-15T22:39:45+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1057-20261215224501",
+      "task_id": "TASK-212",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task212_persistent_aba.py",
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-creator.c"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
+      "plan_revision": 1057,
+      "event_sequence": 3776,
+      "at_utc": "2026-12-15T22:45:01+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1057-20261215224542",
+      "task_id": "TASK-212",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-aba-audit.json"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
+      "plan_revision": 1057,
+      "event_sequence": 3778,
+      "at_utc": "2026-12-15T22:45:42+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1057-20261215224751",
+      "task_id": "TASK-212",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-persistent-policy.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
+      "plan_revision": 1057,
+      "event_sequence": 3779,
+      "at_utc": "2026-12-15T22:47:51+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1057-20261215224903",
+      "task_id": "TASK-212",
+      "owner": "agent",
+      "files": [
+        "docs/windows-persistent-policy.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
+      "plan_revision": 1057,
+      "event_sequence": 3781,
+      "at_utc": "2026-12-15T22:49:03+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -26114,6 +26259,61 @@
       "plan_revision": 1053,
       "event_sequence": 3761,
       "at_utc": "2026-12-15T22:28:31+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1057-20261215224501",
+      "task_id": "TASK-212",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task212_persistent_aba.py",
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-creator.c"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task212-plan\\initial.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1057-20261215224501",
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
+      "plan_revision": 1057,
+      "event_sequence": 3777,
+      "at_utc": "2026-12-15T22:45:01+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1057-20261215224751",
+      "task_id": "TASK-212",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-persistent-policy.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task212-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1057-20261215224751",
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
+      "plan_revision": 1057,
+      "event_sequence": 3780,
+      "at_utc": "2026-12-15T22:47:51+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1057-20261215224903",
+      "task_id": "TASK-212",
+      "owner": "agent",
+      "files": [
+        "docs/windows-persistent-policy.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task212-plan\\doc-precision.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1057-20261215224903",
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
+      "plan_revision": 1057,
+      "event_sequence": 3782,
+      "at_utc": "2026-12-15T22:49:03+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -31266,6 +31466,26 @@
       "exploration_output_id": "continuous-hardening-explore-r1053-20261215220628",
       "event_sequence": 3740,
       "acquired_at_utc": "2026-12-15T22:07:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1057-20261215223943",
+      "owner": "agent",
+      "task_id": "TASK-212",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task212_persistent_aba.py",
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-creator.c",
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task212-persistent-aba-audit.json",
+        "docs/windows-persistent-policy.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/device-client.md"
+      ],
+      "plan_revision": 1057,
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "event_sequence": 3774,
+      "acquired_at_utc": "2026-12-15T22:39:43+00:00"
     }
   ],
   "delegation_records": [
@@ -32694,6 +32914,16 @@
       "plan_revision": 1049,
       "event_sequence": 3733,
       "recorded_at_utc": "2026-12-15T22:06:05+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1053-20261215223823",
+      "classification": "new-related-scope",
+      "summary": "TASK212 persistent same-key original-ID refusal",
+      "rationale": "TASK211 lifetime accepted/committed0080c61;ABA ownership counterexample remains",
+      "action": "One bounded native conflict with retained old-policy readonly guard before DACL/production work",
+      "plan_revision": 1053,
+      "event_sequence": 3767,
+      "recorded_at_utc": "2026-12-15T22:38:23+00:00"
     }
   ],
   "scope_override_records": [
@@ -33609,7 +33839,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1053-20261215220715",
+  "visible_output_id": "continuous-hardening-visible-r1057-20261215223942",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -37082,6 +37312,20 @@
       "at_utc": "2026-12-15T22:07:15+00:00",
       "assistant_body_sha256": "4340319a65c0c4881a93f909d9e276812cdacbc6e93583197dc734574542a2af",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1057-20261215223942",
+      "task_id": "TASK-212",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "0c0a226599f7e0bc4bbb6fb06d689617c1477df92461e33eae321eead2748e0a",
+      "ready_task_output_id": "continuous-hardening-r1057-20261215223902",
+      "exploration_output_id": "continuous-hardening-explore-r1057-20261215223902",
+      "plan_revision": 1057,
+      "event_sequence": 3773,
+      "at_utc": "2026-12-15T22:39:42+00:00",
+      "assistant_body_sha256": "baa425e66d07f9bce70af90919dc0814f02c027088fe70fbac637e42dfd270b5",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -37381,9 +37625,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T22:06:25+00:00",
-  "master_backlog_plan_revision": 1053,
-  "master_backlog_event_sequence": 3734,
+  "master_backlog_synced_at_utc": "2026-12-15T22:38:59+00:00",
+  "master_backlog_plan_revision": 1057,
+  "master_backlog_event_sequence": 3768,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -39450,6 +39694,28 @@
         "REQ-211"
       ],
       "plan_revision": 1053
+    },
+    {
+      "timestamp_utc": "2026-12-15T22:51:28+00:00",
+      "id": "V-212",
+      "kind": "V",
+      "kind_label": "validation",
+      "text": "TASK212 fixture-only task212-persistent-a1894da8c5 original52420 exit0/fdclosed;oldID72294/replacement72295 samekey/tag/fullpolicy/SD,observer0Delete/foreignowner independent survival probe,each owner1originalIDDelete;5Jobs/116pins/10oldmaps/retained72289 guards. Source-only8models0skip4.839s/Ruff/format/30actualcorruptions/513links/oldbytes/source142/96/frozen98/history9/211 exact. QA f82ca696464cedc5d095d7f68e723a15ba0e8503b1dd85b61dac94c66ce8356e;C14c0fc5b7739493a6fdcad34c244c5a8aca29aa74a3342c6a9055f0ec63bb5e3;builda4b7fa0f97289f73f9161efbde3be1744aae1828e704cac69c240dfbb7995a18;audite2947e02dec5bbb846f664e6b12f2ff0500a195718d3bbacc01d8fe4c5a4b3ca. No fullVPN/globalpolicy/oldcontext adoption.",
+      "covers": [
+        "REQ-212"
+      ],
+      "plan_revision": 1057
+    },
+    {
+      "timestamp_utc": "2026-12-15T22:51:28+00:00",
+      "id": "I-212",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "TASK212 no new accepted-path defect or skill rule gap. Draft-only C transformation initially missed CRLF string matches;normalized only new derived draft after immutable211 raw hash check,never edited211. A PowerShell-to-Python Unicode pipe yielded no-op precision patch and guard refused before edits;standalone UTF8 helper applied correction,avoiding native pipe encoding ambiguity. Future helpers use unique create-only output paths and explicit source schema checks. No skill mutation/install.",
+      "covers": [
+        "REQ-212"
+      ],
+      "plan_revision": 1057
     }
   ],
   "pending_plan_update_sections": [],
@@ -39987,8 +40253,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "75ff7e0a5336df2a33cfb7d6cf02731934cf121d6f649ac0c6b9c04c2af9f56d",
-  "ready_task_output_plan_fingerprint": "75ff7e0a5336df2a33cfb7d6cf02731934cf121d6f649ac0c6b9c04c2af9f56d",
+  "exploration_output_plan_fingerprint": "18f86e7917579f06f44fa7dd30176e4ae8877d5be5450b227a7c6e95520f1b78",
+  "ready_task_output_plan_fingerprint": "18f86e7917579f06f44fa7dd30176e4ae8877d5be5450b227a7c6e95520f1b78",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",
