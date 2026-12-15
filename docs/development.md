@@ -5,6 +5,11 @@
 > Full VPN and MB-4 remain incomplete; historical results retain their scope.
 > See [dev21 installation evidence](desktop-package-dev21.md).
 
+TASK180 / REQ180 工作源码新增纯数据UdpBlockCandidate，固定程序路径/预期哈希/
+IPv4 UDP四条件及动态BLOCK，严格4096字节规范重放；17项测试/4项QA/11项构建
+模型通过，数据操作审计效果尝试0。工作SDK82尚未打包，旧安装SDK81/冻结83输入
+保持；候选没有原生执行、日志或恢复权限。见[契约与源码验收](windows-wfp-udp-intent.md)。
+
 TASK179 / REQ179 已完成固定自有程序路径、UDP及测试远端条件的真实动态WFP
 过滤夹具：normal/force两轮各基线3/不同镜像3/关闭后3独立往返，受阻阶段无peer
 报文；独立精确键缺失、原始Job先于95读句柄退役、旧92/41一致。实际属性区分

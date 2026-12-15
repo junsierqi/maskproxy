@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 Windows ownership and integrated lifecycle incomplete
-- Next gate: Native QA packet feasibility scoped acceptance passed; production filter execution/durable integration and fullVPN activation remain gated
+- Current focus: MB4 integrated Windows lifecycle remains incomplete
+- Next gate: Inactive data contract scoped acceptance passed; production/native/durable filter integration and fullVPN remain unverified
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-179 REQ-179 requirements/acceptance matrix/implementationplan correction, same-agent mode/no separate supervisor/subagents. Twelvefiles include finalauditv2; preserve provisionalaudit and3builds. Actualowner property helper replaces mode-derived nativeflag; observedzero+emptybeforeclose defines normal independently from TerminateJobObject APIcalled. Strict generated positive/force/nozero/propertycounterexamples, fresh actualnormal-force/peer9/independentobserver/guardsfinally required. Existingv3C/bounds unchanged; no exclusivekernel-kill cause/engineclose inference forforce EOF race. Source103/frozen83/runtime/ACL/10s/16384/12stage constraints and all production/non-goals remain. Planned commands models/Ruff/generated execution, actualfreshcohort/finalchecker/docs/localcommit. | REQ-179 |
-| Implementer | Implemented twelve scoped files for TASK-179 REQ-179. READY_TASK_OUTPUT_ID continuous-hardening-r888-20261215090153; PRE_EDIT_OK_ID continuous-hardening-preedit-r888-20261215090224. New qa_task179_filter_native.py/task179-filter-oracle.c, three immutable native build records and provisional/final audit records, docs/windows-wfp-filter-native.md plus four external current docs. Fixed native4condition app/UDP/peer block, nonblocking sendonce/select200ms/recvonce, no connect/retry; exact independentpeer9, originalJob/95pin cleanup and actualproperty snapshots. Preserved failedcohorts/builds and provisionalfield issue; final39e5783783 coordinator0. NoSDK/source103/frozen83/controller changes. Fallback: native apply_patch/new-file generators and raw-byte doc writers preserve embedded generated C/Python and existing CRLF; allfiles have current preedit/lease, guarded-apply wrapper compliance not claimed. No localnative/globalkill-switch/fullVPN activation/push. | REQ-179 |
-| Validator | Validated TASK-179 REQ-179: commands python .idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py --self-test8, scoped Ruff check/format, pinned C11/W4/WX/staticCRT compile/link and exactFWP import set, no localnative execution. Fixture-only actual task179-filter-39e5783783 original coordinator0 log build/task179-filter-1797325403147.log: normal/force each9 independentpeer packets/echoes,3 completed73byte blocked sends/noecho200ms,0incomplete; unrelatedimage andafter positive, independentexactfilter/sublayerabsence. Actual originalJob attributes normal0/emptybeforetrue versus forceNone/false, termAPIcalledtrueboth; four originalJobs before95pins each. python build/task179-final-check.py passes3executed scripts exact/AST,103sources/frozen83/history/3builds/provisionalaudit unchanged, allsuccess/failure92_41 finally,2readonlyfailedcohort observers,206links. QA dc89f5eea68e4ad66f3a80f996329649de3230ecaa78c7048cfcccd26ba62fcc; finalaudit80636fb83ee6d4422acc7ba19c8a12cfd257bf380da5a3f0c8ccff33e65eeb96. No fullroot, IPv6/existingflow/globalkill-switch/productionwriter/fullVPN acceptance. | REQ-179 |
-| Reviewer | Reviewed TASK-179 REQ-179 Implementation Quality Contract by same-agent review; no independent check claimed. Considered the obvious better alternative: a smaller, simpler fixed native C fixture reusing originalJob/peer/pins rather than a general product filter executor; selected this to establish real packet evidence before production changes. Checked actual4condition/app-path scope, fixed API/imports, no delete/adopt/routes/DNS, source103/frozen83/history unchanged; actualpeer9/control/after and independentkeyabsence distinguish send completion from delivery. Identified and corrected provisional mode-derived job_terminated field, final actualproperties normal0+emptybeforetrue versus forceNone/false, both APIcalledtrue; no forced engineclose or exclusive kernel-kill cause inferred. Generated imports/ancestry/ready/originalproperties and strict negatives execute; all failed/raw builds/scripts retained. Final39e5783783 coordinator0/95pins/original4Jobs/guards92_41/206links checks pass. Dynamic removal is not crash-safe globalkill-switch, apppath notPID identity, IPv6/existingflows/durable productwriter/fullVPN open. Raw evidence ignored/localcheckpoint notremote backup; focused commit required, then continue MB4. | REQ-179 |
+| Planner | Planned TASK-180 REQ-180 requirements/acceptance matrix and implementation plan, same-agent mode/no separate supervisor/subagents. Native179 committed43c9dfe proves only fixedfixture; SDKemptyWFP lacks boundedcandidate. Elevenfiles newpuremodule/test/sharedlexicalJSON reuse, fixed4condition typed intent4096/path512, noIO/ownership/nativeapproval; rootregistrations onceeach/source105 versusold103 only2roots+2newfiles, all81SDK/83frozen/history preserved. Existing FiniteIpv4Address/local_windows_path/decode_json/WfpJournalempty patterns. Plannedcommands newunittests/QAauditednoeffect/oldjournalnegative/builder11/Ruff/format/rootPSBashsyntax/docs/source/index/localcommit. Stronginvalidtype/path/Unicode/schema/subclass/tamper/canonical/detached negatives; no package/native/controller/globalkill-switch/fullVPN claim. | REQ-180 |
+| Implementer | Implemented eleven scoped files for TASK-180 REQ-180. READY_TASK_OUTPUT_ID continuous-hardening-r892-20261215091209; PRE_EDIT_OK_ID continuous-hardening-preedit-r892-20261215092436. New clients/desktop/maskproxy_device/windows_wfp_udp_intent.py and test_windows_wfp_udp_intent.py, exactlyone rootregistration each, qa_task180_filter_intent.py/sourceaudit and five docs. Guarded apply IDs continuous-hardening-guarded-apply-r892-20261215091628, continuous-hardening-guarded-apply-r892-20261215092133 and continuous-hardening-guarded-apply-r892-20261215092436 cover all tracked edits; ignored generated QA/receipt use current scoped guard. Fixed4condition/canonical4096/path512+UTF16component bounds, strict types/subclass/forged/tamper/detached behavior, no operations/ownership authority and unchanged oldjournal. WorkingSDK82/source105, old81SDK/83frozen exact; no metadata/controller/native activation changes. | REQ-180 |
+| Validator | Validated TASK-180 REQ-180 with commands python clients/desktop/test_windows_wfp_udp_intent.py (17), python .idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py --self-test and default (4), python scripts/build_desktop_test.py (11), scoped Ruff check/format, PowerShell Parser and bash -n scripts/check.sh. No skips. python build/task180-final-check.py verifies105sources/82working/old81SDK83frozen/archivecopies/exact2rootinsertions/rawlineendings/210doclinks. Actual coldafterimport data operations audit0, stat/lstat/resolve/exists/open/DLL/socket/Popen/SQLite traps0;7syntheticguards separate,8malformed/tamper/detached/oldemptyjournal rejects. Canonicale86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. QAc608550e757c2ffbfd461902675cdadda6af92348b2abba118cd72393328545f/auditdcd4b7ea0aea5fda237d99c71930e53af3db4e4325ef272efbdb715de47c324e. source-only, no installed/native/remote/fullroot/fullVPN claim. | REQ-180 |
+| Reviewer | Reviewed TASK-180 REQ-180 Implementation Quality Contract by same-agent review, no independent acceptance claimed. Considered the obvious better alternative: a smaller, simpler separate frozen data candidate reusing lexicalWindowsPath/strictJSON over a generic filter executor or migration of emptyjournal; selected that. Inspected source/test/rootdiff and docs: fixed4condition/BLOCK/v4/UDP17/dynamicflags0/providerNone, no arbitraryexpression/native call/ownership authority, strict canonical4096 and detachedvalues, class/type/forged/missingfield/tamper negatives. UTF16unit counting avoids lazycodec filesystem import. Cold operationaudits0 and explicitresource traps0, separate7synthetic challenges, oldjournal stillrefuses candidate. Source105 only2rootinsertions+2newfiles versus179103; old81SDK/83frozen/copiedarchives unchanged and runtimeJSON included ininventory. Alltrackedchanges guardedapply. Actual17/4/11checks/root syntax/210links pass; fullroot/installed/nativefilter/nativeownership/IPv6/globalkill-switch/fullVPN remain open. CurrentSDK82 notnewdev21archive, datahash/path notactualruntimeproof; commitfocus and continue MB4. | REQ-180 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -15971,4 +15971,109 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK179 actual app-scoped dynamic WFP packet feasibility: REQ-179 twelve scoped QA/C/build/audit/docs files; final39e5783783 actualnormal-force with originalJob property provenance, independent9peer/control/after/observer and retained failure history.; verified: source-only8models/Ruff/format/pinnedCbuild/imports/3executedAST/206links; fixture-only originalcoordinator0, normal0/emptybeforetrue vsforceNone/false, APIcalledtrueboth, original4Jobs/95pins each, peer9/3sendcompleted-noecho0incomplete, exactkeyabsence, old92_41/frozen83/source103/history exact. No globalkill-switch/fullVPN or MB4 completion.; gate: pass
 - Covers: REQ-179
+
+### 2026-12-15T09:10:25+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r888-20261215091025: new-related-scope TASK180 stage bounded pure fixed application UDP block intent
+
+### 2026-12-15T09:10:26+00:00 - requirement-add
+
+- Detail: REQ-180: MB4 inactive pure fixed dynamic WFP app-path UDP IPv4 block candidate: exact immutable targetpath/hash/remote/port, fixed4conditions/actionBLOCK/layer/protocol/dynamicflags, <=4096 canonical strictJSON replay with no filesystem/DLL/socket/process/journal calls or execution/adoption authority. Reuse existing lexical Windows path and strictJSON helpers; negative tamper/subclass/type/path/encoding/schema/bounds/noeffect tests and rootcheck registration. Old81SDK/83frozen/archive history exact; only2rootcheck registrations plus newmodule/test produce source105. No native/durableworker/controller/package/globalkill-switch/fullVPN acceptance.
+- Covers: REQ-180
+
+### 2026-12-15T09:12:06+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T09:12:07+00:00 - role-planner
+
+- Detail: Planned TASK-180 REQ-180 requirements/acceptance matrix and implementation plan, same-agent mode/no separate supervisor/subagents. Native179 committed43c9dfe proves only fixedfixture; SDKemptyWFP lacks boundedcandidate. Elevenfiles newpuremodule/test/sharedlexicalJSON reuse, fixed4condition typed intent4096/path512, noIO/ownership/nativeapproval; rootregistrations onceeach/source105 versusold103 only2roots+2newfiles, all81SDK/83frozen/history preserved. Existing FiniteIpv4Address/local_windows_path/decode_json/WfpJournalempty patterns. Plannedcommands newunittests/QAauditednoeffect/oldjournalnegative/builder11/Ruff/format/rootPSBashsyntax/docs/source/index/localcommit. Stronginvalidtype/path/Unicode/schema/subclass/tamper/canonical/detached negatives; no package/native/controller/globalkill-switch/fullVPN claim.
+- Covers: REQ-180
+
+### 2026-12-15T09:12:09+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r892-20261215091209
+
+### 2026-12-15T09:12:10+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-180; ready_output=continuous-hardening-r892-20261215091209
+
+### 2026-12-15T09:12:36+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r892-20261215091236 for TASK-180
+
+### 2026-12-15T09:12:37+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r892-20261215091237: agent owns TASK-180
+
+### 2026-12-15T09:12:38+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r892-20261215091238 for TASK-180
+
+### 2026-12-15T09:16:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r892-20261215091628 for TASK-180
+
+### 2026-12-15T09:16:28+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-180: clients/desktop/maskproxy_device/windows_wfp_udp_intent.py, clients/desktop/test_windows_wfp_udp_intent.py, scripts/check.ps1, scripts/check.sh
+
+### 2026-12-15T09:17:54+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r892-20261215091753 for TASK-180
+
+### 2026-12-15T09:21:33+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r892-20261215092133 for TASK-180
+
+### 2026-12-15T09:21:33+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-180: clients/desktop/maskproxy_device/windows_wfp_udp_intent.py, clients/desktop/test_windows_wfp_udp_intent.py
+
+### 2026-12-15T09:24:36+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r892-20261215092436 for TASK-180
+
+### 2026-12-15T09:24:36+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-180: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-network-execution.md, docs/windows-wfp-udp-intent.md
+
+### 2026-12-15T09:25:35+00:00 - record-V
+
+- Detail: V-TASK180-SOURCE: Source-only accepted UdpBlockCandidate:17unit/4QA/11builder models0skips, Ruff/format and rootPS/Bashsyntax pass, canonicale86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. Coldafterimports actualoperation audit0, separate7syntheticguardchallenges,8malformedrefusals/tamper/detached/oldemptyjournalrefusal. Added missing-attribute/forgedobject stable rejection and UTF16component count without codecimport. NewworkingSDK82/current105, old81SDK/83frozen/currentcopies/archives exact; only2rootregistrations plusnewmodule/test. QAinitial .py-only inventory wrongly omitted existing runtimeJSON, corrected fullmanifest inventory without loweringcounts; B018 lint fixed before acceptance. QA c608550e757c2ffbfd461902675cdadda6af92348b2abba118cd72393328545f/audit dcd4b7ea0aea5fda237d99c71930e53af3db4e4325ef272efbdb715de47c324e. No native/package/fullroot/fullVPN acceptance;179 stays historical.
+- Covers: REQ-180
+
+### 2026-12-15T09:26:21+00:00 - role-implementer
+
+- Detail: Implemented eleven scoped files for TASK-180 REQ-180. READY_TASK_OUTPUT_ID continuous-hardening-r892-20261215091209; PRE_EDIT_OK_ID continuous-hardening-preedit-r892-20261215092436. New clients/desktop/maskproxy_device/windows_wfp_udp_intent.py and test_windows_wfp_udp_intent.py, exactlyone rootregistration each, qa_task180_filter_intent.py/sourceaudit and five docs. Guarded apply IDs continuous-hardening-guarded-apply-r892-20261215091628, continuous-hardening-guarded-apply-r892-20261215092133 and continuous-hardening-guarded-apply-r892-20261215092436 cover all tracked edits; ignored generated QA/receipt use current scoped guard. Fixed4condition/canonical4096/path512+UTF16component bounds, strict types/subclass/forged/tamper/detached behavior, no operations/ownership authority and unchanged oldjournal. WorkingSDK82/source105, old81SDK/83frozen exact; no metadata/controller/native activation changes.
+- Covers: REQ-180
+
+### 2026-12-15T09:26:22+00:00 - role-validator
+
+- Detail: Validated TASK-180 REQ-180 with commands python clients/desktop/test_windows_wfp_udp_intent.py (17), python .idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py --self-test and default (4), python scripts/build_desktop_test.py (11), scoped Ruff check/format, PowerShell Parser and bash -n scripts/check.sh. No skips. python build/task180-final-check.py verifies105sources/82working/old81SDK83frozen/archivecopies/exact2rootinsertions/rawlineendings/210doclinks. Actual coldafterimport data operations audit0, stat/lstat/resolve/exists/open/DLL/socket/Popen/SQLite traps0;7syntheticguards separate,8malformed/tamper/detached/oldemptyjournal rejects. Canonicale86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. QAc608550e757c2ffbfd461902675cdadda6af92348b2abba118cd72393328545f/auditdcd4b7ea0aea5fda237d99c71930e53af3db4e4325ef272efbdb715de47c324e. source-only, no installed/native/remote/fullroot/fullVPN claim.
+- Covers: REQ-180
+
+### 2026-12-15T09:26:40+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-180 REQ-180 Implementation Quality Contract by same-agent review, no independent acceptance claimed. Considered the obvious better alternative: a smaller, simpler separate frozen data candidate reusing lexicalWindowsPath/strictJSON over a generic filter executor or migration of emptyjournal; selected that. Inspected source/test/rootdiff and docs: fixed4condition/BLOCK/v4/UDP17/dynamicflags0/providerNone, no arbitraryexpression/native call/ownership authority, strict canonical4096 and detachedvalues, class/type/forged/missingfield/tamper negatives. UTF16unit counting avoids lazycodec filesystem import. Cold operationaudits0 and explicitresource traps0, separate7synthetic challenges, oldjournal stillrefuses candidate. Source105 only2rootinsertions+2newfiles versus179103; old81SDK/83frozen/copiedarchives unchanged and runtimeJSON included ininventory. Alltrackedchanges guardedapply. Actual17/4/11checks/root syntax/210links pass; fullroot/installed/nativefilter/nativeownership/IPv6/globalkill-switch/fullVPN remain open. CurrentSDK82 notnewdev21archive, datahash/path notactualruntimeproof; commitfocus and continue MB4.
+- Covers: REQ-180
+
+## TASK180 bounded inactive fixed UDP filtering candidate (gate: pass)
+
+- Timestamp: 2026-12-15T09:26:53+00:00
+- Delivered: REQ-180: pure UdpBlockCandidate, new tests, root registrations, source105 audit and external docs; working SDK82 without changing old81SDK/83 frozen package.
+- Verified: source-only: 17 unit tests, 4 QA models, 11 builder tests, no skips. Ruff/format/root PS and Bash syntax/210links/source105/exact root delta/frozen83/history pass. Cold after-import data operations audit0, resource traps0, separate7synthetic challenges; canonical e86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. No native/installed/fullroot/fullVPN acceptance.
+- Next: Commit reviewed source milestone locally, then check POSIX root launch portability and continue fixed filter ownership/execution integration; preserve frozen archives and public Windows gate.
+- Covers: REQ-180
+
+### Verification - TASK180 bounded inactive fixed UDP filtering candidate (gate: pass)
+
+- Timestamp: 2026-12-15T09:26:53+00:00
+- Verified: source-only: 17 unit tests, 4 QA models, 11 builder tests, no skips. Ruff/format/root PS and Bash syntax/210links/source105/exact root delta/frozen83/history pass. Cold after-import data operations audit0, resource traps0, separate7synthetic challenges; canonical e86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. No native/installed/fullroot/fullVPN acceptance.
+- Covers: REQ-180
+
+### 2026-12-15T09:26:53+00:00 - checkpoint
+
+- Detail: TASK180 bounded inactive fixed UDP filtering candidate: REQ-180: pure UdpBlockCandidate, new tests, root registrations, source105 audit and external docs; working SDK82 without changing old81SDK/83 frozen package.; verified: source-only: 17 unit tests, 4 QA models, 11 builder tests, no skips. Ruff/format/root PS and Bash syntax/210links/source105/exact root delta/frozen83/history pass. Cold after-import data operations audit0, resource traps0, separate7synthetic challenges; canonical e86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. No native/installed/fullroot/fullVPN acceptance.; gate: pass
+- Covers: REQ-180
 

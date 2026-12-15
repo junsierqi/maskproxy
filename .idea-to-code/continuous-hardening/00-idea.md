@@ -1278246,6 +1278246,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278297,31 +1278298,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK179 preserved preflight failures and native owner readiness timeout; independent readonly exact-key observer succeeded, filter/sublayer absent. Need bounded phase diagnostics, no timeout relaxation. TASK178 installed dev21 accepted and committed3ce2db7. MB4 remains incomplete; original WFP6empty7durable tests have no actual traffic filters.
+- Trigger: Accepted TASK179 actual fixed native filter/packet feasibility committed43c9dfe; production SDK has only empty WFP contracts, not typed bounded filter input. Complete this prerequisite before native/durable production execution.
 - Constraints:
-  - Preserve all103 current sources,83 frozen dev21 inputs,old archives and92Windows41Linux protections. No SDK/controller/rootcheck edits, no local native execution or old169 resource adoption/reboot.
-  - Only wholly owned private fixture executables plus exact Linux99 UDP test endpoint; WFP dynamic objects in their original session. No delete-by-key/adoption/global rules, route/address/DNS/driver changes or production activation.
+  - Preserve all81existingSDK and83dev21 frozen inputs, old copied archives/receipts/guards. Newmodule+test, exactlyone registration per root script; source105 differs from179source103 only those2rootinsertions and2newfiles.
+  - No filesystem/nativeDLL/socket/process/journal call during candidate construction/serialization/parse, no ownership/execution authority, no SDKoldmodule/metadata/controller/capsule/worker/schema changes or localnative.
 - Planned Scope:
-  - Required Now: TASK179 REQ179 native C fixed UDP block at ALE_AUTH_CONNECT_V4 with application ID plus UDP/remoteIPv4/port conditions; normal original engine close and forced original Job then independent exact-key absence; independent Linux sequence and unrelated application control.
-  - Deferred: Production durable filter writer/capsule, kill-switch semantics, existing-flow revocation, IPv6, core/controller integration and fullVPN/MB4 completion.
-  - What READY Will Cover: Twelve QA/C/build/audit/externaldocs files including immutable build records1/2/3 and provisional/final audit records, exclusive compiler output and fresh private host fixtures; no frozen source edits.
+  - Required Now: TASK180 REQ180 frozen dataclass UdpBlockCandidate with exact Windows lexical application path/expectedSHA256/canonicalunicastIPv4/intport, fixed dynamic BLOCK/ALE_AUTH_CONNECT_V4/UDP17/fourconditions/flags0/no-provider; strict canonicalJSON <=4096 and detached values.
+  - Deferred: Actual filter executor/approval targetpins/originalownership/journal/durableworker/capsule/package/nativeacceptance/globalkill-switch/controller/fullVPN/IPv6.
+  - What READY Will Cover: Eleven newSDK/test/QA/audit/rootcheck/externaldoc files; no existing81SDK or frozenmetadata edits.
 - Options Considered:
-  - Option A: Infer filtering from empty-session closure or successful UDP/TLS; rejected because no packet decision was exercised.
-  - Option B: Apply broad host kill-switch or infer ownership from filter UUID; rejected unrelated-service risk and absence of production integration.
-  - Option C: Fixed app-path and exact test remote UDP endpoint, new sockets for ALE decisions, independent different private image control and peer sequence, normal/force lifecycle; selected.
+  - Option A: Expose arbitrary filter expressions/rawAppID blob/dynamic execution from JSON; rejected unbounded capability and ownership ambiguity.
+  - Option B: Extend old v1 empty-sublayer journal to accept filter candidate; rejected incompatible durable/native authorization and false activation.
+  - Option C: Separate inactive bounded typed candidate, reuse shared lexicalWindowsPath/strictJSON, strict no-effect negative/replay tests; selected.
 - Decision:
-  - Chosen option: C, scoped native filter feasibility before product integration.
-  - Decision reason: Microsoft dynamic-session object management supplies the original-session lifetime mechanism; actual traffic/observer evidence must challenge its use, while fixed app/endpoint limits effect scope.
-  - Rejected options: Weaker guards, broad filters, delete/adopt, actual packet claim from models, forced-to-zero or process exit inferred from saved PID.
-  - Unverified items: Actual Windows85 filter decision, original Job retirement/independent absence, unrelated-image control and strict Linux sequence are pending. Path application ID is not process-generation identity or immutable code proof. Dynamic removal is not a crash-safe global kill-switch.
+  - Chosen option: C, explicit data prerequisite with fixed policy and no authority.
+  - Decision reason: Encodes only the actually tested4condition subset, keeps bytehash/path expectations separate from BFE path identity and actualpins, preserves old schema and public activation gate.
+  - Rejected options: Callerfilterflags/layers/actions/protocols, implicitnativeprobe/approval, hash-as-physicalproof or journaladoption, frozen83 input edits and generic framework.
+  - Unverified items: Newmodule/tests/sourceaudit not yet executed; native executor, target ownership, journal integration/fullVPN remain unverified.
   - Decision adequacy:
-    - Alternatives checked: Existing169/170 C compiler/originalJob/peer framework,172/177 fixed approved QA bootstrap,178 current81 installed inputs,145 WFP headers and exact dynamic sublayer lifetime; Microsoft FwpmFilterAdd0/ALE/Object Management/application ID docs.
-    - Why selected path is better under current constraints: Native C uses pinned SDK ABI, narrowly scoped fixture-only packet effect, no new product native executor or dependency upgrade.
-    - Not-proven-optimal boundary: Dynamic filter disappearance can remove blocking on owner death; no fail-closed systemwide kill-switch claim or production activation permission.
+    - Alternatives checked: windows_finite_address.py frozenpurecandidate/strictcanonical replay pattern; private_storage.local_windows_path lexicalonly helper; json_contract.decode_json duplicate/depth/type guard; oldWfpJournalvalidate_intent fixedempty schema;179 nativeC4condition/provenance.
+    - Why selected path is better under current constraints: Smallresponsibility module and tests using existing sharedhelpers without rewriting frozen SDK or introducing network APIs.
+    - Not-proven-optimal boundary: Candidate bytes, expectedhash/path and equality do not prove private ACL/filecontent/process identity, nativeAppID, durableintent or cleanup authority.
 - Verification Plan:
-  - Source-only: Exact103/83/history/compiler/headers/libs/import checks, generated original parent/peer AST and schema/bounds/negative models, Ruff and docslinks.
-  - Fixture-only: No localnative; Windows85 original atomicJob owns exact private executable/filter/session/sockets, normal and force cohorts with bounded observer/different-image control; Linux99 original peer exact expected9 sequence; old92_41 finally and original coordinator0.
-- Required User Input: none; existing host-control/test authorization applies within narrow owned fixtures.
+  - Source-only: Newbehavior/type/subclass/tamper/path/Unicode/JSON/schema/canonical/bounds/detached replay/noeffect tests, oldempty-journal rejection, scoped Ruff/format, rootPS/Bash syntax, builder11, source105/frozen83/history and doclinks/indexbytes.
+  - Fixture-only: No new hostnative acceptance;179 unchanged actual fixture remains historical. New data operations audited afterimports with filesystem/DLL/socket/process/storage attempts0.
+- Required User Input: none; inactive prerequisite within authorized MB4.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278900,6 +1278901,13 @@ TASK179 scope correction: Preserve original179build record and copied C/exe. Add
 TASK179 second correction: Actual v2 progress reaches blocked-probes, peer independently3 baseline packets, originalforcedJob/codeNone and separate exact-key absence proved. Blocking suboperation remains unconfirmed; do not guess syscall. Native new sockets nonblocking via FIONBIO, sendonce, select200ms and recvfromonce with exact source; no connect/retry/queue. Keep immediateWSAEACCES, incompleteWSAEWOULDBLOCK and noechoTimeout as distinct facts, only independentpeer9/control/after establishes scoped absence. Preserve original10s/16384/output12stage limits and all old source103/frozen83/92_41. Add immutable v3build without altering1/2.
 
 TASK179 receipt correction: Provisional678c39d8b5 normal/force peer9 each passed but mode-derived job_terminated cannot represent actual property. Preserve provisionalaudit and add immutable task179-filter-audit-v2.json; actual original attributes normal_job_closed/exit_code/job_terminated/job_empty_before_close/closed/exit_confirmed/job_drained, strict generated negative models and fresh actualcohort. Same v3C/build/bounds and original10s/16384/12stage/peer9/observer/10383/92_41. No claim forceclose uniquely caused C kernel termination: stdin closes first, terminal engineclose unconfirmed.
+
+### REQ-180 / MB-4 inactive bounded fixed UDP block candidate
+Implement UdpBlockCandidate frozen/slots/reprFalse with exactstr application_path/sha256/remoteIPv4 and exactint port. Reuse local_windows_path lexically (no pathprobe), require canonical Windows spelling, <=512characters/safeUTF8/.exe suffix; lowercase nonzero64hex expectedhash, canonical unicast IPv4 excluding unspecified/loopback/linklocal/multicast/reserved and 0/8, port1..65535 no bool. Fixedv1/kindcandidate/layerALEAUTHCONNECTV4/actionblock/protocol17/condition_count4/dynamicTrue/filterflags0/providerNone, no callerexpressions or nativeAppID bytes. Input expectation data is not privatepath/hashverification/ownership/nativeexecution authority. No UUID/PID/clock/lookup/native/file/process/socket/journal during data operations.
+Canonical ensureASCII/sorted/compact JSON <=4096 exactbytes; strict shareddecoder rejects duplicate/unknown/missing/type/depth/nonnormal encoding/noncanonical bytes. Constructor and eachoutput revalidate, reject subclasses/forgedtamper withoutinputecho; detachedvalue structures, exactroundtrip and oldemptyWfpJournalrefusesnewintentwithoutmutation. No new journaldurable schema/capsule/controller/package/nativewriter activation.
+Eleven scoped files, meaningful new tests and rootregistrations onceeach, sourceQA no-effect audit and strictconsumer negatives,105sources equals179103 except2exactrootinsertions plus2newfiles; old81SDK and83frozen inputs/copiedhistoricalarchives remain exact. RootCMake structure unchanged. Builder11/Ruff/format/rootPSBashsyntax/docslinks/sourcehash/checkpoint/localcommit. NewworkingSDK82 not packaged/nativeaccepted; no native packet/globalkill-switch/IPv6/fullVPN/MB4 completion claim.
+
+| REQ-180 | Fixed bounded filter data contract | Typed4condition candidate canonical4096 replay | No arbitrarynativepolicy or authority | Elevenfiles/2newSDKtestsources | SharedlexicalJSONhelpers | Type/path/hash/schema/tamper/sideeffects refuse |512pathchars/4096bytes/depth16 | Old81SDK83frozen/history exact | No native resources created | No journal migration/adoption | Meaningful source/noeffect tests | Inactive source notfullVPN | source-only |
 ## Design
 
 
@@ -1279023,6 +1279031,8 @@ Correction: new immutable second build record, fixed at-most12 public stage mark
 Second correction: NonblockingFIONBIO for all fresh UDP probes; one sendto, select200ms/recvfromonce, exact reply source. No connect or retry. Separate denied/incomplete/noecho facts and exact sum3, actualpeer9 and control mandatory. Third immutable build, previous two preserved. Fixed dynamic WFP rule, progress/10s/16384/Job/source/guard bounds unchanged.
 
 Receipt correction: capture actual originalJob fields via fixed helper, do not derive APIcalled frommode. OriginalAPI always TerminateJobObject onclose, observedzero+emptybeforeclose establishes normal independently. Forcepath has no terminalengine witness; stdinEOF mayrace. Preserve provisionalaudit and new finalv2, no C/buildchange.
+
+TASK180/REQ180 inactive UdpBlockCandidate follows FiniteIpv4Address frozen data pattern, reuses lexical local_windows_path and strict decode_json. Four input fields exact types/path<=512 canonicalWindows .exe safeUTF8/hashlowernonzero64/IPv4canonicalunicast/portint; fixedkind/layer/action/protocol17/conditions4/dynamicTrue/flags0/providerNone. JSON sortedcompactensureASCII<=4096 exactreplay, constructor/output revalidate/classidentity/tamperreject/detacheddict. NoNativeIO/approval/ownership; dataexpectations notpins/processidentity/AppIDverification. Existing WfpJournal empty schema rejects candidate; no oldSDK/capsule/controller/package changes. SourceQA audits operationeffects afterimports and malformed consumers; newSDK82/current105 vsold81frozen83 exact except2rootregistrations/new2sources, archiveproof179historical. Rootsyntax/builder11/Ruff/format/doclinks/indexbytes/localcommit. No newnativepacket/fullVPN/globalkill-switch/IPv6 claim.
 ## Implementation Plan
 
 
@@ -1307660,3 +1307670,39 @@ Done Criteria:
 Planned Verification:
 - source-only: python qa_task179_filter_native.py --self-test; --build with pinned compiler/SDK/imports and no localnative; scoped Ruff/format/generatedAST/docslinks/old10383history/indexbytes.
 - fixture-only: original Windows85 native Job/session/filter/socket and Linux99 peer normal+forced cases, unrelatedimage control, original BFEobserver/keyabsence/closure and92_41finally; coordinator0 required.
+
+### TASK-180: Stage bounded inactive application UDP block intent
+Covers: REQ-180
+Gate Status: READY
+Files:
+- clients/desktop/maskproxy_device/windows_wfp_udp_intent.py
+- clients/desktop/test_windows_wfp_udp_intent.py
+- scripts/check.ps1
+- scripts/check.sh
+- .idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py
+- .idea-to-code/continuous-hardening/artifacts/task180-filter-intent-audit.json
+- docs/windows-wfp-udp-intent.md
+- docs/device-client.md
+- docs/development.md
+- docs/security.md
+- docs/windows-network-execution.md
+Execution Details:
+- Implement frozenpurecandidate and meaningful tests using existinglexicalWindowsPath/strictJSON helpers; fixed4condition policy only, no execution/ownership authority.
+- Registertest once per rootscript, pin179sources and frozen83/history, source105 only2rootinsertions+2newfiles; QA no-effect/auditconsumer negatives and actualparse/replay tests.
+- Run targetedsource/root syntax/builder/Ruff/format/docs checks, distinguish working82 frominstalled81, review andfocusedlocalcommit thencontinueintegration.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify windows_finite_address.py data-only frozen/canonical replay; private_storage.local_windows_path lexical helper and json_contract.decode_json strictduplicate/depth; windows_wfp_journal.validate_intent empty schema;179C fixed4condition. Test actualsharedhelpers rather than newpathframework.
+- Assumption Handling: Verify suppliedpath/hash notobservedfile/pins/nativeAppID/processidentity/ownership; candidate cannot execute/adopt/delete. WorkingSDK82 notoldinstalled81 ornewpackage.
+- Scope Boundary: Verify elevenfiles only, noexisting81SDK or83frozeninput edit; exactlyone newtest registration per rootscript. NoCLI/controller/runtime/capsule/journal schema/dependency/native changes.
+- Real Path / Mock Policy: Verify realcandidate constructor/serialization/parser andsharedhelpers, oldemptyjournal rejection; operationaudithook afterimports plus trap filesystem/DLL/socket/process/storage APIs. No nativefakepass or borrowed179packetacceptance.
+- Regression Surface: Test expected/invalidtypes bool/subclass/tamper/Unicode/path/ADS/UNC/devices/hash/IPv4/ports, exactJSONschema/duplicates/noncanonical/bounds/depth/detachedvalue/noeffect; source105 andold81frozen83archives, rootPS/Bashsyntax, builder11.
+- Security/Safety Notes: Verify no inputecho/reprpaths, no implicitfileprobe/DNS/clock/PID/UUID/keylookup/nativecalls/durablechanges; expectedhashandpath treateduntrusteddata. No privatecontexts/newhosteffects or localnative.
+- Shortcut Risk Check: Verify constructor/output revalidation andexactcanonicalbytes, no permissivegenericfilterdict/subclass/coercion/forwardslashnormalization; no rawAppIDexecution, no sameintent-as-ownership, no oldjournal widening or securityassertion relaxation.
+- Reviewer Must Verify: Verify Implementation Quality Contract andsmaller separatepuremodule usingexistinglexicalJSON helpers over genericexecutor/schema migration; meaningfulnegatives/noeffects/source105/frozen83/provenance/rootregistrations/docs/current-source-vs-installed boundary andlocalcommit.
+Done Criteria:
+- Newpurecandidate typed/canonical4096/detachedreplay and malformed/path/type/tamper/noeffect cases pass; oldemptyjournal rejects andno native/file/socket/process/storage calls.
+- NewworkingSDK82/source105; old81SDK/83frozen inputs/history exact except2authorizedroot registrations inselectedsource map; no old SDK or metadata changes.
+- Rootsyntax/builder11/Ruff/format/docs/sourceaudit pass, ledger/review/localcommit preserves dataonly/nativeunverified/fullVPN limits.
+Planned Verification:
+- source-only: python clients/desktop/test_windows_wfp_udp_intent.py; python .idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py --self-test; python scripts/build_desktop_test.py; scopedRuff/format/rootPSBashsyntax/source105/frozen83/history/docslinks/indexbytes.
+- source-only: operationaudithookafterimports plus explicittrap mocks prove intended dataonly paths, realsharedlexical/JSON helpers andoldjournal refusal; no hostnative orpacket acceptance.

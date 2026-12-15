@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T09:06:59+00:00",
+  "updated_at_utc": "2026-12-15T09:26:53+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r888-20261215090152",
-  "exploration_output_plan_revision": 888,
-  "exploration_output_at_utc": "2026-12-15T09:01:52+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+  "exploration_output_plan_revision": 892,
+  "exploration_output_at_utc": "2026-12-15T09:12:09+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r888-20261215090153",
-  "ready_task_output_plan_revision": 888,
-  "ready_task_output_at_utc": "2026-12-15T09:01:53+00:00",
-  "current_focus": "MB4 Windows ownership and integrated lifecycle incomplete",
-  "next_gate": "Native QA packet feasibility scoped acceptance passed; production filter execution/durable integration and fullVPN activation remain gated",
+  "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+  "ready_task_output_plan_revision": 892,
+  "ready_task_output_at_utc": "2026-12-15T09:12:09+00:00",
+  "current_focus": "MB4 integrated Windows lifecycle remains incomplete",
+  "next_gate": "Inactive data contract scoped acceptance passed; production/native/durable filter integration and fullVPN remain unverified",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2129,6 +2129,18 @@
       "covers": [
         "REQ-179"
       ]
+    },
+    {
+      "name": "TASK180 bounded inactive fixed UDP filtering candidate",
+      "timestamp_utc": "2026-12-15T09:26:53+00:00",
+      "event_sequence": 2991,
+      "delivered": "REQ-180: pure UdpBlockCandidate, new tests, root registrations, source105 audit and external docs; working SDK82 without changing old81SDK/83 frozen package.",
+      "verified": "source-only: 17 unit tests, 4 QA models, 11 builder tests, no skips. Ruff/format/root PS and Bash syntax/210links/source105/exact root delta/frozen83/history pass. Cold after-import data operations audit0, resource traps0, separate7synthetic challenges; canonical e86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. No native/installed/fullroot/fullVPN acceptance.",
+      "next": "Commit reviewed source milestone locally, then check POSIX root launch portability and continue fixed filter ownership/execution integration; preserve frozen archives and public Windows gate.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-180"
+      ]
     }
   ],
   "blocks": [
@@ -3407,10 +3419,17 @@
       "type": "nonfunctional",
       "created_at_utc": "2026-12-15T08:32:09+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-180",
+      "description": "MB4 inactive pure fixed dynamic WFP app-path UDP IPv4 block candidate: exact immutable targetpath/hash/remote/port, fixed4conditions/actionBLOCK/layer/protocol/dynamicflags, <=4096 canonical strictJSON replay with no filesystem/DLL/socket/process/journal calls or execution/adoption authority. Reuse existing lexical Windows path and strictJSON helpers; negative tamper/subclass/type/path/encoding/schema/bounds/noeffect tests and rootcheck registration. Old81SDK/83frozen/archive history exact; only2rootcheck registrations plus newmodule/test produce source105. No native/durableworker/controller/package/globalkill-switch/fullVPN acceptance.",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T09:10:26+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 888,
-  "event_sequence": 2971,
+  "plan_revision": 892,
+  "event_sequence": 2992,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6007,6 +6026,16 @@
           "REQ-179"
         ],
         "plan_revision": 888
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:12:07+00:00",
+        "event_sequence": 2974,
+        "role": "planner",
+        "evidence": "Planned TASK-180 REQ-180 requirements/acceptance matrix and implementation plan, same-agent mode/no separate supervisor/subagents. Native179 committed43c9dfe proves only fixedfixture; SDKemptyWFP lacks boundedcandidate. Elevenfiles newpuremodule/test/sharedlexicalJSON reuse, fixed4condition typed intent4096/path512, noIO/ownership/nativeapproval; rootregistrations onceeach/source105 versusold103 only2roots+2newfiles, all81SDK/83frozen/history preserved. Existing FiniteIpv4Address/local_windows_path/decode_json/WfpJournalempty patterns. Plannedcommands newunittests/QAauditednoeffect/oldjournalnegative/builder11/Ruff/format/rootPSBashsyntax/docs/source/index/localcommit. Stronginvalidtype/path/Unicode/schema/subclass/tamper/canonical/detached negatives; no package/native/controller/globalkill-switch/fullVPN claim.",
+        "covers": [
+          "REQ-180"
+        ],
+        "plan_revision": 892
       }
     ],
     "implementer": [
@@ -8040,6 +8069,16 @@
           "REQ-179"
         ],
         "plan_revision": 888
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:26:21+00:00",
+        "event_sequence": 2988,
+        "role": "implementer",
+        "evidence": "Implemented eleven scoped files for TASK-180 REQ-180. READY_TASK_OUTPUT_ID continuous-hardening-r892-20261215091209; PRE_EDIT_OK_ID continuous-hardening-preedit-r892-20261215092436. New clients/desktop/maskproxy_device/windows_wfp_udp_intent.py and test_windows_wfp_udp_intent.py, exactlyone rootregistration each, qa_task180_filter_intent.py/sourceaudit and five docs. Guarded apply IDs continuous-hardening-guarded-apply-r892-20261215091628, continuous-hardening-guarded-apply-r892-20261215092133 and continuous-hardening-guarded-apply-r892-20261215092436 cover all tracked edits; ignored generated QA/receipt use current scoped guard. Fixed4condition/canonical4096/path512+UTF16component bounds, strict types/subclass/forged/tamper/detached behavior, no operations/ownership authority and unchanged oldjournal. WorkingSDK82/source105, old81SDK/83frozen exact; no metadata/controller/native activation changes.",
+        "covers": [
+          "REQ-180"
+        ],
+        "plan_revision": 892
       }
     ],
     "validator": [
@@ -9862,6 +9901,16 @@
           "REQ-179"
         ],
         "plan_revision": 888
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:26:22+00:00",
+        "event_sequence": 2989,
+        "role": "validator",
+        "evidence": "Validated TASK-180 REQ-180 with commands python clients/desktop/test_windows_wfp_udp_intent.py (17), python .idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py --self-test and default (4), python scripts/build_desktop_test.py (11), scoped Ruff check/format, PowerShell Parser and bash -n scripts/check.sh. No skips. python build/task180-final-check.py verifies105sources/82working/old81SDK83frozen/archivecopies/exact2rootinsertions/rawlineendings/210doclinks. Actual coldafterimport data operations audit0, stat/lstat/resolve/exists/open/DLL/socket/Popen/SQLite traps0;7syntheticguards separate,8malformed/tamper/detached/oldemptyjournal rejects. Canonicale86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. QAc608550e757c2ffbfd461902675cdadda6af92348b2abba118cd72393328545f/auditdcd4b7ea0aea5fda237d99c71930e53af3db4e4325ef272efbdb715de47c324e. source-only, no installed/native/remote/fullroot/fullVPN claim.",
+        "covers": [
+          "REQ-180"
+        ],
+        "plan_revision": 892
       }
     ],
     "reviewer": [
@@ -11654,6 +11703,16 @@
           "REQ-179"
         ],
         "plan_revision": 888
+      },
+      {
+        "timestamp_utc": "2026-12-15T09:26:40+00:00",
+        "event_sequence": 2990,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-180 REQ-180 Implementation Quality Contract by same-agent review, no independent acceptance claimed. Considered the obvious better alternative: a smaller, simpler separate frozen data candidate reusing lexicalWindowsPath/strictJSON over a generic filter executor or migration of emptyjournal; selected that. Inspected source/test/rootdiff and docs: fixed4condition/BLOCK/v4/UDP17/dynamicflags0/providerNone, no arbitraryexpression/native call/ownership authority, strict canonical4096 and detachedvalues, class/type/forged/missingfield/tamper negatives. UTF16unit counting avoids lazycodec filesystem import. Cold operationaudits0 and explicitresource traps0, separate7synthetic challenges, oldjournal stillrefuses candidate. Source105 only2rootinsertions+2newfiles versus179103; old81SDK/83frozen/copiedarchives unchanged and runtimeJSON included ininventory. Alltrackedchanges guardedapply. Actual17/4/11checks/root syntax/210links pass; fullroot/installed/nativefilter/nativeownership/IPv6/globalkill-switch/fullVPN remain open. CurrentSDK82 notnewdev21archive, datahash/path notactualruntimeproof; commitfocus and continue MB4.",
+        "covers": [
+          "REQ-180"
+        ],
+        "plan_revision": 892
       }
     ],
     "closer": []
@@ -11661,22 +11720,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 2961,
+  "exploration_output_event_sequence": 2975,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 2962,
+  "ready_task_output_event_sequence": 2976,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r817-20261215031501",
-      "timestamp_utc": "2026-12-15T03:15:01+00:00",
-      "plan_revision": 817,
-      "event_sequence": 2730,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-168"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r821-20261215034409",
       "timestamp_utc": "2026-12-15T03:44:09+00:00",
@@ -11885,15 +11933,26 @@
         "TASK-179"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r892-20261215091209",
+      "timestamp_utc": "2026-12-15T09:12:09+00:00",
+      "plan_revision": 892,
+      "event_sequence": 2976,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-180"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-179",
-  "current_task_entered_at_utc": "2026-12-15T09:01:54+00:00",
-  "current_task_event_sequence": 2963,
-  "current_task_ready_output_id": "continuous-hardening-r888-20261215090153",
+  "current_task_id": "TASK-180",
+  "current_task_entered_at_utc": "2026-12-15T09:12:10+00:00",
+  "current_task_event_sequence": 2977,
+  "current_task_ready_output_id": "continuous-hardening-r892-20261215091209",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T09:06:59+00:00",
-  "current_task_closure_event_sequence": 2971,
+  "current_task_closed_at_utc": "2026-12-15T09:26:53+00:00",
+  "current_task_closure_event_sequence": 2992,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -13714,31 +13773,34 @@
       "event_sequence": 2971,
       "entry_event_sequence": 2963,
       "ready_task_output_id": "continuous-hardening-r888-20261215090153"
+    },
+    {
+      "task_id": "TASK-180",
+      "status": "verified",
+      "reason": "checkpoint TASK180 bounded inactive fixed UDP filtering candidate: REQ-180: pure UdpBlockCandidate, new tests, root registrations, source105 audit and external docs; working SDK82 without changing old81SDK/83 frozen package.",
+      "next": "Commit reviewed source milestone locally, then check POSIX root launch portability and continue fixed filter ownership/execution integration; preserve frozen archives and public Windows gate.",
+      "timestamp_utc": "2026-12-15T09:26:53+00:00",
+      "event_sequence": 2992,
+      "entry_event_sequence": 2977,
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r888-20261215090224",
-  "pre_edit_plan_revision": 888,
-  "pre_edit_at_utc": "2026-12-15T09:02:24+00:00",
-  "pre_edit_event_sequence": 2966,
-  "pre_edit_task_id": "TASK-179",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r892-20261215092436",
+  "pre_edit_plan_revision": 892,
+  "pre_edit_at_utc": "2026-12-15T09:24:36+00:00",
+  "pre_edit_event_sequence": 2986,
+  "pre_edit_task_id": "TASK-180",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task179_filter_native.py",
-    ".idea-to-code/continuous-hardening/artifacts/task179-filter-oracle.c",
-    ".idea-to-code/continuous-hardening/artifacts/task179-filter-build.json",
-    ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v2.json",
-    ".idea-to-code/continuous-hardening/artifacts/task179-filter-build-v3.json",
-    ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit.json",
-    ".idea-to-code/continuous-hardening/artifacts/task179-filter-audit-v2.json",
-    "docs/windows-wfp-filter-native.md",
-    "docs/device-client.md",
     "docs/development.md",
+    "docs/device-client.md",
     "docs/security.md",
-    "docs/windows-network-execution.md"
+    "docs/windows-network-execution.md",
+    "docs/windows-wfp-udp-intent.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r888-20261215090153",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r888-20261215090152",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r892-20261215091209",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -18557,6 +18619,104 @@
       "plan_revision": 888,
       "event_sequence": 2966,
       "at_utc": "2026-12-15T09:02:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r892-20261215091238",
+      "task_id": "TASK-180",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_intent.py",
+        "clients/desktop/test_windows_wfp_udp_intent.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py",
+        ".idea-to-code/continuous-hardening/artifacts/task180-filter-intent-audit.json",
+        "docs/windows-wfp-udp-intent.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+      "plan_revision": 892,
+      "event_sequence": 2980,
+      "at_utc": "2026-12-15T09:12:38+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r892-20261215091628",
+      "task_id": "TASK-180",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_intent.py",
+        "clients/desktop/test_windows_wfp_udp_intent.py",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+      "plan_revision": 892,
+      "event_sequence": 2981,
+      "at_utc": "2026-12-15T09:16:28+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r892-20261215091753",
+      "task_id": "TASK-180",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_intent.py",
+        "clients/desktop/test_windows_wfp_udp_intent.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py",
+        ".idea-to-code/continuous-hardening/artifacts/task180-filter-intent-audit.json",
+        "docs/windows-wfp-udp-intent.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+      "plan_revision": 892,
+      "event_sequence": 2983,
+      "at_utc": "2026-12-15T09:17:53+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r892-20261215092133",
+      "task_id": "TASK-180",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_intent.py",
+        "clients/desktop/test_windows_wfp_udp_intent.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+      "plan_revision": 892,
+      "event_sequence": 2984,
+      "at_utc": "2026-12-15T09:21:33+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r892-20261215092436",
+      "task_id": "TASK-180",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md",
+        "docs/windows-wfp-udp-intent.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+      "plan_revision": 892,
+      "event_sequence": 2986,
+      "at_utc": "2026-12-15T09:24:36+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -18576,6 +18736,65 @@
       "plan_revision": 479,
       "event_sequence": 1575,
       "at_utc": "2026-12-13T17:15:31+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r892-20261215091628",
+      "task_id": "TASK-180",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_intent.py",
+        "clients/desktop/test_windows_wfp_udp_intent.py",
+        "scripts/check.ps1",
+        "scripts/check.sh"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task180-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r892-20261215091628",
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+      "plan_revision": 892,
+      "event_sequence": 2982,
+      "at_utc": "2026-12-15T09:16:28+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r892-20261215092133",
+      "task_id": "TASK-180",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_intent.py",
+        "clients/desktop/test_windows_wfp_udp_intent.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task180-plan\\revalidate.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r892-20261215092133",
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+      "plan_revision": 892,
+      "event_sequence": 2985,
+      "at_utc": "2026-12-15T09:21:33+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r892-20261215092436",
+      "task_id": "TASK-180",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md",
+        "docs/windows-wfp-udp-intent.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task180-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r892-20261215092436",
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
+      "plan_revision": 892,
+      "event_sequence": 2987,
+      "at_utc": "2026-12-15T09:24:36+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -22938,6 +23157,29 @@
       "exploration_output_id": "continuous-hardening-explore-r888-20261215090152",
       "event_sequence": 2965,
       "acquired_at_utc": "2026-12-15T09:02:23+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r892-20261215091237",
+      "owner": "agent",
+      "task_id": "TASK-180",
+      "files": [
+        "clients/desktop/maskproxy_device/windows_wfp_udp_intent.py",
+        "clients/desktop/test_windows_wfp_udp_intent.py",
+        "scripts/check.ps1",
+        "scripts/check.sh",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task180_filter_intent.py",
+        ".idea-to-code/continuous-hardening/artifacts/task180-filter-intent-audit.json",
+        "docs/windows-wfp-udp-intent.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/windows-network-execution.md"
+      ],
+      "plan_revision": 892,
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "event_sequence": 2979,
+      "acquired_at_utc": "2026-12-15T09:12:37+00:00"
     }
   ],
   "delegation_records": [
@@ -24006,6 +24248,16 @@
       "plan_revision": 885,
       "event_sequence": 2958,
       "recorded_at_utc": "2026-12-15T09:01:11+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r888-20261215091025",
+      "classification": "new-related-scope",
+      "summary": "TASK180 stage bounded pure fixed application UDP block intent",
+      "rationale": "Accepted native179 proof is a fixed QA fixture; SDK has only empty WFP journal/worker contracts and no bounded typed4condition filter intent. Need explicit data contract before any durable/native production integration; do not accept arbitrary filter expressions or treat data/hash/path as ownership.",
+      "action": "Plan new inactive SDK module/test, exact rootcheck registrations, QA/source105 audit and external docs. Preserve81oldSDK/83frozen inputs; only2rootcheck insertion deltas allowed. No package/controller/native operation or oldjournal schema changes, keep production gate.",
+      "plan_revision": 888,
+      "event_sequence": 2972,
+      "recorded_at_utc": "2026-12-15T09:10:25+00:00"
     }
   ],
   "scope_override_records": [
@@ -24921,7 +25173,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r888-20261215090222",
+  "visible_output_id": "continuous-hardening-visible-r892-20261215091236",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -27848,6 +28100,20 @@
       "at_utc": "2026-12-15T09:02:22+00:00",
       "assistant_body_sha256": "522af8bbaf589976ad353d2162a9d1bec76cfe87c69d668c242d7577589846d9",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r892-20261215091236",
+      "task_id": "TASK-180",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "17055460943c727e0735b770048e085f2071805e3915def4761780275ef225e4",
+      "ready_task_output_id": "continuous-hardening-r892-20261215091209",
+      "exploration_output_id": "continuous-hardening-explore-r892-20261215091209",
+      "plan_revision": 892,
+      "event_sequence": 2978,
+      "at_utc": "2026-12-15T09:12:36+00:00",
+      "assistant_body_sha256": "16a8edd50447a8e05342a4a8e65b20e57cae3e18db9ac3951d410abdb77930cf",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -28117,9 +28383,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T09:01:50+00:00",
-  "master_backlog_plan_revision": 888,
-  "master_backlog_event_sequence": 2959,
+  "master_backlog_synced_at_utc": "2026-12-15T09:12:06+00:00",
+  "master_backlog_plan_revision": 892,
+  "master_backlog_event_sequence": 2973,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -29614,6 +29880,17 @@
         "REQ-179"
       ],
       "plan_revision": 885
+    },
+    {
+      "timestamp_utc": "2026-12-15T09:25:35+00:00",
+      "id": "V-TASK180-SOURCE",
+      "kind": "V",
+      "kind_label": "validation",
+      "text": "Source-only accepted UdpBlockCandidate:17unit/4QA/11builder models0skips, Ruff/format and rootPS/Bashsyntax pass, canonicale86200e6a2193b2f7174274126aecc73b22af51b032673635d18729f4e6cae3b. Coldafterimports actualoperation audit0, separate7syntheticguardchallenges,8malformedrefusals/tamper/detached/oldemptyjournalrefusal. Added missing-attribute/forgedobject stable rejection and UTF16component count without codecimport. NewworkingSDK82/current105, old81SDK/83frozen/currentcopies/archives exact; only2rootregistrations plusnewmodule/test. QAinitial .py-only inventory wrongly omitted existing runtimeJSON, corrected fullmanifest inventory without loweringcounts; B018 lint fixed before acceptance. QA c608550e757c2ffbfd461902675cdadda6af92348b2abba118cd72393328545f/audit dcd4b7ea0aea5fda237d99c71930e53af3db4e4325ef272efbdb715de47c324e. No native/package/fullroot/fullVPN acceptance;179 stays historical.",
+      "covers": [
+        "REQ-180"
+      ],
+      "plan_revision": 892
     }
   ],
   "pending_plan_update_sections": [],
@@ -30151,8 +30428,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "e8fa61b5f7a7737c34de187cab3b8d48b3dc9218ca5c1741594180b43bab57f9",
-  "ready_task_output_plan_fingerprint": "e8fa61b5f7a7737c34de187cab3b8d48b3dc9218ca5c1741594180b43bab57f9",
+  "exploration_output_plan_fingerprint": "6f5e7b6594c56300ae8b6f69aff71029405cf427d217418395241236b1cc21c4",
+  "ready_task_output_plan_fingerprint": "6f5e7b6594c56300ae8b6f69aff71029405cf427d217418395241236b1cc21c4",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",
