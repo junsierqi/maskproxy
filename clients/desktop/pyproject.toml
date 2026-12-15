@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "maskproxy-device"
-version = "0.1.0.dev21"
+version = "0.1.0.dev22"
 description = "Protected device registration and approved OpenVPN control for Maskproxy"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -25,3 +25,4 @@ include-package-data = false
 
 [tool.setuptools.package-data]
 maskproxy_device = ["openvpn-windows-amd64.json"]
+# Development source: dev22 fixed UDP data and owned runtime staging

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 incomplete; real new stage component accepted, package84/durable/filter/controller full lifecycle stillrequired.
-- Next gate: Concrete package/source lineage anddurable ownedtarget contract before controller/filter activation.
+- Current focus: MB-4 installed84 then durable owned target/filter/controller/recovery remains incomplete
+- Next gate: Scoped TASK187 source-only build accepted; installed84/fullVPN pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-186 REQ-186 requirements and acceptance matrix refined, same-agent/no separate supervisor/subagent. Preliminaryactual normal/abort passed; preserve9f1a8623audit/scripts, addreadonly observer foractualcore/channel state beforeeach original21Pin.close withoriginalmethodonce/finallyrestore, exactrecords andactualgenerated observer negatives, finalv2audit. Source111/SDK84/frozen83 unchanged; QAinstrumented order proof notuninstrumented/global/fullVPN claim. | REQ-186 |
-| Implementer | Implemented six scoped QA/two-audit/docs files TASK-186 REQ-186. READY_TASK_OUTPUT_ID continuous-hardening-r923-20261215115041; PRE_EDIT_OK_ID continuous-hardening-preedit-r923-20261215115903; ignoredQA/v2artifact within full15115112 guard. Tracked docs guarded-apply; originalsource111/SDK84/frozen83 unchanged. Actual correctinstalled originalchild/channel andstagedone RuntimeStage, normalresume1/0EOF versusabortnoresume/None, readonly184CJob. Directobserver records beforeeach21originalPin.close, delegatesonce/restoresclassfinally; boundary marker retainsbasepins forunknown partialresources andno retries. Preliminary81e1audit/scripts preserved; finalec596d356f coordinator0/auditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. | REQ-186 |
-| Validator | Validated TASK-186 REQ-186 source-only: sevenQA models including actualgenerated fact/cleanup/Pinobserver definitions; unknownclose flags refuse retry, unsafe core/channel states prevent originalPin.close. Ruff check/format andfinal-check source111/SDK84/frozen83/history/reusedCbuild-exe-import-tools/actualscripts/preliminary/scripts/docs126links pass. fixture-only: actual approved85 finalec596d356f normal/abort coordinator0; normal originalResumeReceipt1/357byteversion/0EOF/normal/emptybeforeclose versusabortnoresume/None/noEOF/normalFalse/emptyFalse. Actualcore/CJobs allclosed/drained; originalchannelclosed, beforeeach21Pin.close directfourtrueflags, then21internal+94basepins closed percase, profile-negative0targetprobes. Eachcopy7448407/123freechecks/min2133098496-2125205504, readonlyC1424bytes/AppIDcontrast. Old92_41before/eachafter/finally bothcohorts exact; finalauditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. Stagedone+installed81 notinstalled84/fullVPN. | REQ-186 |
-| Reviewer | TASK-186 REQ-186 Implementation Quality Contract: same-agent review of complete actualparent source/typedrecords/models/nativeartifact lineage/docs. Considered the obvious better alternative: a smaller, simpler actual normal/abort lifecycle test instead of activating filters; selected. Correct installed exactclasses forcore/channel andnormalpredicate versusseparatebootstrap Ctype avoids falsecompletion. Originalheld identity/currentSID/freshcopypath andResumeReceipt tested; abortNone/no resume notmanufactured0. Preliminaryorder source/endstate correlation explicitlylimited, refreshedplan/v2directobserver samples allfour actualcore/channel retirement fields beforeeachoriginalPin.close; guardsunsafeorderbeforeclose, delegatesoriginal once/restoresclassmethod, no child manipulation orproduct edit. Thisis explicitQA instrumentation, notuninstrumented timing/globalOS audit. Source111/SDK84/frozen83/history/old92_41 allpreserved; newprivatefiles retained andnoPID/path/keyadoption orunknownretries. PublicWindowsgate unchanged; device/accounting/tunnel/routes/DNS/durable/installed84/fullVPN remain open. First localgeneratedcleanup model omitted require, corrected actualdependency before native execution, no remote failedcohort. Scoped localcommit then assess SDK84 packaging/version lineage anddurable ownedtarget/filter integration. | REQ-186 |
+| Planner | TASK-187 REQ-187 requirements andacceptance matrix, same-agent/no separate supervisor/subagent. DeliberatecurrentREADME/pyproject advance todev22 only; old81SDK andfrozen83copies/archives immutable. Preservecode111 andadd7metadata/rootproducer/requirements inputs toselected118; actualnew86-input PEP517 withpinnedexistingtools, strictwheel89/sdist94verify andfreeze. No SDK/controller/deps/builder edit, remote/install/native/publish/fullVPN claim; installeddev22next. | REQ-187 |
+| Implementer | Implemented nine scoped files for REQ-187/TASK-187: metadata2 only to dev22, coherent SDK84 README, ignored QA plus three create-only source/build/audit receipts, and three external docs. READY_TASK_OUTPUT_ID continuous-hardening-r927-20261215121153; PRE_EDIT_OK_ID continuous-hardening-preedit-r927-20261215122425. Guarded metadata/docs patches; ignored QA native tool inside approved scope. Exact111 unchanged plus seven explicit controls gives118; 86 package inputs frozen after original builder0. Original coordinator61896 observed0; no native/remote/install/publish. Ruff formatting correction before build; four models pass. No separate supervisor or subagent; installed84/durable/fullVPN pending. | REQ-187 |
+| Validator | Validated REQ-187/TASK-187 source-only: original qa_task187_package_build.py --build and coordinator61896 exit0, four provenance models no skips; frozen verifier plus build/task187-plan/final_check.py verify copied86/source118/SDK84, wheel89/sdist94 exact hashes, original executed QA/intent/tool context and eight historical archive pairs. Commands scripts/build_desktop_test.py 11 tests and scripts/check_entry_test.py five tests pass, Ruff check/format four files pass. Wrong version/new payload and renamed real old wheel refuse; metadata dependency drift refuses. Original artifacts/task187-build.json and task187-package-build-audit.json retained; no new install/native/fullVPN/publication claims. | REQ-187 |
+| Reviewer | REQ-187/TASK-187 Implementation Quality Contract same-agent review: user wants monitored completion with local checkpoints; source-only build milestone fits nine files without SDK/root/builder/dependency drift. Considered the obvious better alternative: a smaller, simpler metadata-only coherent release using the unchanged strict builder, selected over generic builder changes or physical package moves. Accepted exact raw/parsed metadata version only, SDK84/copied86/member89_94, expanded118 preserves111 and separately adds producer inputs; no whole-repo freeze claim. Real renamed old wheel/new label and dependency drift are refused. Frozen old83 copies/archives and current81SDK preserved; old current metadata guards intentionally refuse rather than being weakened. Four/11/five models, actual builder0/original coordinator0, final provenance and126 links support task scope. No delegation or independent review claimed. Native169 unknown preserved; no runtime execution/install/network/publish. Remaining installed84, durable ownership/filter/controller/routes/DNS/recovery/fullVPN stay open. Workflow finding: distinguish old selected maps from separately checked producer controls; now explicit118. Local commit next then isolated installation task. | REQ-187 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -16741,4 +16741,96 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-186 actual RuntimeStage original resource lifetime: Actual normal/abort staged RuntimeStage with installed original child/channel classes, tokenprofile negative, readonly AppID, direct perPin retirement observations, QA/docs andpreserved preliminaryevidence. Product source111/SDK84/frozen83 unchanged.; verified: source-only: sevenQA/Ruff/provenance/source111/frozen83/history/exact bothcohort scripts/docs126links pass. fixture-only: finalec596d356f coordinator0 normalresume1/0EOF versusabortnoresume/None, each21directpreclosechecks and21internal+94basepins closed, old92_41before/eachafter/finally exact. Auditab7a3eba2d73d559dfee4e8903c6ee3ddf346c9ca88c0b2af3204fbe06f1b3ae. No installed84/filter/fullVPN acceptance.; gate: pass
 - Covers: REQ-186
+
+### 2026-12-15T12:11:45+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r923-20261215121145: same-scope Continue MB4 distinct dev22 SDK84 package andproducer provenance after186commit
+
+### 2026-12-15T12:11:45+00:00 - requirement-add
+
+- Detail: REQ-187: MB-4 distinctdev22 SDK84 immutable86-input package andexpanded118producerprovenance, old83copies/81SDK unchanged
+- Covers: REQ-187
+
+### 2026-12-15T12:11:50+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T12:11:50+00:00 - role-planner
+
+- Detail: TASK-187 REQ-187 requirements andacceptance matrix, same-agent/no separate supervisor/subagent. DeliberatecurrentREADME/pyproject advance todev22 only; old81SDK andfrozen83copies/archives immutable. Preservecode111 andadd7metadata/rootproducer/requirements inputs toselected118; actualnew86-input PEP517 withpinnedexistingtools, strictwheel89/sdist94verify andfreeze. No SDK/controller/deps/builder edit, remote/install/native/publish/fullVPN claim; installeddev22next.
+- Covers: REQ-187
+
+### 2026-12-15T12:11:53+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r927-20261215121153
+
+### 2026-12-15T12:11:54+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-187; ready_output=continuous-hardening-r927-20261215121153
+
+### 2026-12-15T12:12:25+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r927-20261215121224 for TASK-187
+
+### 2026-12-15T12:12:26+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r927-20261215121226: agent owns TASK-187
+
+### 2026-12-15T12:12:27+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r927-20261215121227 for TASK-187
+
+### 2026-12-15T12:13:30+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r927-20261215121330 for TASK-187
+
+### 2026-12-15T12:13:30+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-187: clients/desktop/README.md, clients/desktop/pyproject.toml
+
+### 2026-12-15T12:24:15+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r927-20261215122415 for TASK-187
+
+### 2026-12-15T12:24:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r927-20261215122425 for TASK-187
+
+### 2026-12-15T12:24:26+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-187: docs/desktop-package-dev22.md, docs/development.md, docs/security.md
+
+### 2026-12-15T12:24:56+00:00 - role-implementer
+
+- Detail: Implemented nine scoped files for REQ-187/TASK-187: metadata2 only to dev22, coherent SDK84 README, ignored QA plus three create-only source/build/audit receipts, and three external docs. READY_TASK_OUTPUT_ID continuous-hardening-r927-20261215121153; PRE_EDIT_OK_ID continuous-hardening-preedit-r927-20261215122425. Guarded metadata/docs patches; ignored QA native tool inside approved scope. Exact111 unchanged plus seven explicit controls gives118; 86 package inputs frozen after original builder0. Original coordinator61896 observed0; no native/remote/install/publish. Ruff formatting correction before build; four models pass. No separate supervisor or subagent; installed84/durable/fullVPN pending.
+- Covers: REQ-187
+
+### 2026-12-15T12:25:22+00:00 - role-validator
+
+- Detail: Validated REQ-187/TASK-187 source-only: original qa_task187_package_build.py --build and coordinator61896 exit0, four provenance models no skips; frozen verifier plus build/task187-plan/final_check.py verify copied86/source118/SDK84, wheel89/sdist94 exact hashes, original executed QA/intent/tool context and eight historical archive pairs. Commands scripts/build_desktop_test.py 11 tests and scripts/check_entry_test.py five tests pass, Ruff check/format four files pass. Wrong version/new payload and renamed real old wheel refuse; metadata dependency drift refuses. Original artifacts/task187-build.json and task187-package-build-audit.json retained; no new install/native/fullVPN/publication claims.
+- Covers: REQ-187
+
+### 2026-12-15T12:25:31+00:00 - role-reviewer
+
+- Detail: REQ-187/TASK-187 Implementation Quality Contract same-agent review: user wants monitored completion with local checkpoints; source-only build milestone fits nine files without SDK/root/builder/dependency drift. Considered the obvious better alternative: a smaller, simpler metadata-only coherent release using the unchanged strict builder, selected over generic builder changes or physical package moves. Accepted exact raw/parsed metadata version only, SDK84/copied86/member89_94, expanded118 preserves111 and separately adds producer inputs; no whole-repo freeze claim. Real renamed old wheel/new label and dependency drift are refused. Frozen old83 copies/archives and current81SDK preserved; old current metadata guards intentionally refuse rather than being weakened. Four/11/five models, actual builder0/original coordinator0, final provenance and126 links support task scope. No delegation or independent review claimed. Native169 unknown preserved; no runtime execution/install/network/publish. Remaining installed84, durable ownership/filter/controller/routes/DNS/recovery/fullVPN stay open. Workflow finding: distinguish old selected maps from separately checked producer controls; now explicit118. Local commit next then isolated installation task.
+- Covers: REQ-187
+
+## TASK-187 dev22 SDK84 immutable build (gate: pass)
+
+- Timestamp: 2026-12-15T12:25:43+00:00
+- Delivered: REQ-187 nine scoped files: coherent metadata2, new exclusive package86/wheel89/sdist94, exact selected118 with unchanged111 plus seven controls, ignored immutable receipts and external docs. Source-only component milestone.
+- Verified: source-only: original builder/coordinator0; four QA models,11 builder tests,five entry tests, Ruff check/format, final_check.py original QA/tool/source86/archive/history and126 links. No skips; negative oldlabel/dependency/renamedoldwheel refusals. Not installed84 or fullVPN.
+- Next: Review exact staged files and byte equality; focused local Git checkpoint then plan TASK-188 isolated Windows/Linux dev22 SDK84 installation against immutable187 package.
+- Covers: REQ-187
+
+### Verification - TASK-187 dev22 SDK84 immutable build (gate: pass)
+
+- Timestamp: 2026-12-15T12:25:43+00:00
+- Verified: source-only: original builder/coordinator0; four QA models,11 builder tests,five entry tests, Ruff check/format, final_check.py original QA/tool/source86/archive/history and126 links. No skips; negative oldlabel/dependency/renamedoldwheel refusals. Not installed84 or fullVPN.
+- Covers: REQ-187
+
+### 2026-12-15T12:25:44+00:00 - checkpoint
+
+- Detail: TASK-187 dev22 SDK84 immutable build: REQ-187 nine scoped files: coherent metadata2, new exclusive package86/wheel89/sdist94, exact selected118 with unchanged111 plus seven controls, ignored immutable receipts and external docs. Source-only component milestone.; verified: source-only: original builder/coordinator0; four QA models,11 builder tests,five entry tests, Ruff check/format, final_check.py original QA/tool/source86/archive/history and126 links. No skips; negative oldlabel/dependency/renamedoldwheel refusals. Not installed84 or fullVPN.; gate: pass
+- Covers: REQ-187
 

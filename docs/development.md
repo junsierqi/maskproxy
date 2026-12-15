@@ -1,5 +1,10 @@
 # 开发与验证
 
+> Current source/build: TASK187 dev22 / SDK84, frozen package86, wheel89/sdist94.
+> Windows/Linux installed SDK84 acceptance is pending; installed dev21/SDK81 remains historical.
+> See [dev22 exact build and provenance](desktop-package-dev22.md).
+
+
 > Latest frozen installed dev21 / SDK81: TASK178 Windows16/Linux13 passed.
 > Actual installed Windows CLI/SDK policy refusals, TPM retirement and native WFP6/7 passed.
 > Full VPN and MB-4 remain incomplete; historical results retain their scope.

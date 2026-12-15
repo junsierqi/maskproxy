@@ -1278255,6 +1278255,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278306,32 +1278307,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Actual186 normal/abort cohort81e1a84935 passed originaltypes/identity/resume/forceNone/21+94closure/guards. Review strengthens temporal order from exactsource/endstates to direct observation beforeeach original internalPin.close; preserve preliminaryaudit andrun distinct finalv2.
+- Trigger: TASK186 committeddae7ee9 actualSDK84 stage lifetime passed. Actual builder.capture reports versiondev21 withSDK84/package86; README stillcurrentSDK80/81 text. Selected111map excludes metadata/producer/rootcontrols, despite separate previous checks.
 - Constraints:
-  - Preserve source111/SDK84/frozen83/history/old92_41, no product/root edits or local native execution, no WFPfilter/network/driver/controller/install/durable/delete activation.
-  - Use approved85 private178 interpreter/boot/installed81 dependencies and exactlyone staged module; reused immutable184 readonly AppID C isnot newSDK installation.
+  - Deliberately advance only current README/pyproject metadata todev22 beforefreeze; all81oldSDK files andold83copiedinputs/archives/receipts immutable. Do not retroedit old sourceguards: they may refuse newcurrent metadata as expected.
+  - SDK84/code/roots/buildtools/dependencies/controller unchanged; local PEP517 build only, no nativeexe/remote/system install, publication or network activation.
 - Planned Scope:
-  - Required Now: TASK186 REQ186 actual RuntimeStage normal and suspended-abort modes with installed original child/channel classes and freshcopy, actual identity/ResumeReceipt ornoresume, readonly AppID contrast andresource closure.
-  - Deferred: InstalledSDK84 package, durable target ownership/cleanup, original filter/log/controller andfullVPN integration.
-  - What READY Will Cover: Six QA/two-audit/docsfiles, acceptedsource111/SDK84 unchanged.
+  - Required Now: TASK187 REQ187 coherent dev22 source-freeze README/version, exact metadata-only delta, selectedsource118 (old111unchanged+metadata2+producer/root/requirements5), fresh immutable86-input PEP517 wheel/sdist and source/build/audit evidence.
+  - Deferred: Actual dev22/SDK84 isolated Windows/Linux installation andnewinstalled API/runtime acceptance, durabletarget/filter/controller/fullVPN integration.
+  - What READY Will Cover: Nine metadata/QA/manifests/build/audit/docsfiles; SDK84/code111 unchanged andselected118expanded provenance, new86frozen inputs.
 - Options Considered:
-  - Option A: Call184 QA copy success newcomponent acceptance; rejected distinct code/lifetime.
-  - Option B: Use bootstrap-class child for product affiliation or infer success fromexit alone; rejected exact installed class checks andunknown-state confusion.
-  - Option C: Exact staged RuntimeStage plus installed81 original suspended child/MessagePipe, actual normal/abort andtyped original facts; selected.
+  - Option A: Build newSDK84 under olddev21 label/staleREADME; rejected ambiguity with accepted81distribution.
+  - Option B: Rewrite old frozen83 build/README/archives orclaimworktree/sourceversion is installed; rejected immutable provenance violation.
+  - Option C: Explicit newdev22 currentmetadata, preserve oldcopies/SDK81, expand selectedproducer map andnewexclusive build; selected.
 - Decision:
-  - Chosen option: C, actual staged product context lifecycle with original installed resource types.
-  - Decision reason: Exercises profile/copy/native approval/identity/affiliation anddependency cleanup together before persistentnetwork integration.
-  - Rejected options: PATH/runtime fallback, generic caller source/command/context, local169native reuse, savedPID ownership, fakeforcezero or delete old artifacts.
-  - Unverified items: Actualnewcomponentnormal/abort/profile-negative/native pins pending; installed84/durable/filter/controller/fullVPN remainunverified.
+  - Chosen option: C, deliberate source version/metadata advance andnew immutable distribution.
+  - Decision reason: Gives the accepted newcomponents a distinct auditable artifact without changing their behavior or prior freeze evidence.
+  - Rejected options: Dependency upgrade, genericbuilder relaxation, rootCMake/module moves, oldQAguard edits, oldoutput reuse, unreviewed package publication or installed claims.
+  - Unverified items: Metadata/source118/new86/wheel89/sdist94 build verification pending; installed84 andfullVPN remain unverified.
   - Decision adequacy:
-    - Alternatives checked: windows_runtime_stage.py correctedcurrenthash, vpn_process_windows.py exactclass/atomicJob/observe_identity/resume/normal predicate, windows_message_pipe.py original capability, ApprovedRuntime affiliation/childfirstclose and184 readonly AppID exe.
-    - Why selected path is better under current constraints: One fixed stagedmodule, exact installeddependencies/classes andoriginalJobs, normal versusabort observedproperties, no policy mutation needed.
-    - Not-proven-optimal boundary: Stagedmodule not installed84, readonlyAppID notexclusiveprocess/PID proof, suspendedflag/no fixture resume nothostile-admin exclusion, no durable/resume/wholeVPN claim.
+    - Alternatives checked: scripts/build_desktop.py capture/project/payload/build/staticmetadata/archive verifier andexclusiveoutput; current pyproject/README and actualSDK84 capture; existing build/desktop-build-t57 interpreter versionsbuild1.6.1/setuptools84.2.1.
+    - Why selected path is better under current constraints: Only2current metadatafiles advance, unchangedSDK84 andproducer controls recorded, historical copied83exact, no installed/global changes.
+    - Not-proven-optimal boundary: Version/hash/build notinstallation/runtime/security clearance. Explicit scoped metadataadvance means old ROOTcurrent83guards no longerpass; frozen copies remain authoritative. Selected118 notentire repo proof.
 - Verification Plan:
-  - Source-only: Strict QA normal/abort facts/type/mismatch/provenance models andactualgenerated source AST/executeddefinitions; exact111/frozen83/history/184 Cbuild/exe/tool/import pin andRuff/docs/index.
-  - Fixture-only: Approved85 newprivate root/parent, actual token-profile rejection with selected targetprobe traps, real RuntimeStage source/copy/native approvals/internal21pins; correctinstalled original child/channel, heldsuspendedidentity thennormal resume receipt1/observed0EOF versusabortnoresume/codeNone.
-  - Fixture-only: Reused184 readonly C AppID target/source/target originalJob0/EOF whilecopypins held; coreJob/MessagePipe retire through RuntimeStage beforeinternal21pins then94QA pins. Old92Windows41Linux before/finally exact, no oldcleanup/adoption.
-- Required User Input: none; existing approvedcontext/host/test/localcommit authorization.
+  - Source-only: Exactpyproject raw/parsed version-only/comment delta, fixedcoherentREADME approvalhash, unchanged111/SKD84/old81SDK/history83copies, sevennewproducer sources andpinnedbuildtools/source checks, QA negatives/entry5/builder11/Ruff/docs/index.
+  - Source-only: Actual isolated pinnedPython PEP517 --no-isolation newexclusive build, capture86inputs/SDK84/dev22, independentexisting verifier wheel89/sdist94/metadata/entrypoints/resources/hashreports/copies andbefore/final sources; freezeall86afterbuild.
+- Required User Input: none; existing source/build/localcommit authorization, no push/publication/install.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278959,6 +1278959,13 @@ Originalcore child/channel close viaStage before internal21source/target/root/an
 | REQ-186 | ActualRuntimeStage lifecycle | Normal resume1/0EOF andsuspendedabortNone/originalresources | No filter/install84/fullVPN | FiveQA/docsfiles | Approved85/installed81+stagedone/fixed9QA | Wrongtype/state/provenance/profileprobe/mismatch refuse |10s16KiB/coreandC |source111/frozen83/history |Core/channel theninternal21 then94pins |ForceNone not0/unknownretain |fixture-only actual85 |No hostileadmin/PID/durableproof |source-only, fixture-only |
 
 REQ-186 direct-order evidence refinement: Original186 audit9f1a86230d864563385ec9113bae217cb6eccff1c6193f23e9fea25a9e06b9ce andexecutedsources retained as preliminary nativecomponent result; source185 order plus finalnative states was not an independent per-pin trace. Finalv2 wraps only exact installed PinnedPath.close duringStage.close, records actual core.closed/exit_confirmed/job_drained/channel.closed beforeeach of21 original pin closes, requires true theninvokes originalmethod exactlyonce, restoresclassmethod infinally. No child state changes, nativeargument substitutions orproduct edits. Exact21records/count andalltypedfacts required; model executes actualgenerated observer onlive/notclosed andclosed fakeoriginals toprove no firstpinrelease onunsafeorder. Final task186-runtime-stage-native-audit-v2.json, unchangedsource111/SDK84/frozen83. Pinobserver isexplicitQA instrumentation, notuninstrumented timing/globalOS audit.
+
+### REQ-187 / MB-4 dev22 immutable build and producer provenance
+Advance current clients/desktop/pyproject.toml from0.1.0.dev21 todev22, parsedTOML onlyproject.version changes andonecomment; preserveCRLF/allothermetadata/deps/buildbackend/entrypoint. Replace currentREADME withcoherent English SDK84/component/Windowsgate andsource-freeze pendingbuild/install limits, newdev22 commands andhistoricalexternal evidence; no falsefullVPN/protocol/install claims. Thisis explicit currentmetadata exception toold83Rootmirror, not permission tochange old83copiedinputs/archives orold81SDK. Oldpackage guardsscripts immutable andhistorical, do not retroedit them tohide deliberate newmetadata delta.
+Actual source111 containsSDK84+25tests+attributes/entrytest andno root/producer/metadata; keepall111byteexact andaddREADME/pyproject/scriptscheckPS/checkSH/build_desktop.py/build_desktop_test.py/requirements-build.txt sevenpaths toselected118. Pinfiveunchangedproducer/control files against committeddae7ee9, no edits. Verifyallold81SDK currentbytes andfrozen83copies/archives+sevenhistoricalversions before/final; oldREADME/pyproject areverifiedin frozen178 copies onlyaftercurrentadvance.
+Useexisting dedicated build/desktop-build-t57 Python andexactbuild1.6.1/setuptools84.2.1 withisolatedCLI/pinnedbuilder, no dependency install/network ornativeexe. Freshdirectbuild/desktop-package-t187-dev22-random root exclusive; actual PEP517 --no-isolation sourcecopy86, wheel89/sdist94, versionmetadata/entrypoint/resource/complete member andSHA verification. Recordsource118manifest/buildreport/audit/executedQA andbuildtoolversions/exeHash/producerhashes, comparebefore/final selected118/current86/oldcopies/history. Neveredit86inputsafterfreeze; laterinstallationevidenceexternaldocs only. Meaningful metadata/version/source/map/manifest/archive provenance negative models, builder11/entry5/Ruff/docs/index; review/localcommit theninstalleddev22acceptance. No publication/systeminstall/Windowsactivation/livevulnerability/fullVPN claim.
+
+| REQ-187 | Distinctdev22 immutable build | SDK84/new86/wheel89/sdist94 andproducer118 | No install/publication | Ninefiles/metadata2only | Existingpinnedbuildtools/verifier | Wrongversion/deps/source/producer/archive refuser | Existing16MiB/256member bounds unchanged | Old83copies/archives81SDK exact | Newexclusiveownedbuild | Failedoutputsretained/no reuse |source-only actualPEP517 |Installed84/fullVPN pending |source-only |
 ## Design
 
 
@@ -1279100,6 +1279107,8 @@ TASK185 REQ185 review correction: both canonical paths must be strict descendant
 TASK186 REQ186 actual newRuntimeStage component onapproved85 private178 Python/boot/installed81pinned origins, fixed9QA bootstrap andexactonestaged source, noinstalled84claim. Newprivate QAroot/parent; actualprofile negative withselected targetprobe traps0, trueconstructor source/copy/Approval/internal21pins. Correctinstalled NativeWindowsProcess+MessagePipe exactmsgchannel/version command heldsuspended; Stageaffiliation+actualfreshidentity. Normal ResumeReceipt1+0EOF/Windowsversion, abortnoresume/None/normalFalse/emptybeforeFalse, actualpropertiesnotmodefilled. Immutable184readonlyAppIDexe/source/build/import/tool reused inoriginalseparateJob0, target/source/targetcontrastwhilecopypins held. CJob closesfirst, Stage closesoriginalcore/channel theninternal21, finallybase94QA pins; unassociatedchild/channel cleanupbeforeStageonfailure, unknownoriginals retained/noPIDadopt/retry/delete. Source111/frozen83/history/old92_41finally/executedscript/provenance/Ruff/docs/modelchecks, localcommit; durabletarget/filter/controller/fullVPNnext.
 
 TASK186 REQ186 validationrefinement afterfirstactualnative0. Preserve preliminary9f1a8623audit/sourcecopies. Exact installed PinnedPath.close temporaryQA observer onlyduringStage.close, exactidentity membership inoriginal21pins, actualreadonly coreclosed/exitconfirmed/jobdrained/channelclosed sampled beforeoriginalcloseonce; rejectunsafefactsbeforeanypinrelease, record21typeddicts/count, restoreclassmethod finally. No product/source111 edit ornativeargs/timingbound relaxation; newfinalv2audit andactualgenerated observer positive/negative model. Clearlyinstrumented proof versus earlier source/endstate correlation; notglobalOS/trust/PID/fullVPN proof.
+
+TASK187 REQ187 explicit currentmetadata-only advance README/pyproject todev22, allold81SDK bytes unchanged, old83copiedinputs/archives immutable. CorrectstalecurrentREADME andcapture version21/SDK84ambiguity without changingbuilder/deps/SDK/controller. Preserveold111exact, addmetadata2+root/build/test/requirements5->selected118; these7wereoutside111, previouslyseparatechecks, no retrospective claimrootproducer hashes werein111. Newexclusive build viaexistingpinneddesktop-build-t57 Python/build1.6.1/setuptools84.2.1 andexistingstrictPEP517snapshot/verifiers: SDK84/package86/wheel89/sdist94. Source/build/audit hash receipts andbefore/final source/current86/copies/history; freezeall86theninstallednewpackage nexttaskexternaldocs. Source-only artifactbuild no remote/native/systeminstall/publish/activation/fullVPN.
 ## Implementation Plan
 
 
@@ -1336139,3 +1336148,37 @@ Done Criteria:
 Planned Verification:
 - source-only: QA selftests/generatedactualdefinitions/provenance/source111/frozen83/history/immutable184Cbuild/source/exe/import/tool/Ruff/docs/index.
 - fixture-only: actualapproved85 stagedone/installed81 profile-negative traps0, RuntimeStage normalresume1/0EOF versusabortnoresume/None, readonlyCJob0/AppIDtarget-source-target, originalcore/channel/internal21/base94pins andold92_41before/finally.
+
+### TASK-187: Freeze dev22 SDK84 distribution with explicit producer inputs
+Covers: REQ-187
+Gate Status: READY
+Files:
+- clients/desktop/pyproject.toml
+- clients/desktop/README.md
+- .idea-to-code/continuous-hardening/artifacts/qa_task187_package_build.py
+- .idea-to-code/continuous-hardening/artifacts/task187-source-manifest.json
+- .idea-to-code/continuous-hardening/artifacts/task187-build.json
+- .idea-to-code/continuous-hardening/artifacts/task187-package-build-audit.json
+- docs/desktop-package-dev22.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Advance onlycurrentmetadata version/comment/README coherently, preserveSDK84 andallold83copiedinputs/archives; registerselected118withsevennewmetadata/producer controls, no retroeditingoldguards.
+- Actualnewexclusive dev22 pinnedPEP517 build/86sourceinputs/wheel89/sdist94, exactexistingverifier/member/hash/metadata andbefore/final sources/history; retainallfreezeinputs/evidence.
+- QAmeaningfulnegatives/entry5/builder11/Ruff/docs/index, review/localcommit thenactualisolatednewpackageinstallation nexttask, no activation/publication.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify scripts/build_desktop.py Snapshot.payload/capture/project/staticmetadata/exclusivebuild/archiveverifiers, clients/desktop/pyproject.toml andREADME old81text, actualcapture dev21/84/86 and186finalaudit source111; existingbuild/desktop-build-t57 pinnedtools versions.
+- Assumption Handling: Verify source111 excludesmetadata/rootproducers; new118 explicitlyadds7, not retroactivechange. Currentmetadata2advance authorized, frozen83copies/archives/old81SDK unchanged; build/hash/version notinstalled/fullVPN orvulnerabilityclearance.
+- Scope Boundary: Verify ninefiles/currentmetadata2only, no SDK/root/builder/deps/controller behavior oroldguard edits; newexclusivebuild86sourcefreeze only, no localnative/remote/systeminstall/network/publish.
+- Real Path / Mock Policy: Verify actual isolatedPEP517 localbuild with existingpinnedtools andstrictindependentwheel/sdist verifier; modelnegativefields explicit, no prose-built/installed claims orfakearchive counts.
+- Regression Surface: Test exactpyprojectversion/comment parsed/raw andREADMEhash, wrongmetadata/version/source/producer/map/manifest/archiveprovenance, source118/code111/SDK84/old81/current86/copies/history, wheel89/sdist94/entrypoint/resource, builder11/entry5/Ruff/docs/index.
+- Security/Safety Notes: Verify no credentials/privateconfig inmetadata/artifacts, no oldoutputoverwrite/sourceguard relaxation; exactproducerbaseline andbuildtoolmetadata/hash, newcreate-only output, retainedfailurelogs, no newdependency ornetwork/systemeffects.
+- Shortcut Risk Check: Verify oldROOTmetadata guards intentionallyrefuse futurecurrentdelta withoutretroedit; oldcopied83muststayexact, no sameversionnewpayloadlabel, repeatedREADMEappend orfullrepo/source/install/nativeclaim; frozen86noteditedafterbuild.
+- Reviewer Must Verify: Verify Implementation Quality Contract andsmaller coherentversion/producerprovenance advance overgenericbuilderchanges; actual86/89/94hash/member metadata proofs/oldhistory andlocalcommit, next installed84 anddurable/fullVPN remainopen.
+Done Criteria:
+- Coherentdev22metadata2only andunchangedSDK84/code111/producers; newselected118, old81SDK/frozen83copies/archives/history exact.
+- Actualnew86input package/wheel89/sdist94 strictmetadata/member/entrypoint/resource/hash verification andunchangedbefore/final, no outputsreuse; all86frozenafterbuild.
+- Models/entry5/builder11/Ruff/docs/review/localcommit pass andexplicitinstalled84/fullVPN/durable/controllerpending.
+Planned Verification:
+- source-only: QA selftests/exactmetadata/source118/code111/SDK84/old81/frozen83copies/history/producer/tool provenance andmeaningfulnegativechecks.
+- source-only: actualpinnedPEP517 newbuild andstrictwheel89/sdist94/hash/member/metadata/freeze86, builder11/entry5/Ruff/docs/indexbytes; no install/native/network execution.
