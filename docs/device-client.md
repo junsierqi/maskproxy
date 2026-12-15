@@ -1,5 +1,8 @@
 # 桌面设备工具
 
+TASK204 native AppID component accepted: actual14-source A/B/A matches independent C184;8 original Jobs retire before65context/97outer pins and six old guard maps match. SDK95/source140 unchanged; approved product parent/installed95/fullVPN remain open. See [native AppID evidence](windows-native-application-id.md).
+
+
 TASK203 adds the fixed AppID worker and exact14-source capsule:18 protocol/16 capsule tests, SDK95/source140; old93/frozen86/history exact. Actual native AppID/approved product parent/installed95 remain pending. See [fixed AppID worker](windows-application-id-worker.md).
 
 

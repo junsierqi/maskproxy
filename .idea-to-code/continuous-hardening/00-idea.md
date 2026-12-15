@@ -1278278,6 +1278278,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278329,30 +1278330,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK202 committedd8d511c adds real native allocation logic with explicit fixtures, but parent still lacks fixed bounded-process entry and approved source closure.
+- Trigger: TASK203 committed3ef47fa proves source/fixture protocol and closure but not native Get/free under approved31411. C184 supplies independent path-derived data,installed188 and191 supply approved parent/vendor context.
 - Constraints:
-  - Ten files, two new SDK modules/tests and one registration each per root; SDK93 to95/source136 to140. All old93 SDK/tests/metadata/frozen86/history unchanged except roots registrations. No native execution, arbitrary interpreter/source/command/path approval, public connect, old199/169 action, reboot or publication.
+  - Six QA/audit/docs files only;source140/SDK95/old93/frozen86/history and all product tests/roots/capsules unchanged. Native on authorized Windows85 only;no local169/failed199 adoption, no policy engine/filter/network mutation, arbitrary interpreter/fallback,old logs reset,reboot,delete or publication.
 - Planned Scope:
-  - Required Now: TASK203 REQ203: fixed one-shot AppID worker and exact14-source memory capsule for original approved parent Job supervision.
-  - Deferred: Actual Windows AppID/native A-B-A and independent C crosscheck,approved product parent/startup/no-ack/crash integration,installed95,retention/controller/recovery/default-route/DNS/devices/fullVPN and MB5.
-  - What READY Will Cover: Reuse exact query-worker startup5s and read<=4096 adapter contract, exact v1/run32hex/path schema with request8192 and output12288. Path remains strict lexical512/.exe; no source/command/context/timeout override. Register original ApplicationIdFromPath object in State before its constructor, never adopt exception owner. Accept only original known closed owner, exact ApplicationId and exact request path,original _Output attempted/owned/free_attempted/freed true and pointerNone. Emit one bounded observed v/run/path/app_id_hex/allocation_freed true record; consume attempt before write and refuse partial/nonint writes/flush uncertainty without second output. Errors redacted app_id_uncertain/exit2 or KBI130; separate AppID child owns no policy and may exit unknown, but parent must observe original Job retirement and refuse error as release proof. Empty fixture EOF creates no owner and emits no free witness. Add exact14-source capsule by old13 closure minus empty worker plus AppID/helper worker;reuse exact original compressed decoder/importer,196608 frame,all hash/length/inventory validation before import and no disk fallback. Actual cold -I -B -S source import must have no native calls/children. Future parent retains approved runtime/target pins and original Jobs; successful one-shot data never authorizes core/policy cleanup.
+  - Required Now: TASK204 REQ204: actual product14 AppID capsule in original approved31411 Jobs against simultaneously pinned approved fresh runtime A/B/A paths, independent immutable C184 AppID comparison and complete original resource/guard receipts.
+  - Deferred: Approved product parent/no-ack startup failure/crash ordering,installed95,owned retention/network recovery/controller/default-route/DNS/device switch/fullVPN and MB5 remain open.
+  - What READY Will Cover: Reuse184 create-only two-copy helper and native C AppID/version validation with explicit accepted188 installed84 parent and exact37file31411 worker context. Hold original source/A/B ApprovedRuntime contexts21 pins plus44 vendor pins and97 outer pins through all actual C/core/AppID Jobs;register all originals before constructors,consume each close once and retain unknown. Run two approved --version Jobs,one immutable C184 A/B/A Job,three actual product14 AppID Jobs for A/B/A plus invalid request and emptyEOF fixtures in two other original Jobs. Product success requires exact v/stage/run/path/hex/free flag and0/EOF/knownnormal Job;A==again andA!=B exactly match C independent data/calls3/releases3. Invalid request error2 and coldEOF0 never becomes allocation-free witness. All actual source/frame/bootstrap exact,5 product Jobs with original identity and bounded privateIO/startup/response. Future parent can use data only while original target/runtime pins held;not file approval from path/AppID. Add a boundary owner so unknown context/pin cleanup retains outer pins,per-pin observers call original close only after all children closed/exitconfirmed/drained;no PID/handle adoption or uncertainclose retry. Finite two-copy64MiB budget/256MiB floor,copy sizes/hash/closed writers/installed source origins/boot checked;complete before/after/finally old92Windows/41Linux guards. Keep262144 input/16384 parentoutput and new AppID8192/12288 limits,measure worst fixture before native. Preserve scripts/frame/public caseinput/failures and monitor original coordinator/Jobs/cleanup/guards to observed result or bounded diagnosis;review/localcommit.
 - Options Considered:
-  - Option A: Reuse1024 query-worker schema by adding generic operation selector; rejected mixed capability and insufficient bounded AppID/path payload.
-  - Option B: Direct native call in controller; rejected caller thread RPC hang and unsupported cleanup ownership.
-  - Option C: Dedicated AppID fixed worker with independently bounded profile and original capsule importer; selected.
+  - Option A: Treat source substitutes/cold import as native cleanup;rejected no actual allocation/Job proof.
+  - Option B: Run arbitrary local Python and target paths;rejected local169 unknown and absent approved runtime/file pins.
+  - Option C: Reuse approved184 fresh pinned A/B/C oracle plus approved188/191 parent/runtime and actual14 memory capsule;selected.
 - Decision:
-  - Chosen option: C, separate fixed AppID entry and exact14 source closure.
-  - Decision reason: Keep old query/policy contracts exact while future original Job supervisor can bound child lifetime.
-  - Rejected options: Generic command/source/timeout overrides, adopting exception-owner fields, inferring native free from process exit, duplicate output or early target/runtime pin release.
-  - Unverified items: Actual nativeAppID/parent/installed95/fullVPN pending.
+  - Chosen option: C, native product plus independent C data with original lifetime barriers.
+  - Decision reason: Validates exact API/memory/free and source import in real approved child without policy mutation or another binary.
+  - Rejected options: Saved PID/handle/resource adoption,caller response as free proof,pin release before Job retirement,unknown context retry or new output/RPC cap.
+  - Unverified items: Native acceptance pending;product parent and crash/fullVPN remain separate.
   - Decision adequacy:
-    - Alternatives checked: windows_wfp_udp_query_worker.py one-shot read/write/registration,windows_wfp_udp_query_capsule.py exact14 closure and cold import tests,windows_wfp_app_id.py original _Output release flags.
-    - Why selected path is better under current constraints: Same strict importer and one-shot protocol with only necessary payload/schema/entry changes;no generic runner or old schema expansion.
-    - Not-proven-optimal boundary: Protocol caps bound copied bytes,not OS RPC/allocation;worker source tests are not native or approved parent supervision.
+    - Alternatives checked: qa_task184_runtime_paths.py two fresh approved copies/C AppID/three original21pin contexts;qa_task186_runtime_stage_native.py exact approved188 common overridden only explicit installed/frozen context;qa_task191_native_journal.py original37file31411/44pins;new fixed AppID14 capsule.
+    - Why selected path is better under current constraints: Minimal actual AppID component with old immutable C oracle,original child-before-pin barriers and explicit unknown cleanup retention.
+    - Not-proven-optimal boundary: Snapshot A/B/A and eight finite Jobs cannot prove hostile pointer safety,universal RPC quotas,production parent/crash/packet flow or file generation ownership.
 - Verification Plan:
-  - Fixture-only: Protocol/path/run/schema/startup/chunking/empty EOF,original owner before constructor,original release flags,first exception/output uncertainty and redaction,partial/oversize/no output retry.
-  - Source-only: Exact14 inventory/hash/length/importer/no fallback/cold import/optional edges,source140/SDK95/old93/frozen86/history/roots,regressions/Ruff/builder/entry/docs/index.
-- Required User Input: none; existing continuous development/testing/local checkpoint authorization.
+  - Source-only: Exact source140/SDK95/frozen86/history/scripts/frame/caseinput,strict typed AppID/run/path/Job parser,original constructor/close/error/boundary/per-pin gates and input/output/space limits,meaningful negative fixtures/Ruff/docs/index.
+  - Real-product-path: Windows85 approved31411 product14 actual nativeGet/free,three pinned A/B/A with independent C184,two versionJobs and invalid/empty fixtures,all children before65context/97outer pins,six protected92/41maps and resource budget.
+- Required User Input: none;authorized remote test control/monitoring and local checkpoints persist.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279115,6 +1279116,13 @@ Ten files, two new SDK modules/tests and one registration each per root; SDK93 t
 Reuse exact query-worker startup5s and read<=4096 adapter contract, exact v1/run32hex/path schema with request8192 and output12288. Path remains strict lexical512/.exe; no source/command/context/timeout override. Register original ApplicationIdFromPath object in State before its constructor, never adopt exception owner. Accept only original known closed owner, exact ApplicationId and exact request path,original _Output attempted/owned/free_attempted/freed true and pointerNone. Emit one bounded observed v/run/path/app_id_hex/allocation_freed true record; consume attempt before write and refuse partial/nonint writes/flush uncertainty without second output. Errors redacted app_id_uncertain/exit2 or KBI130; separate AppID child owns no policy and may exit unknown, but parent must observe original Job retirement and refuse error as release proof. Empty fixture EOF creates no owner and emits no free witness. Add exact14-source capsule by old13 closure minus empty worker plus AppID/helper worker;reuse exact original compressed decoder/importer,196608 frame,all hash/length/inventory validation before import and no disk fallback. Actual cold -I -B -S source import must have no native calls/children. Future parent retains approved runtime/target pins and original Jobs; successful one-shot data never authorizes core/policy cleanup.
 
 | REQ-203 | Fixed AppID worker/capsule | Original known free before data | No policy/approval authority | Ten files | Query one-shot and strict importer | Original State/no retry/redacted error |8192in/12288out/196608frame |Old93/frozen86/history |Original Job remains parent responsibility |No process-exit-as-free |Source/fixtures |Native/parent pending |fixture-only |
+
+### REQ-204 / MB-4 actual approved native AppID
+TASK204 REQ204: actual product14 AppID capsule in original approved31411 Jobs against simultaneously pinned approved fresh runtime A/B/A paths, independent immutable C184 AppID comparison and complete original resource/guard receipts.
+Six QA/audit/docs files only;source140/SDK95/old93/frozen86/history and all product tests/roots/capsules unchanged. Native on authorized Windows85 only;no local169/failed199 adoption, no policy engine/filter/network mutation, arbitrary interpreter/fallback,old logs reset,reboot,delete or publication.
+Reuse184 create-only two-copy helper and native C AppID/version validation with explicit accepted188 installed84 parent and exact37file31411 worker context. Hold original source/A/B ApprovedRuntime contexts21 pins plus44 vendor pins and97 outer pins through all actual C/core/AppID Jobs;register all originals before constructors,consume each close once and retain unknown. Run two approved --version Jobs,one immutable C184 A/B/A Job,three actual product14 AppID Jobs for A/B/A plus invalid request and emptyEOF fixtures in two other original Jobs. Product success requires exact v/stage/run/path/hex/free flag and0/EOF/knownnormal Job;A==again andA!=B exactly match C independent data/calls3/releases3. Invalid request error2 and coldEOF0 never becomes allocation-free witness. All actual source/frame/bootstrap exact,5 product Jobs with original identity and bounded privateIO/startup/response. Future parent can use data only while original target/runtime pins held;not file approval from path/AppID. Add a boundary owner so unknown context/pin cleanup retains outer pins,per-pin observers call original close only after all children closed/exitconfirmed/drained;no PID/handle adoption or uncertainclose retry. Finite two-copy64MiB budget/256MiB floor,copy sizes/hash/closed writers/installed source origins/boot checked;complete before/after/finally old92Windows/41Linux guards. Keep262144 input/16384 parentoutput and new AppID8192/12288 limits,measure worst fixture before native. Preserve scripts/frame/public caseinput/failures and monitor original coordinator/Jobs/cleanup/guards to observed result or bounded diagnosis;review/localcommit.
+
+| REQ-204 | Native product AppID A/B/A | Actual Get/free/original Jobs and independent C | Data snapshot only | Six files |184copies/188parent/191runtime | Strict typed parser/unknown retains |256MiBfloor/262144in/16384out |Source140/SDK95/frozen86/history | All children before65/97pins |No retries/adoption |Actual source native |Parent/crash/fullVPN pending |real-product-path |
 ## Design
 
 
@@ -1279195,11 +1279203,13 @@ Reuse exact query-worker startup5s and read<=4096 adapter contract, exact v1/run
 
 
 
-TASK203 REQ203: fixed one-shot AppID worker and exact14-source memory capsule for original approved parent Job supervision.
-Ten files, two new SDK modules/tests and one registration each per root; SDK93 to95/source136 to140. All old93 SDK/tests/metadata/frozen86/history unchanged except roots registrations. No native execution, arbitrary interpreter/source/command/path approval, public connect, old199/169 action, reboot or publication.
-Reuse exact query-worker startup5s and read<=4096 adapter contract, exact v1/run32hex/path schema with request8192 and output12288. Path remains strict lexical512/.exe; no source/command/context/timeout override. Register original ApplicationIdFromPath object in State before its constructor, never adopt exception owner. Accept only original known closed owner, exact ApplicationId and exact request path,original _Output attempted/owned/free_attempted/freed true and pointerNone. Emit one bounded observed v/run/path/app_id_hex/allocation_freed true record; consume attempt before write and refuse partial/nonint writes/flush uncertainty without second output. Errors redacted app_id_uncertain/exit2 or KBI130; separate AppID child owns no policy and may exit unknown, but parent must observe original Job retirement and refuse error as release proof. Empty fixture EOF creates no owner and emits no free witness. Add exact14-source capsule by old13 closure minus empty worker plus AppID/helper worker;reuse exact original compressed decoder/importer,196608 frame,all hash/length/inventory validation before import and no disk fallback. Actual cold -I -B -S source import must have no native calls/children. Future parent retains approved runtime/target pins and original Jobs; successful one-shot data never authorizes core/policy cleanup.
-Deferred: Actual Windows AppID/native A-B-A and independent C crosscheck,approved product parent/startup/no-ack/crash integration,installed95,retention/controller/recovery/default-route/DNS/devices/fullVPN and MB5.
+
+TASK204 REQ204: actual product14 AppID capsule in original approved31411 Jobs against simultaneously pinned approved fresh runtime A/B/A paths, independent immutable C184 AppID comparison and complete original resource/guard receipts.
+Six QA/audit/docs files only;source140/SDK95/old93/frozen86/history and all product tests/roots/capsules unchanged. Native on authorized Windows85 only;no local169/failed199 adoption, no policy engine/filter/network mutation, arbitrary interpreter/fallback,old logs reset,reboot,delete or publication.
+Reuse184 create-only two-copy helper and native C AppID/version validation with explicit accepted188 installed84 parent and exact37file31411 worker context. Hold original source/A/B ApprovedRuntime contexts21 pins plus44 vendor pins and97 outer pins through all actual C/core/AppID Jobs;register all originals before constructors,consume each close once and retain unknown. Run two approved --version Jobs,one immutable C184 A/B/A Job,three actual product14 AppID Jobs for A/B/A plus invalid request and emptyEOF fixtures in two other original Jobs. Product success requires exact v/stage/run/path/hex/free flag and0/EOF/knownnormal Job;A==again andA!=B exactly match C independent data/calls3/releases3. Invalid request error2 and coldEOF0 never becomes allocation-free witness. All actual source/frame/bootstrap exact,5 product Jobs with original identity and bounded privateIO/startup/response. Future parent can use data only while original target/runtime pins held;not file approval from path/AppID. Add a boundary owner so unknown context/pin cleanup retains outer pins,per-pin observers call original close only after all children closed/exitconfirmed/drained;no PID/handle adoption or uncertainclose retry. Finite two-copy64MiB budget/256MiB floor,copy sizes/hash/closed writers/installed source origins/boot checked;complete before/after/finally old92Windows/41Linux guards. Keep262144 input/16384 parentoutput and new AppID8192/12288 limits,measure worst fixture before native. Preserve scripts/frame/public caseinput/failures and monitor original coordinator/Jobs/cleanup/guards to observed result or bounded diagnosis;review/localcommit.
+Deferred: Approved product parent/no-ack startup failure/crash ordering,installed95,owned retention/network recovery/controller/default-route/DNS/device switch/fullVPN and MB5 remain open.
 ## Implementation Plan
+
 
 
 
@@ -1336826,3 +1336836,33 @@ Done Criteria:
 Planned Verification:
 - fixture-only: Explicit AppID/pipe/clock substitutions for original owner registration,strict protocol and result/release flags,partial/unknown output/errors;no native DLL or policy effects.
 - source-only: Exact14 capsule/decoder/importer/cold -I -B -S/no native effects and malformed frame tests,source140/SDK95/old93/frozen86/history/roots/regressions/builder/entry/Ruff/docs/index.
+
+### TASK-204: Verify product AppID native allocation and original Job lifetime
+Covers: REQ-204
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py
+- .idea-to-code/continuous-hardening/artifacts/task204-native-app-id-audit.json
+- docs/windows-native-application-id.md
+- docs/development.md
+- docs/security.md
+- docs/device-client.md
+Execution Details:
+- Reuse184 create-only two-copy helper and native C AppID/version validation with explicit accepted188 installed84 parent and exact37file31411 worker context. Hold original source/A/B ApprovedRuntime contexts21 pins plus44 vendor pins and97 outer pins through all actual C/core/AppID Jobs;register all originals before constructors,consume each close once and retain unknown. Run two approved --version Jobs,one immutable C184 A/B/A Job,three actual product14 AppID Jobs for A/B/A plus invalid request and emptyEOF fixtures in two other original Jobs. Product success requires exact v/stage/run/path/hex/free flag and0/EOF/knownnormal Job;A==again andA!=B exactly match C independent data/calls3/releases3. Invalid request error2 and coldEOF0 never becomes allocation-free witness. All actual source/frame/bootstrap exact,5 product Jobs with original identity and bounded privateIO/startup/response. Future parent can use data only while original target/runtime pins held;not file approval from path/AppID. Add a boundary owner so unknown context/pin cleanup retains outer pins,per-pin observers call original close only after all children closed/exitconfirmed/drained;no PID/handle adoption or uncertainclose retry. Finite two-copy64MiB budget/256MiB floor,copy sizes/hash/closed writers/installed source origins/boot checked;complete before/after/finally old92Windows/41Linux guards. Keep262144 input/16384 parentoutput and new AppID8192/12288 limits,measure worst fixture before native. Preserve scripts/frame/public caseinput/failures and monitor original coordinator/Jobs/cleanup/guards to observed result or bounded diagnosis;review/localcommit.
+- Record exact component result/failures,source and native boundary;localcommit then product parent integration.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify immutable184 copy_runtime/C AppID and186 common/native artifact,191 ApprovedWorkerRuntime and203 exact14 capsule;reuse with explicit current frozen context instead of old source acceptance.
+- Assumption Handling: Verify hypothesis actual ctypes returned blob/copy/void free matches independent C data with original pinned paths. Source/fixture success is existing fact,not native acceptance;actual Windows Jobs/receipts and original guards are required.
+- Scope Boundary: Six QA/audit/docs files only;source140/SDK95/old93/frozen86/history and all product tests/roots/capsules unchanged. Native on authorized Windows85 only;no local169/failed199 adoption, no policy engine/filter/network mutation, arbitrary interpreter/fallback,old logs reset,reboot,delete or publication.
+- Real Path / Mock Policy: Test actual Get/free,real approved31411 memory import,actual C184/versions/Jobs/ACL/pins and original methods under observers. Static/negative fixtures do not replace native runs;parent uses installed84 dependencies,not installed95.
+- Regression Surface: Test exact parser fields/types/run/path/hex/free/error/empty;unknown constructor/close/context or early pin refuses;complete frame/script/caseinput/cap/space/protected finally checks.
+- Security/Safety Notes: Verify original child stored before init,close consumed once,first error retained if close also fails;boundary retains outer pins until all contexts known closed. No native policy/network mutation/adoption/cleanup/delete/reboot.
+- Shortcut Risk Check: Verify C tool actual fixed hash/imports and product exact14/no filesystem fallback;AppID error/empty or Job exit never free witness,A/B path data not file approval;all observed lifetime proofs before pin release and no dropped rows/cap expansion.
+- Reviewer Must Verify: Verify Implementation Quality Contract,smaller reuse over new binary/runner,typed original lifetime and exact source140/SDK95/caps/guards,all failure branches/residual parent/crash/fullVPN limits and localcommit.
+Done Criteria:
+- Actual three product A/B/A match independent C,all8 original Jobs and65context/97outer pins known retired with strict per-pin barriers;six historical guard maps exact and finite copy/resource limits hold.
+- Source140/SDK95/frozen86/history/frame/scripts/input/negative models/Ruff/docs/index pass;failures preserved and monitored,focused localcommit done.
+- Native component only;approved product parent/startup/crash/installed95/fullVPN remain open and continued.
+Planned Verification:
+- source-only: Strict result/parser/owner/close/pin/boundary/cap/source models and source140/SDK95/frozen86/history/executed scripts/frame/caseinput/Ruff/docs/index.
+- real-product-path: Windows85 approved31411 actual product14 AppID,independent pinned C184 A/B/A,two version Jobs/five product Jobs and all original65/97pins/six guard maps/resource checks.

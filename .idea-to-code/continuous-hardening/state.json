@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T18:28:40+00:00",
+  "updated_at_utc": "2026-12-15T18:56:51+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1013-20261215182136",
-  "exploration_output_plan_revision": 1013,
-  "exploration_output_at_utc": "2026-12-15T18:21:36+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+  "exploration_output_plan_revision": 1017,
+  "exploration_output_at_utc": "2026-12-15T18:33:07+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1013-20261215182136",
-  "ready_task_output_plan_revision": 1013,
-  "ready_task_output_at_utc": "2026-12-15T18:21:36+00:00",
-  "current_focus": "MB-4 actual AppID native acceptance",
-  "next_gate": "TASK203 source component accepted;native/parent/crash/installed95/fullVPN open",
+  "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+  "ready_task_output_plan_revision": 1017,
+  "ready_task_output_at_utc": "2026-12-15T18:33:07+00:00",
+  "current_focus": "MB-4 approved product parent integration",
+  "next_gate": "TASK204 native component accepted,not installed95/productparent/crash/fullVPN",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2417,6 +2417,18 @@
       "covers": [
         "REQ-203"
       ]
+    },
+    {
+      "name": "TASK-204 native product AppID and original Job pin barriers",
+      "timestamp_utc": "2026-12-15T18:56:50+00:00",
+      "event_sequence": 3579,
+      "delivered": "Six scoped files;actual14 productA-B-A matches C184,all8 Jobs before65/97 per-pin traces,six old guards;no SDK changes",
+      "verified": "real-product-path:task204-appid-5204afcf93 coordinator47132exit0/closedlog,all Jobs/pins/guards observed;source-only:10models0skip/eight receipt mutations/source140/SDK95/frozen86/history/scripts/frame/input/224links/Ruff/diff;old failures retained",
+      "next": "Focused localcommit then approved product parent lifecycle and startup failure integration;parent crash ordering/fullVPN remain open",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-204"
+      ]
     }
   ],
   "blocks": [
@@ -3863,10 +3875,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T18:20:11+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-204",
+      "description": "MB-4 actual approved product AppID Get/free in original Jobs with independent C A-B-A and complete pin/guard receipts",
+      "type": "functional",
+      "created_at_utc": "2026-12-15T18:33:00+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1013,
-  "event_sequence": 3558,
+  "plan_revision": 1017,
+  "event_sequence": 3580,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -6843,6 +6862,16 @@
           "REQ-203"
         ],
         "plan_revision": 1013
+      },
+      {
+        "timestamp_utc": "2026-12-15T18:33:05+00:00",
+        "event_sequence": 3561,
+        "role": "planner",
+        "evidence": "TASK-204 REQ-204 requirements and acceptance matrix cover six files,current source140/SDK95 unchanged. Actual14 AppID A-B-A in original31411 Jobs vs independent immutable C184 with simultaneously approved target A/B/source21pins and44vendor,97outer. Two version/oneC/fiveproduct Jobs,typed result/parser and no error-as-free;original child before ctor/closeonce/firsterror/boundary/pin barriers. Reuse184 copies/186 common with explicit188 snapshot/191 runtime;old source facts not reinterpreted. Fixed original caps/resource floor/six oldguards/source/frame/script proof. Native is hypothesis until real receipts;parent/crash/installed95/fullVPN remains separate.",
+        "covers": [
+          "REQ-204"
+        ],
+        "plan_revision": 1017
       }
     ],
     "implementer": [
@@ -9116,6 +9145,16 @@
           "REQ-203"
         ],
         "plan_revision": 1013
+      },
+      {
+        "timestamp_utc": "2026-12-15T18:56:48+00:00",
+        "event_sequence": 3576,
+        "role": "implementer",
+        "evidence": "Implemented TASK-204 REQ-204 six scoped QA/audit/docs files,actual14source AppID Jobs with original before-constructor refs,closeonce/firsterror,independent immutable C184 pinned A-B-A and separate SDK/fixedQA pin observers. READY_TASK_OUTPUT_ID continuous-hardening-r1017-20261215183307;PRE_EDIT_OK_ID continuous-hardening-preedit-r1017-20261215185526 latest docs with earlier QA guards retained. Added bounded complete lossless receipt and negative tests,explicit context boundary and full original traces;all source140/SDK95/tests/roots/frozen/history unchanged. Both native QA contract/observer failures and fixture failure retained/corrected without product or security limit changes.",
+        "covers": [
+          "REQ-204"
+        ],
+        "plan_revision": 1017
       }
     ],
     "validator": [
@@ -11178,6 +11217,16 @@
           "REQ-203"
         ],
         "plan_revision": 1013
+      },
+      {
+        "timestamp_utc": "2026-12-15T18:56:49+00:00",
+        "event_sequence": 3577,
+        "role": "validator",
+        "evidence": "Validated TASK-204 REQ-204 real-product-path:actual approved31411 product14 AppID nativeA-B-A equals independent C184,8Jobs/65context/97outer per-pin proofs and six protected92/41maps exact;244spacechecks/14896814bytes/min1658699776. Invalid2/empty0 no false free/natural marker. Original47132exit0/logclosed,all204 originals ended. Validated source-only:10models0skip2.081s,eight actualreceipt mutations,source140/SDK95/frozen86/history/executed3scripts/frame/input,Ruff/format/diff224links pass;encoded1685/raw10360/RPC151690 withincaps. build/task204-plan final-check.json and original-coordinators.json with auditfcb7a48b0bbac5f5098de4ba3b623a5f1cfe679d108d83b974ffa5a10846d105. Failed cohorts remain failed;first outer97 unknown not adopted. No installed95/approved productparent/abruptcrash/fullVPN proof.",
+        "covers": [
+          "REQ-204"
+        ],
+        "plan_revision": 1017
       }
     ],
     "reviewer": [
@@ -13210,6 +13259,16 @@
           "REQ-203"
         ],
         "plan_revision": 1013
+      },
+      {
+        "timestamp_utc": "2026-12-15T18:56:50+00:00",
+        "event_sequence": 3578,
+        "role": "reviewer",
+        "evidence": "TASK-204 REQ-204 same-agent review checked Implementation Quality Contract,all scoped source/complete native receipts and executed copies. Acceptance actual path-derived allocation/free and independent C data,strict original Jobs before65/97pins. Counterexamples reject wrongrun/path/types/free flags/unknown Job/earlypin/receipt streams,empty/error neverfree. Considered the obvious better alternative: a smaller, simpler reuse of184 copy/C and188/191 approved contexts avoids new binary/runner;complete lossless receipt retains original16384/262144 limits rather than dropping observations. Native failures expose actual contracts:exit2 marker deliberatelyFalse;fixed-nine QA outer class distinct from installed SDK despite source similarity. Strict closures/counts stay unchanged,actual method/callback integration tests added;fixture install/restore selection failure preserved. First failed97outer remainsunknown;second closedbutunordered remainsfailed. All final originalcoordinator/Jobs/cleanup/guards observed. Parent uses immutable nine-source172 QA bootstrap plus installed84 dependencies,child exact14current source,not installed95 or product parent. In-process pin retention not durable/crash ordering;AppID/path data not file generation/approval/device/core cleanup authority;hash/version not vulnerability clearance. No separate supervisor or subagent;independent review absent. Branch closure nativeAppID component only,next approved productparent/no-ack startup/crash coupling/installed95/retention/controller/default-routeDNS/device/fullVPN/MB5. Public Windows gate and old199/169 unknowns remain protected.",
+        "covers": [
+          "REQ-204"
+        ],
+        "plan_revision": 1017
       }
     ],
     "closer": []
@@ -13217,22 +13276,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3542,
+  "exploration_output_event_sequence": 3562,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3543,
+  "ready_task_output_event_sequence": 3563,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r944-20261215131440",
-      "timestamp_utc": "2026-12-15T13:14:40+00:00",
-      "plan_revision": 944,
-      "event_sequence": 3215,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-191"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r947-20261215132838",
       "timestamp_utc": "2026-12-15T13:28:38+00:00",
@@ -13441,15 +13489,26 @@
         "TASK-203"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1017-20261215183307",
+      "timestamp_utc": "2026-12-15T18:33:07+00:00",
+      "plan_revision": 1017,
+      "event_sequence": 3563,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-204"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-203",
-  "current_task_entered_at_utc": "2026-12-15T18:21:37+00:00",
-  "current_task_event_sequence": 3544,
-  "current_task_ready_output_id": "continuous-hardening-r1013-20261215182136",
+  "current_task_id": "TASK-204",
+  "current_task_entered_at_utc": "2026-12-15T18:33:08+00:00",
+  "current_task_event_sequence": 3564,
+  "current_task_ready_output_id": "continuous-hardening-r1017-20261215183307",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T18:28:40+00:00",
-  "current_task_closure_event_sequence": 3558,
+  "current_task_closed_at_utc": "2026-12-15T18:56:51+00:00",
+  "current_task_closure_event_sequence": 3580,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -15510,23 +15569,33 @@
       "event_sequence": 3558,
       "entry_event_sequence": 3544,
       "ready_task_output_id": "continuous-hardening-r1013-20261215182136"
+    },
+    {
+      "task_id": "TASK-204",
+      "status": "verified",
+      "reason": "checkpoint TASK-204 native product AppID and original Job pin barriers: Six scoped files;actual14 productA-B-A matches C184,all8 Jobs before65/97 per-pin traces,six old guards;no SDK changes",
+      "next": "Focused localcommit then approved product parent lifecycle and startup failure integration;parent crash ordering/fullVPN remain open",
+      "timestamp_utc": "2026-12-15T18:56:51+00:00",
+      "event_sequence": 3580,
+      "entry_event_sequence": 3564,
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1013-20261215182724",
-  "pre_edit_plan_revision": 1013,
-  "pre_edit_at_utc": "2026-12-15T18:27:24+00:00",
-  "pre_edit_event_sequence": 3552,
-  "pre_edit_task_id": "TASK-203",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1017-20261215185526",
+  "pre_edit_plan_revision": 1017,
+  "pre_edit_at_utc": "2026-12-15T18:55:26+00:00",
+  "pre_edit_event_sequence": 3574,
+  "pre_edit_task_id": "TASK-204",
   "pre_edit_files": [
     "docs/development.md",
     "docs/device-client.md",
     "docs/security.md",
-    "docs/windows-application-id-worker.md"
+    "docs/windows-native-application-id.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1013-20261215182136",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1013-20261215182136",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -22451,6 +22520,84 @@
       "plan_revision": 1013,
       "event_sequence": 3552,
       "at_utc": "2026-12-15T18:27:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1017-20261215183414",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py",
+        ".idea-to-code/continuous-hardening/artifacts/task204-native-app-id-audit.json",
+        "docs/windows-native-application-id.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/device-client.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3567,
+      "at_utc": "2026-12-15T18:34:14+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1017-20261215184310",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3568,
+      "at_utc": "2026-12-15T18:43:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1017-20261215184713",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3570,
+      "at_utc": "2026-12-15T18:47:13+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1017-20261215185222",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3572,
+      "at_utc": "2026-12-15T18:52:22+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1017-20261215185526",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-native-application-id.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3574,
+      "at_utc": "2026-12-15T18:55:26+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -23992,6 +24139,77 @@
       "plan_revision": 1013,
       "event_sequence": 3553,
       "at_utc": "2026-12-15T18:27:24+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1017-20261215184310",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task204-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1017-20261215184310",
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3569,
+      "at_utc": "2026-12-15T18:43:10+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1017-20261215184713",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task204-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1017-20261215184713",
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3571,
+      "at_utc": "2026-12-15T18:47:13+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1017-20261215185222",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task204-plan\\source.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1017-20261215185222",
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3573,
+      "at_utc": "2026-12-15T18:52:22+00:00",
+      "wrapper_compliant": true
+    },
+    {
+      "id": "continuous-hardening-guarded-apply-r1017-20261215185526",
+      "task_id": "TASK-204",
+      "owner": "agent",
+      "files": [
+        "docs/development.md",
+        "docs/device-client.md",
+        "docs/security.md",
+        "docs/windows-native-application-id.md"
+      ],
+      "patch_file": "D:\\code\\maskproxy\\build\\task204-plan\\docs.patch",
+      "pre_edit_ok_id": "continuous-hardening-preedit-r1017-20261215185526",
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
+      "plan_revision": 1017,
+      "event_sequence": 3575,
+      "at_utc": "2026-12-15T18:55:26+00:00",
       "wrapper_compliant": true
     }
   ],
@@ -28965,6 +29183,24 @@
       "exploration_output_id": "continuous-hardening-explore-r1013-20261215182136",
       "event_sequence": 3546,
       "acquired_at_utc": "2026-12-15T18:23:51+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1017-20261215183413",
+      "owner": "agent",
+      "task_id": "TASK-204",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py",
+        ".idea-to-code/continuous-hardening/artifacts/task204-native-app-id-audit.json",
+        "docs/windows-native-application-id.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/device-client.md"
+      ],
+      "plan_revision": 1017,
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "event_sequence": 3566,
+      "acquired_at_utc": "2026-12-15T18:34:13+00:00"
     }
   ],
   "delegation_records": [
@@ -30313,6 +30549,16 @@
       "plan_revision": 1008,
       "event_sequence": 3537,
       "recorded_at_utc": "2026-12-15T18:20:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1013-20261215183259",
+      "classification": "new-related-scope",
+      "summary": "TASK204 actual native product AppID after committed203",
+      "rationale": "Product14 source needs approved native Get/free and independent C A-B-A evidence",
+      "action": "Six QA/docs files;reuse approved188/191 and immutable184,all original Jobs before pins",
+      "plan_revision": 1013,
+      "event_sequence": 3559,
+      "recorded_at_utc": "2026-12-15T18:32:59+00:00"
     }
   ],
   "scope_override_records": [
@@ -31228,7 +31474,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1013-20261215182350",
+  "visible_output_id": "continuous-hardening-visible-r1017-20261215183412",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -34575,6 +34821,20 @@
       "at_utc": "2026-12-15T18:23:50+00:00",
       "assistant_body_sha256": "13caf7e282d910a872708cdfabef52e0be16123752f629e7c187f8868ef77024",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1017-20261215183412",
+      "task_id": "TASK-204",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "8fdfa7263cb8fb1065728e83edf49fa9a81174a957dc7ca260ec8a4a67bf65f0",
+      "ready_task_output_id": "continuous-hardening-r1017-20261215183307",
+      "exploration_output_id": "continuous-hardening-explore-r1017-20261215183307",
+      "plan_revision": 1017,
+      "event_sequence": 3565,
+      "at_utc": "2026-12-15T18:34:12+00:00",
+      "assistant_body_sha256": "ed68b3cfd3999888af02f85912157cd2907f9adeb2d7a24031c96428afa6ec68",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -34715,7 +34975,8 @@
         "TASK-186 actual RuntimeStage original resource lifetime",
         "TASK-187 dev22 SDK84 immutable build",
         "TASK-202 original AppID allocation source component",
-        "TASK-203 fixed AppID worker and source capsule"
+        "TASK-203 fixed AppID worker and source capsule",
+        "TASK-204 native product AppID and original Job pin barriers"
       ],
       "covered_requirements": [
         "REQ-8",
@@ -34799,7 +35060,8 @@
         "REQ-186",
         "REQ-187",
         "REQ-202",
-        "REQ-203"
+        "REQ-203",
+        "REQ-204"
       ],
       "deferred_reason": "",
       "exploration_evidence": "MB-3 actual900second accounting/resource/fault/restore/cleanup accepted and QA removed. User explicitly selected standard OpenVPN plus registration tool, stable shared config owner self-service unbind distinct from certificate revoke, Windows/Linux first then macOS/Android/iOS. Independently explore existing identity/session/policy/admission/client code and mature extra-auth/local-key approaches before choosing executable requirements; same-IP oldTLS revival fence is required.",
@@ -34860,9 +35122,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T18:21:33+00:00",
-  "master_backlog_plan_revision": 1013,
-  "master_backlog_event_sequence": 3540,
+  "master_backlog_synced_at_utc": "2026-12-15T18:33:04+00:00",
+  "master_backlog_plan_revision": 1017,
+  "master_backlog_event_sequence": 3560,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -36665,6 +36927,50 @@
         "REQ-203"
       ],
       "plan_revision": 1013
+    },
+    {
+      "timestamp_utc": "2026-12-15T18:43:08+00:00",
+      "id": "D-204-lossless-native-receipt",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "QA component preserves complete original receipt as bounded raw JSON<=65536 then canonical zlib/base64 with exact decoded length/SHA256/EOF/no extra streams;encoded output remains<=16384 and RPCinput<=262144. Full C and product AppID observations/identities/Jobs/65context+97outer pin traces retained,not dropped or assertions weakened. Eight preflight models pass including full-size high-entropy repeated A/B data,corrupt/bomb/trailing streams,actual early-pin rejection and original constructor/IO+close firstfalseerror preservation. This is QA transport framing,not a new product protocol or larger old cap;process lifetime retention is not parent-crash protection.",
+      "covers": [
+        "REQ-204"
+      ],
+      "plan_revision": 1017
+    },
+    {
+      "timestamp_utc": "2026-12-15T18:47:11+00:00",
+      "id": "F-204-status2-job-model",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "First native cohort task204-appid-dac1071320 coordinator44932 observedexit1/log build/task204-native-1797360233323.log closed. Seven original Jobs closed/exitconfirmed/drained and65 context pins known closed in actual failure receipt;97 outer pin retirement unknown because boundary refused,not adopted/retried or retroaccepted. Four old92/41 before/finally guards exact. Failure was QA check_job requiring natural-zero job_empty_before_close True for expected error2. Actual unchanged NativeWindowsProcess._drain_job initializes False and only observes natural emptiness on exact exit0;error2 remains False despite mandatory hard terminate/drain/handle close. Correct QA expected markerFalse for2,True for0 while every original closed/exitconfirmed/drained/terminated predicate remains strict. Added executed actual _drain_job fixture for0/2,not just prose or a weaker assertion;new9 models pass. Preserve old coordinator/source/log/scripts/cohort. No full AppID acceptance from failed partial receipt;fresh isolated cohort next.",
+      "covers": [
+        "REQ-204"
+      ],
+      "plan_revision": 1017
+    },
+    {
+      "timestamp_utc": "2026-12-15T18:52:21+00:00",
+      "id": "F-204-distinct-pin-observers",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Second cohort task204-appid-e2b7088aa1 coordinator46960 observedexit1/log build/task204-native-fixed-1797360446806.log closed. Complete decoded actual receipt proves8 original Jobs,65context+97outer pins known closed and four old92/41before/finally guards exact,but required97 ordered outer traces absent. QA observed installed84 RuntimePin class;outer pins belong to distinct fixed-nine172-QA PinnedPath class although source bytes share pattern. Strict empty trace rejection retained. Added separate original outer observer and original method delegation,kept97-row/65-row and all typed retirement checks. New integration fixture executes both classes and actual ExitStack bound callbacks;initial fixture selected both install and end-of-run restore assignments,so early-guard expectation correctly failed. Preserve pre-fixture-install-selection-fix.py/ten-preflight.log;select only actual install phase,assertions unchanged. Current10 models pass2.039s including actual0/2 _drain_job,firstfalseerror/unknown-close and early pin rejection. First cohort97outer retirement remains unknown;no old adoption/retry,full ordered native acceptance pending fresh cohort.",
+      "covers": [
+        "REQ-204"
+      ],
+      "plan_revision": 1017
+    },
+    {
+      "timestamp_utc": "2026-12-15T18:56:47+00:00",
+      "id": "V-204-native-product-app-id",
+      "kind": "V",
+      "kind_label": "validation",
+      "text": "real-product-path:accepted task204-appid-5204afcf93 actual14-source31411 Get/blob/copy/voidfree A-B-A exactly matches independent C184calls3/releases3;two versions,one C,five product Jobs all8 known closed/exitconfirmed/drained. Invalid2 has no natural-zero marker/free witness;empty0 has no output/free witness. Complete65 SDKcontext and97 fixedQAouter per-pin traces true,244spacechecks/copied14896814/minfree1658699776/original256MiBfloor,six old92/41maps exact. Original coordinator47132 observedexit0/log build/task204-native-observed-1797360757225.log closed;all three original204 coordinators ended. source-only:current10models0skip2.081s,eight actualreceipt negative mutations,source140/SDK95/frozen86/history/3executed scripts/frame/input,224links/Ruff/format/diff pass. Encoded1685/raw10360/RPCinput151690 within original16384/65536raw/262144 caps;complete lossless facts. QA954ced4e75fa63ce45e402d32a8e8f359cc4c3211d2ddbf26a7e673e1df341e1/auditfcb7a48b0bbac5f5098de4ba3b623a5f1cfe679d108d83b974ffa5a10846d105. Two failed native histories and source fixture failure preserved,first outer97 retirement stillunknown. Component only,no installed95/productparent/crash/traffic/fullVPN.",
+      "covers": [
+        "REQ-204"
+      ],
+      "plan_revision": 1017
     }
   ],
   "pending_plan_update_sections": [],
@@ -37202,8 +37508,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "11f91c18204c2bd057e98e385f53f196220387ef7325abdec7efaecfa987986d",
-  "ready_task_output_plan_fingerprint": "11f91c18204c2bd057e98e385f53f196220387ef7325abdec7efaecfa987986d",
+  "exploration_output_plan_fingerprint": "15d2f6bc0bc75a1faf8ec57950cce5a4011a6bf56682f711293063c866b06c0c",
+  "ready_task_output_plan_fingerprint": "15d2f6bc0bc75a1faf8ec57950cce5a4011a6bf56682f711293063c866b06c0c",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-13T03:25:12+00:00",
     "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",

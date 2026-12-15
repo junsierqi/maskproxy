@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB-4 actual AppID native acceptance
-- Next gate: TASK203 source component accepted;native/parent/crash/installed95/fullVPN open
+- Current focus: MB-4 approved product parent integration
+- Next gate: TASK204 native component accepted,not installed95/productparent/crash/fullVPN
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | TASK-203 REQ-203 requirements and acceptance matrix cover ten files,SDK95/source140,original State before ctor and exact free proof before data. Dedicated8192/12288 profile worst-path/max-payload is a hypothesis requiring explicit serialization fixture;old query1024/1024 is a source fact. Exact14 closure/unchanged importer and known optional branches,cold isolated import/no native effects,negative protocol and frozen/history checks. No generic operation selector/old cap expansion/exception adoption/output retry. Native/parent/crash/fullVPN remain next. | REQ-203 |
-| Implementer | Implemented TASK-203 REQ-203 ten scoped files: added fixed AppID worker/exact14 capsule,18 protocol and16 capsule permanent tests,two root registrations each and four docs. READY_TASK_OUTPUT_ID continuous-hardening-r1013-20261215182136; PRE_EDIT_OK_ID continuous-hardening-preedit-r1013-20261215182724 latest docs and earlier source guards retained. State holds original owner before constructor;strict schema/profile,typed original free proof,one attempted output/redacted error,no cleanup/adoption/retry. Capsule decoder/importer reused exact,SDK95/source140 preserves old93/frozen86/history. Native/parent/fullVPN pending. | REQ-203 |
-| Validator | Validated TASK-203 REQ-203 fixture-only18 protocol tests and source-only16 capsule tests0skip;related358/0skip16.336s,builder11/entry5,Ruff/format/PS+Bashsyntax/diff and all document links pass. Actual cold isolated14-source import0 native effects,strict source hash/decompression/frame mutations and original owner/release/partial IO negatives. Executed512char/502astral+2048byte fixture:6102request/10252output,old query/policy caps unchanged. source140/SDK95/package97/old93/frozen86/history and root once exact,unchanged importer AST,frame42948/raw119468. All original local coordinators/fixture children observed ended;no native remote test in this task. build/task203-plan audit/logs/frame. Actual nativeAppID/installed95/productparent/crash/fullVPN remain unverified. | REQ-203 |
-| Reviewer | TASK-203 REQ-203 same-agent review checked Implementation Quality Contract,full scoped diff/permanent tests and source provenance. Accepted original owner registration before constructor,typed original free before detacheddata,strict run/path and one attempted record;counterexamples alias flags/wrong path/unknown allocation/partial write/flush/error never create free witness or cleanup retry. Considered the obvious better alternative: a smaller, simpler dedicated AppID profile reuses exact query startup/emitter and capsule importer instead of generic operation selector or controller-thread RPC;independent8192/12288 caps demonstrated worst fixture and old1024/16384 contracts unchanged. AST comparison and14 cold import preserve decoder/no fallback/optional branches. EmptyEOF/process exit not nativefree or policy/core retirement;future original approved parent must hold runtime/target pins and supervise Job. Process identity/private fields not impersonation/malicious Python sandbox or universal native deadline. No separate supervisor or subagent;independent review absent. Branch closure source/fixture only,next actual nativeAppID/C crosscheck then parent/startup/crash/installed95/controller/fullVPN. Old199/169 unknown protected;no public activation. | REQ-203 |
+| Planner | TASK-204 REQ-204 requirements and acceptance matrix cover six files,current source140/SDK95 unchanged. Actual14 AppID A-B-A in original31411 Jobs vs independent immutable C184 with simultaneously approved target A/B/source21pins and44vendor,97outer. Two version/oneC/fiveproduct Jobs,typed result/parser and no error-as-free;original child before ctor/closeonce/firsterror/boundary/pin barriers. Reuse184 copies/186 common with explicit188 snapshot/191 runtime;old source facts not reinterpreted. Fixed original caps/resource floor/six oldguards/source/frame/script proof. Native is hypothesis until real receipts;parent/crash/installed95/fullVPN remains separate. | REQ-204 |
+| Implementer | Implemented TASK-204 REQ-204 six scoped QA/audit/docs files,actual14source AppID Jobs with original before-constructor refs,closeonce/firsterror,independent immutable C184 pinned A-B-A and separate SDK/fixedQA pin observers. READY_TASK_OUTPUT_ID continuous-hardening-r1017-20261215183307;PRE_EDIT_OK_ID continuous-hardening-preedit-r1017-20261215185526 latest docs with earlier QA guards retained. Added bounded complete lossless receipt and negative tests,explicit context boundary and full original traces;all source140/SDK95/tests/roots/frozen/history unchanged. Both native QA contract/observer failures and fixture failure retained/corrected without product or security limit changes. | REQ-204 |
+| Validator | Validated TASK-204 REQ-204 real-product-path:actual approved31411 product14 AppID nativeA-B-A equals independent C184,8Jobs/65context/97outer per-pin proofs and six protected92/41maps exact;244spacechecks/14896814bytes/min1658699776. Invalid2/empty0 no false free/natural marker. Original47132exit0/logclosed,all204 originals ended. Validated source-only:10models0skip2.081s,eight actualreceipt mutations,source140/SDK95/frozen86/history/executed3scripts/frame/input,Ruff/format/diff224links pass;encoded1685/raw10360/RPC151690 withincaps. build/task204-plan final-check.json and original-coordinators.json with auditfcb7a48b0bbac5f5098de4ba3b623a5f1cfe679d108d83b974ffa5a10846d105. Failed cohorts remain failed;first outer97 unknown not adopted. No installed95/approved productparent/abruptcrash/fullVPN proof. | REQ-204 |
+| Reviewer | TASK-204 REQ-204 same-agent review checked Implementation Quality Contract,all scoped source/complete native receipts and executed copies. Acceptance actual path-derived allocation/free and independent C data,strict original Jobs before65/97pins. Counterexamples reject wrongrun/path/types/free flags/unknown Job/earlypin/receipt streams,empty/error neverfree. Considered the obvious better alternative: a smaller, simpler reuse of184 copy/C and188/191 approved contexts avoids new binary/runner;complete lossless receipt retains original16384/262144 limits rather than dropping observations. Native failures expose actual contracts:exit2 marker deliberatelyFalse;fixed-nine QA outer class distinct from installed SDK despite source similarity. Strict closures/counts stay unchanged,actual method/callback integration tests added;fixture install/restore selection failure preserved. First failed97outer remainsunknown;second closedbutunordered remainsfailed. All final originalcoordinator/Jobs/cleanup/guards observed. Parent uses immutable nine-source172 QA bootstrap plus installed84 dependencies,child exact14current source,not installed95 or product parent. In-process pin retention not durable/crash ordering;AppID/path data not file generation/approval/device/core cleanup authority;hash/version not vulnerability clearance. No separate supervisor or subagent;independent review absent. Branch closure nativeAppID component only,next approved productparent/no-ack startup/crash coupling/installed95/retention/controller/default-routeDNS/device/fullVPN/MB5. Public Windows gate and old199/169 unknowns remain protected. | REQ-204 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -18821,4 +18821,128 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK-203 fixed AppID worker and source capsule: Ten scoped files,SDK95/source140;original release proof in bounded one-shot protocol and exact14 memory capsule; verified: fixture-only:18protocol/16capsule/358related0skip,builder11/entry5;source-only:Ruff/format/syntax/diff/221links,source140/old93/frozen86/history;6102in10252out and42948frame,all original test processes ended; gate: pass
 - Covers: REQ-203
+
+### 2026-12-15T18:32:59+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1013-20261215183259: new-related-scope TASK204 actual native product AppID after committed203
+
+### 2026-12-15T18:33:00+00:00 - requirement-add
+
+- Detail: REQ-204: MB-4 actual approved product AppID Get/free in original Jobs with independent C A-B-A and complete pin/guard receipts
+- Covers: REQ-204
+
+### 2026-12-15T18:33:04+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-15T18:33:05+00:00 - role-planner
+
+- Detail: TASK-204 REQ-204 requirements and acceptance matrix cover six files,current source140/SDK95 unchanged. Actual14 AppID A-B-A in original31411 Jobs vs independent immutable C184 with simultaneously approved target A/B/source21pins and44vendor,97outer. Two version/oneC/fiveproduct Jobs,typed result/parser and no error-as-free;original child before ctor/closeonce/firsterror/boundary/pin barriers. Reuse184 copies/186 common with explicit188 snapshot/191 runtime;old source facts not reinterpreted. Fixed original caps/resource floor/six oldguards/source/frame/script proof. Native is hypothesis until real receipts;parent/crash/installed95/fullVPN remains separate.
+- Covers: REQ-204
+
+### 2026-12-15T18:33:07+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1017-20261215183307
+
+### 2026-12-15T18:33:08+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-204; ready_output=continuous-hardening-r1017-20261215183307
+
+### 2026-12-15T18:34:12+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1017-20261215183412 for TASK-204
+
+### 2026-12-15T18:34:13+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1017-20261215183413: agent owns TASK-204
+
+### 2026-12-15T18:34:15+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1017-20261215183414 for TASK-204
+
+### 2026-12-15T18:43:09+00:00 - record-D
+
+- Detail: D-204-lossless-native-receipt: QA component preserves complete original receipt as bounded raw JSON<=65536 then canonical zlib/base64 with exact decoded length/SHA256/EOF/no extra streams;encoded output remains<=16384 and RPCinput<=262144. Full C and product AppID observations/identities/Jobs/65context+97outer pin traces retained,not dropped or assertions weakened. Eight preflight models pass including full-size high-entropy repeated A/B data,corrupt/bomb/trailing streams,actual early-pin rejection and original constructor/IO+close firstfalseerror preservation. This is QA transport framing,not a new product protocol or larger old cap;process lifetime retention is not parent-crash protection.
+- Covers: REQ-204
+
+### 2026-12-15T18:43:10+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1017-20261215184310 for TASK-204
+
+### 2026-12-15T18:43:10+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-204: .idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py
+
+### 2026-12-15T18:47:11+00:00 - record-F
+
+- Detail: F-204-status2-job-model: First native cohort task204-appid-dac1071320 coordinator44932 observedexit1/log build/task204-native-1797360233323.log closed. Seven original Jobs closed/exitconfirmed/drained and65 context pins known closed in actual failure receipt;97 outer pin retirement unknown because boundary refused,not adopted/retried or retroaccepted. Four old92/41 before/finally guards exact. Failure was QA check_job requiring natural-zero job_empty_before_close True for expected error2. Actual unchanged NativeWindowsProcess._drain_job initializes False and only observes natural emptiness on exact exit0;error2 remains False despite mandatory hard terminate/drain/handle close. Correct QA expected markerFalse for2,True for0 while every original closed/exitconfirmed/drained/terminated predicate remains strict. Added executed actual _drain_job fixture for0/2,not just prose or a weaker assertion;new9 models pass. Preserve old coordinator/source/log/scripts/cohort. No full AppID acceptance from failed partial receipt;fresh isolated cohort next.
+- Covers: REQ-204
+
+### 2026-12-15T18:47:13+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1017-20261215184713 for TASK-204
+
+### 2026-12-15T18:47:13+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-204: .idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py
+
+### 2026-12-15T18:52:21+00:00 - record-F
+
+- Detail: F-204-distinct-pin-observers: Second cohort task204-appid-e2b7088aa1 coordinator46960 observedexit1/log build/task204-native-fixed-1797360446806.log closed. Complete decoded actual receipt proves8 original Jobs,65context+97outer pins known closed and four old92/41before/finally guards exact,but required97 ordered outer traces absent. QA observed installed84 RuntimePin class;outer pins belong to distinct fixed-nine172-QA PinnedPath class although source bytes share pattern. Strict empty trace rejection retained. Added separate original outer observer and original method delegation,kept97-row/65-row and all typed retirement checks. New integration fixture executes both classes and actual ExitStack bound callbacks;initial fixture selected both install and end-of-run restore assignments,so early-guard expectation correctly failed. Preserve pre-fixture-install-selection-fix.py/ten-preflight.log;select only actual install phase,assertions unchanged. Current10 models pass2.039s including actual0/2 _drain_job,firstfalseerror/unknown-close and early pin rejection. First cohort97outer retirement remains unknown;no old adoption/retry,full ordered native acceptance pending fresh cohort.
+- Covers: REQ-204
+
+### 2026-12-15T18:52:22+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1017-20261215185222 for TASK-204
+
+### 2026-12-15T18:52:22+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-204: .idea-to-code/continuous-hardening/artifacts/qa_task204_native_app_id.py
+
+### 2026-12-15T18:55:26+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1017-20261215185526 for TASK-204
+
+### 2026-12-15T18:55:27+00:00 - implementation-guarded-apply
+
+- Detail: Applied guarded patch for TASK-204: docs/development.md, docs/device-client.md, docs/security.md, docs/windows-native-application-id.md
+
+### 2026-12-15T18:56:47+00:00 - record-V
+
+- Detail: V-204-native-product-app-id: real-product-path:accepted task204-appid-5204afcf93 actual14-source31411 Get/blob/copy/voidfree A-B-A exactly matches independent C184calls3/releases3;two versions,one C,five product Jobs all8 known closed/exitconfirmed/drained. Invalid2 has no natural-zero marker/free witness;empty0 has no output/free witness. Complete65 SDKcontext and97 fixedQAouter per-pin traces true,244spacechecks/copied14896814/minfree1658699776/original256MiBfloor,six old92/41maps exact. Original coordinator47132 observedexit0/log build/task204-native-observed-1797360757225.log closed;all three original204 coordinators ended. source-only:current10models0skip2.081s,eight actualreceipt negative mutations,source140/SDK95/frozen86/history/3executed scripts/frame/input,224links/Ruff/format/diff pass. Encoded1685/raw10360/RPCinput151690 within original16384/65536raw/262144 caps;complete lossless facts. QA954ced4e75fa63ce45e402d32a8e8f359cc4c3211d2ddbf26a7e673e1df341e1/auditfcb7a48b0bbac5f5098de4ba3b623a5f1cfe679d108d83b974ffa5a10846d105. Two failed native histories and source fixture failure preserved,first outer97 retirement stillunknown. Component only,no installed95/productparent/crash/traffic/fullVPN.
+- Covers: REQ-204
+
+### 2026-12-15T18:56:48+00:00 - role-implementer
+
+- Detail: Implemented TASK-204 REQ-204 six scoped QA/audit/docs files,actual14source AppID Jobs with original before-constructor refs,closeonce/firsterror,independent immutable C184 pinned A-B-A and separate SDK/fixedQA pin observers. READY_TASK_OUTPUT_ID continuous-hardening-r1017-20261215183307;PRE_EDIT_OK_ID continuous-hardening-preedit-r1017-20261215185526 latest docs with earlier QA guards retained. Added bounded complete lossless receipt and negative tests,explicit context boundary and full original traces;all source140/SDK95/tests/roots/frozen/history unchanged. Both native QA contract/observer failures and fixture failure retained/corrected without product or security limit changes.
+- Covers: REQ-204
+
+### 2026-12-15T18:56:49+00:00 - role-validator
+
+- Detail: Validated TASK-204 REQ-204 real-product-path:actual approved31411 product14 AppID nativeA-B-A equals independent C184,8Jobs/65context/97outer per-pin proofs and six protected92/41maps exact;244spacechecks/14896814bytes/min1658699776. Invalid2/empty0 no false free/natural marker. Original47132exit0/logclosed,all204 originals ended. Validated source-only:10models0skip2.081s,eight actualreceipt mutations,source140/SDK95/frozen86/history/executed3scripts/frame/input,Ruff/format/diff224links pass;encoded1685/raw10360/RPC151690 withincaps. build/task204-plan final-check.json and original-coordinators.json with auditfcb7a48b0bbac5f5098de4ba3b623a5f1cfe679d108d83b974ffa5a10846d105. Failed cohorts remain failed;first outer97 unknown not adopted. No installed95/approved productparent/abruptcrash/fullVPN proof.
+- Covers: REQ-204
+
+### 2026-12-15T18:56:50+00:00 - role-reviewer
+
+- Detail: TASK-204 REQ-204 same-agent review checked Implementation Quality Contract,all scoped source/complete native receipts and executed copies. Acceptance actual path-derived allocation/free and independent C data,strict original Jobs before65/97pins. Counterexamples reject wrongrun/path/types/free flags/unknown Job/earlypin/receipt streams,empty/error neverfree. Considered the obvious better alternative: a smaller, simpler reuse of184 copy/C and188/191 approved contexts avoids new binary/runner;complete lossless receipt retains original16384/262144 limits rather than dropping observations. Native failures expose actual contracts:exit2 marker deliberatelyFalse;fixed-nine QA outer class distinct from installed SDK despite source similarity. Strict closures/counts stay unchanged,actual method/callback integration tests added;fixture install/restore selection failure preserved. First failed97outer remainsunknown;second closedbutunordered remainsfailed. All final originalcoordinator/Jobs/cleanup/guards observed. Parent uses immutable nine-source172 QA bootstrap plus installed84 dependencies,child exact14current source,not installed95 or product parent. In-process pin retention not durable/crash ordering;AppID/path data not file generation/approval/device/core cleanup authority;hash/version not vulnerability clearance. No separate supervisor or subagent;independent review absent. Branch closure nativeAppID component only,next approved productparent/no-ack startup/crash coupling/installed95/retention/controller/default-routeDNS/device/fullVPN/MB5. Public Windows gate and old199/169 unknowns remain protected.
+- Covers: REQ-204
+
+## TASK-204 native product AppID and original Job pin barriers (gate: pass)
+
+- Timestamp: 2026-12-15T18:56:50+00:00
+- Delivered: Six scoped files;actual14 productA-B-A matches C184,all8 Jobs before65/97 per-pin traces,six old guards;no SDK changes
+- Verified: real-product-path:task204-appid-5204afcf93 coordinator47132exit0/closedlog,all Jobs/pins/guards observed;source-only:10models0skip/eight receipt mutations/source140/SDK95/frozen86/history/scripts/frame/input/224links/Ruff/diff;old failures retained
+- Next: Focused localcommit then approved product parent lifecycle and startup failure integration;parent crash ordering/fullVPN remain open
+- Covers: REQ-204
+
+### Verification - TASK-204 native product AppID and original Job pin barriers (gate: pass)
+
+- Timestamp: 2026-12-15T18:56:50+00:00
+- Verified: real-product-path:task204-appid-5204afcf93 coordinator47132exit0/closedlog,all Jobs/pins/guards observed;source-only:10models0skip/eight receipt mutations/source140/SDK95/frozen86/history/scripts/frame/input/224links/Ruff/diff;old failures retained
+- Covers: REQ-204
+
+### 2026-12-15T18:56:51+00:00 - checkpoint
+
+- Detail: TASK-204 native product AppID and original Job pin barriers: Six scoped files;actual14 productA-B-A matches C184,all8 Jobs before65/97 per-pin traces,six old guards;no SDK changes; verified: real-product-path:task204-appid-5204afcf93 coordinator47132exit0/closedlog,all Jobs/pins/guards observed;source-only:10models0skip/eight receipt mutations/source140/SDK95/frozen86/history/scripts/frame/input/224links/Ruff/diff;old failures retained; gate: pass
+- Covers: REQ-204
 
