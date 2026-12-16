@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 protected release file and trusted installer/runtime composition
-- Next gate: REQ253 data codec source/fixtures accepted;protectedSystempersistence/auth/initializer/faultcrash/fullproductopen
+- Current focus: MB4 actual SYSTEM protected release file acceptance
+- Next gate: REQ254 localcomponentcheckpoint only;SYSTEMdataIO/corrupt-concurrency-recovery acceptance remains255
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-253 REQ-253 technicalMB4 releasebinding prerequisite requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. Read184codec/StorageInstallation/Runtime/252imageRoot/old215entry/240MSI necessarycontext. Sevenfiles352layout old184reuse/new48snapshot45old44unchanged;release_binding_test.cpp independentPythonhashlib vector/alltruncations-byteflips/rehashedsemanticIDsvolume-size-domain-reserved/opaquevalid/unaligned/outputs and16CTest. No file/actualSYSTEM/SCM/auth/newsigningpolicy. Currentplancomplete beforeREADY;F2522lesson no laterdesignappendwithoutrefresh. | REQ-253 |
-| Implementer | Implemented TASK-253 REQ-253 release_binding.hpp/.cpp/_test.cpp/CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1237-20261216204906 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1237-20261216204933. Fixed352 layout/unchanged184codec reuse/CryptHashCertificate2/6distinctsamevolumeIDs/existing16MiBbound/exactlength-domain-reserved/LE/outputunchanged/unalignedsafe/no serializedSIDcast. IndependentPython vector/separatepublicchecksum semantics;no filesDPAPI-SCM-auth-hostactivation. Old45archived44unchanged/new48/currentplan1237 unchanged;rawbuildvectors retained. | REQ-253 |
-| Validator | Validated TASK-253 REQ-253 source-only strictpinnedMSVC14.36.32532SDK10.0.22621C++20W4WXstaticbuild/clangformat/new48exact/old45archive44unchanged/source142SDK96pkg98/history/current1237/sourceguardsnoapplicationIO orSIDcast. fixture-only16CTest0/independentPythonhashlib-struct352vector byteexact/7positives/763decoderrefusals including352truncations352singlebytecorruptions57valid-rehashedsemantic cases/24encoderrefusals/outputunchanged/unaligned/all15sixIDaliases5volumeconflicts/sizebounds/opaquezeros. Forgedvalidopaquehash withrecomputedchecksum intentionallyparses/publicnotauth. Oldobject-image1314SKIPs explicit. Original29583exit0/logsclosed/build73.034s/ctest2.008s-coordinator;no remoteSystemfile test/cryptoAPI failureinjection orpersistence claimed. | REQ-253 |
-| Reviewer | Reviewed TASK-253 REQ-253 finaldocumentationclarification underunchanged1237 Implementation Quality Contract same-agent review/scope/boundary review. Obvious better alternative:call29583 originalexecsessionID ratherthan implysampledOSPID. Native48sourcebytes/build16CTest/independentvector counts unchanged;docs-onlywording andreview-final-clarified.json explicitidentitytype checked,not rerunnative. Existingpublicchecksum/authboundary/source44unchangedold45/14296pkg98/UNKNOWN/caps remain. Localobservedexit0/logsclosed,OSPIDnotsampled,allscopefacts bounded. | REQ-253 |
+| Planner | Planned TASK-254 REQ-254 technicalMB4 protectedrelease source/localcheckpoint requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. ReadStorageInstallation/Identity/Runtime live APIs/252image/253codec;sevenfiles/old48archive47unchanged/new51. storage_release_test.cpp/17CTest/actualordinary-primary+impersonation refusals/zeroIO/knownclose,source4SD2Crypto/preownedoutputs/onceWriteFlushReadback/224entropy352payload/share0/context/close-businessfacts distinct. RealSystemfilepositive-corrupt-context-concurrency-reopen-fault evidence explicitlypending255,noclaimfromlocalguards. No oldschema/host/SCM/initializeractivation orcaprelaxation. | REQ-254 |
+| Implementer | Implemented TASK-254 REQ-254 storage_release.hpp/.cpp/_test.cpp/CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1241-20261216211003 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1241-20261216211102. Fixedrelease exclusivecreate/existingread/livewrittenstate-receipt-image orliveRuntime/nativeSID,primarySystem/noThread/4-or2actualSDowners/ownIDs/224entropy352payload/SystemDPAPI/onceWriteFlushReadback/exactread/preownedoutputs. Businessoutcome-error independentfromnativecloseUnknown-error;no borrowedclose/retry/repair/hostactivation. C4389testtype/explicitcstdint andencodererrorforwarding correctedwithoutrelaxation;3sourcebuildcontexts preserved,new51/old48archive47unchanged. | REQ-254 |
+| Validator | Validated TASK-254 REQ-254 source-only strictpinnedC++20MSVC14.36.32532SDK10.0.22621W4WXstaticbuild/format/native51exact/old48archive47unchanged/142SDK96pkg98/current1241/callorder/livecontexts/actualSD-beforeIO/nativeoutput-UNKNOWN/business-closefacts separate/no overwrite-delete-retry. fixture-only17CTest0/4actuallocalstate-primary-impersonation cases,independentprimarySystem0/3product+1controltokensclosed/noThreadrestore/zero file-acquiresSDqueriesCryptoWrites;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed,notOSPIDclaims;firstfailed/secondpassing/thirdfinal inputs-builds retained. ActualSystemfilepositive/corrupt-context-concurrency-reopen/fault/rollback/persistence unverified255;localnegativepassnotfullacceptance. | REQ-254 |
+| Reviewer | Reviewed TASK-254 REQ-254 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative:minimalexplicitfileowner reusingoldSystemDPAPI/liveparent APIs ratherthangenericI/O/callerpath/recordcopyauthority/refactoringfrozenold48. ActualprimarySystem/noThread/strictSD andcurrentnativeIDs/livewriter-image/readerRuntime required;domain224/header24/352codec/bounds acceptedlengthnotnativealloccap. OnceWriteFlushReadback/partialWriteUnknown/separatebusiness-vs-close outcome/preownedSDCrypto/unknownretainparents/zeroize/borrowedneverclosed inspected. Errorforwarding sourcefix notnativefaultproof. Only17CTest/4ordinaryguard cases actual here;no Systemfilebranch/corrupt/concurrency/reopen/fault orsharedMSIhostretirement proof. Partiallocalcheckpoint honest,real255 mandatory;oldUNKNOWN/protections/codebytes/caps/1241 unchanged. | REQ-254 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23602,4 +23602,96 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: Reviewed TASK-253 REQ-253 finaldocumentationclarification underunchanged1237 Implementation Quality Contract same-agent review/scope/boundary review. Obvious better alternative:call29583 originalexecsessionID ratherthan implysampledOSPID. Native48sourcebytes/build16CTest/independentvector counts unchanged;docs-onlywording andreview-final-clarified.json explicitidentitytype checked,not rerunnative. Existingpublicchecksum/authboundary/source44unchangedold45/14296pkg98/UNKNOWN/caps remain. Localobservedexit0/logsclosed,OSPIDnotsampled,allscopefacts bounded.
 - Covers: REQ-253
+
+### 2026-12-16T21:09:54+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1237-20261216210954: new-related-scope TASK254 MB4 protected release file component/local guard checkpoint
+
+### 2026-12-16T21:09:55+00:00 - requirement-add
+
+- Detail: REQ-254: Technical MB4/253 protectedrelease persistence component/local checkpoint: inactiveStorageRelease fixedrelease Nt-relativeexclusivecreate andexisting-onlyopen,primarySYSTEM/no thread token,strictactualSys/serviceSID directory-fileSD beforeIO andnativeIDs. Writer retains livewritten StorageIdentity/StorageInstallation plusadmittedInstallationImageRoot;readerretainsliveadmittedStorageRuntime/originaldirectory/trustednativeSID. Systemcurrent-userDPAPI/352codec/domain+canonical184receipt+releaseID entropy224/header24/maxcipher16384;oncewriteactualcount/flush/readback/contextcheck,exact-read-decrypt-canonical-match. No retry/overwrite/truncate/delete/repair/publicinitializer. Preowned outputs/explicitonceclose/nativeUNKNOWN retainingparents andbusinessoutcome separatefromclosefacts. Local51strict/17CTest/freshstate/ordinaryprimaryrefusal/selfimpersonation knownclosure;actualSystemfilepositive/wrongcontext/corrupt/concurrency/reopen/fault evidence explicitlypendingnext255. No host/installer/runtimeactivation.
+- Covers: REQ-254
+
+### 2026-12-16T21:09:55+00:00 - record-D
+
+- Detail: D-254-1: Selectedminimalreuse: newStorageRelease alongsideoldStorageInstallation,old48 untouchedexceptCMake. Fixedrelease file separatefromstate/installation. Writer APIborrows livewrittenstate+receipt+252image andtrustednativeSID/strictSD; readerborrows originaldir/liveadmittedRuntime/trustednativeSID toavoidweakingrecordcopy-as-authority. AuthenticateprimarySystem/noThread beforefileIO;SIDsyntaxnotserviceauthcallerlookupstillneeded. GetSecurityInfo actualSDowners4writer(dir,state,receipt,release),2reader(dir,release);8192accepteddescriptorbound notnativeallocationlimit. DPAPIcurrentSystemUIForbidden,352payload,24header/max16384cipher acceptancebound;entropy224(domain16+unchangedcanonical184receipt+originalreleaseID24). BusinessReleaseOutcome/error andnative_unknown/closed/close_error separate;nativeclosefailure mustnotrewritepriorbusinessresult. Createonly/existingonly publicmethods,no callbacks/paths. Localpreconditions cannotproveSystemfilepaths;next255 actualfixture mandatory beforepersistenceacceptance.
+- Covers: REQ-254
+
+### 2026-12-16T21:10:00+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T21:10:01+00:00 - role-planner
+
+- Detail: Planned TASK-254 REQ-254 technicalMB4 protectedrelease source/localcheckpoint requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. ReadStorageInstallation/Identity/Runtime live APIs/252image/253codec;sevenfiles/old48archive47unchanged/new51. storage_release_test.cpp/17CTest/actualordinary-primary+impersonation refusals/zeroIO/knownclose,source4SD2Crypto/preownedoutputs/onceWriteFlushReadback/224entropy352payload/share0/context/close-businessfacts distinct. RealSystemfilepositive-corrupt-context-concurrency-reopen-fault evidence explicitlypending255,noclaimfromlocalguards. No oldschema/host/SCM/initializeractivation orcaprelaxation.
+- Covers: REQ-254
+
+### 2026-12-16T21:10:03+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1241-20261216211003
+
+### 2026-12-16T21:10:04+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-254; ready_output=continuous-hardening-r1241-20261216211003
+
+### 2026-12-16T21:11:00+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1241-20261216211059 for TASK-254
+
+### 2026-12-16T21:11:01+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1241-20261216211101: agent owns TASK-254
+
+### 2026-12-16T21:11:02+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1241-20261216211102 for TASK-254
+
+### 2026-12-16T21:19:50+00:00 - record-F
+
+- Detail: F-254-1: Originalexecsession62622 observedexit1(strictbuild75.954s),notOSPIDsample: newtest C4389 signed/unsigned conditionalWinErrorcomparison triggersWX2220 atstorage_release_test.cpp71. Productlibrary compiles;CTest notstarted. Preserve first-local/source51/native-first-build objects-libs-exes/log hashes in first-failure.json. UseexplicitDWORDexpected andexplicitcstdint includesforuintptr_t;no assertion/cap/policyrelaxation. Freshsecondbuild only,no overwritingfailedcontext. ActualSystemfileIO stillunexecuted.
+- Covers: REQ-254
+
+### 2026-12-16T21:26:18+00:00 - record-F
+
+- Detail: F-254-2: Source review after second-local17CTestpass confirms prepare_context collapsed any oldreceiptencoder native failure into ERROR_INVALID_DATA13. Preserve second-local/native-second-build/source51 as passedlocalguards only,not fullpersistence acceptance. Forward actual encode_installation_receipt DWORD error;no guard/assertion relaxation. This is source-confirmeddiagnosticfix,not an injected/executedCrypto failure. Freshthirdbuild source51;actualSystemfile andnativefailureinjection stillpending255. Originalsecondexecsession16696exit0 observed,notOSPIDsample.
+- Covers: REQ-254
+
+### 2026-12-16T21:32:56+00:00 - role-implementer
+
+- Detail: Implemented TASK-254 REQ-254 storage_release.hpp/.cpp/_test.cpp/CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1241-20261216211003 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1241-20261216211102. Fixedrelease exclusivecreate/existingread/livewrittenstate-receipt-image orliveRuntime/nativeSID,primarySystem/noThread/4-or2actualSDowners/ownIDs/224entropy352payload/SystemDPAPI/onceWriteFlushReadback/exactread/preownedoutputs. Businessoutcome-error independentfromnativecloseUnknown-error;no borrowedclose/retry/repair/hostactivation. C4389testtype/explicitcstdint andencodererrorforwarding correctedwithoutrelaxation;3sourcebuildcontexts preserved,new51/old48archive47unchanged.
+- Covers: REQ-254
+
+### 2026-12-16T21:32:57+00:00 - role-validator
+
+- Detail: Validated TASK-254 REQ-254 source-only strictpinnedC++20MSVC14.36.32532SDK10.0.22621W4WXstaticbuild/format/native51exact/old48archive47unchanged/142SDK96pkg98/current1241/callorder/livecontexts/actualSD-beforeIO/nativeoutput-UNKNOWN/business-closefacts separate/no overwrite-delete-retry. fixture-only17CTest0/4actuallocalstate-primary-impersonation cases,independentprimarySystem0/3product+1controltokensclosed/noThreadrestore/zero file-acquiresSDqueriesCryptoWrites;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed,notOSPIDclaims;firstfailed/secondpassing/thirdfinal inputs-builds retained. ActualSystemfilepositive/corrupt-context-concurrency-reopen/fault/rollback/persistence unverified255;localnegativepassnotfullacceptance.
+- Covers: REQ-254
+
+### 2026-12-16T21:32:57+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-254 REQ-254 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative:minimalexplicitfileowner reusingoldSystemDPAPI/liveparent APIs ratherthangenericI/O/callerpath/recordcopyauthority/refactoringfrozenold48. ActualprimarySystem/noThread/strictSD andcurrentnativeIDs/livewriter-image/readerRuntime required;domain224/header24/352codec/bounds acceptedlengthnotnativealloccap. OnceWriteFlushReadback/partialWriteUnknown/separatebusiness-vs-close outcome/preownedSDCrypto/unknownretainparents/zeroize/borrowedneverclosed inspected. Errorforwarding sourcefix notnativefaultproof. Only17CTest/4ordinaryguard cases actual here;no Systemfilebranch/corrupt/concurrency/reopen/fault orsharedMSIhostretirement proof. Partiallocalcheckpoint honest,real255 mandatory;oldUNKNOWN/protections/codebytes/caps/1241 unchanged.
+- Covers: REQ-254
+
+### 2026-12-16T21:32:58+00:00 - record-I
+
+- Detail: I-254: Learning: keepbusinessresult/error separatefromnativeclosefacts so written-verified maycoexistwithreleaseUNKNOWN withoutpublishingrecord;zero writecount onfailedwrite notproofuntouched. Typedliveparent references preservecontextbetterthanrecordcopiesalone. Strictcompiler caughtDWORDtestmismatch;source reviewcaughtcollapsednativeencodererror despitepassinglocalguards. Preserveall3contexts/errorchronology. LocalactorSystem0 mustnot masqueradeasfilefunctionalcoverage;actual255 stillmandatory. LocalIDs areexecsessions,notOSPID. No skillchangesinstalled.
+- Covers: REQ-254
+
+## TASK254 stage protected release file local component checkpoint (gate: pass)
+
+- Timestamp: 2026-12-16T21:32:59+00:00
+- Delivered: InactiveStorageRelease/Systemguard/actualSD-originalIDs/livecontexts/DPAPI352-224/onceIO/nativeownership-businessseparation+CMake/three docs/new51
+- Verified: source-only strictpinnedC++20W4WXstatic/format/new51/old48archive47unchanged/142SDK96pkg98/history/current1241/SD-beforeIO/context/nativeclose sourceguards. fixture-only17CTest0/4actuallocalordinary-primary-thread-state cases/System0/3product+1controltokencloses/noThreadrestore/zero file-Crypto-write;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed/notOSPID;failed-first/pass-second/final-third sources-builds retained. ActualSYSTEMfilepositive/corrupt-concurrency-reopen/fault persistence UNVERIFIED,next255;notfullacceptance.
+- Next: Inspectexact11tracked/secrets/indexbytecheck,localcommitStage-not-full-acceptance,nopush. Then TASK255 MB4 actualprotectedrelease file acceptance forcommitted51: sourcegroundmature252SYSTEMowner/240MSI/independentreader APIs andwrittenstate-receipt closureorder. Needactualliveimage beforewriterparentsclose,actualSystem4SD2Crypto/oneWriteFlushReadback/knowncloses;thenexistingreader/expectedimage+IDs/DPAPI/context/nonce,wrongcontexts/corrupt-truncate/strictSD/collision/concurrency/closedparent/no repair. Preserveold51native/source142SDK96pkg98/caps andallfailures;originalJobsSCM/remainingguards/pins/logs toknownresultorboundedUNKNOWN,no nativecohortrebind. Newfixedbinaryfolderonlyexclusivecreate/noexistingadopt/originalIDcleanup+absence. No prodserviceactivation/old215entry reuse/reboot/oldUNKNOWNcleanup. LatertrustedMSI/newdisabledoriginalservice/freshstate/runtime,writeflushreleasefault/rollback/crashreplay/IPCjournal/fullWindowsLinuxclients/master. Retain7228972296/217227243246247UNKNOWN/allrawbuilds.
+- Covers: REQ-254
+
+### Verification - TASK254 stage protected release file local component checkpoint (gate: pass)
+
+- Timestamp: 2026-12-16T21:32:59+00:00
+- Verified: source-only strictpinnedC++20W4WXstatic/format/new51/old48archive47unchanged/142SDK96pkg98/history/current1241/SD-beforeIO/context/nativeclose sourceguards. fixture-only17CTest0/4actuallocalordinary-primary-thread-state cases/System0/3product+1controltokencloses/noThreadrestore/zero file-Crypto-write;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed/notOSPID;failed-first/pass-second/final-third sources-builds retained. ActualSYSTEMfilepositive/corrupt-concurrency-reopen/fault persistence UNVERIFIED,next255;notfullacceptance.
+- Covers: REQ-254
+
+### 2026-12-16T21:32:59+00:00 - checkpoint
+
+- Detail: TASK254 stage protected release file local component checkpoint: InactiveStorageRelease/Systemguard/actualSD-originalIDs/livecontexts/DPAPI352-224/onceIO/nativeownership-businessseparation+CMake/three docs/new51; verified: source-only strictpinnedC++20W4WXstatic/format/new51/old48archive47unchanged/142SDK96pkg98/history/current1241/SD-beforeIO/context/nativeclose sourceguards. fixture-only17CTest0/4actuallocalordinary-primary-thread-state cases/System0/3product+1controltokencloses/noThreadrestore/zero file-Crypto-write;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed/notOSPID;failed-first/pass-second/final-third sources-builds retained. ActualSYSTEMfilepositive/corrupt-concurrency-reopen/fault persistence UNVERIFIED,next255;notfullacceptance.; gate: pass
+- Covers: REQ-254
 

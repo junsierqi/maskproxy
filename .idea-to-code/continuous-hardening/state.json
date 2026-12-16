@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T20:58:14+00:00",
+  "updated_at_utc": "2026-12-16T21:32:59+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1237-20261216204906",
-  "exploration_output_plan_revision": 1237,
-  "exploration_output_at_utc": "2026-12-16T20:49:06+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1241-20261216211002",
+  "exploration_output_plan_revision": 1241,
+  "exploration_output_at_utc": "2026-12-16T21:10:02+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1237-20261216204906",
-  "ready_task_output_plan_revision": 1237,
-  "ready_task_output_at_utc": "2026-12-16T20:49:06+00:00",
-  "current_focus": "MB4 protected release file and trusted installer/runtime composition",
-  "next_gate": "REQ253 data codec source/fixtures accepted;protectedSystempersistence/auth/initializer/faultcrash/fullproductopen",
+  "ready_task_output_id": "continuous-hardening-r1241-20261216211003",
+  "ready_task_output_plan_revision": 1241,
+  "ready_task_output_at_utc": "2026-12-16T21:10:03+00:00",
+  "current_focus": "MB4 actual SYSTEM protected release file acceptance",
+  "next_gate": "REQ254 localcomponentcheckpoint only;SYSTEMdataIO/corrupt-concurrency-recovery acceptance remains255",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3021,6 +3021,18 @@
       "covers": [
         "REQ-253"
       ]
+    },
+    {
+      "name": "TASK254 stage protected release file local component checkpoint",
+      "timestamp_utc": "2026-12-16T21:32:59+00:00",
+      "event_sequence": 4436,
+      "delivered": "InactiveStorageRelease/Systemguard/actualSD-originalIDs/livecontexts/DPAPI352-224/onceIO/nativeownership-businessseparation+CMake/three docs/new51",
+      "verified": "source-only strictpinnedC++20W4WXstatic/format/new51/old48archive47unchanged/142SDK96pkg98/history/current1241/SD-beforeIO/context/nativeclose sourceguards. fixture-only17CTest0/4actuallocalordinary-primary-thread-state cases/System0/3product+1controltokencloses/noThreadrestore/zero file-Crypto-write;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed/notOSPID;failed-first/pass-second/final-third sources-builds retained. ActualSYSTEMfilepositive/corrupt-concurrency-reopen/fault persistence UNVERIFIED,next255;notfullacceptance.",
+      "next": "Inspectexact11tracked/secrets/indexbytecheck,localcommitStage-not-full-acceptance,nopush. Then TASK255 MB4 actualprotectedrelease file acceptance forcommitted51: sourcegroundmature252SYSTEMowner/240MSI/independentreader APIs andwrittenstate-receipt closureorder. Needactualliveimage beforewriterparentsclose,actualSystem4SD2Crypto/oneWriteFlushReadback/knowncloses;thenexistingreader/expectedimage+IDs/DPAPI/context/nonce,wrongcontexts/corrupt-truncate/strictSD/collision/concurrency/closedparent/no repair. Preserveold51native/source142SDK96pkg98/caps andallfailures;originalJobsSCM/remainingguards/pins/logs toknownresultorboundedUNKNOWN,no nativecohortrebind. Newfixedbinaryfolderonlyexclusivecreate/noexistingadopt/originalIDcleanup+absence. No prodserviceactivation/old215entry reuse/reboot/oldUNKNOWNcleanup. LatertrustedMSI/newdisabledoriginalservice/freshstate/runtime,writeflushreleasefault/rollback/crashreplay/IPCjournal/fullWindowsLinuxclients/master. Retain7228972296/217227243246247UNKNOWN/allrawbuilds.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-254"
+      ]
     }
   ],
   "blocks": [
@@ -4789,10 +4801,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T20:48:58+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-254",
+      "description": "Technical MB4/253 protectedrelease persistence component/local checkpoint: inactiveStorageRelease fixedrelease Nt-relativeexclusivecreate andexisting-onlyopen,primarySYSTEM/no thread token,strictactualSys/serviceSID directory-fileSD beforeIO andnativeIDs. Writer retains livewritten StorageIdentity/StorageInstallation plusadmittedInstallationImageRoot;readerretainsliveadmittedStorageRuntime/originaldirectory/trustednativeSID. Systemcurrent-userDPAPI/352codec/domain+canonical184receipt+releaseID entropy224/header24/maxcipher16384;oncewriteactualcount/flush/readback/contextcheck,exact-read-decrypt-canonical-match. No retry/overwrite/truncate/delete/repair/publicinitializer. Preowned outputs/explicitonceclose/nativeUNKNOWN retainingparents andbusinessoutcome separatefromclosefacts. Local51strict/17CTest/freshstate/ordinaryprimaryrefusal/selfimpersonation knownclosure;actualSystemfilepositive/wrongcontext/corrupt/concurrency/reopen/fault evidence explicitlypendingnext255. No host/installer/runtimeactivation.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T21:09:55+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1237,
-  "event_sequence": 4423,
+  "plan_revision": 1241,
+  "event_sequence": 4437,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8430,6 +8449,16 @@
           "REQ-253"
         ],
         "plan_revision": 1237
+      },
+      {
+        "timestamp_utc": "2026-12-16T21:10:01+00:00",
+        "event_sequence": 4426,
+        "role": "planner",
+        "evidence": "Planned TASK-254 REQ-254 technicalMB4 protectedrelease source/localcheckpoint requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. ReadStorageInstallation/Identity/Runtime live APIs/252image/253codec;sevenfiles/old48archive47unchanged/new51. storage_release_test.cpp/17CTest/actualordinary-primary+impersonation refusals/zeroIO/knownclose,source4SD2Crypto/preownedoutputs/onceWriteFlushReadback/224entropy352payload/share0/context/close-businessfacts distinct. RealSystemfilepositive-corrupt-context-concurrency-reopen-fault evidence explicitlypending255,noclaimfromlocalguards. No oldschema/host/SCM/initializeractivation orcaprelaxation.",
+        "covers": [
+          "REQ-254"
+        ],
+        "plan_revision": 1241
       }
     ],
     "implementer": [
@@ -11205,6 +11234,16 @@
           "REQ-253"
         ],
         "plan_revision": 1237
+      },
+      {
+        "timestamp_utc": "2026-12-16T21:32:56+00:00",
+        "event_sequence": 4433,
+        "role": "implementer",
+        "evidence": "Implemented TASK-254 REQ-254 storage_release.hpp/.cpp/_test.cpp/CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1241-20261216211003 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1241-20261216211102. Fixedrelease exclusivecreate/existingread/livewrittenstate-receipt-image orliveRuntime/nativeSID,primarySystem/noThread/4-or2actualSDowners/ownIDs/224entropy352payload/SystemDPAPI/onceWriteFlushReadback/exactread/preownedoutputs. Businessoutcome-error independentfromnativecloseUnknown-error;no borrowedclose/retry/repair/hostactivation. C4389testtype/explicitcstdint andencodererrorforwarding correctedwithoutrelaxation;3sourcebuildcontexts preserved,new51/old48archive47unchanged.",
+        "covers": [
+          "REQ-254"
+        ],
+        "plan_revision": 1241
       }
     ],
     "validator": [
@@ -13769,6 +13808,16 @@
           "REQ-253"
         ],
         "plan_revision": 1237
+      },
+      {
+        "timestamp_utc": "2026-12-16T21:32:57+00:00",
+        "event_sequence": 4434,
+        "role": "validator",
+        "evidence": "Validated TASK-254 REQ-254 source-only strictpinnedC++20MSVC14.36.32532SDK10.0.22621W4WXstaticbuild/format/native51exact/old48archive47unchanged/142SDK96pkg98/current1241/callorder/livecontexts/actualSD-beforeIO/nativeoutput-UNKNOWN/business-closefacts separate/no overwrite-delete-retry. fixture-only17CTest0/4actuallocalstate-primary-impersonation cases,independentprimarySystem0/3product+1controltokensclosed/noThreadrestore/zero file-acquiresSDqueriesCryptoWrites;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed,notOSPIDclaims;firstfailed/secondpassing/thirdfinal inputs-builds retained. ActualSystemfilepositive/corrupt-context-concurrency-reopen/fault/rollback/persistence unverified255;localnegativepassnotfullacceptance.",
+        "covers": [
+          "REQ-254"
+        ],
+        "plan_revision": 1241
       }
     ],
     "reviewer": [
@@ -16313,6 +16362,16 @@
           "REQ-253"
         ],
         "plan_revision": 1237
+      },
+      {
+        "timestamp_utc": "2026-12-16T21:32:57+00:00",
+        "event_sequence": 4435,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-254 REQ-254 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative:minimalexplicitfileowner reusingoldSystemDPAPI/liveparent APIs ratherthangenericI/O/callerpath/recordcopyauthority/refactoringfrozenold48. ActualprimarySystem/noThread/strictSD andcurrentnativeIDs/livewriter-image/readerRuntime required;domain224/header24/352codec/bounds acceptedlengthnotnativealloccap. OnceWriteFlushReadback/partialWriteUnknown/separatebusiness-vs-close outcome/preownedSDCrypto/unknownretainparents/zeroize/borrowedneverclosed inspected. Errorforwarding sourcefix notnativefaultproof. Only17CTest/4ordinaryguard cases actual here;no Systemfilebranch/corrupt/concurrency/reopen/fault orsharedMSIhostretirement proof. Partiallocalcheckpoint honest,real255 mandatory;oldUNKNOWN/protections/codebytes/caps/1241 unchanged.",
+        "covers": [
+          "REQ-254"
+        ],
+        "plan_revision": 1241
       }
     ],
     "closer": []
@@ -16320,22 +16379,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4412,
+  "exploration_output_event_sequence": 4427,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4413,
+  "ready_task_output_event_sequence": 4428,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1170-20261216133835",
-      "timestamp_utc": "2026-12-16T13:38:35+00:00",
-      "plan_revision": 1170,
-      "event_sequence": 4164,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-237"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1174-20261216141043",
       "timestamp_utc": "2026-12-16T14:10:43+00:00",
@@ -16544,15 +16592,26 @@
         "TASK-253"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1241-20261216211003",
+      "timestamp_utc": "2026-12-16T21:10:03+00:00",
+      "plan_revision": 1241,
+      "event_sequence": 4428,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-254"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-253",
-  "current_task_entered_at_utc": "2026-12-16T20:49:08+00:00",
-  "current_task_event_sequence": 4414,
-  "current_task_ready_output_id": "continuous-hardening-r1237-20261216204906",
+  "current_task_id": "TASK-254",
+  "current_task_entered_at_utc": "2026-12-16T21:10:04+00:00",
+  "current_task_event_sequence": 4429,
+  "current_task_ready_output_id": "continuous-hardening-r1241-20261216211003",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T20:57:05+00:00",
-  "current_task_closure_event_sequence": 4422,
+  "current_task_closed_at_utc": "2026-12-16T21:32:59+00:00",
+  "current_task_closure_event_sequence": 4437,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19113,26 +19172,36 @@
       "event_sequence": 4422,
       "entry_event_sequence": 4414,
       "ready_task_output_id": "continuous-hardening-r1237-20261216204906"
+    },
+    {
+      "task_id": "TASK-254",
+      "status": "verified",
+      "reason": "checkpoint TASK254 stage protected release file local component checkpoint: InactiveStorageRelease/Systemguard/actualSD-originalIDs/livecontexts/DPAPI352-224/onceIO/nativeownership-businessseparation+CMake/three docs/new51",
+      "next": "Inspectexact11tracked/secrets/indexbytecheck,localcommitStage-not-full-acceptance,nopush. Then TASK255 MB4 actualprotectedrelease file acceptance forcommitted51: sourcegroundmature252SYSTEMowner/240MSI/independentreader APIs andwrittenstate-receipt closureorder. Needactualliveimage beforewriterparentsclose,actualSystem4SD2Crypto/oneWriteFlushReadback/knowncloses;thenexistingreader/expectedimage+IDs/DPAPI/context/nonce,wrongcontexts/corrupt-truncate/strictSD/collision/concurrency/closedparent/no repair. Preserveold51native/source142SDK96pkg98/caps andallfailures;originalJobsSCM/remainingguards/pins/logs toknownresultorboundedUNKNOWN,no nativecohortrebind. Newfixedbinaryfolderonlyexclusivecreate/noexistingadopt/originalIDcleanup+absence. No prodserviceactivation/old215entry reuse/reboot/oldUNKNOWNcleanup. LatertrustedMSI/newdisabledoriginalservice/freshstate/runtime,writeflushreleasefault/rollback/crashreplay/IPCjournal/fullWindowsLinuxclients/master. Retain7228972296/217227243246247UNKNOWN/allrawbuilds.",
+      "timestamp_utc": "2026-12-16T21:32:59+00:00",
+      "event_sequence": 4437,
+      "entry_event_sequence": 4429,
+      "ready_task_output_id": "continuous-hardening-r1241-20261216211003"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1237-20261216204933",
-  "pre_edit_plan_revision": 1237,
-  "pre_edit_at_utc": "2026-12-16T20:49:33+00:00",
-  "pre_edit_event_sequence": 4417,
-  "pre_edit_task_id": "TASK-253",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1241-20261216211102",
+  "pre_edit_plan_revision": 1241,
+  "pre_edit_at_utc": "2026-12-16T21:11:02+00:00",
+  "pre_edit_event_sequence": 4432,
+  "pre_edit_task_id": "TASK-254",
   "pre_edit_files": [
-    "clients/desktop/windows_service/release_binding.hpp",
-    "clients/desktop/windows_service/release_binding.cpp",
-    "clients/desktop/windows_service/release_binding_test.cpp",
+    "clients/desktop/windows_service/storage_release.hpp",
+    "clients/desktop/windows_service/storage_release.cpp",
+    "clients/desktop/windows_service/storage_release_test.cpp",
     "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1237-20261216204906",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1237-20261216204906",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1241-20261216211003",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1241-20261216211002",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -28009,6 +28078,26 @@
       "plan_revision": 1237,
       "event_sequence": 4417,
       "at_utc": "2026-12-16T20:49:33+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1241-20261216211102",
+      "task_id": "TASK-254",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/storage_release.hpp",
+        "clients/desktop/windows_service/storage_release.cpp",
+        "clients/desktop/windows_service/storage_release_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1241-20261216211003",
+      "exploration_output_id": "continuous-hardening-explore-r1241-20261216211002",
+      "visible_output_id": "continuous-hardening-visible-r1241-20261216211059",
+      "plan_revision": 1241,
+      "event_sequence": 4432,
+      "at_utc": "2026-12-16T21:11:02+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -36450,6 +36539,25 @@
       "exploration_output_id": "continuous-hardening-explore-r1237-20261216204906",
       "event_sequence": 4416,
       "acquired_at_utc": "2026-12-16T20:49:32+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1241-20261216211101",
+      "owner": "agent",
+      "task_id": "TASK-254",
+      "files": [
+        "clients/desktop/windows_service/storage_release.hpp",
+        "clients/desktop/windows_service/storage_release.cpp",
+        "clients/desktop/windows_service/storage_release_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1241,
+      "ready_task_output_id": "continuous-hardening-r1241-20261216211003",
+      "exploration_output_id": "continuous-hardening-explore-r1241-20261216211002",
+      "event_sequence": 4431,
+      "acquired_at_utc": "2026-12-16T21:11:01+00:00"
     }
   ],
   "delegation_records": [
@@ -38298,6 +38406,16 @@
       "plan_revision": 1233,
       "event_sequence": 4409,
       "recorded_at_utc": "2026-12-16T20:48:58+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1237-20261216210954",
+      "classification": "new-related-scope",
+      "summary": "TASK254 MB4 protected release file component/local guard checkpoint",
+      "rationale": "253 data codec deliberatelyhasno persistence. Source-read StorageInstallation/Identity/Runtime APIs supportlivecoupled writer/reader contexts;252 typedimage supportscreate-time pins. Needinactiveoriginalreleasefile withrealSD-beforeIO/SystemDPAPI beforeinstaller/runtimecomposition.",
+      "action": "Sevennative/build/docs files;StorageRelease fixedrelease separatecreate/existingopen usinglivewrittenstate-receipt-image orliveadmittedRuntime,actualSYS/noThread/strictSD/originalIDs/oncewrite-flush-readback/224entropy/352payload/old16Kcipherbound. Businessfacts separatefromnativecloseUNKNOWN. New51/17CTest/localactualordinary-impersonation refusals;actualSYSTEMfilepositive/corruption/concurrency/recovery next255,notclaimedhere.",
+      "plan_revision": 1237,
+      "event_sequence": 4424,
+      "recorded_at_utc": "2026-12-16T21:09:54+00:00"
     }
   ],
   "scope_override_records": [
@@ -39213,7 +39331,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1237-20261216204930",
+  "visible_output_id": "continuous-hardening-visible-r1241-20261216211059",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -43316,6 +43434,20 @@
       "at_utc": "2026-12-16T20:49:30+00:00",
       "assistant_body_sha256": "589f532302d9657a11559879e274c29b76dc78c907689cc1689212ee62266a17",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1241-20261216211059",
+      "task_id": "TASK-254",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1241-20261216211003",
+      "exploration_output_id": "continuous-hardening-explore-r1241-20261216211002",
+      "plan_revision": 1241,
+      "event_sequence": 4430,
+      "at_utc": "2026-12-16T21:10:59+00:00",
+      "assistant_body_sha256": "1661b3b82abfe24e61894f6e597ea305fde7c735c985517ee37f41a297293125",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -43623,9 +43755,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T20:49:03+00:00",
-  "master_backlog_plan_revision": 1237,
-  "master_backlog_event_sequence": 4410,
+  "master_backlog_synced_at_utc": "2026-12-16T21:10:00+00:00",
+  "master_backlog_plan_revision": 1241,
+  "master_backlog_event_sequence": 4425,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -46586,6 +46718,50 @@
         "REQ-253"
       ],
       "plan_revision": 1237
+    },
+    {
+      "timestamp_utc": "2026-12-16T21:09:55+00:00",
+      "id": "D-254-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Selectedminimalreuse: newStorageRelease alongsideoldStorageInstallation,old48 untouchedexceptCMake. Fixedrelease file separatefromstate/installation. Writer APIborrows livewrittenstate+receipt+252image andtrustednativeSID/strictSD; readerborrows originaldir/liveadmittedRuntime/trustednativeSID toavoidweakingrecordcopy-as-authority. AuthenticateprimarySystem/noThread beforefileIO;SIDsyntaxnotserviceauthcallerlookupstillneeded. GetSecurityInfo actualSDowners4writer(dir,state,receipt,release),2reader(dir,release);8192accepteddescriptorbound notnativeallocationlimit. DPAPIcurrentSystemUIForbidden,352payload,24header/max16384cipher acceptancebound;entropy224(domain16+unchangedcanonical184receipt+originalreleaseID24). BusinessReleaseOutcome/error andnative_unknown/closed/close_error separate;nativeclosefailure mustnotrewritepriorbusinessresult. Createonly/existingonly publicmethods,no callbacks/paths. Localpreconditions cannotproveSystemfilepaths;next255 actualfixture mandatory beforepersistenceacceptance.",
+      "covers": [
+        "REQ-254"
+      ],
+      "plan_revision": 1238
+    },
+    {
+      "timestamp_utc": "2026-12-16T21:19:50+00:00",
+      "id": "F-254-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Originalexecsession62622 observedexit1(strictbuild75.954s),notOSPIDsample: newtest C4389 signed/unsigned conditionalWinErrorcomparison triggersWX2220 atstorage_release_test.cpp71. Productlibrary compiles;CTest notstarted. Preserve first-local/source51/native-first-build objects-libs-exes/log hashes in first-failure.json. UseexplicitDWORDexpected andexplicitcstdint includesforuintptr_t;no assertion/cap/policyrelaxation. Freshsecondbuild only,no overwritingfailedcontext. ActualSystemfileIO stillunexecuted.",
+      "covers": [
+        "REQ-254"
+      ],
+      "plan_revision": 1241
+    },
+    {
+      "timestamp_utc": "2026-12-16T21:26:18+00:00",
+      "id": "F-254-2",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Source review after second-local17CTestpass confirms prepare_context collapsed any oldreceiptencoder native failure into ERROR_INVALID_DATA13. Preserve second-local/native-second-build/source51 as passedlocalguards only,not fullpersistence acceptance. Forward actual encode_installation_receipt DWORD error;no guard/assertion relaxation. This is source-confirmeddiagnosticfix,not an injected/executedCrypto failure. Freshthirdbuild source51;actualSystemfile andnativefailureinjection stillpending255. Originalsecondexecsession16696exit0 observed,notOSPIDsample.",
+      "covers": [
+        "REQ-254"
+      ],
+      "plan_revision": 1241
+    },
+    {
+      "timestamp_utc": "2026-12-16T21:32:58+00:00",
+      "id": "I-254",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: keepbusinessresult/error separatefromnativeclosefacts so written-verified maycoexistwithreleaseUNKNOWN withoutpublishingrecord;zero writecount onfailedwrite notproofuntouched. Typedliveparent references preservecontextbetterthanrecordcopiesalone. Strictcompiler caughtDWORDtestmismatch;source reviewcaughtcollapsednativeencodererror despitepassinglocalguards. Preserveall3contexts/errorchronology. LocalactorSystem0 mustnot masqueradeasfilefunctionalcoverage;actual255 stillmandatory. LocalIDs areexecsessions,notOSPID. No skillchangesinstalled.",
+      "covers": [
+        "REQ-254"
+      ],
+      "plan_revision": 1241
     }
   ],
   "pending_plan_update_sections": [],
@@ -47123,8 +47299,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "03d61b6a7d4c16a66d639303a1b48bd9f32a55bb3c572e28b4dc687977c5feb2",
-  "ready_task_output_plan_fingerprint": "03d61b6a7d4c16a66d639303a1b48bd9f32a55bb3c572e28b4dc687977c5feb2",
+  "exploration_output_plan_fingerprint": "dff4576a1d89e62fe0bee4f90f289bddefb23fe6787fb4496159a9f05f962452",
+  "ready_task_output_plan_fingerprint": "dff4576a1d89e62fe0bee4f90f289bddefb23fe6787fb4496159a9f05f962452",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

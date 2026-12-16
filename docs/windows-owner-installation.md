@@ -1415,3 +1415,96 @@ or repairs. Then complete trusted MSI/new disabled original service/fresh state,
 new runtime entry, native faults/rollback/crash/replay/IPC/journal/full clients.
 The old215 host still expects legacy MaskProxyOwner and is not a new-service
 binary; old schemas and UNKNOWN contexts stay protected.
+
+## TASK254 protected release file: local component checkpoint
+
+TASK254 stages inactive StorageRelease for the fixed release file. This is
+source/local-guard evidence only: actual SYSTEM file creation/write/read,
+corruption/context/concurrency/reopen/fault acceptance remains required in255.
+The host/initializer/runtime is not linked or activated. Passing17 CTests does
+not establish protected release persistence or production initialization.
+
+Writer create requires live written StorageIdentity/StorageInstallation,
+an admitted InstallationImageRoot, a complete trusted native service SID and
+strict native SD. Reader open_existing requires the original data-directory
+handle and a live admitted StorageRuntime. The owner retains borrowed parent
+references through known explicit close. Parsed record copies or client paths
+are not substitute capabilities; fixed service/initializer authentication and
+OS ancestor admission remain caller responsibilities.
+
+Before file I/O the component rejects thread impersonation and requires actual
+primary LocalSystem token user. Native SID format/equality is not an OS
+fixed-service lookup. It samples original directory/file metadata and queries
+actual GetSecurityInfo descriptors, applying existing218 SYS/service-SID policy:
+four descriptors for writer(root/state/receipt/release), two for reader(root/
+release). Complete native descriptors must fit the existing8192 accepted-length
+bound. The API may allocate before that bound is checked.
+
+The only file acquisition is NtCreateFile relative to the held original data
+directory, fixed release leaf, share0 and separate FILE_CREATE/FILE_OPEN entry
+points. Exact native status/completion/FILE_CREATED-or-OPENED and output
+ownership are required. There is no overwrite/truncation/delete/repair or
+runtime initializer route. Original IDs and live parent records are checked
+before/after I/O; writer also retains the exact live image context.
+
+The protected envelope is24-byte header (16-byte MPRELEASEFILE/version magic,
+four-byte little-endian ciphertext count, four zero reserved bytes), followed
+by current-user SYSTEM DPAPI ciphertext with UI forbidden. It preserves the
+existing16384-byte accepted ciphertext bound and uses the exact352-byte253
+payload. Entropy is224 bytes: distinct domain16, unchanged canonical184-byte
+verified installation receipt and original release-file volume/file ID24.
+These bounds constrain accepted lengths, not internal native API allocations.
+There is no LOCAL_MACHINE/current-user fallback or new cryptographic scheme.
+
+Commit is one attempt: require empty file/live context, encode, protect through
+preowned output, perform one WriteFile and check actual count, FlushFileBuffers,
+then exact original-handle readback/decrypt/canonical-context match. Partial
+write, flush or readback uncertainty remains write_unknown without retry.
+Even a reported zero written count does not prove no side effect. Existing
+verify reads exact bounded length/EOF, checks header/size stability, decrypts
+once and matches canonical context/own ID before data publication. Runtime
+must subsequently admit the actual expected image/hash/IDs before whole-owner
+publication; DPAPI/parsed data do not grant initialization, freshness or recovery.
+
+Tokens, NT output/IO status, four SD outputs and two DPAPI outputs have preowned
+slots. Failed APIs with non-null/unusual outputs retain native_unknown. Explicit
+close frees only known original allocations/handles, never borrowed parents,
+and stops on uncertainty; no destructor cleanup or close retry. Business
+ReleaseOutcome/error stays separate from native_unknown/closed/close_error,
+so release failure cannot replace a prior data result. SD observations retain
+actual query result/length/profile facts separately from native retirement.
+Caller must retain the whole owner and code/object lifetime on unknown; safe
+shared-MSI-host lifetime is not implemented by this component.
+
+Local execution is source-only/fixture-only. The independently sampled primary
+user is not SYSTEM. Four actual state/ordinary-primary/self-impersonation cases
+pass, closing three product query handles and one control token, with observed
+RevertToSelf/ERROR_NO_TOKEN. All have zero file acquisitions/SD queries/DPAPI
+calls/writes. No successful SYSTEM file path or data-I/O fault is claimed.
+
+Final pinned MSVC14.36.32532/SDK10.0.22621.0 C++20 /W4 /WX/static CRT build and
+17 CTests pass. Older object/image reparse1314 skips remain explicit. Initial
+build failed test C4389/WX for a signed comparison; explicit DWORD comparison
+and explicit cstdint includes corrected it. The passing second build is also
+retained: source review found prepare_context collapsed an encoder error into
+13; final code forwards the actual error. That fix is source-confirmed, not
+an executed/injected native crypto failure. First failed, second passing and
+third final source51/build/logs remain distinct.
+
+Original exec sessions62622(exit1),16696(exit0) and99354(exit0) have observed
+results/closed logs; these are execution-session IDs, not sampled OS PIDs.
+Source48 is archived byte-exact, CMake alone changes among it, other47 remain
+exact, and three new files form51. Source142/SDK96/package98/history and current
+plan1241 remain exact. Evidence is in build/task254-plan and separate native
+build directories; generated/raw artifacts are not Git content. No remote
+test, reboot, push, new SCM/WFP write or old UNKNOWN change occurred.
+
+Next255 must execute exact51 under an approved original SYSTEM owner with live
+written state/receipt and admitted image before writer parents close, then a
+separate existing-only reader. Require actual strict SD/ID/context/hash/DPAPI
+results, collision/concurrency/corrupt/truncate/wrong-context/closed-parent
+refusals, no repair and complete original Job/SCM/pin/guard evidence or bounded
+UNKNOWN. Do not activate a new service, infer shared installer-host death or
+rebind an old failed context. Trusted MSI/new disabled original service/fresh
+state/runtime, write-flush-release faults, rollback/crash/replay/IPC/journal/
+full clients and master remaining scope remain open.
