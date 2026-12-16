@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 independent SYSTEM process identity-file read next
-- Next gate: SeparateprocessDPAPI/filecontext andoriginalchildlifetime evidence before installer/operationjournal/recovery activation
+- Current focus: MB4 diagnose actual native Job accounting and failure observer before independent reader acceptance
+- Next gate: REQ227 partial: independent child proof/lifetime notaccepted;new227UNKNOWN quarantined;Jobcounters/error mustbeobservedwithoutanotherSCM/rootexperiment
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-226 REQ-226 requirements/acceptance matrix/Controlled Exploration B/twelvefile Implementation Quality Contract. Codegrounded222originalSCM/Jobs/pins plus224Root225Identity APIs/shareconstraints. Fresh226service/context/native19 unchanged;actualSYSTEMcombinedroot+protectedfile/DPAPI/newobjectread/8deny5/knownoriginalcleanup andboundedwire200. No separateprocess/restart/installer/IPC claims;oldUNKNOWN/frozencontexts preserved. Same-agent executor. | REQ-226 |
-| Implementer | Implemented TASK-226 REQ-226 twelve scoped newQA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1122-20261216082559 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1122-20261216082643. FreshMaskProxyStorageProbe226/200bytewire/new19nativeinput-context,unchanged218219221224225productioncomponents. ActualoriginalProgramFilesbootstrapparent plusprotectedexclusivefreshQAanchor/store/225stateSDbeforecommit;metadata-onlyoriginalpinacrossknownwriterclose/newobjectexistingread/SDbeforeverify/samenonce. RestrictedactorfixedPFQApaths8deny5. OneDELETEHrelativeoriginalstoreafterreaderclose/originalpinidentitycomparison/consumeoncedelete,childabsenceandRootreverseclose;alloriginalSCM/startthread/process/Jobs before117pins/old6maps. Errorcodepreservation andrebuildreasonreviewcorrectedbeforeonlyremoteexecution;firstbuildarchivesretained. Seven docs. QA/rawsourcesandreceipts ignored/preservedwholeworkspace,no forceadd. No producthost/nativeCMake/source edits;ordinarygatedpatches/hostinterception host-required. Same-agent executor. | REQ-226 |
-| Validator | Validated TASK-226 REQ-226 source-only:strictpinnedMSVC14.36.32532 SDK10.0.22621.0 C11/C++20W4WX/staticCRT/format/ruff/parse/build originalexitsall0;19trackednative10componentinputsunchanged andfiveQAinputsboundtoactualimages/QAselfhash;old142SDK96frozen98/history/215image/220222QA/audits exact,old222guardrefusesnewcontext;296doclinks/MB1to3 exact/217partialUNKNOWN preserved. fixture-only:8models pass;actualprimarycohort task226-storage-c9ffa377e0 originallocal30056exit0/logclosed224bytes,SCMoriginal7972 natural50/startthread/processrefsretired/duplicate1073/oneDelete/specific1060. Root2originalH/2SD/CoTaskMemFree normalreturn;identitywritten/read1/equalnonce1/cipher390actualnotformat/3cryptooutputsfreed/2dataHclosed;7actualSDchecks+frees/originalmetadatapinclose1/deleteHclose1/3objectsremovedabsent.8restricteddenials5/3Jobs emptydrainedclosedbefore117pins/6oldmapsunchanged. RawRPC2353bytes;actualreceipt111mutations allrefused,originalauditsession78169exit0 observed. Alltestlogs/resultscollected,nobackgroundtestleft. No separateprocess/restart/installer/recoveryfault acceptance. | REQ-226 |
-| Reviewer | Reviewed TASK-226 REQ-226 Implementation Quality Contract in same-agent review,noindependentsecurityclearance. Considered obvious better alternative:reuse222ownedSCM/Job/pinorchestration innewexplicitcontextwhilecombiningactualRoot+Identity versusrepeatedisolatedprobes/newunboundedharness/prematuretwoserviceIPC. RootactualSystembootstrappositive closes224currentuseraccessdeniedgap;privatefreshPFchildrenprotected/actualSDbeforedata andoriginalmetadataPinoverknownclose,newobjectreadbutnotrestart. MetadataaccesshasnoDATA/DELETE andsharesALL;cleanupDELETEHonlyafterreaderretirement,relativeoriginalstore/currentSD/currentoriginalpinIDs pluscreationprovenance,no savedIDauthority. All7SD/nativecryptooutputs/Root/SCMoriginalprocess/startthread/Jobs/pins mappedtoreceipts. NativeSystemBOOL/digest/nonce/fileIDs notfreshness/rollback/SIDisolation/oldwriterdeath. Restrictedpathdenials canoccuratancestor,notindependentleafACEproof;actualSDcheckscomplement. QAusercohort/control/imagefixture nottrustedinstallerhostilesameaccountboundary. OSmanagedDPAPIprofilecache notoursdelete. SourceauditfixedstaleGetLastError wrapper andhistoricalrebuildreasonbefore remote;allbuildsarchived/no failednativeattempt. Boundwireactualcipher support/current19context,oldguardsremainstrict. No capraise/productionactivation/reboot/old217UNKNOWNor72289/72296cleanup. Next separateprocessread theninstaller/operationjournal/IPC/recovery gates,fullproductrequirementsremainpending. | REQ-226 |
+| Planner | Planned TASK-227 REQ-227 requirements/acceptance matrix/ControlledExplorationB/fourteenfilequalitycontract. Explicitinspected226probe/actor and225identitycpp/rootheader/docpaths addedafterplan-check identifiedunanchoredsourceevidence;no editsstarted. IndependentSystemsameimagechild/narrowinheritedoriginalNtstore/private96byteproof/272outer/ownedatomicJob/originalprocess-thread-token-image-birth/knownretirement,notrestart orproductionIPC. SevenQAinputs/seven docs/native19unchanged/oldUNKNOWN/nativecaps preserved. Same-agent executor. | REQ-227 |
+| Implementer | Implemented TASK-227 REQ-227 fourteen scoped newQA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1127-20261216084728 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1127-20261216084810. Separatechildhelper/7QAinputs/new272byteproof/96privateephemeralmessage,unchanged19productinputs. New227serviceknownwriterclose/originalroot-store-metadatapin;2narrowinheritedhandles/atomicJoblist/suspendedsameimagechild/actualtoken-image-birth-JobmembershipbeforeResume/nativeexisting-onlySD+DPAPIread/explicitoriginalwaits/nonceproof/sourcewipememoryonly. Knowncompletedchildresourcecleanup separatedfrombadbusinessresult;uncertainJobquery/wait/close stopsfilesystemcleanup. Rawpartialtelemetrycopiedbeforechildresultthrow/writerknowncountersbeforechild. ActualremoteFAILED atJobaccounting,notcompletedreadacceptance. FrozenfailedQA/imagesnotrebound/retried;7docs recordUNKNOWN. Ordinarygatedpatches/hostinterception host-required,same-agent executor. | REQ-227 |
+| Validator | Validated TASK-227 REQ-227 source-only:finalpinnedMSVC14.36.32532/SDK10.0.22621.0 C11C++20W4WX/staticCRT/format/lint/parse/build originalexits0;19productinputs/oldfrozen142SDK96history/226acceptedcontext exact,303doclinks/MB1to3 exact/217partialUNKNOWN preserved. fixture-only:9parsermodels/7actualgrammarrefusals87 pass. Remoteonlycohorttask227-storage-bf02900904 original28556exit1/logclosed1474bytes;rawNativeRPCrejectszero544hexready/done,cipherdomainassertfailsbeforecaseframeconsumption. Originaldiagnosis services_absentfalse/0of117pinsreleased/no pintrace;beforeJobexit0/emptytrue;actorJobexitnull/emptybeforeclosefalse despiteclose/drainflags,notfullretirement.4oldmapsbefore/finally match,not6. readonlylatersample original30348exit0/logclosed/SFTPSSHclosed yieldsfailed.bin272phase3error13stage42/rootdepth2/written1/parentcrypto2freed2/dataH1closed/3newobjects0removed. Reportschild1580exit0/process+threadcompletion/token-image-initialJobmembership butJobempty0/Jobclosed0/pipebytes0/read0/nonce0. LaterfileNOToriginalretirement/cleanupauthority. ExactJobqueryerror/TotalProcessesuncaptured,rootcauseunconfirmed. Allstartedlocalcoordinatorscollected;originalremoteSCM/actor/nativeJob/protections boundedUNKNOWNpreserved. No independentread/restart/installer/IPCacceptance. | REQ-227 |
+| Reviewer | Reviewed TASK-227 REQ-227 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:smallcontrolledindependentchildwithoriginalcapabilities/atomicJobversusprematureproductionIPC/secondSCM;afteractualJobfailure nextsmallnonSCMJobcountermeasurement isbetterthanrepeatedSystemrootexperiments. NewchildnoOpenProcess/PATH/allhandles/breakaway/privilegeenable;oldactorlegitimatefreshSCMoriginalcaptureunchanged,preflightglobalOpenProcessmatcherwronglynarrowedscopecorrectlytochild ratherthanweakeningnativeguard. CurrentfullreadacceptanceFAIL:parentdoesnotconsume96byteproof becauseJobaccountingboundaryerror13. Cannotinferrootcausefrommissingcounter/queryerror orclaimnonceequalityfromchildexit0;laterfailurefileisnotoriginallifecycleauthority. Workerstrictstorageparserrunsbeforecase/actorcompletionanditsrejectionpreemptsfullfailurefacts,confirmedharnessgap;mustimprovenewcontextwithoutrebind227. New227service/Rootfiles/117logicalprotections remainUNKNOWN,nofuturecleanupbyname/PID. Sourcefailuremetadata/explicitknownwriterstats/privatepurememorywipeexamined;no desctructorhandlecleanup. C4324paddingfixnativewordstoragekeeps8192/alignment/W4WX;SDKnamespacecopytypo caughtbyguard,allhashconstantsexact/finalcorrectSDKbeforeonlyremoterun. Old226/217/72289/72296evidence preserved. No caps/financialassertionsrelaxed/no fullphaseclaim. Nextactualcounterinstrumentation/failureobservationbeforefreshindependentreadacceptance. | REQ-227 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21282,4 +21282,110 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK226 combined SYSTEM root and protected identity evidence: FreshdedicatedSYSTEMfixture combinesoriginalPFRoot/protectednewQAroot/225identityDPAPIwriteflushreadback/newobjectread/actualSD/8deny5 andoriginalresourcecleanup,seven docs;productioncodeunchanged; verified: source-only:strictpinnednativebuild/lint/format/8models/all19nativeinputs/oldfrozenfacts/296links. fixture-only:original30056exit0/logclosed;cohortc9ffa377e0/SCM7972natural50/Root2H2SD/3cryptooutputs2dataH/7SD/3objectsabsent/metadatapin+DELETEHretired/8deny5/3Jobs before117pins/6oldmaps. Actualraw2353byteRPC/111receiptmutations rejected/auditoriginal78169exit0. Firstbuildsource/imagevariants/rawlogs retained. No separateprocess/restart/recovery/installer acceptance.; gate: pass
 - Covers: REQ-226
+
+### 2026-12-16T08:46:36+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1122-20261216084636: new-related-scope TASK227 independent SYSTEM process existing identity read
+
+### 2026-12-16T08:46:37+00:00 - requirement-add
+
+- Detail: REQ-227: MB4 independentSYSTEMsame-imageprocess existing-only225identityread throughreducedinheritableduplicateoforiginalNtstore,originalmetadatafilepin/root/dirsheld. ExactHANDLE_LIST twohandles plusJOB_LIST atomicassignment/oneprocessKILLONCLOSE/suspendedcreation/token-image-birthverificationbeforeresume;nativechildexactSystem/serviceSID/noThreadToken/actualSD/DPAPIverify/explicitfile-dir-token-pipeclose/96byteephemeralnonceproof. Parentoriginalprocess/threadexit0/Jobempty/pipeEOF/allrefsclose/nonceequalbeforeQAcleanup;272byteouterwire/bindchildPIDbirth/counters andboundedmodelactualreceiptnegativeevidence. No restart/recovery/productionIPC or serviceSIDcrypto-isolation claim;oldfrozen/UNKNOWN preserved.
+- Covers: REQ-227
+
+### 2026-12-16T08:46:41+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T08:47:14+00:00 - role-planner
+
+- Detail: Planned TASK-227 REQ-227 requirements/acceptance matrix/ControlledExplorationB/fourteenfilequalitycontract. Explicitinspected226probe/actor and225identitycpp/rootheader/docpaths addedafterplan-check identifiedunanchoredsourceevidence;no editsstarted. IndependentSystemsameimagechild/narrowinheritedoriginalNtstore/private96byteproof/272outer/ownedatomicJob/originalprocess-thread-token-image-birth/knownretirement,notrestart orproductionIPC. SevenQAinputs/seven docs/native19unchanged/oldUNKNOWN/nativecaps preserved. Same-agent executor.
+- Covers: REQ-227
+
+### 2026-12-16T08:47:27+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T08:47:28+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1127-20261216084728
+
+### 2026-12-16T08:47:30+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-227; ready_output=continuous-hardening-r1127-20261216084728
+
+### 2026-12-16T08:48:08+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1127-20261216084808 for TASK-227
+
+### 2026-12-16T08:48:09+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1127-20261216084809: agent owns TASK-227
+
+### 2026-12-16T08:48:10+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1127-20261216084810 for TASK-227
+
+### 2026-12-16T09:14:02+00:00 - role-implementer
+
+- Detail: Implemented TASK-227 REQ-227 fourteen scoped newQA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1127-20261216084728 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1127-20261216084810. Separatechildhelper/7QAinputs/new272byteproof/96privateephemeralmessage,unchanged19productinputs. New227serviceknownwriterclose/originalroot-store-metadatapin;2narrowinheritedhandles/atomicJoblist/suspendedsameimagechild/actualtoken-image-birth-JobmembershipbeforeResume/nativeexisting-onlySD+DPAPIread/explicitoriginalwaits/nonceproof/sourcewipememoryonly. Knowncompletedchildresourcecleanup separatedfrombadbusinessresult;uncertainJobquery/wait/close stopsfilesystemcleanup. Rawpartialtelemetrycopiedbeforechildresultthrow/writerknowncountersbeforechild. ActualremoteFAILED atJobaccounting,notcompletedreadacceptance. FrozenfailedQA/imagesnotrebound/retried;7docs recordUNKNOWN. Ordinarygatedpatches/hostinterception host-required,same-agent executor.
+- Covers: REQ-227
+
+### 2026-12-16T09:14:03+00:00 - role-validator
+
+- Detail: Validated TASK-227 REQ-227 source-only:finalpinnedMSVC14.36.32532/SDK10.0.22621.0 C11C++20W4WX/staticCRT/format/lint/parse/build originalexits0;19productinputs/oldfrozen142SDK96history/226acceptedcontext exact,303doclinks/MB1to3 exact/217partialUNKNOWN preserved. fixture-only:9parsermodels/7actualgrammarrefusals87 pass. Remoteonlycohorttask227-storage-bf02900904 original28556exit1/logclosed1474bytes;rawNativeRPCrejectszero544hexready/done,cipherdomainassertfailsbeforecaseframeconsumption. Originaldiagnosis services_absentfalse/0of117pinsreleased/no pintrace;beforeJobexit0/emptytrue;actorJobexitnull/emptybeforeclosefalse despiteclose/drainflags,notfullretirement.4oldmapsbefore/finally match,not6. readonlylatersample original30348exit0/logclosed/SFTPSSHclosed yieldsfailed.bin272phase3error13stage42/rootdepth2/written1/parentcrypto2freed2/dataH1closed/3newobjects0removed. Reportschild1580exit0/process+threadcompletion/token-image-initialJobmembership butJobempty0/Jobclosed0/pipebytes0/read0/nonce0. LaterfileNOToriginalretirement/cleanupauthority. ExactJobqueryerror/TotalProcessesuncaptured,rootcauseunconfirmed. Allstartedlocalcoordinatorscollected;originalremoteSCM/actor/nativeJob/protections boundedUNKNOWNpreserved. No independentread/restart/installer/IPCacceptance.
+- Covers: REQ-227
+
+### 2026-12-16T09:14:04+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-227 REQ-227 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:smallcontrolledindependentchildwithoriginalcapabilities/atomicJobversusprematureproductionIPC/secondSCM;afteractualJobfailure nextsmallnonSCMJobcountermeasurement isbetterthanrepeatedSystemrootexperiments. NewchildnoOpenProcess/PATH/allhandles/breakaway/privilegeenable;oldactorlegitimatefreshSCMoriginalcaptureunchanged,preflightglobalOpenProcessmatcherwronglynarrowedscopecorrectlytochild ratherthanweakeningnativeguard. CurrentfullreadacceptanceFAIL:parentdoesnotconsume96byteproof becauseJobaccountingboundaryerror13. Cannotinferrootcausefrommissingcounter/queryerror orclaimnonceequalityfromchildexit0;laterfailurefileisnotoriginallifecycleauthority. Workerstrictstorageparserrunsbeforecase/actorcompletionanditsrejectionpreemptsfullfailurefacts,confirmedharnessgap;mustimprovenewcontextwithoutrebind227. New227service/Rootfiles/117logicalprotections remainUNKNOWN,nofuturecleanupbyname/PID. Sourcefailuremetadata/explicitknownwriterstats/privatepurememorywipeexamined;no desctructorhandlecleanup. C4324paddingfixnativewordstoragekeeps8192/alignment/W4WX;SDKnamespacecopytypo caughtbyguard,allhashconstantsexact/finalcorrectSDKbeforeonlyremoterun. Old226/217/72289/72296evidence preserved. No caps/financialassertionsrelaxed/no fullphaseclaim. Nextactualcounterinstrumentation/failureobservationbeforefreshindependentreadacceptance.
+- Covers: REQ-227
+
+### 2026-12-16T09:14:05+00:00 - record-F
+
+- Detail: F-227-1: FirststrictbuildfailedC4324/C2220:explicitbytearrayalignas(void*) inducedpaddinginnewChildReaderowner. Originalstage task227-native-64h73it_ source/header/generatedCMake/productcopies/compilerlogs/actorimage andmanifest retained;storageimage/models/remote notexecuted. Replacedonlyinlineattribute storagewithnaturallypointer-alignedULONG_PTR array;sizeof8192staticassert/cap/W4WX unchanged. Finalstrictbuildpasses.
+- Covers: REQ-227
+
+### 2026-12-16T09:14:05+00:00 - record-F
+
+- Detail: F-227-2: Secondstrictcompilecommands0butfixedSDKpostcheckfailed:global226to227namespacecopy accidentallychanged10.0.22621.0 to10.0.22721.0;CMakeactuallyselected10.0.26100.0. Guardcorrectlyrefusedacceptance;originalstage task227-native-_n_bl425 sources/builder/images/logs+manifest retained. RestoredoriginalfixedSDK10.0.22621.0 inallfourQAliterals,all64hexhashconstantsexactversus226. Finalpinnedbuild/9models/7entrynegativespassbeforeonlyremoteattempt;notclaimingearlierbuildaccepted.
+- Covers: REQ-227
+
+### 2026-12-16T09:14:06+00:00 - record-F
+
+- Detail: F-227-3: Onlyremoteexperimenttask227-storage-bf02900904 failed. Original28556exit1/logclosed;rawworker reportszero272byteStorageproofandservices_absentfalse/closedpins0of117/actorJobexitnull andemptyfalse;strictdecodepreemptsremainingcase/lifetimeframes. OriginalSCM/process/startthread/actor/nativechildJob/protectionretirementUNKNOWN. No rerun/query-delete/adopt/oldpinrelease. Laterreadonly30348exit0/logclosed/SFTPSSHclosed copied272failed.bin phase3/error13/stage42;child1580exit0/token-image-jobAssigned/process-threadcompletion fields1 butJobempty0/closed0/privateproof0/read0/nonce0. SourcefailurebetweenGetExitThreadandjobEmpty atQueryInformationJobObject basicaccounting APIerror orTotalProcesses!=1;counter/queryerrornotrecorded,rootcauseunconfirmed. Allrawsource/image/logs/4matchingbefore-finallyoldmaps/latersample/partialreceipt retained. PreserveMaskProxyStorageProbe227,C:/Users/test/mpqa-20261210/t227-store-600ded15afb0 andC:/Program Files/MaskProxyQA227-600ded15afb0 asUNKNOWN;no cleanupauthority. REQ227pending,notindependentreaderacceptance.
+- Covers: REQ-227
+
+### 2026-12-16T09:14:07+00:00 - record-I
+
+- Detail: I-227: Learning:recordnativequeryreturn/error/actualcounterBEFOREassertion;otherwisezeroJobemptyanderror13 cannotdistinguishAPIerrorfromcountermismatch. Strictbusinessparserbeforeoriginalcase/workercompletioncanpreemptfailurefactsandcreateavoidableUNKNOWN;newharnessmustmonitor/recordoriginallifetimedistinctfrombusinessacceptance,notloosenassertionoradoptoldscope. Source-only/localmodelsdonotestablishactualSystemchildacceptance. Namespacecopymusttargetidentifiersonly,notnumericSDKorhashes;fixedSDKguardcaughtrealtypo. Attribute alignednativewordstorage avoidsC4324withoutwarningdisable/capchange. Qualitygatefirstrequiredexplicitinspectedsourcepaths;refined/syncedbeforeREADY/noeditsbeforepreedit. PreflightarchivepathsneededWindowsseparatornormalization;comparearchivedfailedbytesnotcurrenteditedsource. OldactorfreshSCMOpenProcess captureisnotnewchildsavedPIDadoption,matcherreviewcorrectedscope. No skillrulechange/install.
+- Covers: REQ-227
+
+## TASK227 partial independent SYSTEM reader experiment (gate: partial)
+
+- Timestamp: 2026-12-16T09:14:07+00:00
+- Delivered: SeparateQAchildreader/narrowinheritance-atomicJob/originallifetime/privateproof implementation andstrictlocalchecks;actualremoteFAILURE preservedwithboundedJobaccountingdiagnosis/newUNKNOWNandseven docs. No productsourcechanges
+- Verified: source-only:finalpinnedMSVCSDK/W4WX/format/lint/9models/7actualentry87/19productinputs/oldfacts/303links. fixture-only:onlyremote28556exit1/logclosed/rawfailure0of117pins/SCMactorchildJobUNKNOWN/4oldmapsmatch. Laterreadonly30348exit0/logclosed reportschildcompletionbutJobaccountingerror13/noactualcounts/nopipeproof,notretirementauthority. C4324/SDKtypo/sourceimages/logs andpartialJSONretained. Independentread/nonce/crossrestart/recoveryNOTaccepted.
+- Next: Inspect exacteleven docs+ledgerpaths/secrets/index/localcommitexplicitpartial,no privateQA/rawlogs/build forcedintoGit/nopush. Then registersmallJob-accounting nativeexperimentwithoutSCM/protectedrootcreation torecordqueryerror/TotalProcesses/ActiveProcessesandoriginalchildJobrefs beforeconclusion. KeepTotalProcessesassertionmeaninguntilnativeevidence;strengthennewharnessfailurelifetimeobservationbeforefreshindependentreadattempt. Do notmodify/rebind/rerun/delete/adopt227service/cohort/PFroot/savedPIDor117UNKNOWNprotections;retain217UNKNOWN/72289/72296. REQ227pending;no reboot.
+- Covers: REQ-227
+
+### Verification - TASK227 partial independent SYSTEM reader experiment (gate: partial)
+
+- Timestamp: 2026-12-16T09:14:07+00:00
+- Verified: source-only:finalpinnedMSVCSDK/W4WX/format/lint/9models/7actualentry87/19productinputs/oldfacts/303links. fixture-only:onlyremote28556exit1/logclosed/rawfailure0of117pins/SCMactorchildJobUNKNOWN/4oldmapsmatch. Laterreadonly30348exit0/logclosed reportschildcompletionbutJobaccountingerror13/noactualcounts/nopipeproof,notretirementauthority. C4324/SDKtypo/sourceimages/logs andpartialJSONretained. Independentread/nonce/crossrestart/recoveryNOTaccepted.
+- Covers: REQ-227
+
+### 2026-12-16T09:14:08+00:00 - checkpoint
+
+- Detail: TASK227 partial independent SYSTEM reader experiment: SeparateQAchildreader/narrowinheritance-atomicJob/originallifetime/privateproof implementation andstrictlocalchecks;actualremoteFAILURE preservedwithboundedJobaccountingdiagnosis/newUNKNOWNandseven docs. No productsourcechanges; verified: source-only:finalpinnedMSVCSDK/W4WX/format/lint/9models/7actualentry87/19productinputs/oldfacts/303links. fixture-only:onlyremote28556exit1/logclosed/rawfailure0of117pins/SCMactorchildJobUNKNOWN/4oldmapsmatch. Laterreadonly30348exit0/logclosed reportschildcompletionbutJobaccountingerror13/noactualcounts/nopipeproof,notretirementauthority. C4324/SDKtypo/sourceimages/logs andpartialJSONretained. Independentread/nonce/crossrestart/recoveryNOTaccepted.; gate: partial
+- Covers: REQ-227
+
+### 2026-12-16T09:17:10+00:00 - record-I
+
+- Detail: I-227-ledger-repair: Pre-stage diff reviewcaughtnew56365-ish blanklinecopy(noapproxcountasserted;exactbytesinbuild/task227-plan/ledger-prefix-repair.txt). InstalledCLI replace_markdown_section heading regexgreedilyretainsleadingwhitespaceprefix,whilefullimplementationsectioncontentincludesitsownleadinghistoricalprefix;replaceaddedsecondcopy. Originalbadwholefileandgitbaseline/sourcefunction retained. Reversiblebyteexacthistoricalrepair restoredonlyImplementationPlan leadingblankprefixto3820d23,assertingcurrentprefix exactlyoldprefix+CRLF+oldprefix andallhistoricalimplementationbodybeforeTASK227 equalbaseline;allnewsemanticTask227records/bodyandotherbytes preserved. No historicalblankcleanup/normalization,manualstatecounteroracceptancechanges. Userbyte-exactpreservationinstruction takesprecedenceoverCLI-only mutationguidancewhereCLIcannotreplaceprefixoutsideitsbodymatch. Semanticplan-checkpasses;nativecode/images/gatehistory/partialUNKNOWN unchanged. RecordusesinstalledCLI. Futurefullsectionupdatesmustnotpassleadingprefixagain;unverifiedskillfixproposalinactive,noskillfilesmodified.
+- Covers: REQ-227
+
+### 2026-12-16T09:18:02+00:00 - record-I
+
+- Detail: I-227-ledger-prefix-exact: Exact ledger repair counts from byte comparison: original historical leading blank prefix112724bytes/56362CRLF blanklines retained;only newly duplicated112726bytes/56363CRLF lines removed. The earlier56365-ish phrase was an imprecise pre-execution estimate and is superseded by these measured counts. All historical implementation body bytes beforeTASK227 equal3820d23;newTASK227 semanticbody andotherbytes unchanged. Badwholefile/sourcefunction/rawmanifest preserved;no skillfiles/statecounters/manualacceptance changes.
+- Covers: REQ-227
 

@@ -1,5 +1,7 @@
 # Windows 持久所有者：状态存储接线决定
 
+TASK227 is [partial: independent reader experiment](windows-owner-state.md#task227-independent-reader-experiment-remains-partial). Remote Job-accounting failure has no complete child/SCM retirement or nonce proof; retain the new service/cohort/117 protections as UNKNOWN. TASK226 remains separate accepted fixture evidence; no production activation or restart acceptance.
+
 TASK226 records [combined SYSTEM root and identity-file evidence](windows-owner-state.md#task226-combined-system-root-and-identity-file-fixture): actual protected native file/DPAPI/new-object read, restricted access and original resource retirement. Production service, separate-process/restart and recovery acceptance remain pending; historical UNKNOWN is preserved.
 
 TASK225 adds an inactive [native protected identity file](windows-owner-state.md#task225-native-protected-installation-identity-file): fixed exclusive-create/existing-only handles, current-user DPAPI and strict context validation, actual local disk/negative tests. SYSTEM/root integration, restart and recovery acceptance remain pending; old UNKNOWN records are preserved.
@@ -318,3 +320,35 @@ The actual cohort is `task226-storage-c9ffa377e0`; original local coordinator 30
 Strict `/W4 /WX` C11/C++20 static-runtime builds and lint/format checks passed. The first build/image/source records were archived before review corrections: preserve component-returned Win32 errors instead of consulting stale GetLastError, and replace an inherited historical rebuild-reason label with an accurate pre-native review description. No failed remote attempt, reboot or native retry occurred in TASK226. All original build variants remain in `build/task226-native-*`; private QA sources, raw receipts and coordinator logs remain under the active bundle artifacts and `build/task226-plan`, excluded from Git. Preserve the whole workspace: this checkpoint alone cannot restore them.
 
 DPAPI uses the SYSTEM user identity, shared by other SYSTEM processes with different service SIDs; entropy and the public digest do not isolate services, authorize recovery, prevent rollback or establish freshness. OS-managed DPAPI profile/master-key/cache effects are not treated as fixture-owned files and are not deleted. Physical power-loss, separate-process reading, service crash/restart, disk/flush/release failures, trusted installation receipts, operation journal/replay, IPC and production activation remain pending. TASK217 UNKNOWN, rules 72289/72296 and all older protections remain unchanged.
+
+
+## TASK227: independent reader experiment remains partial
+
+TASK227 / REQ-227 is **partial**, not independent-process acceptance. The production native inputs remain unchanged. The new fixture splits its child reader into a separate QA module, creates the same-image child suspended with exactly two inherited handles and an atomic Job-list attribute, and checks its original process token, image, creation time, thread and Job membership before resume. The inherited store handle is a reduced-rights duplicate of the original Nt directory; the other handle is an anonymous pipe writer. This limits the intended data path, not the SYSTEM token or access of other SYSTEM processes. The fixed child role is not a public product IPC or generic raw-handle authorization API.
+
+Source/model evidence: the final pinned SDK `10.0.22621.0` C11/C++20 `/W4 /WX` build, format/lint, nine parser/model tests and seven actual local malformed-role refusals (87, no output) pass. Two earlier failures remain archived: explicit byte-array alignment triggered C4324 under `/WX`; a native-width array preserves the 8192-byte bound/alignment without suppressing warnings. Namespace copying accidentally changed the requested SDK to `10.0.22721.0`; CMake selected `10.0.26100.0` and the fixed-SDK check correctly refused acceptance. The correct pinned version and unchanged fixed hashes were restored before the only remote attempt. Failed source/images/compiler logs remain byte-exact.
+
+The [handle-list and Job-list contracts](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute) require explicit supported attributes and inheritable listed handles. The fixture uses a bounded inline attribute buffer, one owned Job with active-process limit 1 / kill-on-close, original CreateProcess handles, three-second waits and explicit cleanup. Native handle owners never auto-close on uncertainty; a small guard wipes only fixed message memory. Data validity and resource retirement are separate: a known nonzero child exit or bad private message can retire known completed child resources while still refusing the data result. Uncertain waits/Job/close outcomes stop before filesystem cleanup.
+
+### Observed failure and protected scope
+
+The only remote cohort is `task227-storage-bf02900904`. Original local coordinator 28556 exited 1, with its log closed. The native worker received an all-zero ready/done frame and correctly rejected it. Its original diagnosis records service absence false, 0/117 pins released and an empty pin-release trace. The before-reader Job completed with exit 0 and known emptiness; the actor Job's original record has exit code null and `job_empty_before_close=false`. SCM process/start thread, actor retirement, native child Job/handles and protections remain **UNKNOWN**. Four old guard snapshots, two hosts at before/finally, match; there was no successful after stage and no six-snapshot claim.
+
+Preserve the new service `MaskProxyStorageProbe227`, user cohort `C:/Users/test/mpqa-20261210/t227-store-600ded15afb0` and protected QA directory `C:/Program Files/MaskProxyQA227-600ded15afb0` as unresolved evidence. Do not reopen saved PIDs or handles, delete or rerun this fixed service, adopt its files, release its old protections or infer retirement from later path/status observations. TASK217 UNKNOWN and WFP 72289/72296 are unchanged. Keep all accepted TASK226 evidence separate.
+
+A separate read-only SFTP diagnostic (original coordinator 30348, exit 0, logs/channels closed) later copied the bounded 272-byte `failed.bin`; ready/done/checked were absent. This is a **later file sample**, not original lifetime or cleanup authority. It records:
+
+| Failed-file field | Sample |
+| --- | --- |
+| Phase / error / retained stage | 3 / 13 / 42 |
+| New objects / removal | Two directories and one file; removed 0 |
+| Identity writer | Written 1, ciphertext 390 bytes; two parent crypto outputs freed and one parent data handle closed |
+| Child metadata | PID 1580; token/image/initial Job membership verified; process exit 0 and thread completion recorded |
+| Child retirement boundary | Job-empty/Job-closed/process-handle-closed/thread-handle-closed all 0; three parent handles closed, attributes deleted 1 |
+| Data proof | Private receipt bytes 0; read 0; nonce equality 0 |
+
+Immutable source places the error after the recorded child process/thread wait and before `job_empty`: either the basic Job-accounting query failed with error 13, or its `TotalProcesses == 1` assertion failed. The query error and actual accounting counters were not recorded, so the precise cause is **unconfirmed**. The 96-byte pipe proof was not consumed; a reported child exit alone is insufficient to accept the independent reader. No restart, recovery, installer, journal, IPC or full product claim follows.
+
+The first preflight matcher also incorrectly prohibited the actor's established fresh-SCM process capture; it was narrowed to prohibit saved-PID opens in the new child helper, while retaining the unchanged actor's original service/token/image binding. A Windows separator mismatch in archive verification was corrected to compare archived bytes. These were review-helper defects, not weakened native acceptance. All test and diagnostic coordinators have observed exits; original remote uncertainties have this bounded recorded diagnosis, not a false cleanup receipt.
+
+Next: a separate small Job-accounting experiment, without creating an SCM service or protected directory, must record query status and actual counters before drawing a conclusion. Strengthen new test failure observation so malformed business data does not preempt collection of original worker/lifetime facts. REQ-227 remains pending until fresh, complete evidence; do not rebind or retry this cohort. Private QA inputs, source/image variants, raw logs and failure receipts stay ignored in the bundle artifacts and `build/task227-plan`; preserve the complete workspace.
