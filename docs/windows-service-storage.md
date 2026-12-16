@@ -1,5 +1,7 @@
 # Windows 服务存储安全描述符组件
 
+TASK219 adds inactive [original-handle storage object observations](windows-service-storage.md): actual file/directory/hardlink/pending-delete/pipe fixtures pass;reparse fixture explicitly skipped1314. No filesystem ownership/ACL/recovery authority;host unlinked and217 UNKNOWN preserved.
+
 TASK-218 / REQ-218 / MB-4，source-only / fixture-only。
 实现[持久所有者架构](windows-persistent-owner.md)中的新存储权限校验组件；
 **没有实现存储、安装器或实际文件权限隔离**。服务宿主未调用或链接该组件，
@@ -69,3 +71,52 @@ PATH 上的 Chromium clang-format 包装器因不在 Chromium checkout 而失败
 DPAPI 服务身份/重启解密、写前持久意图与精确重放、IPC 和崩溃恢复均未完成。
 不为旧用户日志放宽兼容，不迁移或清理旧 UNKNOWN；其他 SYSTEM/管理员/内核仍属于
 特权威胁边界。当前是同一代理实施、验证和审核，没有独立安全认证。
+
+## TASK219：原始句柄对象观察组件
+
+[observe_storage_object](../clients/desktop/windows_service/storage_object.cpp)新增未接线的
+只读组件。调用方始终持有原始活 HANDLE；函数不打开、重开、关闭、分配或修改对象。
+只接受预期的普通文件/目录，使用 GetFileType 和两次有界的原生属性/tag、standard、
+FileIdInfo 查询；拒绝非磁盘类型、reparse/device、删除挂起、多链接、错误类型和失败
+查询。同句柄两次观察的卷号/完整128位对象 ID 必须一致，成功才返回可选身份值。
+失败返回明确错误和空身份，不能留下可误用的旧输出。
+
+卷号和 ID 保持原生不透明值，不擅自把零当成无效值。参见
+[FILE_ID_INFO](https://learn.microsoft.com/en-us/windows/win32/api/winbase/ns-winbase-file_id_info)。
+它们用于比较当前观察，不赋予重新打开、接管、修改或删除的权限；
+[文件 ID 可随时间变化或被复用](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/ns-fileapi-by_handle_file_information)。
+两次读值不是原子 CAS，也不构成跨启动代次的安装身份或写入者退役证明。
+
+调用方如果先跟随了符号链接，普通目标 HANDLE 不再反映原路径中的 reparse；
+因此受保护父目录遍历、正确打开标志、原始对象固定句柄、ACL 和安装身份仍是后续
+必做准入。本组件不判断路径是否本地受信任，不接入旧日志、SCM 或公开连接入口。
+独立存储库仍未链接到服务宿主；218描述符组件保持原字节。
+
+本机 Windows 原生 fixture-only 验证：MSVC19.36.32548 / SDK10.0.26100.0，
+C++20 /W4 /WX /utf-8 /permissive- 和静态 CRT 构建通过；原构建及 CTest 协调器
+均直接取得退出码0，最终 Release CTest 3/3（0.10秒）。新12项覆盖实际文件/目录、
+独立原生128位 ID 比对及重复观察、错误类型、空/无效句柄、无效枚举、实际删除挂起、
+实际管道和硬链接的两条原始句柄拒绝；原28项描述符和8项生命周期回归通过。
+通过队列的6个原始句柄均关闭，3个新自有文件独立缺失，临时根目录删除后另行确认缺失。
+没有递归删除、扫描或清理旧目录，失败的未知句柄不重试关闭，也不先释放目录 pin。
+
+原生符号链接 fixture 创建返回1314（缺少权限），明确 SKIP。没有启用权限或用其他
+机绕过；该原生 reparse 拒绝分支尚未实测，不用整体 CTest 通过掩盖。其他平台未执行。
+
+第一次全测和随后定位测试均失败于第9项：测试错误地假定 DELETE_ON_CLOSE 会立即
+使 FileStandardInfo.DeletePending 为真，实测该字段为假。原资源均取得清理回执，
+代码、二进制和失败输出保留在 build/task219-plan/。只修正夹具：普通新文件原句柄
+消费一次 FileDispositionInfo，再独立要求实际 DeletePending=true；清理不重复删除。
+这是 [SetFileInformationByHandle](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-setfileinformationbyhandle)
+的明确删除请求，不以标志或成功调用代替状态观察。产品拒绝断言保持，没有为通过
+测试降低限制。后续仅为诊断、原生身份负载核对和完整清理回执修改测试后复验。
+
+构建仍用上述独立服务 CMake，选择新目录 build/windows-owner-task219；单测命令：
+
+```powershell
+ctest --test-dir build/windows-owner-task219 -C Release -R '^storage_object$' --output-on-failure -V
+```
+
+测试仅操作明确新建、受控本机 build 夹具资源；它不证明对抗同账号恶意进程的路径
+所有权或生产恢复。实际 SYSTEM/service SID 目录 ACL、普通用户访问拒绝、受信任祖先、
+安装代次和持久存储/DPAPI/IPC 接线仍未验收。TASK217 和遗留保护 UNKNOWN 保留。

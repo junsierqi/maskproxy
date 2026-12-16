@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 native protected-root identity and storage admission next;217 lifetime open
-- Next gate: Actual owned filesystem root/pins/ACL access evidence before new service storage activation
+- Current focus: MB4 integrated original protected-root/ACL admission next;217 native lifetime open
+- Next gate: Actual protected root/ancestors and SYSTEM-serviceSID access separation before persistent store activation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-218 REQ-218 Controlled Exploration B/acceptance matrix/ten-file implementation plan. Exact historical MB3 record restored from3e0a195,REQ7 bounded completion unchanged;current MB4 confirmed. Narrow inactive SD predicate/actual native fixture cases,public Windows APIs/trusted internal SID,strict isolated native target and docs. Native filesystem/DPAPI/storage/IPC/fullVPN and217 original lifetime remain unverified. Same-agent executor,no separate supervisor. | REQ-218 |
-| Implementer | Implemented TASK-218 REQ-218 ten native/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1085-20261216034619 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1085-20261216034702. Small unused Win32 descriptor predicate with trusted stable native input/expected internal SID contract,strict SYSTEM owner/group/protected exact2distinct full-control allows;reject defaulted/inherited/extra/duplicate/foreign/null/unsupported access. Existing native CMake adds isolated static library/Windows test,never links into host. Native descriptor tests and six docs. No file/service/ACL/network mutation,old schema migration or SDK changes. Native interception host-required;actual scoped edits used ordinary patch after gate. Same-agent executor,no separate supervisor. | REQ-218 |
-| Validator | Validated TASK-218 REQ-218 source-only:MSVC19.36.32548/SDK10.0.26100 C++20 Release W4 WX utf8 permissive-/staticCRT build;VS LLVM format dryrun0,14object native imports exact/read-only semantic calls,no write API;234local docs links,old doc bodies byte-preserved,all unrelated tracked source and source142/SDK96/frozen98/history9 exact,original215host three source files/image105984 exact. Old CMake archived byteexact;old216 frozen CMake guard STILL refuses,not relaxed or rerun acceptance. fixture-only:actual Win32 SDDL/SID allocations and predicate28cases with dynamic executed-case count/explicit LocalFree;existing service lifecycle8,CTest2/2 final0.07s. No native filesystem access/ordinary-user denial/serviceSCM test or fullstorage. Historical MB1-3 records exact;REQ217 partial and original native/diagnosis artifacts preserved. Initial PATH Chromium formatter refusal retained,used installed VS LLVM thereafter. | REQ-218 |
-| Reviewer | Reviewed TASK-218 REQ-218 Implementation Quality Contract in same-agent review,no independent security claim. User-intent fit:one small established MB4 service-storage prerequisite,not a substitute for full product or217 native lifetime. Considered obvious better alternative:reuse OS APIs with precise semantics versus custom parser or old per-user store;selected smaller native function and existing module/build,avoids generic framework. Verified two equivalent ACE orders pass;null/absent/defaulted/unprotected/foreign/extra/duplicate/deny/generic-all/insufficient/inherited inputs reject;Release checks/dynamic28count/free results are real. Expected SID is trusted internal input,namespace prefix alone is no service proof;descriptor validity alone is no permission proof;no external memory parser contract. Component unlinked/inactive,actual file/object/ancestor/identity/ACL AccessCheck/DPAPI/IPC/durable replay/crash/storage/fullVPN remain unverified. Preserve old217 UNKNOWN and legacy72289/72296;new CMake intentionally changes only build graph,old guarded QA unchanged/refuses,new native context must be separately registered. Planning draft clerical MB3 loss restored exact3e0a195 historical record with explicit ledger event,no invented test coverage;strict comparison now passes. All ten scope paths reviewed,no unrelated refactor. | REQ-218 |
+| Planner | Planned TASK-219 REQ-219 Controlled Exploration B/acceptance matrix/ten-file implementation plan from TASK214 native object/pin requirement and218 descriptor-only boundary. Small read-only original-HANDLE metadata component and actual controlled file/directory/hardlink tests;opaque IDs,no path/cleanup authority,optional reparse availability honest. Preserve all old sources/runtime/context/217UNKNOWN;no service activation. Same-agent executor,no separate supervisor. | REQ-219 |
+| Implementer | Implemented TASK-219 REQ-219 ten native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1089-20261216035750 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1089-20261216035823. Small unused no-allocation original-HANDLE metadata primitive/result with typed native errors/empty identity on refusal;disk/type/reparse/delete/link checks and bounded two-sample opaque volume128ID comparison. Existing isolated library/CTest only,not linked into service. Actual owned local filesystem fixture/finite cleanup and six docs. No opening/closing/mutation/allocation in product function;test-only new resource creation/cleanup explicit. Host/218predicate/SDK/old contexts unchanged,no service/WFP/network/old cleanup. Ordinary gated patches used after pre-edit;native interception host-required. Same-agent executor,no separate supervisor. | REQ-219 |
+| Validator | Validated TASK-219 REQ-219 source-only:MSVC19.36.32548/SDK10.0.26100 C++20 W4 WX utf8 permissive-/staticCRT build,VS LLVM format0,objectimports exactly4 read-only metadata/error APIs,241local doclinks/diff/index baseline/218and142/SDK96/frozen98/history/old sources exact. Original215image105984 SHA unchanged,old CMake guard stillrefuses;217 audit and all archived native/readonly evidence unchanged. fixture-only:final original build and CTest coordinators directly exit0/0;ReleaseCTest3/3 0.10s,12 actual object cases with independent raw128ID payload comparison/distinct live dir-file IDs/repeat/wrongkind/null/invalid/invalidenum/pendingdelete/pipe/hardlinks2;existing28SD+8lifecycle pass. Original6handles closed,3owned files independently absent,ownedroot independently absent;all new fixture roots absent. Native reparse creationSKIP1314,not counted as passed and no privilege enabling/fallback. First full and diagnosis case9failures cleanupobserved/preserved source+binary/logs;fixture only corrected via one explicit FileDispositionInfo plus actual Pending witness,product assertions unchanged. | REQ-219 |
+| Reviewer | Reviewed TASK-219 REQ-219 Implementation Quality Contract in same-agent review,no independent clearance. Fit established MB4 original-root/storage prerequisite,not full filesystem security or rest of product. Considered obvious better alternative:small public native API primitive in existing library versus path-only checks/custom driver/framework;selected direct no-allocation observation. Opaque zero IDs not invented invalid;return payload independently checked,failures have empty identity. Original HANDLE trusted/retained by caller;followed reparse target cannot reveal path history,two snapshots are not CAS or cleanup/installation/retirement authority. Mandatory actual file/dir/hardlink/delete/pipe cases pass;reparse unavailable1314 explicitly remains untested. Controlled current-user local fixture cleanup is not hostile same-account path ownership proof;cleanup consumes once and keepsdirpin on unknown original child handle,independent absence/rootcheck and dynamic receipts reviewed. First pending fixture assumption disproved,fix onlytest native setup/assertunchanged,all failure evidence kept. No host/runtime/SDK/old evidence drift;217 UNKNOWN and legacy72289/72296 retained. Real SYSTEM/serviceSID ACL/ordinary-user access/ancestors/exclusive root creation/durable schema/DPAPI/IPC/crash/fullVPN remain open. No unrelated refactor or protocol scope substitution. | REQ-219 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20603,4 +20603,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK218 inactive native storage security predicate: Strict trusted-native SD semantic checker and28 actual Win32 descriptor/SID fixtures;isolated Windows library/CTest and precise storage-boundary docs;not linked into service; verified: source-only:strict C++20/W4/WX/staticCRT build/VS LLVM format/14read-only native imports/234links/frozen bytes;fixture-only:28nativeSDcases plus8lifecycle/CTest2of2 final0.07sec. Old CMake guard stillrefuses,historical MB1-3 exact,217 UNKNOWN preserved. No filesystem/IPC/storage/fullVPN acceptance.; gate: pass
 - Covers: REQ-218
+
+### 2026-12-16T03:57:42+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1085-20261216035742: new-related-scope TASK219 original-handle storage object observation
+
+### 2026-12-16T03:57:43+00:00 - requirement-add
+
+- Detail: REQ-219: Implement inactive no-allocation original-handle storage object observations:disk regular-file/directory kind,no reparse/device/delete-pending or multi-link object,stable same-handle volume/file identity across bounded samples. Verify actual owned file/directory/invalid kind/handle and hardlink refusal;record native reparse fixture availability honestly. Observations never authorize old-object cleanup or replace ACL/installer identity.
+- Covers: REQ-219
+
+### 2026-12-16T03:57:48+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T03:57:49+00:00 - role-planner
+
+- Detail: Planned TASK-219 REQ-219 Controlled Exploration B/acceptance matrix/ten-file implementation plan from TASK214 native object/pin requirement and218 descriptor-only boundary. Small read-only original-HANDLE metadata component and actual controlled file/directory/hardlink tests;opaque IDs,no path/cleanup authority,optional reparse availability honest. Preserve all old sources/runtime/context/217UNKNOWN;no service activation. Same-agent executor,no separate supervisor.
+- Covers: REQ-219
+
+### 2026-12-16T03:57:50+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1089-20261216035750
+
+### 2026-12-16T03:57:52+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-219; ready_output=continuous-hardening-r1089-20261216035750
+
+### 2026-12-16T03:58:21+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1089-20261216035821 for TASK-219
+
+### 2026-12-16T03:58:22+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1089-20261216035822: agent owns TASK-219
+
+### 2026-12-16T03:58:23+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1089-20261216035823 for TASK-219
+
+### 2026-12-16T04:09:37+00:00 - role-implementer
+
+- Detail: Implemented TASK-219 REQ-219 ten native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1089-20261216035750 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1089-20261216035823. Small unused no-allocation original-HANDLE metadata primitive/result with typed native errors/empty identity on refusal;disk/type/reparse/delete/link checks and bounded two-sample opaque volume128ID comparison. Existing isolated library/CTest only,not linked into service. Actual owned local filesystem fixture/finite cleanup and six docs. No opening/closing/mutation/allocation in product function;test-only new resource creation/cleanup explicit. Host/218predicate/SDK/old contexts unchanged,no service/WFP/network/old cleanup. Ordinary gated patches used after pre-edit;native interception host-required. Same-agent executor,no separate supervisor.
+- Covers: REQ-219
+
+### 2026-12-16T04:09:38+00:00 - role-validator
+
+- Detail: Validated TASK-219 REQ-219 source-only:MSVC19.36.32548/SDK10.0.26100 C++20 W4 WX utf8 permissive-/staticCRT build,VS LLVM format0,objectimports exactly4 read-only metadata/error APIs,241local doclinks/diff/index baseline/218and142/SDK96/frozen98/history/old sources exact. Original215image105984 SHA unchanged,old CMake guard stillrefuses;217 audit and all archived native/readonly evidence unchanged. fixture-only:final original build and CTest coordinators directly exit0/0;ReleaseCTest3/3 0.10s,12 actual object cases with independent raw128ID payload comparison/distinct live dir-file IDs/repeat/wrongkind/null/invalid/invalidenum/pendingdelete/pipe/hardlinks2;existing28SD+8lifecycle pass. Original6handles closed,3owned files independently absent,ownedroot independently absent;all new fixture roots absent. Native reparse creationSKIP1314,not counted as passed and no privilege enabling/fallback. First full and diagnosis case9failures cleanupobserved/preserved source+binary/logs;fixture only corrected via one explicit FileDispositionInfo plus actual Pending witness,product assertions unchanged.
+- Covers: REQ-219
+
+### 2026-12-16T04:09:39+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-219 REQ-219 Implementation Quality Contract in same-agent review,no independent clearance. Fit established MB4 original-root/storage prerequisite,not full filesystem security or rest of product. Considered obvious better alternative:small public native API primitive in existing library versus path-only checks/custom driver/framework;selected direct no-allocation observation. Opaque zero IDs not invented invalid;return payload independently checked,failures have empty identity. Original HANDLE trusted/retained by caller;followed reparse target cannot reveal path history,two snapshots are not CAS or cleanup/installation/retirement authority. Mandatory actual file/dir/hardlink/delete/pipe cases pass;reparse unavailable1314 explicitly remains untested. Controlled current-user local fixture cleanup is not hostile same-account path ownership proof;cleanup consumes once and keepsdirpin on unknown original child handle,independent absence/rootcheck and dynamic receipts reviewed. First pending fixture assumption disproved,fix onlytest native setup/assertunchanged,all failure evidence kept. No host/runtime/SDK/old evidence drift;217 UNKNOWN and legacy72289/72296 retained. Real SYSTEM/serviceSID ACL/ordinary-user access/ancestors/exclusive root creation/durable schema/DPAPI/IPC/crash/fullVPN remain open. No unrelated refactor or protocol scope substitution.
+- Covers: REQ-219
+
+### 2026-12-16T04:09:39+00:00 - record-F
+
+- Detail: F-219-1: Actual local fixture first fullCTest and diagnostic storage_object both fail case9:DELETE_ON_CLOSE did not by itself report StandardInfo.DeletePending=true;predicate returned valid identity consistently with real observed false field. Both original failing fixtures cleanupobserved and later selected-root scan empty;original first source/exe and logs preserved. Fixture corrected to normal newfile,consume one explicit FileDispositionInfo and independently require actual Pending=true;mark request beforecall prevents second deletion fallback if unknown. Native product assertions unchanged. Corrected and final explicit original build/CTest exits0/0,12objects/6handles/3files/rootabsent;symboliclink creation1314 SKIP,not fakepass or permission repair.
+- Covers: REQ-219
+
+### 2026-12-16T04:09:40+00:00 - record-I
+
+- Detail: I-219: Learning:flags/call success cannot substitute for independent filesystem state;real DELETE_ON_CLOSE fixture assumption failed. Keep case numbers/native observations and original binaries to diagnose before code changes. Structured direct subprocess exit capture avoids PowerShell trailing Get-Content hiding a native tool failure code;recorded final build and CTest original returncodes explicitly. Added dynamic handle/file/root cleanup receipts and independent rootabsence;not mere Delete/Close request success. No skill rule change/install proposed.
+- Covers: REQ-219
+
+## TASK219 inactive original-handle storage object observations (gate: pass)
+
+- Timestamp: 2026-12-16T04:09:41+00:00
+- Delivered: Read-only no-allocation native HANDLE observations/opaque identity,actual bounded owned filesystem fixtures/negative hardlinks and exact cleanup docs;service unlinked
+- Verified: source-only:strict native build/format/4read-only imports/241links/frozen bytes. fixture-only:original buildCTest exits0/0,3of3 0.10s,new12objects+28SD+8lifecycle,6handles/3files/rootabsence. ReparseSKIP1314 explicit;case9initial fixturefailures preserved,product assertion unchanged. No fullACL/storage/recovery claim.
+- Next: Inspect exact14file stage/index/secrets and localcommit TASK219;then register integrated protected-root/ancestor/original-handle ACL admission with actual service-SID/SYSTEM file fixtures and ordinary-user denial under a separately owned native context. Preserve217 UNKNOWN service,old guards/logs/72289/72296 and skipped reparse evidence;no old adoption/backup bypass/push. Continue durable storage/DPAPI/IPC/lifetime/full MB scope.
+- Covers: REQ-219
+
+### Verification - TASK219 inactive original-handle storage object observations (gate: pass)
+
+- Timestamp: 2026-12-16T04:09:41+00:00
+- Verified: source-only:strict native build/format/4read-only imports/241links/frozen bytes. fixture-only:original buildCTest exits0/0,3of3 0.10s,new12objects+28SD+8lifecycle,6handles/3files/rootabsence. ReparseSKIP1314 explicit;case9initial fixturefailures preserved,product assertion unchanged. No fullACL/storage/recovery claim.
+- Covers: REQ-219
+
+### 2026-12-16T04:09:41+00:00 - checkpoint
+
+- Detail: TASK219 inactive original-handle storage object observations: Read-only no-allocation native HANDLE observations/opaque identity,actual bounded owned filesystem fixtures/negative hardlinks and exact cleanup docs;service unlinked; verified: source-only:strict native build/format/4read-only imports/241links/frozen bytes. fixture-only:original buildCTest exits0/0,3of3 0.10s,new12objects+28SD+8lifecycle,6handles/3files/rootabsence. ReparseSKIP1314 explicit;case9initial fixturefailures preserved,product assertion unchanged. No fullACL/storage/recovery claim.; gate: pass
+- Covers: REQ-219
 

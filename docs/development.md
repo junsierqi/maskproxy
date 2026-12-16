@@ -1,5 +1,7 @@
 # 开发与验证
 
+TASK219 adds inactive [original-handle storage object observations](windows-service-storage.md): actual file/directory/hardlink/pending-delete/pipe fixtures pass;reparse fixture explicitly skipped1314. No filesystem ownership/ACL/recovery authority;host unlinked and217 UNKNOWN preserved.
+
 TASK218 adds an inactive [native service-storage security predicate](windows-service-storage.md): strict SYSTEM/service-SID descriptor semantics and native Win32 structure fixtures only. Not linked into the service host;real filesystem isolation,storage/DPAPI/IPC and217 original lifetime remain unverified.
 
 TASK217 [native SCM admission](windows-native-service-admission.md) is partial: enabled/missing SID cases complete with50/5; extra-argument case has only later readonly STOPPED/87, not original retirement. Retain UNKNOWN service and117 unreleased protection references; no full acceptance, production isolation or recovery authority.

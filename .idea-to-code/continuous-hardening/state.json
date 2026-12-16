@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T03:53:22+00:00",
+  "updated_at_utc": "2026-12-16T04:09:41+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1085-20261216034619",
-  "exploration_output_plan_revision": 1085,
-  "exploration_output_at_utc": "2026-12-16T03:46:19+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1089-20261216035750",
+  "exploration_output_plan_revision": 1089,
+  "exploration_output_at_utc": "2026-12-16T03:57:50+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1085-20261216034619",
-  "ready_task_output_plan_revision": 1085,
-  "ready_task_output_at_utc": "2026-12-16T03:46:19+00:00",
-  "current_focus": "MB4 native protected-root identity and storage admission next;217 lifetime open",
-  "next_gate": "Actual owned filesystem root/pins/ACL access evidence before new service storage activation",
+  "ready_task_output_id": "continuous-hardening-r1089-20261216035750",
+  "ready_task_output_plan_revision": 1089,
+  "ready_task_output_at_utc": "2026-12-16T03:57:50+00:00",
+  "current_focus": "MB4 integrated original protected-root/ACL admission next;217 native lifetime open",
+  "next_gate": "Actual protected root/ancestors and SYSTEM-serviceSID access separation before persistent store activation",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2597,6 +2597,18 @@
       "covers": [
         "REQ-218"
       ]
+    },
+    {
+      "name": "TASK219 inactive original-handle storage object observations",
+      "timestamp_utc": "2026-12-16T04:09:41+00:00",
+      "event_sequence": 3903,
+      "delivered": "Read-only no-allocation native HANDLE observations/opaque identity,actual bounded owned filesystem fixtures/negative hardlinks and exact cleanup docs;service unlinked",
+      "verified": "source-only:strict native build/format/4read-only imports/241links/frozen bytes. fixture-only:original buildCTest exits0/0,3of3 0.10s,new12objects+28SD+8lifecycle,6handles/3files/rootabsence. ReparseSKIP1314 explicit;case9initial fixturefailures preserved,product assertion unchanged. No fullACL/storage/recovery claim.",
+      "next": "Inspect exact14file stage/index/secrets and localcommit TASK219;then register integrated protected-root/ancestor/original-handle ACL admission with actual service-SID/SYSTEM file fixtures and ordinary-user denial under a separately owned native context. Preserve217 UNKNOWN service,old guards/logs/72289/72296 and skipped reparse evidence;no old adoption/backup bypass/push. Continue durable storage/DPAPI/IPC/lifetime/full MB scope.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-219"
+      ]
     }
   ],
   "blocks": [
@@ -4155,10 +4167,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T03:42:15+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-219",
+      "description": "Implement inactive no-allocation original-handle storage object observations:disk regular-file/directory kind,no reparse/device/delete-pending or multi-link object,stable same-handle volume/file identity across bounded samples. Verify actual owned file/directory/invalid kind/handle and hardlink refusal;record native reparse fixture availability honestly. Observations never authorize old-object cleanup or replace ACL/installer identity.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T03:57:43+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1085,
-  "event_sequence": 3890,
+  "plan_revision": 1089,
+  "event_sequence": 3904,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7383,6 +7402,16 @@
           "REQ-218"
         ],
         "plan_revision": 1085
+      },
+      {
+        "timestamp_utc": "2026-12-16T03:57:49+00:00",
+        "event_sequence": 3893,
+        "role": "planner",
+        "evidence": "Planned TASK-219 REQ-219 Controlled Exploration B/acceptance matrix/ten-file implementation plan from TASK214 native object/pin requirement and218 descriptor-only boundary. Small read-only original-HANDLE metadata component and actual controlled file/directory/hardlink tests;opaque IDs,no path/cleanup authority,optional reparse availability honest. Preserve all old sources/runtime/context/217UNKNOWN;no service activation. Same-agent executor,no separate supervisor.",
+        "covers": [
+          "REQ-219"
+        ],
+        "plan_revision": 1089
       }
     ],
     "implementer": [
@@ -9806,6 +9835,16 @@
           "REQ-218"
         ],
         "plan_revision": 1085
+      },
+      {
+        "timestamp_utc": "2026-12-16T04:09:37+00:00",
+        "event_sequence": 3900,
+        "role": "implementer",
+        "evidence": "Implemented TASK-219 REQ-219 ten native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1089-20261216035750 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1089-20261216035823. Small unused no-allocation original-HANDLE metadata primitive/result with typed native errors/empty identity on refusal;disk/type/reparse/delete/link checks and bounded two-sample opaque volume128ID comparison. Existing isolated library/CTest only,not linked into service. Actual owned local filesystem fixture/finite cleanup and six docs. No opening/closing/mutation/allocation in product function;test-only new resource creation/cleanup explicit. Host/218predicate/SDK/old contexts unchanged,no service/WFP/network/old cleanup. Ordinary gated patches used after pre-edit;native interception host-required. Same-agent executor,no separate supervisor.",
+        "covers": [
+          "REQ-219"
+        ],
+        "plan_revision": 1089
       }
     ],
     "validator": [
@@ -12018,6 +12057,16 @@
           "REQ-218"
         ],
         "plan_revision": 1085
+      },
+      {
+        "timestamp_utc": "2026-12-16T04:09:38+00:00",
+        "event_sequence": 3901,
+        "role": "validator",
+        "evidence": "Validated TASK-219 REQ-219 source-only:MSVC19.36.32548/SDK10.0.26100 C++20 W4 WX utf8 permissive-/staticCRT build,VS LLVM format0,objectimports exactly4 read-only metadata/error APIs,241local doclinks/diff/index baseline/218and142/SDK96/frozen98/history/old sources exact. Original215image105984 SHA unchanged,old CMake guard stillrefuses;217 audit and all archived native/readonly evidence unchanged. fixture-only:final original build and CTest coordinators directly exit0/0;ReleaseCTest3/3 0.10s,12 actual object cases with independent raw128ID payload comparison/distinct live dir-file IDs/repeat/wrongkind/null/invalid/invalidenum/pendingdelete/pipe/hardlinks2;existing28SD+8lifecycle pass. Original6handles closed,3owned files independently absent,ownedroot independently absent;all new fixture roots absent. Native reparse creationSKIP1314,not counted as passed and no privilege enabling/fallback. First full and diagnosis case9failures cleanupobserved/preserved source+binary/logs;fixture only corrected via one explicit FileDispositionInfo plus actual Pending witness,product assertions unchanged.",
+        "covers": [
+          "REQ-219"
+        ],
+        "plan_revision": 1089
       }
     ],
     "reviewer": [
@@ -14200,6 +14249,16 @@
           "REQ-218"
         ],
         "plan_revision": 1085
+      },
+      {
+        "timestamp_utc": "2026-12-16T04:09:39+00:00",
+        "event_sequence": 3902,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-219 REQ-219 Implementation Quality Contract in same-agent review,no independent clearance. Fit established MB4 original-root/storage prerequisite,not full filesystem security or rest of product. Considered obvious better alternative:small public native API primitive in existing library versus path-only checks/custom driver/framework;selected direct no-allocation observation. Opaque zero IDs not invented invalid;return payload independently checked,failures have empty identity. Original HANDLE trusted/retained by caller;followed reparse target cannot reveal path history,two snapshots are not CAS or cleanup/installation/retirement authority. Mandatory actual file/dir/hardlink/delete/pipe cases pass;reparse unavailable1314 explicitly remains untested. Controlled current-user local fixture cleanup is not hostile same-account path ownership proof;cleanup consumes once and keepsdirpin on unknown original child handle,independent absence/rootcheck and dynamic receipts reviewed. First pending fixture assumption disproved,fix onlytest native setup/assertunchanged,all failure evidence kept. No host/runtime/SDK/old evidence drift;217 UNKNOWN and legacy72289/72296 retained. Real SYSTEM/serviceSID ACL/ordinary-user access/ancestors/exclusive root creation/durable schema/DPAPI/IPC/crash/fullVPN remain open. No unrelated refactor or protocol scope substitution.",
+        "covers": [
+          "REQ-219"
+        ],
+        "plan_revision": 1089
       }
     ],
     "closer": []
@@ -14207,22 +14266,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3880,
+  "exploration_output_event_sequence": 3894,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3881,
+  "ready_task_output_event_sequence": 3895,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1004-20261215173908",
-      "timestamp_utc": "2026-12-15T17:39:08+00:00",
-      "plan_revision": 1004,
-      "event_sequence": 3497,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-201"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1008-20261215180841",
       "timestamp_utc": "2026-12-15T18:08:41+00:00",
@@ -14431,15 +14479,26 @@
         "TASK-218"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1089-20261216035750",
+      "timestamp_utc": "2026-12-16T03:57:50+00:00",
+      "plan_revision": 1089,
+      "event_sequence": 3895,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-219"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-218",
-  "current_task_entered_at_utc": "2026-12-16T03:46:20+00:00",
-  "current_task_event_sequence": 3882,
-  "current_task_ready_output_id": "continuous-hardening-r1085-20261216034619",
+  "current_task_id": "TASK-219",
+  "current_task_entered_at_utc": "2026-12-16T03:57:52+00:00",
+  "current_task_event_sequence": 3896,
+  "current_task_ready_output_id": "continuous-hardening-r1089-20261216035750",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T03:53:22+00:00",
-  "current_task_closure_event_sequence": 3890,
+  "current_task_closed_at_utc": "2026-12-16T04:09:41+00:00",
+  "current_task_closure_event_sequence": 3904,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -16650,18 +16709,28 @@
       "event_sequence": 3890,
       "entry_event_sequence": 3882,
       "ready_task_output_id": "continuous-hardening-r1085-20261216034619"
+    },
+    {
+      "task_id": "TASK-219",
+      "status": "verified",
+      "reason": "checkpoint TASK219 inactive original-handle storage object observations: Read-only no-allocation native HANDLE observations/opaque identity,actual bounded owned filesystem fixtures/negative hardlinks and exact cleanup docs;service unlinked",
+      "next": "Inspect exact14file stage/index/secrets and localcommit TASK219;then register integrated protected-root/ancestor/original-handle ACL admission with actual service-SID/SYSTEM file fixtures and ordinary-user denial under a separately owned native context. Preserve217 UNKNOWN service,old guards/logs/72289/72296 and skipped reparse evidence;no old adoption/backup bypass/push. Continue durable storage/DPAPI/IPC/lifetime/full MB scope.",
+      "timestamp_utc": "2026-12-16T04:09:41+00:00",
+      "event_sequence": 3904,
+      "entry_event_sequence": 3896,
+      "ready_task_output_id": "continuous-hardening-r1089-20261216035750"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1085-20261216034702",
-  "pre_edit_plan_revision": 1085,
-  "pre_edit_at_utc": "2026-12-16T03:47:02+00:00",
-  "pre_edit_event_sequence": 3885,
-  "pre_edit_task_id": "TASK-218",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1089-20261216035823",
+  "pre_edit_plan_revision": 1089,
+  "pre_edit_at_utc": "2026-12-16T03:58:23+00:00",
+  "pre_edit_event_sequence": 3899,
+  "pre_edit_task_id": "TASK-219",
   "pre_edit_files": [
-    "clients/desktop/windows_service/storage_security.hpp",
-    "clients/desktop/windows_service/storage_security.cpp",
-    "clients/desktop/windows_service/storage_security_test.cpp",
+    "clients/desktop/windows_service/storage_object.hpp",
+    "clients/desktop/windows_service/storage_object.cpp",
+    "clients/desktop/windows_service/storage_object_test.cpp",
     "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-service-storage.md",
     "docs/windows-service-entry.md",
@@ -16671,8 +16740,8 @@
     "docs/repository-layout.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1085-20261216034619",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1085-20261216034619",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1089-20261216035750",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1089-20261216035750",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -24714,6 +24783,29 @@
       "plan_revision": 1085,
       "event_sequence": 3885,
       "at_utc": "2026-12-16T03:47:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1089-20261216035823",
+      "task_id": "TASK-219",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/storage_object.hpp",
+        "clients/desktop/windows_service/storage_object.cpp",
+        "clients/desktop/windows_service/storage_object_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-service-storage.md",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1089-20261216035750",
+      "exploration_output_id": "continuous-hardening-explore-r1089-20261216035750",
+      "visible_output_id": "continuous-hardening-visible-r1089-20261216035821",
+      "plan_revision": 1089,
+      "event_sequence": 3899,
+      "at_utc": "2026-12-16T03:58:23+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -32358,6 +32450,28 @@
       "exploration_output_id": "continuous-hardening-explore-r1085-20261216034619",
       "event_sequence": 3884,
       "acquired_at_utc": "2026-12-16T03:47:01+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1089-20261216035822",
+      "owner": "agent",
+      "task_id": "TASK-219",
+      "files": [
+        "clients/desktop/windows_service/storage_object.hpp",
+        "clients/desktop/windows_service/storage_object.cpp",
+        "clients/desktop/windows_service/storage_object_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-service-storage.md",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "plan_revision": 1089,
+      "ready_task_output_id": "continuous-hardening-r1089-20261216035750",
+      "exploration_output_id": "continuous-hardening-explore-r1089-20261216035750",
+      "event_sequence": 3898,
+      "acquired_at_utc": "2026-12-16T03:58:22+00:00"
     }
   ],
   "delegation_records": [
@@ -33856,6 +33970,16 @@
       "plan_revision": 1078,
       "event_sequence": 3870,
       "recorded_at_utc": "2026-12-16T03:42:15+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1085-20261216035742",
+      "classification": "new-related-scope",
+      "summary": "TASK219 original-handle storage object observation",
+      "rationale": "Established MB4 service storage requires real object/type/identity admission,not just SD syntax. TASK218 completes inactive SD predicate only;217 original lifetime remains UNKNOWN. This independent original-handle primitive can be tested locally without service activation.",
+      "action": "Add no-allocation Win32 original-handle file/directory metadata checker and bounded owned-filesystem tests,existing isolated native library/CTest/docs;no production activation or old state cleanup.",
+      "plan_revision": 1085,
+      "event_sequence": 3891,
+      "recorded_at_utc": "2026-12-16T03:57:42+00:00"
     }
   ],
   "scope_override_records": [
@@ -34771,7 +34895,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1085-20261216034700",
+  "visible_output_id": "continuous-hardening-visible-r1089-20261216035821",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -38342,6 +38466,20 @@
       "at_utc": "2026-12-16T03:47:00+00:00",
       "assistant_body_sha256": "b1ffac19ebb529f86f470b1079db85fc95cb1915ed88f378b30ca210eedf1737",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1089-20261216035821",
+      "task_id": "TASK-219",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1089-20261216035750",
+      "exploration_output_id": "continuous-hardening-explore-r1089-20261216035750",
+      "plan_revision": 1089,
+      "event_sequence": 3897,
+      "at_utc": "2026-12-16T03:58:21+00:00",
+      "assistant_body_sha256": "4c9bf8e12b75eecbc584f021e728b3cecc546976bcc332111292ca347fc8bb5a",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -38637,9 +38775,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T03:46:16+00:00",
-  "master_backlog_plan_revision": 1085,
-  "master_backlog_event_sequence": 3878,
+  "master_backlog_synced_at_utc": "2026-12-16T03:57:47+00:00",
+  "master_backlog_plan_revision": 1089,
+  "master_backlog_event_sequence": 3892,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -40839,6 +40977,28 @@
         "REQ-218"
       ],
       "plan_revision": 1084
+    },
+    {
+      "timestamp_utc": "2026-12-16T04:09:39+00:00",
+      "id": "F-219-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Actual local fixture first fullCTest and diagnostic storage_object both fail case9:DELETE_ON_CLOSE did not by itself report StandardInfo.DeletePending=true;predicate returned valid identity consistently with real observed false field. Both original failing fixtures cleanupobserved and later selected-root scan empty;original first source/exe and logs preserved. Fixture corrected to normal newfile,consume one explicit FileDispositionInfo and independently require actual Pending=true;mark request beforecall prevents second deletion fallback if unknown. Native product assertions unchanged. Corrected and final explicit original build/CTest exits0/0,12objects/6handles/3files/rootabsent;symboliclink creation1314 SKIP,not fakepass or permission repair.",
+      "covers": [
+        "REQ-219"
+      ],
+      "plan_revision": 1089
+    },
+    {
+      "timestamp_utc": "2026-12-16T04:09:40+00:00",
+      "id": "I-219",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning:flags/call success cannot substitute for independent filesystem state;real DELETE_ON_CLOSE fixture assumption failed. Keep case numbers/native observations and original binaries to diagnose before code changes. Structured direct subprocess exit capture avoids PowerShell trailing Get-Content hiding a native tool failure code;recorded final build and CTest original returncodes explicitly. Added dynamic handle/file/root cleanup receipts and independent rootabsence;not mere Delete/Close request success. No skill rule change/install proposed.",
+      "covers": [
+        "REQ-219"
+      ],
+      "plan_revision": 1089
     }
   ],
   "pending_plan_update_sections": [],
@@ -41376,8 +41536,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "3f5f886aa04af8c99331e7716a3c37864e9e72a2aa4b2cfceeae9008b3b862c2",
-  "ready_task_output_plan_fingerprint": "3f5f886aa04af8c99331e7716a3c37864e9e72a2aa4b2cfceeae9008b3b862c2",
+  "exploration_output_plan_fingerprint": "6aab7ebf036fa2c11c1380f3f778aba2551c5b5a0dbc6e84e169eaa5fe8deef4",
+  "ready_task_output_plan_fingerprint": "6aab7ebf036fa2c11c1380f3f778aba2551c5b5a0dbc6e84e169eaa5fe8deef4",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
