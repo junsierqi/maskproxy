@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T04:09:41+00:00",
+  "updated_at_utc": "2026-12-16T05:41:11+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1089-20261216035750",
-  "exploration_output_plan_revision": 1089,
-  "exploration_output_at_utc": "2026-12-16T03:57:50+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1094-20261216042646",
+  "exploration_output_plan_revision": 1094,
+  "exploration_output_at_utc": "2026-12-16T04:26:46+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1089-20261216035750",
-  "ready_task_output_plan_revision": 1089,
-  "ready_task_output_at_utc": "2026-12-16T03:57:50+00:00",
-  "current_focus": "MB4 integrated original protected-root/ACL admission next;217 native lifetime open",
-  "next_gate": "Actual protected root/ancestors and SYSTEM-serviceSID access separation before persistent store activation",
+  "ready_task_output_id": "continuous-hardening-r1094-20261216042646",
+  "ready_task_output_plan_revision": 1094,
+  "ready_task_output_at_utc": "2026-12-16T04:26:46+00:00",
+  "current_focus": "MB4 production service-state root and persistence admission next;old217 lifetime open",
+  "next_gate": "Concrete protected-root/installer identity/durable state integration before service networking activation",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2609,6 +2609,20 @@
       "covers": [
         "REQ-219"
       ]
+    },
+    {
+      "name": "TASK220 actual SYSTEM service-storage components accepted",
+      "timestamp_utc": "2026-12-16T05:41:10+00:00",
+      "event_sequence": 3918,
+      "delivered": "Dedicated realSYSTEM/serviceSID3objects plus8restricted kernelaccessdenials using exact218/219 components;full original service/file/thread/process/SCM and Job-beforepin receipts,new explicit source context/docs",
+      "verified": "source-only:strict C11/C++20/W4/WX/staticCRT/import/ABI/Ruff/format/frozenbytes/247links;fixture-only:7models/76actualcorruptions,21956exit0-logclosed/System3objects/8denials5/6SDchecks/public8bytes,Syspeer380exit50/starter0/oneDelete-specific1060/3Jobs0before117pins/6oldmaps/minfree1472278528/raw2305. Exactexecuted sources. No production storage/IPC/recovery/fullVPN;old217UNKNOWN and219reparseSKIP remain.",
+      "next": "Inspect exact10file stage/index/secrets and localcommit TASK220;then register production service-state root/identity/persistence admission work using actual System/SID evidence,not another duplicate WFP experiment. Preserve old217 service/UNKNOWN and all legacy logs/72289/72296;no oldcontext adoption/backup bypass/push. Continue durable storage/DPAPI/IPC/ownership-recovery and full MB requirements.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-220",
+        "REQ-218",
+        "REQ-219"
+      ]
     }
   ],
   "blocks": [
@@ -4174,10 +4188,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T03:57:43+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-220",
+      "description": "MB-4 verify frozen native descriptor/object components on freshly created SYSTEM/service-SID protected nested dirs and file,deny real restricted test-account read/write/security/delete access,and prove original service/file/process/thread/SCM/Jobs/pins retirement. Dedicated fixture only;preserve unknown217 service and all old states,no production storage/recovery activation.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T04:26:21+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1089,
-  "event_sequence": 3904,
+  "plan_revision": 1094,
+  "event_sequence": 3919,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7412,6 +7433,16 @@
           "REQ-219"
         ],
         "plan_revision": 1089
+      },
+      {
+        "timestamp_utc": "2026-12-16T04:26:45+00:00",
+        "event_sequence": 3908,
+        "role": "planner",
+        "evidence": "Planned TASK-220 REQ-220 Controlled Exploration B/acceptance matrix/13file implementation plan. Dedicated new Probe220 SYSTEM/serviceSID objects3 using frozen218/219;8real restricted-self-token denials,no privilege enabling. Original service/process/thread/files/SCM/Jobs-beforepins and old policy/maps,resource facts separated from business outcome,bounded inner deadlines below15sec. New exact currentCMake binding preserves oldguards/refusals/217UNKNOWN;no production IPC/storage/installer or fullVPN claim. Same-agent executor,no separate supervisor;approved primary hosts/stdin-only credentials.",
+        "covers": [
+          "REQ-220"
+        ],
+        "plan_revision": 1094
       }
     ],
     "implementer": [
@@ -9845,6 +9876,16 @@
           "REQ-219"
         ],
         "plan_revision": 1089
+      },
+      {
+        "timestamp_utc": "2026-12-16T05:41:07+00:00",
+        "event_sequence": 3915,
+        "role": "implementer",
+        "evidence": "Implemented TASK-220 REQ-220 thirteen ignored-QA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1094-20261216042646 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1094-20261216042734. Dedicated MaskProxyStorageProbe220 native C++ SYSTEM/SID fixture plus original-ref C actor/private136wire/strict CMake builder/new explicit source binding and typed coordinator. Actual frozen218SD/219HANDLE functions,protected anchor/store/file and public8byte payload,restricted self-token8accessattempts/revert before control,exact original SD/ID/disposition/close/absence;original same-handle SCM/process/thread/Jobs/pins and old readonly guards. No product code/CMake/SDK/core/network/WFP/sharedACL/old217 service change. Native edits ordinary gated patch,interception host-required. Same-agent executor,no separate supervisor;credentials memory/stdin only.",
+        "covers": [
+          "REQ-220"
+        ],
+        "plan_revision": 1094
       }
     ],
     "validator": [
@@ -12067,6 +12108,16 @@
           "REQ-219"
         ],
         "plan_revision": 1089
+      },
+      {
+        "timestamp_utc": "2026-12-16T05:41:08+00:00",
+        "event_sequence": 3916,
+        "role": "validator",
+        "evidence": "Validated TASK-220 REQ-220 source-only:MSVC19.36.32548 SDK10.0.22621 C11/C++20 W4 WX/staticCRT,exact native images167424SHA b2e702931f36bb0dc3637ee0617e8d522281ff589b6d2ab77a91c3210c97fded and137728SHA1fc88c7c596a783ec58d13438acaf94f635a598af381012054a9f9cc1579f403,imports/ABI/format/Ruff direct0,247doclinks/oldbodybytes/product10/142/SDK96/meta4/frozen98/history exact,old CMake guards unchanged/refuse. fixture-only:7models/direct0 and76ACTUAL receipt corruptions refuse. Actual task220-storage-4e5ca2b950 original21956 exits0/logclosed;System/SID3newobjects,6nativeSD+IDchecks/6querySDfrees/public8byte writeflushread,8effective restricted-user opens eachERROR_ACCESS_DENIED5/Adminsdenyonly/maxprivdisabled exceptNotify/noSYS-or-serviceSID/revertNoThreadToken/tokens-accesshandlesclosed. Original SysprocessPID380 retainedsameHANDLE exits50,starter0,SCM1066/50/configSDsame/duplicate1073/oneDelete/specific1060/allrefsclosed/no forcedtermination. Actor4frames1260 and two readonly4frame320 observers/engineclose/EOF0/3Jobs0empty-beforecloseddrained then117unique reversepins,6oldmaps equal,minfree1472278528 and original caps. Raw encoded2305;executed coordinator/create/run byteexact;SDKcopy0. Production storage/IPC/recovery/fullVPN not accepted;217UNKNOWN/219reparseskip preserved.",
+        "covers": [
+          "REQ-220"
+        ],
+        "plan_revision": 1094
       }
     ],
     "reviewer": [
@@ -14259,6 +14310,16 @@
           "REQ-219"
         ],
         "plan_revision": 1089
+      },
+      {
+        "timestamp_utc": "2026-12-16T05:41:08+00:00",
+        "event_sequence": 3917,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-220 REQ-220 Implementation Quality Contract in same-agent review,no independent security certification. Fit established MB4 actual SYSTEM storage prerequisite,not full product/subscription/protocol/client completion. Considered obvious better alternative:small independent native OS fixture using unchanged production predicates versus synthetic ACL-only tests or generic broker;selected fixed new service and protected nested anchor to isolate parentDeleteChild ambiguity. Verified actual native source/execution hashes/private signed-principal context/full original resources and76counterexamples;resource closure separated from access outcome so failed business cannot become pass. PID hint only,retained fresh live HANDLE/image/time/token required before file effects;test protocol hold belongs fixture,product host unchanged/no fakeRUNNING. Current-user SID metadata not physical device/certificate proof or production IPC authorization. Actual restricted-token group/privilege checks and8kerneldenials,no privilege enabling. Other SYSTEM/admin/kernel and malicious same-account outsidecontrolledfixture;parentcohort not durable installer ancestor,LocalSystem notleastprivilege. Reparse1314skip and old217UNKNOWN remain. First strict build failed include order,not SDK defect;native source review found starter-pointer stack lifetime on earlyfail,220singlecase nowstaticOwner/old217 untouched;old successful images/receipt/source archivedexact before pre-remote rebuild,no originalNativeRun or log overwritten. Initial model wrong exception type correctedonlytest. Oldfrozen guard not weakened,new CMake/product bindings explicit. All product code unchanged and source checkpoints historical;actual installer/pins/durable schema/DPAPI/IPC/crash/native original215extra and fullnetwork/device/MBlater work open.",
+        "covers": [
+          "REQ-220"
+        ],
+        "plan_revision": 1094
       }
     ],
     "closer": []
@@ -14266,22 +14327,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3894,
+  "exploration_output_event_sequence": 3909,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3895,
+  "ready_task_output_event_sequence": 3910,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1008-20261215180841",
-      "timestamp_utc": "2026-12-15T18:08:41+00:00",
-      "plan_revision": 1008,
-      "event_sequence": 3519,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-202"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1013-20261215182136",
       "timestamp_utc": "2026-12-15T18:21:36+00:00",
@@ -14490,15 +14540,26 @@
         "TASK-219"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1094-20261216042646",
+      "timestamp_utc": "2026-12-16T04:26:46+00:00",
+      "plan_revision": 1094,
+      "event_sequence": 3910,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-220"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-219",
-  "current_task_entered_at_utc": "2026-12-16T03:57:52+00:00",
-  "current_task_event_sequence": 3896,
-  "current_task_ready_output_id": "continuous-hardening-r1089-20261216035750",
+  "current_task_id": "TASK-220",
+  "current_task_entered_at_utc": "2026-12-16T04:26:48+00:00",
+  "current_task_event_sequence": 3911,
+  "current_task_ready_output_id": "continuous-hardening-r1094-20261216042646",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T04:09:41+00:00",
-  "current_task_closure_event_sequence": 3904,
+  "current_task_closed_at_utc": "2026-12-16T05:41:11+00:00",
+  "current_task_closure_event_sequence": 3919,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -16719,19 +16780,32 @@
       "event_sequence": 3904,
       "entry_event_sequence": 3896,
       "ready_task_output_id": "continuous-hardening-r1089-20261216035750"
+    },
+    {
+      "task_id": "TASK-220",
+      "status": "verified",
+      "reason": "checkpoint TASK220 actual SYSTEM service-storage components accepted: Dedicated realSYSTEM/serviceSID3objects plus8restricted kernelaccessdenials using exact218/219 components;full original service/file/thread/process/SCM and Job-beforepin receipts,new explicit source context/docs",
+      "next": "Inspect exact10file stage/index/secrets and localcommit TASK220;then register production service-state root/identity/persistence admission work using actual System/SID evidence,not another duplicate WFP experiment. Preserve old217 service/UNKNOWN and all legacy logs/72289/72296;no oldcontext adoption/backup bypass/push. Continue durable storage/DPAPI/IPC/ownership-recovery and full MB requirements.",
+      "timestamp_utc": "2026-12-16T05:41:11+00:00",
+      "event_sequence": 3919,
+      "entry_event_sequence": 3911,
+      "ready_task_output_id": "continuous-hardening-r1094-20261216042646"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1089-20261216035823",
-  "pre_edit_plan_revision": 1089,
-  "pre_edit_at_utc": "2026-12-16T03:58:23+00:00",
-  "pre_edit_event_sequence": 3899,
-  "pre_edit_task_id": "TASK-219",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1094-20261216042734",
+  "pre_edit_plan_revision": 1094,
+  "pre_edit_at_utc": "2026-12-16T04:27:34+00:00",
+  "pre_edit_event_sequence": 3914,
+  "pre_edit_task_id": "TASK-220",
   "pre_edit_files": [
-    "clients/desktop/windows_service/storage_object.hpp",
-    "clients/desktop/windows_service/storage_object.cpp",
-    "clients/desktop/windows_service/storage_object_test.cpp",
-    "clients/desktop/windows_service/CMakeLists.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task220_service_storage.py",
+    ".idea-to-code/continuous-hardening/artifacts/task220-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task220-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task220-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task220-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task220-storage-build.json",
+    ".idea-to-code/continuous-hardening/artifacts/task220-storage-audit.json",
     "docs/windows-service-storage.md",
     "docs/windows-service-entry.md",
     "docs/windows-persistent-owner.md",
@@ -16740,8 +16814,8 @@
     "docs/repository-layout.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1089-20261216035750",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1089-20261216035750",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1094-20261216042646",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1094-20261216042646",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -24806,6 +24880,32 @@
       "plan_revision": 1089,
       "event_sequence": 3899,
       "at_utc": "2026-12-16T03:58:23+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1094-20261216042734",
+      "task_id": "TASK-220",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task220_service_storage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task220-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task220-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task220-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task220-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task220-storage-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task220-storage-audit.json",
+        "docs/windows-service-storage.md",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1094-20261216042646",
+      "exploration_output_id": "continuous-hardening-explore-r1094-20261216042646",
+      "visible_output_id": "continuous-hardening-visible-r1094-20261216042732",
+      "plan_revision": 1094,
+      "event_sequence": 3914,
+      "at_utc": "2026-12-16T04:27:34+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -32472,6 +32572,31 @@
       "exploration_output_id": "continuous-hardening-explore-r1089-20261216035750",
       "event_sequence": 3898,
       "acquired_at_utc": "2026-12-16T03:58:22+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1094-20261216042733",
+      "owner": "agent",
+      "task_id": "TASK-220",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task220_service_storage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task220-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task220-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task220-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task220-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task220-storage-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task220-storage-audit.json",
+        "docs/windows-service-storage.md",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "plan_revision": 1094,
+      "ready_task_output_id": "continuous-hardening-r1094-20261216042646",
+      "exploration_output_id": "continuous-hardening-explore-r1094-20261216042646",
+      "event_sequence": 3913,
+      "acquired_at_utc": "2026-12-16T04:27:33+00:00"
     }
   ],
   "delegation_records": [
@@ -33980,6 +34105,16 @@
       "plan_revision": 1085,
       "event_sequence": 3891,
       "recorded_at_utc": "2026-12-16T03:57:42+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1089-20261216042620",
+      "classification": "new-related-scope",
+      "summary": "TASK220 actual SYSTEM service-storage ACL component acceptance",
+      "rationale": "Confirmed MB4 architecture needs real SYSTEM/service-SID storage and ordinary access denial. TASK218 uses native SD structures only;219 actual objects have current-user ACLs. Neither proves service storage isolation. Independent fresh fixture,not retry of unknown217 service.",
+      "action": "Use frozen218/219 components in an owned dedicated LocalSystem/service-SID storage probe plus restricted-current-account negative access and full original lifecycle/cleanup;no production activation or old service adoption.",
+      "plan_revision": 1089,
+      "event_sequence": 3905,
+      "recorded_at_utc": "2026-12-16T04:26:20+00:00"
     }
   ],
   "scope_override_records": [
@@ -34895,7 +35030,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1089-20261216035821",
+  "visible_output_id": "continuous-hardening-visible-r1094-20261216042732",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -38480,6 +38615,20 @@
       "at_utc": "2026-12-16T03:58:21+00:00",
       "assistant_body_sha256": "4c9bf8e12b75eecbc584f021e728b3cecc546976bcc332111292ca347fc8bb5a",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1094-20261216042732",
+      "task_id": "TASK-220",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1094-20261216042646",
+      "exploration_output_id": "continuous-hardening-explore-r1094-20261216042646",
+      "plan_revision": 1094,
+      "event_sequence": 3912,
+      "at_utc": "2026-12-16T04:27:32+00:00",
+      "assistant_body_sha256": "6235d75b6734467aba5ab94133fc7c68955297f535e493c6b84c2b6536036e14",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -38627,7 +38776,8 @@
         "TASK-207 actual scoped source96 parent graph accepted",
         "TASK-208 dev23 SDK96 immutable distribution accepted",
         "TASK-209 actual installed dev23 SDK96 accepted",
-        "TASK-210 actual installed96 original scoped parent accepted"
+        "TASK-210 actual installed96 original scoped parent accepted",
+        "TASK220 actual SYSTEM service-storage components accepted"
       ],
       "covered_requirements": [
         "REQ-8",
@@ -38718,7 +38868,8 @@
         "REQ-207",
         "REQ-208",
         "REQ-209",
-        "REQ-210"
+        "REQ-210",
+        "REQ-220"
       ],
       "deferred_reason": "",
       "exploration_evidence": "MB-3 actual900second accounting/resource/fault/restore/cleanup accepted and QA removed. User explicitly selected standard OpenVPN plus registration tool, stable shared config owner self-service unbind distinct from certificate revoke, Windows/Linux first then macOS/Android/iOS. Independently explore existing identity/session/policy/admission/client code and mature extra-auth/local-key approaches before choosing executable requirements; same-IP oldTLS revival fence is required.",
@@ -38775,9 +38926,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T03:57:47+00:00",
-  "master_backlog_plan_revision": 1089,
-  "master_backlog_event_sequence": 3892,
+  "master_backlog_synced_at_utc": "2026-12-16T04:26:44+00:00",
+  "master_backlog_plan_revision": 1094,
+  "master_backlog_event_sequence": 3907,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -40999,6 +41150,28 @@
         "REQ-219"
       ],
       "plan_revision": 1089
+    },
+    {
+      "timestamp_utc": "2026-12-16T05:41:09+00:00",
+      "id": "F-220-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Native preflight failures retained: first build task220-native-dvgjeuab SDK sddl.h C4067 and missing ConvertStringSid prototype caused by clang include sorting before Windows.h;separated required Windows include group,kept W4/WX and SDKbytes. First successful b2mc2vcx nativeimages never executed;source review found run_case stackOwner referenced by startupthread after earlyreturn. Dedicated single-profile220 uses staticOwner lifetime;original217 unmodified. Exact old build JSON stored in original stage withSHA-linked previous_build;current buildpqkn1jsl only after strict new compile,all oldimages/source/logs preserved,no native-cohort rebind. Initial parser model expected RuntimeError but exact rejectsValueError;test correctedwithoutvalidatorrelaxation. No remote failure;21956 nativecoordinator0/full fixture success.",
+      "covers": [
+        "REQ-220"
+      ],
+      "plan_revision": 1094
+    },
+    {
+      "timestamp_utc": "2026-12-16T05:41:10+00:00",
+      "id": "I-220",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning:OS-generated SD conversion and current-user filesystem tests did not establish real SYSTEM service storage;new actual System/SID objects plus effective restricted-token opens supply that bounded evidence. Maintain native source/ABI/runtime source bindings explicitly when build graph evolves,old guards remainhistorical/refusing rather than patched. Failed native thread ownership must outlive a returning stack frame;source review caught before deployment. Keep successful unused build receipts/images immutable and distinguish mutable current-build index from original archives. Model reject exception families should reflect actual strict helpers,not suppress errors. Private file gates and parent-owned test cohort are not production authenticated IPC/trusted ancestors;no skill modifications/install or wholeproduct claim.",
+      "covers": [
+        "REQ-220"
+      ],
+      "plan_revision": 1094
     }
   ],
   "pending_plan_update_sections": [],
@@ -41536,8 +41709,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "6aab7ebf036fa2c11c1380f3f778aba2551c5b5a0dbc6e84e169eaa5fe8deef4",
-  "ready_task_output_plan_fingerprint": "6aab7ebf036fa2c11c1380f3f778aba2551c5b5a0dbc6e84e169eaa5fe8deef4",
+  "exploration_output_plan_fingerprint": "50b04f6dcf231607d86155468d0a8b580f8132e94ed24ca08d08489912e61bc1",
+  "ready_task_output_plan_fingerprint": "50b04f6dcf231607d86155468d0a8b580f8132e94ed24ca08d08489912e61bc1",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

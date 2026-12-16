@@ -1,5 +1,7 @@
 # Windows 持久所有者、权限与恢复架构
 
+TASK220 [actual SYSTEM/service-SID storage components](windows-service-storage.md) pass in a dedicated native fixture:3protected objects,8restricted access denials,original service/process/thread/files/SCM cleanup,3Jobs before117pins and6oldmaps. Product host/schema/IPC/crash/fullVPN remain unverified;217 UNKNOWN and219 reparse skip remain.
+
 TASK219 adds inactive [original-handle storage object observations](windows-service-storage.md): actual file/directory/hardlink/pending-delete/pipe fixtures pass;reparse fixture explicitly skipped1314. No filesystem ownership/ACL/recovery authority;host unlinked and217 UNKNOWN preserved.
 
 TASK218 adds an inactive [native service-storage security predicate](windows-service-storage.md): strict SYSTEM/service-SID descriptor semantics and native Win32 structure fixtures only. Not linked into the service host;real filesystem isolation,storage/DPAPI/IPC and217 original lifetime remain unverified.

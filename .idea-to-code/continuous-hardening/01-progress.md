@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 integrated original protected-root/ACL admission next;217 native lifetime open
-- Next gate: Actual protected root/ancestors and SYSTEM-serviceSID access separation before persistent store activation
+- Current focus: MB4 production service-state root and persistence admission next;old217 lifetime open
+- Next gate: Concrete protected-root/installer identity/durable state integration before service networking activation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-219 REQ-219 Controlled Exploration B/acceptance matrix/ten-file implementation plan from TASK214 native object/pin requirement and218 descriptor-only boundary. Small read-only original-HANDLE metadata component and actual controlled file/directory/hardlink tests;opaque IDs,no path/cleanup authority,optional reparse availability honest. Preserve all old sources/runtime/context/217UNKNOWN;no service activation. Same-agent executor,no separate supervisor. | REQ-219 |
-| Implementer | Implemented TASK-219 REQ-219 ten native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1089-20261216035750 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1089-20261216035823. Small unused no-allocation original-HANDLE metadata primitive/result with typed native errors/empty identity on refusal;disk/type/reparse/delete/link checks and bounded two-sample opaque volume128ID comparison. Existing isolated library/CTest only,not linked into service. Actual owned local filesystem fixture/finite cleanup and six docs. No opening/closing/mutation/allocation in product function;test-only new resource creation/cleanup explicit. Host/218predicate/SDK/old contexts unchanged,no service/WFP/network/old cleanup. Ordinary gated patches used after pre-edit;native interception host-required. Same-agent executor,no separate supervisor. | REQ-219 |
-| Validator | Validated TASK-219 REQ-219 source-only:MSVC19.36.32548/SDK10.0.26100 C++20 W4 WX utf8 permissive-/staticCRT build,VS LLVM format0,objectimports exactly4 read-only metadata/error APIs,241local doclinks/diff/index baseline/218and142/SDK96/frozen98/history/old sources exact. Original215image105984 SHA unchanged,old CMake guard stillrefuses;217 audit and all archived native/readonly evidence unchanged. fixture-only:final original build and CTest coordinators directly exit0/0;ReleaseCTest3/3 0.10s,12 actual object cases with independent raw128ID payload comparison/distinct live dir-file IDs/repeat/wrongkind/null/invalid/invalidenum/pendingdelete/pipe/hardlinks2;existing28SD+8lifecycle pass. Original6handles closed,3owned files independently absent,ownedroot independently absent;all new fixture roots absent. Native reparse creationSKIP1314,not counted as passed and no privilege enabling/fallback. First full and diagnosis case9failures cleanupobserved/preserved source+binary/logs;fixture only corrected via one explicit FileDispositionInfo plus actual Pending witness,product assertions unchanged. | REQ-219 |
-| Reviewer | Reviewed TASK-219 REQ-219 Implementation Quality Contract in same-agent review,no independent clearance. Fit established MB4 original-root/storage prerequisite,not full filesystem security or rest of product. Considered obvious better alternative:small public native API primitive in existing library versus path-only checks/custom driver/framework;selected direct no-allocation observation. Opaque zero IDs not invented invalid;return payload independently checked,failures have empty identity. Original HANDLE trusted/retained by caller;followed reparse target cannot reveal path history,two snapshots are not CAS or cleanup/installation/retirement authority. Mandatory actual file/dir/hardlink/delete/pipe cases pass;reparse unavailable1314 explicitly remains untested. Controlled current-user local fixture cleanup is not hostile same-account path ownership proof;cleanup consumes once and keepsdirpin on unknown original child handle,independent absence/rootcheck and dynamic receipts reviewed. First pending fixture assumption disproved,fix onlytest native setup/assertunchanged,all failure evidence kept. No host/runtime/SDK/old evidence drift;217 UNKNOWN and legacy72289/72296 retained. Real SYSTEM/serviceSID ACL/ordinary-user access/ancestors/exclusive root creation/durable schema/DPAPI/IPC/crash/fullVPN remain open. No unrelated refactor or protocol scope substitution. | REQ-219 |
+| Planner | Planned TASK-220 REQ-220 Controlled Exploration B/acceptance matrix/13file implementation plan. Dedicated new Probe220 SYSTEM/serviceSID objects3 using frozen218/219;8real restricted-self-token denials,no privilege enabling. Original service/process/thread/files/SCM/Jobs-beforepins and old policy/maps,resource facts separated from business outcome,bounded inner deadlines below15sec. New exact currentCMake binding preserves oldguards/refusals/217UNKNOWN;no production IPC/storage/installer or fullVPN claim. Same-agent executor,no separate supervisor;approved primary hosts/stdin-only credentials. | REQ-220 |
+| Implementer | Implemented TASK-220 REQ-220 thirteen ignored-QA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1094-20261216042646 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1094-20261216042734. Dedicated MaskProxyStorageProbe220 native C++ SYSTEM/SID fixture plus original-ref C actor/private136wire/strict CMake builder/new explicit source binding and typed coordinator. Actual frozen218SD/219HANDLE functions,protected anchor/store/file and public8byte payload,restricted self-token8accessattempts/revert before control,exact original SD/ID/disposition/close/absence;original same-handle SCM/process/thread/Jobs/pins and old readonly guards. No product code/CMake/SDK/core/network/WFP/sharedACL/old217 service change. Native edits ordinary gated patch,interception host-required. Same-agent executor,no separate supervisor;credentials memory/stdin only. | REQ-220 |
+| Validator | Validated TASK-220 REQ-220 source-only:MSVC19.36.32548 SDK10.0.22621 C11/C++20 W4 WX/staticCRT,exact native images167424SHA b2e702931f36bb0dc3637ee0617e8d522281ff589b6d2ab77a91c3210c97fded and137728SHA1fc88c7c596a783ec58d13438acaf94f635a598af381012054a9f9cc1579f403,imports/ABI/format/Ruff direct0,247doclinks/oldbodybytes/product10/142/SDK96/meta4/frozen98/history exact,old CMake guards unchanged/refuse. fixture-only:7models/direct0 and76ACTUAL receipt corruptions refuse. Actual task220-storage-4e5ca2b950 original21956 exits0/logclosed;System/SID3newobjects,6nativeSD+IDchecks/6querySDfrees/public8byte writeflushread,8effective restricted-user opens eachERROR_ACCESS_DENIED5/Adminsdenyonly/maxprivdisabled exceptNotify/noSYS-or-serviceSID/revertNoThreadToken/tokens-accesshandlesclosed. Original SysprocessPID380 retainedsameHANDLE exits50,starter0,SCM1066/50/configSDsame/duplicate1073/oneDelete/specific1060/allrefsclosed/no forcedtermination. Actor4frames1260 and two readonly4frame320 observers/engineclose/EOF0/3Jobs0empty-beforecloseddrained then117unique reversepins,6oldmaps equal,minfree1472278528 and original caps. Raw encoded2305;executed coordinator/create/run byteexact;SDKcopy0. Production storage/IPC/recovery/fullVPN not accepted;217UNKNOWN/219reparseskip preserved. | REQ-220 |
+| Reviewer | Reviewed TASK-220 REQ-220 Implementation Quality Contract in same-agent review,no independent security certification. Fit established MB4 actual SYSTEM storage prerequisite,not full product/subscription/protocol/client completion. Considered obvious better alternative:small independent native OS fixture using unchanged production predicates versus synthetic ACL-only tests or generic broker;selected fixed new service and protected nested anchor to isolate parentDeleteChild ambiguity. Verified actual native source/execution hashes/private signed-principal context/full original resources and76counterexamples;resource closure separated from access outcome so failed business cannot become pass. PID hint only,retained fresh live HANDLE/image/time/token required before file effects;test protocol hold belongs fixture,product host unchanged/no fakeRUNNING. Current-user SID metadata not physical device/certificate proof or production IPC authorization. Actual restricted-token group/privilege checks and8kerneldenials,no privilege enabling. Other SYSTEM/admin/kernel and malicious same-account outsidecontrolledfixture;parentcohort not durable installer ancestor,LocalSystem notleastprivilege. Reparse1314skip and old217UNKNOWN remain. First strict build failed include order,not SDK defect;native source review found starter-pointer stack lifetime on earlyfail,220singlecase nowstaticOwner/old217 untouched;old successful images/receipt/source archivedexact before pre-remote rebuild,no originalNativeRun or log overwritten. Initial model wrong exception type correctedonlytest. Oldfrozen guard not weakened,new CMake/product bindings explicit. All product code unchanged and source checkpoints historical;actual installer/pins/durable schema/DPAPI/IPC/crash/native original215extra and fullnetwork/device/MBlater work open. | REQ-220 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20685,4 +20685,90 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK219 inactive original-handle storage object observations: Read-only no-allocation native HANDLE observations/opaque identity,actual bounded owned filesystem fixtures/negative hardlinks and exact cleanup docs;service unlinked; verified: source-only:strict native build/format/4read-only imports/241links/frozen bytes. fixture-only:original buildCTest exits0/0,3of3 0.10s,new12objects+28SD+8lifecycle,6handles/3files/rootabsence. ReparseSKIP1314 explicit;case9initial fixturefailures preserved,product assertion unchanged. No fullACL/storage/recovery claim.; gate: pass
 - Covers: REQ-219
+
+### 2026-12-16T04:26:20+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1089-20261216042620: new-related-scope TASK220 actual SYSTEM service-storage ACL component acceptance
+
+### 2026-12-16T04:26:21+00:00 - requirement-add
+
+- Detail: REQ-220: MB-4 verify frozen native descriptor/object components on freshly created SYSTEM/service-SID protected nested dirs and file,deny real restricted test-account read/write/security/delete access,and prove original service/file/process/thread/SCM/Jobs/pins retirement. Dedicated fixture only;preserve unknown217 service and all old states,no production storage/recovery activation.
+- Covers: REQ-220
+
+### 2026-12-16T04:26:25+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T04:26:44+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T04:26:45+00:00 - role-planner
+
+- Detail: Planned TASK-220 REQ-220 Controlled Exploration B/acceptance matrix/13file implementation plan. Dedicated new Probe220 SYSTEM/serviceSID objects3 using frozen218/219;8real restricted-self-token denials,no privilege enabling. Original service/process/thread/files/SCM/Jobs-beforepins and old policy/maps,resource facts separated from business outcome,bounded inner deadlines below15sec. New exact currentCMake binding preserves oldguards/refusals/217UNKNOWN;no production IPC/storage/installer or fullVPN claim. Same-agent executor,no separate supervisor;approved primary hosts/stdin-only credentials.
+- Covers: REQ-220
+
+### 2026-12-16T04:26:46+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1094-20261216042646
+
+### 2026-12-16T04:26:48+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-220; ready_output=continuous-hardening-r1094-20261216042646
+
+### 2026-12-16T04:27:32+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1094-20261216042732 for TASK-220
+
+### 2026-12-16T04:27:33+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1094-20261216042733: agent owns TASK-220
+
+### 2026-12-16T04:27:34+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1094-20261216042734 for TASK-220
+
+### 2026-12-16T05:41:07+00:00 - role-implementer
+
+- Detail: Implemented TASK-220 REQ-220 thirteen ignored-QA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1094-20261216042646 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1094-20261216042734. Dedicated MaskProxyStorageProbe220 native C++ SYSTEM/SID fixture plus original-ref C actor/private136wire/strict CMake builder/new explicit source binding and typed coordinator. Actual frozen218SD/219HANDLE functions,protected anchor/store/file and public8byte payload,restricted self-token8accessattempts/revert before control,exact original SD/ID/disposition/close/absence;original same-handle SCM/process/thread/Jobs/pins and old readonly guards. No product code/CMake/SDK/core/network/WFP/sharedACL/old217 service change. Native edits ordinary gated patch,interception host-required. Same-agent executor,no separate supervisor;credentials memory/stdin only.
+- Covers: REQ-220
+
+### 2026-12-16T05:41:08+00:00 - role-validator
+
+- Detail: Validated TASK-220 REQ-220 source-only:MSVC19.36.32548 SDK10.0.22621 C11/C++20 W4 WX/staticCRT,exact native images167424SHA b2e702931f36bb0dc3637ee0617e8d522281ff589b6d2ab77a91c3210c97fded and137728SHA1fc88c7c596a783ec58d13438acaf94f635a598af381012054a9f9cc1579f403,imports/ABI/format/Ruff direct0,247doclinks/oldbodybytes/product10/142/SDK96/meta4/frozen98/history exact,old CMake guards unchanged/refuse. fixture-only:7models/direct0 and76ACTUAL receipt corruptions refuse. Actual task220-storage-4e5ca2b950 original21956 exits0/logclosed;System/SID3newobjects,6nativeSD+IDchecks/6querySDfrees/public8byte writeflushread,8effective restricted-user opens eachERROR_ACCESS_DENIED5/Adminsdenyonly/maxprivdisabled exceptNotify/noSYS-or-serviceSID/revertNoThreadToken/tokens-accesshandlesclosed. Original SysprocessPID380 retainedsameHANDLE exits50,starter0,SCM1066/50/configSDsame/duplicate1073/oneDelete/specific1060/allrefsclosed/no forcedtermination. Actor4frames1260 and two readonly4frame320 observers/engineclose/EOF0/3Jobs0empty-beforecloseddrained then117unique reversepins,6oldmaps equal,minfree1472278528 and original caps. Raw encoded2305;executed coordinator/create/run byteexact;SDKcopy0. Production storage/IPC/recovery/fullVPN not accepted;217UNKNOWN/219reparseskip preserved.
+- Covers: REQ-220
+
+### 2026-12-16T05:41:08+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-220 REQ-220 Implementation Quality Contract in same-agent review,no independent security certification. Fit established MB4 actual SYSTEM storage prerequisite,not full product/subscription/protocol/client completion. Considered obvious better alternative:small independent native OS fixture using unchanged production predicates versus synthetic ACL-only tests or generic broker;selected fixed new service and protected nested anchor to isolate parentDeleteChild ambiguity. Verified actual native source/execution hashes/private signed-principal context/full original resources and76counterexamples;resource closure separated from access outcome so failed business cannot become pass. PID hint only,retained fresh live HANDLE/image/time/token required before file effects;test protocol hold belongs fixture,product host unchanged/no fakeRUNNING. Current-user SID metadata not physical device/certificate proof or production IPC authorization. Actual restricted-token group/privilege checks and8kerneldenials,no privilege enabling. Other SYSTEM/admin/kernel and malicious same-account outsidecontrolledfixture;parentcohort not durable installer ancestor,LocalSystem notleastprivilege. Reparse1314skip and old217UNKNOWN remain. First strict build failed include order,not SDK defect;native source review found starter-pointer stack lifetime on earlyfail,220singlecase nowstaticOwner/old217 untouched;old successful images/receipt/source archivedexact before pre-remote rebuild,no originalNativeRun or log overwritten. Initial model wrong exception type correctedonlytest. Oldfrozen guard not weakened,new CMake/product bindings explicit. All product code unchanged and source checkpoints historical;actual installer/pins/durable schema/DPAPI/IPC/crash/native original215extra and fullnetwork/device/MBlater work open.
+- Covers: REQ-220
+
+### 2026-12-16T05:41:09+00:00 - record-F
+
+- Detail: F-220-1: Native preflight failures retained: first build task220-native-dvgjeuab SDK sddl.h C4067 and missing ConvertStringSid prototype caused by clang include sorting before Windows.h;separated required Windows include group,kept W4/WX and SDKbytes. First successful b2mc2vcx nativeimages never executed;source review found run_case stackOwner referenced by startupthread after earlyreturn. Dedicated single-profile220 uses staticOwner lifetime;original217 unmodified. Exact old build JSON stored in original stage withSHA-linked previous_build;current buildpqkn1jsl only after strict new compile,all oldimages/source/logs preserved,no native-cohort rebind. Initial parser model expected RuntimeError but exact rejectsValueError;test correctedwithoutvalidatorrelaxation. No remote failure;21956 nativecoordinator0/full fixture success.
+- Covers: REQ-220
+
+### 2026-12-16T05:41:10+00:00 - record-I
+
+- Detail: I-220: Learning:OS-generated SD conversion and current-user filesystem tests did not establish real SYSTEM service storage;new actual System/SID objects plus effective restricted-token opens supply that bounded evidence. Maintain native source/ABI/runtime source bindings explicitly when build graph evolves,old guards remainhistorical/refusing rather than patched. Failed native thread ownership must outlive a returning stack frame;source review caught before deployment. Keep successful unused build receipts/images immutable and distinguish mutable current-build index from original archives. Model reject exception families should reflect actual strict helpers,not suppress errors. Private file gates and parent-owned test cohort are not production authenticated IPC/trusted ancestors;no skill modifications/install or wholeproduct claim.
+- Covers: REQ-220
+
+## TASK220 actual SYSTEM service-storage components accepted (gate: pass)
+
+- Timestamp: 2026-12-16T05:41:10+00:00
+- Delivered: Dedicated realSYSTEM/serviceSID3objects plus8restricted kernelaccessdenials using exact218/219 components;full original service/file/thread/process/SCM and Job-beforepin receipts,new explicit source context/docs
+- Verified: source-only:strict C11/C++20/W4/WX/staticCRT/import/ABI/Ruff/format/frozenbytes/247links;fixture-only:7models/76actualcorruptions,21956exit0-logclosed/System3objects/8denials5/6SDchecks/public8bytes,Syspeer380exit50/starter0/oneDelete-specific1060/3Jobs0before117pins/6oldmaps/minfree1472278528/raw2305. Exactexecuted sources. No production storage/IPC/recovery/fullVPN;old217UNKNOWN and219reparseSKIP remain.
+- Next: Inspect exact10file stage/index/secrets and localcommit TASK220;then register production service-state root/identity/persistence admission work using actual System/SID evidence,not another duplicate WFP experiment. Preserve old217 service/UNKNOWN and all legacy logs/72289/72296;no oldcontext adoption/backup bypass/push. Continue durable storage/DPAPI/IPC/ownership-recovery and full MB requirements.
+- Covers: REQ-220, REQ-218, REQ-219
+
+### Verification - TASK220 actual SYSTEM service-storage components accepted (gate: pass)
+
+- Timestamp: 2026-12-16T05:41:10+00:00
+- Verified: source-only:strict C11/C++20/W4/WX/staticCRT/import/ABI/Ruff/format/frozenbytes/247links;fixture-only:7models/76actualcorruptions,21956exit0-logclosed/System3objects/8denials5/6SDchecks/public8bytes,Syspeer380exit50/starter0/oneDelete-specific1060/3Jobs0before117pins/6oldmaps/minfree1472278528/raw2305. Exactexecuted sources. No production storage/IPC/recovery/fullVPN;old217UNKNOWN and219reparseSKIP remain.
+- Covers: REQ-220, REQ-218, REQ-219
+
+### 2026-12-16T05:41:11+00:00 - checkpoint
+
+- Detail: TASK220 actual SYSTEM service-storage components accepted: Dedicated realSYSTEM/serviceSID3objects plus8restricted kernelaccessdenials using exact218/219 components;full original service/file/thread/process/SCM and Job-beforepin receipts,new explicit source context/docs; verified: source-only:strict C11/C++20/W4/WX/staticCRT/import/ABI/Ruff/format/frozenbytes/247links;fixture-only:7models/76actualcorruptions,21956exit0-logclosed/System3objects/8denials5/6SDchecks/public8bytes,Syspeer380exit50/starter0/oneDelete-specific1060/3Jobs0before117pins/6oldmaps/minfree1472278528/raw2305. Exactexecuted sources. No production storage/IPC/recovery/fullVPN;old217UNKNOWN and219reparseSKIP remain.; gate: pass
+- Covers: REQ-220, REQ-218, REQ-219
 

@@ -1,5 +1,7 @@
 # Windows 服务存储安全描述符组件
 
+TASK220 [actual SYSTEM/service-SID storage components](windows-service-storage.md) pass in a dedicated native fixture:3protected objects,8restricted access denials,original service/process/thread/files/SCM cleanup,3Jobs before117pins and6oldmaps. Product host/schema/IPC/crash/fullVPN remain unverified;217 UNKNOWN and219 reparse skip remain.
+
 TASK219 adds inactive [original-handle storage object observations](windows-service-storage.md): actual file/directory/hardlink/pending-delete/pipe fixtures pass;reparse fixture explicitly skipped1314. No filesystem ownership/ACL/recovery authority;host unlinked and217 UNKNOWN preserved.
 
 TASK-218 / REQ-218 / MB-4，source-only / fixture-only。
@@ -120,3 +122,80 @@ ctest --test-dir build/windows-owner-task219 -C Release -R '^storage_object$' --
 测试仅操作明确新建、受控本机 build 夹具资源；它不证明对抗同账号恶意进程的路径
 所有权或生产恢复。实际 SYSTEM/service SID 目录 ACL、普通用户访问拒绝、受信任祖先、
 安装代次和持久存储/DPAPI/IPC 接线仍未验收。TASK217 和遗留保护 UNKNOWN 保留。
+
+## TASK220：真实 SYSTEM/service SID 存储组件验收
+
+本项在主 Windows 机运行独立的 MaskProxyStorageProbe220 临时服务，实际调用未修改的
+218描述符和219对象观察函数。它不是产品 MaskProxyOwner 宿主，也不重跑或补算
+TASK217。旧服务、旧 UNKNOWN、72289/72296 和原日志均保留；备用机未使用。
+
+SYSTEM 进程先核对自身 TokenUser、无线程模拟、启用的确切测试服务 SID，再等待
+本项私有协议。监督程序必须先通过原始活进程 HANDLE 核对唯一固定镜像、创建时间
+范围、LocalSystem 和确切服务 SID，才写入 go。PID 只是查询提示，不是操作权限。
+产品宿主未加等待分支，也没有用虚报 SERVICE_RUNNING 取得实验通过。
+
+服务新建受保护 anchor、其内 store 目录及 state 文件，各有原始句柄；owner/group
+为 SYSTEM，受保护 DACL 恰为 SYSTEM 和实际服务 SID 两项显式 full-control allow。
+三个实际对象的 GetSecurityInfo 与完整128位 ID 均通过产品函数校验，清理前再次
+校验同一组原始对象，累计6次安全描述符/对象校验及6次查询描述符释放。
+服务实际写入、flush 并读回8字节固定公开数据，没有账户凭据、网络转发或生产日志。
+
+监督程序对自己的测试账号令牌执行 CreateRestrictedToken：禁用 Administrators、
+禁用最大权限，派生自己的模拟令牌，再核对实际有效线程的 User/分组/权限。
+允许 SeChangeNotify 的系统例外，不启用新权限；该 API 的权限行为见
+[CreateRestrictedToken](https://learn.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-createrestrictedtoken)。
+它对 store 的 READ_CONTROL、WRITE_DAC、DELETE、LIST_DIRECTORY，以及 state 的
+READ_DATA、WRITE_DATA、WRITE_DAC、DELETE 共8次实际打开均返回 ERROR_ACCESS_DENIED=5。
+随后一次恢复并直接确认线程没有模拟令牌、原令牌/访问句柄退役，才写清理确认。
+这是实际降低权限的本机账号访问测试，不是全部 Windows 用户/权限组合或生产 IPC。
+
+文件先退役，再退役子目录、anchor；每项消费一次原句柄 disposition/关闭，另行
+确认名称缺失。最终 proof 不能独自建立安全结论：监督程序还取得原服务进程同一
+HANDLE 的退出50、原启动线程退出0、SCM STOPPED/1066/50、配置/完整SD不变、重复
+CreateService 拒绝1073、一次原 DeleteService/关闭以及确切服务名不存在1060。
+没有强制结束服务进程，没有按旧 PID 或名称重开原资源后宣称清理。
+
+实际队列 task220-storage-4e5ca2b950，原协调器21956退出0、日志已关闭。
+前后两个只读 WFP 观察器均完整核对保留规则策略/SD，四帧320字节、engine-closed、
+EOF、原进程退出0。actor 输出四帧1260字节。三个原 Job 关闭前为空、退出0、关闭和
+排空；之后117个保护引用逐项逆序关闭，每条均观察原 Job 退役、服务缺失。
+Windows92项/Linux41项保护文件前/后/finally 共6张图匹配；最小空闲1472278528字节，
+保持原256MiB保留、RPC262144、原生输出16384、单镜像262144等限制。SDK复制为0。
+
+## TASK220 来源、失败保留和剩余边界
+
+原始材料在被忽略的 .idea-to-code/continuous-hardening/artifacts/：
+
+- qa_task220_service_storage.py：新明确来源绑定、构建、原监督与严格回执校验。
+- task220-storage-probe.cpp / task220-service-actor.c / task220-storage-wire.h：
+  固定专用服务、监督和136字节测试 wire；没有通用特权命令或生产安装接口。
+- task220-native-cmake.txt / task220-storage-build.json / task220-storage-audit.json：
+  构建来源、当前收据和实际原生验收；队列目录保留字节精确执行源码及原始输出。
+
+actor167424字节 SHA256 b2e702931f36bb0dc3637ee0617e8d522281ff589b6d2ab77a91c3210c97fded；
+storage137728字节 SHA256 1fc88c7c596a783ec58d13438acaf94f635a598af381012054a9f9cc1579f403。
+固定 MSVC19.36.32548 / SDK10.0.22621.0，C11/C++20、/W4 /WX、静态 CRT 构建通过。
+当前产品10项原生来源、142项来源、SDK96/元数据4、冻结98和历史包保持。
+新生成上下文明示绑定当前原生 CMake；旧216/217断言仍拒绝该变化，没有修改或放宽。
+
+第一次构建因 C 头文件排序让 sddl.h 先于 windows.h，触发严格编译警告而失败；
+已分组修正包含顺序，不修改 SDK 或关闭警告。源码审核另发现原监督复制代码的启动
+线程引用栈中 Owner，失败早退存在生命周期问题；本项只有一个场景，改用进程期静态
+Owner 保留原线程引用。首次成功构建原镜像/源码/JSON收据完整归档，新 current-build
+收据链接原始哈希；这些镜像从未执行远端服务。旧217源码和失败证据保持原样。
+最初模型对严格拒绝的异常类型预期过窄；修正测试接收真实 ValueError，校验规则未变。
+最终7项模型及格式/风格均直接退出0；基于本次实际回执的76次损坏输入全部拒绝，
+原始协调器及两个生成 RPC 脚本均与实际执行副本逐字节一致。
+
+复核本地模型（沿用既有 QA 依赖环境）：
+
+```powershell
+python .idea-to-code/continuous-hardening/artifacts/qa_task220_service_storage.py --self-test
+```
+
+不要直接重复 --remote：审计存在即拒绝，已有证据不能覆盖。本项同一代理实施、验证
+和审核，没有独立安全认证。私有文件 gate 是受控测试协议，不是双向认证的产品 IPC。
+父层为测试账号持有的受控 cohort，不能证明崩溃后持久可信祖先；其他 SYSTEM/管理员/
+内核以及同账号恶意代码不在此夹具威胁假设内。普通用户访问拒绝不等于 System 最小
+权限已经成立。实际安装根/祖先固定、新独立 schema/DPAPI、精确持久重放、生产 IPC、
+服务崩溃恢复和完整 VPN/设备闭环仍须实现和验收；219的 reparse 原生跳过仍保留。

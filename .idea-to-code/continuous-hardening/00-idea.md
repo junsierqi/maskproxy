@@ -1278308,6 +1278308,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278360,30 +1278362,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK218 committed5719262 provides only strict trusted-native SD semantics;established service storage still lacks original-object metadata checks. TASK217 remains partial/UNKNOWN and cannot be reused.
+- Trigger: TASK219 committed1c5fa54 actual current-user filesystem observations pass12cases/reparseSKIP1314;218 descriptor semantics pass28fixtures. Actual SYSTEM/serviceSID native file ACL and restricted-account access remain unverified under confirmed MB4.
 - Constraints:
-  - Ten listed native/docs paths only;original215 host/entry/tests/binary,218predicate sources,142/SDK96/frozen98/history/old216-217 QA/evidence unchanged. Only new uniquely owned local native fixture files/links under existing build test context,no services/WFP/network/old cleanup/root-local access or credentials.
+  - Thirteen listed ignored-QA/docs paths only;production215/218/219 code/CMake,original215image,142/SDK96/frozen98/history and all old216/217/218/219 sources/evidence remain exact. Dedicated MaskProxyStorageProbe220 name must be absent/exclusively created;never touch retained MaskProxyOwner217 service/UNKNOWN117refs or72289/72296. Primary approved Windows only,new private cohort;Linux readonly old guards,backup not used. No WFP/network/host reboot/sharedACL/privilege enabling or credentials in files/args/logs.
 - Planned Scope:
-  - Required Now: TASK219 read-only no-allocation function on caller-held original HANDLE. Query real disk type,attribute/tag,standard info and FileIdInfo,require expected file/directory kind,no reparse/device/delete-pending/multi-link,compare bounded same-handle observations. IDs opaque,not cleanup authority. Actual native controlled file/directory/hardlink/invalid HANDLE and kind cases,explicit cleanup receipts and finite CTest. Integrate only isolated existing native library/test,not service host.
-  - Deferred: Installer-exclusive root creation and trusted ancestors/open/pins,actual SYSTEM/serviceSID directory and ordinary-user AccessCheck evidence,DPAPI/new schema/durability/IPC/full service lifetime/217UNKNOWN and globalVPN. Actual reparse creation may require unavailable privilege;must record supported execution or explicit skip/diagnosis,no privilege enabling or shared ACL fallback.
-  - What READY Will Cover: Native storage_object header/implementation/fixture test,CMake and six existing docs;strict Release build/CTest and real local filesystem observations/negative hardlink/invalid input;source/API/frozen byte/docs/index review and localcommit. No generic service or privileged filesystem installer.
+  - Required Now: Native dedicated LocalSystem/SID1 probe executes actual frozen218/219 functions on new protected anchor/store dirs and statefile. SYSTEMowner/group,protected exact SYSTEM/probeSID2ACE,actual GetSecurityInfo/metadata. Actor verifies original live service process HANDLE independently from PID hint before authorizing file effects;probe waits only for its fixture protocol,no product-host delay or fakeRUNNING. Restricted self-token disables Administrators and maxprivileges,checks effective identity/groups/privileges;8 real read/write/security/delete opens must deny5,known unexpected successful handles closed once. Revert and verify no thread token before own control I/O. Then exact-ID/SD checks and original file/dir retirement/absence,original service/thread/process/config/SD/Delete/absence and parent query Jobs before pins.
+  - Deferred: Production installer/ProgramData ancestor lifetime,SYSTEM storage schema/DPAPI/persistence/IPC/restart recovery and fullVPN/device/protocol/product work. Probe root is in an owned controlled fixture,not a hostile same-account or durable installer boundary. Original217 native lifetime remains UNKNOWN;219 native reparseSKIP1314 remains untested.
+  - What READY Will Cover: New fixed probe C++/actor C/private fixed-size wire header/CMake template/builder-coordinator/build-audit,actual one storage profile and strict models/receipts;current CMake/native sources explicitly frozen in new generated context while old guards stay refusing;216 fixed readonly reader beforeafter/old92and41 maps,original resources-before117pins/six docs and localcommit.
 - Options Considered:
-  - Option A: Trust path/attributes or saved IDs for recovery;rejected,identity observations do not confer ownership.
-  - Option B: Small read-only original-handle primitive using public Win32 APIs with explicit limits and actual new owned local fixtures;selected.
-  - Option C: Custom filesystem driver,generic store/framework or broad privileged service fixture first;unnecessary for this bounded metadata prerequisite,deferred.
+  - Option A: Current-account descriptor conversion or synthetic AccessCheck only;insufficient real SYSTEM file/object access evidence,rejected as full acceptance.
+  - Option B: Independent dedicated SCM LocalSystem/serviceSID fixture with gate before file effects,original retained handles,restricted self-token negative and explicit original retirement;selected.
+  - Option C: Reuse/clean unknown217 service,change frozen product host to hold for capture,enable privileges,widen ACL or substitute backup host;rejected.
 - Decision:
-  - Chosen option: B,unused original-handle object observations.
-  - Decision reason: Smallest direct actual filesystem component under established storage design,without changing old runtime/host or relying solely on descriptor fixtures.
-  - Rejected options: Name-only checks,PID/name adoption,zero-ID as invented invalid marker,unbounded retries,privilege enabling/ACL repair,unknown cleanup or backup service retry.
-  - Unverified items: Root/ancestor ownership and ACL access proof,ordinary-user denial,SYSTEM storage integration,durable writes and recovery;repeat metadata is not atomic CAS or a mutation/cleanup capability.
+  - Chosen option: B,new narrowly owned native storage acceptance fixture using unchanged product functions.
+  - Decision reason: Exercises genuine filesystem SD and effective token access across privilege boundary without production installer activation or prior-service authority assumptions.
+  - Rejected options: SavedPID/name adoption,unknown cleanup/retry,default ACL inference,synthetic token as actualservice proof,fullstorage claims from fixtures and credential persistence.
+  - Unverified items: SCM/native token/file operations may fail;retain bounded diagnostics and actual UNKNOWN rather than relax checks. Non-malicious trusted QA actor/current-account and other SYSTEM/admin/kernel are controlled-fixture threat assumptions,not production IPC or hostile-user path ownership proof.
   - Decision adequacy:
-    - Alternatives checked: existing TASK214 storage requirements/TASK218 native predicate and standalone CMake;Windows FileIdInfo/attribute/standard info and file type contracts.
-    - Why selected path is better under current constraints: Existing module/public APIs,small immutable value result,no new framework/driver/service/file creation in product function.
-    - Not-proven-optimal boundary: Opaque file/volume ID pair is observed data,not globally unique trusted installation identity;caller retains original HANDLE and independent protected-root/authorization boundaries.
+    - Alternatives checked: frozen218SD/219HANDLE actual code/build/results,214 storage/privilege architecture,217 short-process capture and equal-deadline failure;public SCM/serviceSID/token/file/security contracts.
+    - Why selected path is better under current constraints: Stable fixture phase gate gives real original process capture before writing;separate protected anchor limits parent delete-child ambiguity;restrict rather than enable privileges;no new production API or service-host behavior.
+    - Not-proven-optimal boundary: Private file gates are a test protocol,not authenticated production IPC. PID only hint;original HANDLE/image/time/token validation is controlled affiliation,not generic SCM generation CAS. Parent-owned cohort is not a production trusted ancestor after pins/service crash.
 - Verification Plan:
-  - fixture-only: Actual uniquely created local file/directory and hardlink negative,invalid handle/kind,original metadata repeats;native reparse case executed or explicitly unavailable. Original fixture handles/file cleanup monitored within10s CTest;unknown leftovers retained.
-  - source-only: Strict C++20/W4/WX/staticCRT,format/import/source/diff/docs/index;existing28nativeSD+8lifecycle cases and frozen old inputs preserved.
-- Required User Input: none;ongoing authorized component development and new owned local acceptance.
+  - source-only: Strict C11/C++20/W4/WX/staticCRT/pinned native toolchain/API/ABI/source/archive hashes;new explicit source bindings and old frozen guard refusal preserved;format/docs/index/secrets.
+  - fixture-only: Native probe realSYSTEM objects3,actual SD+metadata/8restricted access errors,original same-HANDLE/process/thread/SCM/file cleanup;old fixed readonly policy+SD beforeafter/six oldmaps and3Jobs-before117pins. Typed receipt/source/failure/corruption models,known inner waits reserve margin within unchanged15sec parent frames;failure bounded UNKNOWN.
+- Required User Input: none;ongoing user-authorized test-host acceptance and local checkpoints,stdin-only current-session credentials.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278434,9 +1278436,11 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-214 | MB-4 persistent owner architecture | Explicit OS principals, fixed IPC, intent-before-effect, core-first retirement and qualified recovery | Saved PID/ID/SD treated as authority; old UNKNOWN adopted; design claimed native acceptance | Docs/source only, public gate unchanged | SDK96 parent/journal/storage/native211-213 | Peer spoof, foreign replacement, missing receipts, crash and BFE restart | Bounded admissions and no silent policy removal | Protected versioned future history; legacy unchanged | Unknown keeps policy/evidence and blocks new sessions | Static actionable unavailable/pending status | No secrets or raw acceptance in Git | source-only; manual-inspection |
 
 
-| REQ-218 | Native service-storage SD predicate | SYSTEMowner/group,protected exact SYSTEM/serviceSID fullcontrol,reordered positives and semantic negatives | permissive/default/inherited/extra/duplicate access accepted | Trusted native allocations only,not file ACL isolation | Internal SID from future fixed service identity,not client input | null/foreign/missing/wrong mask or flags | Native API failure rejects | No persistence/schema change | No ownership or cleanup grant | Boolean predicate only | Native fixture source/evidence | Actual Win32-created descriptors/Release CTest | fixture-only;source-only |
+| REQ-218 | MB-4 native service-storage SD predicate | SYSTEMowner/group,protected exact SYSTEM/serviceSID fullcontrol,reordered positives and semantic negatives | permissive/default/inherited/extra/duplicate access accepted | Trusted native allocations only,not file ACL isolation | Internal SID from future fixed service identity,not client input | null/foreign/missing/wrong mask or flags | Native API failure rejects | No persistence/schema change | No ownership or cleanup grant | Boolean predicate only | Native fixture source/evidence | Actual Win32-created descriptors/Release CTest | fixture-only;source-only |
 
-| REQ-219 | Original-handle object observations | Actual file/directory/opaque IDs and hardlink/invalid refusal | path/saved IDs as ownership or permissive fallback | No ACL/install/mutation authority | Caller-held original HANDLE only | invalid handle/kind/reparse/delete/multiplelinks | fixed bounded same-handle samples | no state persistence | no cleanup authorization | Typed native failure | native fixture observations/cleanup | actual owned local filesystem and strict build | fixture-only;source-only |
+| REQ-219 | MB-4 original-handle object observations | Actual file/directory/opaque IDs and hardlink/invalid refusal | path/saved IDs as ownership or permissive fallback | No ACL/install/mutation authority | Caller-held original HANDLE only | invalid handle/kind/reparse/delete/multiplelinks | fixed bounded same-handle samples | no state persistence | no cleanup authorization | Typed native failure | native fixture observations/cleanup | actual owned local filesystem and strict build | fixture-only;source-only |
+
+| REQ-220 | MB-4 actual SYSTEM storage components | New protected anchor/store/file exactSD+native IDs,8actual restricted denials and original full cleanup | synthetic ACL or STOPPED/name/PID as proof,unknown217 reuse | Dedicated fixture only,no durable installer/IPC/fullstorage claim | Frozen218/219 exact functions/currentCMake bound separately | original construction/token/close/file/SCM failure records UNKNOWN | finite inner waits below15s outer cap | parent immutable calling0 before SCM effects | retire original files/service/threads/process/Jobs before pins | no credentials | raw exact executed sources/native proofs and oldmaps | actual approved Windows context/readonly Linux guards | fixture-only;source-only |
 
 ## Master Backlog
 
@@ -1279401,7 +1279405,21 @@ TASK219 MB4 inactive native original-handle filesystem observations
 Add storage_object API/value types under existing windows_service and existing isolated storage library,not host. No allocation/open/close/write in product primitive. Caller owns stable original live HANDLE throughout;two bounded same-handle native observations of filetype/attribute-tag/standard/file-ID;strict expected kind and reject reparse/device/deletePending/linkcount!=1. Opaque volume64/file128 copied only on full success,no invented zero invalid marker. Native errors/unsupported query refuse,no path reopening or stale output. No claim observations are CAS,proof of trusted path/installation/retirement or cleanup permission.
 
 Tests exclusively create bounded unique resources under current CMake build working directory,keep original handles,query genuine filesystem IDs and link counts;wrongkind/invalidhandle/hardlink cases. Attempt owned symbolic-link fixture only with documented unprivileged flag,no privilege enabling;report exact unsupported/privilege skip rather than claim reparse native verification. Verify cleanup only new owned resources,no recursive deletion,no process/name-based old adoption. Controlled current-account fixture excludes hostile same-account/SYSTEM/admin races and is not production installer ownership proof. Existing28SD/8lifecycle regressions. Exact old source/context/UNKNOWN retained,old frozen guards not changed. Same-agent review and focused localcommit.
+
+TASK220 REQ220 MB4 actual SYSTEM/service-SID storage component acceptance
+
+No production source edits. Dedicated demand-start OWN_PROCESS MaskProxyStorageProbe220 (never MaskProxyOwner217) must be absent,exclusive CreateService/SID1/readback/config+fullSD/duplicate refusal. Probe image fixed private t220-store cohort path,not CLI-selected commands. Native actor retains original manager/service/start thread and independently verified live System process HANDLE/image/creation-window/enabled exactserviceSID;PID hint alone cannot authorize. Fixture service START_PENDING only;waits bounded private go before any protected object effect. Original actor verifies same approved current test user and private immutable intent before go.
+
+Probe uses actual frozen218security/219object functions. Explicit SYSTEMowner/group/P exact2allow fullcontrol System/probeSID,protected anchor then nested store then statefile,original handles prevent deletion while active. Actual GetSecurityInfo and full128-bit IDs checked,complete allocations freed once. Ready proof is bounded fixed native wire with immutable IDs/counters,not self-reported service identity or production IPC. Actor restricts its own token (disable Admins/maxprivileges,verify effective nonSYSTEM/nonservice User/group/privilege state),attempt8 read/write/security/delete opens on protected store/file and require ERROR_ACCESS_DENIED,close any unexpected opened handles once;revert,verify no thread token,retire token refs before own control I/O. Safe resource boundary separated from business assertion. Marker only after known no possible actor file writers;unknown retains probe protections.
+
+Probe rechecks exact SD and original IDs,then one original-handle file disposition/close/independent absence,childdir then anchor same order. Done proof is not enough:actor same original process HANDLE exit50,starter0,SCM stopped1066/50,unchanged configuration+security,one originalDelete/close and specific1060;all original refs before Job/image/source pins. No cleanup by savedPID/path or close retries. Protocol files retained as bounded raw evidence. Missing evidence or unsafe cancellation leaves explicit UNKNOWN. Reserve inner capture/proof/thread/process/absence waits (normally2s each) within15s outer frame window;system gate waits bounded3s,not equal15s deadline preemption.
+
+New source context explicitly binds current product CMake and native functions;old216/217 guards stay byteexact/refuse changedCMake. Reuse only byte-verified readonly216reader asset/common generated boot selector;not old facts bypass. Source142/SDK96/meta4/frozen98/history9 exact and noSDKcopy. Native images<=262144 each,total3asset cap unchanged;RPC262144/log16384/rawreceipt65536 and256MiB reserve unchanged. New header actorSID from accepted216 native principal metadata (not credentials),current native token must match;runtime context only primary approved host,credential JSON stdin/memory,never CLI/disk/log. Original before/after WFP2key policy/SD observers and Windows92/Linux41 beforeafterfinally maps;old217 service untouched/UNKNOWN.
+
+Native fixtures and strict models/source/import/wire/schema/actual receipt-corruption tests;same-agent implementation/validation/review and local checkpoint,not complete ACL installer/DPAPI/storage/IPC/crash/globalVPN. Raw QA/evidence ignored and preserved. Existing component acceptance matrix rows218/219 explicitly related toMB4 without upgrading prior evidence;original historical checkpoints unchanged.
 ## Implementation Plan
+
+
 
 
 
@@ -1337539,3 +1337557,37 @@ Done Criteria:
 Planned Verification:
 - fixture-only: Actual uniquely owned filesystem objects and original live HANDLE metadata/negative cases,explicit bounded cleanup;existing SD/lifecycle CTest.
 - source-only: Public native read-only API/import/source/format/build/docs/index and byte-exact old inputs,no product service/storage activation.
+
+### TASK-220: Verify actual SYSTEM service-storage component access
+Covers: REQ-220
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task220_service_storage.py
+- .idea-to-code/continuous-hardening/artifacts/task220-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task220-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task220-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task220-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task220-storage-build.json
+- .idea-to-code/continuous-hardening/artifacts/task220-storage-audit.json
+- docs/windows-service-storage.md
+- docs/windows-service-entry.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+- docs/security.md
+- docs/repository-layout.md
+Execution Details:
+- Build new fixed dedicated storage probe/actor/wire using exact218/219 source and native toolchain,strict C11/C++20/staticCRT;new explicit currentCMake/product context while old guards refuse unchanged. Parentcalling0 beforeSCM;actor original SC_MANAGER/service/thread/live HANDLE and token proof before go;probe real protected SYSTEM/serviceSID anchor/store/file,actual SD/nativeID checks. Actual restricted-self-token8accessdenials,known file handles/tokens/revert before safe cleanup marker. Probe original exact objects/SD/IDs/free/disposition/close/absence;actor same original process exit/thread/configSD/oneDelete/specificabsence. Beforeafter old fixed readonlyreader/original3Jobs/117pins/sixoldmaps,strict schema/model/corruption/source/format/docs/index checks;review/localcommit. No product activation or old217 service use.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify215fixedhost historical code unchanged,218/219strict native components/real receipts and214planned storage boundary;217original-handle/PID/deadline failure evidence,216common/reader/Job/pins,public SCM/token/SD/file contracts.
+- Assumption Handling: Verify PID onlyhint/original live handle and expectedprincipal,fixture gate not producthold;restricted self-token not elevated service identity. Parent-owned private cohort/pins do not prove durable trusted installer ancestors or production IPC/hostile SYSTEM resistance.
+- Scope Boundary: Verify TASK-220 REQ-220 thirteen enumerated QA/docs files only;reject out-of-scope edits. Fresh fixed owned probe service and local objects on approved primaryWindows,readonlyLinux oldguards. All product/nativeCMake/SDK/runtime/oldQA/logs/UNKNOWN preserved,no backup bypass/network/WFP/sharedACL/privilege enabling.
+- Real Path / Mock Policy: Test actual SYSTEM files/native GetSecurityInfo and exact product predicates/metadata,real effective restricted-token opens/retirement. Wire/model facts not actual object proof;no production service storage/DPAPI/IPC or fullVPN claim.
+- Regression Surface: Test fixed exclusive create/duplicate/configSD/SID/start and original peer lifetime;all3owned object SD/IDs/type/retirement,8real access denials/current-thread revert/token cleanup,known unexpected handle closure and bounded unknown diagnostics;strict typed receipt corruptions and source limits.
+- Security/Safety Notes: Verify immutable intent beforefirstSCM effect;all native outputs owned only after successfulnonnull results,strong refs/one consumed closes/deletes;no native file effects before originalprocess identity. UNKNOWN writer/impersonation/close prevents cleanup authorization/pin release. SYSTEM/admin/kernel and trusted same-account fixture limits explicit.
+- Shortcut Risk Check: Verify no adopting217 service/old IDs,currentbaseline/substitutedboot,privilege or ACL repair,fakeRUNNING or frozenhost delay,API-success-only deletion/refund,unknown retries,raised caps,overwritten failures or mock access claimed real.
+- Reviewer Must Verify: Verify Implementation Quality Contract/obvious better alternative narrow independent native fixture vs parser-only evidence or generic service framework;same-agent review/disclose residual gaps,actual original process/thread/SCM/files/Jobs before117pins and full guarded results or bounded UNKNOWN.
+Done Criteria:
+- Actual dedicated service fixture SYSTEM/probeSID files3 produce exact native SD/ID acceptance and8restricted accessdenials with complete original safe retirement,3Jobs/117pins/sixoldmaps;or preserve bounded UNKNOWN/failure without acceptance. Strict build/import/ABI/format/source/models/actualreceiptcorruptions/docs/index and unchanged product/old evidence reviewed/localcommit. No wholeproduct/storage/recovery claim.
+Planned Verification:
+- source-only: strict native compiler/C11-C++20/W4/WX/staticCRT/import/ABI/source/limit/frozen currentCMake and218/219/SDK provenance,format/docs/index/secrets.
+- fixture-only: actual primaryWindows SYSTEM/serviceSID3objects/8restricted opens/original lifetimes and old policy/maps/3Jobs-before117pins;strict source/schema/control/failure/corruption models;unavailable path leaves recorded UNKNOWN,not skipped into pass.
