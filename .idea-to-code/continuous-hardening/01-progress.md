@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual fresh disabled service SCM query and trusted initialization composition
-- Next gate: Readonly native service prerequisite accepted with local negative/structure evidence;actualservicepositive/productionauthority/fullproduct remain required
+- Current focus: MB4 repair versioned driver preparation then actual service inspection acceptance
+- Next gate: REQ242 partial before RPC;actual primary service query and resource acceptance pending;native35 unchanged/no new native UNKNOWN
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-241 implementation plan REQ-241 existingMB4/235 SCMconfiguration prerequisite after240actualMSIgate. Controlled Exploration no-fork/acceptance matrix/sevenfiles Implementation Quality Contract. SmallreadonlyborrowedoriginalSCM query/config-SDpredicates/fixed8K/specificservicerights/SystemAdminpolicy/disabledLocalSystemUNRESTRICTEDinitialconfig,notcreationauth. Actualinvalid/nonservicehandle andnativeSD/configboundsfixtures/full12CTest/old32archive. Same-agent execution;no servicewrites/productionnamespace oroldUNKNOWNqueries;positivefreshservice/compositionpending. | REQ-241 |
-| Implementer | Implemented TASK-241 REQ-241 seven listedfiles under READY_TASK_OUTPUT_ID continuous-hardening-r1189-20261216155537 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1189-20261216155603. Three nativefiles/separateadvapi staticquery target/test plusappend-onlydocs. ActualborrowedSCM Config-Config2-ObjectSecurity earlyerror queries/fixed8KiB/nativepointers/quotedtrustedcommand/type-disabled-account-noDeps-tag/SIDpolicy/service-specificSD. No ownedoutputs,closeborrowedhandle/openbyname/mutations/hoststorageMSIlink. Original32CMakearchivedbeforetargetaddition/current35;unrelatedhistory unchanged. Same-agent executor. | REQ-241 |
-| Validator | Validated TASK-241 REQ-241 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/format0/callgraphactualquerybeforeconsumer/no openchangeclose/no filemask/separatetarget/old32archive/new35/old240238QAandUNKNOWN exact/151links. fixture-only:original91528exit0/all12CTest0 reported1.30s/coordinatormeasured1.3787s,oldreparseSKIP1314preserved. New29configcases/21nativeSDcases/20descriptorsfreed/3actualinvalidnonservicequeryrefusals/originalSC_MANAGER_CONNECT closedonce. No service opened/enumerated/named;actualpositiveConfig2/SDquery branches notexecuted. Alloriginallocalcommandsobserved/no remotetest. | REQ-241 |
-| Reviewer | Reviewed TASK-241 REQ-241 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller stateless readonlyfunction/fixedbuffers versus statefulresourceowner orinstallerframework. ActualAPI buffersborrowedoriginalhandle/no nativeallocations ->no newcleanupgraph. ServiceALL_ACCESS differsFILEALL_ACCESS;twoSystem/AdminfullaccessACE policyfitsdocumentedprivilegedboundary,notminimumrightsorhostileSystemisolation. Strictcontrol-bitpersistence/defaultSCMDACL/freshservicepositive explicitlyunverified untilnewnativefixture. QueryBytesNeeded onlyfailure perMicrosoft,notconsumedonsuccess;nativepointeralignment/bounds/termination beforestrings,ACEsizebeforemask/SID APIs. Exactquotedcommanddata notimageprovenance,configuredSIDType notactualtokenmembership,DISABLED notwriterretirement andquerysequence notatomic. LocalSD/configfixtures distinctfromactualservicepositive;old240238acceptedcontexts notchanged/rebound. No privilegechange/create/adopt/repair/namequery/hostactivation or unrelatedrefactor. CallerexclusivefreshSCM/image/root/source/context stillrequired;initializerauthority/faultrollbackcrash/IPC/fullclient pending. | REQ-241 |
+| Planner | Planned TASK-242 implementation plan REQ-242 existingMB4/235241 actualSCMquery/control-bitgap,Controlled Exploration B/acceptance matrix/sixfiles Implementation Quality Contract. DedicatedneverstarteddisabledordinaryQAservice/originalCreateServicehandle/defaultandtwohandleDACLAPI actualreadback/principals/productquery,negativecommand-SID-ACL-start/restoration/knownDeleteSTOPPED0PIDabsenceand2SDfrees. Product35frozen,oneoriginalordinaryJob/114derivedSDKpins6guards/caps/no oldrebind. Strictproductpositive onlyactualmatch,otherwiseobservednonacceptance separatedfromresourceUNKNOWN. Same-agent execution;Systeminit/productionimage/packageauthoritypending. | REQ-242 |
+| Implementer | Implemented TASK-242 REQ-242 six privateQA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1193-20261216160948 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1193-20261216161030. Product35 unchanged/newnativeCpp+cmake exact2productinputs,originalserviceSCM/SDslots/noStart/defaultandtwohandleDACLAPI-readback/productquery/negative-restoration/STOPPED0PID-onceDeleteabsence/SCMretirement planned. Newordinarydriver preserves228Job114pincontract withnewnativeparser,independentrawSDvectors andknown-clean-nonacceptance. ActualcoordinatorFAILEDbeforeRPC;three docs disclosepartial. No nativeprimaryacceptance orcontextretry. | REQ-242 |
+| Validator | Validated TASK-242 REQ-242 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/nativebuild/format-lint-parse0/product35exact/old240238-UNKNOWNhistory/153links. fixture-only:final54541exit0/7models,extra90generatedvalidatornegatives/2known-clean-nonacceptancevariants/7actualinvalidargv87 beforeSCM;bothnativebuilds/firstbuilt3snapshot retained. Onlycoordinator30904exit1/logclosedSHArecorded,KeyErrortransport generatedline9:factsschemaomitsfrozen.transport requiredbyinheritedentry. Exactsource-stage diagnosis beforecohortcreation/credentialJSONload/connection/RPC/upload/nativeaction,0guards0remotepins,not114pin6mappass. No newnativeUNKNOWN,old217227 preserved. Partialreceipt/diagnosis/review alloriginalexitsobserved. Actualservicequery/Pbit/principals/APIreturns/negativecleanup stillunexecuted;REQ242primarypending. | REQ-242 |
+| Reviewer | Reviewed TASK-242 REQ-242 Implementation Quality Contract in same-agent review. Obvious better alternative nowconfirmed: smaller executablepureprepare_attempt sharedbyactualentryandpreflight ratherthanonlycompilingentry/checkingRPCcallability. Currentmissingtransportfieldisrealintegrationdefect,notenvironmentorSCMfailure. Preservefailedq242driver/image/source/log andnewpartialreceipt;nextversioneddriverreusesunchangednativebytesbecause0nativeactions,like229notoldcontextrebind. NativeonlyplannedoriginalCreateServicecap/noStart/privilegeadjust/NamedSDwrite,system-onlynegativeACL narrowsaccess,actualSystemvsordinaryaccountnotconflated;APIerror/unexecutednegative separatefromknowncleanup/actualcomponentpositive. Sourceflagsbeforeassert/independentSDreadback/caps/onceDelete/noadopt,allmodelvectorslabelledfixture;noneprovesactualservice. Oldrawfailure/fullworkspace preserved;0guardstatednot6pass. No productionauthority/fullclientclaim. Localstyle/literal-rewrite/annotation failuresretained/fixed,no nativeSCM actioncaused. | REQ-242 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22526,4 +22526,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK241 add read-only original service installation inspection: Three nativequery/predicate/testfiles,separateCMakeadvapitarget andthreeappend-onlydocs;old32archive/new35context; verified: source-only:pinnedstrictbuild/format0/nativeboundedConfig-Config2-SDsequence/serviceALLACCESS-SYBApolicy/no mutations orborrowedclose/separatetarget/old32CMakearchive/unrelatedbytes/old240238QAUNKNOWNexact/151links. fixture-only:original91528exit0/full12CTest0 reported1.30s/coordinator1.3787s/SKIP1314preserved,29config21SDcases20frees3actualinvalid/nonservicequeries/originalSCMmanagerclosedonce. Actualfreshservicepositive/SDcontrolpersistence/initializerauthority notexecuted;no remoteserviceopened. Alloriginalcommandsobserved.; gate: pass
 - Covers: REQ-241
+
+### 2026-12-16T16:09:40+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1189-20261216160940: new-related-scope TASK242 actual exclusively created disabled service inspection
+
+### 2026-12-16T16:09:41+00:00 - requirement-add
+
+- Detail: REQ-242: Existing MB4/REQ235241 nativeSCM prerequisite: one freshprimaryordinaryapproved actor exclusively creates dedicateddisabledLocalSystem QAservice,holdsoriginalhandle,actualexactproductinspect query/defaultandtwohandlebasedDACL APIs/readbackcontrols/owner/group. NeverStart andno childserviceprocess;actualwrongcommand/SID/ACL/startconfig refuse thenrestore,knownoriginalDelete+STOPPED0PID+specificabsence1060/SCMhandles andownednativeJob before114derivedoriginalSDKpins/6guards. Product35 unchanged;truepositive onlyifactualstrictgate passes,otherwiseboundedobservednonacceptancewithknowncleanup,separatefromUNKNOWN lifecycle. Notproductioninstaller/permissions/isolation/composedSysteminit. PreserveoldUNKNOWN/rawfrozen.
+- Covers: REQ-242
+
+### 2026-12-16T16:09:45+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T16:09:46+00:00 - role-planner
+
+- Detail: Planned TASK-242 implementation plan REQ-242 existingMB4/235241 actualSCMquery/control-bitgap,Controlled Exploration B/acceptance matrix/sixfiles Implementation Quality Contract. DedicatedneverstarteddisabledordinaryQAservice/originalCreateServicehandle/defaultandtwohandleDACLAPI actualreadback/principals/productquery,negativecommand-SID-ACL-start/restoration/knownDeleteSTOPPED0PIDabsenceand2SDfrees. Product35frozen,oneoriginalordinaryJob/114derivedSDKpins6guards/caps/no oldrebind. Strictproductpositive onlyactualmatch,otherwiseobservednonacceptance separatedfromresourceUNKNOWN. Same-agent execution;Systeminit/productionimage/packageauthoritypending.
+- Covers: REQ-242
+
+### 2026-12-16T16:09:48+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1193-20261216160948
+
+### 2026-12-16T16:09:49+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-242; ready_output=continuous-hardening-r1193-20261216160948
+
+### 2026-12-16T16:10:27+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1193-20261216161027 for TASK-242
+
+### 2026-12-16T16:10:29+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1193-20261216161029: agent owns TASK-242
+
+### 2026-12-16T16:10:30+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1193-20261216161030 for TASK-242
+
+### 2026-12-16T16:34:18+00:00 - role-implementer
+
+- Detail: Implemented TASK-242 REQ-242 six privateQA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1193-20261216160948 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1193-20261216161030. Product35 unchanged/newnativeCpp+cmake exact2productinputs,originalserviceSCM/SDslots/noStart/defaultandtwohandleDACLAPI-readback/productquery/negative-restoration/STOPPED0PID-onceDeleteabsence/SCMretirement planned. Newordinarydriver preserves228Job114pincontract withnewnativeparser,independentrawSDvectors andknown-clean-nonacceptance. ActualcoordinatorFAILEDbeforeRPC;three docs disclosepartial. No nativeprimaryacceptance orcontextretry.
+- Covers: REQ-242
+
+### 2026-12-16T16:34:19+00:00 - role-validator
+
+- Detail: Validated TASK-242 REQ-242 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/nativebuild/format-lint-parse0/product35exact/old240238-UNKNOWNhistory/153links. fixture-only:final54541exit0/7models,extra90generatedvalidatornegatives/2known-clean-nonacceptancevariants/7actualinvalidargv87 beforeSCM;bothnativebuilds/firstbuilt3snapshot retained. Onlycoordinator30904exit1/logclosedSHArecorded,KeyErrortransport generatedline9:factsschemaomitsfrozen.transport requiredbyinheritedentry. Exactsource-stage diagnosis beforecohortcreation/credentialJSONload/connection/RPC/upload/nativeaction,0guards0remotepins,not114pin6mappass. No newnativeUNKNOWN,old217227 preserved. Partialreceipt/diagnosis/review alloriginalexitsobserved. Actualservicequery/Pbit/principals/APIreturns/negativecleanup stillunexecuted;REQ242primarypending.
+- Covers: REQ-242
+
+### 2026-12-16T16:34:19+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-242 REQ-242 Implementation Quality Contract in same-agent review. Obvious better alternative nowconfirmed: smaller executablepureprepare_attempt sharedbyactualentryandpreflight ratherthanonlycompilingentry/checkingRPCcallability. Currentmissingtransportfieldisrealintegrationdefect,notenvironmentorSCMfailure. Preservefailedq242driver/image/source/log andnewpartialreceipt;nextversioneddriverreusesunchangednativebytesbecause0nativeactions,like229notoldcontextrebind. NativeonlyplannedoriginalCreateServicecap/noStart/privilegeadjust/NamedSDwrite,system-onlynegativeACL narrowsaccess,actualSystemvsordinaryaccountnotconflated;APIerror/unexecutednegative separatefromknowncleanup/actualcomponentpositive. Sourceflagsbeforeassert/independentSDreadback/caps/onceDelete/noadopt,allmodelvectorslabelledfixture;noneprovesactualservice. Oldrawfailure/fullworkspace preserved;0guardstatednot6pass. No productionauthority/fullclientclaim. Localstyle/literal-rewrite/annotation failuresretained/fixed,no nativeSCM actioncaused.
+- Covers: REQ-242
+
+### 2026-12-16T16:34:20+00:00 - record-F
+
+- Detail: F-242-1: Original30904exit1/logclosed,KeyErrortransport atgeneratedentryline9beforecohort/credentialJSON/connection/RPC. Newfacts omittedtransport keyexpectedbyactual229-derivedentry. Local7models validatedschemas/RPCcallability/generatedcompilebutnotexecutedentrypreparation. 0remoteactions/uploads/pins/guards,no newnativeUNKNOWN. Preserveexactq242source/nativebuild/firstsnapshot/log/partialreceipt,no retry/rebind. Nextnewdriver mustcarryactualbinding andsharepureprepare_attempt withpreflight,thenfreshprimaryacceptance remainsrequired.
+- Covers: REQ-242
+
+### 2026-12-16T16:34:21+00:00 - record-I
+
+- Detail: I-242: Learning: source-compilation/callable checks do not verify caller-callee data schema. Execute exact readonly entry-preparation before anyFS/network stage;single sharedfunction avoidsduplicatefixturelogic. SemanticSDobserver refusal withknownoriginalcleanup differsfromlifecycleUNKNOWN;both syntheticvariants testedbutprimaryunexecuted. ASTliteralstyle helpermusthandleoverlappingnestednodes;failure/restorationpreserved,unshadowedkeyworddictregions corrected. NativeAPIerrorpreservedimmediatelyafterSCMcreate/open;actualPID/state exportedbeforeDelete. No skillrulechange installed.
+- Covers: REQ-242
+
+## TASK242 partial service inspection driver failed before RPC (gate: partial)
+
+- Timestamp: 2026-12-16T16:34:21+00:00
+- Delivered: Three privateQA native/query/driver inputs andthree docs/localstrictchecks;originalpre-RPCfailure preservedwithboundeddiagnosis,notprimaryacceptance
+- Verified: source-only:pinnedstrictnativebuild/formatlintparse0/product35/oldfrozenQAandUNKNOWNexact/153links. fixture-only:7models90generatednegative/2known-cleannonacceptancevariants/7localargv87;alloriginalbuild/model/extraresultsclosed. Original30904exit1/logclosed/KeyErrortransport line9beforecohort/connection/RPC;0remoteaction0pin0guard,notnativeacceptance/no newnativeUNKNOWN. Rawpartialreceipt/faileddriver/images/firstsnapshot/logs retained. ActualSCM/productpositive/APIreadback/knownremotegraph114pins6guards unexecuted.
+- Next: Exact7tracked docs-ledger files plus3privateQA/secrets/index review/localcommit explicitlypartial,nopush. Then new TASK243 versioneddriver under existingREQ242:reuseunchanged242nativeimage andoriginalworker/source/Pbitassertions,do notmodify/rebindfailedq242. Add actualtransportbinding todriverfacts;actualremoteentrymustcallsharedpureprepare_attempt,andpreflightexecutesit throughallpre-network preconditions. Preserve30904failure/0RPCsourceproof andnativefrozen35. Freshnewdriver/cohort once,originalnativeJob/SCMDeleteabsence/114derivedSDKpins/6maps observedorUNKNOWN,actualcomponentpositiveonlystrictpass. No serviceStart/privilegeadjust/reboot/backupbypass/old217227or7228972296queries/adoption. Productioninitializer/service-image-root/packageauth/faultrollbackcrash/IPCjournal/fullclient/masterbacklog remainopen.
+- Covers: REQ-242
+
+### Verification - TASK242 partial service inspection driver failed before RPC (gate: partial)
+
+- Timestamp: 2026-12-16T16:34:21+00:00
+- Verified: source-only:pinnedstrictnativebuild/formatlintparse0/product35/oldfrozenQAandUNKNOWNexact/153links. fixture-only:7models90generatednegative/2known-cleannonacceptancevariants/7localargv87;alloriginalbuild/model/extraresultsclosed. Original30904exit1/logclosed/KeyErrortransport line9beforecohort/connection/RPC;0remoteaction0pin0guard,notnativeacceptance/no newnativeUNKNOWN. Rawpartialreceipt/faileddriver/images/firstsnapshot/logs retained. ActualSCM/productpositive/APIreadback/knownremotegraph114pins6guards unexecuted.
+- Covers: REQ-242
+
+### 2026-12-16T16:34:22+00:00 - checkpoint
+
+- Detail: TASK242 partial service inspection driver failed before RPC: Three privateQA native/query/driver inputs andthree docs/localstrictchecks;originalpre-RPCfailure preservedwithboundeddiagnosis,notprimaryacceptance; verified: source-only:pinnedstrictnativebuild/formatlintparse0/product35/oldfrozenQAandUNKNOWNexact/153links. fixture-only:7models90generatednegative/2known-cleannonacceptancevariants/7localargv87;alloriginalbuild/model/extraresultsclosed. Original30904exit1/logclosed/KeyErrortransport line9beforecohort/connection/RPC;0remoteaction0pin0guard,notnativeacceptance/no newnativeUNKNOWN. Rawpartialreceipt/faileddriver/images/firstsnapshot/logs retained. ActualSCM/productpositive/APIreadback/knownremotegraph114pins6guards unexecuted.; gate: partial
+- Covers: REQ-242
 

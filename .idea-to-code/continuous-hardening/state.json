@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T16:02:25+00:00",
+  "updated_at_utc": "2026-12-16T16:34:22+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1189-20261216155537",
-  "exploration_output_plan_revision": 1189,
-  "exploration_output_at_utc": "2026-12-16T15:55:37+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1193-20261216160948",
+  "exploration_output_plan_revision": 1193,
+  "exploration_output_at_utc": "2026-12-16T16:09:48+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1189-20261216155537",
-  "ready_task_output_plan_revision": 1189,
-  "ready_task_output_at_utc": "2026-12-16T15:55:37+00:00",
-  "current_focus": "MB4 actual fresh disabled service SCM query and trusted initialization composition",
-  "next_gate": "Readonly native service prerequisite accepted with local negative/structure evidence;actualservicepositive/productionauthority/fullproduct remain required",
+  "ready_task_output_id": "continuous-hardening-r1193-20261216160948",
+  "ready_task_output_plan_revision": 1193,
+  "ready_task_output_at_utc": "2026-12-16T16:09:48+00:00",
+  "current_focus": "MB4 repair versioned driver preparation then actual service inspection acceptance",
+  "next_gate": "REQ242 partial before RPC;actual primary service query and resource acceptance pending;native35 unchanged/no new native UNKNOWN",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2877,6 +2877,18 @@
       "covers": [
         "REQ-241"
       ]
+    },
+    {
+      "name": "TASK242 partial service inspection driver failed before RPC",
+      "timestamp_utc": "2026-12-16T16:34:21+00:00",
+      "event_sequence": 4250,
+      "delivered": "Three privateQA native/query/driver inputs andthree docs/localstrictchecks;originalpre-RPCfailure preservedwithboundeddiagnosis,notprimaryacceptance",
+      "verified": "source-only:pinnedstrictnativebuild/formatlintparse0/product35/oldfrozenQAandUNKNOWNexact/153links. fixture-only:7models90generatednegative/2known-cleannonacceptancevariants/7localargv87;alloriginalbuild/model/extraresultsclosed. Original30904exit1/logclosed/KeyErrortransport line9beforecohort/connection/RPC;0remoteaction0pin0guard,notnativeacceptance/no newnativeUNKNOWN. Rawpartialreceipt/faileddriver/images/firstsnapshot/logs retained. ActualSCM/productpositive/APIreadback/knownremotegraph114pins6guards unexecuted.",
+      "next": "Exact7tracked docs-ledger files plus3privateQA/secrets/index review/localcommit explicitlypartial,nopush. Then new TASK243 versioneddriver under existingREQ242:reuseunchanged242nativeimage andoriginalworker/source/Pbitassertions,do notmodify/rebindfailedq242. Add actualtransportbinding todriverfacts;actualremoteentrymustcallsharedpureprepare_attempt,andpreflightexecutesit throughallpre-network preconditions. Preserve30904failure/0RPCsourceproof andnativefrozen35. Freshnewdriver/cohort once,originalnativeJob/SCMDeleteabsence/114derivedSDKpins/6maps observedorUNKNOWN,actualcomponentpositiveonlystrictpass. No serviceStart/privilegeadjust/reboot/backupbypass/old217227or7228972296queries/adoption. Productioninitializer/service-image-root/packageauth/faultrollbackcrash/IPCjournal/fullclient/masterbacklog remainopen.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-242"
+      ]
     }
   ],
   "blocks": [
@@ -4596,10 +4608,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T15:55:30+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-242",
+      "description": "Existing MB4/REQ235241 nativeSCM prerequisite: one freshprimaryordinaryapproved actor exclusively creates dedicateddisabledLocalSystem QAservice,holdsoriginalhandle,actualexactproductinspect query/defaultandtwohandlebasedDACL APIs/readbackcontrols/owner/group. NeverStart andno childserviceprocess;actualwrongcommand/SID/ACL/startconfig refuse thenrestore,knownoriginalDelete+STOPPED0PID+specificabsence1060/SCMhandles andownednativeJob before114derivedoriginalSDKpins/6guards. Product35 unchanged;truepositive onlyifactualstrictgate passes,otherwiseboundedobservednonacceptancewithknowncleanup,separatefromUNKNOWN lifecycle. Notproductioninstaller/permissions/isolation/composedSysteminit. PreserveoldUNKNOWN/rawfrozen.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T16:09:41+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1189,
-  "event_sequence": 4237,
+  "plan_revision": 1193,
+  "event_sequence": 4251,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8097,6 +8116,16 @@
           "REQ-241"
         ],
         "plan_revision": 1189
+      },
+      {
+        "timestamp_utc": "2026-12-16T16:09:46+00:00",
+        "event_sequence": 4240,
+        "role": "planner",
+        "evidence": "Planned TASK-242 implementation plan REQ-242 existingMB4/235241 actualSCMquery/control-bitgap,Controlled Exploration B/acceptance matrix/sixfiles Implementation Quality Contract. DedicatedneverstarteddisabledordinaryQAservice/originalCreateServicehandle/defaultandtwohandleDACLAPI actualreadback/principals/productquery,negativecommand-SID-ACL-start/restoration/knownDeleteSTOPPED0PIDabsenceand2SDfrees. Product35frozen,oneoriginalordinaryJob/114derivedSDKpins6guards/caps/no oldrebind. Strictproductpositive onlyactualmatch,otherwiseobservednonacceptance separatedfromresourceUNKNOWN. Same-agent execution;Systeminit/productionimage/packageauthoritypending.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1193
       }
     ],
     "implementer": [
@@ -10752,6 +10781,16 @@
           "REQ-241"
         ],
         "plan_revision": 1189
+      },
+      {
+        "timestamp_utc": "2026-12-16T16:34:18+00:00",
+        "event_sequence": 4247,
+        "role": "implementer",
+        "evidence": "Implemented TASK-242 REQ-242 six privateQA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1193-20261216160948 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1193-20261216161030. Product35 unchanged/newnativeCpp+cmake exact2productinputs,originalserviceSCM/SDslots/noStart/defaultandtwohandleDACLAPI-readback/productquery/negative-restoration/STOPPED0PID-onceDeleteabsence/SCMretirement planned. Newordinarydriver preserves228Job114pincontract withnewnativeparser,independentrawSDvectors andknown-clean-nonacceptance. ActualcoordinatorFAILEDbeforeRPC;three docs disclosepartial. No nativeprimaryacceptance orcontextretry.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1193
       }
     ],
     "validator": [
@@ -13196,6 +13235,16 @@
           "REQ-241"
         ],
         "plan_revision": 1189
+      },
+      {
+        "timestamp_utc": "2026-12-16T16:34:18+00:00",
+        "event_sequence": 4248,
+        "role": "validator",
+        "evidence": "Validated TASK-242 REQ-242 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/nativebuild/format-lint-parse0/product35exact/old240238-UNKNOWNhistory/153links. fixture-only:final54541exit0/7models,extra90generatedvalidatornegatives/2known-clean-nonacceptancevariants/7actualinvalidargv87 beforeSCM;bothnativebuilds/firstbuilt3snapshot retained. Onlycoordinator30904exit1/logclosedSHArecorded,KeyErrortransport generatedline9:factsschemaomitsfrozen.transport requiredbyinheritedentry. Exactsource-stage diagnosis beforecohortcreation/credentialJSONload/connection/RPC/upload/nativeaction,0guards0remotepins,not114pin6mappass. No newnativeUNKNOWN,old217227 preserved. Partialreceipt/diagnosis/review alloriginalexitsobserved. Actualservicequery/Pbit/principals/APIreturns/negativecleanup stillunexecuted;REQ242primarypending.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1193
       }
     ],
     "reviewer": [
@@ -15610,6 +15659,16 @@
           "REQ-241"
         ],
         "plan_revision": 1189
+      },
+      {
+        "timestamp_utc": "2026-12-16T16:34:19+00:00",
+        "event_sequence": 4249,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-242 REQ-242 Implementation Quality Contract in same-agent review. Obvious better alternative nowconfirmed: smaller executablepureprepare_attempt sharedbyactualentryandpreflight ratherthanonlycompilingentry/checkingRPCcallability. Currentmissingtransportfieldisrealintegrationdefect,notenvironmentorSCMfailure. Preservefailedq242driver/image/source/log andnewpartialreceipt;nextversioneddriverreusesunchangednativebytesbecause0nativeactions,like229notoldcontextrebind. NativeonlyplannedoriginalCreateServicecap/noStart/privilegeadjust/NamedSDwrite,system-onlynegativeACL narrowsaccess,actualSystemvsordinaryaccountnotconflated;APIerror/unexecutednegative separatefromknowncleanup/actualcomponentpositive. Sourceflagsbeforeassert/independentSDreadback/caps/onceDelete/noadopt,allmodelvectorslabelledfixture;noneprovesactualservice. Oldrawfailure/fullworkspace preserved;0guardstatednot6pass. No productionauthority/fullclientclaim. Localstyle/literal-rewrite/annotation failuresretained/fixed,no nativeSCM actioncaused.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1193
       }
     ],
     "closer": []
@@ -15617,22 +15676,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4227,
+  "exploration_output_event_sequence": 4241,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4228,
+  "ready_task_output_event_sequence": 4242,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1112-20261216064518",
-      "timestamp_utc": "2026-12-16T06:45:18+00:00",
-      "plan_revision": 1112,
-      "event_sequence": 3971,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-224"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1116-20261216074957",
       "timestamp_utc": "2026-12-16T07:49:57+00:00",
@@ -15841,15 +15889,26 @@
         "TASK-241"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1193-20261216160948",
+      "timestamp_utc": "2026-12-16T16:09:48+00:00",
+      "plan_revision": 1193,
+      "event_sequence": 4242,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-242"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-241",
-  "current_task_entered_at_utc": "2026-12-16T15:55:39+00:00",
-  "current_task_event_sequence": 4229,
-  "current_task_ready_output_id": "continuous-hardening-r1189-20261216155537",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T16:02:25+00:00",
-  "current_task_closure_event_sequence": 4237,
+  "current_task_id": "TASK-242",
+  "current_task_entered_at_utc": "2026-12-16T16:09:49+00:00",
+  "current_task_event_sequence": 4243,
+  "current_task_ready_output_id": "continuous-hardening-r1193-20261216160948",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-16T16:34:22+00:00",
+  "current_task_closure_event_sequence": 4251,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -18290,26 +18349,35 @@
       "event_sequence": 4237,
       "entry_event_sequence": 4229,
       "ready_task_output_id": "continuous-hardening-r1189-20261216155537"
+    },
+    {
+      "task_id": "TASK-242",
+      "status": "partial",
+      "reason": "checkpoint TASK242 partial service inspection driver failed before RPC: Three privateQA native/query/driver inputs andthree docs/localstrictchecks;originalpre-RPCfailure preservedwithboundeddiagnosis,notprimaryacceptance",
+      "next": "Exact7tracked docs-ledger files plus3privateQA/secrets/index review/localcommit explicitlypartial,nopush. Then new TASK243 versioneddriver under existingREQ242:reuseunchanged242nativeimage andoriginalworker/source/Pbitassertions,do notmodify/rebindfailedq242. Add actualtransportbinding todriverfacts;actualremoteentrymustcallsharedpureprepare_attempt,andpreflightexecutesit throughallpre-network preconditions. Preserve30904failure/0RPCsourceproof andnativefrozen35. Freshnewdriver/cohort once,originalnativeJob/SCMDeleteabsence/114derivedSDKpins/6maps observedorUNKNOWN,actualcomponentpositiveonlystrictpass. No serviceStart/privilegeadjust/reboot/backupbypass/old217227or7228972296queries/adoption. Productioninitializer/service-image-root/packageauth/faultrollbackcrash/IPCjournal/fullclient/masterbacklog remainopen.",
+      "timestamp_utc": "2026-12-16T16:34:22+00:00",
+      "event_sequence": 4251,
+      "entry_event_sequence": 4243,
+      "ready_task_output_id": "continuous-hardening-r1193-20261216160948"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1189-20261216155603",
-  "pre_edit_plan_revision": 1189,
-  "pre_edit_at_utc": "2026-12-16T15:56:03+00:00",
-  "pre_edit_event_sequence": 4232,
-  "pre_edit_task_id": "TASK-241",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1193-20261216161030",
+  "pre_edit_plan_revision": 1193,
+  "pre_edit_at_utc": "2026-12-16T16:10:30+00:00",
+  "pre_edit_event_sequence": 4246,
+  "pre_edit_task_id": "TASK-242",
   "pre_edit_files": [
-    "clients/desktop/windows_service/service_installation.hpp",
-    "clients/desktop/windows_service/service_installation.cpp",
-    "clients/desktop/windows_service/service_installation_test.cpp",
-    "clients/desktop/windows_service/CMakeLists.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task242_service_inspection.py",
+    ".idea-to-code/continuous-hardening/artifacts/task242-service-query.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task242-native-cmake.txt",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1189-20261216155537",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1189-20261216155537",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1193-20261216160948",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1193-20261216160948",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -26895,6 +26963,25 @@
       "plan_revision": 1189,
       "event_sequence": 4232,
       "at_utc": "2026-12-16T15:56:03+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1193-20261216161030",
+      "task_id": "TASK-242",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task242_service_inspection.py",
+        ".idea-to-code/continuous-hardening/artifacts/task242-service-query.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task242-native-cmake.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1193-20261216160948",
+      "exploration_output_id": "continuous-hardening-explore-r1193-20261216160948",
+      "visible_output_id": "continuous-hardening-visible-r1193-20261216161027",
+      "plan_revision": 1193,
+      "event_sequence": 4246,
+      "at_utc": "2026-12-16T16:10:30+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -35059,6 +35146,24 @@
       "exploration_output_id": "continuous-hardening-explore-r1189-20261216155537",
       "event_sequence": 4231,
       "acquired_at_utc": "2026-12-16T15:56:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1193-20261216161029",
+      "owner": "agent",
+      "task_id": "TASK-242",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task242_service_inspection.py",
+        ".idea-to-code/continuous-hardening/artifacts/task242-service-query.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task242-native-cmake.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1193,
+      "ready_task_output_id": "continuous-hardening-r1193-20261216160948",
+      "exploration_output_id": "continuous-hardening-explore-r1193-20261216160948",
+      "event_sequence": 4245,
+      "acquired_at_utc": "2026-12-16T16:10:29+00:00"
     }
   ],
   "delegation_records": [
@@ -36787,6 +36892,16 @@
       "plan_revision": 1185,
       "event_sequence": 4224,
       "recorded_at_utc": "2026-12-16T15:55:29+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1189-20261216160940",
+      "classification": "new-related-scope",
+      "summary": "TASK242 actual exclusively created disabled service inspection",
+      "rationale": "REQ235241 actualSCMquerypositive/control-bitpersistence missing. SetServiceObjectSecurity documents unsupportedflags ignored;SetSecurityInfo supportsserviceoriginalhandle. Must observe beforetrustedinitializercomposition.",
+      "action": "Six newQA/docs paths only,product35 frozen. Fresh ordinaryapprovedprimaryactor createsone fixedQA disabledLocalSystem service usingownpinnedQAimage,no serviceStart;originalCreateService handle only. Measuredefault,legacyDACL setter andhandleSecurityInfo(PROTECTED) readbacks/exactproductquery;wrongcommand/SID/ACL/startconfig andrestoration whiledisabled. One knownDelete/absence/originalSCMhandle closure beforeoriginalnativeJob/114derivedpins/6guards. Ifstrictproductgate refuses,preservecompleteobservations notrelax source orclaimpositive.",
+      "plan_revision": 1189,
+      "event_sequence": 4238,
+      "recorded_at_utc": "2026-12-16T16:09:40+00:00"
     }
   ],
   "scope_override_records": [
@@ -37702,7 +37817,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1189-20261216155601",
+  "visible_output_id": "continuous-hardening-visible-r1193-20261216161027",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -41609,6 +41724,20 @@
       "at_utc": "2026-12-16T15:56:01+00:00",
       "assistant_body_sha256": "74aaecee5fa21ca3aa7e240adbb57b2ab1eb004c7dc0213042ff94a1ae55b29a",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1193-20261216161027",
+      "task_id": "TASK-242",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1193-20261216160948",
+      "exploration_output_id": "continuous-hardening-explore-r1193-20261216160948",
+      "plan_revision": 1193,
+      "event_sequence": 4244,
+      "at_utc": "2026-12-16T16:10:27+00:00",
+      "assistant_body_sha256": "0653e3109a811bf6c2fa7032c01da881f0057399a9dae179c8f05cb25005e0d4",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -41916,9 +42045,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T15:55:34+00:00",
-  "master_backlog_plan_revision": 1189,
-  "master_backlog_event_sequence": 4225,
+  "master_backlog_synced_at_utc": "2026-12-16T16:09:45+00:00",
+  "master_backlog_plan_revision": 1193,
+  "master_backlog_event_sequence": 4239,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -44505,6 +44634,28 @@
         "REQ-241"
       ],
       "plan_revision": 1189
+    },
+    {
+      "timestamp_utc": "2026-12-16T16:34:20+00:00",
+      "id": "F-242-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Original30904exit1/logclosed,KeyErrortransport atgeneratedentryline9beforecohort/credentialJSON/connection/RPC. Newfacts omittedtransport keyexpectedbyactual229-derivedentry. Local7models validatedschemas/RPCcallability/generatedcompilebutnotexecutedentrypreparation. 0remoteactions/uploads/pins/guards,no newnativeUNKNOWN. Preserveexactq242source/nativebuild/firstsnapshot/log/partialreceipt,no retry/rebind. Nextnewdriver mustcarryactualbinding andsharepureprepare_attempt withpreflight,thenfreshprimaryacceptance remainsrequired.",
+      "covers": [
+        "REQ-242"
+      ],
+      "plan_revision": 1193
+    },
+    {
+      "timestamp_utc": "2026-12-16T16:34:21+00:00",
+      "id": "I-242",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: source-compilation/callable checks do not verify caller-callee data schema. Execute exact readonly entry-preparation before anyFS/network stage;single sharedfunction avoidsduplicatefixturelogic. SemanticSDobserver refusal withknownoriginalcleanup differsfromlifecycleUNKNOWN;both syntheticvariants testedbutprimaryunexecuted. ASTliteralstyle helpermusthandleoverlappingnestednodes;failure/restorationpreserved,unshadowedkeyworddictregions corrected. NativeAPIerrorpreservedimmediatelyafterSCMcreate/open;actualPID/state exportedbeforeDelete. No skillrulechange installed.",
+      "covers": [
+        "REQ-242"
+      ],
+      "plan_revision": 1193
     }
   ],
   "pending_plan_update_sections": [],
@@ -45042,8 +45193,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "cce4fd69741165aea8f758bd2261941b75160b5492fe57a6434177b0a7eb25fa",
-  "ready_task_output_plan_fingerprint": "cce4fd69741165aea8f758bd2261941b75160b5492fe57a6434177b0a7eb25fa",
+  "exploration_output_plan_fingerprint": "04dd17f8ac387c8a2c8a78c92369c3cc6c6f64fa775da6867ef12f784cebfca4",
+  "ready_task_output_plan_fingerprint": "04dd17f8ac387c8a2c8a78c92369c3cc6c6f64fa775da6867ef12f784cebfca4",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

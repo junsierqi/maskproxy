@@ -591,3 +591,65 @@ No runtime initialization fallback or public initializer is introduced. Preserve
 old217/227 UNKNOWN,72289/72296 and all ignored bundle/build evidence. Native
 write/flush/release faults, rollback/crash/replay, IPC/journal and complete
 networking/device/client and remaining master requirements stay open.
+
+
+## TASK242 partial: coordinator failed before remote activity
+
+Three new private QA inputs implement a bounded never-started service probe,
+strict original-service/query/SD receipt validation and a versioned primary
+coordinator. The native program's two staged product code/header inputs and
+all35 product files remain unchanged. A new ordinary test-account actor was
+planned to create only `MaskProxyDisabledProbe242`, compare legacy and modern
+handle-based DACL API readbacks, run wrong-command/SID/ACL/start-setting checks,
+restore its own settings and consume original Delete/absence/SCM handles.
+No service process was to start. This planned native path has not executed.
+
+The actual original coordinator30904 exits1 and its log descriptor closes.
+`KeyError: 'transport'` occurs at generated entry line9: the inherited entry
+requires `frozen["transport"]`, but the new `facts()` schema omitted that field.
+The exact source fails before cohort creation, credential JSON consumption,
+host connection, upload or RPC. This is a coordinator integration defect;
+compiling generated code and checking RPC callability did not exercise its
+complete preparation contract.
+
+Bounded diagnosis uses the original exit/log and exact synchronous source stage,
+not remote lifecycle measurements. No remote connection/RPC/native process,
+service action, remote pin scope or guard snapshot ran. There is no new native
+UNKNOWN resource from this attempt. Zero guard maps is not a six-map pass.
+Existing217/227 UNKNOWN,72289/72296 and old accepted contexts remain untouched.
+The default SCM owner/group, actual DACL control persistence, two native setter
+results, actual product query positive and original service retirement are all
+still unverified. No production or complete client acceptance is claimed.
+
+Local evidence remains valid within its scope: pinned MSVC14.36.32532/compiler
+19.36.32548.0/SDK10.0.22621.0 C++20/static CRT /W4 /WX build, format/lint/parse,
+seven models,90 generated-validator counterexamples and seven actual invalid
+argument refusals87. Those invalid-argument branches return before any SCM action.
+Explicit synthetic Win32 SD vectors and copied historical outer receipts are
+fixtures, not this attempt's native service results. Two complete-but-refused
+observation variants are distinct from unknown lifecycle. Product CTests were
+not rerun; unchanged TASK241's12 CTests remain historical evidence.
+
+The planned ordinary topology derives114 SDK/image/interpreter pins, not the118
+SYSTEM/MSI topology. Original15s/RPC90s/image/output caps and256MiB reserve remain.
+The probe preallocates expected commands before SCM resources, records actual
+STOPPED/PID0/type before Delete, never starts services or adjusts privileges, and
+retains unknown slots rather than retrying close/Delete. These source rules are
+not evidence that a remote lifecycle ran. The test-account context also does not
+establish access by an unelevated non-administrator.
+
+Preserve `build/task242-plan`, both native build directories, first-built source
+snapshot, every static-check/helper failure and coordinator log, plus ignored
+`task242-service-partial.json`. The latter records exact source/build/log hashes
+and the pre-RPC diagnosis. Initial dict-style lint issues, a helper's overlapping
+AST literal replacement syntax error and later annotation placement issue were
+preserved and corrected before the original attempt. They caused no native SCM
+execution. The original compiled source/image and failed driver remain immutable.
+
+Next register a new driver task/context that reuses these unchanged native bytes
+and SDK worker contract, adds the required actual transport binding and executes
+the exact preparation path during preflight without opening a connection. Do not
+retry/rebind this failed coordinator or weaken product35/SD/lifetime assertions.
+Then perform the still-missing primary native acceptance once. Trusted package,
+production image/service/root composition, initializer writes, faults/rollback/
+crash/replay, IPC/journal and all remaining master requirements stay open.
