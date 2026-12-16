@@ -1278345,6 +1278345,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278397,28 +1278398,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: Product InstallerSession has only local negative evidence;actual238 SYSTEM observations belong to another implementation.
+- Trigger: 235 requires actual disabledfreshservice configuration/security,absent in product32. 218 storage FILE_ALL_ACCESS is not SERVICE_ALL_ACCESS;native SCM query contracts are bounded8KiB.
 - Constraints:
-  - Fourteen newQA/docs paths only,product32 immutable. One fresh primary attempt;no old238 rebind,sharedMSIhost ownership,productioninstaller/root/network/reboot/backup/tool/payment/push.
+  - Seven paths only;no service opensbyname,create/change/start/delete/ACLrepair,old UNKNOWN query/rebind,productionnamespace/networkactivation/reboot/toolpayment/push.
 - Planned Scope:
-  - Required Now: Invoke actual product guard in three actual same-marker MSI contexts,measure admission/refusal and explicit query-token retirement,retain original118pin/6guard lifecycle.
-  - Deferred: Trusted package/source and exclusive production service/image/root initialization;rollback/fault/crash/IPC/journal/fullclient.
-  - What READY Will Cover: Eleven privateQA sources plusthree docs,new fixedservice/GUID/cohort,strictpinnedbuild/SDKpackageinspection/models/oneprimaryrun/actualnegatives/review/localcommit.
+  - Required Now: Small readonly borrowed-original-service inspection plus bounded config/native serviceSD predicates;nativeinvalid/nonservicehandle andSD/config counterexamples/full12CTest.
+  - Deferred: Actualfreshservice positive,exclusivecreation/source/image/root binding,initializerwrites/rollback/fault/crash/IPC/journal/fullclient.
+  - What READY Will Cover: Three new C++files/separate CMake target/test/three docs;strictbuild/nativefixtures/frozenhistory/review/localcommit.
 - Options Considered:
-  - A invoke exact component with same publicmarker in allthree modes in a fresh MSI;selected over extrapolating239 negatives or238 differentimplementation.
+  - A direct bounded native query/precondition component selected;copying file-rightspolicy orusingservice-name matching rejected.
 - Decision:
-  - Chosen option: Dedicated QA only;public576byteversion5 extends MSI phase8 to12 words(result,admitted,closed,tokens),total120DWORD andIDs480. PrivateRuntime96 onlynewmagic.
-  - Decision reason: Actual OS engine/token and product source execute together,while unchanged original isolatedstore cleanup validates owned graph.
-  - Rejected options: Old fixture rebind,publicmarker-as-permission,MSIsharedhostkill,productionbuilder adoption,source/tests-as-nativepositive.
-  - Unverified items: Actual deferredcomponent admission/tokenclose andimmediatecommit refusal,MSIresults andownedlifetime untilrun. Installerpermission/sharedhostdeath/fault/rollback remainunproved.
+  - Chosen option: Pure configuration andcomplete-native-SD checks plus synchronousreadonly QueryServiceConfig/Config2/ObjectSecurity onborrowedoriginalhandle. No owned handles/allocations ornewservice namespace.
+  - Decision reason: Enables actual SCM evidence beforewrites without an installer engine,extra context framework orpermissions fallback.
+  - Rejected options: FILE_ALL_ACCESS onservices,defaultDACL assumedtrusted,matchingname-as-ownership,adoptingexistingSCM,queryfailure-as-empty,repairingpermissions.
+  - Unverified items: Actualfreshservice positive andDACLinstallation timing,originalexclusive creation/protectedimage,serviceleastprivilege/restrictedtoken/fullinstaller. Expected config is necessarydata,notauth.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected file installer_session.cpp supportedquery/mode-beforetoken/onceclose;task238-msi-probe.c original preownedcalls/defaultcheckedreturns,task238-msi-client.cpp callbackraw-beforepolicy,qa_task238_msi_context.py collector-before-parser andoriginal118pins.
-    - Why selected path is better under current constraints: Small direct component call andfour phasefields,without new product APIs/configuration or testbuilderframework.
-    - Not-proven-optimal boundary: Samepublicmarker makes phase discrimination meaningful but isnot authorization;MSI0/defaultcheckedCAreturn provesknownentryresources,notsharedhostdeath.
+    - Alternatives checked: Verify inspected file storage_security.cpp exacttwoACE/containedSID pattern,storage_root.cpp trustedSystem-Admin boundary,installer_session.cpp actualquerysuccess-beforeinterpret. Microsoft service access-rights/QueryServiceConfig/ObjectSecurity/SID_INFO contracts.
+    - Why selected path is better under current constraints: Borrowedoriginalhandle andsmall fixedbuffers,no statefulresourceowner where nooutputsareowned. Separatetargetavoids couplingstorage/MSI/host.
+    - Not-proven-optimal boundary: SYSTEM andAdministrators are outsideordinaryuserthreatboundary;exacttwo-fullaccessACE policyforinstaller-ownedservice,notleastprivilegeproven. UNRESTRICTED is existingtestedinitialSIDpolicy,notrestrictedprivilegeclaim.
 - Verification Plan:
-  - source-only: Product32 frozen/current18headerscode exact,old238actual/frozen142SDK96pkg98/UNKNOWN exact;strict576v5/nativeC++DLL/callback/knownclose/caps/build/format/lint/docs/secrets/index.
-  - fixture-only: ActualSDKdatabase/readback/3badpackages/invalidsession andmodels;oneprimaryactual3phasegate plusoriginalstorePIwholeJobSCMmetadata118pins6maps,actualproofmutations/finitepoll/originalexit.
-- Required User Input: none;existing approved testcontext andautonomous reversible scope.
+  - source-only: Nativeboundedpointers/stringtermination/service-specific masks/actualqueryorder/nohandleclose-or-mutations/separatetarget/frozen32archive/format/docs/secrets/index.
+  - fixture-only: Actualinvalid andSCM-manager nonservicehandle query refusal/originalmanagerclose,nativeSD positives/negativevariants,config bounds/type/start/account/dependencies/command counterexamples;all12CTest andoldskip preserve.
+- Required User Input: none;necessaryreadonly existingMB4 scope,no productnamespaceactivation.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278514,6 +1278515,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-239 | MB4 installer entry prerequisite | Native actual session guard | Invalid handle/mode/data/reentry refusal | No initializer authority or mutation | Explicit original owner lifetime | No runtime fallback | Fixed small buffers | Known token outputs/no retry | Local native only | No secrets | Native actual refusals/table/regression | SYSTEMpositive/packageauth pending | source-only;fixture-only |
 
 | REQ-240 | MB4 actual InstallerSession | Native3phase same-marker gate | Mode/data/token/proof refusals | Not initializerauth | Product32/18 plusownedgraph | Knownentryclose notsharedhostdeath | Oldcaps unchanged | No tokenrevert orsharedservicekill | Freshprimary118pins6maps | stdin secrets | Actualnative/negative receipts | Rollbackfaultproductionpending | source-only;fixture-only |
+
+| REQ-241 | MB4 SCM prerequisite | Actualborrowedhandle read | Invalidhandle/config/SD refusal | Notinitializationauthority | Originalcaller lifetime | Noqueryerrorasempty | 8KiBfixedbuffers | Service-specificrights | Localnative only | Nocredentials | Actualinvalid+nativefixtures12CTest | Positivecompositionpending | source-only;fixture-only |
 
 ## Master Backlog
 
@@ -1279568,6 +1279571,8 @@ TASK238 pre-native self-challenge: Microsoft Service Startup and ServiceMain con
 TASK239 InstallerSession is a separate inactive native MSI context owner. Borrow MSIHANDLE during original synchronous trusted CA;actual bounded CustomActionData equals fixed public MaskProxyOwner/initialize/v1 marker,then actual scheduled true rollback/commit false. No arbitrary expecteddata/path/service/SID arguments or ProductCode-as-auth. Query current thread token first, refuse any token evenSystem;require ERROR_NO_TOKEN/null then actualprimarySystem contained SID. Preowned token query slots known/error/output and close-attempt flags; explicit close once,unknown blocks allparent-release/retry,noncopy/no destructor cleanup. State fresh/refused/admitted/native_unknown/closed; actual snapshot validonlycurrent admitted owner,not continuous token monitor. New marker has no secret/authorization meaning. Caller remains responsible for trusted packagedDLL/source,exclusive service/image/root and originalinitializer retirement. No store call,no host link,no packagebuilder/execution. Separate static owner_installer_session links msi/advapi only;owner_storage_security unaffected except CMake addsnewtarget/test. Local actual invalid MSI zero/arbitrary/real record handles and borrowed-recordsurvival/reentry/close pluspurephase-databounds table. PositiveSystemdeferred/fault/packageauth unverified. Preserve old29 snapshot/CMakearchive andhistory unchanged.
 
 TASK240 freshQAonly original238framework with exactnewproduct239component. Product32/18compiledcodeheaders immutable;MSIDLL compiledC++20 andlinks actualinstaller_session.cpp,privatepreownedCalls contain noncopyInstallerSession. Samefixedpublicmarker in immediate/deferred/commit supportedCustomActionData,actualmode expectedscheduledonlydeferred;callinspect,recordresult/admittedbeforeclose/closebool/tokencloses. Expectedphase1,3 invaliddata13/notadmitted/closed1/tokens0;phase2 result0/admitted1/closed1/token1. ActualprimarySystem/noThread stillrequiredbyproductguard;QAprobe independentlyrecordSystem/threadcontext asbefore. DLLdefaultcheckedsync0onlyafterknownentryresourcecloses,notsharedhostdeath;no storage/asyncmutationsinCA. Newpublic576v5 total120DWORDs/IDs480:phase12words(old8+4gate),privateRuntime96newmagic. Dedicatednewservice/UUIDanchor/GUID/noappresourcepublication unchanged;old238oneactual remains immutable. All118pins6maps/oldaggregate3*262144/packageandimagecaps/stdoutraw/256MiBreserve/newactor8s/outer15sRPC90s unchanged. No retry/rebind afterexecution;failure UNKNOWN preserves original graph. Models/actualpackage variants/actualproofmutations/finitecoordinator observations/docsreviewlocalcommit. Productioninitializerauthority/rollback/fault/crash/sharedhostdeath/fullclient notclaimed.
+
+TASK241 readonlyserviceinspection has no owned outputs. inspect_disabled_service borrowsoriginalSC_HANDLE andtrusted exactquotedbinarycommand bound1..2048(noembeddedNUL/innerquotes/arguments);caller independently provesexclusivefreshCreateService/packagedimage/root andInstallerSession context. Fixed8KiB alignedconfig andSD buffers;QueryServiceConfig actualsuccess beforeparse,notpcbBytesNeeded-on-success becauseAPIdefinesonlyfailure. Pureconfig parser boundsnativepointer/alignment/NUL insidefullnativebuffer;OWN_PROCESS,DISABLED,ERROR_NORMAL,tag0,LocalSystem,exactbinarycommand,no dependencies/loadgroup. QueryServiceConfig2 SID_INFO exactUNRESTRICTED1 initialpolicy likeQA,notminprivilegeclaim. QueryServiceObjectSecurity OwnerGroupDACL actual8KiB selfrelative;serviceSD protectedSYSTEMowner/group/exact2plainallowACE System+BuiltinAdmins SERVICE_ALL_ACCESS,not FILE_ALL_ACCESS/GENERIC. Admin/System privilegedoutsideordinaryuserboundary. Queryresult data/statistics notpermission/ownership;no OpenService/name/create/change/start/delete/SDrewrite/closeborrowedhandle orheapalloc/retry. Error stopslaterqueries,returnactualerrororinvaliddata onsemanticconflict. NativeSDpreconditioncompletevalidallocation,notuntrustedserialization. Newseparatestaticadvapi32target nohost-storage-MSIlink. Actualinvalidhandle andoriginalSC_MANAGER_CONNECT nonservice queryrefusal/originalmanagerclose,configsyntheticboundednativebuffer andvalidnativeSD conversion counterexamples,12CTest. Product32oldCMakearchive/currentnew35 map,private240actual preserved. No remoteservicequery/activation;actualfreshservicepositive andinstallerauthority pending.
 ## Implementation Plan
 
 
@@ -1338353,3 +1338358,31 @@ Done Criteria:
 Planned Verification:
 - source-only: product32/18/currentnewQA/old238/frozenUNKNOWN;strictbuildABI/callgraph/caps/formatlint/docs/secrets/index.
 - fixture-only: actualSDKpackage/readbackvariants/invalidsession/models;onefreshprimary3phaseproductgate/wholeJobSCMmetadata118pins6maps andactualreceiptmutations,originalfinitepoll/exit.
+
+### TASK-241: Inspect original disabled service configuration
+Covers: REQ-241
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/service_installation.hpp
+- clients/desktop/windows_service/service_installation.cpp
+- clients/desktop/windows_service/service_installation_test.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- AddreadonlyborrowedSCM query/config-nativeSDpredicates,separatestatictarget/nativecounterexampletest,12CTest/strictformatbuild/docsfrozenhistory/review/localcommit. No service mutations orpermissiongrant.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected file storage_security.cpp exactSD/ACE/SID checks butuseSERVICE_ALL_ACCESS notFILE rights;storage_root.cpp privilegedSystem/Admin boundary,installer_session.cpp actualquerysuccessbeforeinterpret. Reusepatternswithoutrefactoringfrozencomponents.
+- Assumption Handling: Verify borrowedoriginalhandle/trustedimagecommand callerpreconditions,no package/path/name-as-auth. pcbBytesNeeded definedonfailureonly,nottrustedassuccesslength. ActualSDcomplete-nativeallocation only;configpointersbounded/aligned/NUL. UNRESTRICTEDinitialpolicy notleastprivilegeclearance.
+- Scope Boundary: Verify TASK-241 REQ-241 seven listedfiles only;newinactivequerylibrary,test/CMake/docs. NooldUNKNOWNquery/adoption,SCMnames,servicewrites/closeborrowedhandle/hoststorageMSIlink/newinstallertools/reboot/backup/push.
+- Real Path / Mock Policy: Test actualOS queryinvalid/nonserviceSCMhandle withownedlocalmanager closedonce,nativeSD allocation/conversion andbounds configfixtures. These arenotactualservicepositive/exclusivecreationproof;no mockedqueryresponse representedasnative.
+- Regression Surface: Test ownprocess/starttype/account/command/dependencies/tag/group/pointeralignment/termination/range andSDowner/group/control/ACEtype/mask/flags/extra/missing principals,all12CTest/oldreparse skip. Archiveold32CMakebyteexact/new35context.
+- Security/Safety Notes: Verify smallfixed8KiBbuffers,no allocation ownership/retry/mutation,actualconfig thenSID thenSD withearlyerror. Expectedcommandtrustedboundedquoteddata notarbitraryCLIinput;System/Adminfullserviceaccess onlystrictinstallerpolicy,ordinaryusersnoperms. No privilegechanges/sharedservices.
+- Shortcut Risk Check: Verify nofilemaskreusedforservice,no defaultSDassumption/partialquery-as-empty/matchingname-as-auth/error-drivenrepair/genericpolicyframework. Actualsuccessmustprecedeeachconsumer;borrowedhandle neverclosed andnolatentcleanup.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious better alternative:smallerreadonlyfunction withfixedbuffers versus statefulowner/genericinstallerframework. Actualnativescope andconfigurationfixtures distinct,positiveandinitializerauthority pending.
+Done Criteria:
+- Inactivequerycomponent/nativeinvalid-SCMhandle/config-SDcounterexamples/all12CTest/docsreviewlocalcommit;actualfreshservicepositive/productioncomposition pending.
+Planned Verification:
+- source-only: boundedquery/nativepointers/strictserviceSD/no mutations orborrowedclose/targetseparation/oldfrozen/archive/format/docs/secrets/index.
+- fixture-only: actualinvalid/nonservicehandle/originalmanagerclose,nativeSD/confignegativefixtures/all12CTest/oldskip;finiteoriginalcommandexits.

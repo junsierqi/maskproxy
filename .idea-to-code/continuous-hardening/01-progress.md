@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 trusted production service-image-root and fresh initialization composition
-- Next gate: Actual necessary installer context component accepted;production authority andcompleteproduct remain required
+- Current focus: MB4 actual fresh disabled service SCM query and trusted initialization composition
+- Next gate: Readonly native service prerequisite accepted with local negative/structure evidence;actualservicepositive/productionauthority/fullproduct remain required
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-240 implementation plan for REQ-240 existingMB4/235239 actualcomponentSYSTEMgap. Controlled Exploration no-fork/acceptance matrix/fourteenfiles Implementation Quality Contract. FreshQA product32/18 exact,actualsame-marker immediate-deferred-commit with4gatefields each,576v5/120words/IDs480,old118pins6maps/caps8s15s90s unchanged. Actualdeferredpositive notextrapolatedfromold238;old executed contexts not rebound. Same-agent execution,no separate supervisor;productioninitpermission/rollbackfault/crash/sharedhostdeath remainpending. | REQ-240 |
-| Implementer | Implemented TASK-240 REQ-240 fourteen new QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1185-20261216153833 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1185-20261216153900. Product32/18 compiled inputs unchanged. Exact InstallerSession linked into C++ QA MSI DLL,three same-marker actual contexts;four productgate DWORDs perphase/public576v5/120wordsIDs480/private96newmagic. Freshservice/cohort/GUID;old238 not rebound. Cexports explicitly checked actualDLL table;nativeactor/client/decoder allreject deferredthread contradictory to productadmission. Original118pins6guards/SCMJobmetadata/caps8s15s90s unchanged. Three append-only docs;no productioninitpermission oractivation. | REQ-240 |
-| Validator | Validated TASK-240 REQ-240 source-only:strictpinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/format-lint-parse0/actualunmangledexports/product32frozen18compileinputs/old23811QAandUNKNOWN exact/149links. fixture-only:11models50extra5diagnostic7grammar87/3badMSIvariants6invalidsession1603/374MSIhandlesclosed. Actualprimarytask240-storage-15a66c2a03 original29552exit0/logclosed,product deferred result0/admit1/close1/token1 versusactualimmediatecommit13/admit0/close1/token0,allsamemarker/System/noThread. MSI0/ownGUIDUnknownbeforeafter/3records/callbackrestored/packageclosed. Child6824exit0/privateRuntime3SD2decrypt/2wholeJobqueriesTotal2Active0listed0/EOF;store4objectsabsent/12deny5/metadataNoDELETEtransition/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6maps. Auditor83400exit0/258actualmutationsrefused inclsame-lengthv4/v6/aliases. Originalfirst2779 reviewed75021 final93413all0;allcommandsclosed. Localhelperquote/preflight504expected substitution errors preserved/corrected no remoteeffect. ProductCTestnotrerun unchanged32;23911CTesthistorical. | REQ-240 |
-| Reviewer | Reviewed TASK-240 REQ-240 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller direct exactcomponent call plusfour phasefields ratherthan QA/installerframework copying orsource-onlyextrapolation. Samedata eachphase distinguishes actualmodeguard;deferred positive sourcepin/actualtoken-close verified. ActualCexports afterC++ switch checked,firstbuild sources/packages logs preserved. Inheritedaliasmodel usedlength-changing slice;newmodel fixedsame-lengthalias andactualauditors238/240separatelyalreadystrict aliases. Nativeproducer/client/decoderreject contradictory deferredthread+admit,notrelaxproductnoThread. SynchronouscheckedCA0afterknowncloses gives entryresult,notunownedsharedMSIhostdeath. Product32 immutable/original118pins6guards/caps andold238actual sources/old217227UNKNOWN exact. No productionGUID/namechoice,MSItoolagreement/payment,installernetwork/reboot/backupbypass. Necessarycontext accepted;trustedpackage/source/exclusiveSCM-image-root/initializerretirement/faultrollbackcrashdurability/IPCjournal/fullclient remainpending. | REQ-240 |
+| Planner | Planned TASK-241 implementation plan REQ-241 existingMB4/235 SCMconfiguration prerequisite after240actualMSIgate. Controlled Exploration no-fork/acceptance matrix/sevenfiles Implementation Quality Contract. SmallreadonlyborrowedoriginalSCM query/config-SDpredicates/fixed8K/specificservicerights/SystemAdminpolicy/disabledLocalSystemUNRESTRICTEDinitialconfig,notcreationauth. Actualinvalid/nonservicehandle andnativeSD/configboundsfixtures/full12CTest/old32archive. Same-agent execution;no servicewrites/productionnamespace oroldUNKNOWNqueries;positivefreshservice/compositionpending. | REQ-241 |
+| Implementer | Implemented TASK-241 REQ-241 seven listedfiles under READY_TASK_OUTPUT_ID continuous-hardening-r1189-20261216155537 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1189-20261216155603. Three nativefiles/separateadvapi staticquery target/test plusappend-onlydocs. ActualborrowedSCM Config-Config2-ObjectSecurity earlyerror queries/fixed8KiB/nativepointers/quotedtrustedcommand/type-disabled-account-noDeps-tag/SIDpolicy/service-specificSD. No ownedoutputs,closeborrowedhandle/openbyname/mutations/hoststorageMSIlink. Original32CMakearchivedbeforetargetaddition/current35;unrelatedhistory unchanged. Same-agent executor. | REQ-241 |
+| Validator | Validated TASK-241 REQ-241 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/format0/callgraphactualquerybeforeconsumer/no openchangeclose/no filemask/separatetarget/old32archive/new35/old240238QAandUNKNOWN exact/151links. fixture-only:original91528exit0/all12CTest0 reported1.30s/coordinatormeasured1.3787s,oldreparseSKIP1314preserved. New29configcases/21nativeSDcases/20descriptorsfreed/3actualinvalidnonservicequeryrefusals/originalSC_MANAGER_CONNECT closedonce. No service opened/enumerated/named;actualpositiveConfig2/SDquery branches notexecuted. Alloriginallocalcommandsobserved/no remotetest. | REQ-241 |
+| Reviewer | Reviewed TASK-241 REQ-241 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller stateless readonlyfunction/fixedbuffers versus statefulresourceowner orinstallerframework. ActualAPI buffersborrowedoriginalhandle/no nativeallocations ->no newcleanupgraph. ServiceALL_ACCESS differsFILEALL_ACCESS;twoSystem/AdminfullaccessACE policyfitsdocumentedprivilegedboundary,notminimumrightsorhostileSystemisolation. Strictcontrol-bitpersistence/defaultSCMDACL/freshservicepositive explicitlyunverified untilnewnativefixture. QueryBytesNeeded onlyfailure perMicrosoft,notconsumedonsuccess;nativepointeralignment/bounds/termination beforestrings,ACEsizebeforemask/SID APIs. Exactquotedcommanddata notimageprovenance,configuredSIDType notactualtokenmembership,DISABLED notwriterretirement andquerysequence notatomic. LocalSD/configfixtures distinctfromactualservicepositive;old240238acceptedcontexts notchanged/rebound. No privilegechange/create/adopt/repair/namequery/hostactivation or unrelatedrefactor. CallerexclusivefreshSCM/image/root/source/context stillrequired;initializerauthority/faultrollbackcrash/IPC/fullclient pending. | REQ-241 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22449,4 +22449,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK240 accept actual SYSTEM installer session component: Eleven new privateQA inputs andthree append-onlydocs;actualexactproductInstallerSession3phase evidence/public576v5,product32unchanged; verified: source-only:strictpinnedC++20staticW4WX/buildformatlintparse0/actualCexports/product32and18codeheaders/old23811QAandUNKNOWNexact/149links. fixture-only:11models50negative5diagnostic7grammar3badpackages6invalidsessions374SDKhandlesclosed. Soleprimary15a66c2a03 original29552exit0/logclosed,actualsame-marker deferred0-admit1-close1-token1/immediatecommit13-admit0-close1-token0,MSI0/ownGUIDUnknownbeforeafter/3records/clientresourcesclosed. Originalchild6824exit0/private3SD2decrypt/wholeJobempty/SCMmetadata4objects3Jobs+1nativebefore118pins6guards.258actualmutationsrefused/auditor83400exit0. Alloriginalresultsobserved/no retry. No initializerpermission/productioninstaller/rollbackfaultcrash/fullproductclaim.; gate: pass
 - Covers: REQ-240
+
+### 2026-12-16T15:55:30+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1185-20261216155529: new-related-scope TASK241 original disabled service configuration inspection
+
+### 2026-12-16T15:55:30+00:00 - requirement-add
+
+- Detail: REQ-241: Existing MB4/REQ235 production initializer prerequisite: read only original borrowedSC_HANDLE,QueryServiceConfig bounded8K,actualownprocess/disabled/errornormal/tag0/no dependencies-loadgroup/LocalSystem/exacttrustedquotedcommand;QueryServiceConfig2 actualUNRESTRICTEDSID initialpolicy;actualserviceSD exactprotectedSYSTEMowner-group withSystem+BuiltinAdmins SERVICE_ALL_ACCESS only,notfilemask. No newrights/servicecreation/ACLrewrite/ownershipbyname. Caller supplies trustedoriginalexclusivecreation/image/provenance/context;querysuccessnotauthority. Localactualinvalid/nonserviceSCMhandle refusal andnativeSD/configbounds fixtures/fullnative regressions;positiveoriginalservice query andcomposedinstaller remainpending.
+- Covers: REQ-241
+
+### 2026-12-16T15:55:34+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T15:55:36+00:00 - role-planner
+
+- Detail: Planned TASK-241 implementation plan REQ-241 existingMB4/235 SCMconfiguration prerequisite after240actualMSIgate. Controlled Exploration no-fork/acceptance matrix/sevenfiles Implementation Quality Contract. SmallreadonlyborrowedoriginalSCM query/config-SDpredicates/fixed8K/specificservicerights/SystemAdminpolicy/disabledLocalSystemUNRESTRICTEDinitialconfig,notcreationauth. Actualinvalid/nonservicehandle andnativeSD/configboundsfixtures/full12CTest/old32archive. Same-agent execution;no servicewrites/productionnamespace oroldUNKNOWNqueries;positivefreshservice/compositionpending.
+- Covers: REQ-241
+
+### 2026-12-16T15:55:37+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1189-20261216155537
+
+### 2026-12-16T15:55:39+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-241; ready_output=continuous-hardening-r1189-20261216155537
+
+### 2026-12-16T15:56:01+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1189-20261216155601 for TASK-241
+
+### 2026-12-16T15:56:02+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1189-20261216155602: agent owns TASK-241
+
+### 2026-12-16T15:56:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1189-20261216155603 for TASK-241
+
+### 2026-12-16T16:02:22+00:00 - role-implementer
+
+- Detail: Implemented TASK-241 REQ-241 seven listedfiles under READY_TASK_OUTPUT_ID continuous-hardening-r1189-20261216155537 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1189-20261216155603. Three nativefiles/separateadvapi staticquery target/test plusappend-onlydocs. ActualborrowedSCM Config-Config2-ObjectSecurity earlyerror queries/fixed8KiB/nativepointers/quotedtrustedcommand/type-disabled-account-noDeps-tag/SIDpolicy/service-specificSD. No ownedoutputs,closeborrowedhandle/openbyname/mutations/hoststorageMSIlink. Original32CMakearchivedbeforetargetaddition/current35;unrelatedhistory unchanged. Same-agent executor.
+- Covers: REQ-241
+
+### 2026-12-16T16:02:22+00:00 - role-validator
+
+- Detail: Validated TASK-241 REQ-241 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/format0/callgraphactualquerybeforeconsumer/no openchangeclose/no filemask/separatetarget/old32archive/new35/old240238QAandUNKNOWN exact/151links. fixture-only:original91528exit0/all12CTest0 reported1.30s/coordinatormeasured1.3787s,oldreparseSKIP1314preserved. New29configcases/21nativeSDcases/20descriptorsfreed/3actualinvalidnonservicequeryrefusals/originalSC_MANAGER_CONNECT closedonce. No service opened/enumerated/named;actualpositiveConfig2/SDquery branches notexecuted. Alloriginallocalcommandsobserved/no remotetest.
+- Covers: REQ-241
+
+### 2026-12-16T16:02:23+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-241 REQ-241 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller stateless readonlyfunction/fixedbuffers versus statefulresourceowner orinstallerframework. ActualAPI buffersborrowedoriginalhandle/no nativeallocations ->no newcleanupgraph. ServiceALL_ACCESS differsFILEALL_ACCESS;twoSystem/AdminfullaccessACE policyfitsdocumentedprivilegedboundary,notminimumrightsorhostileSystemisolation. Strictcontrol-bitpersistence/defaultSCMDACL/freshservicepositive explicitlyunverified untilnewnativefixture. QueryBytesNeeded onlyfailure perMicrosoft,notconsumedonsuccess;nativepointeralignment/bounds/termination beforestrings,ACEsizebeforemask/SID APIs. Exactquotedcommanddata notimageprovenance,configuredSIDType notactualtokenmembership,DISABLED notwriterretirement andquerysequence notatomic. LocalSD/configfixtures distinctfromactualservicepositive;old240238acceptedcontexts notchanged/rebound. No privilegechange/create/adopt/repair/namequery/hostactivation or unrelatedrefactor. CallerexclusivefreshSCM/image/root/source/context stillrequired;initializerauthority/faultrollbackcrash/IPC/fullclient pending.
+- Covers: REQ-241
+
+### 2026-12-16T16:02:24+00:00 - record-I
+
+- Detail: I-241: Learning: ServiceSD needsservice-specificrights;passingfileSDshape isnotvalidservicepermissionevidence. QueryServiceConfig pcbBytesNeeded onlydefinesinsufficient-bufferoutput;boundnativeallocation andstringsinstead ofassumingfilledsuccesssize. Statelessqueryfunction avoids artificialresourceowner whennativeoutputsareborrowedbuffers. Actualwrong-object SCMmanager query plusoriginalownerclose testsborrowedhandleboundary withoutopeningunrelatedservices. No newtest/buildfailurethisnode;alloriginalcommandsobserved. No skillchanges installed.
+- Covers: REQ-241
+
+## TASK241 add read-only original service installation inspection (gate: pass)
+
+- Timestamp: 2026-12-16T16:02:24+00:00
+- Delivered: Three nativequery/predicate/testfiles,separateCMakeadvapitarget andthreeappend-onlydocs;old32archive/new35context
+- Verified: source-only:pinnedstrictbuild/format0/nativeboundedConfig-Config2-SDsequence/serviceALLACCESS-SYBApolicy/no mutations orborrowedclose/separatetarget/old32CMakearchive/unrelatedbytes/old240238QAUNKNOWNexact/151links. fixture-only:original91528exit0/full12CTest0 reported1.30s/coordinator1.3787s/SKIP1314preserved,29config21SDcases20frees3actualinvalid/nonservicequeries/originalSCMmanagerclosedonce. Actualfreshservicepositive/SDcontrolpersistence/initializerauthority notexecuted;no remoteserviceopened. Alloriginalcommandsobserved.
+- Next: Exact11trackedfiles/secrets/index review andfocusedlocalTASK241commit,nopush. Then separatelyscoped nativeactualborrowedservicequery positive:exclusivelycreatefreshdedicateddisabledservice,originalSCMhandle/sourceimagecontext,knownexactserviceSD installation andreadback,QueryConfig/Config2/SD positive andwrongcommand/config/SD conflictnegative,no sourcepolicyrelaxation ifnativecontractdiffers. ServiceSIDTypeUNRESTRICTED initialnotleastprivilegeclaim;actualSDprotectedcontrol/defaultDACL persistence mustmeasure. No serviceStart/networkneededforthisdisabledprobe;originalSDrestore/SCMdeleteabsence/handlesandprotectedmaps toobservedresultorUNKNOWN. Old217227 and7228972296 notqueried/adopted. Thencomposefreshtrustedpackage/protectedimage/originalSCM/admittedroot/InstallerSession beforestatecreation;sourcepackagechoice notinventedcredential. Nativewrite-flush-releasefault/rollbackcrashreplay/IPCjournal/fullnetworkdeviceclientandmasterrequirements remainopen.
+- Covers: REQ-241
+
+### Verification - TASK241 add read-only original service installation inspection (gate: pass)
+
+- Timestamp: 2026-12-16T16:02:24+00:00
+- Verified: source-only:pinnedstrictbuild/format0/nativeboundedConfig-Config2-SDsequence/serviceALLACCESS-SYBApolicy/no mutations orborrowedclose/separatetarget/old32CMakearchive/unrelatedbytes/old240238QAUNKNOWNexact/151links. fixture-only:original91528exit0/full12CTest0 reported1.30s/coordinator1.3787s/SKIP1314preserved,29config21SDcases20frees3actualinvalid/nonservicequeries/originalSCMmanagerclosedonce. Actualfreshservicepositive/SDcontrolpersistence/initializerauthority notexecuted;no remoteserviceopened. Alloriginalcommandsobserved.
+- Covers: REQ-241
+
+### 2026-12-16T16:02:25+00:00 - checkpoint
+
+- Detail: TASK241 add read-only original service installation inspection: Three nativequery/predicate/testfiles,separateCMakeadvapitarget andthreeappend-onlydocs;old32archive/new35context; verified: source-only:pinnedstrictbuild/format0/nativeboundedConfig-Config2-SDsequence/serviceALLACCESS-SYBApolicy/no mutations orborrowedclose/separatetarget/old32CMakearchive/unrelatedbytes/old240238QAUNKNOWNexact/151links. fixture-only:original91528exit0/full12CTest0 reported1.30s/coordinator1.3787s/SKIP1314preserved,29config21SDcases20frees3actualinvalid/nonservicequeries/originalSCMmanagerclosedonce. Actualfreshservicepositive/SDcontrolpersistence/initializerauthority notexecuted;no remoteserviceopened. Alloriginalcommandsobserved.; gate: pass
+- Covers: REQ-241
 

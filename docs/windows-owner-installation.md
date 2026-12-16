@@ -521,3 +521,73 @@ license/payment agreement or shared-host cleanup occurred. Preserve every
 build/bundle/raw artifact; Git checkpoints alone cannot restore ignored data.
 Continue trusted initializer/service-image-root composition, native failure and
 crash/replay ownership, IPC/journal and the remaining full product requirements.
+
+
+## TASK241 read-only original service inspection
+
+`inspect_disabled_service` is an inactive read-only prerequisite for the trusted
+initializer. Its caller supplies an original borrowed service handle and the
+exact quoted command from an independently trusted pinned image. The function
+does not open a name, create/adopt/configure/start/delete a service, change an
+ACL, or close the borrowed handle. Passing these checks grants no ownership or
+initialization permission. Original exclusive creation, image/source/root trust,
+actual initializer identity and known writer retirement remain caller duties.
+
+The native query sequence is configuration, SID type, then actual owner/group/
+DACL. Each native success precedes interpretation; failure stops later queries.
+Fixed 8 KiB buffers bound configuration and descriptor queries. Configuration
+string pointers must be aligned, beyond the native header, wholly bounded and
+terminated within their original allocation. `pcbBytesNeeded` is not used as
+the successful returned size: QueryServiceConfig documents it for insufficient
+buffer failure. The expected command is bounded and quoted with no internal
+quotes, CR/LF or embedded NUL; comparison does not establish file provenance.
+
+Selected initial configuration is own-process, disabled, ERROR_NORMAL, tag0,
+no load group/dependencies, exact command and LocalSystem. SID type must be
+UNRESTRICTED, matching the existing tested initial service-SID route; this does
+not prove token membership or least privilege. Restricted service tokens remain
+a separate permission/behavior experiment. A disabled setting does not prove a
+process stopped or an old writer retired. No production service name is chosen.
+
+Service security uses service-specific SERVICE_ALL_ACCESS, not FILE_ALL_ACCESS.
+The selected installer-owned policy requires SYSTEM owner/group, protected
+self-relative DACL and exactly two plain allow ACEs: SYSTEM and built-in
+Administrators, each with SERVICE_ALL_ACCESS. Extra principals, generic/file
+masks, inheritance flags, duplicates, missing ACEs, null/empty DACLs and wrong
+owner/group refuse. SYSTEM and administrators remain outside the ordinary-user
+threat boundary; this is not privileged-peer isolation. Complete native SDs are
+the predicate's precondition, not arbitrary serialized descriptor bytes.
+
+This policy has native-structure evidence only. Its actual service-object
+descriptor/control-bit persistence, fresh-service positive query, permission
+installation timing and composed authorization still require native acceptance.
+It is not assumed that a default SCM DACL satisfies this stricter contract, and
+the reader never repairs one. See Microsoft [service access rights](https://learn.microsoft.com/en-us/windows/win32/services/service-security-and-access-rights),
+[configuration query](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-queryserviceconfigw)
+and [service security query](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-queryserviceobjectsecurity).
+
+Pinned MSVC 14.36.32532/compiler 19.36.32548.0/SDK 10.0.22621.0, C++20/static
+CRT and /W4 /WX build and format checks pass. All 12 standalone native CTests
+pass, reported 1.30 seconds (coordinator 1.38 seconds). The existing reparse
+privilege skip1314 remains. New evidence:29 configuration cases,21 native SD
+cases,20 original descriptor frees and three actual invalid/non-service handle
+query refusals. A read-only SC_MANAGER_CONNECT handle is queried as a wrong
+object type, then its original owner closes it once; no service is opened,
+enumerated or named. These are not positive service-object query results.
+
+The separate `owner_service_installation` static target links only advapi32;
+host, storage and MSI targets do not link it. Three new C++ files bring the native
+context to35; old32 input bytes are preserved with the old CMake archived before
+target/test additions. Other product files and old240/238 executed QA, UNKNOWN
+and raw evidence remain unchanged. Original build/CTest coordinator exits zero;
+logs and command results remain in `build/task241-plan`. Same-agent review,
+source-only and fixture-only evidence do not establish production installation.
+
+Next exercise the actual queries against a separately scoped exclusively created
+disabled service with its original handle, including wrong command/config/SD
+counterexamples and known scoped retirement. Then compose the trusted package,
+protected image, original SCM service and admitted root before state creation.
+No runtime initialization fallback or public initializer is introduced. Preserve
+old217/227 UNKNOWN,72289/72296 and all ignored bundle/build evidence. Native
+write/flush/release faults, rollback/crash/replay, IPC/journal and complete
+networking/device/client and remaining master requirements stay open.

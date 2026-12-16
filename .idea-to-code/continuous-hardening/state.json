@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T15:51:59+00:00",
+  "updated_at_utc": "2026-12-16T16:02:25+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1185-20261216153833",
-  "exploration_output_plan_revision": 1185,
-  "exploration_output_at_utc": "2026-12-16T15:38:33+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1189-20261216155537",
+  "exploration_output_plan_revision": 1189,
+  "exploration_output_at_utc": "2026-12-16T15:55:37+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1185-20261216153833",
-  "ready_task_output_plan_revision": 1185,
-  "ready_task_output_at_utc": "2026-12-16T15:38:33+00:00",
-  "current_focus": "MB4 trusted production service-image-root and fresh initialization composition",
-  "next_gate": "Actual necessary installer context component accepted;production authority andcompleteproduct remain required",
+  "ready_task_output_id": "continuous-hardening-r1189-20261216155537",
+  "ready_task_output_plan_revision": 1189,
+  "ready_task_output_at_utc": "2026-12-16T15:55:37+00:00",
+  "current_focus": "MB4 actual fresh disabled service SCM query and trusted initialization composition",
+  "next_gate": "Readonly native service prerequisite accepted with local negative/structure evidence;actualservicepositive/productionauthority/fullproduct remain required",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2865,6 +2865,18 @@
       "covers": [
         "REQ-240"
       ]
+    },
+    {
+      "name": "TASK241 add read-only original service installation inspection",
+      "timestamp_utc": "2026-12-16T16:02:24+00:00",
+      "event_sequence": 4236,
+      "delivered": "Three nativequery/predicate/testfiles,separateCMakeadvapitarget andthreeappend-onlydocs;old32archive/new35context",
+      "verified": "source-only:pinnedstrictbuild/format0/nativeboundedConfig-Config2-SDsequence/serviceALLACCESS-SYBApolicy/no mutations orborrowedclose/separatetarget/old32CMakearchive/unrelatedbytes/old240238QAUNKNOWNexact/151links. fixture-only:original91528exit0/full12CTest0 reported1.30s/coordinator1.3787s/SKIP1314preserved,29config21SDcases20frees3actualinvalid/nonservicequeries/originalSCMmanagerclosedonce. Actualfreshservicepositive/SDcontrolpersistence/initializerauthority notexecuted;no remoteserviceopened. Alloriginalcommandsobserved.",
+      "next": "Exact11trackedfiles/secrets/index review andfocusedlocalTASK241commit,nopush. Then separatelyscoped nativeactualborrowedservicequery positive:exclusivelycreatefreshdedicateddisabledservice,originalSCMhandle/sourceimagecontext,knownexactserviceSD installation andreadback,QueryConfig/Config2/SD positive andwrongcommand/config/SD conflictnegative,no sourcepolicyrelaxation ifnativecontractdiffers. ServiceSIDTypeUNRESTRICTED initialnotleastprivilegeclaim;actualSDprotectedcontrol/defaultDACL persistence mustmeasure. No serviceStart/networkneededforthisdisabledprobe;originalSDrestore/SCMdeleteabsence/handlesandprotectedmaps toobservedresultorUNKNOWN. Old217227 and7228972296 notqueried/adopted. Thencomposefreshtrustedpackage/protectedimage/originalSCM/admittedroot/InstallerSession beforestatecreation;sourcepackagechoice notinventedcredential. Nativewrite-flush-releasefault/rollbackcrashreplay/IPCjournal/fullnetworkdeviceclientandmasterrequirements remainopen.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-241"
+      ]
     }
   ],
   "blocks": [
@@ -4577,10 +4589,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T15:38:26+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-241",
+      "description": "Existing MB4/REQ235 production initializer prerequisite: read only original borrowedSC_HANDLE,QueryServiceConfig bounded8K,actualownprocess/disabled/errornormal/tag0/no dependencies-loadgroup/LocalSystem/exacttrustedquotedcommand;QueryServiceConfig2 actualUNRESTRICTEDSID initialpolicy;actualserviceSD exactprotectedSYSTEMowner-group withSystem+BuiltinAdmins SERVICE_ALL_ACCESS only,notfilemask. No newrights/servicecreation/ACLrewrite/ownershipbyname. Caller supplies trustedoriginalexclusivecreation/image/provenance/context;querysuccessnotauthority. Localactualinvalid/nonserviceSCMhandle refusal andnativeSD/configbounds fixtures/fullnative regressions;positiveoriginalservice query andcomposedinstaller remainpending.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T15:55:30+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1185,
-  "event_sequence": 4223,
+  "plan_revision": 1189,
+  "event_sequence": 4237,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8068,6 +8087,16 @@
           "REQ-240"
         ],
         "plan_revision": 1185
+      },
+      {
+        "timestamp_utc": "2026-12-16T15:55:36+00:00",
+        "event_sequence": 4226,
+        "role": "planner",
+        "evidence": "Planned TASK-241 implementation plan REQ-241 existingMB4/235 SCMconfiguration prerequisite after240actualMSIgate. Controlled Exploration no-fork/acceptance matrix/sevenfiles Implementation Quality Contract. SmallreadonlyborrowedoriginalSCM query/config-SDpredicates/fixed8K/specificservicerights/SystemAdminpolicy/disabledLocalSystemUNRESTRICTEDinitialconfig,notcreationauth. Actualinvalid/nonservicehandle andnativeSD/configboundsfixtures/full12CTest/old32archive. Same-agent execution;no servicewrites/productionnamespace oroldUNKNOWNqueries;positivefreshservice/compositionpending.",
+        "covers": [
+          "REQ-241"
+        ],
+        "plan_revision": 1189
       }
     ],
     "implementer": [
@@ -10713,6 +10742,16 @@
           "REQ-240"
         ],
         "plan_revision": 1185
+      },
+      {
+        "timestamp_utc": "2026-12-16T16:02:22+00:00",
+        "event_sequence": 4233,
+        "role": "implementer",
+        "evidence": "Implemented TASK-241 REQ-241 seven listedfiles under READY_TASK_OUTPUT_ID continuous-hardening-r1189-20261216155537 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1189-20261216155603. Three nativefiles/separateadvapi staticquery target/test plusappend-onlydocs. ActualborrowedSCM Config-Config2-ObjectSecurity earlyerror queries/fixed8KiB/nativepointers/quotedtrustedcommand/type-disabled-account-noDeps-tag/SIDpolicy/service-specificSD. No ownedoutputs,closeborrowedhandle/openbyname/mutations/hoststorageMSIlink. Original32CMakearchivedbeforetargetaddition/current35;unrelatedhistory unchanged. Same-agent executor.",
+        "covers": [
+          "REQ-241"
+        ],
+        "plan_revision": 1189
       }
     ],
     "validator": [
@@ -13147,6 +13186,16 @@
           "REQ-240"
         ],
         "plan_revision": 1185
+      },
+      {
+        "timestamp_utc": "2026-12-16T16:02:22+00:00",
+        "event_sequence": 4234,
+        "role": "validator",
+        "evidence": "Validated TASK-241 REQ-241 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/format0/callgraphactualquerybeforeconsumer/no openchangeclose/no filemask/separatetarget/old32archive/new35/old240238QAandUNKNOWN exact/151links. fixture-only:original91528exit0/all12CTest0 reported1.30s/coordinatormeasured1.3787s,oldreparseSKIP1314preserved. New29configcases/21nativeSDcases/20descriptorsfreed/3actualinvalidnonservicequeryrefusals/originalSC_MANAGER_CONNECT closedonce. No service opened/enumerated/named;actualpositiveConfig2/SDquery branches notexecuted. Alloriginallocalcommandsobserved/no remotetest.",
+        "covers": [
+          "REQ-241"
+        ],
+        "plan_revision": 1189
       }
     ],
     "reviewer": [
@@ -15551,6 +15600,16 @@
           "REQ-240"
         ],
         "plan_revision": 1185
+      },
+      {
+        "timestamp_utc": "2026-12-16T16:02:23+00:00",
+        "event_sequence": 4235,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-241 REQ-241 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller stateless readonlyfunction/fixedbuffers versus statefulresourceowner orinstallerframework. ActualAPI buffersborrowedoriginalhandle/no nativeallocations ->no newcleanupgraph. ServiceALL_ACCESS differsFILEALL_ACCESS;twoSystem/AdminfullaccessACE policyfitsdocumentedprivilegedboundary,notminimumrightsorhostileSystemisolation. Strictcontrol-bitpersistence/defaultSCMDACL/freshservicepositive explicitlyunverified untilnewnativefixture. QueryBytesNeeded onlyfailure perMicrosoft,notconsumedonsuccess;nativepointeralignment/bounds/termination beforestrings,ACEsizebeforemask/SID APIs. Exactquotedcommanddata notimageprovenance,configuredSIDType notactualtokenmembership,DISABLED notwriterretirement andquerysequence notatomic. LocalSD/configfixtures distinctfromactualservicepositive;old240238acceptedcontexts notchanged/rebound. No privilegechange/create/adopt/repair/namequery/hostactivation or unrelatedrefactor. CallerexclusivefreshSCM/image/root/source/context stillrequired;initializerauthority/faultrollbackcrash/IPC/fullclient pending.",
+        "covers": [
+          "REQ-241"
+        ],
+        "plan_revision": 1189
       }
     ],
     "closer": []
@@ -15558,22 +15617,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4213,
+  "exploration_output_event_sequence": 4227,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4214,
+  "ready_task_output_event_sequence": 4228,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1108-20261216062836",
-      "timestamp_utc": "2026-12-16T06:28:36+00:00",
-      "plan_revision": 1108,
-      "event_sequence": 3957,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-223"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1112-20261216064518",
       "timestamp_utc": "2026-12-16T06:45:18+00:00",
@@ -15782,15 +15830,26 @@
         "TASK-240"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1189-20261216155537",
+      "timestamp_utc": "2026-12-16T15:55:37+00:00",
+      "plan_revision": 1189,
+      "event_sequence": 4228,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-241"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-240",
-  "current_task_entered_at_utc": "2026-12-16T15:38:34+00:00",
-  "current_task_event_sequence": 4215,
-  "current_task_ready_output_id": "continuous-hardening-r1185-20261216153833",
+  "current_task_id": "TASK-241",
+  "current_task_entered_at_utc": "2026-12-16T15:55:39+00:00",
+  "current_task_event_sequence": 4229,
+  "current_task_ready_output_id": "continuous-hardening-r1189-20261216155537",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T15:51:59+00:00",
-  "current_task_closure_event_sequence": 4223,
+  "current_task_closed_at_utc": "2026-12-16T16:02:25+00:00",
+  "current_task_closure_event_sequence": 4237,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -18221,33 +18280,36 @@
       "event_sequence": 4223,
       "entry_event_sequence": 4215,
       "ready_task_output_id": "continuous-hardening-r1185-20261216153833"
+    },
+    {
+      "task_id": "TASK-241",
+      "status": "verified",
+      "reason": "checkpoint TASK241 add read-only original service installation inspection: Three nativequery/predicate/testfiles,separateCMakeadvapitarget andthreeappend-onlydocs;old32archive/new35context",
+      "next": "Exact11trackedfiles/secrets/index review andfocusedlocalTASK241commit,nopush. Then separatelyscoped nativeactualborrowedservicequery positive:exclusivelycreatefreshdedicateddisabledservice,originalSCMhandle/sourceimagecontext,knownexactserviceSD installation andreadback,QueryConfig/Config2/SD positive andwrongcommand/config/SD conflictnegative,no sourcepolicyrelaxation ifnativecontractdiffers. ServiceSIDTypeUNRESTRICTED initialnotleastprivilegeclaim;actualSDprotectedcontrol/defaultDACL persistence mustmeasure. No serviceStart/networkneededforthisdisabledprobe;originalSDrestore/SCMdeleteabsence/handlesandprotectedmaps toobservedresultorUNKNOWN. Old217227 and7228972296 notqueried/adopted. Thencomposefreshtrustedpackage/protectedimage/originalSCM/admittedroot/InstallerSession beforestatecreation;sourcepackagechoice notinventedcredential. Nativewrite-flush-releasefault/rollbackcrashreplay/IPCjournal/fullnetworkdeviceclientandmasterrequirements remainopen.",
+      "timestamp_utc": "2026-12-16T16:02:25+00:00",
+      "event_sequence": 4237,
+      "entry_event_sequence": 4229,
+      "ready_task_output_id": "continuous-hardening-r1189-20261216155537"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1185-20261216153900",
-  "pre_edit_plan_revision": 1185,
-  "pre_edit_at_utc": "2026-12-16T15:39:00+00:00",
-  "pre_edit_event_sequence": 4218,
-  "pre_edit_task_id": "TASK-240",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1189-20261216155603",
+  "pre_edit_plan_revision": 1189,
+  "pre_edit_at_utc": "2026-12-16T15:56:03+00:00",
+  "pre_edit_event_sequence": 4232,
+  "pre_edit_task_id": "TASK-241",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task240_installer_session.py",
-    ".idea-to-code/continuous-hardening/artifacts/task240-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task240-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task240-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task240-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task240-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task240-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task240-msi-probe.c",
-    ".idea-to-code/continuous-hardening/artifacts/task240-msi-client.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task240-msi-client.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task240-msi-package.py",
+    "clients/desktop/windows_service/service_installation.hpp",
+    "clients/desktop/windows_service/service_installation.cpp",
+    "clients/desktop/windows_service/service_installation_test.cpp",
+    "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1185-20261216153833",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1185-20261216153833",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1189-20261216155537",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1189-20261216155537",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -26813,6 +26875,26 @@
       "plan_revision": 1185,
       "event_sequence": 4218,
       "at_utc": "2026-12-16T15:39:00+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1189-20261216155603",
+      "task_id": "TASK-241",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/service_installation.hpp",
+        "clients/desktop/windows_service/service_installation.cpp",
+        "clients/desktop/windows_service/service_installation_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1189-20261216155537",
+      "exploration_output_id": "continuous-hardening-explore-r1189-20261216155537",
+      "visible_output_id": "continuous-hardening-visible-r1189-20261216155601",
+      "plan_revision": 1189,
+      "event_sequence": 4232,
+      "at_utc": "2026-12-16T15:56:03+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -34958,6 +35040,25 @@
       "exploration_output_id": "continuous-hardening-explore-r1185-20261216153833",
       "event_sequence": 4217,
       "acquired_at_utc": "2026-12-16T15:38:59+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1189-20261216155602",
+      "owner": "agent",
+      "task_id": "TASK-241",
+      "files": [
+        "clients/desktop/windows_service/service_installation.hpp",
+        "clients/desktop/windows_service/service_installation.cpp",
+        "clients/desktop/windows_service/service_installation_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1189,
+      "ready_task_output_id": "continuous-hardening-r1189-20261216155537",
+      "exploration_output_id": "continuous-hardening-explore-r1189-20261216155537",
+      "event_sequence": 4231,
+      "acquired_at_utc": "2026-12-16T15:56:02+00:00"
     }
   ],
   "delegation_records": [
@@ -36676,6 +36777,16 @@
       "plan_revision": 1181,
       "event_sequence": 4210,
       "recorded_at_utc": "2026-12-16T15:38:25+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1185-20261216155529",
+      "classification": "new-related-scope",
+      "summary": "TASK241 original disabled service configuration inspection",
+      "rationale": "Existing235 requires actual SCM config/SD beforeinitializer composition;file218 ACL policy cannot apply service-specific rights.240 onlyactualMSIcontext notserviceauthority.",
+      "action": "Seven listed product/test/docs files. Small inactive readonly query of borrowedoriginalservice handle andtrusted exactbinarycommand;boundedactualconfig/SID/SD checks,neverOpenService/create/change/adopt. Localnative invalid/nonservicehandle andnativeSD/config fixtures,12CTest/docs/review/localcommit;no remoteactivation.",
+      "plan_revision": 1185,
+      "event_sequence": 4224,
+      "recorded_at_utc": "2026-12-16T15:55:29+00:00"
     }
   ],
   "scope_override_records": [
@@ -37591,7 +37702,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1185-20261216153858",
+  "visible_output_id": "continuous-hardening-visible-r1189-20261216155601",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -41484,6 +41595,20 @@
       "at_utc": "2026-12-16T15:38:58+00:00",
       "assistant_body_sha256": "cad080375428ec74f367a041e340bf5c41f31b811d1f245a97865a7597d6a32a",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1189-20261216155601",
+      "task_id": "TASK-241",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1189-20261216155537",
+      "exploration_output_id": "continuous-hardening-explore-r1189-20261216155537",
+      "plan_revision": 1189,
+      "event_sequence": 4230,
+      "at_utc": "2026-12-16T15:56:01+00:00",
+      "assistant_body_sha256": "74aaecee5fa21ca3aa7e240adbb57b2ab1eb004c7dc0213042ff94a1ae55b29a",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -41791,9 +41916,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T15:38:30+00:00",
-  "master_backlog_plan_revision": 1185,
-  "master_backlog_event_sequence": 4211,
+  "master_backlog_synced_at_utc": "2026-12-16T15:55:34+00:00",
+  "master_backlog_plan_revision": 1189,
+  "master_backlog_event_sequence": 4225,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -44369,6 +44494,17 @@
         "REQ-240"
       ],
       "plan_revision": 1185
+    },
+    {
+      "timestamp_utc": "2026-12-16T16:02:24+00:00",
+      "id": "I-241",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: ServiceSD needsservice-specificrights;passingfileSDshape isnotvalidservicepermissionevidence. QueryServiceConfig pcbBytesNeeded onlydefinesinsufficient-bufferoutput;boundnativeallocation andstringsinstead ofassumingfilledsuccesssize. Statelessqueryfunction avoids artificialresourceowner whennativeoutputsareborrowedbuffers. Actualwrong-object SCMmanager query plusoriginalownerclose testsborrowedhandleboundary withoutopeningunrelatedservices. No newtest/buildfailurethisnode;alloriginalcommandsobserved. No skillchanges installed.",
+      "covers": [
+        "REQ-241"
+      ],
+      "plan_revision": 1189
     }
   ],
   "pending_plan_update_sections": [],
@@ -44906,8 +45042,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "e356448ac324dcf0e18f616547ac6c56d5400148322318a2e174f1982b4c85b1",
-  "ready_task_output_plan_fingerprint": "e356448ac324dcf0e18f616547ac6c56d5400148322318a2e174f1982b4c85b1",
+  "exploration_output_plan_fingerprint": "cce4fd69741165aea8f758bd2261941b75160b5492fe57a6434177b0a7eb25fa",
+  "ready_task_output_plan_fingerprint": "cce4fd69741165aea8f758bd2261941b75160b5492fe57a6434177b0a7eb25fa",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
