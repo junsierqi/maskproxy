@@ -1241,3 +1241,102 @@ release/package and MSI/original-service authority before protected state
 creation. This fixture does not cover native release faults, continuous ACL
 changes, rollback/write/flush failure, crash/replay, IPC/journal or full clients.
 The remaining master requirements stay open.
+
+## TASK252 original OS image ancestor capability
+
+TASK252 adds inactive InstallationImageRoot, privately composing StorageRoot
+inspect-only OS ancestors, the fixed existing ProgramFiles/MaskProxy directory
+and the exact TASK250 protected image gate. The binary leaf is
+maskproxy-owner.exe, following the existing241 configuration example. The
+MaskProxyOwner data leaf is separate. This path contract is not ownership of
+an existing directory or an active service. MaskProxyOwnerV1 remains a candidate;
+no production service was installed or started.
+
+The wrapper retains original OS ancestors, uses FILE_OPEN/no delete sharing for
+the fixed binary directory, then enforces actual directory/file-SD-before-content.
+It checks same volume, distinct directory identity and the original ProgramFiles
+identity again. Before admission, a bounded GetFinalPathNameByHandleW query and
+ordinal comparison bind the generated quoted DOS command to the original file's
+actual normalized name. There is no path reopen, caller path/provider, ACL
+repair, creation, write, SCM or execution API.
+See [GetFinalPathNameByHandleW](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getfinalpathnamebyhandlew).
+
+Only an admitted owner publishes its borrowed file, record and command.
+The bounded formatting helper is lexical only, using complete non-overlapping
+buffers. Explicit close retires image/descriptor owners, binary directory and
+OS ancestors in order; child uncertainty retains the remaining chain. No
+destructor retry or mutable child is exposed. The caller still authenticates
+the release digest. This point-in-time context is not continuous ACL/DOS-device
+mapping protection, package authentication or permission to initialize storage.
+
+All42 prior native inputs were copied byte-exact; CMake is the only changed old
+input, other41 remain exact, and three new files form context45. The host is
+unlinked. The first strict build failed C4456/WX for a shadowed query-error local;
+only its name changed. Original source45/build/logs remain preserved. Final
+pinned MSVC14.36.32532/SDK10.0.22621.0 C++20 /W4 /WX/static CRT build and all15
+CTests pass (1.86s reported). New tests cover37 command formats and2 actual
+state/impersonation refusals, one original token close and observed no-thread
+restoration. They never open/create the fixed image directory. Older object and
+image reparse1314 skips remain explicit.
+
+Nine new private QA sources reuse the accepted251 original SYSTEM service/
+storage/independent-reader/raw-log owner. New848-byte version5 proof retains
+old688 bytes and appends four eight-word root cases plus eight aggregate words.
+It records original ancestor depth, actual hash/bytes, total HANDLE closes/SD
+frees, publication and explicit close; original exclusive directory creation
+records native0/completion0/FILE_CREATED2 before assertions.
+
+The SYSTEM fixture first exclusively FILE_CREATEs fixed MaskProxy from the
+original ProgramFiles bootstrap handle. A collision refuses before product
+reads of any existing image folder; no adoption/repair/preexisting deletion.
+The original creator deliberately lacks DELETE, allowing coexistence with
+the product's no-DELETE-share pin. A separate original-ID-checked directory
+deletion handle is used after all product owners close. File content is the
+independent abc/SHA256 vector, not a PE/authenticated-release claim.
+
+Actual cohort task252-storage-f25ade24c5 passed:
+
+| Composite case | Result | Ancestor depth | Hash/bytes | HANDLE closes | SD frees |
+| --- | --- | --- | --- | --- | --- |
+| Owned directory, missing image | 2; refused | 2 | 0/0 | 3 | 3 |
+| Protected image/exact original command and IDs | 0; published | 2 | 1/3 | 4 | 4 |
+| Wrong digest | 13; refused | 2 | 1/3 | 4 | 4 |
+| Actual self-impersonation | 1346; refused before paths | 0 | 0/0 | 1 | 0 |
+
+All four owners close then refuse reopen, totaling12 HANDLE closes/11 SD frees.
+Only the positive publishes. The original thread reverts once and observes
+ERROR_NO_TOKEN before protected I/O; uncertain thread context also blocks
+diagnostic-file I/O. The fixture's fixed directory/file have4 QA closes and2
+known removals. Original IDs precede deletion; explicit readonly path-absence2
+checks follow file/directory closure before removal counters/outer retirement.
+Source review added these because the fixed directory is outside the old
+private anchor. The earlier passing QA build and receipt remain archived.
+
+Old eight image-object cases and14 restricted deny5 probes (including two
+held-parent-relative image attempts) pass again. Original service/process/
+thread/SCM and three outer Jobs plus the independent reader child Job retire
+before117 reverse-order protection pins; six old snapshots match. Original
+coordinator11096 exits0 and its log closes. The4121-byte actor stream in3 writes
+is saved before parsing/child release, fsynced, closed, hash-read back and
+downloaded identically; its four frames match the receipt.
+
+Format/lint and13 QA tests pass, including actual generated-worker imports/
+decoder and new root-word mutations. There are252 rejected mutations of actual
+image/root/access/resource/log/Job receipts. Original per-image262144/three-image
+aggregate/RPC/output caps,8s/15s/90s budgets and256MiB reserve remain unchanged.
+Native45/source142/SDK96/package98 and historical QA match. All started original
+commands/coordinators have observed results and closed logs.
+
+Evidence remains under build/task252-plan, separate native build directories
+and ignored active-bundle task252 artifacts/cohort. Raw/executable evidence is
+not Git content. First failed native build and both pre-remote QA builds are
+distinct; no executed remote cohort was rebound/retried. Old UNKNOWN contexts,
+WFP72289/72296 and logs remain protected. No reboot/network change/push occurred.
+
+Next inspect old entry/host and packaging contracts before binding trusted
+packaged release inputs, a new fixed disabled original service and installer-owned
+fresh state/receipt. Keep runtime existing-only and preserve the old host/
+UNKNOWN namespace. Initializer authority, native release/write/flush faults,
+rollback/crash/replay, IPC/journal and full clients remain unimplemented here.
+
+TASK252 workflow chronology correction (F-252-2): D2523 design clarification advanced plan1232 to1233, but the task gate was not refreshed before subsequent QA/docs edits. Closeout correctly rejected the stale role record. Original gates, tests, sources and logs remain timestamped as executed; no retrospective gate approval is claimed. Current Planner/READY/display/lease/pre-edit are now refreshed at revision1233. Same-agent source/receipt review reconfirms the unchanged native45 and original actual11096 evidence; this correction adds documentation only and does not rerun or rebind the native cohort. See the ledger for both the gap and corrected closeout.

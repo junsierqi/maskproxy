@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 production image ancestor and initializer composition
-- Next gate: REQ251 actualSYSTEMobject gate fixture accepted;productionauthority/releasefault/crash/fullproductopen
+- Current focus: MB4 trusted release and installer-owned service/state composition
+- Next gate: REQ252 originalOSimagecapability actualSYSTEM accepted;productioninitializer/releasefault/crash/fullproductopen
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-251 REQ-251 MB4 actualSYSTEMcomponent acceptance requirements acceptance matrix/controlled no-fork and Implementation Quality Contract. NineprivateQA/three docs; frozen42context plus142/SDK96/pkg98. task237 native original SYSTEM/SCM/child owner andtask245 rawlog inspected; eight imagecases/688v4 wire/heldparent restricted relativeopens,exact20productcodeheaders. qa_task251_image_system.py --self-test/CMake strictbuild/native receipt negatives/originalgraph,capsunchanged. No productionauth/releasefault/crash/fullclients scope. | REQ-251 |
-| Implementer | Implemented TASK-251 REQ-251 nineprivateQA/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1228-20261216194659 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1228-20261216194728. Fresh251 cloneofmature237owner/688v4wire/eightisolatedSystemAdmin imagecases exact249250/heldparent-relative restrictedopens/preowned deletion slots/originalIDs. RawLog preopen/chunks-before-policy/fsync-close-readback beforechildclose/parse;20productcompiled/native42frozen. CorrectedQA SDKhardlinkAPI/modelversion/receiptfield;explicitsame dependency bootstrap addressesbeforemainimport-onlyfailure. Everyoriginalfailure/build/log retained;no oldcontextrebind/productedit/privilegechange. | REQ-251 |
-| Validator | Validated TASK-251 REQ-251 source-only exact42/142/SDK96/pkg98/historicalQA/strictMSVC14.36.32532SDK10.0.22621C++20W4WXstaticbuild/format/lint/generatedactualimports/raworder/oldcaps. fixture-only12localtests/onefreshprimarySYSTEM/noThreadactual8cases/14deny5 including2heldparentNt-relative readwrite/12queriedSDfrees5imagecloses/5constructionfrees24QAcloses16removals. Original3412exit0/logclosed;raw3481bytes2writes/fourframes/fsync-close-hash-readback/downloadexact;wholeoriginalSCMprocess/thread/3outerJobs/childJob before117pins6oldmaps. actual_review.py172actualreceiptmutationsreject. Original31052import-onlyexit1/logclosed/zeroSSH-RPC-native;firstactualcohort4727e886df separate/no rebind. Otherlocalcompiler/model/preflightfailures observed/preserved. No authenticatedrelease/productioninitializer/releasefault/crash/fullclient proof. | REQ-251 |
-| Reviewer | Reviewed TASK-251 REQ-251 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative:smallQAextensionofaccepted237originalowner ratherthannewserviceframework oroldcohortreplay;exact product42unmodified. Relativefileprobes useheldoriginalimageparent,soancestorpathdenialcannotexplainnew2results. Actual688v4 producer/parser plusstrictcasequery/hash/free/closecounts,knownoriginalIDcleanup/nativegraph/raw-before-policy and172actualrefusals supportboundedSYSTEMcomponentonly. WrongSDnohash/inheritedmarkerpreserved/abcindependentnotreleasePEauth. FixedbadQA API/version/receiptkey;import-onlydependencydiagnosis usesexplicitexistingpath/no installorPATHfallback. AlloldUNKNOWN/failuresraws/caps/historypreserved;prodOSancestor/release/package/MSI-servicefreshstatecomposition/faultcrash/IPC/fullclients pending. | REQ-251 |
+| Planner | Planned current TASK-252 REQ-252 revision1233 implementation plan and requirements acceptance matrix/Implementation Quality Contract. D2523 clarifies same16file scope/848v5 original-nativecreationstatus/4QAcloses and noDELETEcreator/onceThreadRestore,notnewproductsemantics. Source-grounded originalStorageRoot/250gate/241command/251owner; installation_image_root_test.cpp/15CTest andqa_task252_image_root.py --self-test/actual4root+8image/14deny/SCMJob117pins6maps/caps. F2522 recordsmissedgate refresh honestly;currentrefresh doesnotbackdateapproval orrerunnative. Existing45/142/96/98/raws acceptedfacts subjecttosame-agentfinalrecheck. | REQ-252 |
+| Implementer | Implemented TASK-252 REQ-252 originalOSimage wrapper/QA in original r1232 scope; reconciled current docs under READY_TASK_OUTPUT_ID continuous-hardening-r1233-20261216203621 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1233-20261216203706. F2522 explicitly preserves chronology: D2523 advancedplan1233 withoutgate refresh beforecontinuedQA/docs;no retrospectiveapproval. CurrentPlanner/READY/visible/lease/pre-edit nowgenuine beforedocumentationcorrection. Native45/source142SDK96pkg98/QAinputs unchangedfrom actual11096/testevidence. installation_image_root.hpp/.cpp/_test.cpp/CMake/three docs/nineQA asplanned; fixedreadonlyoriginalchain/SD/hash/name/close/848v5freshfixture. Allfailurelogs/builds retained. | REQ-252 |
+| Validator | Validated TASK-252 REQ-252 source-only frozen45/old42archive41unchanged/142SDK96pkg98/old251QA/strictpinnedC++20W4WXstaticbuild/formatlint/callorder/actualgeneratedimports/caps. fixture-only15CTest0/1.86s/37format2native/oldobject-image1314SKIPs explicit;13QA tests. ActualSYSTEM4root errors2-0-13-1346/12HANDLEcloses11SDfrees/exactcommand-originalIDs/threadrestore;fresh dir-file4QAcloses2removals+absence2. Old8imagecases14deny5pass. Original11096exit0/logclosed/raw4121bytes3writes4frames/hashdownloadsame/wholeSCM3outerJobschildJob before117pins6maps. actual_review.py252actualreceiptmutationsreject;firstC4456/pre-absencepassingQA sources retained/alloriginalresultsobserved. No package-release/initializer/fault/crash/fullclient proof. | REQ-252 |
+| Reviewer | Reviewed TASK-252 REQ-252 F2522 staleplan-gate gap preserved/current1233refresh genuine/notbackdated; unchanged45actualevidence rechecked under currentgate. Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: reuseprivateStorageRoot+250owner ratherthanconfigurablepath/provider/duplicatedancestry. Commandformat lexicalonly;admittedcommand originalnormalizedDOSname-bound,notcontinuousmappingguarantee. Productexisting-only;actualSYSTEM firstexclusivefixedMaskProxyCreate/collisionrefusesbeforeexistingread/noDELETEcreator/separateoriginalIDdelete. Reviewaddedfile-dirabsence2 beforecounts/pins becauseoutsideoldanchor;passingpreremotebuildretained/rebuilt. Threadrestore/diagnosticguard/child-parentUNKNOWN/45-142-96-98/caps/oldUNKNOWN preserved. Actual4root+8image/252negative receipts/wholeSCMJob117pins6maps supportboundedcapabilityonly;release/package/newservice/initializer/faultcrash/IPC/fullclients pending. | REQ-252 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23374,4 +23374,140 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK251 accept actual SYSTEM image object gate fixture: FreshprivateSYSTEMimage8cases/heldparent2relativeprobes/688v4nativewire/rawlogbeforepolicy/three docs;product42unchanged; verified: source-only strictpinnedC++20W4WXstaticbuild/formatlint/source42-142-SDK96-pkg98/historicalQA/oldcaps. fixture-only12localtests/actualSYSTEM8cases14deny5/12querySDfrees5imagecloses/5constructionfrees24QAcloses16removals;original3412exit0/logclosed/raw3481bytes2writes/fourframes/downloadhashsame/wholeSCM3outerJobschildJob before117reversepins6oldmaps.172actualreceiptnegativesreject. Original31052import-onlyexit1/logclosed/zeroSSHnative diagnosedexplicitdependencycontext;localreceiptkey/compileAPI/modelABI failurespreserved,no retroaccept. No release/initializer/crash/fullclientclaim.; gate: pass
 - Covers: REQ-251
+
+### 2026-12-16T20:13:08+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1228-20261216201308: new-related-scope TASK252 MB4 original OS ancestor and fixed image context composition
+
+### 2026-12-16T20:13:09+00:00 - requirement-add
+
+- Detail: REQ-252: MB4 REQ235/249/250/251 missing productionoriginalancestor capability: inactive InstallationImageRoot opensactualOSProgramFiles originalStorageRoot inspect chain,existing fixedMaskProxy directory andfixedimage through250SD-before-content,comparesoriginalIDs/volume,privately retainsallowners andpublishesrecord/quotedcommand onlywhileadmitted. No callerpath/policycallback/create/ACLrepair/SCM/execute/initializerpermission. FixedbinaryleafMaskProxy follows241configsample,distinctfromexistingMaskProxyOwnerdata;notownershipofexistingimagefolder. Pureboundedcommandformatpositive-negative/native15CTest plusfreshSYSTEM4compositioncases(missingfile,positive,wrongdigest,actualimpersonationrefusal),old8imagecases/restrictedrelativeprobes andoriginalownedgraph. QAfirstexclusivelycreatesfixedbinarydirorrefusescollisionwithoutadoption;cleanuporiginalIDs/knownchildreleasebeforeancestor. Exactnew45context,142SDK96pkg98/oldUNKNOWN/caps preserved. Releaseauth/MSI-service-statecomposition/fault/crash/fullclients remainopen.
+- Covers: REQ-252
+
+### 2026-12-16T20:13:09+00:00 - record-D
+
+- Detail: D-252-1: Code-grounded directory decision: inactive readonly binarycontext usesfixed ProgramFiles/MaskProxy/maskproxy-owner.exe,matchingexisting241testcommand. Fixeddata MaskProxyOwner remainsunchanged/separate;no prodservice name activated/reserved (MaskProxyOwnerV1 remainscandidate). Pureformathelper onlyformatsvalidatedProgramFiles lexicaldata,notOSadmission/auth. ContextprivatelyopensoriginalOSchain/existingbinarydir/image;onlyadmittedownerpublishestrustedcomparisoncommand. SYSTEMQA mustfirstexclusiveFILE_CREATEfixedMaskProxy fromadmittedProgramFiles bootstrap;collisionrefusesbeforeanyexistingbinaryfolderread,neveradopts/repairs/removespreexistingobjects. Thisisexplicitisolatedtestmachineoperation ofprovenfreshimageDATAonly/noexecution/service/state. Whole release/packageinitializer/fault/crash stillseparate.
+- Covers: REQ-252
+
+### 2026-12-16T20:13:14+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T20:13:15+00:00 - role-planner
+
+- Detail: Planned TASK-252 REQ-252 MB4 originalOSimagecapability requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. Read StorageRoot originalNtchain,250gate,241trustedcommand/sampleMaskProxy and251actualowner/rawlogs. Sixteenpaths/privatecomposition/fixedbinaryMaskProxy/dataMaskProxyOwnerseparate,old42snapshot41unchanged/new45. installation_image_root_test.cpp/15CTest andqa_task252_image_root.py --self-test/strictnative22product/848v5/actualSYSTEM4root+8image/heldparent14deny/SCMwholeJobs117pins6maps. FreshfixedimageQAexclusivecreatebeforeanyexistingread/collisionrefusal/knownoriginalIDcleanup,source142SDK96pkg98/caps/oldUNKNOWN preserved. No initializerauth/releasefault/crash/fullclient scope.
+- Covers: REQ-252
+
+### 2026-12-16T20:13:16+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1232-20261216201316
+
+### 2026-12-16T20:13:18+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-252; ready_output=continuous-hardening-r1232-20261216201316
+
+### 2026-12-16T20:13:49+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1232-20261216201349 for TASK-252
+
+### 2026-12-16T20:13:50+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1232-20261216201350: agent owns TASK-252
+
+### 2026-12-16T20:13:51+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1232-20261216201351 for TASK-252
+
+### 2026-12-16T20:16:31+00:00 - record-D
+
+- Detail: D-252-2: Within originalimage-command composition, query original admitted file GetFinalPathNameByHandleW normalized DOS name and compare bounded actual name to derived quoted command before publishing admission. Reject non-DOS or disagreement; no path reopen/callback/permission change. This is point-in-time original HANDLE name evidence, not continuous DOS mapping/ACL protection. PrivateRoot stillauthenticatesancestorchain and250gate before thisquery. ActualSYSTEMQA additionally compares originalIDs/exactcommand; commandformatter remains lexical-only.
+- Covers: REQ-252
+
+### 2026-12-16T20:19:07+00:00 - record-F
+
+- Detail: F-252-1: First strict45 build exits1 after63.428s: neworiginal-file-name query used local error variable hiding prior error, C4456/WX2220. Preserve first-local exact45inputs/logs/native-first-build. Rename query_error only;W4WX unchanged/no policyrelaxation. CTest notstarted. Original60623 observedexit1;notnativeSYSTEMrun.
+- Covers: REQ-252
+
+### 2026-12-16T20:19:07+00:00 - record-D
+
+- Detail: D-252-3: TASK252 QA ABI clarification before execution: same848v5 size andfour8wordrootcases. Extra8root aggregatewords are completed/createddir/createdfile/removed/QAhandlecloses/native_status/completion_status/information. SuccessfulexclusivefixedMaskProxycreation expects0/0/FILE_CREATED2;statusfacts saved before assertion alsoonfailure. QAroot originalcreationhandle deliberately requestsnoDELETE so productionNoDeleteShare image-directoryopen doesnotconflict;cleanup usesseparateoriginal-IDchecked directoryDELETEslot afterallproductownersclose,thus4QAhandlecloses(not earlier3). WholeoriginalProgramFiles retained. Actualself-impersonationcase alwaysattempts itsownonceRevert/noThread verification;diagnosticfile I/O blockedifthreadcontextunknown. TheseareexplicitQAownership/observationdetails,notproductauthorityornewscope.
+- Covers: REQ-252
+
+### 2026-12-16T20:26:31+00:00 - record-D
+
+- Detail: D-252-4: Pre-native scope review: fixedbinaryimagefolder liesoutside oldprivateQAanchor,so deletingownedoriginalhandles alone mustnot imply namedabsence. AfterknownfileDelete/close requireGetFileAttributesW fixedownedimagepath absence2 beforefile-removalcount;afterknownDirDeleteandbothoriginaldircloses requirefixeddirabsence2 beforedir-removalcount. No namedadoption/cleanup orretries;failure preservesUNKNOWN andblocks oldanchor/pins. FirstQA strictbuild/13tests pass,source-build-record retained;explicit preremote rebuild archivesit. Native45product unchanged and15CTest passhistoricalvalid.
+- Covers: REQ-252
+
+### 2026-12-16T20:36:16+00:00 - record-F
+
+- Detail: F-252-2: Closeout role gate rejects Implementer: D2523 designclarification advancedplanrevision1232->1233 but Planner/READY/pre-edit were not refreshed before continuedQA/doc work. Original gates r1232 are genuine,notrewritten; original251scopefiles/tests/nativefacts unchanged and actual252results remain evidence,notretroactiveworkflowapproval. Preserve failedrole step/local stage-check521 snapshot; unstageexact11files beforeledgerrepair. Refresh currentPlanner/READY/visible/lease/pre-edit now before anyfurthertrackedfile edits;laterroleevidence muststate reconciliation/no backdating. No product/assertion/cap/oldresource changes needed.
+- Covers: REQ-252
+
+### 2026-12-16T20:36:18+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T20:36:20+00:00 - role-planner
+
+- Detail: Planned current TASK-252 REQ-252 revision1233 implementation plan and requirements acceptance matrix/Implementation Quality Contract. D2523 clarifies same16file scope/848v5 original-nativecreationstatus/4QAcloses and noDELETEcreator/onceThreadRestore,notnewproductsemantics. Source-grounded originalStorageRoot/250gate/241command/251owner; installation_image_root_test.cpp/15CTest andqa_task252_image_root.py --self-test/actual4root+8image/14deny/SCMJob117pins6maps/caps. F2522 recordsmissedgate refresh honestly;currentrefresh doesnotbackdateapproval orrerunnative. Existing45/142/96/98/raws acceptedfacts subjecttosame-agentfinalrecheck.
+- Covers: REQ-252
+
+### 2026-12-16T20:36:21+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1233-20261216203621
+
+### 2026-12-16T20:36:23+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-252; ready_output=continuous-hardening-r1233-20261216203621
+
+### 2026-12-16T20:37:03+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1233-20261216203703 for TASK-252
+
+### 2026-12-16T20:37:05+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1233-20261216203705: agent owns TASK-252
+
+### 2026-12-16T20:37:06+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1233-20261216203706 for TASK-252
+
+### 2026-12-16T20:38:47+00:00 - role-implementer
+
+- Detail: Implemented TASK-252 REQ-252 originalOSimage wrapper/QA in original r1232 scope; reconciled current docs under READY_TASK_OUTPUT_ID continuous-hardening-r1233-20261216203621 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1233-20261216203706. F2522 explicitly preserves chronology: D2523 advancedplan1233 withoutgate refresh beforecontinuedQA/docs;no retrospectiveapproval. CurrentPlanner/READY/visible/lease/pre-edit nowgenuine beforedocumentationcorrection. Native45/source142SDK96pkg98/QAinputs unchangedfrom actual11096/testevidence. installation_image_root.hpp/.cpp/_test.cpp/CMake/three docs/nineQA asplanned; fixedreadonlyoriginalchain/SD/hash/name/close/848v5freshfixture. Allfailurelogs/builds retained.
+- Covers: REQ-252
+
+### 2026-12-16T20:38:47+00:00 - role-validator
+
+- Detail: Validated TASK-252 REQ-252 source-only frozen45/old42archive41unchanged/142SDK96pkg98/old251QA/strictpinnedC++20W4WXstaticbuild/formatlint/callorder/actualgeneratedimports/caps. fixture-only15CTest0/1.86s/37format2native/oldobject-image1314SKIPs explicit;13QA tests. ActualSYSTEM4root errors2-0-13-1346/12HANDLEcloses11SDfrees/exactcommand-originalIDs/threadrestore;fresh dir-file4QAcloses2removals+absence2. Old8imagecases14deny5pass. Original11096exit0/logclosed/raw4121bytes3writes4frames/hashdownloadsame/wholeSCM3outerJobschildJob before117pins6maps. actual_review.py252actualreceiptmutationsreject;firstC4456/pre-absencepassingQA sources retained/alloriginalresultsobserved. No package-release/initializer/fault/crash/fullclient proof.
+- Covers: REQ-252
+
+### 2026-12-16T20:38:48+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-252 REQ-252 F2522 staleplan-gate gap preserved/current1233refresh genuine/notbackdated; unchanged45actualevidence rechecked under currentgate. Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: reuseprivateStorageRoot+250owner ratherthanconfigurablepath/provider/duplicatedancestry. Commandformat lexicalonly;admittedcommand originalnormalizedDOSname-bound,notcontinuousmappingguarantee. Productexisting-only;actualSYSTEM firstexclusivefixedMaskProxyCreate/collisionrefusesbeforeexistingread/noDELETEcreator/separateoriginalIDdelete. Reviewaddedfile-dirabsence2 beforecounts/pins becauseoutsideoldanchor;passingpreremotebuildretained/rebuilt. Threadrestore/diagnosticguard/child-parentUNKNOWN/45-142-96-98/caps/oldUNKNOWN preserved. Actual4root+8image/252negative receipts/wholeSCMJob117pins6maps supportboundedcapabilityonly;release/package/newservice/initializer/faultcrash/IPC/fullclients pending.
+- Covers: REQ-252
+
+### 2026-12-16T20:38:49+00:00 - record-I
+
+- Detail: I-252: Learning: design append can advance planrevision; immediately refresh Planner/READY/visible/lease/pre-edit before morefileedits. F2522 missedthis,recordedchronology/no backdate/currentreconciliation. QAcreatorDELETE conflictswithproductionNoDeleteShare despitecorrectACL;useminimalcreator andseparateIDcheckeddeleteslotafterchildretirement. DataoutsideoldQAanchor needsownactualabsencechecks beforeclosureclaim;addedatreview/preremotebuildarchived,notcaprelaxation. Commandformat lexicalonly;queryoriginalfilename beforepublication. C4456executionmistake fixedwithoutloweringW4WX. Native45/13QA/actual4root+8image boundednotinitializerauth. No skillchangesinstalled.
+- Covers: REQ-252
+
+## TASK252 accept original OS image ancestor capability (gate: pass)
+
+- Timestamp: 2026-12-16T20:38:49+00:00
+- Delivered: InactiveprivateStorageRoot-fixedimage/nameboundcommand/onceclose+CMake/three docs,new45/fresh848v5SYSTEMQA
+- Verified: source-only strictpinnedC++20W4WXstatic/formatlint/old42snapshot41unchanged/new45/142SDK96pkg98/oldQA/caps. fixture-only15CTest0/1.86s/37format2native/oldreparse1314SKIPs explicit;13QA/actualSYSTEM4root+8image14deny5/12compositeHANDLEcloses11SDfrees/fixedfresh dir-file4QAcloses2removals+absence2/threadrestore. Original11096exit0/logclosed/raw4121bytes3writes4frames/hashdownloadsame/wholeSCM3outerJobschildJob before117pins6maps;252actualreceiptmutationsreject. FirstC4456/pre-absencepassingQA archived/alloriginalresultsobserved;F2522workflowgap preserved/current1233gate-docsreconciliation notbackdated. No release/package/initializer/faultcrash/fullclientclaim.
+- Next: Inspectexact11tracked native-build-doc-ledger/nineignoredQAhashes/secret/indexbytecheck/localcommitnopush. Then TASK253 MB4 trustedpackaged release/newfixeddisabledoriginalservice/installer-ownedfreshstate composition: inspectservice_entry/service_host/packaging first becauseold215hostexpectslegacyMaskProxyOwner andmuststaybyte-exact/UNKNOWN;neverpointnewserviceatwrongoldentryoractivateincompletehost. UsematureMSI/approvedartifactinputs;digestauthnotclientpath/config/marker-only. Keepnewservice disabled/no startuntilpackage/store/initializerretirement verified;runtimeexisting-only. Continue nativefault/rollback/writeflush/release/crashreplay/IPCjournal/fullWindowsLinuxclients/remainingmaster. Preserve252allrawbuilds/251importfailure/247outer114/246243217227UNKNOWN/7228972296. No reboot/oldnamespaceadoption.
+- Covers: REQ-252
+
+### Verification - TASK252 accept original OS image ancestor capability (gate: pass)
+
+- Timestamp: 2026-12-16T20:38:49+00:00
+- Verified: source-only strictpinnedC++20W4WXstatic/formatlint/old42snapshot41unchanged/new45/142SDK96pkg98/oldQA/caps. fixture-only15CTest0/1.86s/37format2native/oldreparse1314SKIPs explicit;13QA/actualSYSTEM4root+8image14deny5/12compositeHANDLEcloses11SDfrees/fixedfresh dir-file4QAcloses2removals+absence2/threadrestore. Original11096exit0/logclosed/raw4121bytes3writes4frames/hashdownloadsame/wholeSCM3outerJobschildJob before117pins6maps;252actualreceiptmutationsreject. FirstC4456/pre-absencepassingQA archived/alloriginalresultsobserved;F2522workflowgap preserved/current1233gate-docsreconciliation notbackdated. No release/package/initializer/faultcrash/fullclientclaim.
+- Covers: REQ-252
+
+### 2026-12-16T20:38:50+00:00 - checkpoint
+
+- Detail: TASK252 accept original OS image ancestor capability: InactiveprivateStorageRoot-fixedimage/nameboundcommand/onceclose+CMake/three docs,new45/fresh848v5SYSTEMQA; verified: source-only strictpinnedC++20W4WXstatic/formatlint/old42snapshot41unchanged/new45/142SDK96pkg98/oldQA/caps. fixture-only15CTest0/1.86s/37format2native/oldreparse1314SKIPs explicit;13QA/actualSYSTEM4root+8image14deny5/12compositeHANDLEcloses11SDfrees/fixedfresh dir-file4QAcloses2removals+absence2/threadrestore. Original11096exit0/logclosed/raw4121bytes3writes4frames/hashdownloadsame/wholeSCM3outerJobschildJob before117pins6maps;252actualreceiptmutationsreject. FirstC4456/pre-absencepassingQA archived/alloriginalresultsobserved;F2522workflowgap preserved/current1233gate-docsreconciliation notbackdated. No release/package/initializer/faultcrash/fullclientclaim.; gate: pass
+- Covers: REQ-252
 
