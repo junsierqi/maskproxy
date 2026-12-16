@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T12:59:08+00:00",
+  "updated_at_utc": "2026-12-16T13:19:19+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1158-20261216122850",
-  "exploration_output_plan_revision": 1158,
-  "exploration_output_at_utc": "2026-12-16T12:28:50+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1162-20261216131525",
+  "exploration_output_plan_revision": 1162,
+  "exploration_output_at_utc": "2026-12-16T13:15:25+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1158-20261216122850",
-  "ready_task_output_plan_revision": 1158,
-  "ready_task_output_at_utc": "2026-12-16T12:28:50+00:00",
-  "current_focus": "MB4 trusted installer/runtime store composition after accepted actualSYSTEM receipt fixture",
-  "next_gate": "ActualSYSTEMtwo-filecomponentcomplete;trustedbootstrapauthorization/existing-onlyruntime/nativefaults-IPC-journal-recoveryandfullclientremainrequired",
+  "ready_task_output_id": "continuous-hardening-r1162-20261216131525",
+  "ready_task_output_plan_revision": 1162,
+  "ready_task_output_at_utc": "2026-12-16T13:15:25+00:00",
+  "current_focus": "MB4 existing-only runtime store composition after installer-authority design",
+  "next_gate": "Source/design boundary accepted only;actual runtime composition/installer authority and complete product remain unaccepted",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2793,6 +2793,18 @@
       "covers": [
         "REQ-234"
       ]
+    },
+    {
+      "name": "TASK235 define installer and runtime authority",
+      "timestamp_utc": "2026-12-16T13:19:18+00:00",
+      "event_sequence": 4144,
+      "delivered": "Four source-grounded docs define separate trusted initialization/existing-only runtime, original context/SD-before-data/retirement order, legacynamespace exclusion and planned standardMSI route with unverified package/start gates",
+      "verified": "source-only:verify.pyexit0,26nativeinputs unchanged,3old docbodies exact,166local links,diffcheck0,actualcreate/open/close and officialcontracts examined. manual-inspection:readonlylocalcoordinator exit0,LookupAccountName hypotheticalfutureaccount1332/noSCMopen/mutation;msiexec/dotnetfound,WiXcommandlookupmissing exit1. Same-agent review. No production implementation/System/MSI/crash/network acceptance.",
+      "next": "Inspect/stage exacteight docs-ledgerfiles and secrets/index bytes;local commit,nopush. Then implement a bounded existing-only runtime store composition using actual224/231/225/233 and actual218SD admission beforeIO. Caller service/image authorization remains explicit until separate newproductionhost/installer experiment;no generic booleans/SIDformat-as-authority. Runtime missing/corrupt/colliding stores never initialize/repair/adopt. Preserve native26old snapshots,217227UNKNOWN/117protections/72289/72296,allrawbuildcontexts and no reboot. Nativefaults/crash/replay/IPC/journal/network-device/fullclients/masterbacklog remain open.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-235"
+      ]
     }
   ],
   "blocks": [
@@ -4463,10 +4475,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T12:28:00+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-235",
+      "description": "MB4 narrow prerequisite to existing REQ-214/223 production persistent owner: document distinct trusted fresh-install and existing-only runtime paths, original protected context admission/retirement, legacy UNKNOWN namespace exclusion, standard installer options and evidence still required. No public init mode, automatic missing/corrupt-store repair, old service adoption or new product goal. Design/source evidence only; no installer or runtime acceptance claim.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T13:15:01+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1158,
-  "event_sequence": 4130,
+  "plan_revision": 1162,
+  "event_sequence": 4145,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7884,6 +7903,16 @@
           "REQ-234"
         ],
         "plan_revision": 1158
+      },
+      {
+        "timestamp_utc": "2026-12-16T13:15:24+00:00",
+        "event_sequence": 4133,
+        "role": "planner",
+        "evidence": "Planned TASK-235 implementation plan for REQ-235 existing MB4/REQ-214/REQ-223 prerequisite, Controlled Exploration B, acceptance matrix and four-file Implementation Quality Contract. Plan source-only and manual-inspection evidence for actual215/224/231/225/233 boundaries and MSI route, then docs checks/local checkpoint. Same-agent execution mode, no separate supervisor assigned. No production source changes or installer activation.",
+        "covers": [
+          "REQ-235"
+        ],
+        "plan_revision": 1162
       }
     ],
     "implementer": [
@@ -10469,6 +10498,16 @@
           "REQ-234"
         ],
         "plan_revision": 1158
+      },
+      {
+        "timestamp_utc": "2026-12-16T13:19:15+00:00",
+        "event_sequence": 4141,
+        "role": "implementer",
+        "evidence": "Implemented TASK-235 REQ-235 four documentation paths under READY_TASK_OUTPUT_ID continuous-hardening-r1162-20261216131525 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1162-20261216131608. New docs/windows-owner-installation.md traces actual215/224/231/225/233 boundaries, separate MSI-owned fresh initialization/runtime existing-only paths, legacy namespace exclusion, original owner retirement and explicit unknown/rollback/start gates; three docs append links with old bytes preserved. No product source or service/network change, same-agent executor.",
+        "covers": [
+          "REQ-235"
+        ],
+        "plan_revision": 1162
       }
     ],
     "validator": [
@@ -12843,6 +12882,16 @@
           "REQ-234"
         ],
         "plan_revision": 1158
+      },
+      {
+        "timestamp_utc": "2026-12-16T13:19:16+00:00",
+        "event_sequence": 4142,
+        "role": "validator",
+        "evidence": "Validated TASK-235 REQ-235 source-only:build/task235-plan/verify.py original coordinator exit0,26native files hash-equal,3old document bodies byte-exact,166local links exist,exact tracked diff whitelist and diff-check0. manual-inspection:readonly facts original coordinator exit0,actualLookupAccountNameW hypotheticalNT SERVICE account fails1332/noSCMopen/no system mutation; command lookup reportsmsiexec/dotnet and missingwix/candle/light exit1,not actual installer failure. Actual source create/open/SD-before-verify/close paths and officialMSI context/service/ACL contracts examined. No native/System/MSI/runtime acceptance inferred; no new remote tests launched.",
+        "covers": [
+          "REQ-235"
+        ],
+        "plan_revision": 1162
       }
     ],
     "reviewer": [
@@ -15187,6 +15236,16 @@
           "REQ-234"
         ],
         "plan_revision": 1158
+      },
+      {
+        "timestamp_utc": "2026-12-16T13:19:17+00:00",
+        "event_sequence": 4143,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-235 REQ-235 Implementation Quality Contract in same-agent review. ExistingMB4/214/223 scope fits; no invented customer requirement. Obvious better alternative check: separate narrowly composed existing-only runtime and standard installer route is smaller than a new broker/transaction framework; a service init flag/create-on-missing shortcut violates bootstrap boundary. Counterexamples missing/corrupt/collision/unknown state remain refused, ProductCode/SID/receiptalone not authority. Actual1332 prevents assuming arbitrary futureSID lookup availability; no installed-state or remote inference. MSI CreateFolder/ACL tables are not exclusiveownership evidence; rollback/uninstall cannot delete protectedorphans without originalauthority. Disabledinitialtestservice/postcommit-enable gate remains plannednotimplemented. Native26 and oldbodies exact; legacy217/227UNKNOWN/WFP72289/72296 untouched. Residual actualpackage identity/order/privilege/repair/rollback/SCM-start,productionnamespace/runtime/fault/IPC/journal/client work explicitly unverified.",
+        "covers": [
+          "REQ-235"
+        ],
+        "plan_revision": 1162
       }
     ],
     "closer": []
@@ -15194,22 +15253,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4120,
+  "exploration_output_event_sequence": 4134,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4121,
+  "ready_task_output_event_sequence": 4135,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1078-20261216030424",
-      "timestamp_utc": "2026-12-16T03:04:24+00:00",
-      "plan_revision": 1078,
-      "event_sequence": 3860,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-217"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1085-20261216034619",
       "timestamp_utc": "2026-12-16T03:46:19+00:00",
@@ -15418,15 +15466,26 @@
         "TASK-234"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1162-20261216131525",
+      "timestamp_utc": "2026-12-16T13:15:25+00:00",
+      "plan_revision": 1162,
+      "event_sequence": 4135,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-235"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-234",
-  "current_task_entered_at_utc": "2026-12-16T12:28:52+00:00",
-  "current_task_event_sequence": 4122,
-  "current_task_ready_output_id": "continuous-hardening-r1158-20261216122850",
+  "current_task_id": "TASK-235",
+  "current_task_entered_at_utc": "2026-12-16T13:15:40+00:00",
+  "current_task_event_sequence": 4137,
+  "current_task_ready_output_id": "continuous-hardening-r1162-20261216131525",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T12:59:08+00:00",
-  "current_task_closure_event_sequence": 4130,
+  "current_task_closed_at_utc": "2026-12-16T13:19:19+00:00",
+  "current_task_closure_event_sequence": 4145,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -17797,29 +17856,33 @@
       "event_sequence": 4130,
       "entry_event_sequence": 4122,
       "ready_task_output_id": "continuous-hardening-r1158-20261216122850"
+    },
+    {
+      "task_id": "TASK-235",
+      "status": "verified",
+      "reason": "checkpoint TASK235 define installer and runtime authority: Four source-grounded docs define separate trusted initialization/existing-only runtime, original context/SD-before-data/retirement order, legacynamespace exclusion and planned standardMSI route with unverified package/start gates",
+      "next": "Inspect/stage exacteight docs-ledgerfiles and secrets/index bytes;local commit,nopush. Then implement a bounded existing-only runtime store composition using actual224/231/225/233 and actual218SD admission beforeIO. Caller service/image authorization remains explicit until separate newproductionhost/installer experiment;no generic booleans/SIDformat-as-authority. Runtime missing/corrupt/colliding stores never initialize/repair/adopt. Preserve native26old snapshots,217227UNKNOWN/117protections/72289/72296,allrawbuildcontexts and no reboot. Nativefaults/crash/replay/IPC/journal/network-device/fullclients/masterbacklog remain open.",
+      "timestamp_utc": "2026-12-16T13:19:19+00:00",
+      "event_sequence": 4145,
+      "entry_event_sequence": 4137,
+      "ready_task_output_id": "continuous-hardening-r1162-20261216131525"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1158-20261216123009",
-  "pre_edit_plan_revision": 1158,
-  "pre_edit_at_utc": "2026-12-16T12:30:09+00:00",
-  "pre_edit_event_sequence": 4125,
-  "pre_edit_task_id": "TASK-234",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1162-20261216131608",
+  "pre_edit_plan_revision": 1162,
+  "pre_edit_at_utc": "2026-12-16T13:16:08+00:00",
+  "pre_edit_event_sequence": 4140,
+  "pre_edit_task_id": "TASK-235",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task234_service_installation.py",
-    ".idea-to-code/continuous-hardening/artifacts/task234-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task234-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task234-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task234-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task234-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task234-child-reader.cpp",
+    "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/windows-persistent-owner.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1158-20261216122850",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1158-20261216122850",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1162-20261216131525",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1162-20261216131525",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -26223,6 +26286,23 @@
       "plan_revision": 1158,
       "event_sequence": 4125,
       "at_utc": "2026-12-16T12:30:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1162-20261216131608",
+      "task_id": "TASK-235",
+      "owner": "agent",
+      "files": [
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1162-20261216131525",
+      "exploration_output_id": "continuous-hardening-explore-r1162-20261216131525",
+      "visible_output_id": "continuous-hardening-visible-r1162-20261216131605",
+      "plan_revision": 1162,
+      "event_sequence": 4140,
+      "at_utc": "2026-12-16T13:16:08+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -34213,6 +34293,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1158-20261216122850",
       "event_sequence": 4124,
       "acquired_at_utc": "2026-12-16T12:30:08+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1162-20261216131606",
+      "owner": "agent",
+      "task_id": "TASK-235",
+      "files": [
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1162,
+      "ready_task_output_id": "continuous-hardening-r1162-20261216131525",
+      "exploration_output_id": "continuous-hardening-explore-r1162-20261216131525",
+      "event_sequence": 4139,
+      "acquired_at_utc": "2026-12-16T13:16:06+00:00"
     }
   ],
   "delegation_records": [
@@ -35871,6 +35967,16 @@
       "plan_revision": 1153,
       "event_sequence": 4116,
       "recorded_at_utc": "2026-12-16T12:28:00+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1158-20261216131501",
+      "classification": "new-related-scope",
+      "summary": "TASK235 production initialization authority and existing-only runtime composition contract",
+      "rationale": "TASK234 accepts isolated SYSTEM two-file components but no production installer or bootstrap authorization exists. Inspect actual inactive215 host,224 root,231 directory,225 state and233 receipt before composing them.",
+      "action": "Four documentation paths only; source/manual inspection and bounded readonly local service-SID/MSI tooling facts. No installation, service query/change, new namespace activation or remote test.",
+      "plan_revision": 1158,
+      "event_sequence": 4131,
+      "recorded_at_utc": "2026-12-16T13:15:01+00:00"
     }
   ],
   "scope_override_records": [
@@ -36786,7 +36892,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1158-20261216123006",
+  "visible_output_id": "continuous-hardening-visible-r1162-20261216131605",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -40581,6 +40687,20 @@
       "at_utc": "2026-12-16T12:30:06+00:00",
       "assistant_body_sha256": "4952d9c009beeb4c075708960d52d4b122d536ba294d3768568ea2759d57a587",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1162-20261216131605",
+      "task_id": "TASK-235",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1162-20261216131525",
+      "exploration_output_id": "continuous-hardening-explore-r1162-20261216131525",
+      "plan_revision": 1162,
+      "event_sequence": 4138,
+      "at_utc": "2026-12-16T13:16:05+00:00",
+      "assistant_body_sha256": "74929039830eadd237410981ec62859c2b5a5a0f92dde49e2be6daf6e80cd3b0",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -40888,9 +41008,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T12:28:47+00:00",
-  "master_backlog_plan_revision": 1158,
-  "master_backlog_event_sequence": 4118,
+  "master_backlog_synced_at_utc": "2026-12-16T13:15:06+00:00",
+  "master_backlog_plan_revision": 1162,
+  "master_backlog_event_sequence": 4132,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -43400,6 +43520,17 @@
         "REQ-234"
       ],
       "plan_revision": 1158
+    },
+    {
+      "timestamp_utc": "2026-12-16T13:19:17+00:00",
+      "id": "I-235",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Observed readonly local future-account lookup1332, not an existing product defect: do not assume serviceSID available before own service creation and do not substitute customSID derivation. Command inventory missingWiX is boundedPATHlookup only. TASK234Systemreceipt success does not authorize initialization;sourcegrounded separate initializer/runtime contract now recordedbeforecomposition. Workflowfinding: Planner evidence that mentioned reviewed facts/reviewer caused a lexical responsibility rejection; corrected planning-only record without bypassing gate. No useful installedskill change validated or applied. Earlier node failures/rawartifacts and all old UNKNOWN retained.",
+      "covers": [
+        "REQ-235"
+      ],
+      "plan_revision": 1162
     }
   ],
   "pending_plan_update_sections": [],
@@ -43937,8 +44068,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "58629fb7fbdc7d272fcd889c2ac3229defd33b71cd87b04357a00f9c02e76cc7",
-  "ready_task_output_plan_fingerprint": "58629fb7fbdc7d272fcd889c2ac3229defd33b71cd87b04357a00f9c02e76cc7",
+  "exploration_output_plan_fingerprint": "d8b1f551112919487560e7004d2f6ff446f9caed42f062860e81de296fb507a6",
+  "ready_task_output_plan_fingerprint": "d8b1f551112919487560e7004d2f6ff446f9caed42f062860e81de296fb507a6",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

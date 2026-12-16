@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 trusted installer/runtime store composition after accepted actualSYSTEM receipt fixture
-- Next gate: ActualSYSTEMtwo-filecomponentcomplete;trustedbootstrapauthorization/existing-onlyruntime/nativefaults-IPC-journal-recoveryandfullclientremainrequired
+- Current focus: MB4 existing-only runtime store composition after installer-authority design
+- Next gate: Source/design boundary accepted only;actual runtime composition/installer authority and complete product remain unaccepted
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-234 implementation plan for REQ-234 requirements/acceptance matrix/Controlled Exploration B/ten-file Implementation Quality Contract. Inspected task230-storage-probe.cpp/task230-child-reader.cpp and231/233 native source pattern supportfresh26sourceSystemtwofilefixture/typedreceipt/private96proof/wholeJob/noDELETE-directorymetadata-pintransition/strict400wire/12deny5/originalSCM-117pins-6maps. Initialplan-checkrequiredconcrete inspectedfileevidence;correctedbeforeREADYwithno sourceedits. No product/oldQA edits;pendinginstaller/faultclaimexplicit,same-agent executor. | REQ-234 |
-| Implementer | Implemented TASK-234 REQ-234 ten privateQA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1158-20261216122850 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1158-20261216123009. Newversioned7inputs/freshMaskProxyStorageProbe234/UUIDanchor/current26sourceand14codeheaders;unchanged224/218/219/231directory/225state/232codec/233receipt. ParentactualSDbeforedataIO/typedstate-receipt/contextnonce/3metadatapins;independentoriginalPI/token/image/birth/Job/2-fileSD-DPAPI/private96proof. WholeoriginalJobemptybeforeproof/cleanup,400wire76DWORD4IDs/newreceiptstats/12rights. StoreorigNoDELETEcloseafterdatawriterretirement andfilesabsent,liveMetaPin/currentSD-ID/newrelativeDELETE/knowncreation+parentcapnotIDalone;staticparentandactorowners. Existingcaps/SDK/rawEOFbeforeparser retained. Three docs,all26productinputsunchanged/nohostactivation. Ordinaryhost-required gatededits,same-agent executor. | REQ-234 |
-| Validator | Validated TASK-234 REQ-234 source-only:pinnedMSVC14.36.32532SDK10.0.22621.0C11C++20staticCRT W4WX finalbuild0/lint-format-parse0,current26/product14 andold23-20-19/230-233/217227 exact/163links/MB1to3exact. fixture-only:9models+20newquery-ciphernegatives/5diagnosticvariants/7actualgrammar87;actualprimarytask234-storage-8b1407a9d6 original22488exit0/logclosed. Child1916System-enabledSID/image/birth/originalprocess-thread0/wholeJob2queriesTRUEerror0/Total2Active0Term0/list0/extramember1identityunconfirmed/private96nonce-2cipherproof/EOF. Fourprotectedobjectscreated/removedabsent;9parent+2childSDchecks+2ancestorSDseparate,6DPAPI6outputsfree4dataH,receipt3calls3free2H/plain184/cipher406(state390variable). OriginalnoDELETEstoreopenactualrefusal32/metadata3open-close/3DELETEH/knownorigstoreclosetransition,currentSD-ID/privateanchor ownership proof.12restrictedpathdeny5/revert/tokensclose. SCM1488natural50/startthread0/duplicate1073/oneDelete/specificabsence1060/allrefsretire;3workerJobs+1nativeJobbefore117reversepins/6oldmaps.166actualreceiptmutationsrejected(originalauditor27862exit0observed). Allcoordinatorsclosed;noSYSTEMrestart/installer/hostileaccount/fault/rollback/fullclientclaim. Initialcompile/model/preflightfailurespreserved,noremoteretryorlimitsuppression. | REQ-234 |
-| Reviewer | Reviewed TASK-234 REQ-234 Implementation Quality Contract in same-agent review,noindependentsecurityclearance. Considered obvious better alternative:freshversioned26sourceSystemfixtureversusrebindingold23019sourceQAorclaiminglocal233Systemacceptance. Actualroot224and218SD/nativeobjects/twofiles233/independentprivateproof/wholeJob/SCM/117pins/6guardmappedtoreceipts. Directory231NoDELETEsharetransitionmustretainseparateoriginalmetadatapinandprivateparent,observeknownoriginalcloseonlyafterwriters/filesretire,admitnewtargetcurrentSDandmatchingliveIDbeforeconsumeddelete;creation+cap+metadata+knownlifetime,notname-or-IDauthority. Actual32thenknownDelete/absencepasses;no foreigncleanuporoldunknownadoption. 400proof/12rights strict;166actualcorruptionsrejectinclqueryfalse/nonempty/pin/SD/context/nonce/cipher/store-transition/SCM/IDs. Metadata/transientmember1doesnotidentifyhelper orold227cause. Initialgeneratedescaping/C4324paddingfixedwithrawstrings/naturalSIDunion,no warningsuppression. Overbroadwordbanwouldconfusefixedfolderwitholdservice;constantnewSERVICE_NAMEandall3SCMarguments+old-name-negativefixturescheckedinstead. FirstpreflightexacttextmissedstaticzeroInitializer,correctedhelpernotownershipsource. All26productsourcebytesstable andoldartifacts/evidence/163links/historypreserved. FixtureextraQAanchorandusercontrolledSDKnothostileaccountorproductioninstallerauthority,DPAPIsharedSystemnotSIDisolation;fault/restart/journal/IPC/clientstillrequired. | REQ-234 |
+| Planner | Planned TASK-235 implementation plan for REQ-235 existing MB4/REQ-214/REQ-223 prerequisite, Controlled Exploration B, acceptance matrix and four-file Implementation Quality Contract. Plan source-only and manual-inspection evidence for actual215/224/231/225/233 boundaries and MSI route, then docs checks/local checkpoint. Same-agent execution mode, no separate supervisor assigned. No production source changes or installer activation. | REQ-235 |
+| Implementer | Implemented TASK-235 REQ-235 four documentation paths under READY_TASK_OUTPUT_ID continuous-hardening-r1162-20261216131525 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1162-20261216131608. New docs/windows-owner-installation.md traces actual215/224/231/225/233 boundaries, separate MSI-owned fresh initialization/runtime existing-only paths, legacy namespace exclusion, original owner retirement and explicit unknown/rollback/start gates; three docs append links with old bytes preserved. No product source or service/network change, same-agent executor. | REQ-235 |
+| Validator | Validated TASK-235 REQ-235 source-only:build/task235-plan/verify.py original coordinator exit0,26native files hash-equal,3old document bodies byte-exact,166local links exist,exact tracked diff whitelist and diff-check0. manual-inspection:readonly facts original coordinator exit0,actualLookupAccountNameW hypotheticalNT SERVICE account fails1332/noSCMopen/no system mutation; command lookup reportsmsiexec/dotnet and missingwix/candle/light exit1,not actual installer failure. Actual source create/open/SD-before-verify/close paths and officialMSI context/service/ACL contracts examined. No native/System/MSI/runtime acceptance inferred; no new remote tests launched. | REQ-235 |
+| Reviewer | Reviewed TASK-235 REQ-235 Implementation Quality Contract in same-agent review. ExistingMB4/214/223 scope fits; no invented customer requirement. Obvious better alternative check: separate narrowly composed existing-only runtime and standard installer route is smaller than a new broker/transaction framework; a service init flag/create-on-missing shortcut violates bootstrap boundary. Counterexamples missing/corrupt/collision/unknown state remain refused, ProductCode/SID/receiptalone not authority. Actual1332 prevents assuming arbitrary futureSID lookup availability; no installed-state or remote inference. MSI CreateFolder/ACL tables are not exclusiveownership evidence; rollback/uninstall cannot delete protectedorphans without originalauthority. Disabledinitialtestservice/postcommit-enable gate remains plannednotimplemented. Native26 and oldbodies exact; legacy217/227UNKNOWN/WFP72289/72296 untouched. Residual actualpackage identity/order/privilege/repair/rollback/SCM-start,productionnamespace/runtime/fault/IPC/journal/client work explicitly unverified. | REQ-235 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21954,4 +21954,85 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK234 accept SYSTEM two-file independent-reader fixture: Freshversioned26-sourceSYSTEMdirectory/state/installationreceipt/newprocessprivateproof/wholeJob/liveretainedmetadataNoDELETEtransition/strict400wire/12accessdenials andthree docs;no productcode edits; verified: source-only:pinnedbuild/lint-format-parse0/current26+14codeheaders/old23-20-19and230233/UNKNOWN preserved/163links/MB1to3exact. fixture-only:9models+20negatives+5diagnostics+7grammar87;actualprimarycohort8b1407a9d6 original22488exit0/logclosed,child1916process-thread0/Job2queriesTotal2Active0/list0/private96proofEOF,2filesState390Receipt406/184plain/6DPAPI6free4dataH,4objectsabsent/11protectedSD+2ancestorSD/metadata3deleteH3/noDELETE32transition,SCM1488natural50/thread0/oneDelete/absence1060,3workerJobs+1nativeJobbefore117pins/6maps.166actualreceiptmutationsrefused,originalauditor27862exit0. No productioninstaller/restart/physicalfault/rollback/clientclaim. Alltestsmonitoredtoclosure,firstfailuresretained,noremoteretry.; gate: pass
 - Covers: REQ-234
+
+### 2026-12-16T13:15:01+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1158-20261216131501: new-related-scope TASK235 production initialization authority and existing-only runtime composition contract
+
+### 2026-12-16T13:15:02+00:00 - requirement-add
+
+- Detail: REQ-235: MB4 narrow prerequisite to existing REQ-214/223 production persistent owner: document distinct trusted fresh-install and existing-only runtime paths, original protected context admission/retirement, legacy UNKNOWN namespace exclusion, standard installer options and evidence still required. No public init mode, automatic missing/corrupt-store repair, old service adoption or new product goal. Design/source evidence only; no installer or runtime acceptance claim.
+- Covers: REQ-235
+
+### 2026-12-16T13:15:06+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T13:15:24+00:00 - role-planner
+
+- Detail: Planned TASK-235 implementation plan for REQ-235 existing MB4/REQ-214/REQ-223 prerequisite, Controlled Exploration B, acceptance matrix and four-file Implementation Quality Contract. Plan source-only and manual-inspection evidence for actual215/224/231/225/233 boundaries and MSI route, then docs checks/local checkpoint. Same-agent execution mode, no separate supervisor assigned. No production source changes or installer activation.
+- Covers: REQ-235
+
+### 2026-12-16T13:15:25+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1162-20261216131525
+
+### 2026-12-16T13:15:27+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-235; ready_output=continuous-hardening-r1162-20261216131525
+
+### 2026-12-16T13:15:40+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-235; ready_output=continuous-hardening-r1162-20261216131525
+
+### 2026-12-16T13:16:05+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1162-20261216131605 for TASK-235
+
+### 2026-12-16T13:16:06+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1162-20261216131606: agent owns TASK-235
+
+### 2026-12-16T13:16:08+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1162-20261216131608 for TASK-235
+
+### 2026-12-16T13:19:15+00:00 - role-implementer
+
+- Detail: Implemented TASK-235 REQ-235 four documentation paths under READY_TASK_OUTPUT_ID continuous-hardening-r1162-20261216131525 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1162-20261216131608. New docs/windows-owner-installation.md traces actual215/224/231/225/233 boundaries, separate MSI-owned fresh initialization/runtime existing-only paths, legacy namespace exclusion, original owner retirement and explicit unknown/rollback/start gates; three docs append links with old bytes preserved. No product source or service/network change, same-agent executor.
+- Covers: REQ-235
+
+### 2026-12-16T13:19:16+00:00 - role-validator
+
+- Detail: Validated TASK-235 REQ-235 source-only:build/task235-plan/verify.py original coordinator exit0,26native files hash-equal,3old document bodies byte-exact,166local links exist,exact tracked diff whitelist and diff-check0. manual-inspection:readonly facts original coordinator exit0,actualLookupAccountNameW hypotheticalNT SERVICE account fails1332/noSCMopen/no system mutation; command lookup reportsmsiexec/dotnet and missingwix/candle/light exit1,not actual installer failure. Actual source create/open/SD-before-verify/close paths and officialMSI context/service/ACL contracts examined. No native/System/MSI/runtime acceptance inferred; no new remote tests launched.
+- Covers: REQ-235
+
+### 2026-12-16T13:19:17+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-235 REQ-235 Implementation Quality Contract in same-agent review. ExistingMB4/214/223 scope fits; no invented customer requirement. Obvious better alternative check: separate narrowly composed existing-only runtime and standard installer route is smaller than a new broker/transaction framework; a service init flag/create-on-missing shortcut violates bootstrap boundary. Counterexamples missing/corrupt/collision/unknown state remain refused, ProductCode/SID/receiptalone not authority. Actual1332 prevents assuming arbitrary futureSID lookup availability; no installed-state or remote inference. MSI CreateFolder/ACL tables are not exclusiveownership evidence; rollback/uninstall cannot delete protectedorphans without originalauthority. Disabledinitialtestservice/postcommit-enable gate remains plannednotimplemented. Native26 and oldbodies exact; legacy217/227UNKNOWN/WFP72289/72296 untouched. Residual actualpackage identity/order/privilege/repair/rollback/SCM-start,productionnamespace/runtime/fault/IPC/journal/client work explicitly unverified.
+- Covers: REQ-235
+
+### 2026-12-16T13:19:17+00:00 - record-I
+
+- Detail: I-235: Observed readonly local future-account lookup1332, not an existing product defect: do not assume serviceSID available before own service creation and do not substitute customSID derivation. Command inventory missingWiX is boundedPATHlookup only. TASK234Systemreceipt success does not authorize initialization;sourcegrounded separate initializer/runtime contract now recordedbeforecomposition. Workflowfinding: Planner evidence that mentioned reviewed facts/reviewer caused a lexical responsibility rejection; corrected planning-only record without bypassing gate. No useful installedskill change validated or applied. Earlier node failures/rawartifacts and all old UNKNOWN retained.
+- Covers: REQ-235
+
+## TASK235 define installer and runtime authority (gate: pass)
+
+- Timestamp: 2026-12-16T13:19:18+00:00
+- Delivered: Four source-grounded docs define separate trusted initialization/existing-only runtime, original context/SD-before-data/retirement order, legacynamespace exclusion and planned standardMSI route with unverified package/start gates
+- Verified: source-only:verify.pyexit0,26nativeinputs unchanged,3old docbodies exact,166local links,diffcheck0,actualcreate/open/close and officialcontracts examined. manual-inspection:readonlylocalcoordinator exit0,LookupAccountName hypotheticalfutureaccount1332/noSCMopen/mutation;msiexec/dotnetfound,WiXcommandlookupmissing exit1. Same-agent review. No production implementation/System/MSI/crash/network acceptance.
+- Next: Inspect/stage exacteight docs-ledgerfiles and secrets/index bytes;local commit,nopush. Then implement a bounded existing-only runtime store composition using actual224/231/225/233 and actual218SD admission beforeIO. Caller service/image authorization remains explicit until separate newproductionhost/installer experiment;no generic booleans/SIDformat-as-authority. Runtime missing/corrupt/colliding stores never initialize/repair/adopt. Preserve native26old snapshots,217227UNKNOWN/117protections/72289/72296,allrawbuildcontexts and no reboot. Nativefaults/crash/replay/IPC/journal/network-device/fullclients/masterbacklog remain open.
+- Covers: REQ-235
+
+### Verification - TASK235 define installer and runtime authority (gate: pass)
+
+- Timestamp: 2026-12-16T13:19:18+00:00
+- Verified: source-only:verify.pyexit0,26nativeinputs unchanged,3old docbodies exact,166local links,diffcheck0,actualcreate/open/close and officialcontracts examined. manual-inspection:readonlylocalcoordinator exit0,LookupAccountName hypotheticalfutureaccount1332/noSCMopen/mutation;msiexec/dotnetfound,WiXcommandlookupmissing exit1. Same-agent review. No production implementation/System/MSI/crash/network acceptance.
+- Covers: REQ-235
+
+### 2026-12-16T13:19:19+00:00 - checkpoint
+
+- Detail: TASK235 define installer and runtime authority: Four source-grounded docs define separate trusted initialization/existing-only runtime, original context/SD-before-data/retirement order, legacynamespace exclusion and planned standardMSI route with unverified package/start gates; verified: source-only:verify.pyexit0,26nativeinputs unchanged,3old docbodies exact,166local links,diffcheck0,actualcreate/open/close and officialcontracts examined. manual-inspection:readonlylocalcoordinator exit0,LookupAccountName hypotheticalfutureaccount1332/noSCMopen/mutation;msiexec/dotnetfound,WiXcommandlookupmissing exit1. Same-agent review. No production implementation/System/MSI/crash/network acceptance.; gate: pass
+- Covers: REQ-235
 

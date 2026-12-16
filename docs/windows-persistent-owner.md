@@ -212,3 +212,5 @@ WFP 安全描述符 Set 不允许在显式事务内执行。正常路径在创�
 旧文档正文及源码字节保留。未安装服务、未调用 WFP、未跑新流量或重启测试。
 采用同一代理实施和审核，没有独立审核或生产安全通过的声明。
 原始检查记录在被忽略的 `build/task214-plan/`，结果由活动账本追踪。
+
+TASK235 defines the source/design-only [installer and runtime admission contract](windows-owner-installation.md): separate trusted fresh initialization and existing-only runtime, legacy namespace exclusion, and explicit unverified MSI/start/failure gates. No product source or host activation.

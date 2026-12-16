@@ -2814,3 +2814,5 @@ Get/Free路径，核心/策略退役且独立C缺失后产品查询均确认缺�
 28模型及当前源码/六执行脚本/两Frame/完整表格和RPC/输出原上限核对通过。
 SDK92/source134/冻结86/历史不变；不是安装92或已实现产品父监督/崩溃顺序/完整VPN，
 见[真实只读查询及完整证据](windows-native-udp-query.md)。继续父监督和启动失败退役。
+
+TASK235 defines the source/design-only [installer and runtime admission contract](windows-owner-installation.md): separate trusted fresh initialization and existing-only runtime, legacy namespace exclusion, and explicit unverified MSI/start/failure gates. No product source or host activation.
