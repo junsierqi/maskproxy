@@ -1278351,6 +1278351,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278403,28 +1278404,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: REQ242 actual service positive pending;243 native error body lost and UNKNOWN retained. TASK245 proves safe raw-first observer. Continue with newnamespace only.
+- Trigger: F246 fullraw identifiesphase6/error183 afteroriginalDelete/serviceclose; namedprobe close outcome vs explicitclassification ambiguous. Strictquerypositive alreadyobserved;REQ242retirement stillpending.
 - Constraints:
-  - Six QA/docs paths; unchanged product35/SDK96/source142/package98; no old243service/root/PID operations, no old UNKNOWN adoption/cleanup/reboot/push.
+  - SixQA/docs paths,product35/SDK96 unchanged. Preserveall246source/build/raw/UNKNOWN and243/217/227/72289/72296;no oldcontextquery/adoptcleanup/reuse/reboot/push.
 - Planned Scope:
-  - Required Now: Versioned neverstarted original service fixture,complete original phase/error/state rawcapture beforegates,private rawfile plus failure download, independent raw SD parser and actual8 observations/cleanup.
-  - Deferred: Production trusted package-image-service-root/System initializer authority,rollbackfault/crash/IPCjournal/fullclient andmasterremaining scope. Ordinaryactor is not System.
-  - What READY Will Cover: NewCpp/CMake/Python andthree docs,strictpinnedbuild/sourceinspection/models/seveninvalidargv/localno-go/oneprimary originalJob-log-114pins6maps andactualnegativeaudit.
+  - Required Now: New247namespace,20preownedreadonlyqueryslots;eachsuccessfulOpenService onlycloseitsownreferenceonce/recordreceipt andcontinueexistingboundedabsencepoll. Record failurekind/operation andindividualclose errors.
+  - Deferred: Productioninitializationauthority/package-image-root/rollbackfault/crash/IPCjournal/fullclients/masterremaining scope.
+  - What READY Will Cover: Newnative/build/driver andthree docs, strictsource/receiptmodels/7argv/no-go/oneprimary8SDqueries+originalSCMcleanupJoblog114pins6guards/actualmutationaudit.
 - Options Considered:
-  - A Newisolated original-handle service fixture with reused245log-first pattern selected over reusing243context or treatingforceJobasSCMcleanup.
+  - A Boundedreadonlyreference observation selected overfatalfirstpresence,queryingoldUNKNOWN,or changingpermissions/windows.
 - Decision:
-  - Chosen option: NewMaskProxyDisabledProbe246/newroot;reuse242 originalHandle query/conflict/normalcleanup logic,record nullableowner/group as facts with explicitpresence (notassert permission); keepproductstrictSystem/System policy. Fatalcaptures phase/error plusfullpartialstate; no delete/close retry oradoption.
-  - Decision reason: Can diagnose actualOSdata withoutdiscardingbody orrequiringallSDs match productpolicy. OriginalCreate/neverStart/STOPPED0PID/Deleteonce/absence proveonlynewknownfixturecleanup.
-  - Rejected options: Guess243causefrom136bytes,query/reuseoldnamespace,relaxproductSDpolicy,enable/runservice,privilegeadjust/Namedwrites,forceKernelmeansSCMcleanup,fsyncasphysicaldurability.
-  - Unverified items: ActualserviceSD group/owner/control andstrictpositive unknown; no assumption currentordinaryactor can establish production policy. FataloriginalresourcesremainUNKNOWN.
+  - Chosen option: Eachof20queryslots existsbeforeSCMactions. Successfulnamedquery isnotoriginal/replacementownership;nevermutateit,onlyclosecurrentreturnedreferenceonce. Nativeopenerror/closeattempt/closeerror/closed flags distinct;failurekind+operation separate nativeAPIerrors from QAclassification.
+  - Decision reason: F246 provesnamedpresencecaninterruptabsenceobservation,notrevealidentity. Newprobe canobservefiniteabsencewithoutadoption andwithout weakeningrequired1060ororiginalresourcecloses.
+  - Rejected options: Reopen246namespace/oldPID,Deleteonname,assumereplacement,forceKernelimpliesSCMcleanup,extend20pollbudget,make183success,suppressclosefailureorproductstrictSD.
+  - Unverified items: Actualnewserviceboundedabsenceandalloriginalretirementuntilrun;old246close-vs-classification remainsunknown.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected file task242-service-query.cpp nullableGetSecurityDescriptorOwner/Group hardassert andcatchbody;qa_task242_service_inspection.py rawSD parser/assertions andactualproductservice_installation.cpp strictpolicy;245actual RawLog-before-gates proof.
-    - Why selected path is better under current constraints: OnlynewQA changes, eightboundedactualreads/conflicts onoriginalfreshhandle; nullablemetadata parsing doesnotchange authorization. Nativebuildinputs separatefromdriver.
-    - Not-proven-optimal boundary: Completedquery/cleanup canbe acceptedasobservationwhileproductstrictpositive remainsfalse;REQ242notcompleteunlessstrictpositiveactual. Missingpermission requireslaterSystemcontext,notlowerpolicy.
+    - Alternatives checked: Verify inspected file task246-service-query.cpp loopfatalfirstpresence andScmclose;actual3671raw/fullpartialstate;qa246RawLog-before-gates/failuredownload;MicrosoftDeleteService documents removalafterallhandlesclosedandnotrunning,OpenService returnsprocess-localreference.
+    - Why selected path is better under current constraints: Twentyfixedpreownedslots/explicitonceclose/finiteobservation,no servicerecoveryframework ornewAPIpermissions. Productqueriesandstrictpolicy unchanged.
+    - Not-proven-optimal boundary: Read-onlyreturnedreference isonlyownedhandle,notownershipofnamedobject. Requireactual1060afteroriginalDelete;timeout/unknownclose remainsnonacceptance. Notproductioninstaller/recoveryauthority.
 - Verification Plan:
-  - source-only: Newsource/imports/onceonlySCM-delete/nostart/no privilege/rawsave-before-gates/failurefullstatedownload/frozen35-243245/history/caps/formatlint/docssecretsindex.
-  - fixture-only: Pinnednativebuild/sevenactualinvalidargv/no-go noSCM; complete/nullable/negative rawSD andreceipt models;oneprimary newservice8samples/originalcleanupJob/log114pins6guards/actualmutations orboundedUNKNOWN.
-- Required User Input: none; authorized scopedservice acceptance after245 prerequisite.
+  - source-only: Fixednewname/originalDeleteonce/noStart-noNamedwrites/20slotspreowned/individualerrors/rawbeforegates/fullfailuredownload/caps/frozen35-old246/history/formatlint/docssecretsindex.
+  - fixture-only: Strictnativebuild/7actualargv/no-go;completepresence-thenabsence/1072/missingclose/unknown/native-vs-synthetic cases;oneprimary8queries/onceSCMcleanup/originalJob-log114pins6maps/actualmutations orboundedUNKNOWN.
+- Required User Input: none;existingREQ242authorizedrepair,no newproductdecision.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279592,6 +1279593,8 @@ TASK244 fixedKernel-onlyexitprobe:ReadFileSTDIN/WriteFileSTDOUT/fixed3modes(succ
 TASK245 versioned caller under REQ244, no new requirement. Preserve244 firstpartial/coordinator13380/no SSH fact/exact four-file cohort/nativebuild/driver and worker hashes. facts freezes all plus245ownsource and actual transport; prepare_attempt pure read-only one245attempt and actualbinding. Reuse inspected244remote definition only via controlled trusted local compile with explicit namespace, replace oneprepare call and context-shape validation beforecohort,245target/cohort only. Source-pinned244 worker creates fresh244UUID, notoldfailed244cohort; original3Jobs/exclusive rawlogs/114pins6guards/256MiB15s90s16K262144caps untouched. Nonsecret schema helper requires exact Windows85/test andLinux99/root hostname/username/password-fields, validates real input before cohort; no credential logging/files. Models inspect real transport source guard and test schema without network. Actual original results orboundeddiagnosis; forcedKernel scoped-only,not servicecleanup. No oldmodulemutation/native rebuild/SDK change orhistorical UNKNOWN ops. Docs accurately distinguish local/actual fixtures and production incomplete.
 
 TASK246 existingREQ242 newisolated neverstarted MaskProxyDisabledProbe246 underordinaryapprovedactor/newt246scmUUID. Old242243source/build/root/serviceUNKNOWN immutable. Reuse8query/conflict originalhandle fixture;explicit owner_present/group_present native observations permit absentSID metadata,strictproductSystemowner/Systemgroup/protectedexacttwoACE unchanged. Fataloutputoriginalphase/error/created/Delete/SCM/SDslotstate plusfullpartialobservations beforeexit1;retainuncertainresources/no retries. Originalnormalcleanup onlycreatedneverstarted service afteractualSTOPPEDPID0,Deleteonce/serviceclose/boundednameabsence1060/managerclose/2SDLocalFree. Nativephase/error unknown untilactual; ordinarycaller notSystem initializer. NewPython reusesfixed244RawLog originalpreowned/exclusiveflushfsyncclose/readback beforeJob/businessgates,exacthostschema245helper, sourcepinnednewnative/CMake/product2build separatefromdriver. Failurepathmemoryprefix<=1024/fullrawfile saved beforeassert andSFTPdownloadreadonlyinfinally sofullnativefailure notlost. Noacceptanceonexit1/forceJobalone;114pins onlyafterknownnormalKernel+log+nativeexternalSCMcleanup exact. Source/imports forbidStart/Control/privadjust/Named/WFP;15s90s/16K262144256MiB caps unchanged. Localactualargs7/no-go noSCM,nullableSD/strictpolicy/parserreceiptnegatives,oneactual8observation context andactualreceiptmutations. Productstrictpositiveindependentfromcompletedobservation;REQ242partialifnoactualpositive. Docs/ledgerreviewlocalcommit.
+
+TASK247 existingREQ242. NewMaskProxyDisabledProbe247/t247scmUUID,immutable246fullpartial/raw/source/build andalloldUNKNOWN. Product35andstrictSD/querypolicy unchanged. NativeState preownsarray20Scm queryslots;afteroriginalcreated-neverstarted/STOPPEDPID0/Deleteonce/serviceclose,read-onlyOpenService eachslot recordsopenok/error andCloseattempt/error/knownclosed. Neveradopt/queryconfig/mutate/delete namedobjects. Successclose maycontinueoriginal20iterations*25ms poll;1072allowedpending,1060requiredterminal. Unknownclose orunexpectederror/deadline failretain,neverretryclose. Scm.close records nativeerror;Failurekind distinguishesapi-vs-QArequire-vs-classification andStateoperation marker. Fullpartialstate includesprobeTraceevenfatal;rawlog-first/preowned/exclusive/fsync-close-readback/finallydownload246pattern unchanged. Originalmanager/2SDfrees/Job/logbefore114pins6maps stillrequired,noforceKernelcleanupauthority. Buildercompilationcontextseparatefromdriver/no pointlessrebuild;exactproduct2/sources/toolsSDK. Syntheticmodels covernoPresence/onePresence/1072/lastsample/booltype/extra/duplicateindex/closeUnknown;actualnative7badargs/no-go noSCM. Onefreshprimary8query/conflict results+knownlifetime/strictpositive orboundedUNKNOWN. Docsledger/localreviewcommit only,nopush/fullproductclaim.
 ## Implementation Plan
 
 
@@ -1338536,3 +1338539,30 @@ Done Criteria:
 Planned Verification:
 - source-only: imports/onceoriginalSCM/nostart/SDpolicy/rawbeforegates/failurefullstateanddownload/product35-old243245exact/caps/formatlint/docssecretsindex.
 - fixture-only: strictnativebuild,7argv/no-go noSCM;nullableSD/parsernegative/receiptmodels;oneprimary8reads/conflicts/cleanuporiginalJob-log114pins6maps/actualmutations orboundedUNKNOWN.
+
+### TASK-247: Verify bounded original service reference retirement
+Covers: REQ-242
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task247_service_retirement.py
+- .idea-to-code/continuous-hardening/artifacts/task247-service-query.cpp
+- .idea-to-code/continuous-hardening/artifacts/task247-native-cmake.txt
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- New247namespace/preowned20readonlyqueryslots andindividualnativeopen-close errors/failurekind-operation. Keeporiginal20*25ms/1060absence/onceDelete/strictproduct35. Actualoneprimary8queries+SCM-SD-Job-log114pins6guards/negativeaudit orUNKNOWN;docsreviewlocalcommit.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected file task246-service-query.cpp originalScm/phase6 loop andactual3671failure;qa246 rawcapture/download andstrictproduct35. Reuseknowncode,onlyboundedqueryslot/receipt fix.
+- Assumption Handling: Verify openednamedreference neveridentifiesoriginal/replacementobject. 183native-vs-classification notassumed. Failurekind/operation/individualcloseflags actual;1060andoriginalSCMcleanupstillmandatory.
+- Scope Boundary: Verify TASK-247 REQ-242 sixQA/docs files,new247namespace only;no productSDK/old246source orUNKNOWNoperations/reboot/push. No serviceStart/privilegeadjust/Namedwrite.
+- Real Path / Mock Policy: Test actualfreshoriginalSCM/8SDreads/conflicts/STOPPEDPID0/Deleteonce/queryreferencecloses/absence,notmodelresponsesubstitution. Synthetictracevariants labelledfixture-only;no retroaccept246.
+- Regression Surface: Test preowned20slot/onceclose/typedtraceindex/openerror/closeerror/terminal1060/unknownbudgetcases,actual7argv/no-go;strictquerypositiveand8refusals unchanged;oneprimary114pins6maps/actualmutations.
+- Security/Safety Notes: Verify onlycurrentreturnedqueryreferenceclosed,nomutationsoradoptionbyname. SeparateoriginalserviceDeleteandnamedabsence;finite20*25msnotextended. Unknownclose retained/no retry;rawfirst beforeassertion/finallydownload.
+- Shortcut Risk Check: Verify no securitypolicy ornormalSDKpredicate/caprelaxation. SuccessfulOpennotcleanupsuccess;mustcloseandultimately1060beforemanager/SD/Job/log/pins. Fsyncnotphysicaldurability/ordinaryactor notproductioninitializer.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious better alternative:fixed20preownedreadonlyslotsvsretryoldUNKNOWN/recoveryframework. Same-agent review actualnativefailurekind/operation/closeandstrictcompletecleanup evidence;fullproductpending.
+Done Criteria:
+- REQ242passonlyactualstrictquerypositiveandalloriginalservice/queryrefs/manager/SD/Job/log/pins/6maps known;otherwiserawboundeddiagnosis/UNKNOWN. Old246immutable;localreview/docs/commit.
+Planned Verification:
+- source-only: twentyqueriespreowned/oncecloses/noStart-noadopt-namewrite/originalDeleteonce/caps/rawbeforegates/frozen35old246/formatlint/docssecretsindex.
+- fixture-only: strictbuild/7badargv/no-go;presence-absence/1072/unknownclose/index/type/budgetnegatives;oneprimary8reads/conflicts/originalSCMretirementJoblog114pins6guards/actualmutations orUNKNOWN.

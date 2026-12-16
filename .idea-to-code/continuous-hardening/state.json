@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T17:58:35+00:00",
+  "updated_at_utc": "2026-12-16T18:08:42+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1206-20261216174829",
-  "exploration_output_plan_revision": 1206,
-  "exploration_output_at_utc": "2026-12-16T17:48:29+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1209-20261216180102",
+  "exploration_output_plan_revision": 1209,
+  "exploration_output_at_utc": "2026-12-16T18:01:02+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1206-20261216174829",
-  "ready_task_output_plan_revision": 1206,
-  "ready_task_output_at_utc": "2026-12-16T17:48:29+00:00",
-  "current_focus": "MB4 bounded original query-reference retirement and service absence",
-  "next_gate": "REQ242 partial:strictquerypositive observed but namespace/reference/manager retirement unknown;new246historicalUNKNOWN preserved",
+  "ready_task_output_id": "continuous-hardening-r1209-20261216180103",
+  "ready_task_output_plan_revision": 1209,
+  "ready_task_output_at_utc": "2026-12-16T18:01:03+00:00",
+  "current_focus": "MB4 actual generated worker dependency and whole service acceptance",
+  "next_gate": "REQ242partial:actualnative service/query retirement complete;outergeneratedstructimport failure leaves114protections unknown",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2937,6 +2937,18 @@
       "covers": [
         "REQ-242"
       ]
+    },
+    {
+      "name": "TASK247 partial native service retirement and generated import diagnosis",
+      "timestamp_utc": "2026-12-16T18:08:41+00:00",
+      "event_sequence": 4320,
+      "delivered": "New20slot native query-reference fixture/driver/three docs; actualstrictnative query+completeSCM lifetime,outermissingstruct preserved",
+      "verified": "source-only strictpinnedbuild/formatlintparse/35-old246exact. fixture-only5models123negatives/7args/no-go/20sampleedge21refused. Actual10644exit1/logclosed;native0EOF/normalJob/logsyncedclosed/fullrawhash,8SDqueries-positive1-2-7/4negativeconflicts/STOPPEDPID0/Delete1/serviceclose1/ownquery0closed0 thenquery1absence1060/managerclose1/2SDfrees/op72. OuterNameErrorstruct dueactualscriptimportmissing,localnamespaceinjectionmasked;0of114pins/4guards. Nativecomponentaccepted,outerroot114UNKNOWNpreserved/no newnative serviceUNKNOWN/old246untouched. Alloriginalresultsobserved,REQ242end-to-endpartial.",
+      "next": "Exact7tracked docs-ledgerfiles and3privateQA/secrets/indexreview/localpartialcommit,nopush. Then TASK248 existingREQ242 versioneddriver addstruct togeneratedworkerimports; testactualstdlibimports-only puredefinition execution reproducesoldNameError/newactual247data+negativepasses,notnamespaceinjection. Reuseimmutable247nativebuild/source/no rebuild;newroot/cohort;onlynative247namespacewithpositivelyobservedoriginal1060removal canbe exclusive-createdagain,neveradoptcollision. Old247outerroot/pins retained/no rerun,246243serviceUNKNOWN/217227/7228972296 untouched. NeedonefreshactualwholeSCM+Job/log/114pins6mapsorboundeddiagnosis beforeREQ242complete. Continueproductiontrustedinitializer/image-root/faultcrash/IPCjournal/fullclients/master scope.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-242"
+      ]
     }
   ],
   "blocks": [
@@ -4672,8 +4684,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1206,
-  "event_sequence": 4307,
+  "plan_revision": 1209,
+  "event_sequence": 4321,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8221,6 +8233,16 @@
           "REQ-242"
         ],
         "plan_revision": 1206
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:01:01+00:00",
+        "event_sequence": 4310,
+        "role": "planner",
+        "evidence": "Planned TASK-247 REQ-242 implementation plan requirements and acceptance matrix unchanged; sixQA/docs files Implementation Quality Contract. Sourcegrounded246fullrawphase6/183ambiguity/nativeScm-loop;new247namespace20preownedreadonlyslots/individualopen-close/failurekind-operation;neveradopt/mutate/Deletebyname. Existing20*25ms/1060absence/originalSTOPPEDPID0/Deleteonce/allSCM-SD-Job-log114pins6maps mandatory;strictproduct35unchanged. Oneprimarystrictquerypositive+retirementorboundedUNKNOWN;old246immutable/noretry/productionpending.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1209
       }
     ],
     "implementer": [
@@ -10926,6 +10948,16 @@
           "REQ-242"
         ],
         "plan_revision": 1206
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:08:38+00:00",
+        "event_sequence": 4317,
+        "role": "implementer",
+        "evidence": "Implemented TASK-247 REQ-242 qa_task247_service_retirement.py/newCpp-CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1209-20261216180103 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1209-20261216180128. New247namespace/20preowned readonlyqueryslots/onceclose receipts/failurekind-operation;nativefullSCM positive observed,outermissingimportpartial recorded. Product35/SDKunchanged;rawfirst/failuredownload preserved.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1209
       }
     ],
     "validator": [
@@ -13420,6 +13452,16 @@
           "REQ-242"
         ],
         "plan_revision": 1206
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:08:39+00:00",
+        "event_sequence": 4318,
+        "role": "validator",
+        "evidence": "Validated TASK-247 REQ-242 reviewed2_checks.py/extra_checks.py/preflight.py/diagnose_document.py source-only pinnedbuild/formatlintparse/exact35-old246. fixture-only five models123generatednegatives/7actualargv/no-go/20sampleboundary21refused. Actual10644exit1/logclosed, originalnative0/EOF/normalJobclosed/rawlogsyncclose-hashdownload. Exact8rawSD/query/conflicts/strictpositive1-2-7/STOPPEDPID0/Delete1/serviceclose1/queryslot0open-close0 then slot1absent1060/managerclose1/2SDfrees/op72. Completeactualnativecomponent accepted. Afterwards actualgeneratedvalidator NameError structmissing;testnamespaceinjectedstructmaskeddependency.0of114pins/no trace/4guards outerunaccepted. Preserveouterroot114UNKNOWN,nonewnative serviceUNKNOWN;old246untouched,no followupremote. Alloriginalcommandsobserved;REQ242end-to-endpartial.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1209
       }
     ],
     "reviewer": [
@@ -15884,6 +15926,16 @@
           "REQ-242"
         ],
         "plan_revision": 1206
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:08:39+00:00",
+        "event_sequence": 4319,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-247 REQ-242 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative forremainingdefect: versioneddriver oneexplicitgeneratedstdlibimport plus actual-import-only puredefinition execution usingactual247native,not newnativeframework/rebuild or injectingdependencyin testnamespace. Sourcecompilation/model6globals missedrealworkerstructimport;nativeSCMpositive fullyobservedbutdoesnotfabricateouterpins/boot/free6maps. New247typedqueryslots actualfirstopen-close0second1060 proveonlyneworiginalnamespace,not246ambiguity. Productstrictpolicy20*25ms/SDKpredicate/caps unchanged;no objectadoption/savedPID/oldUNKNOWNcleanup. Outerroot114UNKNOWN retained,originalnativeSCMretired known. No productioninitializer/fullclientclaim.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1209
       }
     ],
     "closer": []
@@ -15891,22 +15943,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4297,
+  "exploration_output_event_sequence": 4311,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4298,
+  "ready_task_output_event_sequence": 4312,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1132-20261216092815",
-      "timestamp_utc": "2026-12-16T09:28:15+00:00",
-      "plan_revision": 1132,
-      "event_sequence": 4034,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-228"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1136-20261216102001",
       "timestamp_utc": "2026-12-16T10:20:01+00:00",
@@ -16115,15 +16156,26 @@
         "TASK-246"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1209-20261216180103",
+      "timestamp_utc": "2026-12-16T18:01:03+00:00",
+      "plan_revision": 1209,
+      "event_sequence": 4312,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-247"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-246",
-  "current_task_entered_at_utc": "2026-12-16T17:48:31+00:00",
-  "current_task_event_sequence": 4299,
-  "current_task_ready_output_id": "continuous-hardening-r1206-20261216174829",
+  "current_task_id": "TASK-247",
+  "current_task_entered_at_utc": "2026-12-16T18:01:04+00:00",
+  "current_task_event_sequence": 4313,
+  "current_task_ready_output_id": "continuous-hardening-r1209-20261216180103",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-16T17:58:35+00:00",
-  "current_task_closure_event_sequence": 4307,
+  "current_task_closed_at_utc": "2026-12-16T18:08:42+00:00",
+  "current_task_closure_event_sequence": 4321,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -18614,25 +18666,35 @@
       "event_sequence": 4307,
       "entry_event_sequence": 4299,
       "ready_task_output_id": "continuous-hardening-r1206-20261216174829"
+    },
+    {
+      "task_id": "TASK-247",
+      "status": "partial",
+      "reason": "checkpoint TASK247 partial native service retirement and generated import diagnosis: New20slot native query-reference fixture/driver/three docs; actualstrictnative query+completeSCM lifetime,outermissingstruct preserved",
+      "next": "Exact7tracked docs-ledgerfiles and3privateQA/secrets/indexreview/localpartialcommit,nopush. Then TASK248 existingREQ242 versioneddriver addstruct togeneratedworkerimports; testactualstdlibimports-only puredefinition execution reproducesoldNameError/newactual247data+negativepasses,notnamespaceinjection. Reuseimmutable247nativebuild/source/no rebuild;newroot/cohort;onlynative247namespacewithpositivelyobservedoriginal1060removal canbe exclusive-createdagain,neveradoptcollision. Old247outerroot/pins retained/no rerun,246243serviceUNKNOWN/217227/7228972296 untouched. NeedonefreshactualwholeSCM+Job/log/114pins6mapsorboundeddiagnosis beforeREQ242complete. Continueproductiontrustedinitializer/image-root/faultcrash/IPCjournal/fullclients/master scope.",
+      "timestamp_utc": "2026-12-16T18:08:42+00:00",
+      "event_sequence": 4321,
+      "entry_event_sequence": 4313,
+      "ready_task_output_id": "continuous-hardening-r1209-20261216180103"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1206-20261216174857",
-  "pre_edit_plan_revision": 1206,
-  "pre_edit_at_utc": "2026-12-16T17:48:57+00:00",
-  "pre_edit_event_sequence": 4302,
-  "pre_edit_task_id": "TASK-246",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1209-20261216180128",
+  "pre_edit_plan_revision": 1209,
+  "pre_edit_at_utc": "2026-12-16T18:01:28+00:00",
+  "pre_edit_event_sequence": 4316,
+  "pre_edit_task_id": "TASK-247",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task246_service_observation.py",
-    ".idea-to-code/continuous-hardening/artifacts/task246-service-query.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task246-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task247_service_retirement.py",
+    ".idea-to-code/continuous-hardening/artifacts/task247-service-query.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task247-native-cmake.txt",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1206-20261216174829",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1206-20261216174829",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1209-20261216180103",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1209-20261216180102",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -27309,6 +27371,25 @@
       "plan_revision": 1206,
       "event_sequence": 4302,
       "at_utc": "2026-12-16T17:48:57+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1209-20261216180128",
+      "task_id": "TASK-247",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task247_service_retirement.py",
+        ".idea-to-code/continuous-hardening/artifacts/task247-service-query.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task247-native-cmake.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1209-20261216180103",
+      "exploration_output_id": "continuous-hardening-explore-r1209-20261216180102",
+      "visible_output_id": "continuous-hardening-visible-r1209-20261216180126",
+      "plan_revision": 1209,
+      "event_sequence": 4316,
+      "at_utc": "2026-12-16T18:01:28+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -35559,6 +35640,24 @@
       "exploration_output_id": "continuous-hardening-explore-r1206-20261216174829",
       "event_sequence": 4301,
       "acquired_at_utc": "2026-12-16T17:48:56+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1209-20261216180127",
+      "owner": "agent",
+      "task_id": "TASK-247",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task247_service_retirement.py",
+        ".idea-to-code/continuous-hardening/artifacts/task247-service-query.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task247-native-cmake.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1209,
+      "ready_task_output_id": "continuous-hardening-r1209-20261216180103",
+      "exploration_output_id": "continuous-hardening-explore-r1209-20261216180102",
+      "event_sequence": 4315,
+      "acquired_at_utc": "2026-12-16T18:01:27+00:00"
     }
   ],
   "delegation_records": [
@@ -37337,6 +37436,16 @@
       "plan_revision": 1203,
       "event_sequence": 4294,
       "recorded_at_utc": "2026-12-16T17:48:22+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1206-20261216180056",
+      "classification": "new-related-scope",
+      "summary": "TASK247 bounded readonly reference retirement within REQ242",
+      "rationale": "F246 actualstrictquerypositive butfirstnamedprobe fatal183 ambiguousclose-vs-classification,originalretirement incomplete. Preserve246UNKNOWN;newnamespace only. No newproductrequirement orsecurityrelaxation.",
+      "action": "SixQA/docs paths. New247namespace/preowned20queryslots/individualopen-close outcomes/failurekind-operation;queryrefs onlycloseonce,noadopt/delete/reconfig. Keeporiginal20*25mswindow and1060absence+alloriginalSCM-SD-Job-log114pins6maps. Product35unchanged,oneprimary orUNKNOWN.",
+      "plan_revision": 1206,
+      "event_sequence": 4308,
+      "recorded_at_utc": "2026-12-16T18:00:56+00:00"
     }
   ],
   "scope_override_records": [
@@ -38252,7 +38361,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1206-20261216174855",
+  "visible_output_id": "continuous-hardening-visible-r1209-20261216180126",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -42229,6 +42338,20 @@
       "at_utc": "2026-12-16T17:48:55+00:00",
       "assistant_body_sha256": "b02a793a908f91efe712898b80843887cad3d339277813f7b68c236be0395214",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1209-20261216180126",
+      "task_id": "TASK-247",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1209-20261216180103",
+      "exploration_output_id": "continuous-hardening-explore-r1209-20261216180102",
+      "plan_revision": 1209,
+      "event_sequence": 4314,
+      "at_utc": "2026-12-16T18:01:26+00:00",
+      "assistant_body_sha256": "64f3b9625233ab02bfa81fa93d08ee7fd5f70610078be5c24a0c7ea42c0dea42",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -42536,9 +42659,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T17:48:26+00:00",
-  "master_backlog_plan_revision": 1206,
-  "master_backlog_event_sequence": 4295,
+  "master_backlog_synced_at_utc": "2026-12-16T18:01:00+00:00",
+  "master_backlog_plan_revision": 1209,
+  "master_backlog_event_sequence": 4309,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -45224,6 +45347,28 @@
         "REQ-242"
       ],
       "plan_revision": 1206
+    },
+    {
+      "timestamp_utc": "2026-12-16T18:08:40+00:00",
+      "id": "F-247-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Actual247native fullyretired/strictquerypositive;generatedoutervalidator then NameError structmissing. Localpurevalidator test suppliedstruct externally andmaskedactualgeneratedimport gap.0of114pins/fourguards;outerrootbf83a349fffd UNKNOWN,no newnative serviceUNKNOWNbecauseoriginalDelete/service-manager-querycloses/1060/2SDfrees complete. Preserveimmutable247sources/raw/build. Newdriver actual-import-only execution must reproduceoldfailureandnewpass;no native rebuildnecessary.",
+      "covers": [
+        "REQ-242"
+      ],
+      "plan_revision": 1209
+    },
+    {
+      "timestamp_utc": "2026-12-16T18:08:41+00:00",
+      "id": "I-247",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: execute generated puredefinition path with standard imports copied fromactualscript,notconvenienttestnamespace injections. Bytecodecompile doesnotresolveglobals. Completeinnernative result separatefromouterinput-pin acceptance;recordknownnative cleanup withoutinventingserviceUNKNOWN orclearingouterUNKNOWN. Newnamedreadreferenceclose/absenceworkswithinunchangedtwoof20polls. No skillchanges installed.",
+      "covers": [
+        "REQ-242"
+      ],
+      "plan_revision": 1209
     }
   ],
   "pending_plan_update_sections": [],
@@ -45761,8 +45906,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "bfe700c5cbd7cb21a2d7a046fa8d89c4693a369b723f513fd4f3b9e05a64dc53",
-  "ready_task_output_plan_fingerprint": "bfe700c5cbd7cb21a2d7a046fa8d89c4693a369b723f513fd4f3b9e05a64dc53",
+  "exploration_output_plan_fingerprint": "549924180f5063ed1cf1a6bd43620b7e20e44fe14565289a96c93ba93e608878",
+  "ready_task_output_plan_fingerprint": "549924180f5063ed1cf1a6bd43620b7e20e44fe14565289a96c93ba93e608878",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

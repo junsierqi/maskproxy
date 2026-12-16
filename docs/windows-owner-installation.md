@@ -869,3 +869,62 @@ Also record individual operation/close outcomes so a synthetic conflict cannot
 be confused with a native failure. Do not weaken product permissions or budgets.
 Trusted production initialization, faults/crash/replay, journal/IPC/fullclients
 and master remaining scope stay open. All started commands have observed exits.
+
+
+## TASK247 partial: native service retired; generated validator lacked import
+
+The new MaskProxyDisabledProbe247 fixture pre-owns20 distinct query-reference
+slots. It records each open/error/close-attempt/close-error/closed outcome and
+separates native API failures from QA requirement checks with operation markers.
+Only the returned read-only reference is closed; no named object is adopted,
+deleted or reconfigured. Original20 polls/25ms interval and required1060 remain.
+The [DeleteService contract](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-deleteservice)
+requires stopped state and all service handles closed before removal; an
+[OpenService reference](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-openservicew)
+belongs to its calling process and can be closed without claiming object ownership.
+
+The strict pinned native build, five models,123 generated invalid receipts,
+seven actual invalid-argument refusals and actual no-go refusal pass. Exact20
+probe samples are accepted only with terminal1060;21 are refused. Complete
+nullable models remain nonacceptance. Pre-build helper syntax/lint errors were
+observed and corrected; no native execution occurred in those failed checks.
+The native image is built once. Product35/SDK96/source142/package98 remain exact.
+
+Actual cohort task247-service-d923891677 coordinator10644 exits1 and its log
+closes. Original native child exits0, EOF and natural original Kernel Job
+retirement are known; its exclusive raw log is synced/closed, full raw file
+downloaded and hashes agree. All eight actual SD/query/conflict records pass
+independent complete native validation with strict positives1/2/7. Original
+STOPPED/PID0 precedes one DeleteService and original service close. Probe0
+opens a read-only reference and closes it once with error0; probe1 returns1060.
+The original manager closes and both descriptors are freed, final operation72.
+This is complete native service fixture evidence, unlike246. It does not
+retroactively prove246's ambiguous branch or authorize touching old contexts.
+
+After this native retirement, generated Python validation raises NameError:
+struct is not defined. The worker import block lacks struct. Local pure
+validator tests injected struct into their test namespace and therefore hid
+the actual generated script dependency. Compilation alone did not detect it.
+The completed inner native/log/Job receipt can be validated locally, but the
+outer scope never produces its normal retirement receipt: zero of114 input
+pins close explicitly, no trace, four before/finally old maps match rather
+than six. Do not fabricate the missing outer boot/free/SDK/pin receipt.
+
+Preserve t247-scm-bf83a349fffd and114 input protections as historical outer
+UNKNOWN. The original native service removal is confirmed by its exact
+receipt, so this is not a new unconfirmed service lifetime. Keep246's
+MaskProxyDisabledProbe246/root9d1ad6d7aa4b UNKNOWN,243/217/227 and72289/72296
+unchanged. No follow-up remote operation or saved-PID lookup occurred.
+task247-service-partial.json and build/task247-plan/diagnosis.json preserve
+the full source/build/raw/inner/native/outer/guard evidence and exact hashes.
+REQ242 end-to-end fixture remains partial.
+
+Next a versioned driver adds the missing standard import to the generated
+worker and executes its pure definitions with only imports actually present
+in that script. The old generated source must reproduce NameError; the new
+source must validate complete actual247 data and negative receipts without
+test-injected struct. Reuse unchanged native bytes, an exclusively new root
+and only the native namespace whose original removal was positively observed;
+CreateService remains exclusive and collision-refusing. Never rerun the old
+cohort or manipulate its pins. Native retirement does not establish production
+installer/image/root authority, physical durability, recovery or full clients.
