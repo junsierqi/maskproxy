@@ -41,6 +41,12 @@ if(WIN32)
   target_compile_definitions(owner_service_installation PUBLIC UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
   target_link_libraries(owner_service_installation PUBLIC advapi32)
   owner_warnings(owner_service_installation)
+
+  # Mechanical existing-image reader only; no host or initializer links it.
+  add_library(owner_installation_image STATIC installation_image.cpp)
+  target_compile_definitions(owner_installation_image PUBLIC UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
+  target_link_libraries(owner_installation_image PUBLIC owner_storage_security ntdll crypt32)
+  owner_warnings(owner_installation_image)
 endif()
 
 if(BUILD_TESTING)
@@ -104,5 +110,14 @@ if(BUILD_TESTING)
     owner_warnings(service_installation_test)
     add_test(NAME service_installation COMMAND service_installation_test)
     set_tests_properties(service_installation PROPERTIES TIMEOUT 10)
+    add_executable(installation_image_test installation_image_test.cpp)
+    target_link_libraries(installation_image_test PRIVATE owner_installation_image)
+    owner_warnings(installation_image_test)
+    add_test(NAME installation_image
+      COMMAND "${CMAKE_COMMAND}"
+        "-DTEST_EXE=$<TARGET_FILE:installation_image_test>"
+        "-DIMAGE=$<TARGET_FILE:maskproxy-owner>"
+        -P "${CMAKE_CURRENT_SOURCE_DIR}/installation_image_test.cmake")
+    set_tests_properties(installation_image PROPERTIES TIMEOUT 30)
   endif()
 endif()

@@ -2881,3 +2881,21 @@ TASK246 is [partial: strict query positives but retirement probe refusal](window
 TASK247 is [partial: native service retired, generated validator import missing](windows-owner-installation.md#task247-partial-native-service-retired-generated-validator-lacked-import): all8 strict queries/conflicts and original Delete/service/manager/2SD/query-reference/1060 lifetime pass; native0/normalJob/log closed. Missing struct import then fails outer worker:0of114pins/four guards, original coordinator10644exit1/logclosed. Preserve new outer-root UNKNOWN and old246service UNKNOWN; REQ242 end-to-end and production work remain open.
 
 TASK248 accepts the [whole original service inspection fixture](windows-owner-installation.md#task248-whole-original-service-inspection-fixture-accepted): four local models/actual-import-only oldfailure-newpass/123 negatives; original coordinator7056exit0/logclosed, exact8SD-query-conflict results/SCM1060+all original closes/normalJob-log before114pins/sixguards,159 actual receipt mutations refuse. Native bytes/product35 unchanged. Production authority/composition/recovery/fullclients remain open; all old UNKNOWN preserved.
+
+TASK249 adds the [inactive original image reader](windows-owner-installation.md#task249-inactive-original-installation-image-reader): fixed existing leaf/original read HANDLE, bounded SHA256/IDs/explicit close; strict39-source build/13CTest and18 actual file cases pass, actual built-host CMake hash agrees. New reparse1314 is explicitly skipped, old219 skip remains. Old35 inputs archived/other34 unchanged/source142-SDK96-package98 exact. Parent/actualSD/package authority and production composition/recovery/fullclients remain open; host unlinked and old UNKNOWN untouched.
+
+
+TASK249 uses the existing standalone native entry point. Reproduce in a new
+empty directory; preserve the accepted build/task249-plan/native-build and raw
+evidence rather than reconfiguring it:
+
+    cmake -S clients/desktop/windows_service -B build/owner-image-new -G "Visual Studio 17 2022" -A x64 -T "v143,version=14.36.32532,host=x64" -DCMAKE_SYSTEM_VERSION=10.0.22621.0 -DBUILD_TESTING=ON
+    cmake --build build/owner-image-new --config Release -- /nr:false /m:1
+    ctest --test-dir build/owner-image-new -C Release --output-on-failure -V
+    ctest --test-dir build/owner-image-new -C Release -R "^installation_image$" --output-on-failure -V
+
+The installation_image CTest supplies only its freshly built test and host
+target paths to installation_image_test.cmake. That script obtains the expected
+digest with CMake file(SHA256); it does not use PATH or an installed client as
+the image payload. Test data and any failure context remain in the new build
+directory. Ordinary-user file fixtures are not protected production installation.

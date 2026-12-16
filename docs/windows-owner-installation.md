@@ -979,3 +979,80 @@ privilege, restart/crash/rollback or physical durability. The product host
 remains unlinked to these components and networking remains gated. Continue
 the production composition and remaining master requirements; full product
 development and Windows/Linux/multiplatform client acceptance are not complete.
+
+
+## TASK249 inactive original installation image reader
+
+InstallationImage adds the missing original file acquisition/content mechanics
+from TASK235. It is a separate static native component; the old service host
+does not link or call it. It opens only existing maskproxy-owner.exe relative
+to a borrowed original image-directory HANDLE. FILE_OPEN never creates a missing
+file; READ_DATA/READ_ATTRIBUTES/READ_CONTROL/SYNCHRONIZE and FILE_SHARE_READ
+permit metadata queries and readers while refusing new write/delete opens.
+Original output slots exist before NtCreateFile; unusual success, pending or
+failure with an output remains native_unknown and is retained.
+
+Acquisition uses existing storage_object regular-file/directory, two-sample ID,
+single-link, no-reparse and no-delete-pending checks. It retains the original
+file. The caller must admit the actual file SD through its metadata-only
+borrowed file() before verify, admit/retain the complete original parent/
+ancestor chain, and independently authenticate the expected release digest.
+This component does not manufacture those proofs or accept an arbitrary leaf,
+pathname, policy callback, execution request or initialization flag.
+
+Verification happens once through the same original file: nonempty size at
+most16MiB, bounded reads/EOF, SHA256 and pre/post original directory/file IDs
+and size. The one-shot CryptHashCertificate2 API is already used by
+storage_identity.cpp; reuse avoids a new crypto-handle/provider framework.
+The bounded local read buffer is at most16MiB and allocation failure refuses.
+This is an implementation limit for the staged owner image, not a new user
+feature or whole-process memory bound. The observed built stub is107520bytes.
+Digest/ID copies are observations, not installation authority or physical
+immutability against privileged/existing mapped writers. Actual ACL and
+trusted package/release provenance remain caller duties.
+
+record() publishes only after verification and while the original file remains
+held. Explicit close consumes the original known HANDLE once; known close is
+idempotent, and uncertain output/close retains native_unknown without retry.
+The borrowed directory is never closed. No create/write/delete/execute,
+permission repair, missing-file fallback, package/signature authentication or
+production service/store initialization is introduced.
+
+Strict Windows x64 MSVC14.36.32532/SDK10.0.22621.0 C++20 static-CRT /W4 /WX
+build and all13 standalone CTest entries pass; observed CTest wall time1.76s.
+The new ordinary-user file fixture passes18 cases with19 image owners retired,
+29 fixture HANDLEs closed and two queried descriptor allocations freed.
+Evidence includes SHA256 abc, independently computed65537-byte and exact16MiB
+vectors, wrong digest, empty/missing/directory/hardlink, existing-writer refusal,
+two readers retaining the same object, new write/delete sharing refusal,
+invalid/pipe/file parent refusal, parent rename refusal, no reentry, record
+invalidation after close and16MiB+1 refusal before read/allocation/hash.
+
+CMake file(SHA256) independently hashes the actual freshly built host; the
+native test copies that exact file as data, hashes its original HANDLE and
+matches the independent oracle. The host is never executed. Its exact fixture
+SHA256 is5d618aeacc941976e9ce37086c6a74034ff59ee6af1d1c08d42cb754e732a5b5.
+The new reparse fixture is explicitly skipped because CreateSymbolicLink
+returns1314; no privilege adjustment or fallback occurs. The older storage
+object reparse test independently retains its existing1314 skip. Neither is
+claimed as executed reparse refusal. Native uncertain-close/read-fault injection
+and trusted SYSTEM/image-parent/ACL/package composition remain unexecuted.
+
+Before editing CMake, all35 old native inputs were copied byte-exact to
+build/task249-plan/native35-original. Only CMake changes among those35; the
+other34 remain exact. The new context has39 files, preserved in first-local/
+native39-inputs and native-context.json. Original source142/SDK96/package98
+facts still exactly match the pre-edit snapshot. Do not rewrite old35 acceptance
+to describe39 or rerun old35 current-source guards against a changed context.
+First logs, owned file fixtures, new build, independent hash artifacts and
+code/frozen-source reviews remain under build/task249-plan; all started
+coordinators have observed exits and closed logs. No remote SCM or old UNKNOWN
+resource was accessed. Historical247 outer114,246/243 service,217/227 and
+72289/72296 remain untouched.
+
+This is source-only/fixture-only inactive file-mechanics acceptance, not a
+production trusted image installation. Next compose actual protected image
+directory/file SD and OS-ancestor admission with authenticated package/release
+input, original service and admitted SYSTEM installer session before creating
+protected state. Rollback/write-flush-release faults, crash/replay, journal/IPC,
+network activation, full clients and master remaining requirements stay open.

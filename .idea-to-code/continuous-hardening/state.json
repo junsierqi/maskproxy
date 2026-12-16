@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T18:19:45+00:00",
+  "updated_at_utc": "2026-12-16T18:48:46+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1212-20261216181201",
-  "exploration_output_plan_revision": 1212,
-  "exploration_output_at_utc": "2026-12-16T18:12:01+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1217-20261216183201",
+  "exploration_output_plan_revision": 1217,
+  "exploration_output_at_utc": "2026-12-16T18:32:01+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1212-20261216181201",
-  "ready_task_output_plan_revision": 1212,
-  "ready_task_output_at_utc": "2026-12-16T18:12:01+00:00",
-  "current_focus": "MB4 production trusted installer image service root composition",
-  "next_gate": "REQ242 native service inspection fixture accepted;production initialization authority and remaining full product requirements open",
+  "ready_task_output_id": "continuous-hardening-r1217-20261216183202",
+  "ready_task_output_plan_revision": 1217,
+  "ready_task_output_at_utc": "2026-12-16T18:32:02+00:00",
+  "current_focus": "MB4 protected original image and trusted installer composition",
+  "next_gate": "REQ249 inactive image mechanics acceptedwithexplicitreparse skip;productionimage-parentSD-packageauthority andfullproductremainrequired",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2961,6 +2961,18 @@
       "covers": [
         "REQ-242"
       ]
+    },
+    {
+      "name": "TASK249 accept inactive original installation image reader",
+      "timestamp_utc": "2026-12-16T18:48:45+00:00",
+      "event_sequence": 4349,
+      "delivered": "NewfixedleafNtFILE_OPEN/hash/metadata/onceclose component+native/CMake tests andthree docs;hostunlinked/new39context/old35snapshot",
+      "verified": "source-only strictMSVC14.36.32532 SDK10.0.22621 C++20staticW4WX build0/format/new39exact/old35archived-other34exact/source142-SDK96-pkg98exact/hostimports noimagehelper/links. fixture-only13CTest0/1.76s,new18actualfilecases19imageowners29fixtureHANDLEcloses2SDfrees/abc-65537-16MiB/oversizebeforeIO/sharing-writer-tworeader/type-hardlink-rename/actualbuiltHost107520bytes nativeSHA256equalsCMake5d618aeacc941976e9ce37086c6a74034ff59ee6af1d1c08d42cb754e732a5b5. Newimage1314reparseSKIP andoldobject1314SKIP explicit,no privileges/faultinjection/remoteSCM. Alloriginalcommandsresultsobserved/logsclosed;readonlyfixtureonly,notproductionparentSD/package/initializerauthority.",
+      "next": "Inspect exact12tracked files including4newnative sources/CMake/three docs/fourledger andsecrets/indexbytecheck/localcommit,nopush. Then MB4 composeactualprotectedimage-directory/file SD andOSancestor admission withauthenticatedpackage/release digest/originalservice/admittedSystemMSIsession beforeprotectedstorecreation. ReuseInstallationImage originalfile andacceptedservice-inspection boundary,notpublichash/SID/marker/System-as-permission. NewQA mustuseaccepted39manifest andseparateoriginalsource142-facts;do notrecomputeold35guardsagainst39 ormodifyacceptedoldQA. NeedactualSYSTEMprotectedimage admission andnegativeSD/ancestor/conflict plusoriginalresource retirement;nativewrite-flush-releasefault/crash/replay/MSIrollback/IPCjournal/fullWindowsLinuxclients/masterrequirementsremain. Keep247outer114/246243service217227UNKNOWN/7228972296 andallbuildraw evidence untouched;no reboot/backupbypass/push.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-249"
+      ]
     }
   ],
   "blocks": [
@@ -4694,10 +4706,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T17:12:00+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-249",
+      "description": "Technical MB4 prerequisite derived from TASK235 originalimage requirement: inactive InstallationImage opens only fixed maskproxy-owner.exe relative to borrowed original trustedimage directory with FILE_OPEN/no write-delete sharing;retainallnativeoutputs,actualregular-singlelink-noReparse IDs before/after,read-only SHA256 throughsamehandle againstcallertrusted32byte release digest,finite16MiB image bound andexplicitonceclose/UNKNOWN. No creation/write/delete/execute/path/hashpermissionfallback. Caller separatelyadmitsoriginalancestors/actualfileSD/trustedpackage+digest. Actualnativefile/hash/sharing/identity-negative/concurrentreader/missingfile evidence plusbuiltownerimagewithindependentCMakehash;source39standalonebuild/tests/docs. Notproductionauthority orfullinstalleracceptance.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T18:31:02+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1212,
-  "event_sequence": 4335,
+  "plan_revision": 1217,
+  "event_sequence": 4350,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8265,6 +8284,16 @@
           "REQ-242"
         ],
         "plan_revision": 1212
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:31:51+00:00",
+        "event_sequence": 4338,
+        "role": "planner",
+        "evidence": "Planned TASK-249 REQ-249 derivedMB4/TASK235 originalimage prerequisite implementation plan and requirements acceptance matrix. Eightfiles Implementation Quality Contract/source-grounded existingNtmetadata/CryptHashCertificate2 pattern. Fixedleaf readonlyFILE_OPEN/originalparent-fileIDs/samehandle32digest/16MiBbound/oncecloseUNKNOWN;calleractualSD-package-parenttrustseparate. Old35fullysnapshottedbeforeCMakeedit/new39context;other34native/hostSDKsource142 frozen. Actual installation_image_test.cpp via ctest --test-dir build/task249-plan/native-build -C Release --output-on-failure plusfile/type/sharing/tworeader/size-negative/builtHostCMakeSHAoracle and13CTest/review/localcommit. No cryptoproviderframework/nativehostlink/productionpermission.",
+        "covers": [
+          "REQ-249"
+        ],
+        "plan_revision": 1217
       }
     ],
     "implementer": [
@@ -10990,6 +11019,16 @@
           "REQ-242"
         ],
         "plan_revision": 1212
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:48:42+00:00",
+        "event_sequence": 4346,
+        "role": "implementer",
+        "evidence": "Implemented TASK-249 REQ-249 installation_image.hpp/.cpp/_test.cpp/_test.cmake/standaloneCMake andthree docs under READY_TASK_OUTPUT_ID continuous-hardening-r1217-20261216183202 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1217-20261216183227. Fixedleaf originalNtFILE_OPEN reader/metadata/samehandle SHA256 usingexistingCryptHashCertificate2/16MiBbound/onceclose UNKNOWN. Newstaticlibraryunlinkedhost;calleractualSD-parent-packageauthority separate. Old35fullsnapshot/CMakeonlyoldnativechange/new39inputs andfirstlogs preserved.",
+        "covers": [
+          "REQ-249"
+        ],
+        "plan_revision": 1217
       }
     ],
     "validator": [
@@ -13504,6 +13543,16 @@
           "REQ-242"
         ],
         "plan_revision": 1212
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:48:43+00:00",
+        "event_sequence": 4347,
+        "role": "validator",
+        "evidence": "Validated TASK-249 REQ-249 checks.py/review.py/check_frozen_sources.py: source-only clangformat/strictMSVC14.36.32532 SDK10.0.22621 C++20W4WXstaticbuild0/new39snapshotexact/old35snapshot34unchanged/source142-SDK96-pkg98 exact/hostimports noimagehash-Ntopen/links. fixture-only13CTestpass actualwall1.76s;new18filecases/19imageownersretired/29fixtureHANDLEcloses/2descriptorfrees. Actualabc/multichunk65537/exact16MiB/wronghash/missingempty-directory-hardlink/writer-sharing/tworeaders/metadata-invalidparents/rename/afterclose/oversize16MiB+1-beforeIO andbuiltHost107520bytes originalhash matchesCMake independentSHA256. Newimage reparse native1314 SKIP/oldobject1314SKIP both explicit,no privilegeadjust. No fakefaultinjection/productionimageSD/System/packageauthority/remoteSCM. Original37942exit0 andmonitor51789exit0,review6853/frozencheck/allhelpers observed;alllogsclosed.",
+        "covers": [
+          "REQ-249"
+        ],
+        "plan_revision": 1217
       }
     ],
     "reviewer": [
@@ -15988,6 +16037,16 @@
           "REQ-242"
         ],
         "plan_revision": 1212
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:48:44+00:00",
+        "event_sequence": 4348,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-249 REQ-249 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative adopted:reuseexistingCryptHashCertificate2 boundedbuffer ratherthan newCNGhandleframework orhashpathname/reopen. Smallprivatefileowner/explicitonceclose/nativeoutputuncertainty/metadataIDs/16MiB allocation-readbound;publicdigestcopy notpermission. CalleractualSD-query admission/OSancestor-parent/authenticatedrelease requiredbeforeverify;notprovidedbyordinaryfixture. ActualbuilthostCMake independentoracle and18nativefilecases/13CTest;newreparse1314 andoldreparse1314 skipsnotpassednativecases,close-faultunexecuted. OnlyCMakeoldnativechanges/all35archived/34othersexact/new39declared;SDK96/source142/pkg98exact/hostsourceunlinked. Docsactualboundaries/commands/retainedraw correct. No oldUNKNOWN/remoteSCM/coreexecute/privilegeadjust ornew productfeature;productioncomposition andfullmaster scope remainopen.",
+        "covers": [
+          "REQ-249"
+        ],
+        "plan_revision": 1217
       }
     ],
     "closer": []
@@ -15995,22 +16054,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4325,
+  "exploration_output_event_sequence": 4340,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4326,
+  "ready_task_output_event_sequence": 4341,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1141-20261216104429",
-      "timestamp_utc": "2026-12-16T10:44:29+00:00",
-      "plan_revision": 1141,
-      "event_sequence": 4063,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-230"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1145-20261216110745",
       "timestamp_utc": "2026-12-16T11:07:45+00:00",
@@ -16219,15 +16267,26 @@
         "TASK-248"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1217-20261216183202",
+      "timestamp_utc": "2026-12-16T18:32:02+00:00",
+      "plan_revision": 1217,
+      "event_sequence": 4341,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-249"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-248",
-  "current_task_entered_at_utc": "2026-12-16T18:12:02+00:00",
-  "current_task_event_sequence": 4327,
-  "current_task_ready_output_id": "continuous-hardening-r1212-20261216181201",
+  "current_task_id": "TASK-249",
+  "current_task_entered_at_utc": "2026-12-16T18:32:03+00:00",
+  "current_task_event_sequence": 4342,
+  "current_task_ready_output_id": "continuous-hardening-r1217-20261216183202",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T18:19:45+00:00",
-  "current_task_closure_event_sequence": 4335,
+  "current_task_closed_at_utc": "2026-12-16T18:48:46+00:00",
+  "current_task_closure_event_sequence": 4350,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -18738,23 +18797,37 @@
       "event_sequence": 4335,
       "entry_event_sequence": 4327,
       "ready_task_output_id": "continuous-hardening-r1212-20261216181201"
+    },
+    {
+      "task_id": "TASK-249",
+      "status": "verified",
+      "reason": "checkpoint TASK249 accept inactive original installation image reader: NewfixedleafNtFILE_OPEN/hash/metadata/onceclose component+native/CMake tests andthree docs;hostunlinked/new39context/old35snapshot",
+      "next": "Inspect exact12tracked files including4newnative sources/CMake/three docs/fourledger andsecrets/indexbytecheck/localcommit,nopush. Then MB4 composeactualprotectedimage-directory/file SD andOSancestor admission withauthenticatedpackage/release digest/originalservice/admittedSystemMSIsession beforeprotectedstorecreation. ReuseInstallationImage originalfile andacceptedservice-inspection boundary,notpublichash/SID/marker/System-as-permission. NewQA mustuseaccepted39manifest andseparateoriginalsource142-facts;do notrecomputeold35guardsagainst39 ormodifyacceptedoldQA. NeedactualSYSTEMprotectedimage admission andnegativeSD/ancestor/conflict plusoriginalresource retirement;nativewrite-flush-releasefault/crash/replay/MSIrollback/IPCjournal/fullWindowsLinuxclients/masterrequirementsremain. Keep247outer114/246243service217227UNKNOWN/7228972296 andallbuildraw evidence untouched;no reboot/backupbypass/push.",
+      "timestamp_utc": "2026-12-16T18:48:46+00:00",
+      "event_sequence": 4350,
+      "entry_event_sequence": 4342,
+      "ready_task_output_id": "continuous-hardening-r1217-20261216183202"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1212-20261216181231",
-  "pre_edit_plan_revision": 1212,
-  "pre_edit_at_utc": "2026-12-16T18:12:31+00:00",
-  "pre_edit_event_sequence": 4330,
-  "pre_edit_task_id": "TASK-248",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1217-20261216183227",
+  "pre_edit_plan_revision": 1217,
+  "pre_edit_at_utc": "2026-12-16T18:32:27+00:00",
+  "pre_edit_event_sequence": 4345,
+  "pre_edit_task_id": "TASK-249",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task248_service_primary.py",
+    "clients/desktop/windows_service/installation_image.hpp",
+    "clients/desktop/windows_service/installation_image.cpp",
+    "clients/desktop/windows_service/installation_image_test.cpp",
+    "clients/desktop/windows_service/installation_image_test.cmake",
+    "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1212-20261216181201",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1212-20261216181201",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1217-20261216183202",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1217-20261216183201",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -27467,6 +27540,27 @@
       "plan_revision": 1212,
       "event_sequence": 4330,
       "at_utc": "2026-12-16T18:12:31+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1217-20261216183227",
+      "task_id": "TASK-249",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/installation_image.hpp",
+        "clients/desktop/windows_service/installation_image.cpp",
+        "clients/desktop/windows_service/installation_image_test.cpp",
+        "clients/desktop/windows_service/installation_image_test.cmake",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1217-20261216183202",
+      "exploration_output_id": "continuous-hardening-explore-r1217-20261216183201",
+      "visible_output_id": "continuous-hardening-visible-r1217-20261216183225",
+      "plan_revision": 1217,
+      "event_sequence": 4345,
+      "at_utc": "2026-12-16T18:32:27+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -35751,6 +35845,26 @@
       "exploration_output_id": "continuous-hardening-explore-r1212-20261216181201",
       "event_sequence": 4329,
       "acquired_at_utc": "2026-12-16T18:12:30+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1217-20261216183226",
+      "owner": "agent",
+      "task_id": "TASK-249",
+      "files": [
+        "clients/desktop/windows_service/installation_image.hpp",
+        "clients/desktop/windows_service/installation_image.cpp",
+        "clients/desktop/windows_service/installation_image_test.cpp",
+        "clients/desktop/windows_service/installation_image_test.cmake",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1217,
+      "ready_task_output_id": "continuous-hardening-r1217-20261216183202",
+      "exploration_output_id": "continuous-hardening-explore-r1217-20261216183201",
+      "event_sequence": 4344,
+      "acquired_at_utc": "2026-12-16T18:32:26+00:00"
     }
   ],
   "delegation_records": [
@@ -37549,6 +37663,16 @@
       "plan_revision": 1209,
       "event_sequence": 4322,
       "recorded_at_utc": "2026-12-16T18:11:54+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1212-20261216183102",
+      "classification": "new-related-scope",
+      "summary": "TASK249 original installation image read pin within MB4 production composition",
+      "rationale": "TASK235requiresoriginaltrustedimagecapability;nativeinstallercontext/servicequerynowacceptedbutimageacquisition/contentmechanics absent. Technicalprerequisite only,no newuserfeature. Preserveaccepted35snapshotbeforeCMakechange.",
+      "action": "Eight native/build/docs files. Inactive fixedleaf maskproxy-owner.exe existing-only relativeopen underborrowedtrusted originalimagedirectory;no write/delete sharing,metadata/reparse/hardlink checks/original-handle bounded SHA256 andexplicit onceclose. Caller stilladmitsancestors/actualSD/package-release digest beforeverify. No installer/initpermission/hostlink/network changes. Native39source context,strictbuild/13CTest inclactualbuiltHostCMakeSHA256 independentoracle/review/localcommit.",
+      "plan_revision": 1212,
+      "event_sequence": 4336,
+      "recorded_at_utc": "2026-12-16T18:31:02+00:00"
     }
   ],
   "scope_override_records": [
@@ -38464,7 +38588,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1212-20261216181228",
+  "visible_output_id": "continuous-hardening-visible-r1217-20261216183225",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -42469,6 +42593,20 @@
       "at_utc": "2026-12-16T18:12:28+00:00",
       "assistant_body_sha256": "3e60aee586f669c6e8cbfff6a843f19cff392ea14fb8b5ae7d9fefe743da63a1",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1217-20261216183225",
+      "task_id": "TASK-249",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1217-20261216183202",
+      "exploration_output_id": "continuous-hardening-explore-r1217-20261216183201",
+      "plan_revision": 1217,
+      "event_sequence": 4343,
+      "at_utc": "2026-12-16T18:32:25+00:00",
+      "assistant_body_sha256": "d15cabfc2838bbb050f758b4bed0ab7547ae9e4ab20e689cc3395f494033fc60",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -42776,9 +42914,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T18:11:58+00:00",
-  "master_backlog_plan_revision": 1212,
-  "master_backlog_event_sequence": 4323,
+  "master_backlog_synced_at_utc": "2026-12-16T18:32:00+00:00",
+  "master_backlog_plan_revision": 1217,
+  "master_backlog_event_sequence": 4339,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -45497,6 +45635,17 @@
         "REQ-242"
       ],
       "plan_revision": 1212
+    },
+    {
+      "timestamp_utc": "2026-12-16T18:48:45+00:00",
+      "id": "I-249",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: code-grounded existingCryptHashCertificate2 avoidedunneededcryptoownerframework;actualCMake builtfileSHA256 oracle plusnativeoriginal-handle hash andboundary/sharingcases givesindependentIO evidence. Freezeold35beforeCMakegrowth,explicitnew39 andseparateoriginalsource142facts;do noteditoldQAguards tofitnewcount. Two actual1314reparse skipsremainunverified,notcompleteplatformsecurity. InitialpatchJS CMake-dollarinterpolation error appliednowrites;correctedbeforefirstbuild. No skillchangesinstalled.",
+      "covers": [
+        "REQ-249"
+      ],
+      "plan_revision": 1217
     }
   ],
   "pending_plan_update_sections": [],
@@ -46034,8 +46183,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "fe51cc2cd75b0471884b69815e8a49a3646418f09a383ef2a8bc88cc366a2b81",
-  "ready_task_output_plan_fingerprint": "fe51cc2cd75b0471884b69815e8a49a3646418f09a383ef2a8bc88cc366a2b81",
+  "exploration_output_plan_fingerprint": "2fd6ae27b1ddd13e67c4d5aab920fbd4475d0876bb05b0a8007469dc1fd14d26",
+  "ready_task_output_plan_fingerprint": "2fd6ae27b1ddd13e67c4d5aab920fbd4475d0876bb05b0a8007469dc1fd14d26",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 production trusted installer image service root composition
-- Next gate: REQ242 native service inspection fixture accepted;production initialization authority and remaining full product requirements open
+- Current focus: MB4 protected original image and trusted installer composition
+- Next gate: REQ249 inactive image mechanics acceptedwithexplicitreparse skip;productionimage-parentSD-packageauthority andfullproductremainrequired
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-248 REQ-242 implementation plan requirements and acceptance matrix unchanged,fourdriver/docsfiles Implementation Quality Contract. F247actualmissingstruct vsinjectedtestglobals;newactualstdlib-only puredefinition regressionoldNameError/newactual247native-case-negativespass. Immutable247native/source/fullraw/outer114UNKNOWN,knownoriginal247SCM1060 permitsnewexclusiveCreate samefixednativebytes/new248rootcohort,no build/noadoption. OnewholeprimarySCM-Job-log114pins6maps/actualnegativeaudit orUNKNOWN;old246243untouched/productionauthoritypending. | REQ-242 |
-| Implementer | Implemented TASK-248 REQ-242 qa_task248_service_primary.py/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1212-20261216181201 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1212-20261216181231. Versionedwrapper addsactualstructimport/freshroot,actualscriptstdlib-only puredefinition regression,immutable247source/build/raw/nativecomplete+outerpartial pinned. No nativebuild/oldmodulemutation/product35change. New248wholefixture result/docs recorded. | REQ-242 |
-| Validator | Validated TASK-248 REQ-242 checks.py/preflight.py/audit.py source-only:formatlintparse/exactsharedprepare/fourmodels/product35/source142/SDK96/pkg98/old247source-build-raw-partial unchanged. fixture-only actualstdlibimports-only oldNameError/newactual247native+innercasepass/123native negatives. Solewholeprimary task248-service-ffa88fe097 original7056exit0/logclosed;originalnative approvedboot-SID-birth-image/EOF0/normalJob/rawlog2writes-sync-close-readback-downloadmatch. Actual8SD/query/conflict records strictpositive1-2-7/fourcounterexamples;STOPPEDPID0/Deleteonce/serviceclose1/queryref0open-close0/probe1absence1060/managerclose1/2SDfrees/op72. AlloriginalSCM-Job-log before114reversepins/sixmaps.159actualreceiptmutations refuse,allstartedcommandsobserved. Inactivecomponentfixture accepted;productioninitializer/recovery/fullclients notaccepted,oldUNKNOWN untouched. | REQ-242 |
-| Reviewer | Reviewed TASK-248 REQ-242 Implementation Quality Contract in same-agent review and scope/boundary review. Obvious better alternative: oneimport+actualstdlib-only generatedgraph execution andversionedwrapper vsnative rebuild/refactor orfaultmaskingtestglobals. Oldmissingdependency reproduced/newactualdata+159negativeaudit pass withoutstructinjection. ActualwholeSCM-SD-query refs/Job-log/114pins6guards complete;name247exclusiveCreate reusedonlyafterverifiedoriginal2471060removal,notoldUNKNOWNadoption. Source/caps20*25ms/strictSD/SDKnormalpredicate unchanged. Old247outerroot114 and246243217227UNKNOWN/7228972296 remain,notretroaccepted. MB1-3 historical unchanged/MB4active. Necessarycomponentonly:productiontrustedpackage/image/root/initializerretirement/faultrollbackcrash/IPCjournal/fullclients remainopen. | REQ-242 |
+| Planner | Planned TASK-249 REQ-249 derivedMB4/TASK235 originalimage prerequisite implementation plan and requirements acceptance matrix. Eightfiles Implementation Quality Contract/source-grounded existingNtmetadata/CryptHashCertificate2 pattern. Fixedleaf readonlyFILE_OPEN/originalparent-fileIDs/samehandle32digest/16MiBbound/oncecloseUNKNOWN;calleractualSD-package-parenttrustseparate. Old35fullysnapshottedbeforeCMakeedit/new39context;other34native/hostSDKsource142 frozen. Actual installation_image_test.cpp via ctest --test-dir build/task249-plan/native-build -C Release --output-on-failure plusfile/type/sharing/tworeader/size-negative/builtHostCMakeSHAoracle and13CTest/review/localcommit. No cryptoproviderframework/nativehostlink/productionpermission. | REQ-249 |
+| Implementer | Implemented TASK-249 REQ-249 installation_image.hpp/.cpp/_test.cpp/_test.cmake/standaloneCMake andthree docs under READY_TASK_OUTPUT_ID continuous-hardening-r1217-20261216183202 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1217-20261216183227. Fixedleaf originalNtFILE_OPEN reader/metadata/samehandle SHA256 usingexistingCryptHashCertificate2/16MiBbound/onceclose UNKNOWN. Newstaticlibraryunlinkedhost;calleractualSD-parent-packageauthority separate. Old35fullsnapshot/CMakeonlyoldnativechange/new39inputs andfirstlogs preserved. | REQ-249 |
+| Validator | Validated TASK-249 REQ-249 checks.py/review.py/check_frozen_sources.py: source-only clangformat/strictMSVC14.36.32532 SDK10.0.22621 C++20W4WXstaticbuild0/new39snapshotexact/old35snapshot34unchanged/source142-SDK96-pkg98 exact/hostimports noimagehash-Ntopen/links. fixture-only13CTestpass actualwall1.76s;new18filecases/19imageownersretired/29fixtureHANDLEcloses/2descriptorfrees. Actualabc/multichunk65537/exact16MiB/wronghash/missingempty-directory-hardlink/writer-sharing/tworeaders/metadata-invalidparents/rename/afterclose/oversize16MiB+1-beforeIO andbuiltHost107520bytes originalhash matchesCMake independentSHA256. Newimage reparse native1314 SKIP/oldobject1314SKIP both explicit,no privilegeadjust. No fakefaultinjection/productionimageSD/System/packageauthority/remoteSCM. Original37942exit0 andmonitor51789exit0,review6853/frozencheck/allhelpers observed;alllogsclosed. | REQ-249 |
+| Reviewer | Reviewed TASK-249 REQ-249 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative adopted:reuseexistingCryptHashCertificate2 boundedbuffer ratherthan newCNGhandleframework orhashpathname/reopen. Smallprivatefileowner/explicitonceclose/nativeoutputuncertainty/metadataIDs/16MiB allocation-readbound;publicdigestcopy notpermission. CalleractualSD-query admission/OSancestor-parent/authenticatedrelease requiredbeforeverify;notprovidedbyordinaryfixture. ActualbuilthostCMake independentoracle and18nativefilecases/13CTest;newreparse1314 andoldreparse1314 skipsnotpassednativecases,close-faultunexecuted. OnlyCMakeoldnativechanges/all35archived/34othersexact/new39declared;SDK96/source142/pkg98exact/hostsourceunlinked. Docsactualboundaries/commands/retainedraw correct. No oldUNKNOWN/remoteSCM/coreexecute/privilegeadjust ornew productfeature;productioncomposition andfullmaster scope remainopen. | REQ-249 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23065,4 +23065,85 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK248 accept whole original service inspection fixture: Versioned generatedstructimport repair/actualstdlib-only regression/three docs;immutable247native reused in fresh248root/cohort; verified: source-only formatlintparse/exactprepare/4models/product35-source142-SDK96-pkg98/old247source-build-raw exact. fixture-only oldactualscriptNameError/new247actualnative-casepass/123native negatives. Original7056exit0/logclosed;native0EOF/normalJob/log2writes-fsync-close-readback-download,8rawSD/query-positive1-2-7+4conflicts/STOPPEDPID0/Delete1/serviceclose/queryref0close0/probe1absence1060/managerclose/2SDfrees/op72.114reversepins afteralloriginalowners/sixmaps/159actualreceiptmutationsrefused. Alloriginalcommandsobserved;oldUNKNOWN retained. REQ242 inactive read-only native service component fixture accepted,notproductioninitializer/recovery/fullproduct.; gate: pass
 - Covers: REQ-242
+
+### 2026-12-16T18:31:02+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1212-20261216183102: new-related-scope TASK249 original installation image read pin within MB4 production composition
+
+### 2026-12-16T18:31:02+00:00 - requirement-add
+
+- Detail: REQ-249: Technical MB4 prerequisite derived from TASK235 originalimage requirement: inactive InstallationImage opens only fixed maskproxy-owner.exe relative to borrowed original trustedimage directory with FILE_OPEN/no write-delete sharing;retainallnativeoutputs,actualregular-singlelink-noReparse IDs before/after,read-only SHA256 throughsamehandle againstcallertrusted32byte release digest,finite16MiB image bound andexplicitonceclose/UNKNOWN. No creation/write/delete/execute/path/hashpermissionfallback. Caller separatelyadmitsoriginalancestors/actualfileSD/trustedpackage+digest. Actualnativefile/hash/sharing/identity-negative/concurrentreader/missingfile evidence plusbuiltownerimagewithindependentCMakehash;source39standalonebuild/tests/docs. Notproductionauthority orfullinstalleracceptance.
+- Covers: REQ-249
+
+### 2026-12-16T18:31:07+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T18:31:51+00:00 - role-planner
+
+- Detail: Planned TASK-249 REQ-249 derivedMB4/TASK235 originalimage prerequisite implementation plan and requirements acceptance matrix. Eightfiles Implementation Quality Contract/source-grounded existingNtmetadata/CryptHashCertificate2 pattern. Fixedleaf readonlyFILE_OPEN/originalparent-fileIDs/samehandle32digest/16MiBbound/oncecloseUNKNOWN;calleractualSD-package-parenttrustseparate. Old35fullysnapshottedbeforeCMakeedit/new39context;other34native/hostSDKsource142 frozen. Actual installation_image_test.cpp via ctest --test-dir build/task249-plan/native-build -C Release --output-on-failure plusfile/type/sharing/tworeader/size-negative/builtHostCMakeSHAoracle and13CTest/review/localcommit. No cryptoproviderframework/nativehostlink/productionpermission.
+- Covers: REQ-249
+
+### 2026-12-16T18:32:00+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T18:32:02+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1217-20261216183202
+
+### 2026-12-16T18:32:03+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-249; ready_output=continuous-hardening-r1217-20261216183202
+
+### 2026-12-16T18:32:25+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1217-20261216183225 for TASK-249
+
+### 2026-12-16T18:32:26+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1217-20261216183226: agent owns TASK-249
+
+### 2026-12-16T18:32:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1217-20261216183227 for TASK-249
+
+### 2026-12-16T18:48:43+00:00 - role-implementer
+
+- Detail: Implemented TASK-249 REQ-249 installation_image.hpp/.cpp/_test.cpp/_test.cmake/standaloneCMake andthree docs under READY_TASK_OUTPUT_ID continuous-hardening-r1217-20261216183202 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1217-20261216183227. Fixedleaf originalNtFILE_OPEN reader/metadata/samehandle SHA256 usingexistingCryptHashCertificate2/16MiBbound/onceclose UNKNOWN. Newstaticlibraryunlinkedhost;calleractualSD-parent-packageauthority separate. Old35fullsnapshot/CMakeonlyoldnativechange/new39inputs andfirstlogs preserved.
+- Covers: REQ-249
+
+### 2026-12-16T18:48:43+00:00 - role-validator
+
+- Detail: Validated TASK-249 REQ-249 checks.py/review.py/check_frozen_sources.py: source-only clangformat/strictMSVC14.36.32532 SDK10.0.22621 C++20W4WXstaticbuild0/new39snapshotexact/old35snapshot34unchanged/source142-SDK96-pkg98 exact/hostimports noimagehash-Ntopen/links. fixture-only13CTestpass actualwall1.76s;new18filecases/19imageownersretired/29fixtureHANDLEcloses/2descriptorfrees. Actualabc/multichunk65537/exact16MiB/wronghash/missingempty-directory-hardlink/writer-sharing/tworeaders/metadata-invalidparents/rename/afterclose/oversize16MiB+1-beforeIO andbuiltHost107520bytes originalhash matchesCMake independentSHA256. Newimage reparse native1314 SKIP/oldobject1314SKIP both explicit,no privilegeadjust. No fakefaultinjection/productionimageSD/System/packageauthority/remoteSCM. Original37942exit0 andmonitor51789exit0,review6853/frozencheck/allhelpers observed;alllogsclosed.
+- Covers: REQ-249
+
+### 2026-12-16T18:48:44+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-249 REQ-249 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative adopted:reuseexistingCryptHashCertificate2 boundedbuffer ratherthan newCNGhandleframework orhashpathname/reopen. Smallprivatefileowner/explicitonceclose/nativeoutputuncertainty/metadataIDs/16MiB allocation-readbound;publicdigestcopy notpermission. CalleractualSD-query admission/OSancestor-parent/authenticatedrelease requiredbeforeverify;notprovidedbyordinaryfixture. ActualbuilthostCMake independentoracle and18nativefilecases/13CTest;newreparse1314 andoldreparse1314 skipsnotpassednativecases,close-faultunexecuted. OnlyCMakeoldnativechanges/all35archived/34othersexact/new39declared;SDK96/source142/pkg98exact/hostsourceunlinked. Docsactualboundaries/commands/retainedraw correct. No oldUNKNOWN/remoteSCM/coreexecute/privilegeadjust ornew productfeature;productioncomposition andfullmaster scope remainopen.
+- Covers: REQ-249
+
+### 2026-12-16T18:48:45+00:00 - record-I
+
+- Detail: I-249: Learning: code-grounded existingCryptHashCertificate2 avoidedunneededcryptoownerframework;actualCMake builtfileSHA256 oracle plusnativeoriginal-handle hash andboundary/sharingcases givesindependentIO evidence. Freezeold35beforeCMakegrowth,explicitnew39 andseparateoriginalsource142facts;do noteditoldQAguards tofitnewcount. Two actual1314reparse skipsremainunverified,notcompleteplatformsecurity. InitialpatchJS CMake-dollarinterpolation error appliednowrites;correctedbeforefirstbuild. No skillchangesinstalled.
+- Covers: REQ-249
+
+## TASK249 accept inactive original installation image reader (gate: pass)
+
+- Timestamp: 2026-12-16T18:48:45+00:00
+- Delivered: NewfixedleafNtFILE_OPEN/hash/metadata/onceclose component+native/CMake tests andthree docs;hostunlinked/new39context/old35snapshot
+- Verified: source-only strictMSVC14.36.32532 SDK10.0.22621 C++20staticW4WX build0/format/new39exact/old35archived-other34exact/source142-SDK96-pkg98exact/hostimports noimagehelper/links. fixture-only13CTest0/1.76s,new18actualfilecases19imageowners29fixtureHANDLEcloses2SDfrees/abc-65537-16MiB/oversizebeforeIO/sharing-writer-tworeader/type-hardlink-rename/actualbuiltHost107520bytes nativeSHA256equalsCMake5d618aeacc941976e9ce37086c6a74034ff59ee6af1d1c08d42cb754e732a5b5. Newimage1314reparseSKIP andoldobject1314SKIP explicit,no privileges/faultinjection/remoteSCM. Alloriginalcommandsresultsobserved/logsclosed;readonlyfixtureonly,notproductionparentSD/package/initializerauthority.
+- Next: Inspect exact12tracked files including4newnative sources/CMake/three docs/fourledger andsecrets/indexbytecheck/localcommit,nopush. Then MB4 composeactualprotectedimage-directory/file SD andOSancestor admission withauthenticatedpackage/release digest/originalservice/admittedSystemMSIsession beforeprotectedstorecreation. ReuseInstallationImage originalfile andacceptedservice-inspection boundary,notpublichash/SID/marker/System-as-permission. NewQA mustuseaccepted39manifest andseparateoriginalsource142-facts;do notrecomputeold35guardsagainst39 ormodifyacceptedoldQA. NeedactualSYSTEMprotectedimage admission andnegativeSD/ancestor/conflict plusoriginalresource retirement;nativewrite-flush-releasefault/crash/replay/MSIrollback/IPCjournal/fullWindowsLinuxclients/masterrequirementsremain. Keep247outer114/246243service217227UNKNOWN/7228972296 andallbuildraw evidence untouched;no reboot/backupbypass/push.
+- Covers: REQ-249
+
+### Verification - TASK249 accept inactive original installation image reader (gate: pass)
+
+- Timestamp: 2026-12-16T18:48:45+00:00
+- Verified: source-only strictMSVC14.36.32532 SDK10.0.22621 C++20staticW4WX build0/format/new39exact/old35archived-other34exact/source142-SDK96-pkg98exact/hostimports noimagehelper/links. fixture-only13CTest0/1.76s,new18actualfilecases19imageowners29fixtureHANDLEcloses2SDfrees/abc-65537-16MiB/oversizebeforeIO/sharing-writer-tworeader/type-hardlink-rename/actualbuiltHost107520bytes nativeSHA256equalsCMake5d618aeacc941976e9ce37086c6a74034ff59ee6af1d1c08d42cb754e732a5b5. Newimage1314reparseSKIP andoldobject1314SKIP explicit,no privileges/faultinjection/remoteSCM. Alloriginalcommandsresultsobserved/logsclosed;readonlyfixtureonly,notproductionparentSD/package/initializerauthority.
+- Covers: REQ-249
+
+### 2026-12-16T18:48:46+00:00 - checkpoint
+
+- Detail: TASK249 accept inactive original installation image reader: NewfixedleafNtFILE_OPEN/hash/metadata/onceclose component+native/CMake tests andthree docs;hostunlinked/new39context/old35snapshot; verified: source-only strictMSVC14.36.32532 SDK10.0.22621 C++20staticW4WX build0/format/new39exact/old35archived-other34exact/source142-SDK96-pkg98exact/hostimports noimagehelper/links. fixture-only13CTest0/1.76s,new18actualfilecases19imageowners29fixtureHANDLEcloses2SDfrees/abc-65537-16MiB/oversizebeforeIO/sharing-writer-tworeader/type-hardlink-rename/actualbuiltHost107520bytes nativeSHA256equalsCMake5d618aeacc941976e9ce37086c6a74034ff59ee6af1d1c08d42cb754e732a5b5. Newimage1314reparseSKIP andoldobject1314SKIP explicit,no privileges/faultinjection/remoteSCM. Alloriginalcommandsresultsobserved/logsclosed;readonlyfixtureonly,notproductionparentSD/package/initializerauthority.; gate: pass
+- Covers: REQ-249
 
