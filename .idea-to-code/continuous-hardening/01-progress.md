@@ -2,9 +2,9 @@
 
 ## Current Phase
 
-- Status: in_progress
-- Current focus: MB4 actual service identity and permission admission pending
-- Next gate: Actual isolated SCM/token and original-resource admission
+- Status: blocked
+- Current focus: BLOCKED: The next actual approved SCM/token cohort requires the prior private SSH runtime context,not available in this resumed session.214 architecture and215 source/console scope are verified;positive service identity,permission isolation and recovery remain unverified. No216 service or remote test has started.
+- Next gate: unblock: Provide the existing private acceptance context file path only;keep credentials out of chat/logs/argv. Then unblock,resume MB4,finish native coordinator planning/live original-process capture proof and exact READY before any service creation. Do not access local or adopt old records.
 
 ## Local Records
 
@@ -20296,4 +20296,18 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK215 fixed native service entry source slice: Separate desktop C++20 SCM-only fixed entry with strict token admission code and always unavailable terminal;8lifecycle fixtures/docs,not service isolation acceptance; verified: source-only:strict MSVC build/imports/format/check142/96/frozen98/history9/134links;fixture-only:CTest1of1/8cases and builder11tests;real-product-path:original console87/1063 emptylogs/all exited;actual SCM/token unverified; gate: pass
 - Covers: REQ-215
+
+### 2026-12-16T02:08:55+00:00 - record-R
+
+- Detail: R-216-context: Next actual SCM/token cohort awaits restored private SSH runtime context. Prior qa_task213 remote_run consumes contexts from stdin; no credential is committed. Resumed node runtime reports context variables unavailable; limited context-filename discovery in root/build/active artifacts found evidence contexts only,not an authenticated acceptance context. Unrelated local was never opened;no credential guessing,PATH runtime,local service install or remote test attempted. Asked user asynchronously for the private context file path only. Source-only preparation build/task216-plan/native-admission-draft.md records four candidate real SCM cases,exclusive new service handles,live original process capture and retirement/absence before pin release;capture race and exact coordinator still require planning before READY.214 design and215 source/console slice verified,full service isolation/recovery/MB4 and later MBs incomplete. All tests started this session have observed exit results;no background test remains.
+- Covers: REQ-214, REQ-215
+
+### 2026-12-16T02:09:07+00:00 - block
+
+- Detail: Blocked: The next actual approved SCM/token cohort requires the prior private SSH runtime context,not available in this resumed session.214 architecture and215 source/console scope are verified;positive service identity,permission isolation and recovery remain unverified. No216 service or remote test has started.; need: Provide the existing private acceptance context file path only;keep credentials out of chat/logs/argv. Then unblock,resume MB4,finish native coordinator planning/live original-process capture proof and exact READY before any service creation. Do not access local or adopt old records.
+
+## Blocker at 2026-12-16T02:09:07+00:00
+
+- Reason: The next actual approved SCM/token cohort requires the prior private SSH runtime context,not available in this resumed session.214 architecture and215 source/console scope are verified;positive service identity,permission isolation and recovery remain unverified. No216 service or remote test has started.
+- Needed to proceed: Provide the existing private acceptance context file path only;keep credentials out of chat/logs/argv. Then unblock,resume MB4,finish native coordinator planning/live original-process capture proof and exact READY before any service creation. Do not access local or adopt old records.
 
