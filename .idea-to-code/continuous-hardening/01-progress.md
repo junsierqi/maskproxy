@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 production persistent owner/storage/lifecycle;217 full native acceptance open
-- Next gate: New scoped owner component with strict failures;original217 service lifetime remains UNKNOWN
+- Current focus: MB4 native protected-root identity and storage admission next;217 lifetime open
+- Next gate: Actual owned filesystem root/pins/ACL access evidence before new service storage activation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-217 REQ-217 Controlled Exploration B/acceptance matrix/ten-file native QA plan from exact215 source/image,accepted216 new-boot readonly context and Microsoft SCM/SID contracts. Three fixed service profiles50/5/87,exclusive original service handles/duplicate refusal/native starter thread and independently verified live process HANDLE;pending PID only hint,never saved authority. Fixed216 query Jobs/oldguards and original resources before pins. Full service isolation/IPC/storage/crash/globalVPN deferred,all old/frozen bytes preserved. Same-agent executor,no separate supervisor/subagent;explicit user test-host authorization and stdin-only credentials. | REQ-217 |
-| Implementer | Implemented TASK-217 REQ-217 ten-file QA/docs scope under READY_TASK_OUTPUT_ID continuous-hardening-r1078-20261216030424 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1078-20261216030535. Frozen215 real host,three-profile fixed C actor,immutable calling0 before go,parent per-profile next ACK,original handles/strict receipts and six docs. Kept product215four/216QA-C-context/source142/SDK96/frozen98/history9 exact. No WFP/network/sharedACL/reboot/backup retry or old recovery. Raw ignored QA/evidence remains local,not in Git. Same-agent executor,no separate supervisor. | REQ-217 |
-| Validator | Validated TASK-217 REQ-217 source-only:C11 W4 WX MT strictbuild161280/import boundaries and frozen inputs,Ruff0/formatcheck,6models15.394s,30corruptions of two ACTUAL complete case receipts refuse,sixdocs/local links/oldbytes. fixture-only PARTIAL:cohort c31603a407 original12588 exits1/logclosed;enabled50 and missingSID5 complete true/1066/expected,same verified live HANDLE exit,starterThread0,duplicateCreate1073,one originalDelete/config-SD unchanged/specific1060/SCM-process-thread handles closed. Third no complete frame by15sec. finally readerJob0 empty/closed/drained;actor originalJob terminated/drained/closed but emptybeforeFalse and naturalexitNone;SCM service process outsideactorJob remains UNKNOWN. No after fullWFP observation,117refs not explicitly closed. Readonly diagnosis27236 exit0/logclosed shows service still present STOPPED1066/87/PIDhint0,query2handles closed;not original retirement. Four finally/before old92and41 maps plus2diagnostic maps equal. No fullacceptance/globalVPN. | REQ-217 |
-| Reviewer | Reviewed TASK-217 REQ-217 Implementation Quality Contract by same-agent review,no independent safety clearance. Fit established MB4 owner prerequisite/full eight goals,no invented phase completion. Considered the obvious better alternative: a smaller unchanged-host actor chosen over generic manager or fakeRUNNING/delay/debug bypass. Two real admission cases are useful;third result cannot be promoted from later SCM STOPPED/87. Parent15sec equals actor15sec capturedeadline,so original failureframe may be preempted;record limitation rather than claim exact internal phase. ActorJob cannot retire SCM-created process;current service config/name/PIDhint cannot recover old authority. Preserve UNKNOWN service/117unreleased pin receipts and all historical records/72289/72296. Post-run lint-only changes compared against immutable executed source;no remote rerun claim. Remaining ACL/IPC/storage/stable service supervision/crash/fullnetwork and later MB scope open. Separate next inactive storage/lifecycle work does not resolve failed217 or authorize production activation. | REQ-217 |
+| Planner | Planned TASK-218 REQ-218 Controlled Exploration B/acceptance matrix/ten-file implementation plan. Exact historical MB3 record restored from3e0a195,REQ7 bounded completion unchanged;current MB4 confirmed. Narrow inactive SD predicate/actual native fixture cases,public Windows APIs/trusted internal SID,strict isolated native target and docs. Native filesystem/DPAPI/storage/IPC/fullVPN and217 original lifetime remain unverified. Same-agent executor,no separate supervisor. | REQ-218 |
+| Implementer | Implemented TASK-218 REQ-218 ten native/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1085-20261216034619 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1085-20261216034702. Small unused Win32 descriptor predicate with trusted stable native input/expected internal SID contract,strict SYSTEM owner/group/protected exact2distinct full-control allows;reject defaulted/inherited/extra/duplicate/foreign/null/unsupported access. Existing native CMake adds isolated static library/Windows test,never links into host. Native descriptor tests and six docs. No file/service/ACL/network mutation,old schema migration or SDK changes. Native interception host-required;actual scoped edits used ordinary patch after gate. Same-agent executor,no separate supervisor. | REQ-218 |
+| Validator | Validated TASK-218 REQ-218 source-only:MSVC19.36.32548/SDK10.0.26100 C++20 Release W4 WX utf8 permissive-/staticCRT build;VS LLVM format dryrun0,14object native imports exact/read-only semantic calls,no write API;234local docs links,old doc bodies byte-preserved,all unrelated tracked source and source142/SDK96/frozen98/history9 exact,original215host three source files/image105984 exact. Old CMake archived byteexact;old216 frozen CMake guard STILL refuses,not relaxed or rerun acceptance. fixture-only:actual Win32 SDDL/SID allocations and predicate28cases with dynamic executed-case count/explicit LocalFree;existing service lifecycle8,CTest2/2 final0.07s. No native filesystem access/ordinary-user denial/serviceSCM test or fullstorage. Historical MB1-3 records exact;REQ217 partial and original native/diagnosis artifacts preserved. Initial PATH Chromium formatter refusal retained,used installed VS LLVM thereafter. | REQ-218 |
+| Reviewer | Reviewed TASK-218 REQ-218 Implementation Quality Contract in same-agent review,no independent security claim. User-intent fit:one small established MB4 service-storage prerequisite,not a substitute for full product or217 native lifetime. Considered obvious better alternative:reuse OS APIs with precise semantics versus custom parser or old per-user store;selected smaller native function and existing module/build,avoids generic framework. Verified two equivalent ACE orders pass;null/absent/defaulted/unprotected/foreign/extra/duplicate/deny/generic-all/insufficient/inherited inputs reject;Release checks/dynamic28count/free results are real. Expected SID is trusted internal input,namespace prefix alone is no service proof;descriptor validity alone is no permission proof;no external memory parser contract. Component unlinked/inactive,actual file/object/ancestor/identity/ACL AccessCheck/DPAPI/IPC/durable replay/crash/storage/fullVPN remain unverified. Preserve old217 UNKNOWN and legacy72289/72296;new CMake intentionally changes only build graph,old guarded QA unchanged/refuses,new native context must be separately registered. Planning draft clerical MB3 loss restored exact3e0a195 historical record with explicit ledger event,no invented test coverage;strict comparison now passes. All ten scope paths reviewed,no unrelated refactor. | REQ-218 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20490,4 +20490,117 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK217 native admission PARTIAL: Actual frozen host enabled/missing SID50/5 with original cleanup;bounded failed extra-argument diagnosis,UNKNOWN service retained;strict native QA and docs; verified: source-only:strictbuild/Ruff/format/frozenbytes/sixdocs;fixture-only:6models/30actualcasecorruptions/two native cases50and5/6oldmaps. PARTIAL:third missing original receipts,117pin releases absent;12588exit1 and readonly27236exit0 logsclosed.; gate: partial
 - Covers: REQ-217
+
+### 2026-12-16T03:42:15+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1078-20261216034215: new-related-scope TASK218 native service-storage security predicate component
+
+### 2026-12-16T03:42:16+00:00 - requirement-add
+
+- Detail: REQ-218: Implement an inactive native service-storage security descriptor predicate requiring SYSTEM owner/group,protected explicit exact SYSTEM/service-SID full-control DACL;reject foreign/default/inherited/duplicate/extra/uncertain access using Win32 APIs. Component tests must not claim real filesystem isolation or complete storage.
+- Covers: REQ-218
+
+### 2026-12-16T03:42:34+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-4
+
+### 2026-12-16T03:42:36+00:00 - role-planner
+
+- Detail: Planned TASK-218 REQ-218 Controlled Exploration B/acceptance matrix/ten-file implementation plan:independent unused native storage security predicate with public Win32 APIs and strict semantics,actual native descriptor fixtures only. Existing per-user Python store wrong identity;custom parser and generic framework rejected. Preserve217 partial/UNKNOWN,not reuse name or backup. No filesystem/service/IPC/storage/fullVPN acceptance claim. Same-agent executor,no separate supervisor;Microsoft API contracts/source pattern checked.
+- Covers: REQ-218
+
+### 2026-12-16T03:43:25+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T03:43:26+00:00 - role-planner
+
+- Detail: Planned TASK-218 REQ-218 Controlled Exploration B/acceptance matrix/ten-file implementation plan with concrete deferred native filesystem/ACL/DPAPI/IPC/lifetime scope. Public Win32 SD predicate/narrow trusted-native-input contract,isolated native fixtures and strict CMake checks;no user SID authorization or whole-storage claim. Existing217 partial stays unverified and protected. Same-agent executor,no separate supervisor.
+- Covers: REQ-218
+
+### 2026-12-16T03:44:32+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T03:44:34+00:00 - role-planner
+
+- Detail: Planned TASK-218 REQ-218 Controlled Exploration B/acceptance matrix/ten-file implementation plan,restored original historical requirement and MB coverage tables byte content after draft section-boundary error. Historical MB1-3 remains bounded complete,MB4 confirmed. Independent unused native SD predicate,public APIs/trusted internal expected SID,native fixtures only;no filesystem/service mutation or full217/storage claim. Same-agent executor,no separate supervisor.
+- Covers: REQ-218
+
+### 2026-12-16T03:45:55+00:00 - historical-state-repair
+
+- Detail: Restored exact MB-3 historical record from local3e0a195 state SHA256 c3f8d092d77421025d8162ab7fecfbe90f22cf25c34b31031f366f53b710c0c8. Draft requirements section replacement accidentally removed Master Backlog before sync;restored original requirement/MB tables before this repair. No new test/coverage/acceptance or bypass:REQ7 historical bounded result and existing MB4 current preserved. Installed bundle lock/write/event APIs used because no CLI historical-record restoration exists.
+- Covers: REQ-7, REQ-218
+
+### 2026-12-16T03:45:56+00:00 - record-I
+
+- Detail: I-218: Planning draft replaced Controlled Exploration through section end too broadly and dropped historical Master Backlog before sync,causing MB3 historical coverage record reset. Restored original HEAD requirement/matrix/MB content and exact MB3 record from3e0a195 via installed lifecycle lock/write/event APIs,not fresh acceptance or mark/bypass. Normalized text only in draft input to avoid CRCRLF;huge original idea blanks not cleaned. Future section replacement must stop at next same-level heading and compare historical records before sync. No product edits began before valid READY/pre-edit.
+- Covers: REQ-218
+
+### 2026-12-16T03:45:58+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T03:46:16+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T03:46:18+00:00 - role-planner
+
+- Detail: Planned TASK-218 REQ-218 Controlled Exploration B/acceptance matrix/ten-file implementation plan. Exact historical MB3 record restored from3e0a195,REQ7 bounded completion unchanged;current MB4 confirmed. Narrow inactive SD predicate/actual native fixture cases,public Windows APIs/trusted internal SID,strict isolated native target and docs. Native filesystem/DPAPI/storage/IPC/fullVPN and217 original lifetime remain unverified. Same-agent executor,no separate supervisor.
+- Covers: REQ-218
+
+### 2026-12-16T03:46:19+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1085-20261216034619
+
+### 2026-12-16T03:46:20+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-218; ready_output=continuous-hardening-r1085-20261216034619
+
+### 2026-12-16T03:47:00+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1085-20261216034700 for TASK-218
+
+### 2026-12-16T03:47:01+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1085-20261216034701: agent owns TASK-218
+
+### 2026-12-16T03:47:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1085-20261216034702 for TASK-218
+
+### 2026-12-16T03:53:19+00:00 - role-implementer
+
+- Detail: Implemented TASK-218 REQ-218 ten native/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1085-20261216034619 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1085-20261216034702. Small unused Win32 descriptor predicate with trusted stable native input/expected internal SID contract,strict SYSTEM owner/group/protected exact2distinct full-control allows;reject defaulted/inherited/extra/duplicate/foreign/null/unsupported access. Existing native CMake adds isolated static library/Windows test,never links into host. Native descriptor tests and six docs. No file/service/ACL/network mutation,old schema migration or SDK changes. Native interception host-required;actual scoped edits used ordinary patch after gate. Same-agent executor,no separate supervisor.
+- Covers: REQ-218
+
+### 2026-12-16T03:53:20+00:00 - role-validator
+
+- Detail: Validated TASK-218 REQ-218 source-only:MSVC19.36.32548/SDK10.0.26100 C++20 Release W4 WX utf8 permissive-/staticCRT build;VS LLVM format dryrun0,14object native imports exact/read-only semantic calls,no write API;234local docs links,old doc bodies byte-preserved,all unrelated tracked source and source142/SDK96/frozen98/history9 exact,original215host three source files/image105984 exact. Old CMake archived byteexact;old216 frozen CMake guard STILL refuses,not relaxed or rerun acceptance. fixture-only:actual Win32 SDDL/SID allocations and predicate28cases with dynamic executed-case count/explicit LocalFree;existing service lifecycle8,CTest2/2 final0.07s. No native filesystem access/ordinary-user denial/serviceSCM test or fullstorage. Historical MB1-3 records exact;REQ217 partial and original native/diagnosis artifacts preserved. Initial PATH Chromium formatter refusal retained,used installed VS LLVM thereafter.
+- Covers: REQ-218
+
+### 2026-12-16T03:53:21+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-218 REQ-218 Implementation Quality Contract in same-agent review,no independent security claim. User-intent fit:one small established MB4 service-storage prerequisite,not a substitute for full product or217 native lifetime. Considered obvious better alternative:reuse OS APIs with precise semantics versus custom parser or old per-user store;selected smaller native function and existing module/build,avoids generic framework. Verified two equivalent ACE orders pass;null/absent/defaulted/unprotected/foreign/extra/duplicate/deny/generic-all/insufficient/inherited inputs reject;Release checks/dynamic28count/free results are real. Expected SID is trusted internal input,namespace prefix alone is no service proof;descriptor validity alone is no permission proof;no external memory parser contract. Component unlinked/inactive,actual file/object/ancestor/identity/ACL AccessCheck/DPAPI/IPC/durable replay/crash/storage/fullVPN remain unverified. Preserve old217 UNKNOWN and legacy72289/72296;new CMake intentionally changes only build graph,old guarded QA unchanged/refuses,new native context must be separately registered. Planning draft clerical MB3 loss restored exact3e0a195 historical record with explicit ledger event,no invented test coverage;strict comparison now passes. All ten scope paths reviewed,no unrelated refactor.
+- Covers: REQ-218
+
+## TASK218 inactive native storage security predicate (gate: pass)
+
+- Timestamp: 2026-12-16T03:53:21+00:00
+- Delivered: Strict trusted-native SD semantic checker and28 actual Win32 descriptor/SID fixtures;isolated Windows library/CTest and precise storage-boundary docs;not linked into service
+- Verified: source-only:strict C++20/W4/WX/staticCRT build/VS LLVM format/14read-only native imports/234links/frozen bytes;fixture-only:28nativeSDcases plus8lifecycle/CTest2of2 final0.07sec. Old CMake guard stillrefuses,historical MB1-3 exact,217 UNKNOWN preserved. No filesystem/IPC/storage/fullVPN acceptance.
+- Next: Inspect exact fourteen-file stage/index/secrets and localcommit TASK218. Then implement actual new-root handle/ancestor/object identity admission and real ACL/access fixtures under a separately registered owned context;do not reuse UNKNOWN217 service or relax old frozen guard. Continue service storage/DPAPI/IPC/stable lifecycle and full MB requirements.
+- Covers: REQ-218
+
+### Verification - TASK218 inactive native storage security predicate (gate: pass)
+
+- Timestamp: 2026-12-16T03:53:21+00:00
+- Verified: source-only:strict C++20/W4/WX/staticCRT build/VS LLVM format/14read-only native imports/234links/frozen bytes;fixture-only:28nativeSDcases plus8lifecycle/CTest2of2 final0.07sec. Old CMake guard stillrefuses,historical MB1-3 exact,217 UNKNOWN preserved. No filesystem/IPC/storage/fullVPN acceptance.
+- Covers: REQ-218
+
+### 2026-12-16T03:53:22+00:00 - checkpoint
+
+- Detail: TASK218 inactive native storage security predicate: Strict trusted-native SD semantic checker and28 actual Win32 descriptor/SID fixtures;isolated Windows library/CTest and precise storage-boundary docs;not linked into service; verified: source-only:strict C++20/W4/WX/staticCRT build/VS LLVM format/14read-only native imports/234links/frozen bytes;fixture-only:28nativeSDcases plus8lifecycle/CTest2of2 final0.07sec. Old CMake guard stillrefuses,historical MB1-3 exact,217 UNKNOWN preserved. No filesystem/IPC/storage/fullVPN acceptance.; gate: pass
+- Covers: REQ-218
 

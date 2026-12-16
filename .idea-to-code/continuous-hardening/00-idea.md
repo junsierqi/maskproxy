@@ -1278300,6 +1278300,12 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
+
+
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278352,31 +1278358,34 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK216 committeddf7f929 establishes a separate new-boot readonly context;frozen215 host only console/model tested,actual SCM/token branch open.
+- Trigger: TASK217 local3e0a195 is partial;real enabled/missing SID cases pass,but third original retirement UNKNOWN. TASK214 independent new protected service storage remains required.
 - Constraints:
-  - Ten enumerated QA/docs files only. Frozen215host105984 SHAe3a7a151bb373ce8b1a232aedd2acac0c98835e5688803bb1b42b747a516c239 and216 QA/C/context,product142/SDK96/frozen98/history9 unchanged. Primary approved Windows new disposable service only;no WFP/network/route/DNS/sharedACL/reboot/local access or credentials in files/args/logs.
+  - Ten enumerated native/docs files. New predicate unconnected to service_host and Python SDK;no host execution/service creation/cleanup/WFP/sharedACL/old schema migration or credential input. Preserve217 UNKNOWN service117refs and legacy72289/72296. Freeze215host/entry/tests/oldbinary and216sources;CMake may only add library/Windows test without linking into owner.
 - Planned Scope:
-  - Required Now: TASK217 REQ217 / MB-4 actual fixed MaskProxyOwner service enabledSID1->50,missingSID0->5,extraServiceMainarg->87;original actor/SCM/native thread/verified live process retirement,exact own removal and oldguards.
-  - Deferred: Ordinary-user SCM/image/state ACL isolation,IPC/service storage/DPAPI,production installer/policy/core/crash/reopen/globalVPN/route/DNS/device switch and later MBs.
-  - What READY Will Cover: Fixed native QA actor and strict coordinator/build/receipt models,actual frozen215 host in three exclusive new demand-start service profiles,duplicate-create refusal,readonly216 beforeafter/original Job/pins/finally maps,six docs and focused localcommit.
+  - Required Now: TASK218 uses public Win32 SD/ACL/SID APIs on trusted complete native allocations only;strict semantic checks,no generic raw-byte parser or ownership decisions. Trusted expected service SID supplied internally,not client authorization. Exact2allow entries SYSTEM and expected service SID,full mask,no flags/protectedDACL/SYSTEMowner-group. Native fixtures from actual Win32 SDDL conversions cover positive/reversedACE and negative access variants in Release. Add standalone Windows-only CTest/library and precise docs.
+  - Deferred: actual native directory/ancestor pinning,installer ACL creation,token AccessCheck/ordinary-user denial,DPAPI/database/schema/idempotency,durability/IPC/stable supervision/crash and fullVPN;no claim this predicate establishes them. TASK217 full native lifetime remains unverified.
+  - What READY Will Cover: ten native/docs paths,isolated unused predicate/library,actual native SD fixture cases,strict build/existing lifecycle CTest/source/docs/index review and localcommit.
 - Options Considered:
-  - Option A: Trust START_PENDING PID or STOPPED alone;rejected by Microsoft API contract and missing process retirement.
-  - Option B: Treat pending PID only as hint,verify fresh retained HANDLE/image/creation-window/LocalSystem/token-groups against unique pinned fixture,and wait same HANDLE;selected controlled experiment.
-  - Option C: Change host to fake RUNNING or add test-only startup hold;rejected because it changes the product under test just for acceptance.
+  - Option A: reuse current-user Python storage checks or add a permissive compatibility exception;wrong identity/schema boundary,rejected.
+  - Option B: small unused native descriptor predicate with public APIs and explicit trusted-input contract,selected independent prerequisite.
+  - Option C: implement new binary SD parser or complete generic store/framework now;duplicates Windows validation/adds scope before filesystem identity design,deferred.
 - Decision:
-  - Chosen option: B,fixed owned native SCM fixture with independent live-handle checks.
-  - Decision reason: Exercises unchanged product token checks while refusing unverified PID hints and requiring process/thread/service absence before release.
-  - Rejected options: SavedPID adoption,privilege or ACL repair,unknown effect retry,cleaning by old name,blanket service stop,fake RUNNING.
-  - Unverified items: Live capture and native token branch may fail;then retain bounded diagnosis/owned UNKNOWN instead of claiming cleanup. Other malicious SYSTEM/admin code is outside this controlled fixture;this is not generic service recovery proof.
+  - Chosen option: B,small unused native predicate using public Windows APIs.
+  - Decision reason: Smallest maintainable component for established SYSTEM/service-SID storage boundary without reusing unknown service or claiming filesystem security from syntax.
+  - Rejected options: per-user compatibility fallback,custom binary parser,complete generic storage framework before native filesystem ownership design.
+  - Unverified items: real file/directory/ancestor protection,service caller identity,DPAPI/schema/IPC/crash and original217 retirement.
   - Decision adequacy:
-    - Alternatives checked: Exact215 service_host/entry/tests/CMake and image hash;216 accepted boot/context/readonly getter/Job/pins/oldmaps;CreateService/StartService/QueryServiceStatusEx/DeleteService/SERVICE_SID_INFO and LSAT NT SERVICE SidTypeWellKnownGroup contracts.
-    - Why selected path is better under current constraints: No product drift or new public broker;one actor owns original created service handles and native starter thread;independent native token-group reads support actual admission.
-    - Not-proven-optimal boundary: Fresh path/timestamp/SID observations are controlled-fixture affiliation,not hostile SYSTEM protection or arbitrary OS service-generation CAS;no guarantee every short-lived process can be captured.
+    - Alternatives checked: TASK214 architecture/current per-user storage/native CMake/Release test pattern;Microsoft SD validity/ACE/mask and owner/defaulted contracts.
+    - Why selected path is better under current constraints: public native APIs with explicit semantics avoid duplicating Windows binary parsing or opening a system mutation channel.
+    - Not-proven-optimal boundary: descriptor predicate is a necessary component,not a complete ACL/installer/service identity or durable storage proof.
 - Verification Plan:
-  - source-only: Strict pinned C11/W4/WX/MT/ABI/import/source/limit checks,all frozen216/215/product/package bytes,QA formatting/docs/index.
-  - fixture-only: Strict full receipt/model/corruption cases and actual Windows three service profiles,duplicate-create refusal,original native thread/process/SCM/Job-before-pins and independent216 old-policy/92and41 guard maps.
-- Required User Input: none;user explicitly restored authorized test hosts,ongoing reversible scoped native acceptance/local commits already authorized.
+  - fixture-only: native Win32 generated descriptor cases with positive/reversed and negative semantic variants;existing lifecycle CTest.
+  - source-only: strict native build/diff/docs/index/frozen host and SDK provenance,no native filesystem/service mutations.
+- Required User Input: none;existing authorized MB4 component development/local checkpoints.
 - Outcome: ready-to-plan
+- Risks: IsValidSecurityDescriptor alone does not check ACE meaning;function must compare exact owners/control/count/type/flags/mask/distinct SIDs. Native allocation contract is not an untrusted buffer parser. Expected SID is caller-verified fixed service identity,not a client-controlled parameter. SYSTEM/admin remain privileged threat boundary.
+- Rollback: focused local Git checkpoint;no system mutation or old evidence replacement.
+
 
 ## Task Classification
 
@@ -1278425,6 +1278434,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 | REQ-214 | MB-4 persistent owner architecture | Explicit OS principals, fixed IPC, intent-before-effect, core-first retirement and qualified recovery | Saved PID/ID/SD treated as authority; old UNKNOWN adopted; design claimed native acceptance | Docs/source only, public gate unchanged | SDK96 parent/journal/storage/native211-213 | Peer spoof, foreign replacement, missing receipts, crash and BFE restart | Bounded admissions and no silent policy removal | Protected versioned future history; legacy unchanged | Unknown keeps policy/evidence and blocks new sessions | Static actionable unavailable/pending status | No secrets or raw acceptance in Git | source-only; manual-inspection |
 
+
+| REQ-218 | Native service-storage SD predicate | SYSTEMowner/group,protected exact SYSTEM/serviceSID fullcontrol,reordered positives and semantic negatives | permissive/default/inherited/extra/duplicate access accepted | Trusted native allocations only,not file ACL isolation | Internal SID from future fixed service identity,not client input | null/foreign/missing/wrong mask or flags | Native API failure rejects | No persistence/schema change | No ownership or cleanup grant | Boolean predicate only | Native fixture source/evidence | Actual Win32-created descriptors/Release CTest | fixture-only;source-only |
 
 ## Master Backlog
 
@@ -1279377,7 +1279388,15 @@ service crash/reopen,global protection,route/DNS/fullVPN/device switch and later
 Native actor/QA interfaces and exact file plan must be finalized before READY;
 implementation requires visible READY/lease/pre-edit. These are candidate design
 notes,not actual service acceptance or a launched test.
+
+TASK218 MB4 inactive native service-storage security component
+
+Use existing clients/desktop/windows_service module and standalone CMake. No service_host linkage or Python/packaging changes. Function consumes trusted complete native SD and trusted expected service SID;Win32 validity + explicit semantics:exact protected self-relative control,SYSTEM nondefault owner/group,exact two noninherited allow ACEs with FILE_ALL_ACCESS and distinct SYSTEM/expected service SID. Accept reordered equivalent allow entries. Reject unsupported shapes,do not repair ACL or infer path/object ownership. Expected SID must be NT service namespace and supplied only by future fixed service identity path;it is not looked up from user data.
+
+Tests create real native self-relative descriptors with ConvertStringSecurityDescriptorToSecurityDescriptorW and trusted SID with ConvertStringSidToSidW;check known invalid semantic variants,not arbitrary malformed memory. Consume LocalFree once/check result;Release checks remain. This is fixture-only native structure testing,not real directory access or ordinary-user denial. IsValidSecurityDescriptor alone is insufficient per public Microsoft contract. No private undocumented validator or custom byte parser. Real protected-root identity/ancestor/file pinning/new schema/DPAPI/IPC and stable service lifecycle remain subsequent gates. Never reuse217 UNKNOWN service/name/PID or retry third case on backup. Same-agent implementation/validation/review,no independent clearance.
 ## Implementation Plan
+
+
 
 
 
@@ -1337448,3 +1337467,37 @@ Done Criteria:
 Planned Verification:
 - source-only: Pinned C11 compiler/headers/libs/ABI/imports,frozen215image/216reader/context/product142/96/frozen98/history,limits,format/docs/index bytes.
 - fixture-only: Source/receipt/counterexample models plus actual new-boot Windows three original service/token/lifetime cases,duplicate refusal,original Jobs/pins and independent old-policy/92and41 maps;no WFP/network operation.
+
+### TASK-218: Implement inactive native service-storage security predicate
+Covers: REQ-218
+Depends On: TASK-215
+Role: agent
+Status: pending
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/storage_security.hpp
+- clients/desktop/windows_service/storage_security.cpp
+- clients/desktop/windows_service/storage_security_test.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-service-storage.md
+- docs/windows-service-entry.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+- docs/security.md
+- docs/repository-layout.md
+Execution Details:
+- Add narrow no-allocation Win32 SD predicate in existing native module,not linked into owner;add Windows-only library/CTest in existing standalone CMake. Trusted native descriptor/SID input contract,strict SYSTEM-owner/group/protected-exact-two-ACE policy with no raw-byte parser or ACL repair. Native SDDL fixture positives/negative semantics and explicit cleanup,strict Release build and existing lifecycle regression;docs distinguish component from real directory/ACL/storage/IPC/lifetime acceptance. Verify frozen source/product bytes except CMake addition;review/localcommit.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify TASK214 storage boundary and current private_storage per-user mismatch;existing C++20/W4/WX/staticCRT/Release check pattern and separate build ownership;Microsoft SD/ACL APIs do not alone authorize access.
+- Assumption Handling: Verify only trusted complete native allocations,not arbitrary byte buffers;fixed service SID lookup/identity belongs future caller,namespace check alone is not physical identity or authorization.
+- Scope Boundary: Verify ten paths only;CMake adds isolated Windows library/test,owner binary/source and SDK142/96/frozen98/history untouched;no system/service/storage mutation.
+- Real Path / Mock Policy: Test actual Win32-generated SD structures and actual predicate. Fixture-only,not native filesystem permissions/ordinary-user denial or full service storage.
+- Regression Surface: Test positive/reordered ACLs and foreign/null/defaulted/unprotected/inherited/duplicate/extra/wrong mask/SID namespace. Existing service lifecycle test and frozen owner binary/source unchanged;Windows-only test omitted on other platforms explicitly.
+- Security/Safety Notes: Verify exact2allow full control SYSTEM/serviceSID,protected descriptor and nondefault SYSTEM owner/group. No add/delete/set/privilege calls,no accepting user-controlled SID as service proof,no persistence/cleanup authority.
+- Shortcut Risk Check: Verify no broad permissions,compat fallback,automatic ACL repair,old state migration,claiming API validity means ACL safety or model means filesystem security.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious smaller/simpler alternative;Win32 APIs replace custom parsing;unused component intentional/no public activation,same-agent review,no independent security claim. TASK217 UNKNOWN and all old evidence preserved.
+Done Criteria:
+- Strict native build,Release CTest positive and negative cases with actual native descriptor allocation/free;existing lifecycle regression unchanged. Native source scope/index/docs/frozen byte checks pass;focused localcommit. No complete storage/ACL isolation/217 lifetime or fullVPN claim.
+Planned Verification:
+- fixture-only: Actual Windows SD/SID conversion APIs plus native predicate cases and Release CTest lifecycle regression,no service or filesystem access.
+- source-only: C++20 strict build/import/API boundary,diff/format/docs/index,frozen old host/entry/test/image and SDK sources;no packaging/root CMake change.

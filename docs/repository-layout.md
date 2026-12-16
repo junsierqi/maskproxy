@@ -1,5 +1,7 @@
 # 工程目录与构建职责
 
+TASK218 adds an inactive [native service-storage security predicate](windows-service-storage.md): strict SYSTEM/service-SID descriptor semantics and native Win32 structure fixtures only. Not linked into the service host;real filesystem isolation,storage/DPAPI/IPC and217 original lifetime remain unverified.
+
 当前工程按管理服务、数据面、节点和客户端划分为一个多语言仓库。顶层划分基本合理；根目录的 `CMakeLists.txt` 是原生代码的聚合入口，不负责全部语言的构建，也不表示完整产品已经验收。
 
 ## 当前目录
