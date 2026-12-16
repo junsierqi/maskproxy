@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual SYSTEM protected release file acceptance
-- Next gate: REQ254 localcomponentcheckpoint only;SYSTEMdataIO/corrupt-concurrency-recovery acceptance remains255
+- Current focus: MB4 actual protected release adversarial acceptance
+- Next gate: REQ255 bounded real write/read component accepted; broader persistence negatives/recovery remain256+
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-254 REQ-254 technicalMB4 protectedrelease source/localcheckpoint requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. ReadStorageInstallation/Identity/Runtime live APIs/252image/253codec;sevenfiles/old48archive47unchanged/new51. storage_release_test.cpp/17CTest/actualordinary-primary+impersonation refusals/zeroIO/knownclose,source4SD2Crypto/preownedoutputs/onceWriteFlushReadback/224entropy352payload/share0/context/close-businessfacts distinct. RealSystemfilepositive-corrupt-context-concurrency-reopen-fault evidence explicitlypending255,noclaimfromlocalguards. No oldschema/host/SCM/initializeractivation orcaprelaxation. | REQ-254 |
-| Implementer | Implemented TASK-254 REQ-254 storage_release.hpp/.cpp/_test.cpp/CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1241-20261216211003 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1241-20261216211102. Fixedrelease exclusivecreate/existingread/livewrittenstate-receipt-image orliveRuntime/nativeSID,primarySystem/noThread/4-or2actualSDowners/ownIDs/224entropy352payload/SystemDPAPI/onceWriteFlushReadback/exactread/preownedoutputs. Businessoutcome-error independentfromnativecloseUnknown-error;no borrowedclose/retry/repair/hostactivation. C4389testtype/explicitcstdint andencodererrorforwarding correctedwithoutrelaxation;3sourcebuildcontexts preserved,new51/old48archive47unchanged. | REQ-254 |
-| Validator | Validated TASK-254 REQ-254 source-only strictpinnedC++20MSVC14.36.32532SDK10.0.22621W4WXstaticbuild/format/native51exact/old48archive47unchanged/142SDK96pkg98/current1241/callorder/livecontexts/actualSD-beforeIO/nativeoutput-UNKNOWN/business-closefacts separate/no overwrite-delete-retry. fixture-only17CTest0/4actuallocalstate-primary-impersonation cases,independentprimarySystem0/3product+1controltokensclosed/noThreadrestore/zero file-acquiresSDqueriesCryptoWrites;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed,notOSPIDclaims;firstfailed/secondpassing/thirdfinal inputs-builds retained. ActualSystemfilepositive/corrupt-context-concurrency-reopen/fault/rollback/persistence unverified255;localnegativepassnotfullacceptance. | REQ-254 |
-| Reviewer | Reviewed TASK-254 REQ-254 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative:minimalexplicitfileowner reusingoldSystemDPAPI/liveparent APIs ratherthangenericI/O/callerpath/recordcopyauthority/refactoringfrozenold48. ActualprimarySystem/noThread/strictSD andcurrentnativeIDs/livewriter-image/readerRuntime required;domain224/header24/352codec/bounds acceptedlengthnotnativealloccap. OnceWriteFlushReadback/partialWriteUnknown/separatebusiness-vs-close outcome/preownedSDCrypto/unknownretainparents/zeroize/borrowedneverclosed inspected. Errorforwarding sourcefix notnativefaultproof. Only17CTest/4ordinaryguard cases actual here;no Systemfilebranch/corrupt/concurrency/reopen/fault orsharedMSIhostretirement proof. Partiallocalcheckpoint honest,real255 mandatory;oldUNKNOWN/protections/codebytes/caps/1241 unchanged. | REQ-254 |
+| Planner | Planned TASK-255 REQ-255 fourteen QA/docs paths/frozen51. Inspected task252-storage-probe.cpp create_objects writer closure, task252-child-reader.cpp StorageRuntime and storage_release.hpp live parent API. Controlled exploration/acceptance matrix/eight-field quality contract. Real System file create/write/flush/readback/reopen/live collision/closed-parent/independent image reader and original graph retirement; corrupt/permission/thread concurrency/fault recovery explicit256+. No product edits, cap increases, old UNKNOWN adoption or host/installer activation. | REQ-255 |
+| Implementer | Implemented TASK-255 REQ-255 eleven private QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1246-20261216215806 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1246-20261216215851. Frozen51 real System fixture composes live image/write-before-parent-close, existing release reader, held collisions, closed-parent refusal, independent child image binding, version6 1000-byte proof and own original-ID release cleanup. Retained explicit heap owners on failure, source-only QA O1 after two over-cap compilations, unchanged product Release/caps. Actual worker/raw coordinator derived from252, no old adoption/activation. | REQ-255 |
+| Validator | Validated TASK-255 REQ-255 source-only exact51/compiled26/source142SDK96pkg98/history252, strict pinned MSVC14.36.32532SDK10.0.22621C++20W4WXstatic, QA4cppO1/product13cppdefaultRelease, source ordering/explicit close/no repair. fixture-only13 models/66release receipt negatives, actual fresh System cohorttask255-storage-65b858697c create0/commit0/write-flush-readback4SD2Crypto2handles, existing read0/verify0/2SD1Crypto2handles/full image IDs-hash-bytes, held183/32 and closedparent13 zero read-Crypto, original independent child revision4. Actual318receipt mutations reject, raw4729bytes3writes/hash-fsync-close/readback, actualOScoordinator2864exit0/logclosed;three outerJobs+childJob/SCM/process/thread/ownedobjects/ownrelease-image absence before117pins/6oldmaps. Execsessions64799exit1/55822exit1/64294exit0 observed, failed source-builds retained; cap unchanged. Corrupt/permission/release-restricted/threaded/fault/crash/recovery not executed. | REQ-255 |
+| Reviewer | Reviewed TASK-255 REQ-255 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: bounded real write/read composition of mature original252 coordinator/child with frozen51 rather than new transport/large generic fixture/product refactor. Actual System/noThread/nativeSD/live-context/share0/DPAPI/write-flush-readback/separate reader actualimage and original resource retirement evidenced. Old14 denials not new release isolation; 318 receipt mutations not native corruption. Both oversized builds preserved, initial PE-data hypothesis refuted and O1 onlyQA demonstrably245760 under originalcap, product unchanged. No production initializer/host activation/rollback/fault/completepersistence or oldUNKNOWN cleanup claim. Next256 negative cases explicit, full MB requirements remain. | REQ-255 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23694,4 +23694,100 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK254 stage protected release file local component checkpoint: InactiveStorageRelease/Systemguard/actualSD-originalIDs/livecontexts/DPAPI352-224/onceIO/nativeownership-businessseparation+CMake/three docs/new51; verified: source-only strictpinnedC++20W4WXstatic/format/new51/old48archive47unchanged/142SDK96pkg98/history/current1241/SD-beforeIO/context/nativeclose sourceguards. fixture-only17CTest0/4actuallocalordinary-primary-thread-state cases/System0/3product+1controltokencloses/noThreadrestore/zero file-Crypto-write;oldobject-image1314SKIPs explicit. Execsessions62622exit1/16696exit0/99354exit0 observed/logsclosed/notOSPID;failed-first/pass-second/final-third sources-builds retained. ActualSYSTEMfilepositive/corrupt-concurrency-reopen/fault persistence UNVERIFIED,next255;notfullacceptance.; gate: pass
 - Covers: REQ-254
+
+### 2026-12-16T21:57:34+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1241-20261216215734: new-related-scope TASK255 actual SYSTEM protected release write/read component acceptance
+
+### 2026-12-16T21:57:35+00:00 - requirement-add
+
+- Detail: REQ-255: MB4 actual SYSTEM protected release acceptance for committed51, using a fresh dedicated owned native fixture, mature252 original coordinator and exclusive fresh image/store. Insert image admission and StorageRelease create/commit/readback before live state/receipt close; close release/image before parents. Then real Runtime/release existing-only read, exact record/image/ID verification, held create/open collisions and closed-parent refusal; separate original child independently decrypts release and admits actual image before close. Capture real counts/results in version6 private proof, preserve old14 restricted denials as old image/store coverage only. Cleanup release using own observed ID and known originals before old directory/image deletion, exact absence. Original process/thread/Job/SCM/log/pin/guard retirement or bounded UNKNOWN mandatory. Product51/142SDK96pkg98/history unchanged. No source repair, host activation, installer claims, reboot, push or old UNKNOWN adoption. Corruption/truncation, permission mutation, threaded concurrency and write/flush/close faults remain explicit next256+; this task does not close full persistence/recovery.
+- Covers: REQ-255
+
+### 2026-12-16T21:57:36+00:00 - record-D
+
+- Detail: D-255-1: Split actual acceptance by independently reviewable scope:255 real create/readback/reopen/live-context/held collisions/independent image reader;256+ corrupt/truncate/SD conflict/threaded concurrency/fault and recovery. Keep inherited252 eight image/four root cases and14 restricted refusals as regression, not release isolation proof. New6 private proof extends848 with release counters/ID; original96-byte child message revision4 reports extra release/image SD/crypto/native closure. No increase to image262144/aggregate3*262144/raw line8192/total16384/proof8192/8s-ready/15s-outer/90sRPC/256MiB reserve. Source51 frozen; if defect, preserve failure and close partial before controlled repair. Refresh gates after any material plan change, per F2522.
+- Covers: REQ-255
+
+### 2026-12-16T21:57:40+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T21:58:04+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T21:58:05+00:00 - role-planner
+
+- Detail: Planned TASK-255 REQ-255 fourteen QA/docs paths/frozen51. Inspected task252-storage-probe.cpp create_objects writer closure, task252-child-reader.cpp StorageRuntime and storage_release.hpp live parent API. Controlled exploration/acceptance matrix/eight-field quality contract. Real System file create/write/flush/readback/reopen/live collision/closed-parent/independent image reader and original graph retirement; corrupt/permission/thread concurrency/fault recovery explicit256+. No product edits, cap increases, old UNKNOWN adoption or host/installer activation.
+- Covers: REQ-255
+
+### 2026-12-16T21:58:06+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1246-20261216215806
+
+### 2026-12-16T21:58:08+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-255; ready_output=continuous-hardening-r1246-20261216215806
+
+### 2026-12-16T21:58:49+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1246-20261216215849 for TASK-255
+
+### 2026-12-16T21:58:50+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1246-20261216215850: agent owns TASK-255
+
+### 2026-12-16T21:58:51+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1246-20261216215851 for TASK-255
+
+### 2026-12-16T22:04:33+00:00 - record-F
+
+- Detail: F-255-1: First local invocation ended1 on ambient lint rules because runner omitted manager/pyproject.toml; rerun explicit existing repo config passes. First native source/build task255-native-9reqw34k strict compile0 but driver rejects storage.exe264192 > unchanged262144 cap (actor169984). Originalexecsession64799exit1 observed; no remote/context/SCM execution. Snapshot all source/product/objects/images/log hashes first-build-failure.json. ChildState embeds large nonzero-initialized release/image owners, causing unnecessary PE data. Use preowned heap pointers allocated before native calls and retained on failure, as other new helper; do not enlarge caps or remove tests. Correct local model51 expectation before fresh build, preserve failed cohort/source unchanged.
+- Covers: REQ-255
+
+### 2026-12-16T22:05:53+00:00 - record-F
+
+- Detail: F-255-2: Second native task255-native-robb3m7q strict compile0 but same264192 size, originalexecsession55822exit1. First PE-data-size hypothesis refuted; retained-pointer lifetime improvement alone didnot reduce image. Preserve both snapshots; no remote cohort or cap relaxation. Apply MSVC/O1 only to QA cpp sources tofit fixed tool transport cap; frozen26 compiled product inputs retain ordinary Release flags. Verify generated vcxproj per-source O1/product flags and exact compilerSDK/staticCRT. Same enumerated CMake scope and real native checks remain; no removed cases or relaxed assertions.
+- Covers: REQ-255
+
+### 2026-12-16T22:12:09+00:00 - role-implementer
+
+- Detail: Implemented TASK-255 REQ-255 eleven private QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1246-20261216215806 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1246-20261216215851. Frozen51 real System fixture composes live image/write-before-parent-close, existing release reader, held collisions, closed-parent refusal, independent child image binding, version6 1000-byte proof and own original-ID release cleanup. Retained explicit heap owners on failure, source-only QA O1 after two over-cap compilations, unchanged product Release/caps. Actual worker/raw coordinator derived from252, no old adoption/activation.
+- Covers: REQ-255
+
+### 2026-12-16T22:12:10+00:00 - role-validator
+
+- Detail: Validated TASK-255 REQ-255 source-only exact51/compiled26/source142SDK96pkg98/history252, strict pinned MSVC14.36.32532SDK10.0.22621C++20W4WXstatic, QA4cppO1/product13cppdefaultRelease, source ordering/explicit close/no repair. fixture-only13 models/66release receipt negatives, actual fresh System cohorttask255-storage-65b858697c create0/commit0/write-flush-readback4SD2Crypto2handles, existing read0/verify0/2SD1Crypto2handles/full image IDs-hash-bytes, held183/32 and closedparent13 zero read-Crypto, original independent child revision4. Actual318receipt mutations reject, raw4729bytes3writes/hash-fsync-close/readback, actualOScoordinator2864exit0/logclosed;three outerJobs+childJob/SCM/process/thread/ownedobjects/ownrelease-image absence before117pins/6oldmaps. Execsessions64799exit1/55822exit1/64294exit0 observed, failed source-builds retained; cap unchanged. Corrupt/permission/release-restricted/threaded/fault/crash/recovery not executed.
+- Covers: REQ-255
+
+### 2026-12-16T22:12:53+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-255 REQ-255 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: bounded real write/read composition of mature original252 coordinator/child with frozen51 rather than new transport/large generic fixture/product refactor. Actual System/noThread/nativeSD/live-context/share0/DPAPI/write-flush-readback/separate reader actualimage and original resource retirement evidenced. Old14 denials not new release isolation; 318 receipt mutations not native corruption. Both oversized builds preserved, initial PE-data hypothesis refuted and O1 onlyQA demonstrably245760 under originalcap, product unchanged. No production initializer/host activation/rollback/fault/completepersistence or oldUNKNOWN cleanup claim. Next256 negative cases explicit, full MB requirements remain.
+- Covers: REQ-255
+
+### 2026-12-16T22:12:54+00:00 - record-I
+
+- Detail: I-255: Learning: actual live-parent sequencing matters even when standalone guards pass. Mature fixture reuse exposes real System persistence without granting initializer auth. Retain every oversized build; distinguish refuted size hypothesis from actual O1QA result. Capture native proof separately from receipt-mutator tests, and old restricted access separately from new release coverage. OriginalOSPID2864 differs from execsession IDs. No skill changes needed/installed.
+- Covers: REQ-255
+
+## TASK255 actual SYSTEM protected release write/read component (gate: pass)
+
+- Timestamp: 2026-12-16T22:12:55+00:00
+- Delivered: Frozen51 real System release write/readback/existingread/heldcollisions/closedparent/independentimage reader/own-ID cleanup and three docs
+- Verified: source-only exact51/26compiled/142SDK96pkg98/history252/strictpinnedC++20W4WXstatic/QAonlyO1/productRelease/current1246. fixture-only13models66release receipt negatives; actual System write0read0/fullimage/18332collisions/closedparent13;318actualreceiptmutationsreject/raw4729bytes3writes/hashfsyncclose;originalOSPID2864exit0/logclosed/3outerJobs+childJob/SCM-child-resource-retirement/ownrelease-image absence/117pins6oldmaps. Failed native264192 builds preserved;final245760 cap unchanged. No corruption/permission/releaseisolation/threadrace/fault/crash/initializer/fullpersistence claim.
+- Next: Inspect exact7 tracked files plus private11 QA inputs/secrets/index527 bytes, localcommit no push. Continue TASK256 actual corrupt/truncate/envelope/context-copy/strictSD/release-restricted acceptance for frozen51 in a fresh original System fixture; never rebind255 or failed cohorts, never enlarge caps. Then actual threaded concurrency/write-flush-close faults, trustedMSI/newdisabledoriginalservice/freshstore/runtime composition, rollback-crash-replay/IPCjournal/fullWindowsLinuxclients/masterMB. Preserve7228972296/217227243246247UNKNOWN and all ignored raw evidence.
+- Covers: REQ-255
+
+### Verification - TASK255 actual SYSTEM protected release write/read component (gate: pass)
+
+- Timestamp: 2026-12-16T22:12:55+00:00
+- Verified: source-only exact51/26compiled/142SDK96pkg98/history252/strictpinnedC++20W4WXstatic/QAonlyO1/productRelease/current1246. fixture-only13models66release receipt negatives; actual System write0read0/fullimage/18332collisions/closedparent13;318actualreceiptmutationsreject/raw4729bytes3writes/hashfsyncclose;originalOSPID2864exit0/logclosed/3outerJobs+childJob/SCM-child-resource-retirement/ownrelease-image absence/117pins6oldmaps. Failed native264192 builds preserved;final245760 cap unchanged. No corruption/permission/releaseisolation/threadrace/fault/crash/initializer/fullpersistence claim.
+- Covers: REQ-255
+
+### 2026-12-16T22:12:55+00:00 - checkpoint
+
+- Detail: TASK255 actual SYSTEM protected release write/read component: Frozen51 real System release write/readback/existingread/heldcollisions/closedparent/independentimage reader/own-ID cleanup and three docs; verified: source-only exact51/26compiled/142SDK96pkg98/history252/strictpinnedC++20W4WXstatic/QAonlyO1/productRelease/current1246. fixture-only13models66release receipt negatives; actual System write0read0/fullimage/18332collisions/closedparent13;318actualreceiptmutationsreject/raw4729bytes3writes/hashfsyncclose;originalOSPID2864exit0/logclosed/3outerJobs+childJob/SCM-child-resource-retirement/ownrelease-image absence/117pins6oldmaps. Failed native264192 builds preserved;final245760 cap unchanged. No corruption/permission/releaseisolation/threadrace/fault/crash/initializer/fullpersistence claim.; gate: pass
+- Covers: REQ-255
 

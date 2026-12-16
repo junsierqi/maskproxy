@@ -1508,3 +1508,84 @@ UNKNOWN. Do not activate a new service, infer shared installer-host death or
 rebind an old failed context. Trusted MSI/new disabled original service/fresh
 state/runtime, write-flush-release faults, rollback/crash/replay/IPC/journal/
 full clients and master remaining scope remain open.
+
+## TASK255 actual SYSTEM protected release write and read
+
+TASK255 accepts a bounded real native component path for exact committed51,
+not production initialization or full persistence/recovery. Fresh dedicated
+cohort task255-storage-65b858697c uses the original252 ownership coordinator
+with a new service, private data root and exclusive fresh fixed image folder.
+It never adopts an existing folder/service or old UNKNOWN. The abc image is
+QA data, not an executable product image, and is never executed.
+
+Image admission and StorageRelease create/commit/readback execute before the
+original live written state/installation parents close. Actual primary SYSTEM,
+no thread token and strict original root/state/receipt/release SDs pass. Writer
+create0/commit0 reports four SD queries/frees, two DPAPI calls/frees, two own
+handles closed, one write of606 bytes followed by flush/readback. Ciphertext
+is582 bytes within the existing16384 bound. Repeated commit refuses1247;
+a second create while the original release is held refuses183, closes known
+resources and reports no native_unknown. These are held collision cases,
+not a simultaneous threaded creation race or write-fault test.
+
+After release/image and writer parents close, an existing-only StorageRuntime
+and release reader admit the same original context and full binding. Reader
+open0/verify0, two SD queries/frees, one DPAPI call/free and two handles close;
+the actual original image directory/file IDs, SHA and byte count match before
+combined acceptance. Held reader collision refuses32. Repeated verify refuses
+1247. An intentional closed-Runtime-parent case refuses13 before any release
+content read or DPAPI call; its known resources close. The runtime object
+remains alive through this negative; no dangling reference is manufactured.
+
+The separate original child independently reads state/installation/release,
+decrypts the coupled context and admits the actual image from its expected
+hash, comparing all IDs/hash/bytes. Its96-byte private message revision4 is
+validated by the original parent: nine SD matches/frees, three DPAPI calls/
+frees and eight native component handle closes, plus inherited directory and
+control token close. Child PID/birth/image/token/Job and full natural retirement
+are independently checked by the original coordinator. This is separate-process
+evidence, not reboot/crash recovery or trusted initializer authentication.
+
+The new private proof is1000 bytes/revision6, retaining prior object/child/image
+facts and adding32 release fields plus its original ID. All three raw actor
+log writes total4729 bytes, persisted before parsing/caps, flushed/closed and
+hash/readback matched. Ready/done facts agree on original objects and ciphertext.
+Own release removal uses the observed original ID and separate DELETE handle,
+then verifies exact relative-name absence. Original image file/directory absence
+and all old owned object cleanup also pass. Three outer Jobs and the child Job,
+SCM service/process/thread/handles retire before117 protection pins; six old
+Windows/Linux snapshots match. Coordinator OS PID2864 naturally exits0 and its
+original log descriptor is fsynced/closed. No original lifetime is reacquired
+through a saved PID.
+
+The inherited eight image/four OS-root cases and14 restricted access denials
+pass as regressions. Those14 denials concern old storage/image paths; they do
+not establish restricted-token access refusal for the new release leaf. Local
+13 models and66 added release receipt negatives pass. Review of actual native
+receipts rejects318 mutations across image/root/release/access/resource/log
+boundaries. These are validator tests, not318 executed native corruption cases.
+
+All compiled26 product headers/sources are byte-exact members of unchanged51;
+source142/SDK96/package98 and historical252 remain exact. Strict pinned
+MSVC14.36.32532/SDK10.0.22621.0 C++20/W4/WX/static CRT builds the QA images.
+Two earlier strict compilations produced264192-byte tools and were rejected by
+the original262144 per-image cap before any remote execution. Their complete
+source/builds remain in task255-native-9reqw34k and task255-native-robb3m7q.
+The second build refutes the initial embedded-data-size hypothesis: moving
+owners to retained pointers did not reduce file size. Third build applies/O1
+only to four QA cpp files, product13 cpp files retain default Release flags;
+the actual tool is245760 bytes, actor169984. No cap or assertion was relaxed.
+First ambient lint invocation used no project config and failed unrelated
+rules; explicit manager/pyproject.toml matches the existing QA lint policy and
+passes. Exec sessions64799/55822 exit1 and64294 exit0 are observed tool session
+IDs, not sampled OS process IDs. Raw build/model/native evidence remains under
+build/task255-plan and ignored active-bundle artifacts, excluded from Git.
+
+Next256 must add actual damaged/truncated/envelope/context-copy and strict-SD/
+restricted-release refusal evidence in a new owned fixture, followed by actual
+threaded concurrency and write/flush/close faults in bounded scopes. Preserve
+all failures and current51, original caps and known absence; do not rebind the
+completed255 cohort. Trusted MSI/new disabled original service/fresh-store and
+runtime composition, rollback/crash/replay, IPC/journal, complete Windows/Linux
+clients and MB5-9 remain open. WFP72289/72296 and217/227/243/246/247 UNKNOWN are
+unchanged. No product host activation, reboot, network mutation or push.

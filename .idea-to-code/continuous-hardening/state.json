@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T21:32:59+00:00",
+  "updated_at_utc": "2026-12-16T22:12:55+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1241-20261216211002",
-  "exploration_output_plan_revision": 1241,
-  "exploration_output_at_utc": "2026-12-16T21:10:02+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1246-20261216215806",
+  "exploration_output_plan_revision": 1246,
+  "exploration_output_at_utc": "2026-12-16T21:58:06+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1241-20261216211003",
-  "ready_task_output_plan_revision": 1241,
-  "ready_task_output_at_utc": "2026-12-16T21:10:03+00:00",
-  "current_focus": "MB4 actual SYSTEM protected release file acceptance",
-  "next_gate": "REQ254 localcomponentcheckpoint only;SYSTEMdataIO/corrupt-concurrency-recovery acceptance remains255",
+  "ready_task_output_id": "continuous-hardening-r1246-20261216215806",
+  "ready_task_output_plan_revision": 1246,
+  "ready_task_output_at_utc": "2026-12-16T21:58:06+00:00",
+  "current_focus": "MB4 actual protected release adversarial acceptance",
+  "next_gate": "REQ255 bounded real write/read component accepted; broader persistence negatives/recovery remain256+",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3033,6 +3033,18 @@
       "covers": [
         "REQ-254"
       ]
+    },
+    {
+      "name": "TASK255 actual SYSTEM protected release write/read component",
+      "timestamp_utc": "2026-12-16T22:12:55+00:00",
+      "event_sequence": 4451,
+      "delivered": "Frozen51 real System release write/readback/existingread/heldcollisions/closedparent/independentimage reader/own-ID cleanup and three docs",
+      "verified": "source-only exact51/26compiled/142SDK96pkg98/history252/strictpinnedC++20W4WXstatic/QAonlyO1/productRelease/current1246. fixture-only13models66release receipt negatives; actual System write0read0/fullimage/18332collisions/closedparent13;318actualreceiptmutationsreject/raw4729bytes3writes/hashfsyncclose;originalOSPID2864exit0/logclosed/3outerJobs+childJob/SCM-child-resource-retirement/ownrelease-image absence/117pins6oldmaps. Failed native264192 builds preserved;final245760 cap unchanged. No corruption/permission/releaseisolation/threadrace/fault/crash/initializer/fullpersistence claim.",
+      "next": "Inspect exact7 tracked files plus private11 QA inputs/secrets/index527 bytes, localcommit no push. Continue TASK256 actual corrupt/truncate/envelope/context-copy/strictSD/release-restricted acceptance for frozen51 in a fresh original System fixture; never rebind255 or failed cohorts, never enlarge caps. Then actual threaded concurrency/write-flush-close faults, trustedMSI/newdisabledoriginalservice/freshstore/runtime composition, rollback-crash-replay/IPCjournal/fullWindowsLinuxclients/masterMB. Preserve7228972296/217227243246247UNKNOWN and all ignored raw evidence.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-255"
+      ]
     }
   ],
   "blocks": [
@@ -4808,10 +4820,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T21:09:55+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-255",
+      "description": "MB4 actual SYSTEM protected release acceptance for committed51, using a fresh dedicated owned native fixture, mature252 original coordinator and exclusive fresh image/store. Insert image admission and StorageRelease create/commit/readback before live state/receipt close; close release/image before parents. Then real Runtime/release existing-only read, exact record/image/ID verification, held create/open collisions and closed-parent refusal; separate original child independently decrypts release and admits actual image before close. Capture real counts/results in version6 private proof, preserve old14 restricted denials as old image/store coverage only. Cleanup release using own observed ID and known originals before old directory/image deletion, exact absence. Original process/thread/Job/SCM/log/pin/guard retirement or bounded UNKNOWN mandatory. Product51/142SDK96pkg98/history unchanged. No source repair, host activation, installer claims, reboot, push or old UNKNOWN adoption. Corruption/truncation, permission mutation, threaded concurrency and write/flush/close faults remain explicit next256+; this task does not close full persistence/recovery.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T21:57:35+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1241,
-  "event_sequence": 4437,
+  "plan_revision": 1246,
+  "event_sequence": 4452,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8459,6 +8478,16 @@
           "REQ-254"
         ],
         "plan_revision": 1241
+      },
+      {
+        "timestamp_utc": "2026-12-16T21:58:05+00:00",
+        "event_sequence": 4441,
+        "role": "planner",
+        "evidence": "Planned TASK-255 REQ-255 fourteen QA/docs paths/frozen51. Inspected task252-storage-probe.cpp create_objects writer closure, task252-child-reader.cpp StorageRuntime and storage_release.hpp live parent API. Controlled exploration/acceptance matrix/eight-field quality contract. Real System file create/write/flush/readback/reopen/live collision/closed-parent/independent image reader and original graph retirement; corrupt/permission/thread concurrency/fault recovery explicit256+. No product edits, cap increases, old UNKNOWN adoption or host/installer activation.",
+        "covers": [
+          "REQ-255"
+        ],
+        "plan_revision": 1246
       }
     ],
     "implementer": [
@@ -11244,6 +11273,16 @@
           "REQ-254"
         ],
         "plan_revision": 1241
+      },
+      {
+        "timestamp_utc": "2026-12-16T22:12:09+00:00",
+        "event_sequence": 4448,
+        "role": "implementer",
+        "evidence": "Implemented TASK-255 REQ-255 eleven private QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1246-20261216215806 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1246-20261216215851. Frozen51 real System fixture composes live image/write-before-parent-close, existing release reader, held collisions, closed-parent refusal, independent child image binding, version6 1000-byte proof and own original-ID release cleanup. Retained explicit heap owners on failure, source-only QA O1 after two over-cap compilations, unchanged product Release/caps. Actual worker/raw coordinator derived from252, no old adoption/activation.",
+        "covers": [
+          "REQ-255"
+        ],
+        "plan_revision": 1246
       }
     ],
     "validator": [
@@ -13818,6 +13857,16 @@
           "REQ-254"
         ],
         "plan_revision": 1241
+      },
+      {
+        "timestamp_utc": "2026-12-16T22:12:10+00:00",
+        "event_sequence": 4449,
+        "role": "validator",
+        "evidence": "Validated TASK-255 REQ-255 source-only exact51/compiled26/source142SDK96pkg98/history252, strict pinned MSVC14.36.32532SDK10.0.22621C++20W4WXstatic, QA4cppO1/product13cppdefaultRelease, source ordering/explicit close/no repair. fixture-only13 models/66release receipt negatives, actual fresh System cohorttask255-storage-65b858697c create0/commit0/write-flush-readback4SD2Crypto2handles, existing read0/verify0/2SD1Crypto2handles/full image IDs-hash-bytes, held183/32 and closedparent13 zero read-Crypto, original independent child revision4. Actual318receipt mutations reject, raw4729bytes3writes/hash-fsync-close/readback, actualOScoordinator2864exit0/logclosed;three outerJobs+childJob/SCM/process/thread/ownedobjects/ownrelease-image absence before117pins/6oldmaps. Execsessions64799exit1/55822exit1/64294exit0 observed, failed source-builds retained; cap unchanged. Corrupt/permission/release-restricted/threaded/fault/crash/recovery not executed.",
+        "covers": [
+          "REQ-255"
+        ],
+        "plan_revision": 1246
       }
     ],
     "reviewer": [
@@ -16372,6 +16421,16 @@
           "REQ-254"
         ],
         "plan_revision": 1241
+      },
+      {
+        "timestamp_utc": "2026-12-16T22:12:53+00:00",
+        "event_sequence": 4450,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-255 REQ-255 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: bounded real write/read composition of mature original252 coordinator/child with frozen51 rather than new transport/large generic fixture/product refactor. Actual System/noThread/nativeSD/live-context/share0/DPAPI/write-flush-readback/separate reader actualimage and original resource retirement evidenced. Old14 denials not new release isolation; 318 receipt mutations not native corruption. Both oversized builds preserved, initial PE-data hypothesis refuted and O1 onlyQA demonstrably245760 under originalcap, product unchanged. No production initializer/host activation/rollback/fault/completepersistence or oldUNKNOWN cleanup claim. Next256 negative cases explicit, full MB requirements remain.",
+        "covers": [
+          "REQ-255"
+        ],
+        "plan_revision": 1246
       }
     ],
     "closer": []
@@ -16379,22 +16438,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4427,
+  "exploration_output_event_sequence": 4442,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4428,
+  "ready_task_output_event_sequence": 4443,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1174-20261216141043",
-      "timestamp_utc": "2026-12-16T14:10:43+00:00",
-      "plan_revision": 1174,
-      "event_sequence": 4178,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-238"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1177-20261216142607",
       "timestamp_utc": "2026-12-16T14:26:07+00:00",
@@ -16603,15 +16651,26 @@
         "TASK-254"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1246-20261216215806",
+      "timestamp_utc": "2026-12-16T21:58:06+00:00",
+      "plan_revision": 1246,
+      "event_sequence": 4443,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-255"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-254",
-  "current_task_entered_at_utc": "2026-12-16T21:10:04+00:00",
-  "current_task_event_sequence": 4429,
-  "current_task_ready_output_id": "continuous-hardening-r1241-20261216211003",
+  "current_task_id": "TASK-255",
+  "current_task_entered_at_utc": "2026-12-16T21:58:08+00:00",
+  "current_task_event_sequence": 4444,
+  "current_task_ready_output_id": "continuous-hardening-r1246-20261216215806",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T21:32:59+00:00",
-  "current_task_closure_event_sequence": 4437,
+  "current_task_closed_at_utc": "2026-12-16T22:12:55+00:00",
+  "current_task_closure_event_sequence": 4452,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19182,26 +19241,43 @@
       "event_sequence": 4437,
       "entry_event_sequence": 4429,
       "ready_task_output_id": "continuous-hardening-r1241-20261216211003"
+    },
+    {
+      "task_id": "TASK-255",
+      "status": "verified",
+      "reason": "checkpoint TASK255 actual SYSTEM protected release write/read component: Frozen51 real System release write/readback/existingread/heldcollisions/closedparent/independentimage reader/own-ID cleanup and three docs",
+      "next": "Inspect exact7 tracked files plus private11 QA inputs/secrets/index527 bytes, localcommit no push. Continue TASK256 actual corrupt/truncate/envelope/context-copy/strictSD/release-restricted acceptance for frozen51 in a fresh original System fixture; never rebind255 or failed cohorts, never enlarge caps. Then actual threaded concurrency/write-flush-close faults, trustedMSI/newdisabledoriginalservice/freshstore/runtime composition, rollback-crash-replay/IPCjournal/fullWindowsLinuxclients/masterMB. Preserve7228972296/217227243246247UNKNOWN and all ignored raw evidence.",
+      "timestamp_utc": "2026-12-16T22:12:55+00:00",
+      "event_sequence": 4452,
+      "entry_event_sequence": 4444,
+      "ready_task_output_id": "continuous-hardening-r1246-20261216215806"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1241-20261216211102",
-  "pre_edit_plan_revision": 1241,
-  "pre_edit_at_utc": "2026-12-16T21:11:02+00:00",
-  "pre_edit_event_sequence": 4432,
-  "pre_edit_task_id": "TASK-254",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1246-20261216215851",
+  "pre_edit_plan_revision": 1246,
+  "pre_edit_at_utc": "2026-12-16T21:58:51+00:00",
+  "pre_edit_event_sequence": 4447,
+  "pre_edit_task_id": "TASK-255",
   "pre_edit_files": [
-    "clients/desktop/windows_service/storage_release.hpp",
-    "clients/desktop/windows_service/storage_release.cpp",
-    "clients/desktop/windows_service/storage_release_test.cpp",
-    "clients/desktop/windows_service/CMakeLists.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task255_release_system.py",
+    ".idea-to-code/continuous-hardening/artifacts/task255-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task255-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task255-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task255-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task255-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task255-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task255-image-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task255-image-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task255-release-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task255-release-cases.cpp",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1241-20261216211003",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1241-20261216211002",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1246-20261216215806",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1246-20261216215806",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -28098,6 +28174,33 @@
       "plan_revision": 1241,
       "event_sequence": 4432,
       "at_utc": "2026-12-16T21:11:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1246-20261216215851",
+      "task_id": "TASK-255",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task255_release_system.py",
+        ".idea-to-code/continuous-hardening/artifacts/task255-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task255-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task255-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task255-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-release-cases.cpp",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1246-20261216215806",
+      "exploration_output_id": "continuous-hardening-explore-r1246-20261216215806",
+      "visible_output_id": "continuous-hardening-visible-r1246-20261216215849",
+      "plan_revision": 1246,
+      "event_sequence": 4447,
+      "at_utc": "2026-12-16T21:58:51+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -36558,6 +36661,32 @@
       "exploration_output_id": "continuous-hardening-explore-r1241-20261216211002",
       "event_sequence": 4431,
       "acquired_at_utc": "2026-12-16T21:11:01+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1246-20261216215850",
+      "owner": "agent",
+      "task_id": "TASK-255",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task255_release_system.py",
+        ".idea-to-code/continuous-hardening/artifacts/task255-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task255-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task255-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task255-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task255-release-cases.cpp",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1246,
+      "ready_task_output_id": "continuous-hardening-r1246-20261216215806",
+      "exploration_output_id": "continuous-hardening-explore-r1246-20261216215806",
+      "event_sequence": 4446,
+      "acquired_at_utc": "2026-12-16T21:58:50+00:00"
     }
   ],
   "delegation_records": [
@@ -38416,6 +38545,16 @@
       "plan_revision": 1237,
       "event_sequence": 4424,
       "recorded_at_utc": "2026-12-16T21:09:54+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1241-20261216215734",
+      "classification": "new-related-scope",
+      "summary": "TASK255 actual SYSTEM protected release write/read component acceptance",
+      "rationale": "254 only local System0 guard tests; real persistence branches unexecuted. Inspected252 writer closure order and childRuntime API: release writer must precede state/receipt closure; existing reader follows it. Bounded first real write/read milestone avoids claiming unexecuted corruption/fault cases.",
+      "action": "MB4 actual SYSTEM protected release acceptance for committed51, using a fresh dedicated owned native fixture, mature252 original coordinator and exclusive fresh image/store. Insert image admission and StorageRelease create/commit/readback before live state/receipt close; close release/image before parents. Then real Runtime/release existing-only read, exact record/image/ID verification, held create/open collisions and closed-parent refusal; separate original child independently decrypts release and admits actual image before close. Capture real counts/results in version6 private proof, preserve old14 restricted denials as old image/store coverage only. Cleanup release using own observed ID and known originals before old directory/image deletion, exact absence. Original process/thread/Job/SCM/log/pin/guard retirement or bounded UNKNOWN mandatory. Product51/142SDK96pkg98/history unchanged. No source repair, host activation, installer claims, reboot, push or old UNKNOWN adoption. Corruption/truncation, permission mutation, threaded concurrency and write/flush/close faults remain explicit next256+; this task does not close full persistence/recovery.",
+      "plan_revision": 1241,
+      "event_sequence": 4438,
+      "recorded_at_utc": "2026-12-16T21:57:34+00:00"
     }
   ],
   "scope_override_records": [
@@ -39331,7 +39470,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1241-20261216211059",
+  "visible_output_id": "continuous-hardening-visible-r1246-20261216215849",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -43448,6 +43587,20 @@
       "at_utc": "2026-12-16T21:10:59+00:00",
       "assistant_body_sha256": "1661b3b82abfe24e61894f6e597ea305fde7c735c985517ee37f41a297293125",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1246-20261216215849",
+      "task_id": "TASK-255",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1246-20261216215806",
+      "exploration_output_id": "continuous-hardening-explore-r1246-20261216215806",
+      "plan_revision": 1246,
+      "event_sequence": 4445,
+      "at_utc": "2026-12-16T21:58:49+00:00",
+      "assistant_body_sha256": "5376220969d0c9ab2318661023411f5906a03431189d2501e7e4e1b50f29e59a",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -43755,9 +43908,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T21:10:00+00:00",
-  "master_backlog_plan_revision": 1241,
-  "master_backlog_event_sequence": 4425,
+  "master_backlog_synced_at_utc": "2026-12-16T21:58:04+00:00",
+  "master_backlog_plan_revision": 1246,
+  "master_backlog_event_sequence": 4440,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -46762,6 +46915,50 @@
         "REQ-254"
       ],
       "plan_revision": 1241
+    },
+    {
+      "timestamp_utc": "2026-12-16T21:57:36+00:00",
+      "id": "D-255-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Split actual acceptance by independently reviewable scope:255 real create/readback/reopen/live-context/held collisions/independent image reader;256+ corrupt/truncate/SD conflict/threaded concurrency/fault and recovery. Keep inherited252 eight image/four root cases and14 restricted refusals as regression, not release isolation proof. New6 private proof extends848 with release counters/ID; original96-byte child message revision4 reports extra release/image SD/crypto/native closure. No increase to image262144/aggregate3*262144/raw line8192/total16384/proof8192/8s-ready/15s-outer/90sRPC/256MiB reserve. Source51 frozen; if defect, preserve failure and close partial before controlled repair. Refresh gates after any material plan change, per F2522.",
+      "covers": [
+        "REQ-255"
+      ],
+      "plan_revision": 1242
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:04:33+00:00",
+      "id": "F-255-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "First local invocation ended1 on ambient lint rules because runner omitted manager/pyproject.toml; rerun explicit existing repo config passes. First native source/build task255-native-9reqw34k strict compile0 but driver rejects storage.exe264192 > unchanged262144 cap (actor169984). Originalexecsession64799exit1 observed; no remote/context/SCM execution. Snapshot all source/product/objects/images/log hashes first-build-failure.json. ChildState embeds large nonzero-initialized release/image owners, causing unnecessary PE data. Use preowned heap pointers allocated before native calls and retained on failure, as other new helper; do not enlarge caps or remove tests. Correct local model51 expectation before fresh build, preserve failed cohort/source unchanged.",
+      "covers": [
+        "REQ-255"
+      ],
+      "plan_revision": 1246
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:05:53+00:00",
+      "id": "F-255-2",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Second native task255-native-robb3m7q strict compile0 but same264192 size, originalexecsession55822exit1. First PE-data-size hypothesis refuted; retained-pointer lifetime improvement alone didnot reduce image. Preserve both snapshots; no remote cohort or cap relaxation. Apply MSVC/O1 only to QA cpp sources tofit fixed tool transport cap; frozen26 compiled product inputs retain ordinary Release flags. Verify generated vcxproj per-source O1/product flags and exact compilerSDK/staticCRT. Same enumerated CMake scope and real native checks remain; no removed cases or relaxed assertions.",
+      "covers": [
+        "REQ-255"
+      ],
+      "plan_revision": 1246
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:12:54+00:00",
+      "id": "I-255",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: actual live-parent sequencing matters even when standalone guards pass. Mature fixture reuse exposes real System persistence without granting initializer auth. Retain every oversized build; distinguish refuted size hypothesis from actual O1QA result. Capture native proof separately from receipt-mutator tests, and old restricted access separately from new release coverage. OriginalOSPID2864 differs from execsession IDs. No skill changes needed/installed.",
+      "covers": [
+        "REQ-255"
+      ],
+      "plan_revision": 1246
     }
   ],
   "pending_plan_update_sections": [],
@@ -47299,8 +47496,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "dff4576a1d89e62fe0bee4f90f289bddefb23fe6787fb4496159a9f05f962452",
-  "ready_task_output_plan_fingerprint": "dff4576a1d89e62fe0bee4f90f289bddefb23fe6787fb4496159a9f05f962452",
+  "exploration_output_plan_fingerprint": "ad8c14ba2832c3f5da7177ec128e87960b27d3f464b2d06ea8589985e5d23859",
+  "ready_task_output_plan_fingerprint": "ad8c14ba2832c3f5da7177ec128e87960b27d3f464b2d06ea8589985e5d23859",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
