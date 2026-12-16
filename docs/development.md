@@ -2899,3 +2899,5 @@ target paths to installation_image_test.cmake. That script obtains the expected
 digest with CMake file(SHA256); it does not use PATH or an installed client as
 the image payload. Test data and any failure context remain in the new build
 directory. Ordinary-user file fixtures are not protected production installation.
+
+TASK250 adds the [file-aware image object security gate](windows-owner-installation.md#task250-file-aware-image-object-security-gate): actual directory/file SD checks precede image open/hash; explicit native descriptor owners preserve inherited markers and once-only release. Strict42-source build/14CTest,71 SD models/two actual query pairs/nine refusals/four query frees/four fixture HANDLE closes pass; actual10928-byte descriptor refuses. Four failures preserved and1314 skips remain explicit. SYSTEM positive, full ancestors/package/initializer authority and recovery/fullclients remain open; host/old UNKNOWN unchanged.

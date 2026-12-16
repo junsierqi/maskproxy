@@ -47,6 +47,12 @@ if(WIN32)
   target_compile_definitions(owner_installation_image PUBLIC UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
   target_link_libraries(owner_installation_image PUBLIC owner_storage_security ntdll crypt32)
   owner_warnings(owner_installation_image)
+
+  # Actual image-object SD gate; caller still establishes ancestors/package trust.
+  add_library(owner_installation_image_security STATIC installation_image_security.cpp)
+  target_compile_definitions(owner_installation_image_security PUBLIC UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
+  target_link_libraries(owner_installation_image_security PUBLIC owner_installation_image advapi32)
+  owner_warnings(owner_installation_image_security)
 endif()
 
 if(BUILD_TESTING)
@@ -119,5 +125,10 @@ if(BUILD_TESTING)
         "-DIMAGE=$<TARGET_FILE:maskproxy-owner>"
         -P "${CMAKE_CURRENT_SOURCE_DIR}/installation_image_test.cmake")
     set_tests_properties(installation_image PROPERTIES TIMEOUT 30)
+    add_executable(installation_image_security_test installation_image_security_test.cpp)
+    target_link_libraries(installation_image_security_test PRIVATE owner_installation_image_security)
+    owner_warnings(installation_image_security_test)
+    add_test(NAME installation_image_security COMMAND installation_image_security_test)
+    set_tests_properties(installation_image_security PROPERTIES TIMEOUT 15)
   endif()
 endif()

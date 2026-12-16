@@ -1278354,6 +1278354,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278406,28 +1278408,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: Productioncomposition TASK235 needsoriginalimagecapability;existing35nativefiles provideoriginalroot/object/service/session butno fixedimagefile open/contentpin. REQ249technicalprerequisite underMB4,notnewproductfeature.
+- Trigger: F250actualcrossqueryfailure andsavedD2502fullSDs: fileGetKernelquerylosesINHERITED_ACE0x10 marker retainedbyfile-awareGetSecurityInfo. OriginalGetKernelselection cannotenforcestrictactualfilepolicy.
 - Constraints:
-  - Eightlistedfiles/new39nativecontext;allold35bytes frozenbeforeedit,CMakeonlyoldnativefileallowedchange. SDK96/source142/package98/hostsource/publicnetworkgate unchanged. No remoteSCM/oldUNKNOWN/reboot/push.
+  - SameTASK250/REQ250 sevenfiles/new42context/old39snapshot. Keepnativefile/dirprofilesunchanged,nevermaskinheritedflags. Firsttwofailedsource/build/log/datafixtures remainimmutable;no oldPID/contextreopen.
 - Planned Scope:
-  - Required Now: Inactive fixedleaf existing-only imagefile owner/readonlysame-handle SHA256/originalmetadata pin/explicitonceclose;nativeactualfile/concurrency/refusals andactualbuiltHost withCMakeSHA256oracle.
-  - Deferred: Trustedpackage/imageparent/actualSD admission andinitializercomposition,productionMSI/service/root/bootstrap authority,signature policy,crashfault/IPCjournal/fullclient/masterremaining scope.
-  - What READY Will Cover: Newhpp/cpp/testcpp/testcmake plusstandaloneCMake andthree docs;strict39sourcebuild/13CTest/review/localcommit.
+  - Required Now: File-awareoriginalHANDLE GetSecurityInfo queryowner withpreownednativeoutput/knownsuccess/8192accepteddescriptorbound/onceLocalFree/UNKNOWN;privatewrapperenforcesactualDirSD-beforefile/FileSD-beforehash andexplicitchild+SDclose.
+  - Deferred: ActualSYSTEMpositive/OSancestor/package-release/MSI/originalservice initializationauthority,creation/rollbackfault/crash/IPCjournal/fullclients/masterrequirements.
+  - What READY Will Cover: Same three newnative files/CMake/three docs;newbuild42/14CTest,actualsemanticcrossqueryinheritedmarkerregression/rawbeforeassert/SDownerretirement/badSDhash0;review/localcommit.
 - Options Considered:
-  - A ExistingCryptHashCertificate2 boundedbuffer selected overnewCNGprovider/hashhandle framework;existingstorage_identity.cpp alreadyusesexactSHA256API.
+  - A File-awareGetSecurityInfo withsmallnativeowner selected overclearingINHERITED_ACE topretendqueriesagree orusingkernelviewasfilepermissionproof.
 - Decision:
-  - Chosen option: InstallationImage ownsone NtCreateFile fixedleaf FILE_OPEN READ-only/FILE_SHARE_READ nativeoutput;borrowed originalparent retainedbycaller. Openonlymechanicallyacquiresfile;callerqueriesactualSDthroughborrowedfile beforeverify. Verifyonce readsboundednonempty<=16MiB originalfile,usesexistingCryptHashCertificate2 once,compares32byte trusteddigestandpre/postparent-fileIDs/size;explicitclose/no destructor retry.
-  - Decision reason: MatchesexistingStorageIdentityopen-then-actualSD-admission pattern,actualhash throughoriginalfile avoidsclosing/reopeningpath. Single existingdigestAPI avoidsunneededcryptoownerframework. 16MiBimplementationbound limitsread/memory,notnewuserrequirement.
-  - Rejected options: Hashpaththenopenagain,acceptinputhashaspermission,openmissingcreatefallback,sharedwrite/delete,arbitraryleaf/path,assumeSDorpackagetrustfromIDs/hash,refactoroldfrozencomponentswithoutneed.
-  - Unverified items: LocalnativeAPI/sharing/reparseavailability/hashoracleuntilrun;productiontrustedimagefolder/ACL/signature/packageauthority notimplemented. Readpinnotproofagainstprivileged/mappedwriters.
+  - Chosen option: Useexistingstorage_runtime.cpp GetSecurityInfo(SE_FILE_OBJECT) pattern withoneexplicitfile-specificSDowner;nativepointerpreownedbeforequery,error+nonnullunknown,no destructorfree/retry. AdmitonlyvalidnativeSD<=8192 afterquery;thisboundsaccepteddata,notallocationbeforeAPI. Privatewrapper ownsDir/Fileinspectors and249reader.
+  - Decision reason: Actualraws showthemarkerweintendtoverifyexistsinfile-awareview;strongpolicyrequirescorrectobjectsemantics. Nativeallocationlifetime isnecessaryforcorrectAPI,nota newgeneralframework.
+  - Rejected options: Maskflagdifferences/dropfileprofileflagsassert/changeSystem-Admin/file-rights policy,assumeGetKernelbinaryequalsfileawareSD,namedqueries,blindfreeonerror,claimallocationbounded8KiB,releaseoldfailedfixtures.
+  - Unverified items: Newnativeowner/query/knownfrees and14CTestuntilrun;localpositiveSDmodelsnotactualSYSTEMpositive,whichremainsnext.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected file storage_create.cpp NtCreateFile ownership/output classification;storage_object.cpp actual2metadata samples/singlelink-noReparse;storage_identity.cpp existingCryptHashCertificate2 SHA256;CMake standalone12tests/currenthostbuild;TASK235callerauthority requirements.
-    - Why selected path is better under current constraints: Smallseparatestaticcomponent usingexistingmetadata/digest APIs andoneownedfile,novelcrypto/resourceframeworknotneeded. TestCMakefileSHA256providesindependentactualbuiltHost oracle.
-    - Not-proven-optimal boundary: Componentmechanics only,notpackageauthentication/actualACLpolicy/initializationpermission. Trustedcallerretainsparent/ancestors andmustadmitactualSDbeforeverify. No hostlink/installeractivation.
+    - Alternatives checked: Verify diagnostic4native104byteSDs:directoryidentical,filediffonlyoffset85 0->16;firstfailuremissingrawfixedinsecondobserver. ExistingStorageRuntime explicitGetSecurityInfo ownership/output-unknown/LocalFree convention andofficialfile-objectAPIcontract inspected.
+    - Why selected path is better under current constraints: Correctfile-awareAPI plusoneownedallocationperquery,retainactualinheritedmarkers. No policyrelaxationorcallbacks. Same sevenfiles andold39frozen.
+    - Not-proven-optimal boundary: AcceptednativeSDlimit8192 isnotanallocationguarantee. Point-in-timeSDdoesnotauthenticateOSancestors/release/initializer orcontinuousACLstate;SYSTEMpositive andfaultrelease remainpending.
 - Verification Plan:
-  - source-only: NtFILE_OPEN/fixedleaf/readshare/typeIDs/wholebuffer16MiB/no execute/create/write/fallback/onceclose-unknown/old35snapshots+onlyCMakechange/SDKsource142/boundaries/formatdiffdocssecretsindex.
-  - fixture-only: ActualWindowsfilehashpositive/wrongdigest/missingfile/empty/oversize/hardlink/directory/pipe-invalid-parent/sharingcollision/tworeaders/afterclose/noReparse-or-explicitskip;actualbuiltHostread+independentCMakeSHA256;strictstandalone13CTest/finiteoriginalresults.
-- Required User Input: none;authorizedoriginalimagefoundation,no newproductdecision.
+  - source-only: unchangedstrictprofiles/file-awareoriginalHANDLE/preownedknownSD/8192postquerybound/onceFree-unknown/privateSD-before-content-callorder/old39snapshot38exact/frozen142/formatdiff/docssecretsindex.
+  - fixture-only:71nativeSDmodelcasesplusactualfile-awareSD/inheritedmarker-vs-kernelrawdiagnostic/badSDhash0/ownedoversizeSDrefusal/invalidhandles-kinds/knownqueryfrees/privatechildclose/14CTest;newfrozenbuild finiteoriginalresult.
+- Required User Input: none;source-groundedtechnicalcorrectionwithinexistingactualSDrequirement,notproductsemanticschange.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278530,7 +1278532,7 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 | REQ-244 | MB4 F243failureobserver prerequisite | Rawbeforegates | Exit1/malformedretained | No external appstate child | OriginalKernel+logger+pins | NotSCMcleanup/refundauthority | Oldcaps/3fixedcases | SDKunchanged | Oneprimary3Jobs114pins6maps | No credentialsinargv/log | ActualIO/receiptnegatives | REQ242SCMstillpending | source-only;fixture-only |
 
-| REQ-249 | MB4 original image prerequisite | Fixedleaf FILE_OPEN/readshare | Samehandle hash32+IDs | Bounded16MiB/explicitclose | ActualSD-package-parent caller duty | No initpermission | Original39source/13CTest | No write/execute/fallback | Nativefile negatives/tworeaders | ActualbuiltHost CMakeSHA256oracle | Preserveold35snapshots | Fixture-only;source-only |\n\n## Master Backlog
+| REQ-249 | MB4 original image prerequisite | Fixedleaf FILE_OPEN/readshare | Samehandle hash32+IDs | Bounded16MiB/explicitclose | ActualSD-package-parent caller duty | No initpermission | Original39source/13CTest | No write/execute/fallback | Nativefile negatives/tworeaders | ActualbuiltHost CMakeSHA256oracle | Preserveold35snapshots | Fixture-only;source-only |\n\n| REQ-250 | MB4 actual image SD prerequisite | FixedSystem/Admin FILE rights | File0/dirOI-CI | File-aware originalHANDLE SDlength<=8192 | SD-before-content privatechild | No repair/authpermission | 42source/14CTest | No policycallbacks/path | NativeSDmodel+badSDnohash | SYSTEMpositive deferred | Old39snapshot | source-only;fixture-only |\n\n## Master Backlog
 
 | ID | Original plan item | Candidate outcome |
 |---|---|---|
@@ -1279601,7 +1279603,12 @@ TASK247 existingREQ242. NewMaskProxyDisabledProbe247/t247scmUUID,immutable246ful
 TASK248 existingREQ242 driver-only. Newfacts verifies247partial/native_scope strictpositive + completeoriginalDelete/service/queryclose/1060/manager/2SD,actualoldouterNameError/114UNKNOWN,raw/source/build hashes. No oldmodulemutation. Newrun_source old247 exactworker changedonly t247scm->t248scm andone stdlibstruct addition,oldvalidators/nativeimage unchanged. Generatedpuretest AST executesonlyactualstdlibimports,literalexpectedconstants andrequire/decode/sha/integer/descriptor/native/casefunctions,startingbuiltins-only namespace;oldsource mustNameError/newsource actual247casepass+negatives. No convenientteststruct injection. Newremote definition uses248cohort/root andsameactualcontexthelper/sharedpureprepare. No --build:reuse247image fixednativeMaskProxyDisabledProbe247 namespace permittedonlybecauseoriginal247removal1060confirmed;CreateService exclusive collisionrefuses,noadoption. WholeknownSCMcleanup/normalJob/rawlogsyncclose/readback/114reversepins6maps stillrequired. Old247root/pins and246243217227Unknown/7228972296 untouched. Product35strictpolicy/20*25ms/caps preserved. Actualnegativeaudit/docsreview/localcommit,no fullproductionclaim.
 
 TASK249 InstallationImage inactive mechanical originalfile+digest owner. open(borrowedoriginaltrustedimagedirectory) checksparentdiskdiridentity, NtCreateFile fixedmaskproxy-owner.exe FILE_OPEN READ_DATA+READ_ATTRIBUTES+READ_CONTROL+SYNCHRONIZE,FILE_SHARE_READ only,NON_DIRECTORY/SYNCHRONOUS/OPEN_REPARSE_POINT;originalnativeoutputslot preexists anduncertainoutputretained. Actualregular/singlelink/noReparse/deletePending metadata/parent-filevolume andIDs admittedmechanically;file()borrowedreadonlyforcaller actualSDquerybeforeverify. Callerauthenticatespackage/expected32releasehash/completeparentancestorACL,componentdoesnot. verifyonce size1..16MiB,readfromoriginalfile boundedbuffer,actualEOF/ReadFilecounts,existingCryptHashCertificate2 SHA256/outlength32/trustedhash compare,originalparent-fileIDs+sizesbeforeafter. No arbitraryleaf/path/policycallback/creation/write/delete/execute/reopen. No cryptohandleframework:boundedlocalvector/existinghashAPI,allocationfailureknownrefusal;oneownedfileexplicitclose/no copy/no destructorretry/UNKNOWN retained. recordonlyverifiedandwhilefileheld,nocapabilityfromcopieddigest. Currenthostunlinked/networkstillgated;newstaticowner_installation_image links existingobjecthelper/ntdll/crypt32. StandaloneCTest13 addsCMakefileSHA256expectedforactualbuilthost plusabc andmultichunkindependenthash constants andnegative/sharing/tworeader/close/no-create/boundarycases. Keepownedtestfixturesinnewbuilddirs/rawlogs,allnativehandlesknownclosedorboundeddiagnosis. Old35fullsnapshot+facts beforeCMakeedit,other34nativefilesandSDKsource142/pkg98 exact,new39contextdistinguished. Source-only/fixture-only acceptance nottrustedsignedproductioninstallation/physicaldurability/minprivilege. Docsreviewlocalcommit thenactualimageparent/SD/package-initializer composition.
+
+TASK250 object-specificread-onlySD gate for249 callerprecondition. installation_image_security.hpp/cpp containsnativepredicate forcompleteactualSD only/Systemowner-group/protectedselfrelative/exacttwoSystem-AdminFILE_ALL_ACCESS ACEs/fileflags0-dirOI|CI/noextra/default/generic/servicebits. UnlikeSCMservicepolicy,fileSYNCHRONIZE/inheritance required;do notrefactororrelaxoldpolicies. inspectoriginaltypedHandle checksmetadatafirst,GetKernelObjectSecurity OWNER-GROUP-DACL intoaligned8192callerbuffer/requiredlength+validnativeSDbounds,policy result only/no nativeoutputallocationorprivileges. ProtectedInstallationImage ownsprivate249image,borrowedoriginalparent admittedbycaller;singleopen_existing(parent,trusteddigest):DiractualSD check ->fixedleafopen ->FileactualSD check ->hash;privatechildnomutableaccessbeforeadmit,publicfileonlyadmitted;recordcopyonlywhilechildheld. Knownrefusalskeepchilduntilclose;unknownchild/release blocks/no destructorretry;neverclosesborrowedparent. OriginalOSancestor/privatefolderprovenance/releaseauthentication/SYSTEMinitializer+service remainindependentcallerfuturecomposition. LocalactualordinarySDgate-deny/nohash/metadataqueries/crossGetSecurityInfo snapshot andnativeallocatedSDpositive-negatives;no testpolicyoverride orfakeSystempositive. Strictnew42nativebuild/14CTestold13regressions,old39fullsnapshotted/CMakeonlyoldnativechange/38others-source142-SDK96-pkg98 exact;Systempositive nextdedicatedacceptance. Docsreviewlocalcommit,nopush/hostlink/SCM/networkactivation.
+
+D2502 revisesprovisionalGetKernelSDchoicebasedonactualsavedraws. Productstrictprofilesunchanged:inheritedfileACE0x10mustrefuse,notmask. File-awareGetSecurityInfo(SE_FILE_OBJECT) actualoriginalhandle;newInstallationImageSecurity owner preownsPSEC_DESCRIPTORoutput beforeAPI,tracksnativequery/error+nonnullUNKNOWN/knownsuccessnonnull/validnativeSD<=8192 acceptedlength (notallocationlimit),explicitonceLocalFree/no destructorretry. Observationcopycontainsdataonly/no rawmutableresource. ProtectedInstallationImage privatearray2SDowners+249reader;actualDirSD beforefileopen/FileSD beforehash,IDscompared;closechildfile thenfileSD thenDirSD,unknownblocksremainder andborrowedparent remainscallerheld. ExistingStorageRuntimepattern reusedwithouteditingoldcomponent. ActualGetKernelvsGetSecurityInfo diagnostic preserved/dirsame/fileinheritedmarker differs;testexpectsandrecordssemanticdifference,actualpolicyusesfileawaremarker. No newPaths/SDrepair/create/privileges/execute/policycallbacks/permissionclaim. Oldfirstnative-build anddiagnosticbuild/source42/rawsfrozen;newreviewedbuild14CTest plusmodel/actualbadSDnohash/oversizeacceptedlengthrefusal/knownfrees,old39snapshots/frozen142 stillrequired. SYSTEMpositive/OSancestor/package-initializerauthority andfaults pending.
 ## Implementation Plan
+
 
 
 
@@ -1338627,3 +1338634,31 @@ Done Criteria:
 Planned Verification:
 - source-only: fixedFILE_OPEN/readshare/no write/execute/oncecloseunknown/bounds/old35snapshots34unchanged/SDKsource142/pkg98/formatdiff/docssecretsindex.
 - fixture-only: nativeactualfile-positive/negative/sharing/tworeaders/sizeedge/knowncloses/reparseorSKIP;actualbuilthostCMakeSHA256oracle;strictWindowsx64build/13CTest/fulloriginalexitmonitor.
+
+### TASK-250: Gate original image content on actual object security
+Covers: REQ-250
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/installation_image_security.hpp
+- clients/desktop/windows_service/installation_image_security.cpp
+- clients/desktop/windows_service/installation_image_security_test.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- Newnativefile/dirSDprofiles/file-awareoriginalHANDLEqueryowner/private249wrapper enforcesDirSD-beforeopen/FileSD-beforehash. No oldpolicychange/create/repair/privilegeadjust;callerOSancestor/package authority separate. Strict42source/14CTest/nativeSDmodels+actualbadSDrefusal/GetKernel-vs-GetSecurityInfo/review/docs/localcommit;SYSTEMpositive next.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected file installation_image.hpp actualSD-beforeverify precondition;storage_runtime.cpp childSD-beforedata;storage_security.cpp serviceSID-file policy vsservice_installation.cpp SCMrights. No changesoldpredicates;newfile-dirprofilesexplicit.
+- Assumption Handling: Verify modelpositive/ordinarySDnegative notSYSTEMpositive;point-in-timeSDnotparent/packageauthority. Borrowedoriginalparentkind andauthenticateddigest preconditions;ActualrawfileGetKernelflags0 versusGetSecurityInfoINHERITED_ACE0x10;usefile-awareAPI,do notmaskorrelaxflags.
+- Scope Boundary: Verify TASK-250 REQ-250 sevenfiles/new42context/old39snapshots/CMakeonlyoldnativechange. Host/oldservice-storagepolicy/SDKsource142/pkg98 unchanged/no oldUNKNOWN/reboot/push orpublicinit.
+- Real Path / Mock Policy: Test actualWindowsoriginalfile-dirSDquery/refusal/hash0/knowncloses;nativeSDDLallocationspositive-negative labelledfixtures. No testcallbackorSDrewrite toforceSystempositive;SYSTEMproof next.
+- Regression Surface: Test installation_image_security_test.cpp via ctest --test-dir build/task250-plan/native-build -C Release --output-on-failure -V;14CTest includeold13. Profileflags/masks/duplicates/defaults/bounds/typeinvalid/wrapperbadSD-nohash/nativequerycrosscheck.
+- Security/Safety Notes: Verify preownedGetSecurityInfo nativeoutput/originalHANDLE/8192acceptedSDlengthbound notallocationlimit/noSACLprivilegesornamedqueries/explicitonceFree-unknown;actualDirSD beforefile acquisition,actualfileSD beforehash;privatechild/knownonceclose/unknownretained/borrowedparentnotclosed. CallerOSancestor-release-Systemauthority separate.
+- Shortcut Risk Check: Verify no genericpolicyconfig/callback/APIrightsrelaxation/modifyoldservicepredicate/repair;Savedrawcrossquerydifference identifiedandfile-awareinheritedmarkerpreserved;APIselectioncorrectedratherthanweakenstrictprofile. OrdinaryTempfixture notprotectedproductionroot/Systempositive. No extra framework.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious better alternative fixedspecificprofiles/privatewrapper vsframework/refactor/callbackoverride. Same-agent source/callorder/nativecrossquery/14CTest/skipboundaries/old39snapshots-new42;productionSYSTEMpositive stillrequired.
+Done Criteria:
+- Nativeprofiles/callorder/actualfile-awareSDquery+knownnativeallocationretirement andordinarybadSD-nohash/knownretirement validated;14CTest passes orboundeddiagnosis/skips explicit. Old39snapshot/38unchanged/frozen142/source42/docsreviewcommit;no SYSTEMpositive/productionauthority claim.
+Planned Verification:
+- source-only: exactfileprofiles/privategate/file-awareowner-8192acceptedSDlength/callorder/nocallbackrepair/onceclose/old39snapshot38exact/SDK142/fmtdiff/docssecretsindex.
+- fixture-only: installation_image_security_test.cpp nativeallocatedSDmodels/actualfile-awareSD/inherited-marker-GetKernel-difference/invalidhandle-kind/badSDhash0/parentretained;strict42nativebuild/14CTest/finiteoriginalresults.

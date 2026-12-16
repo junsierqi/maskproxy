@@ -1056,3 +1056,95 @@ directory/file SD and OS-ancestor admission with authenticated package/release
 input, original service and admitted SYSTEM installer session before creating
 protected state. Rollback/write-flush-release faults, crash/replay, journal/IPC,
 network activation, full clients and master remaining requirements stay open.
+
+
+## TASK250 file-aware image object security gate
+
+The inactive ProtectedInstallationImage now enforces the actual object SD
+precondition of249: original directory descriptor admission precedes fixed
+image-file acquisition, and actual file descriptor admission precedes hashing.
+The child reader and two descriptor owners are private; callers cannot supply
+a policy callback or use a mutable lower-level child to skip this order.
+Original directory/file identities must agree with the final verified record.
+
+The explicit app-image policy requires protected self-relative native SDs,
+non-defaulted SYSTEM owner/group and exactly two allow ACEs for SYSTEM and
+Builtin Administrators, both FILE_ALL_ACCESS. Directory ACE flags are exactly
+OBJECT_INHERIT|CONTAINER_INHERIT; file flags are0. Duplicate/extra principals,
+generic/SCM/read-only masks, defaulted/missing owner/group/DACL, wrong object
+kind, inherited/other flags and over8192-byte native descriptors refuse. This
+file/directory policy does not change the older SCM or protected-state policies.
+It describes an initial LocalSystem app-image boundary, not least privilege.
+
+InstallationImageSecurity is a small file-specific native-output owner. It
+observes original object kind/metadata and calls GetSecurityInfo(SE_FILE_OBJECT)
+on that same HANDLE for OWNER/GROUP/DACL. The output slot exists before the
+call; error plus non-null output remains UNKNOWN. Successful output must be
+non-null, valid and no more than8192 encoded bytes before policy interpretation.
+This is an accepted-descriptor bound, not a guarantee about allocation inside
+the Windows API. No SACL, privilege adjustment or pathname query is used.
+See [GetSecurityInfo](https://learn.microsoft.com/en-us/windows/win32/api/aclapi/nf-aclapi-getsecurityinfo).
+
+Query facts and native retirement are separate. A known allocation is freed
+once explicitly; unknown output/release is retained without destructor retry.
+The private image file retires before file-SD then directory-SD allocations.
+Uncertain release blocks the remainder and borrowed-parent retirement. The
+borrowed original directory is never closed here. record/file access is
+published only while the wrapper is admitted and has not begun closing.
+
+The first implementation deliberately cross-checked bounded GetKernelObjectSecurity
+against the file-aware API. Its byte-equality test failed. A new diagnostic
+preserved all four complete104-byte native snapshots before assertions:
+directory views matched, but the file differed only at byte85. The kernel
+view had ACE flags0 while GetSecurityInfo retained INHERITED_ACE0x10. The
+provisional kernel query was therefore replaced; the product does not clear
+or ignore that marker to make tests pass. The regression requires the
+file-aware inherited marker and equality of other ACE type/extent/rights/SID
+bytes. Kernel raw observation remains diagnostic only, never policy authority.
+
+A second fixture assumption also failed:601 repeated ACEs constructed a12052-
+byte descriptor, but both post-set queries observed only128bytes. The exact
+normalization layer was not asserted. The corrected DATA fixture uses distinct
+explicitly synthetic domain SIDs and first verifies its post-set required size:
+10928bytes. The file-aware owner then refuses1338 and retains its known output
+until explicit free. The8192 limit and strict permission predicates were not
+relaxed. All four earlier failed source42/build/log/DATA contexts and their
+incomplete explicit retirement evidence remain preserved; they are not
+retroactively accepted, reopened by saved PID or cleaned.
+
+Final strict pinned Windows x64 native42 build and all14 CTest entries pass;
+observed CTest wall time2.24s. New evidence includes71 native SD model cases,
+73 fixture descriptor frees, two independent actual query pairs, one recorded
+inherited-marker difference, four product-query allocation frees, nine actual
+refusals and four original fixture HANDLE closes. The real deliberately
+permissive DATA directory is rejected before image open/hash: hash calls and
+content bytes read are0. Invalid handles/kinds/pipes and the actual10928-byte
+descriptor also refuse. All query allocations and private owners have known
+retirement on this final run. The data fixture contains only abc, no credentials
+or executable payload; permissive/oversized ACL writes apply only to that new
+owned negative fixture.
+
+Old13 regressions pass, including249's18 file cases and independent built-host
+CMake digest. The older object and image reparse cases retain their explicit
+native1314 skips; privileges remain unchanged. This local run does not establish
+a live SYSTEM protected-image positive, whole OS ancestor/path admission,
+authenticated package/release input, concurrent ACL-change resistance or
+native release-fault/crash recovery. Those remain required before production
+composition; an SD/hash observation is not initialization permission.
+
+All39 prior native inputs were copied byte-exact before editing; CMake is the
+only changed old native file and the other38 remain exact. The new context42
+and final inputs are frozen in build/task250-plan/final-local/native42-inputs.
+Original source142/SDK96/package98 still match prior facts. First failure,
+raw-SD diagnosis, file-aware failure and allocation diagnosis remain in their
+separate build directories; final evidence is in native-final-build, code-review
+and the active ledger. All started coordinators have observed results and
+closed logs. Host linkage/public networking and all old UNKNOWN/protected
+contexts remain unchanged; no remote SCM operation occurred.
+
+Next run a dedicated fresh SYSTEM fixture for the exact42-source object gate,
+including protected image positive, file/dir policy conflicts, wrong digest,
+inherited-file refusal and restricted-client access. Then compose the admitted
+OS ancestors and authenticated release/MSI/original-service context before any
+protected state creation. Journal/IPC, fault/rollback/crash/replay, full clients
+and master remaining requirements stay open.

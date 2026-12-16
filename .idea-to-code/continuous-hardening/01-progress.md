@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 protected original image and trusted installer composition
-- Next gate: REQ249 inactive image mechanics acceptedwithexplicitreparse skip;productionimage-parentSD-packageauthority andfullproductremainrequired
+- Current focus: MB4 actual SYSTEM protected image admission and production composition
+- Next gate: REQ250 file-aware object gate source/fixtures accepted;actualSYSTEMpositive andfullinitializer/recovery/product scope open
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-249 REQ-249 derivedMB4/TASK235 originalimage prerequisite implementation plan and requirements acceptance matrix. Eightfiles Implementation Quality Contract/source-grounded existingNtmetadata/CryptHashCertificate2 pattern. Fixedleaf readonlyFILE_OPEN/originalparent-fileIDs/samehandle32digest/16MiBbound/oncecloseUNKNOWN;calleractualSD-package-parenttrustseparate. Old35fullysnapshottedbeforeCMakeedit/new39context;other34native/hostSDKsource142 frozen. Actual installation_image_test.cpp via ctest --test-dir build/task249-plan/native-build -C Release --output-on-failure plusfile/type/sharing/tworeader/size-negative/builtHostCMakeSHAoracle and13CTest/review/localcommit. No cryptoproviderframework/nativehostlink/productionpermission. | REQ-249 |
-| Implementer | Implemented TASK-249 REQ-249 installation_image.hpp/.cpp/_test.cpp/_test.cmake/standaloneCMake andthree docs under READY_TASK_OUTPUT_ID continuous-hardening-r1217-20261216183202 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1217-20261216183227. Fixedleaf originalNtFILE_OPEN reader/metadata/samehandle SHA256 usingexistingCryptHashCertificate2/16MiBbound/onceclose UNKNOWN. Newstaticlibraryunlinkedhost;calleractualSD-parent-packageauthority separate. Old35fullsnapshot/CMakeonlyoldnativechange/new39inputs andfirstlogs preserved. | REQ-249 |
-| Validator | Validated TASK-249 REQ-249 checks.py/review.py/check_frozen_sources.py: source-only clangformat/strictMSVC14.36.32532 SDK10.0.22621 C++20W4WXstaticbuild0/new39snapshotexact/old35snapshot34unchanged/source142-SDK96-pkg98 exact/hostimports noimagehash-Ntopen/links. fixture-only13CTestpass actualwall1.76s;new18filecases/19imageownersretired/29fixtureHANDLEcloses/2descriptorfrees. Actualabc/multichunk65537/exact16MiB/wronghash/missingempty-directory-hardlink/writer-sharing/tworeaders/metadata-invalidparents/rename/afterclose/oversize16MiB+1-beforeIO andbuiltHost107520bytes originalhash matchesCMake independentSHA256. Newimage reparse native1314 SKIP/oldobject1314SKIP both explicit,no privilegeadjust. No fakefaultinjection/productionimageSD/System/packageauthority/remoteSCM. Original37942exit0 andmonitor51789exit0,review6853/frozencheck/allhelpers observed;alllogsclosed. | REQ-249 |
-| Reviewer | Reviewed TASK-249 REQ-249 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative adopted:reuseexistingCryptHashCertificate2 boundedbuffer ratherthan newCNGhandleframework orhashpathname/reopen. Smallprivatefileowner/explicitonceclose/nativeoutputuncertainty/metadataIDs/16MiB allocation-readbound;publicdigestcopy notpermission. CalleractualSD-query admission/OSancestor-parent/authenticatedrelease requiredbeforeverify;notprovidedbyordinaryfixture. ActualbuilthostCMake independentoracle and18nativefilecases/13CTest;newreparse1314 andoldreparse1314 skipsnotpassednativecases,close-faultunexecuted. OnlyCMakeoldnativechanges/all35archived/34othersexact/new39declared;SDK96/source142/pkg98exact/hostsourceunlinked. Docsactualboundaries/commands/retainedraw correct. No oldUNKNOWN/remoteSCM/coreexecute/privilegeadjust ornew productfeature;productioncomposition andfullmaster scope remainopen. | REQ-249 |
+| Planner | Planned revised TASK-250 REQ-250 implementation plan requirements acceptance matrix/Implementation Quality Contract basedonD2502actual4rawSDdiagnosis:fileGetKernelomits0x10inheritedmarker retainedbyGetSecurityInfo. Preservefileprofilezero-flags,selectcorrectfile-awareAPI ratherthanmaskdifference. Same7files42context,explicitpreownednativeSDowner/onceLocalFree/error+nonnullUNKNOWN/8192acceptedlengthnotallocationbound;privatechildDirSD-fileSD-beforehash. installation_image_security_test.cpp actualsemanticmarkerregression/nativeallocationretirement/14CTest/newbuild;firsttwofailuresfrozen/old39snapshot/frozen142. SYSTEMpositive/OSancestor/packageauthoritystillnext,no newproductdecision. | REQ-250 |
+| Implementer | Implemented final TASK-250 REQ-250 installation_image_security.hpp/.cpp/_test.cpp/CMake+three docs under refreshed READY_TASK_OUTPUT_ID continuous-hardening-r1224-20261216191825 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1224-20261216191857. InitialGetKernel choice correctedafteractualsavedSDdifference;file-aware GetSecurityInfo nativeSDowner/preownedoutput/onceFree-UNKNOWN/8192acceptedlength notallocationcap. Private249wrapper enforcesactualDirSD-beforeopen/FileSD-beforehash/IDs/child-before-SDclose. Strictprofilesunchanged. First4failurecontexts preserved/new42finalinputs/old39snapshot38unchanged;hostunlinked. | REQ-250 |
+| Validator | Validated TASK-250 REQ-250 source-only and fixture-only using final_checks.py/review.py actual14CTest0/2.24s/strictMSVC14.36.32532SDK10.0.22621 C++20W4WXstaticbuild0/format. source-only42finalinputs exact/39oldarchived38unchanged/source142SDK96pkg98exact/callorder/no namedquery-repairprivilege-codeexecute. fixture-only71nativeSDmodels73fixturefrees/twoactualcrossqueries/inheritedmarker0x10preserved/nineactualrefusals/fourqueryallocationfrees/fourfixtureHANDLEcloses/hash0actualbadDir. Correctedactualpost-set10928descriptor rejected1338 with8KiBcapunchanged;repeated601ACEinput12052->observable128 earlierfixtureassumption diagnosednotproductbug. Fourfailures/source-buildlogs frozen;firstrawmissing thenfull4rawSDs saved beforeassertion. Old13pass/newimage1314+oldobject1314SKIPs explicit. Original18186exit0/finalnative17028exit0 andall13920-2291-66269-66173failures/59224-82158preservers observed/logsclosed. No SYSTEMpositive orreleasefault/nativeSCM acceptance claimed. | REQ-250 |
+| Reviewer | Reviewed TASK-250 REQ-250 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative basedonrealSDs: usefile-awareGetSecurityInfo plusminimalfile-specificallocationowner,notmaskINHERITEDflagorrelaxstrictpolicy/genericframework. InitialGetKernel losesfile0x10;properactualregressionrequiresrightmarker/otherACEdataagreement. Actualstoredsizeprecondition fixesduplicateACEfixture12052->128;distinctsyntheticSIDs yield10928andreal1338refusal,8KiBacceptance notallocationpromise. Queryfacts vsfreeoutcomes separate/privatechildren/callorder/oncecloseUNKNOWN/sourceguards verified.71models+actualbadSDquery/hash0/nativefrees/14CTest pass;SYSTEMpositive/OSancestor/package/SystemMSI-serviceauthority/faultrelease unverified next. All4failures preservednotretroaccepted,old39snapshot/new42/frozen142 exact/hostunlinked/legacyUNKNOWN unchanged. No remoteSCM/reboot/push ornewuserfeature. | REQ-250 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23146,4 +23146,130 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK249 accept inactive original installation image reader: NewfixedleafNtFILE_OPEN/hash/metadata/onceclose component+native/CMake tests andthree docs;hostunlinked/new39context/old35snapshot; verified: source-only strictMSVC14.36.32532 SDK10.0.22621 C++20staticW4WX build0/format/new39exact/old35archived-other34exact/source142-SDK96-pkg98exact/hostimports noimagehelper/links. fixture-only13CTest0/1.76s,new18actualfilecases19imageowners29fixtureHANDLEcloses2SDfrees/abc-65537-16MiB/oversizebeforeIO/sharing-writer-tworeader/type-hardlink-rename/actualbuiltHost107520bytes nativeSHA256equalsCMake5d618aeacc941976e9ce37086c6a74034ff59ee6af1d1c08d42cb754e732a5b5. Newimage1314reparseSKIP andoldobject1314SKIP explicit,no privileges/faultinjection/remoteSCM. Alloriginalcommandsresultsobserved/logsclosed;readonlyfixtureonly,notproductionparentSD/package/initializerauthority.; gate: pass
 - Covers: REQ-249
+
+### 2026-12-16T18:58:42+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1217-20261216185842: new-related-scope TASK250 actual image object security gate under MB4 originalimage composition
+
+### 2026-12-16T18:58:43+00:00 - requirement-add
+
+- Detail: REQ-250: Technical MB4/TASK235 prerequisite fillingREQ249actualSDcallerduty: inactive ProtectedInstallationImage admitsactualoriginal directory andfile descriptors beforeanyhashusingfixedprotectedSystem/Admin file-rightsprofiles (directoryOI/CI,fileplain),originalkernelhandlebounded8192byteSDquery andmetadata-kindchecks. Privatelycompose249 existing-onlyreader;no callerpaths/policycallback/permissionrepair. NativeSDprofilepositive-negative/actualbadSD-hash-notcalled/handlequerycrosscheck/explicitretirement+14CTest evidence;productionSYSTEMpositive,OSancestor/package-release/initializerauthority remainseparate nextacceptance. Do notrelaxoldservice/storageSDpolicies orclaimread-onlygateasinstallationpermission.
+- Covers: REQ-250
+
+### 2026-12-16T18:58:47+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T18:58:48+00:00 - role-planner
+
+- Detail: Planned TASK-250 REQ-250 technicalMB4/TASK235/249 actualSDcallerduty implementation plan and requirements acceptance matrix. Sevenfiles Implementation Quality Contract,explicitfile-dirSystem/AdminFILErightsprofiles/originalHANDLE8192SDquery/private249gate SD-before-content. Source-groundedcurrentAPIs/no oldpredicatechanges. installation_image_security_test.cpp nativeSDmodels/actualordinarybadSDnohash/GetKernel-vs-GetSecurityInfo/14CTest. Old39snapshot/CMakeonlyoldnativechange/new42 andfrozen142. No callbacks/SDrepair/Systempermissionclaim;actualSYSTEMpositive/OSancestor-release-initializercomposition next.
+- Covers: REQ-250
+
+### 2026-12-16T18:58:50+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1221-20261216185849
+
+### 2026-12-16T18:58:51+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-250; ready_output=continuous-hardening-r1221-20261216185849
+
+### 2026-12-16T18:59:22+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1221-20261216185922 for TASK-250
+
+### 2026-12-16T18:59:23+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1221-20261216185923: agent owns TASK-250
+
+### 2026-12-16T18:59:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1221-20261216185925 for TASK-250
+
+### 2026-12-16T19:09:42+00:00 - record-F
+
+- Detail: F-250-1: TASK250 first strict42build passes;13of14CTest pass, newactualGetKernelObjectSecurity-vs-GetSecurityInfo ACLmemcmp fails.71nativeSDmodels/frees71 but0explicitfixturehandlecloses;originalhelper13920exit1,CTest8/native19740exit1,DATArootimage-security-19740-65503406 retained. BothactualrawSDsnapshots were notprinted beforeassertion,soencoding-vs-semanticquerycauseunconfirmed. Firstnative-build/input42/logs/exe-lib hashes frozen inbuild/task250-plan/first-failure.json;no savedPID/reopen/cleanup. Nextobserver printsboundedfulltwo nativeSDs beforeequivalence assertion innewbuild/newDATAroot,notrelaxprofile orassertions.
+- Covers: REQ-250
+
+### 2026-12-16T19:18:18+00:00 - record-D
+
+- Detail: D-250-2: Actualfreshdiagnostic2291exit1/native30756/full4rawSDssaved:directoryqueries identical104bytes;fileonlybyte85differs,GetKernelflags0 vsGetSecurityInfoINHERITED_ACE0x10. Usefile-awareGetSecurityInfo onoriginalhandle becausefilepolicyrequiresinheritedmarkerrefusal;do notmaskflagsorrelaxpolicy. Replaceprovisional8192kernelbuffer withfile-specificnativeSDowner/preownedpointer/onceLocalFree/UNKNOWN;8192isaccepteddescriptorlengthbound afterquery,notnativeallocationlimit. RequirementgoalactualSD-before-contentunchanged. NativeAPIreturnerror+nonnull retainedunknown,child/SDretirement explicit. Firsttwofailedbuilds/source42/rawlogs retained,newbuild only.
+- Covers: REQ-250
+
+### 2026-12-16T19:18:22+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T19:18:23+00:00 - role-planner
+
+- Detail: Planned revised TASK-250 REQ-250 implementation plan requirements acceptance matrix/Implementation Quality Contract basedonD2502actual4rawSDdiagnosis:fileGetKernelomits0x10inheritedmarker retainedbyGetSecurityInfo. Preservefileprofilezero-flags,selectcorrectfile-awareAPI ratherthanmaskdifference. Same7files42context,explicitpreownednativeSDowner/onceLocalFree/error+nonnullUNKNOWN/8192acceptedlengthnotallocationbound;privatechildDirSD-fileSD-beforehash. installation_image_security_test.cpp actualsemanticmarkerregression/nativeallocationretirement/14CTest/newbuild;firsttwofailuresfrozen/old39snapshot/frozen142. SYSTEMpositive/OSancestor/packageauthoritystillnext,no newproductdecision.
+- Covers: REQ-250
+
+### 2026-12-16T19:18:25+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1224-20261216191825
+
+### 2026-12-16T19:18:27+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-250; ready_output=continuous-hardening-r1224-20261216191825
+
+### 2026-12-16T19:18:54+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1224-20261216191854 for TASK-250
+
+### 2026-12-16T19:18:56+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1224-20261216191856: agent owns TASK-250
+
+### 2026-12-16T19:18:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1224-20261216191857 for TASK-250
+
+### 2026-12-16T19:28:41+00:00 - record-F
+
+- Detail: F-250-3: File-aware revision strict42build passes;13of14CTest pass, actualinherited-marker/DirbadSD-hash0/invalidtype pathsadvance. Finaloverboundfile-awareSDassert fails, exacterror-size-state tuple notprinted yet. Helper66269exit1/native29128exit1,SDmodels71/frees73/explicitfixturehandles0,retainedDATAroot66579296. Freeze reviewed-local source42/build/logs,actual2APIraws preserved. Needactualpost-setdescriptorlength/querytuplebeforeassert;constructionlength alone notproofstorage/APIview stayedlarge. Do notrelax8KiBacceptance/profile orqueryownership.
+- Covers: REQ-250
+
+### 2026-12-16T19:31:06+00:00 - record-D
+
+- Detail: D-250-4: Fourthfreshdiagnostic helper66173exit1 confirmsfixtureassumptionwrong:ConstructedSD12052bytes/601repeatedSystem-AdminACEs butpost-setGetKernelrequired128 andGetSecurityInfo128/error5. Notactualoverbounddescriptor. Do notclaimproduct8KiBbugorrelaxlimit. Use300distinctexplicitlysyntheticdomainSIDs andassertobservablepost-setrequiredlength>8192beforeproductquery. Keepallfourfailedbuilds/source42/rawquerytuplelogs. Nativequeryownership/APIpolicyunchanged;exactnormalizationlayernotassumed.
+- Covers: REQ-250
+
+### 2026-12-16T19:39:42+00:00 - role-implementer
+
+- Detail: Implemented final TASK-250 REQ-250 installation_image_security.hpp/.cpp/_test.cpp/CMake+three docs under refreshed READY_TASK_OUTPUT_ID continuous-hardening-r1224-20261216191825 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1224-20261216191857. InitialGetKernel choice correctedafteractualsavedSDdifference;file-aware GetSecurityInfo nativeSDowner/preownedoutput/onceFree-UNKNOWN/8192acceptedlength notallocationcap. Private249wrapper enforcesactualDirSD-beforeopen/FileSD-beforehash/IDs/child-before-SDclose. Strictprofilesunchanged. First4failurecontexts preserved/new42finalinputs/old39snapshot38unchanged;hostunlinked.
+- Covers: REQ-250
+
+### 2026-12-16T19:40:00+00:00 - role-validator
+
+- Detail: Validated TASK-250 REQ-250 source-only and fixture-only using final_checks.py/review.py actual14CTest0/2.24s/strictMSVC14.36.32532SDK10.0.22621 C++20W4WXstaticbuild0/format. source-only42finalinputs exact/39oldarchived38unchanged/source142SDK96pkg98exact/callorder/no namedquery-repairprivilege-codeexecute. fixture-only71nativeSDmodels73fixturefrees/twoactualcrossqueries/inheritedmarker0x10preserved/nineactualrefusals/fourqueryallocationfrees/fourfixtureHANDLEcloses/hash0actualbadDir. Correctedactualpost-set10928descriptor rejected1338 with8KiBcapunchanged;repeated601ACEinput12052->observable128 earlierfixtureassumption diagnosednotproductbug. Fourfailures/source-buildlogs frozen;firstrawmissing thenfull4rawSDs saved beforeassertion. Old13pass/newimage1314+oldobject1314SKIPs explicit. Original18186exit0/finalnative17028exit0 andall13920-2291-66269-66173failures/59224-82158preservers observed/logsclosed. No SYSTEMpositive orreleasefault/nativeSCM acceptance claimed.
+- Covers: REQ-250
+
+### 2026-12-16T19:40:01+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-250 REQ-250 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative basedonrealSDs: usefile-awareGetSecurityInfo plusminimalfile-specificallocationowner,notmaskINHERITEDflagorrelaxstrictpolicy/genericframework. InitialGetKernel losesfile0x10;properactualregressionrequiresrightmarker/otherACEdataagreement. Actualstoredsizeprecondition fixesduplicateACEfixture12052->128;distinctsyntheticSIDs yield10928andreal1338refusal,8KiBacceptance notallocationpromise. Queryfacts vsfreeoutcomes separate/privatechildren/callorder/oncecloseUNKNOWN/sourceguards verified.71models+actualbadSDquery/hash0/nativefrees/14CTest pass;SYSTEMpositive/OSancestor/package/SystemMSI-serviceauthority/faultrelease unverified next. All4failures preservednotretroaccepted,old39snapshot/new42/frozen142 exact/hostunlinked/legacyUNKNOWN unchanged. No remoteSCM/reboot/push ornewuserfeature.
+- Covers: REQ-250
+
+### 2026-12-16T19:40:02+00:00 - record-I
+
+- Detail: I-250: Learning: actualqueryrepresentations matter: kernelSDview omitsfileINHERITED marker retainedbyfile-awareAPI,so choosecorrectnativeAPI ratherthanmaskdifference. SavecompleteSDs/querytuples BEFOREassertion;firstobservergap fixed. ConstructedlargeSD notstoredlargeSD:repeatedACE601/12052becameobservable128;distinctsyntheticSIDs+post-setlengthprecondition prove10928refusal. AcceptedSDlengthboundnotallocationbound. Minimalexplicitnativeowner reusedestablishedStorageRuntimepattern,no oldpolicyrefactor. Fourfailedcontextsretained;14CTestfinal boundednotSYSTEMproductionproof. No skillchangesinstalled.
+- Covers: REQ-250
+
+## TASK250 accept inactive file-aware image object gate (gate: pass)
+
+- Timestamp: 2026-12-16T19:40:02+00:00
+- Delivered: Explicitimagefile-directorySDprofiles/nativefile-awarequeryowners/private249SD-before-content wrapper+CMake/three docs;new42context
+- Verified: source-only finalstrictC++20MSVC14.36.32532SDK10.0.22621staticW4WX/format/native42snapshot/old39archive38unchanged/source142SDK96pkg98exact/callorder/onceFreeUNKNOWN/no policyrelax. fixture-only14CTest0/2.24s/71SDmodels73fixturefrees/twoactualquerypairs/oneinheritedmarkerdiff/fourproduct-queryfrees/nineactualrefusals/fouroriginalHANDLEcloses/hash0badDir. Actual10928descriptorrefuses1338/8192limitunchanged;duplicateACEfixture12052->128 diagnosed. Fourfailedbuilds/source/raws retained/notretroaccepted. Old13pass andobject-image1314SKIPs explicit. Alloriginalcoordinatorsobserved/logsclosed/no remoteSCM. ActualSYSTEMpositive/releasefault/OSancestor/package-initializerauthority unverified.
+- Next: Inspect exact11tracked files including3newnative/CMake/three docs/fourledger,secret/indexbyte review/localcommit,nopush. Then TASK251 MB4 actualfreshSYSTEMimage admission for42currentinputs usingaccepted249-250 manifests andoriginalsource142facts (notold35/39guards). NeednativeprotectedSystem/Admin dirOI-CI/fileplain actualpositive exact249hash+250SDgate,wrongfile/dirACL-inheritedflag/digest/aliases/refusals andrestrictedactoropens;actualGetSecurityInforesults/nativeallocation frees andoriginalSystemactor/SCM/Job/log/pins/oldguards completeorUNKNOWN. ReusematureprivateSYSTEMfixture route,no privilegeadjust/reboot/backupbypass/oldnamespace adoption. ThenwholeOSancestor/authenticatedpackage-release/SystemMSI/originalservice-store authority beforeinitialization,rollback-writeflushreleasefault/crash-replay/IPCjournal/fullWindowsLinuxclients andremainingmasterrequirements. Preserveallfourlocalfailurecontexts/247outer114/246243service217227UNKNOWN/7228972296/rawbuilds.
+- Covers: REQ-250
+
+### Verification - TASK250 accept inactive file-aware image object gate (gate: pass)
+
+- Timestamp: 2026-12-16T19:40:02+00:00
+- Verified: source-only finalstrictC++20MSVC14.36.32532SDK10.0.22621staticW4WX/format/native42snapshot/old39archive38unchanged/source142SDK96pkg98exact/callorder/onceFreeUNKNOWN/no policyrelax. fixture-only14CTest0/2.24s/71SDmodels73fixturefrees/twoactualquerypairs/oneinheritedmarkerdiff/fourproduct-queryfrees/nineactualrefusals/fouroriginalHANDLEcloses/hash0badDir. Actual10928descriptorrefuses1338/8192limitunchanged;duplicateACEfixture12052->128 diagnosed. Fourfailedbuilds/source/raws retained/notretroaccepted. Old13pass andobject-image1314SKIPs explicit. Alloriginalcoordinatorsobserved/logsclosed/no remoteSCM. ActualSYSTEMpositive/releasefault/OSancestor/package-initializerauthority unverified.
+- Covers: REQ-250
+
+### 2026-12-16T19:40:03+00:00 - checkpoint
+
+- Detail: TASK250 accept inactive file-aware image object gate: Explicitimagefile-directorySDprofiles/nativefile-awarequeryowners/private249SD-before-content wrapper+CMake/three docs;new42context; verified: source-only finalstrictC++20MSVC14.36.32532SDK10.0.22621staticW4WX/format/native42snapshot/old39archive38unchanged/source142SDK96pkg98exact/callorder/onceFreeUNKNOWN/no policyrelax. fixture-only14CTest0/2.24s/71SDmodels73fixturefrees/twoactualquerypairs/oneinheritedmarkerdiff/fourproduct-queryfrees/nineactualrefusals/fouroriginalHANDLEcloses/hash0badDir. Actual10928descriptorrefuses1338/8192limitunchanged;duplicateACEfixture12052->128 diagnosed. Fourfailedbuilds/source/raws retained/notretroaccepted. Old13pass andobject-image1314SKIPs explicit. Alloriginalcoordinatorsobserved/logsclosed/no remoteSCM. ActualSYSTEMpositive/releasefault/OSancestor/package-initializerauthority unverified.; gate: pass
+- Covers: REQ-250
 
