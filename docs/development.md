@@ -1,5 +1,7 @@
 # 开发与验证
 
+TASK232 adds an inactive [canonical installation-receipt data codec](windows-owner-state.md#task232-canonical-installation-receipt-data-codec): fixed184 bytes,independent SHA256 vector,427 refusals and8 related CTests. New native context23;no persistent receipt,DPAPI or installer/recovery admission. Historical evidence and UNKNOWN remain preserved.
+
 TASK231 adds inactive [fixed owner-directory acquisition](windows-owner-state.md#task231-fixed-owner-directory-acquisition-component): separate create-only/existing-only calls,20 actual local cases and7 related CTests. New native context20; historical19-source SYSTEM evidence remains frozen. Production root admission,installer receipt and recovery remain pending;old UNKNOWN stays protected.
 
 TASK230 accepts a [fresh independent SYSTEM reader fixture](windows-owner-state.md#task230-independent-system-reader-fixture-accepted): exact private nonce proof, whole original Job empty, SCM/object cleanup,117 pins and6 old snapshots. REQ-227 independent-reader evidence is complete in this new scope; old227/217 UNKNOWN remains protected. Production owner,installer,restart and recovery remain pending.

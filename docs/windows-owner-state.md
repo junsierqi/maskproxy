@@ -1,5 +1,7 @@
 # Windows 持久所有者：状态存储接线决定
 
+TASK232 adds an inactive [canonical installation-receipt data codec](windows-owner-state.md#task232-canonical-installation-receipt-data-codec): fixed184 bytes,independent SHA256 vector,427 refusals and8 related CTests. New native context23;no persistent receipt,DPAPI or installer/recovery admission. Historical evidence and UNKNOWN remain preserved.
+
 TASK231 adds inactive [fixed owner-directory acquisition](windows-owner-state.md#task231-fixed-owner-directory-acquisition-component): separate create-only/existing-only calls,20 actual local cases and7 related CTests. New native context20; historical19-source SYSTEM evidence remains frozen. Production root admission,installer receipt and recovery remain pending;old UNKNOWN stays protected.
 
 TASK230 accepts a [fresh independent SYSTEM reader fixture](windows-owner-state.md#task230-independent-system-reader-fixture-accepted): exact private nonce proof, whole original Job empty, SCM/object cleanup,117 pins and6 old snapshots. REQ-227 independent-reader evidence is complete in this new scope; old227/217 UNKNOWN remains protected. Production owner,installer,restart and recovery remain pending.
@@ -487,3 +489,40 @@ ctest --test-dir build/windows-owner-task231 -C Release -R "^storage_directory$"
 The four changed native/CMake paths belong to this standalone Windows component; root CMake and Python/Web/desktop package ownership are unchanged. Existing ancestor and identity algorithms were not refactored. No SCM service or actual production directory was created, and no remote test was started. TASK230 remains accepted historical independent-SYSTEM evidence for its exact19-source snapshot. TASK217/227 UNKNOWN,117 old protections, WFP72289/72296 and all raw failure evidence are preserved.
 
 Next: compose actual ancestor admission, exact protected directory/file descriptors and strict installation identity/receipt handling in a fresh bounded scope. New installation and existing-only runtime admission remain separate, with missing/corrupt/conflicting state unavailable rather than initialized or repaired. The installer receipt, operational journal, authenticated IPC, crash/restart recovery and full client behavior are not implemented by this component.
+
+
+## TASK232: canonical installation-receipt data codec
+
+TASK232 / REQ-232 implements the separate installation-receipt encoding planned in TASK223. It is an inactive, fixed-purpose data codec, not a persistent receipt or installation admission. Existing identity160 and directory/ancestor algorithms are unchanged. The standalone native context is now23 files; historical20-source TASK231 and19-source SYSTEM QA remain separate frozen evidence. No service host or public Windows networking entry was linked or activated.
+
+InstallationReceiptData contains an opaque nonce, canonical service-SID bytes and three distinct same-volume object identities: installation directory, state file and receipt file. The fixed184-byte encoding is:
+
+| Offset | Size | Canonical field |
+| --- | --- | --- |
+|0|14|ASCII MPOWNERINSTALL purpose |
+|14|1|Version1 |
+|15|1|Initial-completion data claim1 |
+|16|32|Opaque installation nonce |
+|48|32|SID revision1/count6/NT authority5/first RID80, remaining service SID bytes |
+|80|24|Directory: little-endian64 volume plus opaque16-byte file ID |
+|104|24|State file identity in the same encoding |
+|128|24|Receipt file identity in the same encoding |
+|152|32|SHA256 of exactly the preceding152 bytes |
+
+The size is the exact sum of these fields, not a journal capacity choice. The completed-claim tag describes record data; it does not establish that an initializer actually completed. SID syntax does not authenticate the fixed service. IDs are opaque observations, not cleanup handles or provenance. Zero-valued nonce, volume or file bytes are permitted when the three IDs remain distinct; no invented all-nonzero security rule is imposed.
+
+encode_installation_receipt and decode_installation_receipt return an error without publishing partial caller output. Decode accepts exactly184 bytes and checks purpose/version/claim, native SHA256, canonical SID format and object domains before publishing. IDs are read/written explicitly in little endian; incoming bytes are never cast to SID or native ID structures. The implementation uses existing CryptHashCertificate2/SHA256 and stack values, with no explicit heap, file, handle, DPAPI or permission operation and no custom cryptographic algorithm. The native digest failure branch is source-reviewed; it was not fault-injected.
+
+Actual pinned local evidence: MSVC14.36.32532 / compiler19.36.32548.0, SDK10.0.22621.0, C++20 /W4 /WX static runtime; format/check/configure/build0 and all8 related CTests pass in0.87 seconds. The original coordinator24330 reached observed exit0 and every command log is closed. The codec's5 positive cases,406 decode refusals and21 encode refusals passed. This includes all184 truncated lengths, one extra byte, one low-bit mutation at every encoded byte,37 semantically invalid records with recomputed valid checksums and unchanged caller outputs on rejection. Positive cases include unaligned received bytes and opaque zeros. The independent Python hashlib/struct vector matches the actual native encoder byte-for-byte; its digest is abfb2f774e77a13999b087faf5702c09bd7032a0ffe32059c6d210bf32bdbf26.
+
+One positive counterexample deliberately changes the nonce and recomputes the public checksum; decoding succeeds. This demonstrates that a correct digest is not authentication, trusted initialization, monotonicity, rollback prevention or writer retirement. It must not authorize opening, reclaiming or cleaning objects. No mock crypto, persistent receipt, DPAPI integration or native fault/restart acceptance is claimed by these data tests. Existing native filesystem/identity regressions also passed; the old object reparse fixture still explicitly skips with privilege error1314, without enabling privileges.
+
+Build and related regression commands follow TASK231 with build/windows-owner-task232 as the separate build directory. For the individual new test:
+
+```powershell
+ctest --test-dir build/windows-owner-task232 -C Release -R "^storage_receipt$" --output-on-failure -V
+```
+
+The independent public fixture and full build/test evidence are preserved in build/task232-plan and build/windows-owner-task232. New source belongs only to the existing standalone Windows storage library/test entry; root CMake, Python/Web/package ownership and existing identity format remain unchanged. TASK217/227 UNKNOWN,117 old protections, WFP72289/72296 and all previous raw failures are retained. No remote test or production directory was created.
+
+Next: implement the dedicated protected receipt-file lifecycle and current-user SYSTEM DPAPI binding, then compose it with actual ancestor/directory/state admission. Bootstrap must create exclusively, commit state before publishing a completed receipt and preserve unknown writes; runtime must open existing only and reject missing/corrupt/mismatched state or receipt. Actual object/SD/service/initializer evidence, writes/flush/readback, partial/crash/retry/replay tests and original writer/Job retirement remain required before any operational journal, recovery or client activation. A parsed184-byte claim alone is insufficient.
