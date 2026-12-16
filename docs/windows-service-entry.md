@@ -1,5 +1,7 @@
 # Windows 固定服务入口：源码阶段
 
+TASK216 accepts a separate [post-restart readonly context](windows-service-context.md): both retained policies/SD observed,original query Job before114 pins,six old protection maps match. Old UNKNOWN stays protected;actual SCM/token/service isolation and full VPN remain unverified.
+
 TASK-215 / REQ-215 / MB-4，接续[持久所有者架构](windows-persistent-owner.md)。
 新增独立 C++20 服务入口和生命周期回归；**没有安装服务，没有执行正向 SCM/token
 分支，也没有验证服务权限隔离**。新入口没有网络执行器，公开 Windows CLI 策略

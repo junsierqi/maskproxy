@@ -1,5 +1,7 @@
 # 安全设计与部署边界
 
+TASK216 accepts a separate [post-restart readonly context](windows-service-context.md): both retained policies/SD observed,original query Job before114 pins,six old protection maps match. Old UNKNOWN stays protected;actual SCM/token/service isolation and full VPN remain unverified.
+
 TASK214 records the inactive [production owner, privilege and recovery architecture](windows-persistent-owner.md). Source/manual review only; service implementation, native isolation and crash recovery remain unverified. Public Windows networking stays unavailable; retained72289/72296 and all UNKNOWN contexts are preserved.
 
 TASK213 native QA-only exact DACL conflict/refusal and owned restoration/positive cleanup passes:4Jobs/115pins/10oldmaps;retained72289/72296 read-only guards pass. Product persistent ownership/global policy/fullVPN remain open. See [security conflict evidence](windows-persistent-policy.md#task213-security-conflict).

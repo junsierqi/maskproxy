@@ -2,9 +2,9 @@
 
 ## Current Phase
 
-- Status: blocked
-- Current focus: BLOCKED: The next actual approved SCM/token cohort requires the prior private SSH runtime context,not available in this resumed session.214 architecture and215 source/console scope are verified;positive service identity,permission isolation and recovery remain unverified. No216 service or remote test has started.
-- Next gate: unblock: Provide the existing private acceptance context file path only;keep credentials out of chat/logs/argv. Then unblock,resume MB4,finish native coordinator planning/live original-process capture proof and exact READY before any service creation. Do not access local or adopt old records.
+- Status: in_progress
+- Current focus: MB4 actual native service admission pending
+- Next gate: Original SCM service/token/process lifetime acceptance
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-215 REQ-215 first bounded TASK214 architecture implementation,Controlled Exploration no-fork/acceptance matrix/eight-file plan. Source-grounded SCM main-thread versus Python main-thread constraint,own-process serviceName table behavior and terminal SetServiceStatus rules. Explicit adapter fixture tests,strict native build and original console87/1063 path;no actual SCM/token/ACL acceptance. Build_desktop.capture reads only explicit SDK package;new native sibling is separate,no physical moves. Executor same-agent,no separate supervisor/subagent. Keep142/96/frozen98/history and old UNKNOWN. | REQ-215 |
-| Implementer | Implemented TASK-215 REQ-215 eight-file scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1070-20261216015648 and READY_TASK_OUTPUT_ID continuous-hardening-r1070-20261216015543. Separate desktop C++20 target,real fixed SCM entry/bounded original token verifier,portable entry logic and eight adapter-fixture cases;four docs/build ownership/evidence. Exact actual ServiceMain name checked because OWN_PROCESS table name is ignored. Always unavailable,no SERVICE_RUNNING/install/debug/network/core path. SDK96/package/root CMake/old records unchanged; native edit interception host-required. | REQ-215 |
-| Validator | Validated TASK-215 REQ-215 source-only: actual VS2022 MSVC19.36.32548/SDK10.0.26100.0 C++20/W4/WX/utf8/permissive/staticCRT Release build0,format0,11exact ADVAPI imports plus KERNEL32/no WFP/Winsock/process-create imports;CRT file imports explicitly retained as limitation. check.py0 confirms142/SDK96/frozen98/history9/444oldtracked/3old-doc bodies/134links. fixture-only: original ctest1/1/8lifecycle cases0skip0.04s,Release checks remain active;existing desktop builder11tests0skip4.575s original22942exit0. real-product-path limited to console refusal:console.py original0,exact executable SHAe3a7a151bb373ce8b1a232aedd2acac0c98835e5688803bb1b42b747a516c239,original children87/1063 within10s/empty outputs/logsclosed. No service installed/SCM positive/token path/network operation. All started tests/coordinators exited;no background test left. | REQ-215 |
-| Reviewer | Reviewed TASK-215 REQ-215 Implementation Quality Contract by same-agent review,no independent review/subagent. User-intent fit:first native entry slice from TASK214,not new protocol/installer requirement. Considered the obvious better alternative:a smaller standalone SCM boundary versus generic service framework or relaxing Python main-thread checks;selected four-source standalone module preserves existing build ownership. Acceptance examples/counterexamples cover success still unavailable,invalid start before identity,register/pending failures and four error codes;native adapter token/SCM/close-failure branches source-only and require actual next cohort. Examined bounded SID outputs,no impersonation fallback,exact ServiceMain name,token close before final STOPPED/no retry,no running state/arbitrary commands. CRT imports prevent broad no-file-effects assertion;source code has no product file/network/child effect. Scoped diff/oldbytes/package/source gates pass. Residual risks:actual SID lookup type,SCM permissions/identity/ACL,process retirement,service storage/IPC/crash and globalVPN unverified. Close source/console slice,continue actual approved service admission;do not infer full recovery or erase72289/72296/UNKNOWN. | REQ-215 |
+| Planner | Planned TASK-216 REQ-216 Controlled Exploration B,new context acceptance matrix/nine-file implementation plan under confirmed MB-4. Actual preflight old boot refused,new native marker stable3/old92and41 fourmaps match/no service created;immutable213 helper/current96/pin/Job paths inspected. New readonly by-key observer and explicit source/schema models,actual fixture-only native cohort,all old context and215 product bytes preserved. User restored credentials held memory/stdin only. Same-agent executor,no separate supervisor/subagent;not permission to recover old resources or activate network. | REQ-216 |
+| Implementer | Implemented TASK-216 REQ-216 nine-file QA/docs scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1074-20261216023516 and READY_TASK_OUTPUT_ID continuous-hardening-r1074-20261216023445. New fixed two-key readonly C observer reuses immutable213 policy/SD helpers with six readonly WFP imports;new exact-boot QA/strict schema/FileIO one-write model/actual guarded context and five docs. No product142/SDK96/frozen98/history9/215C++ change,no service/network/policy activation. Native edit interception host-required. Preserved first boot refusal and failed13600 cohort/missing retirement evidence as UNKNOWN. | REQ-216 |
+| Validator | Validated TASK-216 REQ-216 source-only: strict original MSVC/SDK C11/W4/WX/MT build156672/six readonly WFP imports;Ruff/format0,old142/SDK96/frozen98/history9/215fourproducts exact and doc/source baseline preserved. fixture-only:7source/schema/FileIO models0skip11.799s plus documented single model1test0.001s;28actual-receipt corruptions refuse. Actual task216-context-211b786755 original coordinator20880 exit0/logclosed;full policies/protectedSD/current IDs72289/72296,query engineclose0/native fourframes320bytes/EOF/original child0/Jobempty-before/drained/closed before114unique reverse pins. Six old92Windows/41Linux maps equal,minfree1474740224/original256MiB,encoded1264/original16384cap. Six fresh boot observations stable. First13600 exit1/FileIO.write_all beforego has no complete original retirement receipt;retained UNKNOWN,not promoted. No service created/local observer/WFP mutation/traffic/fullVPN. | REQ-216 |
+| Reviewer | Reviewed TASK-216 REQ-216 Implementation Quality Contract by same-agent review,no independent review/subagent. User-intent fit:full eight product goals remain,not two invented phases;new reboot context prerequisite only. Considered the obvious better alternative:reuse old by-ID guard versus fixed by-key readonly observer;selected new getter avoids treating runtime IDs as cross-BFE identity while retaining exact policy/SD/helper checks and six readonly imports. Verified native full receipts/source/archive/oldguards/original Job-before114pins;strict types/independent pin-count calculation and28counterexamples reject fake safety claims. Raw coordinator/C/package bytes exact;CRLF convenience script copies only text-compared,exact RPC strings reconstructed separately and explicitly not raw captures. No SDK or old context adoption,old images never executed,FileIO correction not security relaxation. Residual:old UNKNOWN persists,first failed216 retirement receipt missing;new equality does not grant cleanup. Actual SCM/token/ACL/storage/IPC/crash/globalVPN and other MB work open. Close readonly prerequisite then native service admission,not packaging-only loop. | REQ-216 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20310,4 +20310,98 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Reason: The next actual approved SCM/token cohort requires the prior private SSH runtime context,not available in this resumed session.214 architecture and215 source/console scope are verified;positive service identity,permission isolation and recovery remain unverified. No216 service or remote test has started.
 - Needed to proceed: Provide the existing private acceptance context file path only;keep credentials out of chat/logs/argv. Then unblock,resume MB4,finish native coordinator planning/live original-process capture proof and exact READY before any service creation. Do not access local or adopt old records.
+
+### 2026-12-16T02:26:46+00:00 - unblock
+
+- Detail: Unblocked: User restored primary Windows85/Linux99 and backup Windows30.10 acceptance credentials in this session. Context held only in node memory/stdin;no credential files,args,logs or local access. Remove missing-context execution blocker;actual live preflight and current source/guard validation still required.Continue MB4 full requirements,not two invented phases.
+
+## Unblocked at 2026-12-16T02:26:45+00:00
+
+- Resolution: User restored primary Windows85/Linux99 and backup Windows30.10 acceptance credentials in this session. Context held only in node memory/stdin;no credential files,args,logs or local access. Remove missing-context execution blocker;actual live preflight and current source/guard validation still required.Continue MB4 full requirements,not two invented phases.
+
+### 2026-12-16T02:30:53+00:00 - user-input
+
+- Detail: continue: User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.; action: Resume primary-host read-only preflight;preserve old boot refusal and contexts,establish a separate current-boot context before new service tests;backup not used to bypass primary guards.
+
+### 2026-12-16T02:34:38+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1070-20261216023438: scope-correction TASK216 fresh post-restart readonly service acceptance context
+
+### 2026-12-16T02:34:39+00:00 - requirement-add
+
+- Detail: REQ-216: Establish a separate post-restart Windows acceptance context with exact approved interpreter/installed96 and read-only legacy policy observations;old contexts and UNKNOWN remain historical,not recovered.
+- Covers: REQ-216
+
+### 2026-12-16T02:34:43+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T02:34:44+00:00 - role-planner
+
+- Detail: Planned TASK-216 REQ-216 Controlled Exploration B,new context acceptance matrix/nine-file implementation plan under confirmed MB-4. Actual preflight old boot refused,new native marker stable3/old92and41 fourmaps match/no service created;immutable213 helper/current96/pin/Job paths inspected. New readonly by-key observer and explicit source/schema models,actual fixture-only native cohort,all old context and215 product bytes preserved. User restored credentials held memory/stdin only. Same-agent executor,no separate supervisor/subagent;not permission to recover old resources or activate network.
+- Covers: REQ-216
+
+### 2026-12-16T02:34:46+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1074-20261216023445
+
+### 2026-12-16T02:34:47+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-216; ready_output=continuous-hardening-r1074-20261216023445
+
+### 2026-12-16T02:35:14+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1074-20261216023514 for TASK-216
+
+### 2026-12-16T02:35:15+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1074-20261216023515: agent owns TASK-216
+
+### 2026-12-16T02:35:16+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1074-20261216023516 for TASK-216
+
+### 2026-12-16T02:53:51+00:00 - role-implementer
+
+- Detail: Implemented TASK-216 REQ-216 nine-file QA/docs scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1074-20261216023516 and READY_TASK_OUTPUT_ID continuous-hardening-r1074-20261216023445. New fixed two-key readonly C observer reuses immutable213 policy/SD helpers with six readonly WFP imports;new exact-boot QA/strict schema/FileIO one-write model/actual guarded context and five docs. No product142/SDK96/frozen98/history9/215C++ change,no service/network/policy activation. Native edit interception host-required. Preserved first boot refusal and failed13600 cohort/missing retirement evidence as UNKNOWN.
+- Covers: REQ-216
+
+### 2026-12-16T02:53:52+00:00 - role-validator
+
+- Detail: Validated TASK-216 REQ-216 source-only: strict original MSVC/SDK C11/W4/WX/MT build156672/six readonly WFP imports;Ruff/format0,old142/SDK96/frozen98/history9/215fourproducts exact and doc/source baseline preserved. fixture-only:7source/schema/FileIO models0skip11.799s plus documented single model1test0.001s;28actual-receipt corruptions refuse. Actual task216-context-211b786755 original coordinator20880 exit0/logclosed;full policies/protectedSD/current IDs72289/72296,query engineclose0/native fourframes320bytes/EOF/original child0/Jobempty-before/drained/closed before114unique reverse pins. Six old92Windows/41Linux maps equal,minfree1474740224/original256MiB,encoded1264/original16384cap. Six fresh boot observations stable. First13600 exit1/FileIO.write_all beforego has no complete original retirement receipt;retained UNKNOWN,not promoted. No service created/local observer/WFP mutation/traffic/fullVPN.
+- Covers: REQ-216
+
+### 2026-12-16T02:53:53+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-216 REQ-216 Implementation Quality Contract by same-agent review,no independent review/subagent. User-intent fit:full eight product goals remain,not two invented phases;new reboot context prerequisite only. Considered the obvious better alternative:reuse old by-ID guard versus fixed by-key readonly observer;selected new getter avoids treating runtime IDs as cross-BFE identity while retaining exact policy/SD/helper checks and six readonly imports. Verified native full receipts/source/archive/oldguards/original Job-before114pins;strict types/independent pin-count calculation and28counterexamples reject fake safety claims. Raw coordinator/C/package bytes exact;CRLF convenience script copies only text-compared,exact RPC strings reconstructed separately and explicitly not raw captures. No SDK or old context adoption,old images never executed,FileIO correction not security relaxation. Residual:old UNKNOWN persists,first failed216 retirement receipt missing;new equality does not grant cleanup. Actual SCM/token/ACL/storage/IPC/crash/globalVPN and other MB work open. Close readonly prerequisite then native service admission,not packaging-only loop.
+- Covers: REQ-216
+
+### 2026-12-16T02:53:53+00:00 - record-F
+
+- Detail: F-216-1: First task216-context-fb4603aaee original13600 exits1/logclosed:waiting frame received,FileIO has no write_all,before go/native engine authorization. Original finally cleanup has no complete Job/pin receipt,so retirement evidence remains UNKNOWN;no savedPID adoption/retry or old cleanup. All four finally old maps match. Fresh corrected FileIO single3byte write/no short retry plus actual generated-helper negative test succeeds in211b786755. Initial coordinator dependency lookup failed before connection;explicit original user-site dependencies used,no install. Old-boot preflight refusal and independent new stable3 diagnosis retained;old boot files unchanged.
+- Covers: REQ-216
+
+### 2026-12-16T02:53:54+00:00 - record-I
+
+- Detail: I-216: TASK216 learning:previous whole-bundle missing-context stop was broader than dependent native execution;user restored session credentials and full-scope wording,source preparation could proceed independently. Actual stream contract must be inspected before reuse;FileIO/MessagePipe APIs differ. Failure diagnostics must emit original retirement facts even after known cleanup,not only UNKNOWN. No new skill rule/install. Node inactivity resets private in-memory state;restore from explicitly supplied current-session context without persisting credentials or reasking authorized operations. Script CRLF archival convenience copies are not byte-exact RPC payloads;preserve and label text comparison/reconstruction honestly. QueryServiceStatusEx documents pending PID may be invalid;next service cohort cannot use it alone as authority.
+- Covers: REQ-216
+
+## TASK216 separate post-restart readonly context (gate: pass)
+
+- Timestamp: 2026-12-16T02:53:54+00:00
+- Delivered: New explicit boot-bound readonly context and fixed two-GUID full policy/SD observer;original query lifecycle,no old recovery or service authority
+- Verified: source-only:strict native156672/six readonly imports/Ruff/format/142/96/frozen98/history9/215exact/docs;fixture-only:7models+single1/28actualmutations,20880exit0/fourframes320bytes/engineclose0/Job0-before114pins/sixoldmaps/minfree1474740224
+- Next: Inspect stage/index and localcommit TASK216;then actual fixed SCM/token admission using new context and independently verified live process HANDLE/image/identity,not pending PID alone. Preserve first failed216 and all oldUNKNOWN72289/72296/logs/local;full MB4 and later MB items remain.
+- Covers: REQ-216
+
+### Verification - TASK216 separate post-restart readonly context (gate: pass)
+
+- Timestamp: 2026-12-16T02:53:54+00:00
+- Verified: source-only:strict native156672/six readonly imports/Ruff/format/142/96/frozen98/history9/215exact/docs;fixture-only:7models+single1/28actualmutations,20880exit0/fourframes320bytes/engineclose0/Job0-before114pins/sixoldmaps/minfree1474740224
+- Covers: REQ-216
+
+### 2026-12-16T02:53:55+00:00 - checkpoint
+
+- Detail: TASK216 separate post-restart readonly context: New explicit boot-bound readonly context and fixed two-GUID full policy/SD observer;original query lifecycle,no old recovery or service authority; verified: source-only:strict native156672/six readonly imports/Ruff/format/142/96/frozen98/history9/215exact/docs;fixture-only:7models+single1/28actualmutations,20880exit0/fourframes320bytes/engineclose0/Job0-before114pins/sixoldmaps/minfree1474740224; gate: pass
+- Covers: REQ-216
 

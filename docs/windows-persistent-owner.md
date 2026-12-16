@@ -1,5 +1,7 @@
 # Windows 持久所有者、权限与恢复架构
 
+TASK216 accepts a separate [post-restart readonly context](windows-service-context.md): both retained policies/SD observed,original query Job before114 pins,six old protection maps match. Old UNKNOWN stays protected;actual SCM/token/service isolation and full VPN remain unverified.
+
 TASK215 stages a separate native [fixed service entry](windows-service-entry.md): strict source build and eight lifecycle fixtures pass; original console refusals87/1063 pass. Actual SCM/token/ACL and persistent execution remain unverified; no service was installed.
 
 TASK-214 / REQ-214 / MB-4。本文是待实现的架构决定，验收类型为

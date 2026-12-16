@@ -1278296,6 +1278296,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278346,25 +1278348,32 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 ## Controlled Exploration
 
-- Exploration Needed: no
-- Exploration Mode: no-fork
-- Trigger: TASK214 committed4b35cea selects separate service ownership; first native entry slice cannot run Python parent on SCM callback threads.
+- Exploration Needed: yes
+- Exploration Mode: option-comparison
+- Trigger: Primary Windows readonly preflight refuses old boot after restart;new native marker win-system-v1:134418326493704163 stable3,selected old92/41 maps match before/finally. No service created.
 - Constraints:
-  - Eight enumerated source/docs files only, separate native desktop build, no service install/start/stop/delete, no WFP or network changes. Preserve source142/SDK96/frozen98/history9/local/retained72289/72296/UNKNOWN.
+  - Nine enumerated QA/docs files only,all142 product/SDK96/frozen98/history9 and215fourC++ unchanged. No service/WFP mutation,network packets,old adoption,reboot,local access or credential persistence.
 - Planned Scope:
-  - Required Now: TASK215 REQ215 / MB-4 fixed SCM-only service entry,request/name refusal and real process-token identity check,always network-unavailable terminal.
-  - Deferred: Actual SCM positive/token/ACL admission,service installation/storage/IPC,production policy/core execution,crash/recovery/globalVPN and later MB items.
-  - What READY Will Cover: Standalone C++20 target and persistent lifecycle tests; actual strict Windows build and two original bounded console rejection paths;docs/build ownership and source-only evidence.
+  - Required Now: TASK216 REQ216 / MB-4 separate new-boot acceptance context with original read-only process/Job/pins and exact retained-key policy/SD observations.
+  - Deferred: SCM service creation/positive token/ACL,global policy/recovery/route/DNS/fullVPN/device switch and later MB items. New observations never retire old UNKNOWN.
+  - What READY Will Cover: Fixed readonly C getter by two known GUID keys,strict source/build/import/schema models,actual approved new-boot two-host guarded readonly cohort,context receipt and five docs.
+- Options Considered:
+  - Option A: Replace historical boot or reuse saved runtime IDs as identity;rejected because it rewrites evidence and crosses BFE generations.
+  - Option B: Separate new context,fixed key read-only observation and actual current runtime IDs as data;selected,no cleanup authority.
+  - Option C: Use backup host or restart again;rejected as unnecessary and cannot establish primary old-state continuity.
 - Decision:
-  - Chosen option: One native entry with a small platform-independent lifecycle template and direct Win32 identity adapter;no product networking or installer.
-  - Decision reason: Preserves Python single-threaded contract and implements fixed service boundary without a generic broker or dummy ready state.
-  - Rejected options: Relaxing Python main-thread assertions,commandline service install/debug fallback,reporting SERVICE_RUNNING before network readiness.
-  - Unverified items: Positive SCM invocation,actual service token SID/rights,SCM and filesystem isolation require next approved native cohort;current console negatives exercise dispatcher refusal only.
+  - Chosen option: B,separate new readonly context.
+  - Decision reason: Establishes a truthful prerequisite for new service tests while keeping original boot,72289/72296 metadata and UNKNOWN contexts intact.
+  - Rejected options: Old guard reset,old creator execution,old resource deletion/adoption,unqualified START_PENDING PID capture.
+  - Unverified items: Retained full policy/SD and original new readonly Job/pins pending;actual SCM/token service permission and recovery remain open.
+  - Decision adequacy:
+    - Alternatives checked: Actual readonly boot refusal/diagnosis and old guard maps;task213 C policy_equal/security_equal/read-only branch;approved installed96 common/NativePins/originalNativeProcess;Microsoft QueryServiceStatusEx START_PENDING PID caveat and persistent object lifetimes.
+    - Why selected path is better under current constraints: No product or legacy schema change;fixed read-only imports cannot mutate policy,full properties distinguish metadata observation from ownership.
+    - Not-proven-optimal boundary: By-key snapshots are not atomic ownership proof,not proof of old process/handle retirement;current runtime IDs are not cross-BFE generation guarantees.
 - Verification Plan:
-  - fixture-only: C++ lifecycle success-to-unavailable and failure/order/no-retry models through real entry logic with explicit native adapter substitute.
-  - source-only: Strict MSVC C++20/W4/WX build,imports,docs links,unchanged142/96/frozen98/history and reviewed source scope.
-  - real-product-path: Bounded original local process invoking fixed new executable with extra argument and as console;observe87 and1063 exits,stdout/stderr empty,no service installation.
-- Required User Input: none;source and reversible owned console tests within ongoing development authorization.
+  - source-only: Immutable213 helper lineage,strict native compile and readonly WFP import list,product142/96/frozen98/history9/215bytes,format/docs/index.
+  - fixture-only: Strict receipt/schema/counterexample/source models and actual current-boot Windows fixed two-key policy/SD observation/original Job-before-pins;old92/41 guarded before/after/finally.
+- Required User Input: none;user restored primary and backup test credentials;primary new readonly context is a reversible authorized prerequisite.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279205,6 +1279214,8 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 | REQ-213 | DACL conflict | Exact restricted state/refusal/restoration | Original creator only | Nine files | Approved212/tools | Unknown no retry | Original caps/reserve |142/96/98/history exact | Four Jobs then pins | Calling0 no recovery authority | Native conflict and positive cleanup | No production CAS claim | fixture-only |
 
 | REQ-215 | MB-4 fixed native service entry | Strict SCM/name/argument/token checks and unavailable terminal | Console debug fallback,arbitrary command or premature RUNNING | No installer/network/SDK/package changes | New desktop native CMake separate | Register/start/auth/stop faults,impersonation and missing SID | Bounded token buffers/no retry | No saved identity adoption | STOPPED last,no post-stop work | Static exit codes,no secrets | Original executable console negatives | fixture-only;source-only;real-product-path |
+
+| REQ-216 | MB-4 fresh boot context | New exact context and readonly retained-policy/fullSD/original-resource evidence | Old boot reset or metadata granted cleanup | No product/service/network change | Existing96 and current SDK source preserved | Missing/malformed/mutated receipts and old identity refuse | Original bounded child/Job before pins | Legacy contexts byte-exact | Unknown retains evidence | Static diagnostic only | Credentials stdin/memory,no local | source-only;fixture-only |
 ## Design
 
 
@@ -1279299,7 +1279310,8 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 
 
 
-TASK215 REQ215 MB-4: native fixed MaskProxyOwner service entry in a separate clients/desktop/windows_service CMake project,not Python package/root aggregate. No install mode,SCM-only wmain/no args;ServiceMain exactname/oneargument check,register then START_PENDING/no controls. Current process token must be LocalSystem with enabled exact NT SERVICE SID and no thread impersonation;bounded caller buffers and original token close before STOPPED. Valid identity still returns service-specific ERROR_NOT_SUPPORTED and never SERVICE_RUNNING or network effects. Small portable lifecycle template plus negative models;actual source-build and bounded original console87/1063 checks. Actual positive SCM/token/permissions belong next scope.
+
+TASK216 REQ216 MB-4: separate exact win-system-v1:134418326493704163 context for new readonly work only. Reuse immutable213 policy/SD helpers in a new fixed two-GUID getter with no Add/Delete/Set/transaction mutation imports. Query keys and report current runtime IDs as data,never grant recovery authority or run old creator binaries. Approved installed96 interpreter/metadata/source pins and original new query Job retire before pins;old92/41 maps stay exact. Preserve prior boot refusal and all old contexts,72289/72296/UNKNOWN/root/logs. No service creation or network activation. Actual current-boot component observation remains fixture-only;next service cohort must handle QueryServiceStatusEx pending PID invalidity using independently verified live handles,not savedPID authority.
 ## Implementation Plan
 
 
@@ -1337308,3 +1337320,34 @@ Planned Verification:
 - fixture-only: Portable C++ product lifecycle with explicit adapter substitutes,success-to-unavailable and all failure/ordering/no-retry branches.
 - source-only: MSVC strict C++20,Win32 imports/direct token checks,format/local links/source preservation and index bytes.
 - real-product-path: Two finite original native process console rejection cases87/1063,empty outputs and observed completion;no service creation or network operation.
+
+### TASK-216: Establish separate post-restart readonly acceptance context
+Covers: REQ-216
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task216_service_context.py
+- .idea-to-code/continuous-hardening/artifacts/task216-retained-reader.c
+- .idea-to-code/continuous-hardening/artifacts/task216-reader-build.json
+- .idea-to-code/continuous-hardening/artifacts/task216-service-context.json
+- docs/windows-service-context.md
+- docs/windows-service-entry.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Add new fixed readonly C two-key full-policy/SD observer using immutable213 helpers,query current IDs only as data;no policy mutation APIs. New QA pins exact current boot/interpreter/installed96/frozen inputs,builds readonly source under approved toolchain,tests strict receipt and source counterexamples,executes one original observer Job with source/runtime/root pins and two-host old-map finally guards. Record exact original retirement and current observations in a new context,link five docs,review and localcommit before new service cohort. Preserve first old-boot refusal/dependency error;no creator execution,SCM creation or legacy adoption.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify actual q213 fixed policy_equal/security_equal/read branches/build/provenance;installed210 common/NativePins/original NativeProcess;actual preflight4efbc041d4 stable3 new boot and oldmaps;215 product bytes.
+- Assumption Handling: Verify boot/context selectors do not grant old ownership;fixed GUID/currentID/property equality is observation only. QueryServiceStatusEx pending PID may be invalid,so no future ownership from it alone.
+- Scope Boundary: Verify nine enumerated QA/docs files only,all product142/SDK96/frozen98/history9/215C++/old contexts byte exact;new private root only,no service/policy/network/reboot/local/credential writes.
+- Real Path / Mock Policy: Verify actual readonly native old-policy queries and original new process/Job/pin retirement;source/schema models explicit fixtures;not product persistent recovery or installed new package.
+- Regression Surface: Test full fixed policy/protected twoACE SD,readonly imports,strict stages/types/IDs/zero mutation/cap/Job and pin traces,source/boot mismatch refusal,provenance and protected before/finally maps.
+- Security/Safety Notes: Verify no generic query/control endpoint,no Add/Delete/Set/old binary execution;success-nonnull native outputs freed once,unknown close no retry,original Job retirement before pins,stdin-only credentials and finite monitoring.
+- Shortcut Risk Check: Verify no old boot override/normalization of frozen bytes,current IDs as old identity,SCM PID authority,lower caps,force cleanup of old objects or erased failures.
+- Reviewer Must Verify: Verify same-agent scope/evidence review and smaller readonly prerequisite versus test-host switch/new reboot;all actual receipts/oldmaps/handles and explicit deferred native service/globalVPN acceptance.
+Done Criteria:
+- New boot-bound readonly cohort obtains both retained full-policy/protectedSD observations and original query engine/Job retirement before all pins;selected oldmaps and all historical sources remain exact,or bounded failure diagnosis retained without acceptance.
+- Strict source/build/import/models/provenance/docs/index checks pass,review and focused localcommit;context alone grants no old cleanup/service activation authority.
+Planned Verification:
+- source-only: Exact helper derivation and readonly imports,approved compiler/library/header fingerprints,142/96/frozen98/history9/215 hashes,format/docs/index bytes.
+- fixture-only: Strict receipt/source/alias/corruption models and actual current-boot Windows original readonly query/Job/pins/oldtwohostmaps within unchanged original limits;no packets/service/policy mutation.

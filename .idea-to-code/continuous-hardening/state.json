@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T02:09:07+00:00",
-  "state": "blocked",
+  "updated_at_utc": "2026-12-16T02:53:55+00:00",
+  "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1070-20261216015543",
-  "exploration_output_plan_revision": 1070,
-  "exploration_output_at_utc": "2026-12-16T01:55:43+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1074-20261216023445",
+  "exploration_output_plan_revision": 1074,
+  "exploration_output_at_utc": "2026-12-16T02:34:45+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1070-20261216015543",
-  "ready_task_output_plan_revision": 1070,
-  "ready_task_output_at_utc": "2026-12-16T01:55:43+00:00",
-  "current_focus": "MB4 actual service identity and permission admission pending",
-  "next_gate": "Actual isolated SCM/token and original-resource admission",
+  "ready_task_output_id": "continuous-hardening-r1074-20261216023445",
+  "ready_task_output_plan_revision": 1074,
+  "ready_task_output_at_utc": "2026-12-16T02:34:45+00:00",
+  "current_focus": "MB4 actual native service admission pending",
+  "next_gate": "Original SCM service/token/process lifetime acceptance",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2561,6 +2561,18 @@
       "covers": [
         "REQ-215"
       ]
+    },
+    {
+      "name": "TASK216 separate post-restart readonly context",
+      "timestamp_utc": "2026-12-16T02:53:54+00:00",
+      "event_sequence": 3854,
+      "delivered": "New explicit boot-bound readonly context and fixed two-GUID full policy/SD observer;original query lifecycle,no old recovery or service authority",
+      "verified": "source-only:strict native156672/six readonly imports/Ruff/format/142/96/frozen98/history9/215exact/docs;fixture-only:7models+single1/28actualmutations,20880exit0/fourframes320bytes/engineclose0/Job0-before114pins/sixoldmaps/minfree1474740224",
+      "next": "Inspect stage/index and localcommit TASK216;then actual fixed SCM/token admission using new context and independently verified live process HANDLE/image/identity,not pending PID alone. Preserve first failed216 and all oldUNKNOWN72289/72296/logs/local;full MB4 and later MB items remain.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-216"
+      ]
     }
   ],
   "blocks": [
@@ -2588,7 +2600,9 @@
     {
       "timestamp_utc": "2026-12-16T02:09:07+00:00",
       "reason": "The next actual approved SCM/token cohort requires the prior private SSH runtime context,not available in this resumed session.214 architecture and215 source/console scope are verified;positive service identity,permission isolation and recovery remain unverified. No216 service or remote test has started.",
-      "need": "Provide the existing private acceptance context file path only;keep credentials out of chat/logs/argv. Then unblock,resume MB4,finish native coordinator planning/live original-process capture proof and exact READY before any service creation. Do not access local or adopt old records."
+      "need": "Provide the existing private acceptance context file path only;keep credentials out of chat/logs/argv. Then unblock,resume MB4,finish native coordinator planning/live original-process capture proof and exact READY before any service creation. Do not access local or adopt old records.",
+      "resolved_at_utc": "2026-12-16T02:26:45+00:00",
+      "resolution": "User restored primary Windows85/Linux99 and backup Windows30.10 acceptance credentials in this session. Context held only in node memory/stdin;no credential files,args,logs or local access. Remove missing-context execution blocker;actual live preflight and current source/guard validation still required.Continue MB4 full requirements,not two invented phases."
     }
   ],
   "requirements": [
@@ -4096,10 +4110,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T01:55:36+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-216",
+      "description": "Establish a separate post-restart Windows acceptance context with exact approved interpreter/installed96 and read-only legacy policy observations;old contexts and UNKNOWN remain historical,not recovered.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T02:34:39+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1070,
-  "event_sequence": 3841,
+  "plan_revision": 1074,
+  "event_sequence": 3855,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -4238,6 +4259,15 @@
       "action": "Preserve local and all UNKNOWN resources; resume production ownership design after verified TASK213 commit8d1fd55.",
       "changes_plan": false,
       "plan_revision": 1061
+    },
+    {
+      "timestamp_utc": "2026-12-16T02:30:53+00:00",
+      "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
+      "classification": "continue",
+      "rationale": "Original eight product goals and MB/REQ/TASK ledger remain scope;credentials restored in memory only,not a new requirement or release approval.",
+      "action": "Resume primary-host read-only preflight;preserve old boot refusal and contexts,establish a separate current-boot context before new service tests;backup not used to bypass primary guards.",
+      "changes_plan": false,
+      "plan_revision": 1070
     }
   ],
   "pending_plan_update": false,
@@ -7255,6 +7285,16 @@
           "REQ-215"
         ],
         "plan_revision": 1070
+      },
+      {
+        "timestamp_utc": "2026-12-16T02:34:44+00:00",
+        "event_sequence": 3844,
+        "role": "planner",
+        "evidence": "Planned TASK-216 REQ-216 Controlled Exploration B,new context acceptance matrix/nine-file implementation plan under confirmed MB-4. Actual preflight old boot refused,new native marker stable3/old92and41 fourmaps match/no service created;immutable213 helper/current96/pin/Job paths inspected. New readonly by-key observer and explicit source/schema models,actual fixture-only native cohort,all old context and215 product bytes preserved. User restored credentials held memory/stdin only. Same-agent executor,no separate supervisor/subagent;not permission to recover old resources or activate network.",
+        "covers": [
+          "REQ-216"
+        ],
+        "plan_revision": 1074
       }
     ],
     "implementer": [
@@ -9648,6 +9688,16 @@
           "REQ-215"
         ],
         "plan_revision": 1070
+      },
+      {
+        "timestamp_utc": "2026-12-16T02:53:51+00:00",
+        "event_sequence": 3851,
+        "role": "implementer",
+        "evidence": "Implemented TASK-216 REQ-216 nine-file QA/docs scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1074-20261216023516 and READY_TASK_OUTPUT_ID continuous-hardening-r1074-20261216023445. New fixed two-key readonly C observer reuses immutable213 policy/SD helpers with six readonly WFP imports;new exact-boot QA/strict schema/FileIO one-write model/actual guarded context and five docs. No product142/SDK96/frozen98/history9/215C++ change,no service/network/policy activation. Native edit interception host-required. Preserved first boot refusal and failed13600 cohort/missing retirement evidence as UNKNOWN.",
+        "covers": [
+          "REQ-216"
+        ],
+        "plan_revision": 1074
       }
     ],
     "validator": [
@@ -11830,6 +11880,16 @@
           "REQ-215"
         ],
         "plan_revision": 1070
+      },
+      {
+        "timestamp_utc": "2026-12-16T02:53:52+00:00",
+        "event_sequence": 3852,
+        "role": "validator",
+        "evidence": "Validated TASK-216 REQ-216 source-only: strict original MSVC/SDK C11/W4/WX/MT build156672/six readonly WFP imports;Ruff/format0,old142/SDK96/frozen98/history9/215fourproducts exact and doc/source baseline preserved. fixture-only:7source/schema/FileIO models0skip11.799s plus documented single model1test0.001s;28actual-receipt corruptions refuse. Actual task216-context-211b786755 original coordinator20880 exit0/logclosed;full policies/protectedSD/current IDs72289/72296,query engineclose0/native fourframes320bytes/EOF/original child0/Jobempty-before/drained/closed before114unique reverse pins. Six old92Windows/41Linux maps equal,minfree1474740224/original256MiB,encoded1264/original16384cap. Six fresh boot observations stable. First13600 exit1/FileIO.write_all beforego has no complete original retirement receipt;retained UNKNOWN,not promoted. No service created/local observer/WFP mutation/traffic/fullVPN.",
+        "covers": [
+          "REQ-216"
+        ],
+        "plan_revision": 1074
       }
     ],
     "reviewer": [
@@ -13982,6 +14042,16 @@
           "REQ-215"
         ],
         "plan_revision": 1070
+      },
+      {
+        "timestamp_utc": "2026-12-16T02:53:53+00:00",
+        "event_sequence": 3853,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-216 REQ-216 Implementation Quality Contract by same-agent review,no independent review/subagent. User-intent fit:full eight product goals remain,not two invented phases;new reboot context prerequisite only. Considered the obvious better alternative:reuse old by-ID guard versus fixed by-key readonly observer;selected new getter avoids treating runtime IDs as cross-BFE identity while retaining exact policy/SD/helper checks and six readonly imports. Verified native full receipts/source/archive/oldguards/original Job-before114pins;strict types/independent pin-count calculation and28counterexamples reject fake safety claims. Raw coordinator/C/package bytes exact;CRLF convenience script copies only text-compared,exact RPC strings reconstructed separately and explicitly not raw captures. No SDK or old context adoption,old images never executed,FileIO correction not security relaxation. Residual:old UNKNOWN persists,first failed216 retirement receipt missing;new equality does not grant cleanup. Actual SCM/token/ACL/storage/IPC/crash/globalVPN and other MB work open. Close readonly prerequisite then native service admission,not packaging-only loop.",
+        "covers": [
+          "REQ-216"
+        ],
+        "plan_revision": 1074
       }
     ],
     "closer": []
@@ -13989,22 +14059,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3831,
+  "exploration_output_event_sequence": 3845,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3832,
+  "ready_task_output_event_sequence": 3846,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r993-20261215165950",
-      "timestamp_utc": "2026-12-15T16:59:50+00:00",
-      "plan_revision": 993,
-      "event_sequence": 3450,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-199"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r996-20261215170023",
       "timestamp_utc": "2026-12-15T17:00:23+00:00",
@@ -14213,15 +14272,26 @@
         "TASK-215"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1074-20261216023445",
+      "timestamp_utc": "2026-12-16T02:34:45+00:00",
+      "plan_revision": 1074,
+      "event_sequence": 3846,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-216"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-215",
-  "current_task_entered_at_utc": "2026-12-16T01:55:44+00:00",
-  "current_task_event_sequence": 3833,
-  "current_task_ready_output_id": "continuous-hardening-r1070-20261216015543",
+  "current_task_id": "TASK-216",
+  "current_task_entered_at_utc": "2026-12-16T02:34:47+00:00",
+  "current_task_event_sequence": 3847,
+  "current_task_ready_output_id": "continuous-hardening-r1074-20261216023445",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T02:04:00+00:00",
-  "current_task_closure_event_sequence": 3841,
+  "current_task_closed_at_utc": "2026-12-16T02:53:55+00:00",
+  "current_task_closure_event_sequence": 3855,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -16402,27 +16472,38 @@
       "event_sequence": 3841,
       "entry_event_sequence": 3833,
       "ready_task_output_id": "continuous-hardening-r1070-20261216015543"
+    },
+    {
+      "task_id": "TASK-216",
+      "status": "verified",
+      "reason": "checkpoint TASK216 separate post-restart readonly context: New explicit boot-bound readonly context and fixed two-GUID full policy/SD observer;original query lifecycle,no old recovery or service authority",
+      "next": "Inspect stage/index and localcommit TASK216;then actual fixed SCM/token admission using new context and independently verified live process HANDLE/image/identity,not pending PID alone. Preserve first failed216 and all oldUNKNOWN72289/72296/logs/local;full MB4 and later MB items remain.",
+      "timestamp_utc": "2026-12-16T02:53:55+00:00",
+      "event_sequence": 3855,
+      "entry_event_sequence": 3847,
+      "ready_task_output_id": "continuous-hardening-r1074-20261216023445"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1070-20261216015648",
-  "pre_edit_plan_revision": 1070,
-  "pre_edit_at_utc": "2026-12-16T01:56:48+00:00",
-  "pre_edit_event_sequence": 3836,
-  "pre_edit_task_id": "TASK-215",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1074-20261216023516",
+  "pre_edit_plan_revision": 1074,
+  "pre_edit_at_utc": "2026-12-16T02:35:16+00:00",
+  "pre_edit_event_sequence": 3850,
+  "pre_edit_task_id": "TASK-216",
   "pre_edit_files": [
-    "clients/desktop/windows_service/CMakeLists.txt",
-    "clients/desktop/windows_service/service_entry.hpp",
-    "clients/desktop/windows_service/service_host.cpp",
-    "clients/desktop/windows_service/service_entry_test.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task216_service_context.py",
+    ".idea-to-code/continuous-hardening/artifacts/task216-retained-reader.c",
+    ".idea-to-code/continuous-hardening/artifacts/task216-reader-build.json",
+    ".idea-to-code/continuous-hardening/artifacts/task216-service-context.json",
+    "docs/windows-service-context.md",
     "docs/windows-service-entry.md",
     "docs/windows-persistent-owner.md",
     "docs/development.md",
-    "docs/repository-layout.md"
+    "docs/security.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1070-20261216015543",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1070-20261216015543",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1074-20261216023445",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1074-20261216023445",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -24396,6 +24477,28 @@
       "plan_revision": 1070,
       "event_sequence": 3836,
       "at_utc": "2026-12-16T01:56:48+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1074-20261216023516",
+      "task_id": "TASK-216",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task216_service_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/task216-retained-reader.c",
+        ".idea-to-code/continuous-hardening/artifacts/task216-reader-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task216-service-context.json",
+        "docs/windows-service-context.md",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1074-20261216023445",
+      "exploration_output_id": "continuous-hardening-explore-r1074-20261216023445",
+      "visible_output_id": "continuous-hardening-visible-r1074-20261216023514",
+      "plan_revision": 1074,
+      "event_sequence": 3850,
+      "at_utc": "2026-12-16T02:35:16+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -31975,6 +32078,27 @@
       "exploration_output_id": "continuous-hardening-explore-r1070-20261216015543",
       "event_sequence": 3835,
       "acquired_at_utc": "2026-12-16T01:56:47+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1074-20261216023515",
+      "owner": "agent",
+      "task_id": "TASK-216",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task216_service_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/task216-retained-reader.c",
+        ".idea-to-code/continuous-hardening/artifacts/task216-reader-build.json",
+        ".idea-to-code/continuous-hardening/artifacts/task216-service-context.json",
+        "docs/windows-service-context.md",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "plan_revision": 1074,
+      "ready_task_output_id": "continuous-hardening-r1074-20261216023445",
+      "exploration_output_id": "continuous-hardening-explore-r1074-20261216023445",
+      "event_sequence": 3849,
+      "acquired_at_utc": "2026-12-16T02:35:15+00:00"
     }
   ],
   "delegation_records": [
@@ -33443,6 +33567,16 @@
       "plan_revision": 1066,
       "event_sequence": 3828,
       "recorded_at_utc": "2026-12-16T01:55:35+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1070-20261216023438",
+      "classification": "scope-correction",
+      "summary": "TASK216 fresh post-restart readonly service acceptance context",
+      "rationale": "Restored credentials expose actual old-boot refusal;new stable native boot observed three times with four old protection maps matching. Need new context before SCM tests,not old context adoption.",
+      "action": "Validate fresh boot-bound tooling and fixed readonly two-key WFP observer with original Job/pins;preserve old records and defer service creation until context accepted.",
+      "plan_revision": 1070,
+      "event_sequence": 3842,
+      "recorded_at_utc": "2026-12-16T02:34:38+00:00"
     }
   ],
   "scope_override_records": [
@@ -34358,7 +34492,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1070-20261216015646",
+  "visible_output_id": "continuous-hardening-visible-r1074-20261216023514",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -37887,6 +38021,20 @@
       "at_utc": "2026-12-16T01:56:46+00:00",
       "assistant_body_sha256": "43ca7c13ce6c59c5ab214c3bb27f6c3442c53738d6a15de1ab85f90abf8e3478",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1074-20261216023514",
+      "task_id": "TASK-216",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1074-20261216023445",
+      "exploration_output_id": "continuous-hardening-explore-r1074-20261216023445",
+      "plan_revision": 1074,
+      "event_sequence": 3848,
+      "at_utc": "2026-12-16T02:35:14+00:00",
+      "assistant_body_sha256": "97643ca079296da40bc873c88277b43efdfafb88a738d677be162db6dee1d5d3",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -38186,9 +38334,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T01:55:40+00:00",
-  "master_backlog_plan_revision": 1070,
-  "master_backlog_event_sequence": 3829,
+  "master_backlog_synced_at_utc": "2026-12-16T02:34:43+00:00",
+  "master_backlog_plan_revision": 1074,
+  "master_backlog_event_sequence": 3843,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -40333,6 +40481,28 @@
         "REQ-215"
       ],
       "plan_revision": 1070
+    },
+    {
+      "timestamp_utc": "2026-12-16T02:53:53+00:00",
+      "id": "F-216-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "First task216-context-fb4603aaee original13600 exits1/logclosed:waiting frame received,FileIO has no write_all,before go/native engine authorization. Original finally cleanup has no complete Job/pin receipt,so retirement evidence remains UNKNOWN;no savedPID adoption/retry or old cleanup. All four finally old maps match. Fresh corrected FileIO single3byte write/no short retry plus actual generated-helper negative test succeeds in211b786755. Initial coordinator dependency lookup failed before connection;explicit original user-site dependencies used,no install. Old-boot preflight refusal and independent new stable3 diagnosis retained;old boot files unchanged.",
+      "covers": [
+        "REQ-216"
+      ],
+      "plan_revision": 1074
+    },
+    {
+      "timestamp_utc": "2026-12-16T02:53:54+00:00",
+      "id": "I-216",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "TASK216 learning:previous whole-bundle missing-context stop was broader than dependent native execution;user restored session credentials and full-scope wording,source preparation could proceed independently. Actual stream contract must be inspected before reuse;FileIO/MessagePipe APIs differ. Failure diagnostics must emit original retirement facts even after known cleanup,not only UNKNOWN. No new skill rule/install. Node inactivity resets private in-memory state;restore from explicitly supplied current-session context without persisting credentials or reasking authorized operations. Script CRLF archival convenience copies are not byte-exact RPC payloads;preserve and label text comparison/reconstruction honestly. QueryServiceStatusEx documents pending PID may be invalid;next service cohort cannot use it alone as authority.",
+      "covers": [
+        "REQ-216"
+      ],
+      "plan_revision": 1074
     }
   ],
   "pending_plan_update_sections": [],
@@ -40870,15 +41040,15 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "53a7014d4782daf97428313207c7f8ed9a403a9d3c96b66199ed592be230e77f",
-  "ready_task_output_plan_fingerprint": "53a7014d4782daf97428313207c7f8ed9a403a9d3c96b66199ed592be230e77f",
+  "exploration_output_plan_fingerprint": "f126481f6134cb92b2730dd34dd166b15e44aa7f24d691e9b5749afe240db5ea",
+  "ready_task_output_plan_fingerprint": "f126481f6134cb92b2730dd34dd166b15e44aa7f24d691e9b5749afe240db5ea",
   "last_user_input_decision": {
-    "timestamp_utc": "2026-12-16T01:40:09+00:00",
-    "summary": "Resume after host restart; inspect ledger and changes, deliver one scoped item at a time with quality and local checkpoints.",
+    "timestamp_utc": "2026-12-16T02:30:53+00:00",
+    "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
     "classification": "continue",
-    "rationale": "Existing MB and TASK213 next action remain authoritative; no new product requirement or permission needed.",
-    "action": "Preserve local and all UNKNOWN resources; resume production ownership design after verified TASK213 commit8d1fd55.",
+    "rationale": "Original eight product goals and MB/REQ/TASK ledger remain scope;credentials restored in memory only,not a new requirement or release approval.",
+    "action": "Resume primary-host read-only preflight;preserve old boot refusal and contexts,establish a separate current-boot context before new service tests;backup not used to bypass primary guards.",
     "changes_plan": false,
-    "plan_revision": 1061
+    "plan_revision": 1070
   }
 }
