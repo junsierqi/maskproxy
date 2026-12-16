@@ -653,3 +653,69 @@ retry/rebind this failed coordinator or weaken product35/SD/lifetime assertions.
 Then perform the still-missing primary native acceptance once. Trusted package,
 production image/service/root composition, initializer writes, faults/rollback/
 crash/replay, IPC/journal and all remaining master requirements stay open.
+
+
+## TASK243 partial: native failure body was not preserved
+
+The new driver repairs the confirmed transport-field defect under existing
+REQ242. Its real entry and preflight execute the same read-only preparation
+function, verifying actual transport binding, immutable failed242 evidence and
+unchanged native build. Eleven models and exact preparation pass with format/
+lint/parse. No native source or image is rebuilt; product35 remains unchanged.
+The old242 failed source/image/log/partial receipt is not edited or rebound.
+
+The sole actual new cohort `task243-service-8e909c90c5` reaches the primary host.
+Original coordinator26176 exits1 and its log closes. Original native process1712
+is observed with the approved boot, test-account SID, original birth and exact
+uploaded image, exits1, and stdout reaches EOF with136 received bytes. The outer
+SDK records closed/exit-confirmed/Job-drained/Job-terminated true, exit1 and
+`job_empty_before_close=false`. Four before/finally Windows/Linux old protection
+maps match. The normal after stage did not execute; this is not six-map acceptance.
+
+SDK source intentionally attempts natural-empty observation only for exit0;
+exit1 takes the mandatory forced-close/drain path. Thus the false natural flag
+does not itself prove a live residual child or a failed forced drain. The
+original owned Kernel Job is forcibly drained and closed, but that does not
+prove arbitrary SCM resource cleanup. The worker asserts `normal_job_closed`
+before persisting/parsing the136 bytes. Its failure handler omits that raw body,
+so the native error, phase, creation/Delete/SCM-close and SD/API observations
+remain unavailable. Do not infer them from byte length, source guesses or the
+leader's exit. This is a failure-observer defect in addition to the unconfirmed
+native cause, not a reason to relax the SDK's normal-retirement predicate.
+
+The worker reports zero of114 input pins explicitly closed, no pin trace and no
+normal worker retirement receipt. Preserve the entire
+`C:/Users/test/mpqa-20261210/t242-scm-8d212cfb3d53` context and the
+`MaskProxyDisabledProbe242` historical namespace as UNKNOWN. Do not rerun,
+reconfigure, adopt, delete or reuse that context, nor open saved PID1712. Original
+217/227 UNKNOWN and72289/72296 remain separate and untouched. Actual service
+query positive, DACL control persistence and original SCM retirement are not
+accepted. No production initializer or full client acceptance is claimed.
+
+A distinct bounded read-only diagnostic coordinator17516 exits0, log closes,
+and both of its own manager references close once. It queries only the fixed
+new name, with no mutation or saved-process lookup. Current OpenService returns
+1060 (absent), while its separate manager create-access check succeeds. These
+are later observations, not the original creator's receipt or past token proof;
+they neither establish the native error nor clear the historical UNKNOWN.
+No service object handle was returned by that absent query. Do not call its
+two reference closes the original SCM handle closes or114 pin closure.
+
+Raw sources/build/first failure, actual cohort scripts/input/native RPC stderr,
+four maps, both original coordinators and separate diagnostic source/results
+remain in the ignored bundle and `build/task243-plan`. The partial receipt stores
+their exact hashes, original observations and conservative diagnosis. All local
+commands and started coordinators have observed exits; no test is left detached.
+Initial planner wording and an annotation-placement lint issue were corrected
+before execution, with failures retained; neither explains the native exit1.
+
+Next verify failure observation without creating another service: a fixed
+no-external-state program must deliberately exit1 and produce malformed data,
+while its supervisor saves raw bytes before any normal-exit/business assertion
+and records original EOF/process/forced-Job closure separately. Do not change
+SDK `normal_job_closed` or generalize a no-external-state fixture's forced close
+to service/WFP/financial cleanup. Then a new separately scoped service experiment
+can retain the first actual native error/phase before interpretation. Keep the
+strict product policy, old failure evidence and quarantined namespace intact.
+Trusted production image/package/service/root initialization, faults/rollback/
+crash/replay, IPC/journal and all remaining master requirements stay open.

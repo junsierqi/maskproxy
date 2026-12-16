@@ -1278347,6 +1278347,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278398,31 +1278399,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 ## Controlled Exploration
 
 - Exploration Needed: yes
-- Exploration Mode: option-comparison
-- Trigger: Actual serviceSD protected-control persistence is unverified. Microsoft legacysetter ignoresunsupportedflags;handlebasedSetSecurityInfo supportsSE_SERVICE.241strictquery hasonlynativeinvalid/structure evidence.
+- Exploration Mode: no-fork
+- Trigger: TASK24230904 failed beforeRPC because frozen.transport wasmissing;REQ242nativeacceptance pending. No new product requirement.
 - Constraints:
-  - Six listedQA/docs paths,product35 frozen;freshdedicatedMaskProxyDisabledProbe242 only,no serviceStart/privilegeadjustment/reboot/backup/oldUNKNOWNquery/adopt/productionnamespace/toolpayment/push.
+  - Four newdriver/docs paths only;old242failedsource/build/image/partial/log andproduct35 unchanged. Nativeimage hasneverexecutedonprimary;newdriver/cohort only,oldSCM UNKNOWN untouched.
 - Planned Scope:
-  - Required Now: OnefreshordinaryapprovedprimaryoriginalSCMservicegraph;actualtwoDACLAPI/control/principalreadbacks andexactproductquery/counterexamples,knowncleanup/Job/pins/6guards andhonestpositiveornonacceptanceresult.
-  - Deferred: ActualSystemcomposedinitializer/package-source/protectedproductionimage/root,rollbackfault/crash/IPC/journal/fullclient.
-  - What READY Will Cover: Three privateQA inputs andthree docs;strictbuild/models/localgrammar/oneprimaryattempt/actualreceiptmutations/knownlifetime-orUNKNOWN/review/localcommit.
+  - Required Now: Versioned243driver withactualbindingfrozen/sharedpureprepare_attempt calledbyrealentryandpreflight,thenmissingREQ242actualprimaryonce/actualreceiptnegatives/docsreviewcommit.
+  - Deferred: Productiontrustedpackage-image-service-root initializer/faultrollbackcrash/IPCjournal/fullclient;strictproductpositive remainsunaccepteduntilactualpasses.
+  - What READY Will Cover: OneprivatePython driver andthree docs,no rebuild/nativeedit. Original242native/worker/parser source reused/fresh243cohort/new242workerUUID,114derivedSDKpins6guards/caps.
 - Options Considered:
-  - A Extrapolate241nativeSDfixtures/defaultSCMpolicy; rejected,neithermeasuresactualobject.
-  - B Dedicatedneverstartedservice withoriginalhandle;legacyandmodernhandleDACL APIs measurement;selected.
-  - C Reuse240 runningservice orchangeproductpolicy beforemeasurement;rejectedoldcontextrebind andunsupportedsecurityclaim.
+  - A Newsmallversioneddriver withsharedexecutedpreparation selected overediting/retryingfailed242 orduplicatingnativeimplementation.
 - Decision:
-  - Chosen option: B, ordinary approvedactor testingreadableSCMobjects(notSystemidentity),fixednewdisabledservice/ownapprovedQAimage,preownedSCM/SDslots,explicitknownoncecleanup. Productactualquery remainsunchanged.
-  - Decision reason: No serviceprocessneedsstart,sooriginalownedservice/SD/config observations canbeisolatedwithoutanotherSYSTEM/MSI/store graph. Existing228ordinaryworkerpattern suppliesoriginalJob/SDKpins/EOF-before-business contract.
-  - Rejected options: Sharedservicechanges/SCMnames-as-auth,privilegeenablement,old240rebind,acceptbyAPIreturnonly,SetNamedSecurityInfo/reopenbynameasownershiporautomaticpolicyrelaxation.
-  - Unverified items: ActualordinaryactorSCMrights,defaultowner/group/protectedbit,legacy/modernsetterresults,productstrictpositive andresourceclosure untilrun. Configurationmatch isnottrustedimageorigin/exclusiveinitpermission.
+  - Chosen option: Freezeactualtransportbinding/failed242receipt/unchangednativebuild/source;prepare_attempt purelychecksactualnative/facts/transport/oneattemptpreconditions,returnsfrozen/binding forentrybeforecredentials/cohort/network.
+  - Decision reason: Fixestheconfirmedfieldcontract usingonefunction,notanother compile-onlyapproximation;keepsfirstfailureandavoidsextraneousnativechanges.
+  - Rejected options: Rebindfailed242,monkeypatcholdmodules,relaxSD/Source35/cleanup/caps,claimlocalmodelsasprimary,repeatnativebuildwithoutchanges.
+  - Unverified items: ActualSCM/serviceSD/principals/APIresults/productpositiveandknownremotegraph stillunexecuted;nativequeryrefusalmayyieldboundednonacceptancewhilecleanupknown.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected file service_installation.cpp actualquery/nativeSDpolicy,qa_task228_job_accounting.py originalNativePins/workerEOF-Job-before-business,qa_task229_job_primary.py actualRPC/6guardcoordinator;readMicrosoftSetServiceObjectSecurity/SetSecurityInfoSE_SERVICE contracts.
-    - Why selected path is better under current constraints: OneoriginalactorJob andneverstartedservice,nounnecessarySYSTEMhost/MSI/state rerun. Ordinaryactorcontext explicitlyseparatefromSystemInstallerSession.
-    - Not-proven-optimal boundary: QAimageuser-root/pin isapprovedtestcontext,notproductionimageACL/source. ServicequerypositiveandknownDelete onlythisnewservice;otherSystem/Adminwriters outsideboundary,conflictdetectionstillrequired.
+    - Alternatives checked: Verify inspected file qa_task242_service_inspection.py facts/remote_source line9mismatch,buildtask242diagnosis original30904/0RPC;qa_task229_job_primary.py transport_binding andremote actualcontract,242unchangednative() andworker validator.
+    - Why selected path is better under current constraints: Oneversioneddriver/purepreparetuple,no newcomponentframework orNativeAPIbranchchanges. KeepnativeMaskProxyDisabledProbe242 name becauseitwasnevercreatedbyfailedattempt;originalCreateService stillrefusescollision.
+    - Not-proven-optimal boundary: NewdriverdoesnotupgradeordinarytestusercontexttoSysteminstaller;fixedQAimageandconfigurationnotproductionprovenance. Anyquerynonacceptance stayshonest,notforcedpositive.
 - Verification Plan:
-  - source-only: Product35/compiled2inputs exact/old24132archive-240238-142SDK96pkg98-UNKNOWN exact;fixedname/noStart/noadjust/noNamedwrite/preownedoutputs/onceDelete-stop0PIDabsence/originalJob-beforepins/parsercontrols/caps/formatlint/docs/secrets/index.
-  - fixture-only: Strictpinnednativebuild/models/localinvalidargv(noSCMaction),oneprimaryactualcreate/query/APIs/negativeconfig-restoration/knowncleanup,originalordinaryJob/114derivedpins6guards,actualreceiptmutations andfiniteoriginalcoordinatormonitoring.
-- Required User Input: none;authorizedreversibleprimaryQA scope,no existingresourceadoption/activation/licensepayment.
+  - source-only: old242 source/build/failedlog/partial andproduct35 exact,actualbinding schema/sharedprepareinvocation/sourcecaps/formatlint/docssecretsindex;no nativeedits/build/oldcontextretry.
+  - fixture-only: Executeexactpureprepare_attempt beforecohort/network,validatechangedbinding/missingfield refusals andfullouter/nativeparserfixtures,onefreshprimaryactualSCMquery/cleanup/originalJob114pins6guards/actualreceiptmutations;finiteoriginalresultsorUNKNOWN.
+- Required User Input: none;existingREQ242 authorizedrepair/newcontext,no new product decision.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279580,6 +1279579,8 @@ TASK240 freshQAonly original238framework with exactnewproduct239component. Produ
 TASK241 readonlyserviceinspection has no owned outputs. inspect_disabled_service borrowsoriginalSC_HANDLE andtrusted exactquotedbinarycommand bound1..2048(noembeddedNUL/innerquotes/arguments);caller independently provesexclusivefreshCreateService/packagedimage/root andInstallerSession context. Fixed8KiB alignedconfig andSD buffers;QueryServiceConfig actualsuccess beforeparse,notpcbBytesNeeded-on-success becauseAPIdefinesonlyfailure. Pureconfig parser boundsnativepointer/alignment/NUL insidefullnativebuffer;OWN_PROCESS,DISABLED,ERROR_NORMAL,tag0,LocalSystem,exactbinarycommand,no dependencies/loadgroup. QueryServiceConfig2 SID_INFO exactUNRESTRICTED1 initialpolicy likeQA,notminprivilegeclaim. QueryServiceObjectSecurity OwnerGroupDACL actual8KiB selfrelative;serviceSD protectedSYSTEMowner/group/exact2plainallowACE System+BuiltinAdmins SERVICE_ALL_ACCESS,not FILE_ALL_ACCESS/GENERIC. Admin/System privilegedoutsideordinaryuserboundary. Queryresult data/statistics notpermission/ownership;no OpenService/name/create/change/start/delete/SDrewrite/closeborrowedhandle orheapalloc/retry. Error stopslaterqueries,returnactualerrororinvaliddata onsemanticconflict. NativeSDpreconditioncompletevalidallocation,notuntrustedserialization. Newseparatestaticadvapi32target nohost-storage-MSIlink. Actualinvalidhandle andoriginalSC_MANAGER_CONNECT nonservice queryrefusal/originalmanagerclose,configsyntheticboundednativebuffer andvalidnativeSD conversion counterexamples,12CTest. Product32oldCMakearchive/currentnew35 map,private240actual preserved. No remoteservicequery/activation;actualfreshservicepositive andinstallerauthority pending.
 
 TASK242 threeprivateQAinputs:newfixedMaskProxyDisabledProbe242 neverstartedservice;nativeC++actor underapprovedordinaryprimary identity only,ownprocess/DISABLED/LocalSystem/errornormal/exactquotedownpinnedQAimage/noargs/no dependencies. PreownedSC_MANAGER_CREATE_SERVICE manager/SC_HANDLE SERVICE_ALL_ACCESS originalfreshCreateService(noopenadopt),2nativeSDallocations(P SY/BA andSY-only),attempt flags. ActualConfig2SID1,baselineSD/control-owner-group/productquery;SetServiceObjectSecurity DACL-only withPinput thenSetSecurityInfo originalhandle SE_SERVICE DACL|PROTECTED,recordreturns andreadbacks beforepolicy. Noowner/group rewrite orprivilegeenablement;actualdefaultprincipalsobserved,positiveonlyifstrictproductmatches. Wrongtrustedcommandpuredata,actualSID0/restore1,actualSY-onlyDACL/restorestrictmodern,actualstartDEMAND/restoreDISABLED neverStart. Knownread-onlyquerybusinessfailure maybediagnosticnotlifecycleUNKNOWN;nativeactorcompletion onlyifown STOPPED0PID verified/originalDeleteonce/originalSCMclose/specificabsence1060boundedprobe and2SDfrees. No name-basedadoption/deletion;absenceOpenService refsreadonlyandclosedonce,unexpectedsuccessnotauthority. Producerready/go handshake underoriginalNativeWindowsProcessJob;useexact228approvedworkerprefix/template withfresh t242-scm/mode service-installation-query,newnativepayload strictparserbeforepinsrelease requiringknownlifecyclebutallowobservedstrictqueryrefusal asdata. Ordinary114derivedSDK+image+toolpins,not118SYSTEM-MSItopology;sameinstalled96/142source/pkg98 and6guards/originalcaps15sRPC90s/16Kraw256MiBreserve. Newcoordinatorcopyactual229RPCconnection/guard+newbuild/facts/validators,nomonkeypatcholdQA. Strictproductpositive separatelyreported notinferredfromAPIsuccess;NoSysteminitializer/productionimage/pacakgeauthorization/rollbackfault/crash/fullclientclaims. Allrawfailuresoldcontextsretained;oneattemptorboundedUNKNOWN,no retry/rebind.
+
+TASK243 driver-only repair underexistingREQ242. Newqa243 immutablehashof242partial/preflight/oldsource3/nativebuild/originallog;facts()includesactualtransportrecord plusoriginal242facts/build/source/own243hash. Sharedprepare_attempt executesallrealreadonlypre-networkpreconditions andactualsignature/bindingchecks plusnativebuildparity;realremote_source replacesexactoldfrozen/transport/keyaccess blockwithsameprepare_attempt call. Preflightcallsexactfunctionandassertsno cohort/targetdircreated,no networkcalls bysourcecheck. No old242modulemutation orrebuild/failedentryrerun. New243cohortdriver record preserves242nativeMaskProxyDisabledProbe242/image/worker t242-scmUUID prefix because0nativeactions in242;CreateService stillexclusive/collisionrefusal. Worker/native/parser2productcompiledinputsexact/no NativeAPIchange;newtypeddriverbindinghash notcredential. Sameordinary114derivedSDKpins/6maps/15s90s/262144image-16Koutput-256MiBreserve. Oneprimaryattempt originalcoordinator/nativeservicehandles/STOPPED0PID/Deleteabsence/Job/pins/guards untilresultorUNKNOWN. Recordobservationcomplete/componentpositive separately,actualstrictpositiveonlymatchingSD/APIcounterexamples;knowncleanupnotpermission. No production/Systeminit/packageimageRootactivation/rollbackfault/crash/fullclientacceptance. Preserveallfailedrawmaterial,docsreviewlocalcommit.
 ## Implementation Plan
 
 
@@ -1338420,3 +1338421,28 @@ Done Criteria:
 Planned Verification:
 - source-only: exactproduct35/2codeinputs/oldQAandUNKNOWN/callgraphnoStartorprivilegeadjust/preownedonceDelete/configSDreadbacks/EOFJob-beforepins/caps/formatlint/docssecretsindex.
 - fixture-only: localinvalidargv/models/strictnativebuild/oneprimarySCMqueryobjects-API-negatives-restoration-cleanup,actualreceiptmutations/originalJob114pins6guards,finiteoriginalresultsorUNKNOWN.
+
+### TASK-243: Repair versioned service inspection driver preparation
+Covers: REQ-242
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task243_service_primary.py
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- One newversioneddriver freezesactualbinding/242failure/unchangednative;sharedpurepreparecalledbyentryandpreflight. RunmissingREQ242nativeprimaryonce/newcohort,receiptnegatives/knownSCMJob114pins6guards orUNKNOWN/docsreviewlocalcommit. No nativecode/build ornewproductrequirement.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected file qa_task242_service_inspection.py facts/remote_source contractmismatch andnative/validator/runSource;buildtask242diagnosis preRPC0actions;qa_task229_job_primary.py actualtransport_binding contract. Reuseimmutableoriginalfunctions,notmonkeypatcholdmodules.
+- Assumption Handling: Verify actualfacts.transport exactlybinding andsharedprepare_attempt executesbeforecredentials/cohort/connect. Compile-only andRPCcallability insufficient;nativeimage242 reuseallowedonlybecauseoriginalsourcediagnosis0RPC/actions. No ordinarySystemequivalence orstrictpositivebyAPIreturn.
+- Scope Boundary: Verify TASK-243 existingREQ-242 four listednewdriver/docs paths only,no newproductrequirement/nativeedit/build orold242mutation. New243cohort/fresh242workerUUID only;oldserviceUNKNOWN/wfprules untouched,no reboot/backup/tool/payment/push.
+- Real Path / Mock Policy: Test actualpureprepare native/facts/bindingreadonly path,sourceguaranteednoNetworkcalls;mockedbindingnegatives explicitlyfixture-only,notprimary. Primaryusesactualtransport/API/nativeoriginalSCM35 withoutresponsesubstitution. Actualpartialorpositiveonlyobserved.
+- Regression Surface: Test exactpreparationdictschema/changedbinding/preconditions/driverguard/typedouter/nativehelpers andfullfixturecounterexamples;immutablefailed242snapshot/build/log/nativeimage/SDKcaps/source35. OneactualknownSCM/Job114pins6maps outcomeplusreceiptmutations.
+- Security/Safety Notes: Verify no contexts/credentials loadedduringprepare,nofrozenpathorpublictokenaspermission. No oldsourceguardrelaxation/DLLchanges/serviceStart/privilegeadjustment/Namedwrite. OriginalDeleteonce/STOPPED0PID/absence/pinsafterJob/nativecleanup unchanged;unknownretainsrecord/no cleanupretry.
+- Shortcut Risk Check: Verify realremoteentry usesexactpreparefunction notparalleltestcopy;bindingnegativetest restoresonlynewdriver-localmock scope,no oldmodulemutation. Newcohortacceptance cannotretroactivelyaccept242failure orpretend0guardswas6. No nativebuildbecausebytesunchanged.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious better alternative:smaller driver wrapper/sharedpureprepare versusnativeframeworkcopy/rebuild orretryfailedcontext. Same-agent review/realdata scope andcomponentpositivevsresourceclosure explicit;fullinstaller remainspending.
+Done Criteria:
+- Confirmedtransportfieldcontractrepaired/exactpreparationexercised/old242immutable;actualprimaryobservationsandknownlifetime acceptedorboundednonacceptance/UNKNOWNwithraw evidence. Strictproductpositiveonlyactualpasses,docsreviewlocalcommit.
+Planned Verification:
+- source-only: immutable242/source35/nativebuild/log/partial,actualbinding/schema/sharedprepareentrycall/no networkbeforeprepare/formatlint/docssecretsindex/caps.
+- fixture-only: exactreadonlyprepareexecution/negativebinding-shape-preconditions/fullnativeouterfixtures;onefreshprimarySCMquery/API/conflictnegative/cleanup-originalJob114pins6guards andactualmutations/finiteoriginalexit.
