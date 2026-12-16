@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 protected native receipt-file lifecycle after canonical data encoding
-- Next gate: Canonicalreceiptdataaccepted;protectedDPAPIfile/init-runtimecomposition/actualownershipandfaultrecoveryremainrequired
+- Current focus: MB4 fresh actualSYSTEM receipt/directory/state/independentreader component acceptance next
+- Next gate: Currentuserprotectedreceiptcomponentaccepted;actualSYSTEMcombinedreader/trustedinstaller-runtime/fault-journal-IPC-recoveryandfullclientremainrequired
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-232 implementation plan for REQ-232 requirements/acceptance matrix/Controlled Exploration B/seven-file Implementation Quality Contract. TASK223 separateinstallerreceiptencodinggap inspected;fixed184dataonly/nativeSHA256/independentknownvector/strictnegatives,notpersistenceorinstalleradmission. Preserveold20/19evidence/UNKNOWN;same-agent executor. | REQ-232 |
-| Implementer | Implemented TASK-232 REQ-232 seven scoped codec/CMake/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1149-20261216112949 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1149-20261216113102. Three smallnativefiles/twofixedfunctions184bytes:purpose14/version1/initialcompleteclaim1,nonce32/SID32/threeLE24IDs/SHA256prefix152last32. CanonicalSIDbyteformat/samevolume-distinctIDs/opaquezeros,exactlength andcandidateoutputpublicationonlyaftervalidation/nativehash. ExistingOSCryptHashCertificate2,notcustomcrypto oroldDPAPIrefactor. Newtesttargetandthreedocs,no files/handles/persistence/hostactivation. MainREADYwasredisplayedverbatimbeforeleaseafteronewordcopytypo;no plan/sourcechange. Host-required ordinaryedits,same-agent executor. | REQ-232 |
-| Validator | Validated TASK-232 REQ-232 source-only:format/check0,pinnedMSVC14.36.32532 compiler19.36.32548.0 SDK10.0.22621.0 C++20W4WXstaticCRTconfigure/build0;old20nativecontext/19SYSTEMQA-build-audit exactusingoldCMakebytes,current23sources,157doclinks/oldbodypreserved/MB1to3exact/host-rootCMake-package-gateunchanged. fixture-only:originalcoordinator24330exit0observed,8relatedCTest0.87seconds;codec5positive/406decode+21encode refusals. IndependentPythonhashlib-struct vector actualnativeencodedbytes/digestexact,unalignedinput/opaquezerosaccepted;all184truncations/extra185/all184singlebytebitmutations/37rehashedbadsemantics/unchangedoutput. Publicchecksumrecomputedaftervalidnoncechangeaccepts asintentionalnot-authcounterexample. Existing20directorycases/2threads0/15H/11absence andidentity32negativespass;oldreparseSKIP1314visible. Nativehasherrorbranchsource-only,notfaultinjected. No newremote/DPAPIreceiptfile/installer/restart/recoveryclaim;alloriginalcommandresults/logsclosed. | REQ-232 |
-| Reviewer | Reviewed TASK-232 REQ-232 Implementation Quality Contract in same-agent review,noindependentsecurityclearance. Considered obvious better alternative:specificfixedcodecversusrelabelingoldidentity160/fullunverifiedstore/genericserialization ornewcrypto. TASK223 explicitlyplannedseparatereceiptencoding;184exactsumoffieldsnotarbitraryjournalcapacity. Fieldoffsets/LE/objectdomainsandactualnativeSHAverifiedagainstindependentPythonvector. Strictinputlengthbeforeaccess,nonativeuntrustedSIDcasts,outputunchangedonallerrorpaths;source-reviewedhashsize/BOOL/errorhandling. No receiptparserorSIDprefix/publicdigestcanproveinitializer/SD/currentobject/commit/oldwriterdeath/rollback. Deliberatevalid-rehashednoncecounterexamplemakesboundaryexplicit. Opaquezerosnotfalselyrejected. Threefilesexistingstandalonetargetonly,oldidentity/ancestor/rootalgorithmsuntouched/noframework/dependency/refactor. Canonicalcompletiontagisdata,nodurableproof;protectedfilecurrentSYSTEMDPAPI/fulladmission/faulttestsstillrequired.8CTest/427negative/5positive/rawhashes/157links/old20-19andUNKNOWN preservationreviewed,nonewfileorpermissionactionclaimed. | REQ-232 |
+| Planner | Planned TASK-233 implementation plan for REQ-233 requirements/acceptance matrix/Controlled Exploration B/nine-file Implementation Quality Contract. Inspected225/232/TASK223supporttypedverifiedidentity-boundfixedreceiptDPAPI/lifetimecomponent,notpublicclaimorinstallerauthority. Realcurrentusernegative/reopen/lifetimeandrelatedCTest;old23-20-19frozen/UNKNOWN/hostgatepreserved,same-agent executor. | REQ-233 |
+| Implementer | Implemented TASK-233 REQ-233 nine scoped source/CMake/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1153-20261216114832 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1153-20261216115005. NewStorageInstallation fixedinstallationfile/create-onlywrittenstate/open-onlyverifiedstate/184codec/currentuserDPAPI120entropy24header/onewriteflushstrictreadback. TwoadditiveStateverified_directory/receipt_dataaccessors deriveSID/nonce/currentoriginalroot-state-receiptIDs,nocopyableclaimfactory. CalleractualSD/service/root/installeradmissionandborrowedstatelifetimemandatory. Strongoutputslots/unknownretention/explicitfree-close/wipe/noMACHINE/noautocleanup/retry/truncate/delete. Old160formatandalloldidentitymethodbytesunchanged. Newnative26context,standalonetest/threedocs,nohostlink/remoteactivation. One mainExplorationcopytypo correctedverbatimbeforelease/preedit;ordinaryhost-requirededits,same-agent executor. | REQ-233 |
+| Validator | Validated TASK-233 REQ-233 source-only:format/check0,pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20W4WXstaticCRT first/reviewedbuild0,oldidentitymethods/160formatbyteexact/additiveaccessors/CMakeonlynewsource-target;old23/20/19QA-build-auditexact/new26context/160links/MB1to3exact/host-rootCMake-package-gateunchanged. fixture-only:firstoriginal29243exit0/9CTest1.32s/22refusals preservedwith6inputs/exe/lib/16encryptedcorpus. Reviewedoriginal7799exit0/9CTest1.24s:27refusals,6nativevaliddecryptionsrejected(wrongnonce/root/SID/digest/183or185plaintext),actual28SDchecks,receiptcrypto14/allocatedoutputs12allfree/26receipt-queryHclosed,state9crypto9free,37auxH/4originalDirHclosed/32metadatamemory+6fixturecryptofrees/13ownedobjectsabsent/18retainedciphers. Actualwrite-flush-read/reopen/runtimecoupledexistingonly/FILE_CREATEcollision/Share32/missing2/pre-nativeunverified-and-readonly-invalidData/closedstatebeforewrite/repeatedcalls/actualacquire-write-readimpersonation. NoDataAsAuthority;oldreparseSKIP1314explicit. Nativeunknownwrite-flush-release/keyloss/crash/systemfaultpathssource-reviewed/notinjected. NoSYSTEMinstaller/newprocessreceipt/restartacceptance;alloriginalresults/logsclosed. | REQ-233 |
+| Reviewer | Reviewed TASK-233 REQ-233 Implementation Quality Contract in same-agent review,no independent security clearance. Considered obvious better alternative:typedliveverifiedState-boundfixedreceiptusing225ownershippatternversusarbitrarypublicclaim/genericcrypto-fileframework/old160rewrite. Twoadditiveaccessorsreobserveoriginalcontext,nopolicybool/callbackorSIDprefixauth;receiptfilecontextincludesall3liveIDs+verifiednonce/SID,exact184decodeandexpectedcomparisonaftercurrentuserDPAPI. ActualSDcallerboundaryexplicitlike225,notfakeautomaticSystemadmission. Exclusivefixednames/onewrite-flush-readback/unknownoutputsandreleasestop/noretrydelete/knownresourceclose!=businesssuccess reviewed. Casecoveragegapcaught:readonlycreatecouldbemaskedbyexistingcollision;strengthenedexactpre-nativeerror/statusbeforeacceptance,plusretries/readimpersonation/native183-185length. Sourcealgorithmunchangedbytestreview. Native14calls/12allocfreesexplained2rejecteddecryptionswithoutallocation,noleakclaim. SourceheaderbyteaudithelperassumedCRLFbutbothold/newLF;correctedmatcheronly,oldhelperretained,no normalizationorassertionrelaxation. Full9CTest/27refusals/6nativevalidfailures/corpushashes/160links/old23-20-19andUNKNOWNmapped. Scopeiscurrentusercomponent,notSYSTEM/ProgramFilesinstaller/rollback/oldwriterdeath/physicalfault/operationaljournal/IPC/activation;remainingfreshSystemfixtureandcompositionrequired. No unrelatedmoves/refactor/dependencies. | REQ-233 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21796,4 +21796,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK232 add canonical installation-receipt data codec: Inactivefixed184receiptcodec/twofunctions/nativeSHA256/independentvector/strictnegativefixtures/standaloneCMake/three docs;no persistentreceipt orinstalleradmission; verified: source-only:format/check/configure/build0,pinnedMSVC14.36.32532SDK10.0.22621.0W4WX/new23context/old20and19QAproofpreserved/157links/MB1to3exact. fixture-only:original24330exit0observed,8CTest0.87sec,5positive+427negative/independentPythonvector matchesnative/unalignedandopaquezeros/strictlengthandrehashsemantics/outputunchanged,validmodifiedrehashednoncecounterexample. OldreparseSKIP1314explicit. No DPAPIreceiptfile/remote/Systeminstaller/crash/restart/recoveryclaim;allresultscollected.; gate: pass
 - Covers: REQ-232
+
+### 2026-12-16T11:48:24+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1149-20261216114824: new-related-scope TASK233 native protected installation-receipt file component
+
+### 2026-12-16T11:48:25+00:00 - requirement-add
+
+- Detail: REQ-233: MB4 implement inactive fixed installation receipt file relative to original verified StorageIdentity directory. Create-only requireswritten_verified state;open-existing acceptsverifiedstate only,neverinitializesmissingfile. Strongnativeoutputs,current-userUI-forbiddenDPAPI,184codec,120bytepurpose/SID/root-state-receipt entropy anddistinct24bytefileheader/cipher bounds. Actualoriginalstate/dir/receipt IDs+nonce rechecked beforeI/O;callerretainsstate/dir andadmitsactualnativeSDbeforecommit/verify. Onewrite/flush/strictreadback;unknownsretained/noretry/truncate/delete/fallback. Explicit crypto/file/token retirement distinctfrombusinessoutcome. LocalactualDPAPI/reopen/exclusivity/missing/corruption/context/closed-state/impersonation evidence andrelatedregressions;SYSTEM/installer/rootcomposition/fault/restartpending.
+- Covers: REQ-233
+
+### 2026-12-16T11:48:29+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T11:48:31+00:00 - role-planner
+
+- Detail: Planned TASK-233 implementation plan for REQ-233 requirements/acceptance matrix/Controlled Exploration B/nine-file Implementation Quality Contract. Inspected225/232/TASK223supporttypedverifiedidentity-boundfixedreceiptDPAPI/lifetimecomponent,notpublicclaimorinstallerauthority. Realcurrentusernegative/reopen/lifetimeandrelatedCTest;old23-20-19frozen/UNKNOWN/hostgatepreserved,same-agent executor.
+- Covers: REQ-233
+
+### 2026-12-16T11:48:32+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1153-20261216114832
+
+### 2026-12-16T11:48:33+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-233; ready_output=continuous-hardening-r1153-20261216114832
+
+### 2026-12-16T11:50:03+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1153-20261216115003 for TASK-233
+
+### 2026-12-16T11:50:04+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1153-20261216115004: agent owns TASK-233
+
+### 2026-12-16T11:50:05+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1153-20261216115005 for TASK-233
+
+### 2026-12-16T12:16:08+00:00 - role-implementer
+
+- Detail: Implemented TASK-233 REQ-233 nine scoped source/CMake/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1153-20261216114832 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1153-20261216115005. NewStorageInstallation fixedinstallationfile/create-onlywrittenstate/open-onlyverifiedstate/184codec/currentuserDPAPI120entropy24header/onewriteflushstrictreadback. TwoadditiveStateverified_directory/receipt_dataaccessors deriveSID/nonce/currentoriginalroot-state-receiptIDs,nocopyableclaimfactory. CalleractualSD/service/root/installeradmissionandborrowedstatelifetimemandatory. Strongoutputslots/unknownretention/explicitfree-close/wipe/noMACHINE/noautocleanup/retry/truncate/delete. Old160formatandalloldidentitymethodbytesunchanged. Newnative26context,standalonetest/threedocs,nohostlink/remoteactivation. One mainExplorationcopytypo correctedverbatimbeforelease/preedit;ordinaryhost-requirededits,same-agent executor.
+- Covers: REQ-233
+
+### 2026-12-16T12:16:08+00:00 - role-validator
+
+- Detail: Validated TASK-233 REQ-233 source-only:format/check0,pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20W4WXstaticCRT first/reviewedbuild0,oldidentitymethods/160formatbyteexact/additiveaccessors/CMakeonlynewsource-target;old23/20/19QA-build-auditexact/new26context/160links/MB1to3exact/host-rootCMake-package-gateunchanged. fixture-only:firstoriginal29243exit0/9CTest1.32s/22refusals preservedwith6inputs/exe/lib/16encryptedcorpus. Reviewedoriginal7799exit0/9CTest1.24s:27refusals,6nativevaliddecryptionsrejected(wrongnonce/root/SID/digest/183or185plaintext),actual28SDchecks,receiptcrypto14/allocatedoutputs12allfree/26receipt-queryHclosed,state9crypto9free,37auxH/4originalDirHclosed/32metadatamemory+6fixturecryptofrees/13ownedobjectsabsent/18retainedciphers. Actualwrite-flush-read/reopen/runtimecoupledexistingonly/FILE_CREATEcollision/Share32/missing2/pre-nativeunverified-and-readonly-invalidData/closedstatebeforewrite/repeatedcalls/actualacquire-write-readimpersonation. NoDataAsAuthority;oldreparseSKIP1314explicit. Nativeunknownwrite-flush-release/keyloss/crash/systemfaultpathssource-reviewed/notinjected. NoSYSTEMinstaller/newprocessreceipt/restartacceptance;alloriginalresults/logsclosed.
+- Covers: REQ-233
+
+### 2026-12-16T12:16:09+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-233 REQ-233 Implementation Quality Contract in same-agent review,no independent security clearance. Considered obvious better alternative:typedliveverifiedState-boundfixedreceiptusing225ownershippatternversusarbitrarypublicclaim/genericcrypto-fileframework/old160rewrite. Twoadditiveaccessorsreobserveoriginalcontext,nopolicybool/callbackorSIDprefixauth;receiptfilecontextincludesall3liveIDs+verifiednonce/SID,exact184decodeandexpectedcomparisonaftercurrentuserDPAPI. ActualSDcallerboundaryexplicitlike225,notfakeautomaticSystemadmission. Exclusivefixednames/onewrite-flush-readback/unknownoutputsandreleasestop/noretrydelete/knownresourceclose!=businesssuccess reviewed. Casecoveragegapcaught:readonlycreatecouldbemaskedbyexistingcollision;strengthenedexactpre-nativeerror/statusbeforeacceptance,plusretries/readimpersonation/native183-185length. Sourcealgorithmunchangedbytestreview. Native14calls/12allocfreesexplained2rejecteddecryptionswithoutallocation,noleakclaim. SourceheaderbyteaudithelperassumedCRLFbutbothold/newLF;correctedmatcheronly,oldhelperretained,no normalizationorassertionrelaxation. Full9CTest/27refusals/6nativevalidfailures/corpushashes/160links/old23-20-19andUNKNOWNmapped. Scopeiscurrentusercomponent,notSYSTEM/ProgramFilesinstaller/rollback/oldwriterdeath/physicalfault/operationaljournal/IPC/activation;remainingfreshSystemfixtureandcompositionrequired. No unrelatedmoves/refactor/dependencies.
+- Covers: REQ-233
+
+### 2026-12-16T12:16:10+00:00 - record-I
+
+- Detail: I-233: Learning:readonly-state rejection testedagainstexistingreceiptcanpassforwrongreason(collision),soassert exactpre-nativeinvalidDataandinitialnativeStatus. MissingruntimeassertsactualFileNotFound;repeateddataoperationsverifiedwithoutnewcrypto;read/write/acquireactualselfimpersonationcovered. Nativevalid183/185plaintextandwrongcontext/digestfixturesproveBOOLaloneinsufficient.14cryptoCalls versus12freesmeans2rejectedcallsallocatednothing,not2leaks. Firstpassingbinary/lib/inputs/corpus preservedbeforeconcretecoveragechanges. ByteaudithelperhardcodedCRLFwhilebothheadersLF;regexremovesonlynewincludeusingobservednewlineandolddeclarationsremainbyteexact,nofrozeninputnormalization. DenseRequiredNowmadeDisplaycopyerrorprone;correctedwholeExplorationbeforelease. FutureplanRequiredNowsummaryshouldbeconciseandreadablewithdetailsinthecompletecontract,notshortenrenderedDisplayorchangeinstalledskill. No newskillrulegap/install;noSYSTEMfaultacceptanceinvented.
+- Covers: REQ-233
+
+## TASK233 add protected installation-receipt file component (gate: pass)
+
+- Timestamp: 2026-12-16T12:16:10+00:00
+- Delivered: Inactivefixedinstallationfile/currentuserDPAPI/typedverifiedidentitycontext/184codec/onewriteflushreadback/explicitnativeownership;twoadditiveidentityaccessors/newnative26target/realtests/three docs
+- Verified: source-only:pinnedbuild/format/check0/old160andmethodsbyteexact/old23-20-19QAproofpreserved/160links/MB1to3exact. fixture-only:first29243exit0thenreviewed7799exit0,9CTest1.24sec,27refusals/6nativevalidbadplaintext/28actualSD/14receiptcrypto12free26H/state9crypto9free/37auxH4DirH/32metadata6fixturecrypto frees/13ownedobjectsabsent/18ciphers(first16+inputs-binary-libpreserved). Exactpre-nativeguards/actualmissing2/exclusive32/contextcopy/closedstate/repeatedops/acquire-write-readimpersonation.Allresults/logsclosed;oldreparseSKIP1314explicit. NoSYSTEMinstaller/newprocessreceipt/physicalfault/restart/recoveryclaim.
+- Next: Inspect exact13source-docs-ledgerfiles/secrets/index andfocusedlocalTASK233commit,no privateQA/rawlogs/build stagedorpush. Then registerfreshversionedSYSTEM combineddirectory231/state225/receipt233/independentreaderfixture using current26sources andactualnewserviceSID;old23/20/19frozenQAneverrebound/rerun. Preserveoriginal metadata pins/root capabilities throughwholechildJob retirement/privateproof/SCM andownedcleanup/117pins/6oldmaps;extendknownownedcleanupfornoDELETE-sharingdirectorywithoutadoption. Actual218SD/token/currentrootadmission required;userfixturecannotstandinforSysteminstaller. No old217/227UNKNOWN/117protections/72289/72296 cleanup/reboot/backupbypass. AfterSystemcomponent evidence implementtrustedinstaller/runtimecomposition/nativefaults/journal/IPC/fullclientandremainingmasterbacklog.
+- Covers: REQ-233
+
+### Verification - TASK233 add protected installation-receipt file component (gate: pass)
+
+- Timestamp: 2026-12-16T12:16:10+00:00
+- Verified: source-only:pinnedbuild/format/check0/old160andmethodsbyteexact/old23-20-19QAproofpreserved/160links/MB1to3exact. fixture-only:first29243exit0thenreviewed7799exit0,9CTest1.24sec,27refusals/6nativevalidbadplaintext/28actualSD/14receiptcrypto12free26H/state9crypto9free/37auxH4DirH/32metadata6fixturecrypto frees/13ownedobjectsabsent/18ciphers(first16+inputs-binary-libpreserved). Exactpre-nativeguards/actualmissing2/exclusive32/contextcopy/closedstate/repeatedops/acquire-write-readimpersonation.Allresults/logsclosed;oldreparseSKIP1314explicit. NoSYSTEMinstaller/newprocessreceipt/physicalfault/restart/recoveryclaim.
+- Covers: REQ-233
+
+### 2026-12-16T12:16:11+00:00 - checkpoint
+
+- Detail: TASK233 add protected installation-receipt file component: Inactivefixedinstallationfile/currentuserDPAPI/typedverifiedidentitycontext/184codec/onewriteflushreadback/explicitnativeownership;twoadditiveidentityaccessors/newnative26target/realtests/three docs; verified: source-only:pinnedbuild/format/check0/old160andmethodsbyteexact/old23-20-19QAproofpreserved/160links/MB1to3exact. fixture-only:first29243exit0thenreviewed7799exit0,9CTest1.24sec,27refusals/6nativevalidbadplaintext/28actualSD/14receiptcrypto12free26H/state9crypto9free/37auxH4DirH/32metadata6fixturecrypto frees/13ownedobjectsabsent/18ciphers(first16+inputs-binary-libpreserved). Exactpre-nativeguards/actualmissing2/exclusive32/contextcopy/closedstate/repeatedops/acquire-write-readimpersonation.Allresults/logsclosed;oldreparseSKIP1314explicit. NoSYSTEMinstaller/newprocessreceipt/physicalfault/restart/recoveryclaim.; gate: pass
+- Covers: REQ-233
 

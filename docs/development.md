@@ -1,5 +1,7 @@
 # 开发与验证
 
+TASK233 adds an inactive [protected installation-receipt file](windows-owner-state.md#task233-protected-installation-receipt-file-component): verified-state context,current-user DPAPI/one-write-flush-readback,27 local refusals and9 related CTests. New native context26;SYSTEM/installer/fault/recovery integration remains pending. Old UNKNOWN and raw evidence are preserved.
+
 TASK232 adds an inactive [canonical installation-receipt data codec](windows-owner-state.md#task232-canonical-installation-receipt-data-codec): fixed184 bytes,independent SHA256 vector,427 refusals and8 related CTests. New native context23;no persistent receipt,DPAPI or installer/recovery admission. Historical evidence and UNKNOWN remain preserved.
 
 TASK231 adds inactive [fixed owner-directory acquisition](windows-owner-state.md#task231-fixed-owner-directory-acquisition-component): separate create-only/existing-only calls,20 actual local cases and7 related CTests. New native context20; historical19-source SYSTEM evidence remains frozen. Production root admission,installer receipt and recovery remain pending;old UNKNOWN stays protected.

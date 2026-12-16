@@ -1278336,6 +1278336,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278388,30 +1278389,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Inspected TASK223 requirementforindependentinstallationreceipt;storage_identity.hpp/cpp160 bindsone directory+statefile,notreceiptfile ortrustedinitializer. TASK231 onlyacquiresfixeddirectory. Noexistingreceiptcodec.
+- Trigger: Actual232codecaccepted,butnoinstallationfile/DPAPI/persistence. Inspected225StorageIdentity nativeallocation/noimpersonation/fixedstate/onewrite-flush-readback andcurrentverifiednonce. Receiptmustnotacceptarbitrarypublicclaimasinstallationcontext.
 - Constraints:
-  - Sevenlistednative/CMake/docs paths;noexistingidentityformat/refactor/hostlink/fileI/O/remote/SCM/activation. Old20sourcecheckpoint and19sourceSYSTEMQA/UNKNOWN/72289/72296/rawcorpuspreserved. Newnativecontext23 distinct.
+  - Nineenumeratednative/CMake/docs paths;noold160format/cryptoalgorithmrefactor,hostlink/remote/SCM/productiondirectory/networkactivation. Newnativecontext26;old23/20/19snapshotsandUNKNOWN/72289/72296 preserved.
 - Planned Scope:
-  - Required Now: Smallfixedpurposecodec,notgenericserialization. Canonical184bytes with16domain/version/initial-completion claim,nonce32,canonicalNTserviceSID32,root/state/receipt24each,publicSHA25632. Prefix152hash;LE64volume andopaque16byteIDs,nonce/SIDcopiedbytes. Distinctsame-volumeIDs required,zeroopaquevolume/nonce/filebytes permittedwhendistinct. SIDformatrevision1/count6/NTauthority5/firstRID80checkedfrombytes,notuntrustednativepointer casts orauthprefix. ActualCryptHashCertificate2 SHA256existingmatureOSAPI,nocustomcrypto. Encode/decode returnerror andleavecalleroutputunchangeduntilallcheckscomplete. Decodeexact184/nobackwardfallback/strictdomainversionphase/digestandcontextdomains. IndependentPythonhashlib-knownvector,boundedtruncations/extra/mutations/rehashedsemanticnegatives/unchangedoutputtests,relatednativeCTest. Codeccontainsnohandles/files/DPAPI/cleanup/permissionchanges. Newformatexplicitlyinactive,notoldidentitymigration. Three docs recordlayout,initialcommitdataclaimnotproof,andremainingprotectedfile/DPAPI/actualSD/object/currentinitializer/faultrequirements.
-  - Deferred: Dedicatedreceiptfileexclusivecreate/existing-only/actualprotectedSD/DPAPI/write-flush-readback,bootstrap/runtimecomposition,service/installeridentity,crash/restart/rollback/recovery/IPC/fullclient. No mechanicalparseorpublicdigestauthorizesuse.
-  - What READY Will Cover: Threecodec/testfiles,standaloneCMake andthree docs;source-only/fixture-only checks withactualnativehash,boundedpuredatafixtures,oldinputs/docs/secrets/index/localcommit.
+  - Required Now: NewStorageInstallation classownsalloriginalnativeoutputs/crypto/file/tokenwithsameexplicitoneattemptretirementpatternas225. Fixedleafinstallation,FILE_CREATEorFILE_OPEN/sync/nondirectory/nofollow/exclusive,noadopt/truncate/delete/retry/pathargument. Createacceptsonlylivewritten_verifiedStorageIdentity,openonlyliveverifiedstate;addnarrowstateverified_directory/receipt_dataaccessorsusingoriginalcontextreobservationandcurrentreceiptmetadata. Returndataonly,notownership. Callerretainsstate/directoryaliveandadmitsactualfileSDthroughborrowedhandlebeforedataI/O,matching225callerpolicyboundary. ReceiptderivedfromverifiedstateSID/nonce+actualroot/state/receiptIDs,notclientpayload;recheckedbeforeI/O. Plain184codecunchanged. DPAPIcurrentuser/UIforbidden;entropy120=purpose16/SID32/threeIDs72,distinct24bytefileheader/cipherlength/reserved0/exactEOF,maxcipher16384. Onefullwrite/flush/originalreadback;runtimeexistingonlystrictdecodeandexpectedcontext. Unknownnativeoutputs/releasespreservestrongreferences;writeunknownremainsbusinessunknownafterknownresourceclose. No destructorcleanup/secondAEAD/OSkeydeletion. LocalcurrentusernativeSDfixtureexplicitlynotSYSTEMpolicy:actualwrite/reopen/context/privateSD/exclusive/missing/cipherandsemanticdamage,readonlystatecannotbootstrap,closedstateandactualselfimpersonationrefuse,ownedrefs/corpus/cleanupobserved. RelatednativeCTest,pinnedbuild,source/diff/oldinputguards/docs/review/localcommit.
+  - Deferred: Fixedserviceauthentication/actual218productionSDand224ProgramFilescomposition/trustedinstallerauthorization,actualSYSTEMnewprocessreceiptread,operationjournal/IPC/rollback/crash/disk-flushfault/restart/fullclientactivation. NoCP/codec/DPAPIsuccessaloneauthorizesinstallationorrecovery.
+  - What READY Will Cover: Newthreefilecomponent,identityheader/cppboundedaccessors,CMake/threedocs;source-only/fixture-onlylocalnativechecks,no remoterun.
 - Options Considered:
-  - Option A: Relabeloldidentityrecordascompletedinstallationreceipt;rejected becauseitomitsreceiptobjectbindingandinitializationcontextandwouldoverstateevidence.
-  - Option B: Specificfixedreceiptcodecfirst,thenprotectednativepersistence/compositioninseparateverifiedscope;selected.
-  - Option C: Genericrecordframework/refactoroldDPAPIoraddsecondcryptosystem;rejectedasunsupportedcostandchangesfrozenbehavior.
+  - Option A: AcceptarbitraryInstallationReceiptDatapassedbycalleraspersistencecontext;rejectedbecausecopyableclaimisnotverifiedliveidentity.
+  - Option B: TypedverifiedStorageIdentityreferenceandoriginalcontextrechecks,newfixedreceiptfileusing225lifecyclepattern;selected.
+  - Option C: Refactoroldidentityintoagenericcrypto/fileframeworkorchangeold160format;rejectedasunnecessaryfrozenbehaviorrisk.
 - Decision:
-  - Chosen option: B,specific184-byte canonical installation-receipt data codec withnativeSHA256andindependentknownvector,withoutpersistenceorauthority.
-  - Decision reason: Directlyimplementsplannedencodingboundarywithoutconflatingcurrentidentityevidencewithdurableinstalleradmission.
-  - Rejected options: Parser-as-authentication,uncheckedSIDpointerreads,host-endianstructmemcpy,extraarbitrarycapacity,newcrypto,implicitoldformatadoption.
-  - Unverified items: Nativehash/vectorandsemanticnegativebehavioruntiltests;allprotected-file/DPAPI/initializer/faultintegrationremainsunverified.
+  - Chosen option: B,typedverifiedidentity-bound fixedinstallationreceiptfile withnativecurrentuserDPAPIandstrict184codec/context,explicitnativeownershipandlocalrealtests.
+  - Decision reason: Directlyfillsplannedpersistencecomponentwithouttakingservice/installeradmissionauthorityorrewritingacceptedidentityformat.
+  - Rejected options: Payload-as-capability,BOOLascryptoapproval,livefiletruncation/unknownretry,PATH/fallback/LOCAL_MACHINE,nativehandleautocleanup,newcryptoormanualkeymanagement.
+  - Unverified items: ActuallocalDPAPI/file/negative/lifecycleuntiltests;SYSTEM/installer/fault/restartandrecoveryremainunverified.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected storage_identity.cpp canonical160/currentuserDPAPI/context anddocs/windows-owner-state.md installer/runtime/separatereceiptrequirement. Noexistingproductreceiptimplementationorprovenancedataavailableforautomaticreuse.
-    - Why selected path is better under current constraints: Twoexplicitfunctionsandfixedlayout,ratherthanrefactoringexistingidentityorpretendingdataaloneprovesinstallation.
-    - Not-proven-optimal boundary: Internalencodingchoice184isexactsumoffrozenfields,notuserrequirementormaximumjournalcapacity. Nativepersistence/receiptlifecyclewillneedactualevidence.
+    - Alternatives checked: Verify storage_identity.cpp registeredOUTPUT/NativeUnknown/oneWriteFlushRead,storage_receipt.cpp184codecandTASK223installer-runtime boundary. Existingidentitydoesnotexposecompletecurrentreceiptcontext;twoaccessorsavoidtrustingpublicSID/nonce/IDs.
+    - Why selected path is better under current constraints: Dedicatedfixedclassandnarrowverifiedcontextaccessors,notgeneralcallbacksoroldformatrefactor.
+    - Not-proven-optimal boundary: CalleractualSD/service/initializeradmissionstillrequired;typedstateprovesonlyitsverifieddataandcurrentoriginalobjectcontext,notproductionownership.
 - Verification Plan:
-  - source-only: Exactscope/old20nativeandfrozen19QA/hostgateunchanged/layoutendian/callerboundary/format/docs/secrets/index.
-  - fixture-only: IndependenthashlibknownvectorvsactualnativeSHA256,exactlength/hash/rehashedsemanticnegatives/outputunchangedandrelatedCTest;noDPAPI/file/remoteacceptance.
-- Required User Input: none;plannedinternalstoreencodingwithinexistingauthorization.
+  - source-only: Fixedschema/context/layout/oldformats/sourceboundaries/nativeoutputandclosepaths/format/old23-20-19/hostgate/docs/secrets/index.
+  - fixture-only: ActualcurrentuserDPAPI/write-flush-read/reopen/negativecontexts/exclusivity/actualSDandselfimpersonation/ownedresourcesandcorpus/relatedCTest,noSYSTEMorphysicalfaultclaim.
+- Required User Input: none;plannedstorecomponentwithinexistingauthorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278491,6 +1278492,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-231 | MB4 fixed native owner directory | Create-only/open-existing original parent and retained native results | Missing/collision/concurrent/renamedparent/pin | No SD-policy orinstallation authority | Inspected root/state gap | Explicit caller lifetime | Single boundedcall | No fallback/delete/repair | Local owneduserfixture only | No credentials | Actual native/regression/cleanup | SYSTEM/installer pending | source-only;fixture-only |
 
 | REQ-232 | MB4 planned separate installationreceipt encoding | Exact184/nonce/SID/threeIDs/SHA256 | Short/extra/hash/rehashedbadsemantics/outputunchanged | Dataonly/nopersistenceorauthority | TASK223 andidentitygap | FixedCPU/memory | No arbitrarycapacity | No handle/file/authsideeffects | Nativehash/purefixtures | No secretlogging | Independentvector/negative/CTest | DPAPI/installer/faultpending | source-only;fixture-only |
+
+| REQ-233 | MB4 protectedinstallationreceiptfile | Typedverifiedstate/context/184/DPAPI/onewriteflushread | Missing/corrupt/context/closedstate/impersonation | Explicitnativeownership,nopayload-as-authority | 225pattern/232codec/TASK223 | Originalstate-rootretained | Fixed16384/120/24 | No fallback/retry/delete | LocalcurrentuserSDnotSYSTEM | No secrets/logging/argv | Actualnative/negative/cleanup/CTest | SYSTEM/installer/faultpending | source-only;fixture-only |
 
 ## Master Backlog
 
@@ -1279527,6 +1279530,8 @@ TASK230 implements REQ227 follow-up and REQ230 in new QA files only. Preserve or
 TASK231 adds fixed MaskProxyOwner directory acquisition toexistingrootmodule. Internalnamespace matchesfixedserviceidentity,not arbitraryuserpath. Create_storage_owner_directory andopen_storage_owner_directory shareprivatehelper butfixeddispositionsCREATE/OPEN,neverOPEN_IF. Originalparent native219admission,explicitvalidnativeSD/DACL oncreate,alloutputsregisteredbeforecall. Directorysynch/OPEN_REPARSE,READWRITEsharing/noDELETE;createADD_FILE/openomits it;notprincipalcapabilityisolation. Resultcreated/opened/refused/uncertain retainsallnativeoutputs,neverclose/delete/retry/adopt. Actual returnedobject/SD/service/ancestor/installationreceiptadmission requiredbeforeuse. StandalonelocaluserSD fixture ismechanicalonly andnamesfixedleafundernewownedtestparent;allthreadsjoined/refsretired/ownedobjectsabsent. Existingrootancestorandidentity algorithms/hostlinkstayunchanged. RootCMake/Pythonpackagingunaffected;newstandalonetesttarget. Historical19sourceQA/images remainfrozen;new20sourcecontext separate. SYSTEMrootcomposition/installerreceipt/journal/IPC/recoveryfuture.
 
 TASK232 fixed184byterecord:offset0domain14ASCII MPOWNERINSTALL plusversion1 andinitialCompleteClaim1;nonceoffset16length32,canonicalserviceSIDoffset48length32,rootIDoffset80,stateIDoffset104,receiptIDoffset128(eachLE64volume+opaque16fileID),SHA256prefix152atoffset152length32. SamevolumeandpairwisedistinctIDs,canonicalSIDformatonly,nozeroopaquevalueban. Encode/decode calleroutputunchangedonfailure,nountrustednativeSIDcasts;actualOSCryptHashCertificate2andexistingcrypt32link. Dataclaimonly,notauth/provenance/monotonicity/oldwriterdeath. Separateprotectedreceiptfile/DPAPI/flush/existing-only/runtimeadmissionfuture;oldidentity160unchanged,noformatmigration. Twofixedfunctionsnotgenericframework,threefiles+standaloneCMake+threedocs,new23nativecontext,old20/19evidencefrozen.
+
+TASK233 fixedinstallationleaf,typedStorageIdentityliveverifiedsource,createonlywritten_verified/openonlyvalidrecord. Newidentityverified_directorygetterborrowandreceipt_data(receiptH) deriveSID/nonceandcurrentoriginaldirectory/state/receiptIDsaftercontextreobservation;dataonlynotownership. StateanddirectoryoutliveReceiptclose. ActualSDcallerbeforecommit/verifylike225. Plain184unchanged;entropy120 purposeMPOWNERRECEIPT/version1/reserved0+SID32+3IDs24. Fileheader24 purposeMPRECEIPTFILE/version1/reserved0,cipherlengthLE32/reserved0,opaque1to16384/exactEOF. Preownedoutputs2/currentuserDPAPIUI_FORBIDDEN,strictcanonicaldecodeandexpectedcontext;onewrite/flush/readback,uncertainwrites/nativeoutputs/releasesnoretryandnorecoveryauthority. No rngnewgeneration-receiptreusesverifiedinstallationnonce. No crypto refactor/old160change. Originalnativefile/token/memoryexplicitretirementandwipe,resourcecloseisnotbusinesssuccess. LocalcurrentuseractualSD/DPAPI/negative/exclusive/context/impersonation/corpus/cleanup/relatedCTestonly;new26sources/old23-20-19preserved. SYSTEM/trustedinstaller/rootcomposition/faulttestsnext.
 ## Implementation Plan
 
 
@@ -1338066,3 +1338071,33 @@ Done Criteria:
 Planned Verification:
 - source-only: Exactlayout/API/old20andfrozen19/hostgate/format/docs/secrets/index.
 - fixture-only: NativeSHA256vsindependentvector/strictdatacases/relatedCTest,noremote/persistentreceiptclaim.
+
+### TASK-233: Add protected native installation-receipt file
+Covers: REQ-233
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/storage_installation.hpp
+- clients/desktop/windows_service/storage_installation.cpp
+- clients/desktop/windows_service/storage_installation_test.cpp
+- clients/desktop/windows_service/storage_identity.hpp
+- clients/desktop/windows_service/storage_identity.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-owner-state.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+Execution Details:
+- Newfixedreceiptclass/test/typedcurrentidentitycontextaccessors/CMake/threedocs. RealcurrentuserDPAPI/privatefilesystem/negative-lifetime-andcleanupchecks plusrelatedCTest,pinnedbuild/oldinputguards/review/secrets/index/localcommit. ActualSYSTEM/installer/hostactivationnotclaimed.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify storage_identity.cpp strongnativeoutputs/currentuserDPAPI/onewrite-flush-readback/explicitclose andstorage_receipt.cpp184codec. Twoidentityaccessorsavoidpublicclaim-as-contextwithoutgeneralframeworkoroldformatrefactor.
+- Assumption Handling: Verify liveverifiedstate/currentoriginalmetadataonly,calleractualSD/service/root/installeradmissionseparate. Createonlywrittenstate/runtimeexistingonly,nozero-sizeorcryptoBOOLfallback. CurrentuserfixtureisnotSYSTEM.
+- Scope Boundary: Verify TASK-233 REQ-233 ninelistedfiles/new26context,old160/23-20-19frozenQA/UNKNOWNpreserved. No hostlink/remote/SCM/productionroot/reboot/WFP/publicactivation/push.
+- Real Path / Mock Policy: Test actualdisk/nativecrypto/SD/privatefile/reopen/exclusive/impersonation/context/corruption/cleanup;negativepayloadfixtureslabeled,notmockcrypto orphysicalfaultacceptance.
+- Regression Surface: Test stateclosed/unverified/readonlycreate/missingexisting/concurrentopens/cipher-and-semanticcorruption/contextcopy/actualthreadtokenbeforeacquire-and-I/O;callerstate lifetime andoriginalreceipt IDs rechecked;relatednativeCTests.
+- Security/Safety Notes: Verify preregisterednativeoutputs/knownallocationandlengthseparate,UIforbiddencurrentuser/noMACHINE,strict184/120/24/exactEOF/finitebounds,onewriteflushread;unknownresultsretain/noautoclose orcleanupauthority. Credentialsnotneeded.
+- Shortcut Risk Check: Verify no clientclaimfactory/truncate/overwrite-on-unknown/retry/oldkeydeletion orbool-as-auth. No unrelatedrefactor/newcrypto andnoSystem/installerclaimfromlocaltests.
+- Reviewer Must Verify: Verify Implementation Quality Contract in same-agent review and obvious better alternative:typedliveidentity-boundfixedclass versusarbitrarypayload/genericframework/oldformatrewrite. Actualnegative/lifetime/cleanupandhonestSYSTEM-faultlimitsmustbeexplicit.
+Done Criteria:
+- Fixedclass/contextaccessors/localactualDPAPIandmeaningfulnegative/lifetime/cleanup/relatedCTestpassorboundedfailurepreserved;docs/secrets/index/review/localcommit. SYSTEM/installer/fault/recoverypending.
+Planned Verification:
+- source-only: ExactAPI/schema/context/nativeoutputs/lifecycle/oldformats/old23-20-19/hostgate/format/docs/secrets/index.
+- fixture-only: LocalactualcurrentuserSD-DPAPI/filecommit/reopen/exclusive/context/corruption/impersonation/cleanup/relatedCTest,noremoteorfaultclaim.

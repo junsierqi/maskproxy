@@ -2,6 +2,7 @@
 
 #include "storage_create.hpp"
 #include "storage_object.hpp"
+#include "storage_receipt.hpp"
 
 #include <wincrypt.h>
 #include <winternl.h>
@@ -48,6 +49,11 @@ public:
   bool valid_record() const noexcept;
   HANDLE file() const noexcept;
   std::optional<std::array<BYTE, 32>> nonce() const noexcept;
+  // Borrowed original context from a verified record only. These observations
+  // do not authenticate a service/initializer or authorize installation/recovery.
+  // Caller retains this identity and its original directory through receipt I/O.
+  HANDLE verified_directory() const noexcept;
+  std::optional<InstallationReceiptData> receipt_data(HANDLE original_receipt) const noexcept;
   DWORD ciphertext_bytes() const noexcept { return ciphertext_bytes_; }
   LONG native_status() const noexcept { return native_status_; }
   ULONG crypto_calls() const noexcept { return crypto_calls_; }

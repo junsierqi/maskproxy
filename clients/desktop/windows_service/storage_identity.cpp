@@ -347,6 +347,39 @@ std::optional<std::array<BYTE, 32>> StorageIdentity::nonce() const noexcept {
   return valid_record() ? std::optional(nonce_) : std::nullopt;
 }
 
+HANDLE StorageIdentity::verified_directory() const noexcept {
+  if (!valid_record())
+    return nullptr;
+  auto current = entropy_;
+  return !context(directory_, file_, current) && current == entropy_ ? directory_ : nullptr;
+}
+
+std::optional<InstallationReceiptData>
+StorageIdentity::receipt_data(HANDLE original_receipt) const noexcept {
+  if (!verified_directory())
+    return std::nullopt;
+  const auto observed = observe_storage_object(original_receipt, StorageObjectKind::file);
+  if (!observed.identity)
+    return std::nullopt;
+  InstallationReceiptData data;
+  data.nonce = nonce_;
+  std::copy_n(entropy_.begin() + 16, 32, data.service_sid.begin());
+  const auto read_id = [](const BYTE* bytes) {
+    StorageObjectIdentity id;
+    for (unsigned index = 0; index < 8; ++index)
+      id.volume |= static_cast<ULONGLONG>(bytes[index]) << (8 * index);
+    std::copy_n(bytes + 8, 16, id.file.begin());
+    return id;
+  };
+  data.root = read_id(entropy_.data() + 48);
+  data.state = read_id(entropy_.data() + 72);
+  data.receipt = *observed.identity;
+  if (data.receipt.volume != data.root.volume || data.receipt == data.root ||
+      data.receipt == data.state)
+    return std::nullopt;
+  return data;
+}
+
 bool StorageIdentity::close() noexcept {
   if (closed_) {
     return true;

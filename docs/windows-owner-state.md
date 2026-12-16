@@ -1,5 +1,7 @@
 # Windows 持久所有者：状态存储接线决定
 
+TASK233 adds an inactive [protected installation-receipt file](windows-owner-state.md#task233-protected-installation-receipt-file-component): verified-state context,current-user DPAPI/one-write-flush-readback,27 local refusals and9 related CTests. New native context26;SYSTEM/installer/fault/recovery integration remains pending. Old UNKNOWN and raw evidence are preserved.
+
 TASK232 adds an inactive [canonical installation-receipt data codec](windows-owner-state.md#task232-canonical-installation-receipt-data-codec): fixed184 bytes,independent SHA256 vector,427 refusals and8 related CTests. New native context23;no persistent receipt,DPAPI or installer/recovery admission. Historical evidence and UNKNOWN remain preserved.
 
 TASK231 adds inactive [fixed owner-directory acquisition](windows-owner-state.md#task231-fixed-owner-directory-acquisition-component): separate create-only/existing-only calls,20 actual local cases and7 related CTests. New native context20; historical19-source SYSTEM evidence remains frozen. Production root admission,installer receipt and recovery remain pending;old UNKNOWN stays protected.
@@ -526,3 +528,54 @@ ctest --test-dir build/windows-owner-task232 -C Release -R "^storage_receipt$" -
 The independent public fixture and full build/test evidence are preserved in build/task232-plan and build/windows-owner-task232. New source belongs only to the existing standalone Windows storage library/test entry; root CMake, Python/Web/package ownership and existing identity format remain unchanged. TASK217/227 UNKNOWN,117 old protections, WFP72289/72296 and all previous raw failures are retained. No remote test or production directory was created.
 
 Next: implement the dedicated protected receipt-file lifecycle and current-user SYSTEM DPAPI binding, then compose it with actual ancestor/directory/state admission. Bootstrap must create exclusively, commit state before publishing a completed receipt and preserve unknown writes; runtime must open existing only and reject missing/corrupt/mismatched state or receipt. Actual object/SD/service/initializer evidence, writes/flush/readback, partial/crash/retry/replay tests and original writer/Job retirement remain required before any operational journal, recovery or client activation. A parsed184-byte claim alone is insufficient.
+
+
+## TASK233: protected installation-receipt file component
+
+TASK233 / REQ-233 adds inactive StorageInstallation for the fixed installation receipt file. It uses the unchanged184-byte codec and the existing225 native output/write/flush/readback ownership pattern. StorageIdentity gains only verified_directory() and receipt_data(original_receipt) accessors; its160-byte format, existing DPAPI behavior and original methods are unchanged. The standalone native context is now26 files. Historical23/20/19-source inputs, SYSTEM evidence and all UNKNOWN remain separate and preserved. The production service host/public Windows gate is unchanged.
+
+The file API accepts a live StorageIdentity reference, not arbitrary copyable receipt data. create() requires written_verified identity; open_existing() requires a verified live identity and never initializes a missing receipt. The directory getter reobserves the original directory/state context. receipt_data() additionally observes the original receipt file, rejects state/directory aliases, and derives nonce, SID and three distinct same-volume identities from the verified record/current handles. These are context observations, not service authentication or installer/cleanup authority. The caller must retain the identity and its original directory until receipt close and must separately admit original ancestors/service/initializer and actual218 descriptors.
+
+create/open_existing acquire only. **Before commit/verify the caller must inspect the actual receipt file SD through file()**, matching the existing identity component's admission boundary. The create descriptor must be a complete trusted native allocation with a present non-null/non-defaulted DACL. The class does not accept serialized security descriptors, policy booleans or callbacks. Native file operations use one fixed-leaf FILE_CREATE or FILE_OPEN, synchronous/non-directory/no-reparse processing and exclusive data sharing; no pathname argument, OPEN_IF, truncation, delete or retry exists in the product class.
+
+The protected envelope is distinct from state160:
+
+| Field | Fixed representation |
+| --- | --- |
+| Plaintext | Canonical184-byte installation receipt |
+| DPAPI entropy |120 bytes:16-byte MPOWNERRECEIPT/version1/reserved0 domain,32 SID bytes and three24-byte identities |
+| File prefix |16 bytes: MPRECEIPTFILE/version1/two reserved zeros |
+| File header | Prefix plus little-endian32 ciphertext length and reserved32 zero,24 bytes total |
+| Ciphertext | Actual current-user DPAPI result,1..16384 bytes, exact file EOF |
+
+No new installation nonce or key is generated: the receipt binds the verified identity's nonce. DPAPI uses current-user/UI-forbidden mode, with no LOCAL_MACHINE/prompt or manual OS-key management. Complete native output slots precede calls; success/pointer/allocation and supported lengths are checked separately. Plaintext must decode exactly and equal the current verified identity/object context; BOOL success alone never admits it. Public entropy/digest/SID syntax do not isolate other SYSTEM processes, authenticate a service, establish freshness or prevent rollback.
+
+commit permits one complete write, FlushFileBuffers and strict original-handle readback/unprotect. Partial writes, failed flush/readback and uncertain results retain write_unknown rather than retrying or replacing data. verify reads existing only. Actual thread impersonation is rejected at acquisition and before write/decrypt. Context is rechecked before I/O and before publishing read data; a closed identity cannot supply receipt context. close explicitly frees known native outputs, closes owned file/query-token handles once and wipes owned buffers; unknown outputs/releases stop retirement. It never closes the borrowed identity/directory. A successful resource close does not turn an unknown business commit into success or authorize cleanup/recovery.
+
+Actual local fixture evidence uses a fresh current-user protected directory/SD and real DPAPI, **not** the production SYSTEM/service-SID policy or ProgramFiles installer:
+
+| Verification | Observed result |
+| --- | --- |
+| Positive I/O | Real exclusive create, full write/flush/readback, new-object reopen and coupled existing-only runtime identity/receipt read |
+| Refusals |27: unverified/read-only/closed state, missing receipt, collision/live sharing, malformed envelopes, cross-context copy, repeated data calls and actual acquire/write/read impersonation |
+| Native-valid bad plaintext |6 actual successful DPAPI decryptions rejected for wrong nonce/root/SID, bad codec digest and183/185-byte plaintext; each native allocation freed |
+| Actual SD checks |28 successful current-user fixture owner/protected-DACL/exact-ACE checks before data operations |
+| Receipt resources |14 native crypto calls;12 outputs allocated/freed;26 original receipt/query-token handles closed |
+| State resources |9 native crypto calls and9 output frees; original state owners retired explicitly |
+| Fixture retirement |37 auxiliary handles and4 original directory handles closed;32 native metadata allocations and6 fixture crypto outputs freed;13 owned objects independently absent |
+| Preserved inputs |18 encrypted corpus files; actual baseline ciphertext406 bytes, not a format assumption |
+
+The14 crypto calls include two rejected decryptions that produced no allocation; the12 frees are not evidence of two leaked outputs. Native valid-plaintext refusal cases explicitly require a successful allocated output and its known free. Corpus files and original metadata IDs remain independently checked through controlled corruptions. Tests may replace only their newly owned fixture bytes and preserve each encrypted variant; this is not a product repair/recovery operation.
+
+Pinned MSVC14.36.32532/compiler19.36.32548.0/SDK10.0.22621.0 C++20 /W4 /WX static-runtime build, format/check and all9 related CTests pass. First coordinator29243 exited0 with22 refusals; its inputs, test executable/library, logs and16-input corpus were preserved before review. Review strengthened a read-only-state test so an existing-name collision could not hide a missing pre-native guard, and added repeated-operation/read-impersonation/183-185-byte decrypted-length cases. Reviewed coordinator7799 exited0;9 CTests passed in1.24 seconds with27 refusals. All command/log results are observed/closed. The old object reparse fixture still explicitly skips1314 without privilege enabling. Native write/flush/release failures, key loss and process/system crashes were not injected; no physical durability, SYSTEM reader or production installer acceptance is claimed.
+
+Reproduce with the same pinned standalone configure/build commands using build/windows-owner-task233, then:
+
+```powershell
+ctest --test-dir build/windows-owner-task233 -C Release --output-on-failure
+ctest --test-dir build/windows-owner-task233 -C Release -R "^storage_installation$" --output-on-failure -V
+```
+
+Raw evidence, both corpora and earlier compiled inputs remain under build/task233-plan and build/windows-owner-task233. Root CMake, Python/Web/package ownership, installed source142/SDK96/frozen98 and other protocol/accounting code are unchanged. TASK217/227 UNKNOWN,117 old protections and WFP72289/72296 are not adopted, retried or cleaned. No remote service or production directory was created in this component test.
+
+Next: a fresh versioned actual SYSTEM fixture must combine admitted OS ancestors, protected fixed directory/state/receipt and an independent reader, with original process/thread/whole-Job/SCM lifetime and metadata pins observed through cleanup. Then implement the trusted installer/runtime composition and native faults/replay before journal/IPC/full-client activation. The receipt class alone does not authenticate installation intent, prove original writer death, recover old UNKNOWN or make the product complete.
