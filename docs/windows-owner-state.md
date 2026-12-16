@@ -678,3 +678,5 @@ the old one-attempt guard, overwrite logs or rerun the old cohort. Actual remote
 three-case observer, original Jobs/logs/114 pins/six maps still require acceptance.
 REQ242 service installation is also pending;243/217/227 UNKNOWN and72289/72296
 remain protected. No production initializer, recovery or full client acceptance.
+
+TASK245 accepts the [fixed failure observer](windows-owner-installation.md#task245-actual-fixed-failure-observer-accepted): original coordinator29460exit0, three original Jobs/logs preserve success0/failure1/malformed0 before interpretation;114 pins/six guards and85 actual receipt mutations pass. SDK/product35 unchanged. This is fixture-only failure capture, not external cleanup or recovery authority; REQ242 service acceptance and production work remain open, all old UNKNOWN preserved.

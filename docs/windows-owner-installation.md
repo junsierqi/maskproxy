@@ -760,3 +760,48 @@ the old one-attempt guard, overwrite logs or rerun the old cohort. Actual remote
 three-case observer, original Jobs/logs/114 pins/six maps still require acceptance.
 REQ242 service installation is also pending;243/217/227 UNKNOWN and72289/72296
 remain protected. No production initializer, recovery or full client acceptance.
+
+
+## TASK245 actual fixed failure observer accepted
+
+Under existing REQ244, the new versioned caller checks the actual hostname/
+username dictionary contract before cohort creation or connection. Four local
+models, formatting/lint/parse and shared read-only preparation pass. The244
+native image, create/run worker and validators are byte-exact; no native rebuild,
+SDK change or product35 edit occurs. Old244's one-attempt guard still refuses.
+Its original preconnection failure and all243 historical UNKNOWN remain intact.
+
+Actual cohort task245-observer-ef0d440f4d completes on the primary Windows host.
+Original coordinator29460 exits0 and its log closes. Three original children
+4004/4800/7764 have observed approved boot, account SID, original birth and exact
+image; EOF and exits are respectively0/1/0. Each original Kernel Job closes with
+known exit/drain/termination. Natural-empty and normal-retirement are true for
+success and malformed-zero, false for the intentional exit1, as designed by
+the unchanged SDK. No saved PID is reopened.
+
+Each of the three exclusive logs records two actual writes, then flush/fsync/
+close and matching local readback hash. Downloaded bytes match exactly: success
+60 bytes, intentional failure83 and malformed30, including the waiting record.
+The labelled synthetic error13 and all four malformed payload bytes remain
+unchanged; neither is replaced with success or claimed as a WinAPI error.
+All three original Jobs and log writers retire before114 reverse-order input
+pin closes. Six before/after/finally Windows/Linux historical protection maps
+match. The independent same-agent audit rejects85 mutations of actual receipts,
+including false normal success for exit1, missing sync/close/hash, changed
+identity and premature/reordered pin release.
+
+The bounded evidence is fixture-only: this exact source-pinned native child has
+no SCM/WFP/DPAPI/network/application-state file/child-launch/privilege operations.
+Expected forced Kernel retirement proves only this fixture's resource scope;
+it never authorizes external service cleanup, WFP recovery or escrow refund.
+File sync/readback is not physical power-loss durability. REQ244's failure-
+capture prerequisite is accepted; REQ242 service inspection is still pending.
+
+Audit/source/build/raw hashes are preserved in task245-observer-audit.json and
+build/task245-plan/actual-review.json. All started coordinators have observed
+results and closed logs. The old244/243 failures are not retroactively accepted.
+Keep MaskProxyDisabledProbe242/root8d212cfb3d53/pins UNKNOWN,217/227 and72289/72296
+untouched. Next use a new isolated service namespace and persist exact native
+phase/error/SCM ownership and cleanup receipts before any business assertion.
+Trusted production installer/image/service/root authority, journal/IPC,
+write-flush-release faults, crash/replay, full clients and master scope stay open.

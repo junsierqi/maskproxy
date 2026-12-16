@@ -1278349,6 +1278349,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278401,28 +1278402,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: F243actualexit1 lost136nativebytesbeforeSDKnormal-exit gate. NeedcaptureprovenwithoutmoreSCMactivity. REQ244isuserfailure-evidenceobligationtechnicalfix,notnewproductfeature;REQ242remainsunaccepted.
+- Trigger: F244 caller dictionary used host, transport requires hostname; original13380 exited before connection. REQ244 actual observer still pending.
 - Constraints:
-  - Six newQA/docs paths,product35/SDK96 and242243failures immutable. NoSCM/WFP/DPAPI/network/appstate APIs inchild,no productSDKpredicatechanges oroldUNKNOWNquery/adopt/cleanup/reuse/reboot/backup/push.
+  - Four driver/docs files,244 source/build/worker/failure immutable; product35/SDK96/source142/package98 unchanged; no service or historical UNKNOWN operation.
 - Planned Scope:
-  - Required Now: FixedKernel-only stdout childsuccess0/failure1/malformed0,supervisor savesrawbeforeexit-normal/businessgates,actualoriginalKernel/file/pin lifecycle andsixguards.
-  - Deferred: Actualfreshserviceerror/SCMownershipacceptance,productioninitializer/image/package/root/IPCjournal/rollbackfaultcrash/fullclient;REQ242pending.
-  - What READY Will Cover: Three privateQA native/build/driver inputs andthree docs;strictpinnedbuild/localactualIO/models/oneprimary3caseobserver/receiptnegatives/review/localcommit.
+  - Required Now: New245driver freezes244partial/source/build/raw; exact hostname/username schema checked before cohort/network. Execute unchanged three-case no-external-state fixture once through original SDK.
+  - Deferred: REQ242 service actual acceptance and production installer/image/root/IPC/journal/crash/fullclient/master remaining scope.
+  - What READY Will Cover: Newdriver andthree docs; shared pure preparation, exact context-shape negatives; actual3Jobs/logs114pins6maps, receipt audit and local commit.
 - Options Considered:
-  - A safe fixedno-external-state child selected overanotherSCMexperiment orchangingSDKnormal_job_closed toaccept1.
+  - A Small versioned caller selected over editing/rerunning frozen244 or rebuilding unchanged C++.
 - Decision:
-  - Chosen option: Persist everystdoutchunk toexclusivenewrawfile beforeinterpretation;fullrawinreceiptalsohexbound. Then originalEOF/exit/KernelJob/explicitlogflush-fsync-close proveonlyscopedfixture retirement;parsebusinesslast.
-  - Decision reason: Reproducesbothnormal-exitandsemanticfailure gateswithno persistentexternalobject risk;testsexactfailureobserver ratherthanall-success fixture.
-  - Rejected options: Assertionrelaxation/exit1asnormal0,forcedJobimpliesSCMcleanup,manipulatingold243namespace orreusingunconfirmedserviceimage,discardingrawonmalformeddata,largeframeworkrefactor.
-  - Unverified items: Actual3caseobserver/kernelretirement/logpersistence/114pins6guards untilrun;fileflush/readbacknotpowerlossdurability. SDK natural-zero predicate unchanged.
+  - Chosen option: Reuse immutable244 remote body with explicit new245 target/cohort and newdriver-bound preparation; immutable worker/validators/native reused without monkeypatching oldmodule. Validate context schema before cohort.
+  - Decision reason: Corrects caller contract and preserves first failure and one-attempt guard. Read actual connect source; no guessed field names.
+  - Rejected options: Drop guard, overwrite failure, mutate oldmodule globals, change SDK normal predicate, rebuild native, create service before observer proven.
+  - Unverified items: Actual remote child/raw log/Kernel/pin lifecycle still unaccepted; local evidence not remote evidence.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected file vpn_process_windows.py _drain_job/normal_job_closed intentionalexit0gate,qa_task242_service_inspection.py run_source latebusiness/failurehandler omission andtask243actualpartial/raw136lost. NativeWindowsProcess originalidentity/Job/drain unchanged.
-    - Why selected path is better under current constraints: Smallfixedchild withstdio onlyandparentrawlogger,no SCMprivilegeornewstateowner needed. Nativebuildinputs separatefromdriver toavoidrebuildingunchangedC++whenmodelschange.
-    - Not-proven-optimal boundary: Expectedfailurereceipts proveobserver/natural-vs-forcedKernelbehavior onlyforthissource,notpermissiontoreleaseactiveexternalresourceorrefundescrow. Old243historicalUNKNOWN remainsquarantined.
+    - Alternatives checked: Verify inspected file qa_task71_package.py connect requires hostname/username; qa_task244_failure_observer.py actual remote entry,prepare_attempt,log-before-gates and fixed noexternalstate source; task244-observer-partial.json zero SSH/RPC/native.
+    - Why selected path is better under current constraints: One driver-only scope fixes exact execution mistake, reuses tested source and native bytes, adds real context-shape preflight without framework.
+    - Not-proven-optimal boundary: Forced Kernel retirement accepted only fixed noexternalstate fixture, never external SCM/WFP or financial cleanup. File fsync/readback is not powerloss durability.
 - Verification Plan:
-  - source-only: childnoexternal-appstate source/imports/fixedmodes;rawsave-before-gates/knownloggerlifetime/SDKpredicateunchanged/caps/frozen35-old242243-UNKNOWN/formatlint/docssecretsindex.
-  - fixture-only: Actuallocalchildbyte-exactIO/exit0-1-malformed,models/gate-receiptcounterexamples,onefreshprimary3originalJobs/filelogs/114pins6guards andactualmutationaudit;finiteoriginalresultsorboundedUNKNOWN.
-- Required User Input: none;authorizedfailureevidencefix/noservicechanges.
+  - source-only: Immutable244 originalsource/build/log/partial,product35/source142/SDK96/pkg98; explicit real context schema/sharedprepare,unchanged worker,caps/formatlint/docs/secrets/index.
+  - fixture-only: Pure prepare and nonsecret context-shape negatives; oneprimary3actual original Jobs/rawlogs114pins6guards; actual receipt negatives and download hashes orboundedfailure diagnosis.
+- Required User Input: none; authorized prerequisite repair within existingREQ244.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279586,6 +1279587,8 @@ TASK242 threeprivateQAinputs:newfixedMaskProxyDisabledProbe242 neverstartedservi
 TASK243 driver-only repair underexistingREQ242. Newqa243 immutablehashof242partial/preflight/oldsource3/nativebuild/originallog;facts()includesactualtransportrecord plusoriginal242facts/build/source/own243hash. Sharedprepare_attempt executesallrealreadonlypre-networkpreconditions andactualsignature/bindingchecks plusnativebuildparity;realremote_source replacesexactoldfrozen/transport/keyaccess blockwithsameprepare_attempt call. Preflightcallsexactfunctionandassertsno cohort/targetdircreated,no networkcalls bysourcecheck. No old242modulemutation orrebuild/failedentryrerun. New243cohortdriver record preserves242nativeMaskProxyDisabledProbe242/image/worker t242-scmUUID prefix because0nativeactions in242;CreateService stillexclusive/collisionrefusal. Worker/native/parser2productcompiledinputsexact/no NativeAPIchange;newtypeddriverbindinghash notcredential. Sameordinary114derivedSDKpins/6maps/15s90s/262144image-16Koutput-256MiBreserve. Oneprimaryattempt originalcoordinator/nativeservicehandles/STOPPED0PID/Deleteabsence/Job/pins/guards untilresultorUNKNOWN. Recordobservationcomplete/componentpositive separately,actualstrictpositiveonlymatchingSD/APIcounterexamples;knowncleanupnotpermission. No production/Systeminit/packageimageRootactivation/rollbackfault/crash/fullclientacceptance. Preserveallfailedrawmaterial,docsreviewlocalcommit.
 
 TASK244 fixedKernel-onlyexitprobe:ReadFileSTDIN/WriteFileSTDOUT/fixed3modes(success0JSON,failure1validintentionalerrorJSON,malformed0fixedinvalidbytes),no services/WFP/DPAPI/network/appstate/files/children/privilegeAPIs;staticCRT C++20strictpinnedtargetonly. Separatecompileinputs(nativeCpp/CMake/compilerSDK)fromdriverfrozenfacts,no needlessnative rebuildafterPythonmodel edits. ParentworkeroriginalSDK NativeWindowsProcess/Job identity,approvedcontext/SDK96/source142/pkg98/native35 exact. FreshprivateRoot t244-observeUUID/exclusive3rawfiles preownedbeforechild;eachstdoutchunk copiedmemoryandfile+flushbeforecontrol/gates;EOF thenobservedexit thenoriginalchild.close/originalJobreceipt;explicitrawflush/fsync/close/readbackhash beforebusinessparse. FixedNoExternalChildSource permits expectedexit1forcedKernelclosedreceipt (closed/exitconfirmed/drained/terminated/exit1) while normal_job_closed mustremainfalse;successandmalformedexit0 normaltrue. Thislimitedfixturebranch nevergeneralizestoexternalSCM/WFP/journal/budgetcleanup anddoesnotchangeSDKpredicate. Allraw/stdout/log/errorfacts recordedbeforeoptionalJSONinterpret,malformedasdata statusnotdropped. Original3Jobs+3ownedlogwriters before114reverseinputpins;6oldmaps. Preserve244ownedrawfiles/metadata/SFTPreadback,newversionedcohortonce;allold242243source/build/partialandunknownMaskProxyDisabledProbe242/root preservedno queryorcleanup. Typedstrictnative/outer/boot/source/size/logger/Job/pin/receiptvalidation pluslocalactualIO andremoteaudit. No productionrecovery/durability/fullclientclaim;REQ242SCMpositivepending. Rawflush-fsyncreadbacknotphysicalpowerlossproof.
+
+TASK245 versioned caller under REQ244, no new requirement. Preserve244 firstpartial/coordinator13380/no SSH fact/exact four-file cohort/nativebuild/driver and worker hashes. facts freezes all plus245ownsource and actual transport; prepare_attempt pure read-only one245attempt and actualbinding. Reuse inspected244remote definition only via controlled trusted local compile with explicit namespace, replace oneprepare call and context-shape validation beforecohort,245target/cohort only. Source-pinned244 worker creates fresh244UUID, notoldfailed244cohort; original3Jobs/exclusive rawlogs/114pins6guards/256MiB15s90s16K262144caps untouched. Nonsecret schema helper requires exact Windows85/test andLinux99/root hostname/username/password-fields, validates real input before cohort; no credential logging/files. Models inspect real transport source guard and test schema without network. Actual original results orboundeddiagnosis; forcedKernel scoped-only,not servicecleanup. No oldmodulemutation/native rebuild/SDK change orhistorical UNKNOWN ops. Docs accurately distinguish local/actual fixtures and production incomplete.
 ## Implementation Plan
 
 
@@ -1338478,3 +1338481,28 @@ Done Criteria:
 Planned Verification:
 - source-only: noexternal-appstatechild/imports/raw-before-gates/preownedslots/SDKexact/buildinputseparation/frozen35/oldUNKNOWN/formatlint/docssecretsindex/caps.
 - fixture-only: localactual3modeIO/exitmodels/receiptnegatives;onefreshprimary3originalJobs/3rawlogfiles114pins6guards/actualmutationaudit andfiniteoriginalresults.
+
+### TASK-245: Accept fixed failure observer through versioned caller
+Covers: REQ-244
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task245_observer_primary.py
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- Freeze244failedsource/raw/build and reuseimmutable stdio-only native/worker. New245driver validates exact real hostname schema beforecohort,sharedpureprepare. Oneprimary3cases/originalJobs/logs114pins6guards/actualnegativeaudit/docsreviewlocalcommit;no newproduct ornative changes.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected file qa_task244_failure_observer.py remote/prepare/source/rawlogger and qa_task71_package.py connect hostname schema; task244partial actual0connections. Reuseimmutableworker/build/parsers, originalSDK unchanged.
+- Assumption Handling: Verify actual hostname-username field contract with nonsecret shape helper before cohort/network. Signature binding alone insufficient. Three-case fixture has no external appstate, forceclose notnormalzero orSCMcleanup.
+- Scope Boundary: Verify TASK-245 REQ-244 four files only, no newproduct requirement/native edit/build orold244mutation. Preserve everyfailed artifact/oldUNKNOWN; no SCM/WFP/DPAPI/state/network child operation, no reboot/push.
+- Real Path / Mock Policy: Test shared pureprepare and context-shape refusal before network; actualprimary uses original installedSDK/immutable actualnative. Synthetic receipt mutations labelled fixture; no errorfabrication orremoteevidence frommodels.
+- Regression Surface: Test missing/wrong/extra contextkeys and fixedhostusername/sourcecontract; immutable244image/worker/failedsource/log; strict actual3case receipts/114pin trace/6maps and originalcaller result.
+- Security/Safety Notes: Verify no credentials incode/docs/log/processargs; memory/stdinonly, exacthosts. Preownedrawfiles/children known beforeinputpin release. Unknown retain/no savedPID reopen oroldnamespace cleanup.
+- Shortcut Risk Check: Verify unchangedSDK normal_job_closed falsefor1; no blanketallow-nonzero orbudgetrefund. Do notdisable244guard or rebindsource. Reuseimagewithoutunnecessarynativebuild; actualinput schema is samehelpertested.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious better alternative: smallversioned caller vsnative rebuild/refactor. Same-agent review/scope boundary; actual log hashes/close/EOF/Kernel/pins, not production durable/service acceptance.
+Done Criteria:
+- Actual observer accepted only alloriginal lifecycle/raw/log/pin/6guard receipts match, otherwiseboundedrecordedfailure. Old244/243UNKNOWN exact; local checks/review/docs/localcommit. REQ242service pending.
+Planned Verification:
+- source-only: immutable244/product35/source142/SDK96/pkg98/sharedprepare/contextschema/worker/caps/formatlint/docssecretsindex.
+- fixture-only: actual purepreparation/context-shape negatives,onefreshprimary3originalJobs/rawlogs/114pins6guards, actualreceiptn egatives anddownloadedhashes;finiteexit/diagnosis.
