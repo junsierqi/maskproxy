@@ -1,5 +1,7 @@
 # 开发与验证
 
+TASK230 accepts a [fresh independent SYSTEM reader fixture](windows-owner-state.md#task230-independent-system-reader-fixture-accepted): exact private nonce proof, whole original Job empty, SCM/object cleanup,117 pins and6 old snapshots. REQ-227 independent-reader evidence is complete in this new scope; old227/217 UNKNOWN remains protected. Production owner,installer,restart and recovery remain pending.
+
 TASK229 completes [primary ordinary Job-accounting observations](windows-owner-state.md#task229-primary-ordinary-job-observations-complete) with immutable228 image reuse, a transient second member, known native/outer Job closure,114 pins and6 old snapshots. REQ-227 SYSTEM reader/recovery remains pending; all old UNKNOWN scopes are preserved.
 
 TASK228 has [actual local Job-accounting observations](windows-owner-state.md#task228-local-job-observations-primary-run-still-pending), including a transient second member and known final resource closure. The primary coordinator failed before RPC; REQ-228 and independent-reader acceptance remain pending. Old UNKNOWN scopes stay protected.

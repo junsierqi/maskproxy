@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 fresh SYSTEM independent reader with evidence-based whole-Job retirement next
-- Next gate: REQ228ordinarydiagnosticcomplete;REQ227independentSystemproof/lifetime stillrequired before installer/journal/IPC/recovery
+- Current focus: MB4 production protected store integration after accepted fresh independentSYSTEM component
+- Next gate: FreshindependentSYSTEMreaderfixturecomplete;productioninstaller-rootadmission/ownershipreceipt/journal/IPC/restart/recovery remainrequired
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-229 REQ-228 REQ-229 requirements/acceptance matrix/Controlled Exploration B/four-file qualitycontract. Actual227rpc API and228failure/local trace show precise coordinator repair. Newdriver reusesimmutable228 image/scripts/schema andfreshUUID;source/signature preflight andseparatebuilder/currentdriver provenance,notoldmodulemutation orrecompile. Actualprimary/originalresourceevidence required;REQ227pending. Same-agent executor. | REQ-228, REQ-229 |
-| Implementer | Implemented TASK-229 REQ-228 REQ-229 four scoped coordinator/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1136-20261216102001 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1136-20261216102208. Newversioneddriver usesactualtransport.rpc/callable-signature-sourcechecks beforeconnect,oldcaps andfreshUUID. Importsunchanged228native/create/run/schema,nevercallsbrokenremote/mutatesoldmodules/rebindsbuild. Separatecurrent229sourcehashandoriginal228builder/image/local/partial/failure hashes. Byteexact228scripts/currentt228runtimeprefixcontract reused withfreshUUID,localartifacttask229prefix.No data/pathtransformation ornativecompile/localrerun. Actualprimarycomplete;three targeted docs. Ordinarygatedpatches/hostinterception host-required,same-agent executor. | REQ-228, REQ-229 |
-| Validator | Validated TASK-229 REQ-228 REQ-229 source-only:lint/format/parse/3actualAPI-signature-source/immutablecontractmodels pluscompleteoutermodel/15negativecases all0;19productinputs/oldSDK/frozen227-228/transportsourceexact/148doclinks/MB1to3exact. fixture-only:cohorttask229-job-bb3133f73b original3900exit0/logclosed;approvedprimaryoriginalworkeridentity/image/birth/UserSID/EOF/exit0/outerJob emptydrainedclosed before114pins inexactreverseorder;6oldmapsmatch. Native5queriesTRUE/error0/raw48:initial0,0,0;created1,1,0;attrs1,1,0;exitheld2,1,0;handlesclosed2,1,0(total,active,limit-terminated),sameaslocal. Originalnativeprocess/threadexit0,4bytepipeproof/EOF/6parenthandles/Jobclosed/finalsuccessfulPIDlist0. DifferenttransientJobmemberobserved,imageidentityunconfirmed/no savedPIDopen.48actualreceiptmutations rejected/originalauditsession59171exit0. RawRPC1592bytes. No SystemDPAPI/nonce/restart/recovery/productionacceptance;REQ227pending and217/227UNKNOWN preserved. No original228source/localrecord rewritten. | REQ-228, REQ-229 |
-| Reviewer | Reviewed TASK-229 REQ-228 REQ-229 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:thinnewversionedcoordinatorreusingimmutable228contracts/image versuseditingoldsource-proof/monkeypatchtransport/recompilingunchangedCpp. Actualrpc API/sig/sourcepreflight beforeconnect resolvesconfirmedfailurewithoutchangingnativealgorithm orcaps. Reusingoriginalapprovedt228prefixwithfreshUUID isexplicitcontract,notdatarewriting/oldcohortreplay;current229driverandoriginalbuilderhashes separate. Actualprimarysamecumulative1to2/transientdifferentPID confirmsgroup-lifetimechecksneeded,notleader-onlycompletion;memberimage/original227counterunconfirmed. QueryBool/raw/valuebindingandindependentPIDlistempty checked;alloriginalnative/outerJob/EOF/pins/guards mappedtoreceipts. Resourcefactsbeforestrictbusinessparse avoids228/227preemptionpattern;no finitefakeproof.AcceptanceisordinarydiagnosticREQ228only,notSystemreader/journal/installer/rollback/securityclearance. FrozenTask228partial/Task227UNKNOWN/old217/72289/72296 remainunchanged,neverreclaimbyPID/name/newnormaldata. NewSystemscope mustinstrumentactualqueryandwholeJobmembershipbeforeindependentreadacceptance. Three docs sufficient/no unrelatedmodulemoves ordependencyframework. | REQ-228, REQ-229 |
+| Planner | Planned TASK-230 implementation plan for REQ-227 and REQ-230 in plan revision1141 after concretechosenoption correction andbacklogsync. Requirements acceptance matrix/Controlled Exploration B/ten-file Implementation Quality Contract. Actual227 source and229 traces support fresh SYSTEM whole Job telemetry andstrictproof;preserveoldUNKNOWN. No planchangeafterREADY;earlierplannerwasforpreviousrevision1140 andcurrentrevisionrolebindingisrecordedexplicitlybeforeimplementer. Same-agent executor,actualresultrequired. | REQ-227, REQ-230 |
+| Implementer | Implemented TASK-230 REQ-227 REQ-230 ten scoped QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1141-20261216104429 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1141-20261216104531. New seven-input dedicated230 fixture preserves227 and19productnative/SDK. Original child process/thread exits observed then handles closed;accounting and current PID list status/error/counts captured before checks,whole original Job active0/listempty before96byte private nonce proof/EOF. Cumulative total diagnostic,notfixed1. Twelve telemetry DWORDs extend private proof320bytes. Actor rawEOF/process/Job collected before strict business parse,owned rawfile preserved,SDK closure policy unchanged. Actual RPC callable/signature checked beforeconnect. Three docs record actual scope/negative proof/limits. All new native activity monitored;no oldUNKNOWN adoption orproductionactivation. Host-required ordinary edits;same-agent executor. | REQ-227, REQ-230 |
+| Validator | Validated TASK-230 REQ-227 REQ-230 source-only:pinned MSVC14.36.32532 SDK10.0.22621.0 C11/C++20 staticCRT W4WX build0,lint/autoformat/parse0,native19/old227source-artifacts/SDK/MB1to3byteexact/151links. fixture-only:9existingmodels/11querynegatives/4alloweddynamicdiagnostics/3actorcollection-orderfixtures,7actual local grammar87;actual primary task230-storage-34648682f7 original29116exit0/logclosed. ActualSYSTEM child1848 exits0/private96nonceproof+EOF;originalprocess-threadHclosed beforewholeJobpolls,2accounting+2membershipqueries successful error0,finalTotal2Active0Terminated0/list0,extra_member_observed1 identityunconfirmed. Fourparentpipe/inheritedH/twochildinheritedH/Jobclosed;originalroot/store/metadatapins keptuntilknownproof,7actualobjectSDchecks/3crypto3free/2dataH,3objectsremoved/absent. OriginalSCM1660natural50/startthread0/duplicate1073/oneDelete/specificabsence1060/allrefsclose;3workerJobsbefore117reversepins/6oldmaps. Actual132receiptmutationsrefused(originalauditor48492exit0observed),rawRPC2413bytes. Pre-native schemaKeyError/format/newline checking failures preserved,neverremote successes. Old217/227UNKNOWNretained;no restart/rollback/production installer/IPC/recoveryclaim. | REQ-227, REQ-230 |
+| Reviewer | Reviewed TASK-230 REQ-227 REQ-230 Implementation Quality Contract in same-agent review,no independent security clearance. Considered obvious better alternative:smallnewversionedlifecyclecorrectionusingactual229evidence versus editing227 frozenproof or ignoringwholeJob. Process/threadoriginalcompletionandgroupretirement remain separate;closeoriginalrefs afterobservedexits,queryBOOL/error/countersbeforeassertion,requireactive0ANDsuccessfulassigned/listed0,holdmetadata/rootpins untilstrictnonce/EOF. No count1premise,skippedquery,limitraise,forcedcleanup,storedPIDopen orcredentialfallback. ActualSystemTotal2/extramember confirmsordinaryevidence relevance butdoesnotidentifyhelper orpreciseold227cause. Parser permitsdiagnostic variation whilemustrejectfailedqueries/nonemptyJob/wrongproof;132actualmutations andactualownedcleanup/117pins/6maps reviewed. Collector preserves rawEOF/lifecyclebeforestrictbusinessparser;3sourcefixtures verifyorderonly,notfault-recoveryacceptance. CopiedQA source isversionedprivate controlledacceptance pattern,product19unchanged;no newgenericframework orspeculativedirectoryrefactor. Three docs sufficient/oldbytesexact;old227partialand217UNKNOWN remain protected. REQ227 independentreader evidence accepted onlynewscope;productionstoreinstaller/journal/IPC/restart/fullVPNstillpending. | REQ-227, REQ-230 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21556,4 +21556,90 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK229 complete primary ordinary Job observations: ThinversionedcorrectRPCcoordinator/immutable228image-scripts-localproofreuse/actualprimary5stageJobmembershipandoriginalresourceevidence/three docs;REQ228primarypartcompleted; verified: source-only:APIcallable-signature-source/3models+15outernegatives/lint/format/parse/frozen19native-old227228/148links. fixture-only:original3900exit0/logclosed/cohortbb3133f73b/primary1to2like local/differenttransientmember/finalPIDlist0/process-thread0/pipeproof-EOF/native6H+Job/outerJobbefore114pins/6maps;48actualreceiptmutationsrejected/rawRPC1592bytes.Alltestcoordinatorscollected.No Systemreader/nonce/recovery/productionclaim.; gate: pass
 - Covers: REQ-228, REQ-229
+
+### 2026-12-16T10:43:02+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1136-20261216104302: new-related-scope TASK230 fresh SYSTEM independent reader with observed whole Job lifecycle
+
+### 2026-12-16T10:43:02+00:00 - requirement-add
+
+- Detail: REQ-230: MB4 complete REQ227 independent SYSTEM identity read in one fresh dedicated fixture. Preserve227 UNKNOWN; use original Job membership and accounting observations instead of unsupported cumulative process count equality, recording query success/errors/counts before assertions. Keep original root/store/metadata pins through whole Job retirement and exact private nonce proof/EOF. Collect actor lifecycle before strict data parsing; no unknown cleanup authority. Source/negative/actual primary and original coordinator/SCM/Jobs/pins/oldmaps evidence required. Production owner,installer,restart and recovery remain pending.
+- Covers: REQ-230
+
+### 2026-12-16T10:43:07+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T10:43:33+00:00 - role-planner
+
+- Detail: Planned TASK-230 implementation plan for REQ-227 and REQ-230,requirements acceptance matrix and Controlled Exploration B,ten-file Implementation Quality Contract. Actual227 source and229 traces support fresh SYSTEM whole Job telemetry and strict proof. Preserve old UNKNOWN;same-agent executor.
+- Covers: REQ-227, REQ-230
+
+### 2026-12-16T10:44:27+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T10:44:29+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1141-20261216104429
+
+### 2026-12-16T10:44:30+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-230; ready_output=continuous-hardening-r1141-20261216104429
+
+### 2026-12-16T10:45:29+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1141-20261216104529 for TASK-230
+
+### 2026-12-16T10:45:30+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1141-20261216104530: agent owns TASK-230
+
+### 2026-12-16T10:45:31+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1141-20261216104531 for TASK-230
+
+### 2026-12-16T11:01:25+00:00 - role-planner
+
+- Detail: Planned TASK-230 implementation plan for REQ-227 and REQ-230 in plan revision1141 after concretechosenoption correction andbacklogsync. Requirements acceptance matrix/Controlled Exploration B/ten-file Implementation Quality Contract. Actual227 source and229 traces support fresh SYSTEM whole Job telemetry andstrictproof;preserveoldUNKNOWN. No planchangeafterREADY;earlierplannerwasforpreviousrevision1140 andcurrentrevisionrolebindingisrecordedexplicitlybeforeimplementer. Same-agent executor,actualresultrequired.
+- Covers: REQ-227, REQ-230
+
+### 2026-12-16T11:02:03+00:00 - role-implementer
+
+- Detail: Implemented TASK-230 REQ-227 REQ-230 ten scoped QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1141-20261216104429 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1141-20261216104531. New seven-input dedicated230 fixture preserves227 and19productnative/SDK. Original child process/thread exits observed then handles closed;accounting and current PID list status/error/counts captured before checks,whole original Job active0/listempty before96byte private nonce proof/EOF. Cumulative total diagnostic,notfixed1. Twelve telemetry DWORDs extend private proof320bytes. Actor rawEOF/process/Job collected before strict business parse,owned rawfile preserved,SDK closure policy unchanged. Actual RPC callable/signature checked beforeconnect. Three docs record actual scope/negative proof/limits. All new native activity monitored;no oldUNKNOWN adoption orproductionactivation. Host-required ordinary edits;same-agent executor.
+- Covers: REQ-227, REQ-230
+
+### 2026-12-16T11:02:04+00:00 - role-validator
+
+- Detail: Validated TASK-230 REQ-227 REQ-230 source-only:pinned MSVC14.36.32532 SDK10.0.22621.0 C11/C++20 staticCRT W4WX build0,lint/autoformat/parse0,native19/old227source-artifacts/SDK/MB1to3byteexact/151links. fixture-only:9existingmodels/11querynegatives/4alloweddynamicdiagnostics/3actorcollection-orderfixtures,7actual local grammar87;actual primary task230-storage-34648682f7 original29116exit0/logclosed. ActualSYSTEM child1848 exits0/private96nonceproof+EOF;originalprocess-threadHclosed beforewholeJobpolls,2accounting+2membershipqueries successful error0,finalTotal2Active0Terminated0/list0,extra_member_observed1 identityunconfirmed. Fourparentpipe/inheritedH/twochildinheritedH/Jobclosed;originalroot/store/metadatapins keptuntilknownproof,7actualobjectSDchecks/3crypto3free/2dataH,3objectsremoved/absent. OriginalSCM1660natural50/startthread0/duplicate1073/oneDelete/specificabsence1060/allrefsclose;3workerJobsbefore117reversepins/6oldmaps. Actual132receiptmutationsrefused(originalauditor48492exit0observed),rawRPC2413bytes. Pre-native schemaKeyError/format/newline checking failures preserved,neverremote successes. Old217/227UNKNOWNretained;no restart/rollback/production installer/IPC/recoveryclaim.
+- Covers: REQ-227, REQ-230
+
+### 2026-12-16T11:02:05+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-230 REQ-227 REQ-230 Implementation Quality Contract in same-agent review,no independent security clearance. Considered obvious better alternative:smallnewversionedlifecyclecorrectionusingactual229evidence versus editing227 frozenproof or ignoringwholeJob. Process/threadoriginalcompletionandgroupretirement remain separate;closeoriginalrefs afterobservedexits,queryBOOL/error/countersbeforeassertion,requireactive0ANDsuccessfulassigned/listed0,holdmetadata/rootpins untilstrictnonce/EOF. No count1premise,skippedquery,limitraise,forcedcleanup,storedPIDopen orcredentialfallback. ActualSystemTotal2/extramember confirmsordinaryevidence relevance butdoesnotidentifyhelper orpreciseold227cause. Parser permitsdiagnostic variation whilemustrejectfailedqueries/nonemptyJob/wrongproof;132actualmutations andactualownedcleanup/117pins/6maps reviewed. Collector preserves rawEOF/lifecyclebeforestrictbusinessparser;3sourcefixtures verifyorderonly,notfault-recoveryacceptance. CopiedQA source isversionedprivate controlledacceptance pattern,product19unchanged;no newgenericframework orspeculativedirectoryrefactor. Three docs sufficient/oldbytesexact;old227partialand217UNKNOWN remain protected. REQ227 independentreader evidence accepted onlynewscope;productionstoreinstaller/journal/IPC/restart/fullVPNstillpending.
+- Covers: REQ-227, REQ-230
+
+### 2026-12-16T11:02:06+00:00 - record-I
+
+- Detail: I-230: ActualSYSTEMfreshreader reproducedcumulativeTotal2 and transientdifferentmember,thenactive0/currentPIDlist0. Originalleaderexit andTotalProcesses1 are notwholeJobretirementconditions. Releaseobservedoriginalprocess/threadrefs thenwaitoriginalJobwithbothquerysuccess/error/count telemetry,retainmetadata/rootuntilnonceproof+EOF. Failure-observationorderingmustcollectoriginalproducer lifecyclebeforestrictbusinessparse;threeexplicitfixtures verifythisorder. Pre-native metadata-schema assumption causedKeyErrorbeforeconnection;inspectactualdistinctrecords insteadofguessingprovenancefields. Manualformatcorrectionwasinsufficient;runactualformatter beforefreezingbuilder. Localtextmode changedgeneratedscriptnewline bytes;preserveoldcopy andwriteexactRPCsource separately,nofrozenevidence normalization. Planner gate requiredconcretechosenoption/hyphenatedREQandTASKreferences/backlogsyncafterrevision;fixedwithoutbypass. No skillfilesmodified/install ornewproductrequirementsinvented.
+- Covers: REQ-227, REQ-230
+
+## TASK230 accept fresh independent SYSTEM reader fixture (gate: pass)
+
+- Timestamp: 2026-12-16T11:02:06+00:00
+- Delivered: VersionedQAwholeoriginalJobretirement/querytelemetry/lifecyclebeforebusinessparse/strict320byteproof andactualSYSTEMnonce;three targeted docs;REQ227independentreader evidence completed onlynewscope
+- Verified: source-only:pinnedbuild/lint/format/parse/old19native-SDK-227sources/151links/MB1to3exact. fixture-only:9models+11querynegatives+4dynamicdiagnostics+3actororderfixtures+7grammar87;actualprimarycohort34648682f7 original29116exit0/logclosed,child1848private96proof/nonce/EOF/group2pollsTotal2Active0Term0/list0,SCM1660natural50/oneDelete/absence1060,3objectsabsent,3workerJobs+1nativeJobbefore117pins/6maps;132actualreceiptmutationsrefused,auditor48492exit0collected. OldUNKNOWNunchanged;no restart/productionrecoveryclaim.
+- Next: Inspect exactseven docs+ledgerpaths/secrets/index andlocalcommitTASK230,no privateQA/rawlogs/build stagedorpush. Then inspectactualnativeStorageRoot/StorageIdentity andTASK223 remainingstoreintegration before registeringsmallproductionroot/bootstrap-existing-only component. Installerfreshcreation versus runtimeexistingonly andownershipreceipt muststaydistinct;no automaticadoption/repair ofmissingorcorruptroot/state,operationjournal/IPC/recoverystillpending. Preserve217/227UNKNOWN/117oldprotections/72289/72296,no reboot/backuphostbypass. ContinueMB4 and establishedmasterbacklog,notclaimfullphase/productcompletion.
+- Covers: REQ-227, REQ-230
+
+### Verification - TASK230 accept fresh independent SYSTEM reader fixture (gate: pass)
+
+- Timestamp: 2026-12-16T11:02:06+00:00
+- Verified: source-only:pinnedbuild/lint/format/parse/old19native-SDK-227sources/151links/MB1to3exact. fixture-only:9models+11querynegatives+4dynamicdiagnostics+3actororderfixtures+7grammar87;actualprimarycohort34648682f7 original29116exit0/logclosed,child1848private96proof/nonce/EOF/group2pollsTotal2Active0Term0/list0,SCM1660natural50/oneDelete/absence1060,3objectsabsent,3workerJobs+1nativeJobbefore117pins/6maps;132actualreceiptmutationsrefused,auditor48492exit0collected. OldUNKNOWNunchanged;no restart/productionrecoveryclaim.
+- Covers: REQ-227, REQ-230
+
+### 2026-12-16T11:02:07+00:00 - checkpoint
+
+- Detail: TASK230 accept fresh independent SYSTEM reader fixture: VersionedQAwholeoriginalJobretirement/querytelemetry/lifecyclebeforebusinessparse/strict320byteproof andactualSYSTEMnonce;three targeted docs;REQ227independentreader evidence completed onlynewscope; verified: source-only:pinnedbuild/lint/format/parse/old19native-SDK-227sources/151links/MB1to3exact. fixture-only:9models+11querynegatives+4dynamicdiagnostics+3actororderfixtures+7grammar87;actualprimarycohort34648682f7 original29116exit0/logclosed,child1848private96proof/nonce/EOF/group2pollsTotal2Active0Term0/list0,SCM1660natural50/oneDelete/absence1060,3objectsabsent,3workerJobs+1nativeJobbefore117pins/6maps;132actualreceiptmutationsrefused,auditor48492exit0collected. OldUNKNOWNunchanged;no restart/productionrecoveryclaim.; gate: pass
+- Covers: REQ-227, REQ-230
 
