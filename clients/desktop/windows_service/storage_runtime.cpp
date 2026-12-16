@@ -26,6 +26,10 @@ DWORD StorageRuntime::admit(HANDLE original, StorageObjectKind kind, PSID sid,
   descriptor.known = descriptor.value != nullptr;
   if (!descriptor.known)
     return reject(ERROR_INVALID_SECURITY_DESCR);
+  // Preserve the bound used by the native reader this composition replaces.
+  if (!IsValidSecurityDescriptor(descriptor.value) ||
+      GetSecurityDescriptorLength(descriptor.value) > 8192)
+    return reject(ERROR_INVALID_SECURITY_DESCR);
   return storage_security_matches(descriptor.value, sid) ? ERROR_SUCCESS
                                                          : reject(ERROR_ACCESS_DENIED);
 }

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 fresh SYSTEM validation of existing-only reader
-- Next gate: Inactivecomponent/localnegativecheckpoint only;SYSTEMpositive andproductioninstaller-runtime-fault-recovery still required
+- Current focus: MB4 trusted installer initialization authority and production composition after actual reader fixture
+- Next gate: Actual SYSTEM existing-only reader component accepted;productioninstaller/service-root/fault-recovery and complete product remain required
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-236 implementation plan for REQ-236 existing MB4/REQ-235 runtime sequence, Controlled Exploration no-fork, acceptance matrix and seven-file Implementation Quality Contract. Direct private225233 composition with actual3SD-before-data/ordered release and no initializer, trusted caller service/root boundary. Plan local native negative9CTest regression/source checks and explicit separateSYSTEM positive fixture;no product activation. Same-agent execution mode,no separate supervisor assigned. | REQ-236 |
-| Implementer | Implemented TASK-236 REQ-236 seven native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1166-20261216132312 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1166-20261216132348. New inactive noncopy StorageRuntime/private225233 child owners,actual219object/218SD admission before eachfile data verify,three preowned native query slots,original coupled context and optionalrecord only admitted/current. Existing-only paths,no create/commit/repair/delete/securitywrite;outer service/image/224ancestors and borroweddirectory remain explicitcaller responsibilities. Receipt-before-state-beforeSD/tokenclose;unknownoutputs/releasesretain wholeowner,nodestructorretry. Native29/CMake standalone registration/localnegativeCTest/three docs. Existing25native files unchanged,oldCMake restoredbyteexact after removingregistration;no host/SDK/QA activation. Same-agent executor. | REQ-236 |
-| Validator | Validated TASK-236 REQ-236 source-only:review.py original exit0/141local links,25unchangednative+oldCMake restoration/current29source hashes,old142SDK96frozen98/prior230/227partial7inputsandartifacts unchanged,MB1to3historical andMB4active. Format-check/pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticCRT W4WX configure-build0. fixture-only:firstoriginal50905exit0/10CTest0/10refusals;reviewed16928exit0/12refusals/all10CTest;finaloriginalallcommands0/all10CTest1.10s. Actual12localrefusals includeSIDformat/wronghandles/currentuserSD/reducedREAD_CONTROL queryerror/realselfimpersonation. TwoSDqueries(oneallocatedsuccess/oneerrornull),oneknownfree,oneoriginaltokenclose,zerochilddataH/crypto,7fixtureHclosed/3objectsindependentlyabsent/sentinelsunchanged/borrowedHsurvive/revertknown. Originaldirectorytest2threadsjoined andoldreparseSKIP1314retained. ActualSYSTEM positive/nativeoutput-releasefaults/restart/installer remain unverified,not inferred. | REQ-236 |
-| Reviewer | Reviewed TASK-236 REQ-236 Implementation Quality Contract in same-agent review. Scopefits235existing-onlysequence;obvious better alternative check:directsmallprivatecomposition overexisting225233 avoidsrepeatedmanualcoupling andunnecessarygenericpolicyframework. Sourcecallorder219+218dir,stateopen+actualSDbeforeverify,receiptopen+actualSDbeforeverify,currentcoupledcontextbeforepublish;recordrechecksoriginalcontext,notcontinuousACLmonitoring/freshness/authentication. Shortcircuit receipt.close beforeidentity.close andunknownflagblock prevent parentretirement/retry;nativeSDerrornonnull retainedunknown,notfreedbasedonerroralone. Actuallocal12negativesproveearlyrefusal/resource/sentinelboundaries,notSystempositive;addedrealreducedREAD_CONTROL ratherthanmodeledqueryerror andindependent3objectabsence. No init/repair/ACLwrite/delete API,mutablechildexposure,callerboolean authorization oroldnamespaceadoption. Old26exceptCMake/142SDK96frozen98/privateoldQAandUNKNOWN exact. Firstsnapshotcopycoordinatorwasnotobservedbeforeedit andcaughteditedpreformattest;retainedasobserved,separatereconstructionmatchesfirstcoordinatorSHA2563646fef7b0071d423768fc79407383996f3402f3fe08fb10a3131d1d50803720 exactly,notclaimedoriginalcopy. Earlier10caseandreviewed12case logs/sourcehashes preserved;productimplementationunchanged. Allnewnativepositive/SYSTEM/faults/installer/rootserviceauth/IPC/journal/client remain nextacceptance,notfalsecompleted. | REQ-236 |
+| Planner | Planned TASK-237 implementation plan for REQ-237 existingMB4/REQ-236 actualSystemgap, Controlled Exploration no-fork, acceptance matrix and eleven-file Implementation Quality Contract. Preserveold8192manualSDboundinruntimecomponent,new29/16freeze/version3sevenQAinputs,3actualSD/2DPAPI/96privateproof/originalPI-Job-SCM-metadata117pins6maps. Planlocal10CTest/models/grammar/oneprimarynativeattempt/actualreceiptnegativeevidence. Same-agent execution,no separate supervisor assigned;no installer/network/oldcontext activation. | REQ-237 |
+| Implementer | Implemented TASK-237 REQ-237 elevenpaths under READY_TASK_OUTPUT_ID continuous-hardening-r1170-20261216133835 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1170-20261216133917. Onlyproductedit StorageRuntime validnativeSD/length<=8192 refusal before218,exactold236bytesrestoredbyremovingguard. New7privateQAinputs/freshMaskProxyStorageProbe237/UUIDanchor/29source16codeheaders/version3public400-private96. ChildusesprivateRuntime ratherthanmanualfilechecks;actual3SD/2decrypt resourcecounters checkedbeforeandafterclose/privatecouplednonce2cipherproof. Existing234originaltoken-image-birth-suspendedPI/atomicJob/HANDLE_LIST/wholeJob/metadata-noDELETEtransition/SCM/117pins6maps unchangedpattern,oldQAand26untouched. Three docs discloseactualscope/remainingwork,source142SDK96frozen98unchanged. Same-agent executor,host-required gates followed. | REQ-237 |
+| Validator | Validated TASK-237 REQ-237 source-only:review.pyoriginal8696exit0/143links/current29 andoneguardonly/old23426+23629archives/230/142SDK96frozen98/227partial7sourcesartifacts/history exact. PinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticCRT W4WX/local10CTest1.25s/format-lint-parse0,actor168448/storage187904 under262144caps. fixture-only:9models/22extraquery-cipher-versionnegatives/5diagnosticvariants/7actualrole87;actualprimarytask237-storage-a4da109f83 original24764exit0/logclosedSHA296c76edc0ae7c74af5f232fad15a37da46f09a9e33db950d9a1189d938add73. Child6236SystemenabledSID/token-image-birth/process-thread0,2successfulwholeJobqueriesTotal2Active0Term0/list0/extramember1identityunconfirmed;privateversion3prooffromactualreader3SDfrees/2DPAPI2frees2dataH/couplednonce-ciphercontext/EOF. Global6DPAPI6frees4dataH,parent9child3protectedSD+2ancestorSD,4objectsabsent/3meta3DELETE/noDELETE32transition,12pathdeny5. SCM6248natural50/startthreadretired/dupe1073/oneDelete/absence1060/allrefsclosed;3workerJobs+1nativeJobbefore117pins/6maps. Actualauditor4297exit0/170receiptmutationsrefused incloldversionpair. Alloriginallocalcoordinatorscommandsobserved;SKIP1314preserved.No productioninstaller/restart/fault/fullclientclaim. | REQ-237 |
+| Reviewer | Reviewed TASK-237 REQ-237 Implementation Quality Contract in same-agent review. Scopefits236missingactualpositive;obvious better alternative check:freshversionedQA/directRuntimeversusold234rebind/manualpositiveextrapolation. Runtimecompositionmustpreserveoldmanual8192SDbound;oneguardadditionreviewedbyte-exactwithold236source,notinventedobservedproductiondefect. Actualnativeprivate96receiverrequiresversion3/3SDmatches3frees/2DPAPI2frees2dataH andnonce-ciphercontext afteroriginalchild/thread/wholeJobempty;public400version3layoutunchangedanddoesnotaddSDDWORDs. Sourcepins+originalnativeproducer/proofchecks support3SDclaim,notindependentpubliccounterornegativeprivatefaultinjection. 170actualpublic/outermutationsrefuse,includingoldversion2same-lengthpair/unknownv4/queryfalse/liveJob/missingSCM-pins/aliases/contextflags. StoreoriginalNoDELETEpintransitionretainsknowncreation/privateparent/liveMeta/currentSD-ID/knownwriterretirement,notnameorIDauthority. Total2diagnostic/transientmemberimageunconfirmed,noPIDopens. Old234acceptedcontext26/old236guardlessarchive/142SDK96frozen98/allUNKNOWNandrawcorpora exact. No capincrease/SDKcopy/reboot/backupbypass/credentialfileargv/hostactivation;privateQAcontrolledcontextnotproductionhostileSystemisolation. Nativeoversizedoutput/release/write-flushfaults/crash/rollback/installer/service-image-rootauth/IPC/journal/client acceptanceexplicitlystillrequired. | REQ-237 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22112,4 +22112,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK236 add inactive existing-only runtime reader: Privatecoupledstate-receipt reader with actualdirectory/fileSD-before-data/originalcontext/orderedunknown-preserving retirement;3nativefiles/CMake/3docs,12actualnegativecases; verified: source-only:review.pyexit0/141links/current29/old25+restoredCMake/old142SDK96frozen98/230/227inputs-artifacts/history exact,strictformat/pinnedW4WXbuild0. fixture-only:all10CTestfinal1.10s/12localexactrefusals/2actualSDqueries1free/1querytokenclose/zerochildcrypto-dataH/7fixtureH/3independentabsences/sentinelsunchanged/revert/borrowedHsurvival. First10case/reviewed12case/finalalloriginalcoordinatorscommandsobserved0;oldreparseSKIP1314andallrawlogs/corpora preserved. Same-agentreview,notSYSTEMpositive/installer/fault/restart/productionruntimeacceptance.; gate: pass
 - Covers: REQ-236
+
+### 2026-12-16T13:38:27+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1166-20261216133827: new-related-scope TASK237 actual SYSTEM existing-only runtime reader integration
+
+### 2026-12-16T13:38:28+00:00 - requirement-add
+
+- Detail: REQ-237: MB4 actual fresh SYSTEM/SID existing-only StorageRuntime admission of original protected directory/state/installation receipt, preserving old8192 descriptor length refusal during manual-check replacement. Actual three child SD admissions/frees,2DPAPI/frees/data handles/private nonce-context proof;originalPI/thread/wholeJob/SCM/metadata-rootcleanup/117pins/6oldmaps observed. New29-source context/version3 QA only,old234acceptance andUNKNOWN unchanged;no installer/restart/operational-recovery claim.
+- Covers: REQ-237
+
+### 2026-12-16T13:38:32+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T13:38:33+00:00 - role-planner
+
+- Detail: Planned TASK-237 implementation plan for REQ-237 existingMB4/REQ-236 actualSystemgap, Controlled Exploration no-fork, acceptance matrix and eleven-file Implementation Quality Contract. Preserveold8192manualSDboundinruntimecomponent,new29/16freeze/version3sevenQAinputs,3actualSD/2DPAPI/96privateproof/originalPI-Job-SCM-metadata117pins6maps. Planlocal10CTest/models/grammar/oneprimarynativeattempt/actualreceiptnegativeevidence. Same-agent execution,no separate supervisor assigned;no installer/network/oldcontext activation.
+- Covers: REQ-237
+
+### 2026-12-16T13:38:35+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1170-20261216133835
+
+### 2026-12-16T13:38:36+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-237; ready_output=continuous-hardening-r1170-20261216133835
+
+### 2026-12-16T13:39:14+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1170-20261216133914 for TASK-237
+
+### 2026-12-16T13:39:16+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1170-20261216133916: agent owns TASK-237
+
+### 2026-12-16T13:39:17+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1170-20261216133917 for TASK-237
+
+### 2026-12-16T13:49:50+00:00 - role-implementer
+
+- Detail: Implemented TASK-237 REQ-237 elevenpaths under READY_TASK_OUTPUT_ID continuous-hardening-r1170-20261216133835 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1170-20261216133917. Onlyproductedit StorageRuntime validnativeSD/length<=8192 refusal before218,exactold236bytesrestoredbyremovingguard. New7privateQAinputs/freshMaskProxyStorageProbe237/UUIDanchor/29source16codeheaders/version3public400-private96. ChildusesprivateRuntime ratherthanmanualfilechecks;actual3SD/2decrypt resourcecounters checkedbeforeandafterclose/privatecouplednonce2cipherproof. Existing234originaltoken-image-birth-suspendedPI/atomicJob/HANDLE_LIST/wholeJob/metadata-noDELETEtransition/SCM/117pins6maps unchangedpattern,oldQAand26untouched. Three docs discloseactualscope/remainingwork,source142SDK96frozen98unchanged. Same-agent executor,host-required gates followed.
+- Covers: REQ-237
+
+### 2026-12-16T13:49:51+00:00 - role-validator
+
+- Detail: Validated TASK-237 REQ-237 source-only:review.pyoriginal8696exit0/143links/current29 andoneguardonly/old23426+23629archives/230/142SDK96frozen98/227partial7sourcesartifacts/history exact. PinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticCRT W4WX/local10CTest1.25s/format-lint-parse0,actor168448/storage187904 under262144caps. fixture-only:9models/22extraquery-cipher-versionnegatives/5diagnosticvariants/7actualrole87;actualprimarytask237-storage-a4da109f83 original24764exit0/logclosedSHA296c76edc0ae7c74af5f232fad15a37da46f09a9e33db950d9a1189d938add73. Child6236SystemenabledSID/token-image-birth/process-thread0,2successfulwholeJobqueriesTotal2Active0Term0/list0/extramember1identityunconfirmed;privateversion3prooffromactualreader3SDfrees/2DPAPI2frees2dataH/couplednonce-ciphercontext/EOF. Global6DPAPI6frees4dataH,parent9child3protectedSD+2ancestorSD,4objectsabsent/3meta3DELETE/noDELETE32transition,12pathdeny5. SCM6248natural50/startthreadretired/dupe1073/oneDelete/absence1060/allrefsclosed;3workerJobs+1nativeJobbefore117pins/6maps. Actualauditor4297exit0/170receiptmutationsrefused incloldversionpair. Alloriginallocalcoordinatorscommandsobserved;SKIP1314preserved.No productioninstaller/restart/fault/fullclientclaim.
+- Covers: REQ-237
+
+### 2026-12-16T13:49:51+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-237 REQ-237 Implementation Quality Contract in same-agent review. Scopefits236missingactualpositive;obvious better alternative check:freshversionedQA/directRuntimeversusold234rebind/manualpositiveextrapolation. Runtimecompositionmustpreserveoldmanual8192SDbound;oneguardadditionreviewedbyte-exactwithold236source,notinventedobservedproductiondefect. Actualnativeprivate96receiverrequiresversion3/3SDmatches3frees/2DPAPI2frees2dataH andnonce-ciphercontext afteroriginalchild/thread/wholeJobempty;public400version3layoutunchangedanddoesnotaddSDDWORDs. Sourcepins+originalnativeproducer/proofchecks support3SDclaim,notindependentpubliccounterornegativeprivatefaultinjection. 170actualpublic/outermutationsrefuse,includingoldversion2same-lengthpair/unknownv4/queryfalse/liveJob/missingSCM-pins/aliases/contextflags. StoreoriginalNoDELETEpintransitionretainsknowncreation/privateparent/liveMeta/currentSD-ID/knownwriterretirement,notnameorIDauthority. Total2diagnostic/transientmemberimageunconfirmed,noPIDopens. Old234acceptedcontext26/old236guardlessarchive/142SDK96frozen98/allUNKNOWNandrawcorpora exact. No capincrease/SDKcopy/reboot/backupbypass/credentialfileargv/hostactivation;privateQAcontrolledcontextnotproductionhostileSystemisolation. Nativeoversizedoutput/release/write-flushfaults/crash/rollback/installer/service-image-rootauth/IPC/journal/client acceptanceexplicitlystillrequired.
+- Covers: REQ-237
+
+### 2026-12-16T13:49:52+00:00 - record-I
+
+- Detail: I-237: Learning:when composition replaces manualnativechecks,preserveactualsizebound(8192)alongwithSDsemantics and order;do notsilentlydropitbecauseprivatechildownershidequerybuffers. Newfixtureversion3/private96actualRuntime3SDproofandpublic400sourcebindingseparateold234v2acceptance;no oldq.facts guardrelaxed/rebound. NativechildSDcountersstayinsideprivateproofvalidatedbyparent,notnewpublicDWORDs;documentprecise evidenceboundary. ActualJobTotal2/extramember1againnothelperidentity/old227cause. No newnativefailurethisnode;alloriginallocal/primary/auditorresultsclosed. No skillmodificationorinstallationvalidated/applied.
+- Covers: REQ-237
+
+## TASK237 accept SYSTEM existing-only reader fixture (gate: pass)
+
+- Timestamp: 2026-12-16T13:49:53+00:00
+- Delivered: Onebounded8192SDguard/sevennewprivate29sourceQAinputs/version3proofs/actualStorageRuntimeSystemindependentreader andthree docs;old234acceptance preserved
+- Verified: source-only:strictpinnedbuild/10CTest1.25s/format-lint-parse0/29sources16codeheaders/oneproductguardonly/old23426-23629archives/142SDK96frozen98/UNKNOWN exact/143links. fixture-only:9models+22negative+5diagnostic+7grammar87;actualprimarya4da109f83 original24764exit0/logclosed,child6236System-SID/private3SD/2DPAPI/proofEOF/originalprocess-thread0/wholeJob2successfulqueriesTotal2Active0/list0.6DPAPI6free4dataH/12protectedSD+2ancestorSD/4objectsabsent/meta3deleteH3/noDELETE32transition/12deny5;SCM6248natural50/threadretired/oneDelete/absence1060/3workerJobs+1nativeJobbefore117pins/6maps.170actualreceiptmutationsrejected,auditor4297exit0. Alloriginalcommandsobserved;no productioninstaller/restart/fault/fullclientacceptance.
+- Next: Inspect exacteight tracked product-docs-ledgerfiles plussevenprivateQA/secrets/index;focusedlocalTASK237commit,nopush/rawnotstaged. Then inspect standardWindowsInstaller actual privilege/session/transaction and custom-action host lifetime to establish explicitfreshinitializerauthority. Read existing235contract and actualinstalledMSItooling;plan boundednewfixturebeforemutations,do notinventProductCode/name-as-auth orusepublicinitflag. Need prove owned initializer/writer/children retire while preserving sharedWindowsInstaller services/unrelatedresources;never terminate orclaimownershipofsharedOSservices. Fixednewproductionnamespace/SCM-image-rootpermissions andexisting-onlyproductioncomposition remainpending.Noquery/adopt/deleteoldMaskProxyOwner217or227UNKNOWN;keep117oldprotections/72289/72296/no reboot/backupbypass. Nativewrite-flush-releasefaults/crash-replay/originalwriterproof/IPC-journal/fullnetwork-device-clientandremainingMBremainopen.
+- Covers: REQ-237
+
+### Verification - TASK237 accept SYSTEM existing-only reader fixture (gate: pass)
+
+- Timestamp: 2026-12-16T13:49:53+00:00
+- Verified: source-only:strictpinnedbuild/10CTest1.25s/format-lint-parse0/29sources16codeheaders/oneproductguardonly/old23426-23629archives/142SDK96frozen98/UNKNOWN exact/143links. fixture-only:9models+22negative+5diagnostic+7grammar87;actualprimarya4da109f83 original24764exit0/logclosed,child6236System-SID/private3SD/2DPAPI/proofEOF/originalprocess-thread0/wholeJob2successfulqueriesTotal2Active0/list0.6DPAPI6free4dataH/12protectedSD+2ancestorSD/4objectsabsent/meta3deleteH3/noDELETE32transition/12deny5;SCM6248natural50/threadretired/oneDelete/absence1060/3workerJobs+1nativeJobbefore117pins/6maps.170actualreceiptmutationsrejected,auditor4297exit0. Alloriginalcommandsobserved;no productioninstaller/restart/fault/fullclientacceptance.
+- Covers: REQ-237
+
+### 2026-12-16T13:49:53+00:00 - checkpoint
+
+- Detail: TASK237 accept SYSTEM existing-only reader fixture: Onebounded8192SDguard/sevennewprivate29sourceQAinputs/version3proofs/actualStorageRuntimeSystemindependentreader andthree docs;old234acceptance preserved; verified: source-only:strictpinnedbuild/10CTest1.25s/format-lint-parse0/29sources16codeheaders/oneproductguardonly/old23426-23629archives/142SDK96frozen98/UNKNOWN exact/143links. fixture-only:9models+22negative+5diagnostic+7grammar87;actualprimarya4da109f83 original24764exit0/logclosed,child6236System-SID/private3SD/2DPAPI/proofEOF/originalprocess-thread0/wholeJob2successfulqueriesTotal2Active0/list0.6DPAPI6free4dataH/12protectedSD+2ancestorSD/4objectsabsent/meta3deleteH3/noDELETE32transition/12deny5;SCM6248natural50/threadretired/oneDelete/absence1060/3workerJobs+1nativeJobbefore117pins/6maps.170actualreceiptmutationsrejected,auditor4297exit0. Alloriginalcommandsobserved;no productioninstaller/restart/fault/fullclientacceptance.; gate: pass
+- Covers: REQ-237
 

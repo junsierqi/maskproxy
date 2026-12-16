@@ -623,3 +623,5 @@ Next: implement the trusted production installer/runtime store composition, incl
 TASK235 defines the source/design-only [installer and runtime admission contract](windows-owner-installation.md): separate trusted fresh initialization and existing-only runtime, legacy namespace exclusion, and explicit unverified MSI/start/failure gates. No product source or host activation.
 
 TASK236 adds inactive [existing-only coupled runtime admission](windows-owner-installation.md#task236-inactive-existing-only-runtime-reader): private state/receipt owners and actual descriptor-before-data checks,12 local native refusals and10 related CTests pass. Native29;positive SYSTEM fixture and production service/installer remain pending. Historical inputs/UNKNOWN unchanged.
+
+TASK237 accepts a fresh [SYSTEM existing-only runtime reader fixture](windows-owner-installation.md#task237-system-existing-only-reader-fixture): actual private3SD/2decrypt proof,original wholeJob/SCM/metadata cleanup/117pins/6guards,170actual receipt corruptions refused. Native29 with preserved8192SD bound;installer/crash/production/fullclient remain pending,old234/UNKNOWN retained.

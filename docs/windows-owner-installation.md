@@ -239,3 +239,87 @@ activation, native release/output fault injection, crash/replay or full-client
 acceptance. Next use a fresh dedicated SYSTEM fixture to verify this reader on
 the admitted directory and real coupled state/receipt, with original child/Job,
 descriptor/DPAPI/SCM lifetime and old protection guards observed to completion.
+
+## TASK237: SYSTEM existing-only reader fixture
+
+TASK237 / REQ-237 adds fresh actual SYSTEM evidence for the inactive runtime
+reader. It does not rebind or rerun TASK234's accepted26-source context. New
+`MaskProxyStorageProbe237`, `t237-store` UUID input and protected `MaskProxyQA237`
+anchor use the current29-source context and16 product code/header inputs.
+Historical234/230/236 inputs, raw corpora and all UNKNOWN remain separate.
+
+The only product edit preserves the old manual child's8192-byte native descriptor
+bound in `StorageRuntime`, after successful/non-null native query and before218
+policy admission. Existing formats, primitives, CMake registration, inactive215
+host and source142/SDK96/frozen98 are unchanged. The old236 reader bytes remain
+archived; removing the bounded guard restores them exactly. This preserves the
+checker being replaced, not a claim that an oversized accepted production
+descriptor was observed. Native oversized-output/release faults were not injected.
+
+The parent uses the accepted234 original OS ancestor/directory/state/receipt
+creation pattern in a fresh isolated anchor. After both parent data owners close,
+an independently created suspended child is atomically assigned to the original
+Job with only its reduced original directory and private pipe inherited. Actual
+SYSTEM/enabled exact service SID, original image, token, birth and initial Job
+membership precede resume. In that authenticated fixture context the child calls
+the committed reader, whose private owners admit the directory and each file's
+actual object/SD before data verification.
+
+The child checks actual component counters before and after explicit retirement:
+three SD queries and three known frees, one state and one receipt decrypt/free,
+one state and one receipt data-handle close, and no impersonation query handle.
+It publishes its matching coupled nonce and two bounded actual ciphertext lengths
+only through the fixed private96-byte message. The parent requires message
+version3 and those exact counters after original process/thread retirement and
+successful whole-Job active0 and assigned/listed0 queries. Only then may it read
+the private proof/EOF and continue owned cleanup. The public400-byte proof also
+uses version3; its existing76 DWORD/four-ID layout remains unchanged. Child SD
+counters are validated in the native private-message receiver, not added as new
+public DWORDs or inferred from a model.
+
+Actual primary cohort: `task237-storage-a4da109f83`. Original coordinator24764
+exited0, its log descriptor closed, and the2449-byte native RPC receipt matches
+the decoded accepted result and frozen executed sources.
+
+| Actual fixture result | Observed evidence |
+| --- | --- |
+| Independent reader | Child6236 exits0; original token/image/birth/SID admitted; private version3 coupled proof/EOF accepted |
+| Whole Job | Two successful accounting and membership queries; final cumulative total2, active0, limit-terminated0, assigned/listed0 |
+| Transient member | One different member observed; image/origin remains unconfirmed, no saved PID opened |
+| SD/crypto | Nine parent and three child protected-object SD admissions/frees; two OS-ancestor SD admissions/frees separately; total six DPAPI calls/frees and four data handles closed |
+| Data/context | State and receipt written/read and matching nonce/context; actual ciphertext390/406 bytes, receipt plaintext184; lengths are observations, not format constants |
+| Original metadata/cleanup | Three live metadata pins and three DELETE handles retired; original no-delete-share store pin transition retains the private parent/current SD-ID/live metadata/known-writer evidence; four new objects independently absent |
+| Restricted actor |12 actual path access attempts denied5; this does not identify which individual ancestor/leaf ACE refused access |
+| SCM | Original service6248 naturally exits50; original start thread retired; duplicate create1073, one DeleteService, specific absence1060 and all original references closed |
+| Outer lifetime | Three worker Jobs and one native reader Job complete before117 reverse-order pins; six Windows/Linux protected snapshots match |
+| Negative evidence | Nine models,22 extra query/cipher/version negatives, five allowed diagnostic variants, seven actual local role refusals87;170 mutations of actual accepted receipts refused |
+
+Total Job process count is diagnostic. Query failure, missing membership evidence
+or a live/unconfirmed child is never treated as empty. The metadata transition
+retains the old proof obligations; names or saved IDs alone cannot authorize
+removal. No old service, WFP rule, UNKNOWN context or foreign resource was adopted.
+
+Pinned MSVC14.36.32532/compiler19.36.32548.0/SDK10.0.22621.0 C++20/static CRT
+`/W4 /WX`, native/Python format, lint, source parsing and10 local CTests pass;
+local CTest report1.25 seconds. The old reparse fixture still explicitly skips1314.
+Native QA actor/storage images are168448/187904 bytes, within the unchanged
+262144-byte per-image limit. RPC/stdout/raw-output bounds and256MiB reserve are
+unchanged. Every original local build/model/grammar/coordinator/auditor command
+has an observed exit; no test remains detached or awaiting a result.
+
+The new private `qa_task237_runtime_store.py` exposes bounded local build and
+model actions. Its already executed remote context must never be retried or
+rebound; a future native experiment needs a new registered context. Preserve
+`build/task237-plan`, the new native build directory and the full ignored cohort,
+including executed sources, original logs, raw receipts and all previous evidence.
+Credentials were stdin only. No reboot, alternate host, tool installation, SDK
+copy, production root or network activation occurred.
+
+This is same-agent source/fixture review of actual existing-only SYSTEM reading.
+The QA anchor adds an isolated level under ProgramFiles, and the SDK belongs to
+the approved controlled test context. Neither proves production installer
+authorization, hostile SYSTEM-peer isolation, freshness/rollback protection,
+crash/restart, physical durability or operational recovery. Installer authority,
+service/image/root composition, write/flush/release faults, original-writer
+retirement across crashes, journal/IPC and complete networking/device/client
+acceptance remain required. The MB/REQ/TASK master ledger stays authoritative.
