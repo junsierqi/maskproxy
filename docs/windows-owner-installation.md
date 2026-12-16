@@ -719,3 +719,44 @@ can retain the first actual native error/phase before interpretation. Keep the
 strict product policy, old failure evidence and quarantined namespace intact.
 Trusted production image/package/service/root initialization, faults/rollback/
 crash/replay, IPC/journal and all remaining master requirements stay open.
+
+
+## TASK244 partial: safe observer built; caller refused before connection
+
+REQ244 is a technical fix for F243's lost failure body, under the existing
+failure-evidence obligation. The new private fixed native fixture only reads
+and writes borrowed standard pipes. Success exits0 with valid JSON, intentional
+fixture failure exits1 with labelled synthetic error13, and malformed output
+exits0 with four fixed non-JSON bytes. It has no service, WFP, DPAPI, network,
+application-state file, child-launch or privilege operation. Product35, SDK96,
+source142 and frozen package98 remain exact.
+
+The supervisor saves each stdout chunk before checking normal exit or parsing
+business output. Original exclusive raw logs are pre-owned before children;
+flush/fsync/close and hash readback precede interpretation. Normal SDK retirement
+is still false for exit1. Forced Kernel closure may establish retirement only
+for this exact no-external-state fixture; it is never service/WFP/billing cleanup
+authority. File sync/readback is not a physical power-loss durability test.
+
+The pinned native build, four source/receipt models,57 generated invalid receipt
+cases, actual local three-mode byte-exact IO and seven invalid-argument refusals
+pass. The actual local private logger verifies two writes, sync, explicit close,
+hash readback and refusal of a second close. These are local/fixture evidence,
+not acceptance of the remote supervisor or service installation.
+
+The sole coordinator13380 exits1 and its log closes, before any host connection.
+The caller supplied the stdin context field host; the actual transport requires
+hostname, and its fixed-host guard refuses before creating an SSH client.
+There are zero SSH connections, RPC calls, uploads, native children, input pins
+or protection snapshots. Cohort task244-observer-5bc281df48 preserves exactly
+the executed driver, create/run scripts and empty guards map; no remote input
+file was generated. This is a caller execution mistake, not a native failure.
+task244-observer-partial.json and build/task244-plan/diagnosis.json preserve
+the original log/source/build/artifact hashes. No new native UNKNOWN is created.
+
+TASK244 remains partial. Next use a new versioned caller, the correct hostname
+contract, and the unchanged built fixture/worker in a fresh context. Do not reset
+the old one-attempt guard, overwrite logs or rerun the old cohort. Actual remote
+three-case observer, original Jobs/logs/114 pins/six maps still require acceptance.
+REQ242 service installation is also pending;243/217/227 UNKNOWN and72289/72296
+remain protected. No production initializer, recovery or full client acceptance.

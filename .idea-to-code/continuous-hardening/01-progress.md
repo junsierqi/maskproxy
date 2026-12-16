@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 safe failure observer raw capture before further service acceptance
-- Next gate: REQ242 partial: preparation fixed but native error/SCM lifetime unknown;new243 historical UNKNOWN preserved;first prove no-SCM failure observation
+- Current focus: MB4 safe failure observer actual acceptance
+- Next gate: REQ244 partial: local observer validated; caller refused before connection, real supervisor still pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-243 for REQ-242 requirements and acceptance matrix, driver-only controlled repair without a new product requirement. Controlled Exploration no-fork and four-file Implementation Quality Contract. New243 actual frozen transport/shared pure prepare called by real entry and preflight; immutable242 native image/build/failed source and original30904 pre-RPC diagnosis. No native edit/build or old module mutation. New243cohort/fresh242workerUUID, one primary actualSCMquery/knownJob114pins6guards/caps/receiptnegatives. Same-agent execution; strict product positive or bounded nonacceptance/UNKNOWN, full installer pending. | REQ-242 |
-| Implementer | Implemented TASK-243 REQ-242 four newdriver/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1196-20261216163701 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1196-20261216163728. Actualbinding innewfacts/sharedprepare_attempt realentryandpreflight;failed242source/build/image unchanged andno native rebuild/product35edit. New243cohort reusedimmutable242worker/image/freshroot. ActualprimaryFAILEDnativeexit1;boundedreadonlydiagnosis andthree docs recordnewhistoricalUNKNOWN,notnativeacceptance. Oldmodule/sourceguards notmutated. | REQ-242 |
-| Validator | Validated TASK-243 REQ-242 source-only:formatlintparse0/exactprepareexecuted/11models/sourceentrysameprepare/native35-old242-build-source-failure-logexact/155links. Actualcoordinator26176exit1/logclosed/cohorttask243-service-8e909c90c5. Originalnative1712approvedboot-owner-birth-image exits1/stdoutEOF136bytes;SDKclosed/exitconfirmed/jobdrained/terminatedtrue/exit1/naturalemptyfalse;0of114pincloses/no trace/4before-finallymapsmatch not6. Native136bodyomittedbyhandlerbeforenormalJobassert;error/phase/SCMcreate-Delete-close/SDunconfirmed. SDKsource deliberately skipnaturalemptyforexit1,forcedKernelJobclosednotSCMcleanupauthority. Separate readonly17516exit0/logclosed/currentOpenService1060/2ownmanagerrefsclosed/create-accessgranted;notoriginaltoken/deletionproof,UNKNOWNnotcleared. Alloriginallocalcommands/coordinatorsobserved,original243partialreceipt andboundeddiagnosis preserved.No actualservicepositive. | REQ-242 |
-| Reviewer | Reviewed TASK-243 REQ-242 Implementation Quality Contract in same-agent review. Scope and boundary review: Obvious better alternative forremainingfailure:safe no-SCM expected-failure observer validation savingraw BEFOREnormal-exit/business gates,insteadofmore freshserviceexperimentsorrelaxingnormal_job_closed. DriverpreparationrepairworkedactualRPC;nativefailurecauseunknownbecauseraw136discarded,notassumedSDKjobbug/SCMaccess/defaultSD/timeout. SDKexit1 intentionallyforcesdrain/closewhilewithholdingnormalzero-exitreceipt;ownKernelclosureflagsnotexternalSCMauthority. Later1060+2newrefcloses cannotretroacceptoriginalSCM/114pinclosure. KeepMaskProxyDisabledProbe242/root8d212cfb3d53/historical243UNKNOWN,noadopt/delete/reuse/savedPID. Native35/old242raw/source andold217227/7228972296 exact. ExtraReadonlysourceASTcheckedno mutating/savedPIDAPIs;zero helperchangescommitted. No production/Systeminit/tokenminimumrights/durability/fullclientclaim. Nextprovefailurecaptureandforcedscopeonlynoexternalstate,do notgeneralizeforcedJob toservice-WFP-budgetcleanup. | REQ-242 |
+| Planner | Planned TASK-244 for REQ-244 requirements and acceptance matrix, technical userfailure-evidence fix derived F-243-1 underexistingMB4,notnewproductfeature;REQ242stillpending. Controlled Exploration no-fork/sixfiles Implementation Quality Contract. FixedKernelstdiochild success0/failure1/malformed0 andrawloggerbeforegates;source-pinnedno-external-appstateonlypermitsforcedKernelreceiptnotnormal0/SCMcleanup,SDKunchanged. Strictseparatecompile/driverinputs/localactualIO/models/oneprimary3Jobs114pins6guards/actualaudit. Same-agent execution;old243UNKNOWN and35exact,no servicequery/cleanup/reboot/backup/push. | REQ-244 |
+| Implementer | TASK-244 REQ-244 implemented six QA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1200-20261216171207 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1200-20261216171240. Fixed stdio-only child and exclusive RawLog save before all normal/business gates; exact pinned native independent of driver; SDK predicate and product35 unchanged. Three docs preserve partial preconnection caller mistake and local evidence. | REQ-244 |
+| Validator | Validated TASK-244 REQ-244 using reviewed2_checks.py and extra_checks.py, source-only and fixture-only: native strict build/formatlintparse/exact prepare/four models/57 generated negative receipts/actual local native modes0-1-0/seven argv refusals/actual private RawLog two writes-sync-close-readback-duplicateclose refusal pass. Actual remote coordinator13380exit1/logclosed at connect fixed-host guard: caller used host instead of hostname; zero SSH/RPC/upload/native children/pins/guards; cohort has executed3scripts+emptyguards only. Original log/source/build hashes preserved in task244-observer-partial.json. Remote supervisor not accepted; no new native UNKNOWN. REQ242 pending, all old UNKNOWN retained. | REQ-244 |
+| Reviewer | Reviewed TASK-244 REQ-244 same-agent review of Implementation Quality Contract and scope/boundary review. Obvious better alternative remains fixed stdio-only fixture/log capture rather than another SCM mutation or relaxing SDK zero-exit predicate. Local logger/byte-exact child and invalid receipts tested; actual primary attempt refused before connection because caller schema wrong, no remote evidence claimed. Preserve first attempt immutable; new versioned caller must use actual hostname schema and unchanged worker/image, not disable guard or overwrite cohort. No external cleanup/refund authority from forced Kernel drain. Native35/source142/SDK96/package98 exact; old243 UNKNOWN unmodified. Three docs accurately partial. | REQ-244 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22685,4 +22685,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK243 partial native service failure observer diagnosis: Versionedbinding/sharedpreparationdriverrepair+three docs;actualnativefailure/4maps/separatereadonlydiagnosis/newhistoricalUNKNOWN preserved; verified: source-only:formatlintparse/exactprepare/11models/native35andold242immutable/155links. Actual26176exit1/logclosed,native1712exit1/stdoutEOF136bodyunpersisted/forcedKernelJobclosed-notnatural/0of114explicitpins/4before-finallymapsmatch. Readonly17516exit0/logclosed/current1060/2ownrefsclosednotoriginalauthority;no servicechange orsavedPIDlookup. Alloriginallocal/native/diagnosticcoordinatorsobserved,rawsource/log/partialretained. NativeSCM/SD/creationDelete-closes/positiveunaccepted,do notinfercause.; gate: partial
 - Covers: REQ-242
+
+### 2026-12-16T17:11:59+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1196-20261216171159: new-related-scope TASK244 safe raw failure observer fix for confirmed F243
+
+### 2026-12-16T17:12:00+00:00 - requirement-add
+
+- Detail: REQ-244: Technical fix derived from confirmed F-243-1 and user requirement8 preservefailureevidence,underexistingMB4: supervise fixed no-SCM/WFP/DPAPI/network/appstate child success0/failure1/malformed0 andpersist exactstdout before any normal-exit/business assertion. Observe originalidentity/EOF/exit/kernelJobdrain-close/fileflush-sync-close andinputpins/6guards. Record normal_job_closed falsefornonzero asdesigned,SDKunchanged. Onlythissource-pinnedno-external-statefixture mayverifyforcedKernelretirement;neverinferexternalresourceorfinancialcleanup. KeepREQ242SCMpositiveunverified andalloldUNKNOWN;no new productfeature.
+- Covers: REQ-244
+
+### 2026-12-16T17:12:04+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T17:12:05+00:00 - role-planner
+
+- Detail: Planned TASK-244 for REQ-244 requirements and acceptance matrix, technical userfailure-evidence fix derived F-243-1 underexistingMB4,notnewproductfeature;REQ242stillpending. Controlled Exploration no-fork/sixfiles Implementation Quality Contract. FixedKernelstdiochild success0/failure1/malformed0 andrawloggerbeforegates;source-pinnedno-external-appstateonlypermitsforcedKernelreceiptnotnormal0/SCMcleanup,SDKunchanged. Strictseparatecompile/driverinputs/localactualIO/models/oneprimary3Jobs114pins6guards/actualaudit. Same-agent execution;old243UNKNOWN and35exact,no servicequery/cleanup/reboot/backup/push.
+- Covers: REQ-244
+
+### 2026-12-16T17:12:07+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1200-20261216171207
+
+### 2026-12-16T17:12:08+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-244; ready_output=continuous-hardening-r1200-20261216171207
+
+### 2026-12-16T17:12:38+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1200-20261216171238 for TASK-244
+
+### 2026-12-16T17:12:39+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1200-20261216171239: agent owns TASK-244
+
+### 2026-12-16T17:12:40+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1200-20261216171240 for TASK-244
+
+### 2026-12-16T17:38:39+00:00 - role-implementer
+
+- Detail: TASK-244 REQ-244 implemented six QA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1200-20261216171207 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1200-20261216171240. Fixed stdio-only child and exclusive RawLog save before all normal/business gates; exact pinned native independent of driver; SDK predicate and product35 unchanged. Three docs preserve partial preconnection caller mistake and local evidence.
+- Covers: REQ-244
+
+### 2026-12-16T17:38:48+00:00 - role-validator
+
+- Detail: Validated TASK-244 REQ-244 using reviewed2_checks.py and extra_checks.py, source-only and fixture-only: native strict build/formatlintparse/exact prepare/four models/57 generated negative receipts/actual local native modes0-1-0/seven argv refusals/actual private RawLog two writes-sync-close-readback-duplicateclose refusal pass. Actual remote coordinator13380exit1/logclosed at connect fixed-host guard: caller used host instead of hostname; zero SSH/RPC/upload/native children/pins/guards; cohort has executed3scripts+emptyguards only. Original log/source/build hashes preserved in task244-observer-partial.json. Remote supervisor not accepted; no new native UNKNOWN. REQ242 pending, all old UNKNOWN retained.
+- Covers: REQ-244
+
+### 2026-12-16T17:38:49+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-244 REQ-244 same-agent review of Implementation Quality Contract and scope/boundary review. Obvious better alternative remains fixed stdio-only fixture/log capture rather than another SCM mutation or relaxing SDK zero-exit predicate. Local logger/byte-exact child and invalid receipts tested; actual primary attempt refused before connection because caller schema wrong, no remote evidence claimed. Preserve first attempt immutable; new versioned caller must use actual hostname schema and unchanged worker/image, not disable guard or overwrite cohort. No external cleanup/refund authority from forced Kernel drain. Native35/source142/SDK96/package98 exact; old243 UNKNOWN unmodified. Three docs accurately partial.
+- Covers: REQ-244
+
+### 2026-12-16T17:38:50+00:00 - record-F
+
+- Detail: F-244-1: Original coordinator13380exit1 before SSH: caller stdin used host but pinned transport requires hostname. Zero connections/RPC/uploads/native/pins/guards; four-file cohort and raw log/build/source exact preserved. Local observer/native/57negative evidence passes; actual remote acceptance pending. Correct caller through a new versioned driver, retain one-attempt guard and original artifacts.
+- Covers: REQ-244
+
+### 2026-12-16T17:38:50+00:00 - record-I
+
+- Detail: I-244: Execution mistake: function signature binding alone did not check dictionary field contract. Inspect actual transport hostname and username guards and test a non-secret context shape before invocation. Do not fabricate network evidence from local checks. Safe fixture raw capture remains useful; no skill changes or new product requirements invented.
+- Covers: REQ-244
+
+## TASK244 partial safe failure observer before connection (gate: partial)
+
+- Timestamp: 2026-12-16T17:38:51+00:00
+- Delivered: Fixed native stdio fixture and RawLog-first supervisor plus three docs; local exact IO/log/negative evidence, original preconnection failure preserved
+- Verified: source-only;fixture-only: strict pinned build, four models,57 generated negative receipts, actual local three modes and seven argv refusals, private log two writes-sync-close/hashreadback and duplicateclose refusal. Coordinator13380exit1/logclosed before SSH due host-vs-hostname caller mistake. Zero SSH/RPC/native/upload/pins/guards; no new native UNKNOWN; actual remote observer remains unaccepted. Product35/SDK96/source142/pkg98 and oldUNKNOWN exact.
+- Next: Inspect exact7 tracked docs/ledger files and10file private-inclusive secret scan/index-byte check; focused local partial commit, no push. Then TASK245 existingREQ244 newversioned caller uses actual hostname schema and immutable244 native/worker with a fresh context, preserving old guard/failure sources/logs. Prove actual no-SCM three cases/original3Jobs/logs/114pins/6guards before any new service experiment. REQ242 remains unverified;243service namespace/root/pins UNKNOWN and217227/7228972296 untouched. Continue full MB4 and master scope after prerequisite.
+- Covers: REQ-244
+
+### Verification - TASK244 partial safe failure observer before connection (gate: partial)
+
+- Timestamp: 2026-12-16T17:38:51+00:00
+- Verified: source-only;fixture-only: strict pinned build, four models,57 generated negative receipts, actual local three modes and seven argv refusals, private log two writes-sync-close/hashreadback and duplicateclose refusal. Coordinator13380exit1/logclosed before SSH due host-vs-hostname caller mistake. Zero SSH/RPC/native/upload/pins/guards; no new native UNKNOWN; actual remote observer remains unaccepted. Product35/SDK96/source142/pkg98 and oldUNKNOWN exact.
+- Covers: REQ-244
+
+### 2026-12-16T17:38:51+00:00 - checkpoint
+
+- Detail: TASK244 partial safe failure observer before connection: Fixed native stdio fixture and RawLog-first supervisor plus three docs; local exact IO/log/negative evidence, original preconnection failure preserved; verified: source-only;fixture-only: strict pinned build, four models,57 generated negative receipts, actual local three modes and seven argv refusals, private log two writes-sync-close/hashreadback and duplicateclose refusal. Coordinator13380exit1/logclosed before SSH due host-vs-hostname caller mistake. Zero SSH/RPC/native/upload/pins/guards; no new native UNKNOWN; actual remote observer remains unaccepted. Product35/SDK96/source142/pkg98 and oldUNKNOWN exact.; gate: partial
+- Covers: REQ-244
 

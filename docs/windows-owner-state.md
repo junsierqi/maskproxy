@@ -637,3 +637,44 @@ TASK241 adds [read-only original service inspection](windows-owner-installation.
 TASK242 is [partial before remote activity](windows-owner-installation.md#task242-partial-coordinator-failed-before-remote-activity): original30904 exits1/logclosed on missing frozen transport at entry line9, before connection/RPC/cohort/native actions. Local strictbuild/7models/90generated negatives/7argv refusals pass; product35 unchanged. Actual service/SD positive remains unexecuted,zero guards is not six-map acceptance. Preserve failed driver/build/partial receipt; next use a new versioned driver with exact preparation preflight.
 
 TASK243 is [partial with native failure body unavailable](windows-owner-installation.md#task243-partial-native-failure-body-was-not-preserved): preparation repaired/11 models pass; actual26176 exits1/logclosed,native1712 exits1/136 bytes omitted before normal-exit gate,forced Job drained/closed but SCM receipts unknown,0of114 pin closes/four guards match. Separate readonly17516 sees current1060 and closes2 own refs; it does not clear historical UNKNOWN. Preserve fixed service242/context; next validate failure capture with no SCM activity,strict SDK predicate unchanged.
+
+
+## TASK244 partial: safe observer built; caller refused before connection
+
+REQ244 is a technical fix for F243's lost failure body, under the existing
+failure-evidence obligation. The new private fixed native fixture only reads
+and writes borrowed standard pipes. Success exits0 with valid JSON, intentional
+fixture failure exits1 with labelled synthetic error13, and malformed output
+exits0 with four fixed non-JSON bytes. It has no service, WFP, DPAPI, network,
+application-state file, child-launch or privilege operation. Product35, SDK96,
+source142 and frozen package98 remain exact.
+
+The supervisor saves each stdout chunk before checking normal exit or parsing
+business output. Original exclusive raw logs are pre-owned before children;
+flush/fsync/close and hash readback precede interpretation. Normal SDK retirement
+is still false for exit1. Forced Kernel closure may establish retirement only
+for this exact no-external-state fixture; it is never service/WFP/billing cleanup
+authority. File sync/readback is not a physical power-loss durability test.
+
+The pinned native build, four source/receipt models,57 generated invalid receipt
+cases, actual local three-mode byte-exact IO and seven invalid-argument refusals
+pass. The actual local private logger verifies two writes, sync, explicit close,
+hash readback and refusal of a second close. These are local/fixture evidence,
+not acceptance of the remote supervisor or service installation.
+
+The sole coordinator13380 exits1 and its log closes, before any host connection.
+The caller supplied the stdin context field host; the actual transport requires
+hostname, and its fixed-host guard refuses before creating an SSH client.
+There are zero SSH connections, RPC calls, uploads, native children, input pins
+or protection snapshots. Cohort task244-observer-5bc281df48 preserves exactly
+the executed driver, create/run scripts and empty guards map; no remote input
+file was generated. This is a caller execution mistake, not a native failure.
+task244-observer-partial.json and build/task244-plan/diagnosis.json preserve
+the original log/source/build/artifact hashes. No new native UNKNOWN is created.
+
+TASK244 remains partial. Next use a new versioned caller, the correct hostname
+contract, and the unchanged built fixture/worker in a fresh context. Do not reset
+the old one-attempt guard, overwrite logs or rerun the old cohort. Actual remote
+three-case observer, original Jobs/logs/114 pins/six maps still require acceptance.
+REQ242 service installation is also pending;243/217/227 UNKNOWN and72289/72296
+remain protected. No production initializer, recovery or full client acceptance.

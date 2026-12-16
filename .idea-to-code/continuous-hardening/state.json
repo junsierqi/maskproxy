@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T17:05:45+00:00",
+  "updated_at_utc": "2026-12-16T17:38:51+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1196-20261216163701",
-  "exploration_output_plan_revision": 1196,
-  "exploration_output_at_utc": "2026-12-16T16:37:01+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1200-20261216171206",
+  "exploration_output_plan_revision": 1200,
+  "exploration_output_at_utc": "2026-12-16T17:12:06+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1196-20261216163701",
-  "ready_task_output_plan_revision": 1196,
-  "ready_task_output_at_utc": "2026-12-16T16:37:01+00:00",
-  "current_focus": "MB4 safe failure observer raw capture before further service acceptance",
-  "next_gate": "REQ242 partial: preparation fixed but native error/SCM lifetime unknown;new243 historical UNKNOWN preserved;first prove no-SCM failure observation",
+  "ready_task_output_id": "continuous-hardening-r1200-20261216171207",
+  "ready_task_output_plan_revision": 1200,
+  "ready_task_output_at_utc": "2026-12-16T17:12:07+00:00",
+  "current_focus": "MB4 safe failure observer actual acceptance",
+  "next_gate": "REQ244 partial: local observer validated; caller refused before connection, real supervisor still pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2901,6 +2901,18 @@
       "covers": [
         "REQ-242"
       ]
+    },
+    {
+      "name": "TASK244 partial safe failure observer before connection",
+      "timestamp_utc": "2026-12-16T17:38:51+00:00",
+      "event_sequence": 4278,
+      "delivered": "Fixed native stdio fixture and RawLog-first supervisor plus three docs; local exact IO/log/negative evidence, original preconnection failure preserved",
+      "verified": "source-only;fixture-only: strict pinned build, four models,57 generated negative receipts, actual local three modes and seven argv refusals, private log two writes-sync-close/hashreadback and duplicateclose refusal. Coordinator13380exit1/logclosed before SSH due host-vs-hostname caller mistake. Zero SSH/RPC/native/upload/pins/guards; no new native UNKNOWN; actual remote observer remains unaccepted. Product35/SDK96/source142/pkg98 and oldUNKNOWN exact.",
+      "next": "Inspect exact7 tracked docs/ledger files and10file private-inclusive secret scan/index-byte check; focused local partial commit, no push. Then TASK245 existingREQ244 newversioned caller uses actual hostname schema and immutable244 native/worker with a fresh context, preserving old guard/failure sources/logs. Prove actual no-SCM three cases/original3Jobs/logs/114pins/6guards before any new service experiment. REQ242 remains unverified;243service namespace/root/pins UNKNOWN and217227/7228972296 untouched. Continue full MB4 and master scope after prerequisite.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-244"
+      ]
     }
   ],
   "blocks": [
@@ -4627,10 +4639,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T16:09:41+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-244",
+      "description": "Technical fix derived from confirmed F-243-1 and user requirement8 preservefailureevidence,underexistingMB4: supervise fixed no-SCM/WFP/DPAPI/network/appstate child success0/failure1/malformed0 andpersist exactstdout before any normal-exit/business assertion. Observe originalidentity/EOF/exit/kernelJobdrain-close/fileflush-sync-close andinputpins/6guards. Record normal_job_closed falsefornonzero asdesigned,SDKunchanged. Onlythissource-pinnedno-external-statefixture mayverifyforcedKernelretirement;neverinferexternalresourceorfinancialcleanup. KeepREQ242SCMpositiveunverified andalloldUNKNOWN;no new productfeature.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T17:12:00+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1196,
-  "event_sequence": 4265,
+  "plan_revision": 1200,
+  "event_sequence": 4279,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8148,6 +8167,16 @@
           "REQ-242"
         ],
         "plan_revision": 1196
+      },
+      {
+        "timestamp_utc": "2026-12-16T17:12:05+00:00",
+        "event_sequence": 4268,
+        "role": "planner",
+        "evidence": "Planned TASK-244 for REQ-244 requirements and acceptance matrix, technical userfailure-evidence fix derived F-243-1 underexistingMB4,notnewproductfeature;REQ242stillpending. Controlled Exploration no-fork/sixfiles Implementation Quality Contract. FixedKernelstdiochild success0/failure1/malformed0 andrawloggerbeforegates;source-pinnedno-external-appstateonlypermitsforcedKernelreceiptnotnormal0/SCMcleanup,SDKunchanged. Strictseparatecompile/driverinputs/localactualIO/models/oneprimary3Jobs114pins6guards/actualaudit. Same-agent execution;old243UNKNOWN and35exact,no servicequery/cleanup/reboot/backup/push.",
+        "covers": [
+          "REQ-244"
+        ],
+        "plan_revision": 1200
       }
     ],
     "implementer": [
@@ -10823,6 +10852,16 @@
           "REQ-242"
         ],
         "plan_revision": 1196
+      },
+      {
+        "timestamp_utc": "2026-12-16T17:38:39+00:00",
+        "event_sequence": 4275,
+        "role": "implementer",
+        "evidence": "TASK-244 REQ-244 implemented six QA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1200-20261216171207 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1200-20261216171240. Fixed stdio-only child and exclusive RawLog save before all normal/business gates; exact pinned native independent of driver; SDK predicate and product35 unchanged. Three docs preserve partial preconnection caller mistake and local evidence.",
+        "covers": [
+          "REQ-244"
+        ],
+        "plan_revision": 1200
       }
     ],
     "validator": [
@@ -13287,6 +13326,16 @@
           "REQ-242"
         ],
         "plan_revision": 1196
+      },
+      {
+        "timestamp_utc": "2026-12-16T17:38:48+00:00",
+        "event_sequence": 4276,
+        "role": "validator",
+        "evidence": "Validated TASK-244 REQ-244 using reviewed2_checks.py and extra_checks.py, source-only and fixture-only: native strict build/formatlintparse/exact prepare/four models/57 generated negative receipts/actual local native modes0-1-0/seven argv refusals/actual private RawLog two writes-sync-close-readback-duplicateclose refusal pass. Actual remote coordinator13380exit1/logclosed at connect fixed-host guard: caller used host instead of hostname; zero SSH/RPC/upload/native children/pins/guards; cohort has executed3scripts+emptyguards only. Original log/source/build hashes preserved in task244-observer-partial.json. Remote supervisor not accepted; no new native UNKNOWN. REQ242 pending, all old UNKNOWN retained.",
+        "covers": [
+          "REQ-244"
+        ],
+        "plan_revision": 1200
       }
     ],
     "reviewer": [
@@ -15721,6 +15770,16 @@
           "REQ-242"
         ],
         "plan_revision": 1196
+      },
+      {
+        "timestamp_utc": "2026-12-16T17:38:49+00:00",
+        "event_sequence": 4277,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-244 REQ-244 same-agent review of Implementation Quality Contract and scope/boundary review. Obvious better alternative remains fixed stdio-only fixture/log capture rather than another SCM mutation or relaxing SDK zero-exit predicate. Local logger/byte-exact child and invalid receipts tested; actual primary attempt refused before connection because caller schema wrong, no remote evidence claimed. Preserve first attempt immutable; new versioned caller must use actual hostname schema and unchanged worker/image, not disable guard or overwrite cohort. No external cleanup/refund authority from forced Kernel drain. Native35/source142/SDK96/package98 exact; old243 UNKNOWN unmodified. Three docs accurately partial.",
+        "covers": [
+          "REQ-244"
+        ],
+        "plan_revision": 1200
       }
     ],
     "closer": []
@@ -15728,22 +15787,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4255,
+  "exploration_output_event_sequence": 4269,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4256,
+  "ready_task_output_event_sequence": 4270,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1118-20261216075519",
-      "timestamp_utc": "2026-12-16T07:55:19+00:00",
-      "plan_revision": 1118,
-      "event_sequence": 3990,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-225"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1122-20261216082559",
       "timestamp_utc": "2026-12-16T08:25:59+00:00",
@@ -15952,15 +16000,26 @@
         "TASK-243"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1200-20261216171207",
+      "timestamp_utc": "2026-12-16T17:12:07+00:00",
+      "plan_revision": 1200,
+      "event_sequence": 4270,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-244"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-243",
-  "current_task_entered_at_utc": "2026-12-16T16:37:02+00:00",
-  "current_task_event_sequence": 4257,
-  "current_task_ready_output_id": "continuous-hardening-r1196-20261216163701",
+  "current_task_id": "TASK-244",
+  "current_task_entered_at_utc": "2026-12-16T17:12:08+00:00",
+  "current_task_event_sequence": 4271,
+  "current_task_ready_output_id": "continuous-hardening-r1200-20261216171207",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-16T17:05:45+00:00",
-  "current_task_closure_event_sequence": 4265,
+  "current_task_closed_at_utc": "2026-12-16T17:38:51+00:00",
+  "current_task_closure_event_sequence": 4279,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -18421,23 +18480,35 @@
       "event_sequence": 4265,
       "entry_event_sequence": 4257,
       "ready_task_output_id": "continuous-hardening-r1196-20261216163701"
+    },
+    {
+      "task_id": "TASK-244",
+      "status": "partial",
+      "reason": "checkpoint TASK244 partial safe failure observer before connection: Fixed native stdio fixture and RawLog-first supervisor plus three docs; local exact IO/log/negative evidence, original preconnection failure preserved",
+      "next": "Inspect exact7 tracked docs/ledger files and10file private-inclusive secret scan/index-byte check; focused local partial commit, no push. Then TASK245 existingREQ244 newversioned caller uses actual hostname schema and immutable244 native/worker with a fresh context, preserving old guard/failure sources/logs. Prove actual no-SCM three cases/original3Jobs/logs/114pins/6guards before any new service experiment. REQ242 remains unverified;243service namespace/root/pins UNKNOWN and217227/7228972296 untouched. Continue full MB4 and master scope after prerequisite.",
+      "timestamp_utc": "2026-12-16T17:38:51+00:00",
+      "event_sequence": 4279,
+      "entry_event_sequence": 4271,
+      "ready_task_output_id": "continuous-hardening-r1200-20261216171207"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1196-20261216163728",
-  "pre_edit_plan_revision": 1196,
-  "pre_edit_at_utc": "2026-12-16T16:37:28+00:00",
-  "pre_edit_event_sequence": 4260,
-  "pre_edit_task_id": "TASK-243",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1200-20261216171240",
+  "pre_edit_plan_revision": 1200,
+  "pre_edit_at_utc": "2026-12-16T17:12:40+00:00",
+  "pre_edit_event_sequence": 4274,
+  "pre_edit_task_id": "TASK-244",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task243_service_primary.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task244_failure_observer.py",
+    ".idea-to-code/continuous-hardening/artifacts/task244-exit-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task244-native-cmake.txt",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1196-20261216163701",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1196-20261216163701",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1200-20261216171207",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1200-20261216171206",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -27059,6 +27130,25 @@
       "plan_revision": 1196,
       "event_sequence": 4260,
       "at_utc": "2026-12-16T16:37:28+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1200-20261216171240",
+      "task_id": "TASK-244",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task244_failure_observer.py",
+        ".idea-to-code/continuous-hardening/artifacts/task244-exit-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task244-native-cmake.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1200-20261216171207",
+      "exploration_output_id": "continuous-hardening-explore-r1200-20261216171206",
+      "visible_output_id": "continuous-hardening-visible-r1200-20261216171238",
+      "plan_revision": 1200,
+      "event_sequence": 4274,
+      "at_utc": "2026-12-16T17:12:40+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -35257,6 +35347,24 @@
       "exploration_output_id": "continuous-hardening-explore-r1196-20261216163701",
       "event_sequence": 4259,
       "acquired_at_utc": "2026-12-16T16:37:27+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1200-20261216171239",
+      "owner": "agent",
+      "task_id": "TASK-244",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task244_failure_observer.py",
+        ".idea-to-code/continuous-hardening/artifacts/task244-exit-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task244-native-cmake.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1200,
+      "ready_task_output_id": "continuous-hardening-r1200-20261216171207",
+      "exploration_output_id": "continuous-hardening-explore-r1200-20261216171206",
+      "event_sequence": 4273,
+      "acquired_at_utc": "2026-12-16T17:12:39+00:00"
     }
   ],
   "delegation_records": [
@@ -37005,6 +37113,16 @@
       "plan_revision": 1193,
       "event_sequence": 4252,
       "recorded_at_utc": "2026-12-16T16:36:41+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1196-20261216171159",
+      "classification": "new-related-scope",
+      "summary": "TASK244 safe raw failure observer fix for confirmed F243",
+      "rationale": "Existing userfailure-evidence obligation/F243 raw136lost before normal-exit gate. Need safe no-SCM observer proof beforemore service acceptance. REQ242actualSCM remains pending.",
+      "action": "Six QA/docs paths only,product35 andSDK96 unchanged. FixedKernel-onlychild modes success0/failure1/malformed0;save rawbeforeexit-normal/business assertions,observeEOF/originalJobclose/naturalvsforced separately. Expectedforcedretirement allowedonlyexactno-external-application-statefixture,neverSCM/WFP/budgetcleanup. Oneprimary3cases/114inputpins6guards/strictmodels/localactualIO/docsreviewcommit;old243UNKNOWNuntouched.",
+      "plan_revision": 1196,
+      "event_sequence": 4266,
+      "recorded_at_utc": "2026-12-16T17:11:59+00:00"
     }
   ],
   "scope_override_records": [
@@ -37920,7 +38038,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1196-20261216163726",
+  "visible_output_id": "continuous-hardening-visible-r1200-20261216171238",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -41855,6 +41973,20 @@
       "at_utc": "2026-12-16T16:37:26+00:00",
       "assistant_body_sha256": "ce6fd16b5e7f46d777ae5b9c37cc8ff06e64c7892cfebd2703f797e987b2a804",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1200-20261216171238",
+      "task_id": "TASK-244",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1200-20261216171207",
+      "exploration_output_id": "continuous-hardening-explore-r1200-20261216171206",
+      "plan_revision": 1200,
+      "event_sequence": 4272,
+      "at_utc": "2026-12-16T17:12:38+00:00",
+      "assistant_body_sha256": "3cf4b310a4faf983916a4b7714754629340e7f6b7fedad10b079194ad9b7038b",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -42162,9 +42294,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T16:36:45+00:00",
-  "master_backlog_plan_revision": 1196,
-  "master_backlog_event_sequence": 4253,
+  "master_backlog_synced_at_utc": "2026-12-16T17:12:04+00:00",
+  "master_backlog_plan_revision": 1200,
+  "master_backlog_event_sequence": 4267,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -44795,6 +44927,28 @@
         "REQ-242"
       ],
       "plan_revision": 1196
+    },
+    {
+      "timestamp_utc": "2026-12-16T17:38:50+00:00",
+      "id": "F-244-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Original coordinator13380exit1 before SSH: caller stdin used host but pinned transport requires hostname. Zero connections/RPC/uploads/native/pins/guards; four-file cohort and raw log/build/source exact preserved. Local observer/native/57negative evidence passes; actual remote acceptance pending. Correct caller through a new versioned driver, retain one-attempt guard and original artifacts.",
+      "covers": [
+        "REQ-244"
+      ],
+      "plan_revision": 1200
+    },
+    {
+      "timestamp_utc": "2026-12-16T17:38:50+00:00",
+      "id": "I-244",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Execution mistake: function signature binding alone did not check dictionary field contract. Inspect actual transport hostname and username guards and test a non-secret context shape before invocation. Do not fabricate network evidence from local checks. Safe fixture raw capture remains useful; no skill changes or new product requirements invented.",
+      "covers": [
+        "REQ-244"
+      ],
+      "plan_revision": 1200
     }
   ],
   "pending_plan_update_sections": [],
@@ -45332,8 +45486,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "35a36fdacc256f4edfdd02babf4a844a696f2487aa103e14fd01b6d57d403b84",
-  "ready_task_output_plan_fingerprint": "35a36fdacc256f4edfdd02babf4a844a696f2487aa103e14fd01b6d57d403b84",
+  "exploration_output_plan_fingerprint": "452a3587fca1ce5f7d5bc25e1f53588b43067141c7f203079abc00cf4b56dda3",
+  "ready_task_output_plan_fingerprint": "452a3587fca1ce5f7d5bc25e1f53588b43067141c7f203079abc00cf4b56dda3",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
