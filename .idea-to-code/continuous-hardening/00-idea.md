@@ -1278339,6 +1278339,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278389,32 +1278390,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 ## Controlled Exploration
 
-- Exploration Needed: yes
-- Exploration Mode: option-comparison
-- Trigger: TASK234 actual SYSTEM receipt fixture does not authorize production initialization. Inactive215 host has the old UNKNOWN service name; no installer implementation exists.
+- Exploration Needed: no
+- Exploration Mode: no-fork
+- Trigger: TASK235 defines the existing-only sequence; native225/233 already provide the file operations. Add one bounded composition rather than duplicate manual SD/data ordering at every caller.
 - Constraints:
-  - Preserve every product/native/frozen/QA input and old UNKNOWN,72289,72296. No host/service/network mutation or remote access. Existing authorization covers this reversible design step, not installation acceptance.
+  - Seven listed native/docs paths only. Old26 inputs remain frozen except standalone CMake registration; source142/SDK96/frozen98/oldQA/UNKNOWN/WFP72289/72296 untouched. No service/network/installer activation.
 - Planned Scope:
-  - Required Now: Define fresh-install authorization separately from existing-only runtime admission, with bounded failure handling and explicit legacy namespace exclusion.
-  - Deferred: Installer implementation/tool installation, production host activation, crash/fault/IPC/journal/network acceptance and the remaining master backlog.
-  - What READY Will Cover: Four documentation files, readonly local facts, source/official-contract review, link and byte preservation checks, same-agent review and local commit.
+  - Required Now: Encapsulate existing-only directory/state/receipt admission and ordered release, with actual local negative tests and strict native checks.
+  - Deferred: Actual SYSTEM positive fixture, fixed production service authentication/root acquisition, installer, fault/crash/replay/IPC/journal/full-client and remaining backlog.
+  - What READY Will Cover: One inactive noncopy reader with private child owners, three retained native SD slots and no initialization API; native tests/CMake/three docs, checks/review/local commit.
 - Options Considered:
-  - Option A: Add a service initialization flag or infer fresh installation from missing files; rejected because runtime identity and valid data do not grant bootstrap authority.
-  - Option B: Separate privileged installer entry from existing-only runtime, using standard Windows Installer for package/service lifecycle and explicit native exclusive store creation; selected design direction.
-  - Option C: Build a custom privilege broker and installer transaction engine now; rejected as unnecessary complexity before testing the standard installer path.
+  - No fork: Reuse225/233 and218/219 directly; no new format, generic policy callback, model executor or service mode needed.
 - Decision:
-  - Chosen option: B, separate installer-owned initialization and runtime-only existing-store admission; standard MSI remains a route requiring actual package evidence before activation.
-  - Decision reason: Reuses native components and OS installer facilities without making a public initialization endpoint or adopting collisions.
-  - Rejected options: Runtime create-on-missing, mutable caller booleans as authorization, same-SID DPAPI isolation claims, automatic rollback deletion or legacy service reuse.
-  - Unverified items: Actual MSI package ordering, privilege/repair/rollback behavior, service-SID availability before installation and post-commit enable/start safety. Readonly local SID facts cannot establish remote or production behavior.
+  - Chosen option: Direct bounded existing-only composition over a caller-retained original directory; outer service/OS ancestor authentication remains explicit.
+  - Decision reason: Makes descriptor-before-data and receipt-before-state retirement structural while preserving existing tested formats and old source snapshots.
+  - Rejected options: Public mutable child owners, caller booleans/policy callbacks, create-on-missing, generic harness/refactor and SYSTEM claims from ordinary-user tests.
+  - Unverified items: New reader positive SYSTEM behavior and native SD/output/release faults until a fresh dedicated fixture; local negatives do not establish these.
   - Decision adequacy:
-    - Alternatives checked: Inspected file clients/desktop/windows_service/service_host.cpp fixed old service name and disabled executor; storage_root.hpp/cpp fixed original ancestors, storage_identity.hpp/cpp and storage_installation.hpp/cpp caller-admitted SD boundaries. TASK234 QA adds an isolated anchor rather than production installation authority.
-    - Why selected path is better under current constraints: Separate composition keeps runtime existing-only while leaving package authority and transactional effects in their own reviewed entry. No new general broker/framework.
-    - Not-proven-optimal boundary: Design only; do not invent an MSI ProductCode or activate a new production service until exact package/namespace/start conditions are verified.
+    - Alternatives checked: Inspected file storage_identity.cpp prepare/open_existing/verify/close, storage_installation.cpp prepare/open_existing/verify/close and task234-child-reader.cpp repeated GetSecurityInfo checks. Actual SD query success/non-null and218 semantics must precede verify.
+    - Why selected path is better under current constraints: Private child lifetime and original query allocations live in one stable object; no arbitrary callback can authorize I/O or initialization.
+    - Not-proven-optimal boundary: Component accepts only trusted native SID/original HANDLE, not client data. It does not authenticate the service, traverse OS roots or prove installer ownership/freshness.
 - Verification Plan:
-  - source-only: Trace actual native create/open/verify/close paths and official MSI security/sequence/service/ACL contracts; preserve current26 inputs and historical text bytes; verify links and staged secrets.
-  - manual-inspection: Record readonly installed tool inventory and native account lookup for a new hypothetical name without opening SCM or changing system state; explicitly bound resulting claims.
-- Required User Input: none; reversible internal design within the confirmed existing MB4 requirement and authorization.
+  - source-only: Nativecall graph/no create-write-delete-security mutation; exact old26 exceptCMake,source142/SDK96/frozen98 and olddocs;format/pinnedbuild/docs/secrets/index.
+  - fixture-only: Local real current-user original objects and actual self-impersonation refusal; invalid SID/handle/kind/current-userSD refusal before child I/O, borrowed handle retained, descriptor/token retirement and unchanged sentinels. Existing9CTest regression. SYSTEM positive remains explicit next task.
+- Required User Input: none; bounded reversible component within existing authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278500,6 +1278499,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-234 | MB4 actualSYSTEM two-file independentreader | ActualSD/nonce/context/wholeJob/SCM/metadata-pin cleanup | Query/child/SD/counter/pin/absence failures | OldUNKNOWN retained | 230pattern/231/233gap | Originalhandles/currentgroupempty | Existingcaps/deadlines | No namespaceadoption orsavedPID | Freshprimaryservice234/UUIDanchor | stdin credentials | Actualnative/strictmutations | Notinstaller/restart/production | source-only;fixture-only |
 
 | REQ-235 | MB4 installer/runtime authority | Explicit separate paths and native context ordering | Missing/corrupt/collision/unknown refusal | No legacy adoption | Actual215/224/231/225/233 contracts | Original owners retained | No added daemon/framework | No System/SID/claim-as-authority | Readonly local facts only | No credentials | source-only;manual-inspection | MSI/production still unverified | source-only |
+
+| REQ-236 | MB4 inactive runtime reader | Actual SD-before-data/private coupled owners | Invalid/kind/SD/impersonation refusal | No initialization | Existing225233 | Explicit ordered close | Bounded3SD | Borrowed original context not auth | Local negative only | No client SID input | Native CTest/source-only | SYSTEM positive pending | fixture-only;source-only |
 
 ## Master Backlog
 
@@ -1279542,6 +1279543,8 @@ TASK233 fixedinstallationleaf,typedStorageIdentityliveverifiedsource,createonlyw
 TASK234 newMaskProxyStorageProbe234/t234-store-freshUUID/MaskProxyQA234freshanchor underactual224ProgramFilescapability. Reuseunchanged26productinputs(14codeheaders)andnewQAonly. AnchorexclusiveNtCreate thenactual218/219;231createsfixedMaskProxyOwnerchild/actualSD-IDchecks,metadataStorePin shareALL/noDataDELETE acquiredwhileoriginalnodeletepinlive. Known DELETE open refusal32,neverforcepermission/sharechange. State225create/actualSD/commit then233receiptcreate/actualSD/commit;capturefullcontext equality/noncelocallywithoutloggingnonce,metadataState+ReceiptPin throughread. CloseparentReceiptbeforeState. ChildoriginalsuspendedPI/tokenSYSTEM-enabledSID/image/birth/initialJobPIDlistandexplicitinheritedstore/pipeonly;opensstate+receipt existingonly/actual218SDbeforeverify,comparesrecordnonce/context,closesreceiptthenstate/crypto/bothinheritedrefs/token beforeexit/proofEOF. Private96messagev2,DPAPIcalls2/frees2/dataH2/SD2. Parentobservesprocess-thread0,closesoriginalPIbeforewholeoriginalJobqueryactive0/PIDlist0;capturesqueryBOOL/error/counters beforeassertions,cumulativeTotaldiagnostic,consumes96proofEOF/keepsallpinsuntilknowncomplete. Newproof400bytes=76DWORD+4IDs24;14installationstats after30childtelemetry,IDs304. Parentreadyobjects/SD4,done9(4ready+5cleanupincludingstoreoriginalandnewDELETEtarget);dataDPAPI6/frees6/H4;receiptDPAPI3/free3/H2/plain184/ciphervariable/contextnonce1;metadata3opened/3closed,deleteH3,owned2dirs2files/4removed,rootsame2ancestorH-SD/folderfree. New12restrictedrights(4eachstore/state/installation)deny5; pathdenialsnotisolatedleafACEproof,actualSDseparate. Cleanupstate/receipt viarelativeDELETEhandles/currentSD-ID/liveoriginalmetadata,knownchildwholeJob/proofcomplete;thenstoreinspectoriginal,closeorigNoDELETEH onlyafterfilesabsent,relativeDELETEfromstillheldanchor/currentSD-IDmatchesindependentliveStoreMetaPin,SetDispositiononce/closeDELETEthenmeta/absence,anchororiginaldelete/close/absence,parentclose. No ID/namealoneauthority. StoremetadataPin retainedthroughtransition;newstaticnativeStateoutlivesfailurepath. ActororiginalSCMprocess/startthread/oneDelete/absence and3workerJobs before117pins/6oldmaps,rawproducerEOF/lifecyclebeforestrictbusinessparseras230. OnfailurekeepnewUNKNOWN/no guessedcleanup. No product root/installer/operationaljournal/IPC/restart/rollback/fullclientclaim.
 
 TASK235 documents the missing trusted initializer/runtime composition contract after TASK234. Runtime existing-only: original fixed OS root, fixed directory, actual object+218 SD before state read, state verification then receipt actual SD and verify, context match, no initialization or security changes. Explicit receipt-before-state-before-directory-before-root retirement; unknown retains whole owner. Separate privileged MSI initialization route requires actual SYSTEM/no impersonation and real scheduled installer context; public flags/ProductCode/CustomActionData are not standalone authorization. Exclusive fresh creation only; repair/upgrade/rollback/uninstall cannot infer ownership or delete unknown state. Old MaskProxyOwner217 and probe227 contexts remain excluded; new fixed production namespace decision/activation deferred until installer experiment. No source edits or new requirement outside existingMB4/214/223; actual MSI/SYSTEM/rollback/start ordering remains unverified.
+
+TASK236 inactive StorageRuntime reader takes caller-retained original admitted directory and trusted complete serviceSID;outer fixedservice/image/224ancestor authentication remains required. Reject impersonation,validateSID/219dir,query actual3SD allocations retained in preowned slots and218admit directory then225state beforeverify then233receipt beforeverify. Children private;only optionalcoupledrecord after alladmitted/context recheck,not authority. No create/commit/delete/ACL/missing-repair path. Explicitclose receipt,state,reverseSD,threadtoken;unknownchild/nativeoutput/release blocks remaining parent retirement and keeps stable owner. Borrowed directory neverclosed. Existingformats/code untouched;new29source context/CMake standaloneonly. Local native negatives/resource/sentinel checks and9regressions,positiveSYSTEM nextfreshfixture;no full runtime/installer acceptance.
 ## Implementation Plan
 
 
@@ -1338168,3 +1338171,31 @@ Done Criteria:
 Planned Verification:
 - source-only: Call-path and official contract review, native26 hash equality, old-body prefix/suffix preservation, local markdown links, exact diff/secrets/index bytes.
 - manual-inspection: Readonly local native name lookup and installer tooling inventory; original coordinator exit observed, no SCM mutation/service install or remote acceptance.
+
+### TASK-236: Encapsulate existing-only coupled runtime admission
+Covers: REQ-236
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/storage_runtime.hpp
+- clients/desktop/windows_service/storage_runtime.cpp
+- clients/desktop/windows_service/storage_runtime_test.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- Implement noncopy inactive StorageRuntime around caller-retained original directory/trusted SID and private225/233 owners. Native3SD slots queried/admitted before data, no init API; publish coupledrecord only admitted/current context. Explicit one-way ordered release and unknown retention. Actual local negative/sentinel/token/SD/borrowed-handle tests,strict build/all related CTests/docs/review/localcommit;freshSYSTEM positive next task.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected file clients/desktop/windows_service/storage_identity.cpp and storage_installation.cpp native ownership/data ordering, plus task234-child-reader.cpp repeated actual GetSecurityInfo/218 checks. Preserve these implementations; only one direct composition.
+- Assumption Handling: Verify original HANDLE/trusted native SID are caller capabilities, not client bytes or authentication. Actual SD query BOOL/error/output ownership distinct. SYSTEM positive/fault/restart remains unverified; local refusal evidence is explicitly bounded.
+- Scope Boundary: Verify TASK-236 REQ-236 seven native/docs paths only; no host/installer/SDK/QA/old context changes except standalone CMake newcomponent/test. Preserve old snapshots and UNKNOWN/no reboot/push.
+- Real Path / Mock Policy: Test actual local Win32 directory/file/SD/token APIs and real self-impersonation, not modeled Systemsuccess or injected policy callbacks. Existingnative9CTest regression; separate positiveSYSTEM required before product-runtime acceptance.
+- Regression Surface: Test invalidSID/null-invalid-file handles/current-userSD/actualimpersonation/repeatedopen/close and borrowedhandle survival/nochildcrypto/sentinelbytes. Existing225233format/cipher/corpus untouched. Review allpositivepaths source-only until freshSYSTEM fixture.
+- Security/Safety Notes: Verify private child owners and retained actual SD allocations, no I/O before218 checks, unknown outputs preserved, receipt before state before borrowedparent release; no automaticcleanup/destructorretry/ACLwrite/initialization. Early thread-token failures remain owned until explicitclose.
+- Shortcut Risk Check: Verify no public child accessor, arbitrary paths/SIDserialization/bool authorization, create/commit/delete/repair calls or relaxed218 assertions. Avoid general orchestration template and duplicate codecs. Ordinary tests cannot clear SYSTEM/service/installerauthority.
+- Reviewer Must Verify: Verify Implementation Quality Contract in same-agent review and obvious better alternative check: directsmallreader versus repeated manual coupling/genericframework. Actual negative evidence/strictbuild/resource order and local-positive limitation must remain explicit. Caller service/image/OSroot authentication and allfaults still required.
+Done Criteria:
+- Bounded inactive component/strict pinned build/newactualnegative test plus old9CTest pass; actual native allocations/token/borrowedcontext known retired and sentinelunchanged. Source/docs preserved,review/localcommit. No SYSTEM-positive or productionruntime claim until separate fixture.
+Planned Verification:
+- source-only: Native call graph/private lifetime/no mutation,old26exceptCMake/current29/old142SDK96frozen98/format/docs/secrets/index.
+- fixture-only: Actual local negative/SD/token/sentinel/borrowedoriginal-handle tests and all related native CTests; SYSTEM positive explicitly pending.

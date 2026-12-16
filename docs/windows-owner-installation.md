@@ -156,3 +156,86 @@ same-agent review. No new SYSTEM service, package, crash, physical persistence,
 network, accounting or full-client acceptance is claimed. Next implement and
 verify the bounded existing-only composition, then separately verify installer
 authority and native faults/replay/IPC/journal before production activation.
+
+## TASK236: inactive existing-only runtime reader
+
+`StorageRuntime` now encapsulates the directory/state/receipt admission sequence
+over a **borrowed original admitted directory** and a complete trusted native
+service SID. The caller still authenticates the fixed service/image, admits and
+retains OS ancestors, and retains its original directory through explicit close.
+This component does not acquire `StorageRoot` or authenticate a caller. SID
+format validation does not turn client bytes into trusted input.
+
+The noncopy owner first rejects thread impersonation. It observes the actual
+directory object and queries/admits its original native descriptor using218.
+It then opens state existing-only, admits that actual object's descriptor before
+verify, opens receipt from the live verified identity, admits its actual
+descriptor before verify, and compares the coupled current original context.
+The three native query-output slots exist before their calls. A successful query
+must return a non-null native allocation; an error with a non-null output is
+UNKNOWN and retained, not guessed safe to free. Known outputs remain owned until
+explicit retirement.
+
+Both child owners are private. There is no create/commit, arbitrary path, policy
+callback, initialization flag, permission repair, delete or networking entry.
+`record()` publishes a copy only after admission and a fresh original-context
+comparison; it does not grant bootstrap/recovery authority. Admission records
+an observation, not continuous ACL monitoring, installer identity, freshness,
+single-writer ownership or permission for later operations. A later journal
+mutation needs its own current authorization and original-writer boundary.
+
+`close()` explicitly retires receipt before state, then the three descriptors in
+reverse order and any original query-token handle. A failed/uncertain child or
+native release blocks the remainder; there is no destructor retry. It never
+closes the borrowed directory/OS ancestors. Retain the whole reader and outer
+owners on UNKNOWN. Repeated open is rejected even after a known refusal or
+successful close; known completed close is idempotent.
+
+Local evidence uses a new ordinary-user fixture, not a SYSTEM installation:
+
+| Native verification | Observed result |
+| --- | --- |
+| Refusals |12 exact refusals: null/invalid/wrong namespace/authority/length SID; null/invalid/file/pipe directory handle; ordinary-user descriptor; missing READ_CONTROL; actual self-impersonation |
+| Descriptor calls | Two actual queries: one successful allocated descriptor rejected by218 and one access-denied query with no allocation; one known native free |
+| Data boundary | No child data handles or crypto calls on these paths; both original four-byte sentinels remain unchanged |
+| Retirement | One original impersonation query-token handle closed; thread reverted; seven fixture handles closed; three new objects independently absent |
+| Repeat behavior | Fresh record absent, refusal terminal, known close idempotent, closed record absent and reopen denied; borrowed original directory handles survive reader retirement |
+
+Strict pinned MSVC14.36.32532/compiler19.36.32548.0/SDK10.0.22621.0 C++20
+static-runtime `/W4 /WX` build and automatic format checks pass. All10 related
+CTests pass; the reviewed CTest report records1.22 seconds. Original coordinator
+and all configure/build/CTest command exits are observed0. The earlier object
+reparse test still records skip1314; no privilege was enabled to remove it.
+Existing identity/receipt tests retain their newly generated encrypted corpora
+under `build/windows-owner-task236`; old corpora/logs remain separate.
+
+The first passing test had10 refusals. Review added the wrong-length SID and
+actual reduced READ_CONTROL case; the next build/test passed12. First logs and
+source hashes remain unchanged. An asynchronous copy captured the edited
+pre-format test rather than the first test source; that snapshot is preserved
+as captured. The separately reconstructed first test is checked against the
+first coordinator's recorded SHA256; it is not relabeled as an original copy.
+Current reviewed inputs and command records are separate. The implementation
+itself did not change during this test coverage addition. Final review also
+requires an independent absence query for each of the three new fixture objects;
+the final strict build and10 CTests pass in1.10 seconds. All original command
+exits are observed; the final runtime test reports12 refusals with the same
+known resource counts.
+
+Reproduce with the existing standalone pinned configure/build command using
+`build/windows-owner-task236`, then:
+
+```powershell
+ctest --test-dir build/windows-owner-task236 -C Release --output-on-failure
+ctest --test-dir build/windows-owner-task236 -C Release -R "^storage_runtime$" --output-on-failure -V
+```
+
+Native source context is now29 files; old26 bytes are unchanged except standalone
+CMake registration of the new component/test. The inactive215 host is still
+unlinked. Source142/SDK96/frozen98, historical QA and all UNKNOWN remain exact.
+Raw records, hashes, source variants and review are in `build/task236-plan`.
+Same-agent source/fixture review only: no positive SYSTEM admission, MSI/service
+activation, native release/output fault injection, crash/replay or full-client
+acceptance. Next use a fresh dedicated SYSTEM fixture to verify this reader on
+the admitted directory and real coupled state/receipt, with original child/Job,
+descriptor/DPAPI/SCM lifetime and old protection guards observed to completion.

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 existing-only runtime store composition after installer-authority design
-- Next gate: Source/design boundary accepted only;actual runtime composition/installer authority and complete product remain unaccepted
+- Current focus: MB4 fresh SYSTEM validation of existing-only reader
+- Next gate: Inactivecomponent/localnegativecheckpoint only;SYSTEMpositive andproductioninstaller-runtime-fault-recovery still required
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-235 implementation plan for REQ-235 existing MB4/REQ-214/REQ-223 prerequisite, Controlled Exploration B, acceptance matrix and four-file Implementation Quality Contract. Plan source-only and manual-inspection evidence for actual215/224/231/225/233 boundaries and MSI route, then docs checks/local checkpoint. Same-agent execution mode, no separate supervisor assigned. No production source changes or installer activation. | REQ-235 |
-| Implementer | Implemented TASK-235 REQ-235 four documentation paths under READY_TASK_OUTPUT_ID continuous-hardening-r1162-20261216131525 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1162-20261216131608. New docs/windows-owner-installation.md traces actual215/224/231/225/233 boundaries, separate MSI-owned fresh initialization/runtime existing-only paths, legacy namespace exclusion, original owner retirement and explicit unknown/rollback/start gates; three docs append links with old bytes preserved. No product source or service/network change, same-agent executor. | REQ-235 |
-| Validator | Validated TASK-235 REQ-235 source-only:build/task235-plan/verify.py original coordinator exit0,26native files hash-equal,3old document bodies byte-exact,166local links exist,exact tracked diff whitelist and diff-check0. manual-inspection:readonly facts original coordinator exit0,actualLookupAccountNameW hypotheticalNT SERVICE account fails1332/noSCMopen/no system mutation; command lookup reportsmsiexec/dotnet and missingwix/candle/light exit1,not actual installer failure. Actual source create/open/SD-before-verify/close paths and officialMSI context/service/ACL contracts examined. No native/System/MSI/runtime acceptance inferred; no new remote tests launched. | REQ-235 |
-| Reviewer | Reviewed TASK-235 REQ-235 Implementation Quality Contract in same-agent review. ExistingMB4/214/223 scope fits; no invented customer requirement. Obvious better alternative check: separate narrowly composed existing-only runtime and standard installer route is smaller than a new broker/transaction framework; a service init flag/create-on-missing shortcut violates bootstrap boundary. Counterexamples missing/corrupt/collision/unknown state remain refused, ProductCode/SID/receiptalone not authority. Actual1332 prevents assuming arbitrary futureSID lookup availability; no installed-state or remote inference. MSI CreateFolder/ACL tables are not exclusiveownership evidence; rollback/uninstall cannot delete protectedorphans without originalauthority. Disabledinitialtestservice/postcommit-enable gate remains plannednotimplemented. Native26 and oldbodies exact; legacy217/227UNKNOWN/WFP72289/72296 untouched. Residual actualpackage identity/order/privilege/repair/rollback/SCM-start,productionnamespace/runtime/fault/IPC/journal/client work explicitly unverified. | REQ-235 |
+| Planner | Planned TASK-236 implementation plan for REQ-236 existing MB4/REQ-235 runtime sequence, Controlled Exploration no-fork, acceptance matrix and seven-file Implementation Quality Contract. Direct private225233 composition with actual3SD-before-data/ordered release and no initializer, trusted caller service/root boundary. Plan local native negative9CTest regression/source checks and explicit separateSYSTEM positive fixture;no product activation. Same-agent execution mode,no separate supervisor assigned. | REQ-236 |
+| Implementer | Implemented TASK-236 REQ-236 seven native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1166-20261216132312 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1166-20261216132348. New inactive noncopy StorageRuntime/private225233 child owners,actual219object/218SD admission before eachfile data verify,three preowned native query slots,original coupled context and optionalrecord only admitted/current. Existing-only paths,no create/commit/repair/delete/securitywrite;outer service/image/224ancestors and borroweddirectory remain explicitcaller responsibilities. Receipt-before-state-beforeSD/tokenclose;unknownoutputs/releasesretain wholeowner,nodestructorretry. Native29/CMake standalone registration/localnegativeCTest/three docs. Existing25native files unchanged,oldCMake restoredbyteexact after removingregistration;no host/SDK/QA activation. Same-agent executor. | REQ-236 |
+| Validator | Validated TASK-236 REQ-236 source-only:review.py original exit0/141local links,25unchangednative+oldCMake restoration/current29source hashes,old142SDK96frozen98/prior230/227partial7inputsandartifacts unchanged,MB1to3historical andMB4active. Format-check/pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticCRT W4WX configure-build0. fixture-only:firstoriginal50905exit0/10CTest0/10refusals;reviewed16928exit0/12refusals/all10CTest;finaloriginalallcommands0/all10CTest1.10s. Actual12localrefusals includeSIDformat/wronghandles/currentuserSD/reducedREAD_CONTROL queryerror/realselfimpersonation. TwoSDqueries(oneallocatedsuccess/oneerrornull),oneknownfree,oneoriginaltokenclose,zerochilddataH/crypto,7fixtureHclosed/3objectsindependentlyabsent/sentinelsunchanged/borrowedHsurvive/revertknown. Originaldirectorytest2threadsjoined andoldreparseSKIP1314retained. ActualSYSTEM positive/nativeoutput-releasefaults/restart/installer remain unverified,not inferred. | REQ-236 |
+| Reviewer | Reviewed TASK-236 REQ-236 Implementation Quality Contract in same-agent review. Scopefits235existing-onlysequence;obvious better alternative check:directsmallprivatecomposition overexisting225233 avoidsrepeatedmanualcoupling andunnecessarygenericpolicyframework. Sourcecallorder219+218dir,stateopen+actualSDbeforeverify,receiptopen+actualSDbeforeverify,currentcoupledcontextbeforepublish;recordrechecksoriginalcontext,notcontinuousACLmonitoring/freshness/authentication. Shortcircuit receipt.close beforeidentity.close andunknownflagblock prevent parentretirement/retry;nativeSDerrornonnull retainedunknown,notfreedbasedonerroralone. Actuallocal12negativesproveearlyrefusal/resource/sentinelboundaries,notSystempositive;addedrealreducedREAD_CONTROL ratherthanmodeledqueryerror andindependent3objectabsence. No init/repair/ACLwrite/delete API,mutablechildexposure,callerboolean authorization oroldnamespaceadoption. Old26exceptCMake/142SDK96frozen98/privateoldQAandUNKNOWN exact. Firstsnapshotcopycoordinatorwasnotobservedbeforeedit andcaughteditedpreformattest;retainedasobserved,separatereconstructionmatchesfirstcoordinatorSHA2563646fef7b0071d423768fc79407383996f3402f3fe08fb10a3131d1d50803720 exactly,notclaimedoriginalcopy. Earlier10caseandreviewed12case logs/sourcehashes preserved;productimplementationunchanged. Allnewnativepositive/SYSTEM/faults/installer/rootserviceauth/IPC/journal/client remain nextacceptance,notfalsecompleted. | REQ-236 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22035,4 +22035,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK235 define installer and runtime authority: Four source-grounded docs define separate trusted initialization/existing-only runtime, original context/SD-before-data/retirement order, legacynamespace exclusion and planned standardMSI route with unverified package/start gates; verified: source-only:verify.pyexit0,26nativeinputs unchanged,3old docbodies exact,166local links,diffcheck0,actualcreate/open/close and officialcontracts examined. manual-inspection:readonlylocalcoordinator exit0,LookupAccountName hypotheticalfutureaccount1332/noSCMopen/mutation;msiexec/dotnetfound,WiXcommandlookupmissing exit1. Same-agent review. No production implementation/System/MSI/crash/network acceptance.; gate: pass
 - Covers: REQ-235
+
+### 2026-12-16T13:23:04+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1162-20261216132304: new-related-scope TASK236 inactive existing-only coupled runtime reader
+
+### 2026-12-16T13:23:05+00:00 - requirement-add
+
+- Detail: REQ-236: MB4/REQ214223235 inactive runtime reader component for a caller-retained original admitted directory and trusted fixed-service SID. Actual object/218 SD before each child data operation, existing-only coupled225state/233receipt, private owners, exact context/nonce and explicit ordered retirement; no initialization/security changes/cleanup entry. Bounded local native refusal/resource evidence and strict build; realSYSTEM positive/composition and service authentication remain separately required, not inferred from local tests.
+- Covers: REQ-236
+
+### 2026-12-16T13:23:09+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T13:23:11+00:00 - role-planner
+
+- Detail: Planned TASK-236 implementation plan for REQ-236 existing MB4/REQ-235 runtime sequence, Controlled Exploration no-fork, acceptance matrix and seven-file Implementation Quality Contract. Direct private225233 composition with actual3SD-before-data/ordered release and no initializer, trusted caller service/root boundary. Plan local native negative9CTest regression/source checks and explicit separateSYSTEM positive fixture;no product activation. Same-agent execution mode,no separate supervisor assigned.
+- Covers: REQ-236
+
+### 2026-12-16T13:23:12+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1166-20261216132312
+
+### 2026-12-16T13:23:14+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-236; ready_output=continuous-hardening-r1166-20261216132312
+
+### 2026-12-16T13:23:45+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1166-20261216132345 for TASK-236
+
+### 2026-12-16T13:23:47+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1166-20261216132347: agent owns TASK-236
+
+### 2026-12-16T13:23:48+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1166-20261216132348 for TASK-236
+
+### 2026-12-16T13:33:36+00:00 - role-implementer
+
+- Detail: Implemented TASK-236 REQ-236 seven native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1166-20261216132312 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1166-20261216132348. New inactive noncopy StorageRuntime/private225233 child owners,actual219object/218SD admission before eachfile data verify,three preowned native query slots,original coupled context and optionalrecord only admitted/current. Existing-only paths,no create/commit/repair/delete/securitywrite;outer service/image/224ancestors and borroweddirectory remain explicitcaller responsibilities. Receipt-before-state-beforeSD/tokenclose;unknownoutputs/releasesretain wholeowner,nodestructorretry. Native29/CMake standalone registration/localnegativeCTest/three docs. Existing25native files unchanged,oldCMake restoredbyteexact after removingregistration;no host/SDK/QA activation. Same-agent executor.
+- Covers: REQ-236
+
+### 2026-12-16T13:33:37+00:00 - role-validator
+
+- Detail: Validated TASK-236 REQ-236 source-only:review.py original exit0/141local links,25unchangednative+oldCMake restoration/current29source hashes,old142SDK96frozen98/prior230/227partial7inputsandartifacts unchanged,MB1to3historical andMB4active. Format-check/pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticCRT W4WX configure-build0. fixture-only:firstoriginal50905exit0/10CTest0/10refusals;reviewed16928exit0/12refusals/all10CTest;finaloriginalallcommands0/all10CTest1.10s. Actual12localrefusals includeSIDformat/wronghandles/currentuserSD/reducedREAD_CONTROL queryerror/realselfimpersonation. TwoSDqueries(oneallocatedsuccess/oneerrornull),oneknownfree,oneoriginaltokenclose,zerochilddataH/crypto,7fixtureHclosed/3objectsindependentlyabsent/sentinelsunchanged/borrowedHsurvive/revertknown. Originaldirectorytest2threadsjoined andoldreparseSKIP1314retained. ActualSYSTEM positive/nativeoutput-releasefaults/restart/installer remain unverified,not inferred.
+- Covers: REQ-236
+
+### 2026-12-16T13:33:38+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-236 REQ-236 Implementation Quality Contract in same-agent review. Scopefits235existing-onlysequence;obvious better alternative check:directsmallprivatecomposition overexisting225233 avoidsrepeatedmanualcoupling andunnecessarygenericpolicyframework. Sourcecallorder219+218dir,stateopen+actualSDbeforeverify,receiptopen+actualSDbeforeverify,currentcoupledcontextbeforepublish;recordrechecksoriginalcontext,notcontinuousACLmonitoring/freshness/authentication. Shortcircuit receipt.close beforeidentity.close andunknownflagblock prevent parentretirement/retry;nativeSDerrornonnull retainedunknown,notfreedbasedonerroralone. Actuallocal12negativesproveearlyrefusal/resource/sentinelboundaries,notSystempositive;addedrealreducedREAD_CONTROL ratherthanmodeledqueryerror andindependent3objectabsence. No init/repair/ACLwrite/delete API,mutablechildexposure,callerboolean authorization oroldnamespaceadoption. Old26exceptCMake/142SDK96frozen98/privateoldQAandUNKNOWN exact. Firstsnapshotcopycoordinatorwasnotobservedbeforeedit andcaughteditedpreformattest;retainedasobserved,separatereconstructionmatchesfirstcoordinatorSHA2563646fef7b0071d423768fc79407383996f3402f3fe08fb10a3131d1d50803720 exactly,notclaimedoriginalcopy. Earlier10caseandreviewed12case logs/sourcehashes preserved;productimplementationunchanged. Allnewnativepositive/SYSTEM/faults/installer/rootserviceauth/IPC/journal/client remain nextacceptance,notfalsecompleted.
+- Covers: REQ-236
+
+### 2026-12-16T13:33:39+00:00 - record-I
+
+- Detail: I-236: Learning:observe original snapshot-copy commandcompletion beforedependent source edits,not merely initiating exec;TASK236copycaughteditedpreformattest. Preserveactualsnapshot/hashmetadata andfirstcommandlogs;separatelyinverse-reconstructedfirstsourcefullSHA256matchesthefirstnativecoordinatorrecord,clearlylabelderivative. Correctedprocessfornextcopybywaitingoriginal48710exit0beforeediting. SourcecoverageadditionusesactualreducedREAD_CONTROL/queryfailure-nulloutput,notfakeSDfailure;finaltestindependentlyqueriesall3absences. ComponentdirectcompositionkeepsSD-before-data/privatechildorder butdoesnotauthenticatecallerorproveSystempositive. No usefulskillrulechangeorinstallationvalidated;executiondisciplinefixonly.
+- Covers: REQ-236
+
+## TASK236 add inactive existing-only runtime reader (gate: pass)
+
+- Timestamp: 2026-12-16T13:33:39+00:00
+- Delivered: Privatecoupledstate-receipt reader with actualdirectory/fileSD-before-data/originalcontext/orderedunknown-preserving retirement;3nativefiles/CMake/3docs,12actualnegativecases
+- Verified: source-only:review.pyexit0/141links/current29/old25+restoredCMake/old142SDK96frozen98/230/227inputs-artifacts/history exact,strictformat/pinnedW4WXbuild0. fixture-only:all10CTestfinal1.10s/12localexactrefusals/2actualSDqueries1free/1querytokenclose/zerochildcrypto-dataH/7fixtureH/3independentabsences/sentinelsunchanged/revert/borrowedHsurvival. First10case/reviewed12case/finalalloriginalcoordinatorscommandsobserved0;oldreparseSKIP1314andallrawlogs/corpora preserved. Same-agentreview,notSYSTEMpositive/installer/fault/restart/productionruntimeacceptance.
+- Next: Inspect/stage exact11native-docs-ledgerfiles,secrets/indexbytecheckandfocusedlocalcommit,nopush. Then registerfreshTASK237 dedicatedSYSTEMfixturewithnew29source context/newservice/proofversion/newQA inputs;replace manualindependentchildreadwithStorageRuntime andrequire3actualchildSDallocations/frees,privatecoupledproof/2DPAPI/2dataH,originalprocess-thread/wholeJob/SCM/metadata-rootcleanup/117pins/6oldmaps. Freezeproduct29/new16codeheaders/buildcontext,actualstrictreceiptmutations,andmonitortoresultorboundedUNKNOWN;old234accepted26fixturecannotrebind/retry. Preserve217227UNKNOWN/WFP72289/72296/no reboot/backupbypass. Then installer/nativefaults/crash/replay/IPC/journal/fullnetwork-device-client andremainingMBwork.
+- Covers: REQ-236
+
+### Verification - TASK236 add inactive existing-only runtime reader (gate: pass)
+
+- Timestamp: 2026-12-16T13:33:39+00:00
+- Verified: source-only:review.pyexit0/141links/current29/old25+restoredCMake/old142SDK96frozen98/230/227inputs-artifacts/history exact,strictformat/pinnedW4WXbuild0. fixture-only:all10CTestfinal1.10s/12localexactrefusals/2actualSDqueries1free/1querytokenclose/zerochildcrypto-dataH/7fixtureH/3independentabsences/sentinelsunchanged/revert/borrowedHsurvival. First10case/reviewed12case/finalalloriginalcoordinatorscommandsobserved0;oldreparseSKIP1314andallrawlogs/corpora preserved. Same-agentreview,notSYSTEMpositive/installer/fault/restart/productionruntimeacceptance.
+- Covers: REQ-236
+
+### 2026-12-16T13:33:40+00:00 - checkpoint
+
+- Detail: TASK236 add inactive existing-only runtime reader: Privatecoupledstate-receipt reader with actualdirectory/fileSD-before-data/originalcontext/orderedunknown-preserving retirement;3nativefiles/CMake/3docs,12actualnegativecases; verified: source-only:review.pyexit0/141links/current29/old25+restoredCMake/old142SDK96frozen98/230/227inputs-artifacts/history exact,strictformat/pinnedW4WXbuild0. fixture-only:all10CTestfinal1.10s/12localexactrefusals/2actualSDqueries1free/1querytokenclose/zerochildcrypto-dataH/7fixtureH/3independentabsences/sentinelsunchanged/revert/borrowedHsurvival. First10case/reviewed12case/finalalloriginalcoordinatorscommandsobserved0;oldreparseSKIP1314andallrawlogs/corpora preserved. Same-agentreview,notSYSTEMpositive/installer/fault/restart/productionruntimeacceptance.; gate: pass
+- Covers: REQ-236
 
