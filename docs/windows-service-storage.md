@@ -1,5 +1,7 @@
 # Windows 服务存储安全描述符组件
 
+TASK223 records [production owner-state integration](windows-owner-state.md): native held-HANDLE single writer,installer/runtime distinction and DPAPI/content/durability boundaries. Design/source review only;no store/root/DPAPI/recovery implementation or new runtime acceptance.
+
 TASK222 [actual SYSTEM handle-relative state creation](windows-service-storage.md) passes in a fresh dedicated fixture: exact committed221primitive/218SD/219IDs,8restricted deny5,original service/files/process/thread/SCM/3Jobs before117pins. Host and production persistence/IPC/recovery remain unimplemented;all old UNKNOWN preserved.
 
 TASK221 adds inactive [handle-relative exclusive state creation](windows-service-storage.md): actual renamed-directory/replacement trap,collision and concurrency fixtures pass16cases. Caller root/ACL admission and durable storage/recovery remain open;host unlinked,217 UNKNOWN and219 reparse skip preserved.

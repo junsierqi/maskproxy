@@ -1278314,6 +1278314,10 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278366,30 +1278370,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK221 committed51ee8bf mechanical create-only primitive passes16local native cases;actual SYSTEM/serviceSID integration untested. TASK220 frozen ACL fixture passes but creates by pathname. Confirmed MB4 next step combines unchanged218/219/221 functions in actual service context.
+- Trigger: TASK221/222 committed51ee8bf/c82b99f provide exact original-root create and actualSYSTEM policy/output fixtures,but production root/identity/state/DPAPI notimplemented. Read actual private_storage/private_store/windows_udp_filter_journal/native3components and214architecture. Legacy SQLite reconnects by pathname and current-user policies/dynamic engine-close schema cannot be reused as new service authority.
 - Constraints:
-  - Thirteen enumerated ignored-QA/docs paths only. All13native product inputs/currentCMake explicitly frozen,new fixed MaskProxyStorageProbe222 absent/exclusively created;never reuse/adopt217MaskProxyOwner or220probe/evidence. Original142/SDK96/frozen98/history,oldguards/72289/72296/UNKNOWN preserved. Primary approvedWindows only,readonlyLinux oldguards;no backup bypass/privilege enabling/sharedACL/WFP/network/reboot or credentials in files/argv/logs.
+  - Seven enumerated docs only;all code/build/SDK/QA/current product inputs/oldlogs/UNKNOWN unchanged,no remote or native tests started. No new algorithm/driver/genericVFS or installeractivation,no rootlocal/credentials. SameconfirmedMB4,no new productrequirement beyond214state/root/recovery obligations.
 - Planned Scope:
-  - Required Now: Dedicated fresh LocalSystem/SID1 fixture,original live process HANDLE/image/birth/System/enabledexactSID captured before go. Explicit218-valid SYSTEM/serviceSID SD;NtCreateFile FILE_CREATE anchor fullcontrolledfixture path,store relative to originalanchor,then actual221fixedstate relative originalstore. Exact successful created status/IOSB/info/nonnull HANDLE,no existingadoption. Actual GetSecurityInfo+218predicate/219objectIDs beforecleanup. Extended160byte fixed native wire carries actual creation outcome/status/completion/uint64information.8restricted-self-token real access opens must all deny5,not sharing32;restore/noThreadToken/tokenrefs closed before marker. Original file/dirs/SD/ID/absence/service/thread/process/SCM/3Jobs-before117pins and6oldmaps,typed corruption/models/docs/review/localcommit.
-  - Deferred: Production installer/ProgramData ancestors/SYSTEM root lifetime aftercrash,DPAPI/new schema/journal/IPC/fullVPN;fixtureparent owned by testuser remains controlled threat boundary,not hostile same-account proof. Original217UNKNOWN and219reparseSKIP retained. Mechanical221unexpectednative combos remain source-reviewed,not fault-injected by this successfulactual profile.
-  - What READY Will Cover: Fresh probe/actor/header/CMake/builder/buildreceipt/audit and six docs.220fixtures reused only as byte-verified source template copied to newname/newcontext,never edited/rebound. Freeze13product sources including unchanged221,strict native toolchain/image/IPC/reserve limits unchanged. New wire/protocol/parser models and actual receipt corruptions before/after original remote run.
+  - Required Now: Concrete inactive production state integration note:single native owner retains root/statehandles and owns bounded writes;Code/protocol forbids Python executor reopeningSQLitepath or receivingstatewrite handle;this is not OS isolation from anotherSYSTEM process. Installer/bootstrap distinctfrom runtime existing-only admission,fixedOS-known localroot/ancestor verification/SD/ID and collisionrefusal. Independent installation identity/schema and metadata-context binding. DPAPI UI-forbidden currentuser underSYSTEM,not LOCAL_MACHINE or serviceSID isolation;inner domain+digest/strictdata/context checks afterdecrypt because API may succeed with corruptedoutput. SHA256 is corruption detection,not independent authentication/antirollback. Write/flush/readback/commit and rawuncertain failure/replay rules,explicit next root/identity/store implementation/native restart/fault acceptance before networkactivation.
+  - Deferred: Concrete schema/wire sizes/journalcapacity/retention after actual implementation evidence,installer/runtime/root/DPAPI/file code,actualSYSTEM crossprocess/restart/boot/keyloss/diskfault/IPC/network. No claimed code or runtime acceptance;217UNKNOWN/reparseSKIP preserved.
+  - What READY Will Cover: New windows-owner-state design plus six discovery/currentboundary links;grounded code/API evidence,alternatives/concrete step ordering/failure matrix and scope limits;manual/source validation/docs/index/secrets/localcommit.
 - Options Considered:
-  - Option A: Treat local current-user221 or existing220ACL result as actual combined acceptance;rejected.
-  - Option B: Fresh narrow native service fixture invoking exact committed product functions with complete original lifetime/cleanup proof;selected.
-  - Option C: Activate productionhost,cleanup217/retry220 or broadenshared ACL/backuphost to force acceptance;rejected.
+  - Option A: Reuse legacy userSQLite store/dynamicjournal by changing ACL/DPAPI usercontext;rejected because pathreopens/sidecars/schema/oldownership would cross boundaries and exclusiveshare HANDLE.
+  - Option B: Native original-handle store owned by fixedservice,with existing Win32DPAPI plus application-domain/digest/strictcontext checks and caller SD/installation admission;selected. Python side requests fixed operations only,doesnot write state or grant authority from logdata.
+  - Option C: Generic SQLiteVFS or second AEAD/key/nonce layer/custom journalframework immediately;rejected for now,not required for stated privileged boundary and increases failure/lifetime surface. Public digest not advertised as cryptoauth;otherSYSTEM/admin alreadyoutsideboundary.
 - Decision:
-  - Chosen option: B,new dedicated actualSYSTEM integration fixture.
-  - Decision reason: Exercises genuine service token,relative original directories,exact product creation and resulting permissions without exposing incomplete recovery/service capability.
-  - Rejected options: Fake native-success receipts,mock access claimed actual,sharing violation as ACLdenial,source substitution/capraising,old name/PID/ID adoption or retroactive cleanup.
-  - Unverified items: Native errors/timeout remain bounded failure/UNKNOWN with raw evidence. SYSTEM/admin/kernel and trusted QAactor/parent are controlled-fixture assumptions. Success does not prove hostile-root acquisition,durable recovery or productionIPC.
+  - Chosen option: B,small native handle-owned service-store integration and unchanged old stores.
+  - Decision reason: Aligns actual exclusive native handles/privilegedowner with singlewriter durable intent;avoids resolving untrusted paths or pretending ordinary-user storage becomes service-recovery authority.
+  - Rejected options: DefaultACL/migration/fallbackopen/repair/backupbaseline,raw DPAPIbool as validpayload,publicdigest as authentication/rollbackresistance,arbitrary file truncation afterfailedappend,crypto as proof no oldwriter survives.
+  - Unverified items: OS-knownfolder defaultACL and ancestors must be actually verified,no assumption ProgramData is safe. Fileflush doesnot prove hardwarepowerloss/metadata persistence;restorebackup remains stale even if crypto valid. Concrete servicecode/native restart proof remains mandatory.
   - Decision adequacy:
-    - Alternatives checked: Actual221mechanical/native tests and218/219API code,220complete native coordinator/lifetime proofs,217capture deadline failure;Microsoft NtCreateFile RootDirectory/FILE_CREATE/options and public service/token/security contracts.
-    - Why selected path is better under current constraints: Uses existing narrow trusted fixture/lifetime machinery and exact new primitive;native directory creation directly supplies originalhandles without path reopening.
-    - Not-proven-optimal boundary: QAparent is not protected installer ancestor;filegates not authenticated productIPC;no all-races/no-sideeffects theorem or arbitrary filesystem guarantee.
+    - Alternatives checked: Existing PythonSQLite mode=rw/fullsync/pathsidecars/currentuser DPAPI owner registry/dynamic UDP schema,218SD/219objects/221exclusive creation/222actualSYSTEMproof;official DPAPI/FlushFileBuffers contracts.
+    - Why selected path is better under current constraints: Direct native ownership avoids duplicatewriters/pathreopen or custom SQLiteVFS;OS DPAPI already mature,application validation addresses corrupt-success warning without redundant new cipher.
+    - Not-proven-optimal boundary: A design is not implementation,authority or production readiness. Capacities/layout/trustedroots require actual code and measurements;future journalretention cannot silently drop UNKNOWN/activity to retain availability.
 - Verification Plan:
-  - source-only: Strict C11/C++20MSVC W4 WX utf8/staticCRT/pinned22621SDK/native imports/ABI/source/provenance/format/docs/index/knownsecrets,all old bindings untouched.
-  - fixture-only: Actual primaryWindows originalSYSTEM/SID service3objects/exact creation completion/8deny5/original lifetimes and reader+oldmaps/Jobs-beforepins;strict wire/model/control/failure/corruption receipts. Unavailable/timeout does not become pass.
-- Required User Input: none;existing approved primary-host context/stdin-only credentials and scoped native test/localcheckpoint authorization.
+  - source-only: Compare claims to exact current APIs/pathreopens/schema and MicrosoftDPAPI/Flush contracts;unchanged allcode/frozen inputs/oldQA,docslinks/diff/index/knownsecrets.
+  - manual-inspection: Same-agent quality/intent/failure/alternative review;explicit deferred evidence and next implementation gates. No fixture/real-product-path claim or tests rerun for docs-only scope.
+- Required User Input: none;existing MB4 productionowner architecture authorizes scoped implementation decisions/localcheckpoint,not activation.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278449,6 +1278453,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-221 | MB-4 fixed-leaf original-directory exclusive creation | Actual rename/trap destination,existing file/dir/hardlink and concurrent one-winner | path re-resolution/open-if/adoption/defaultACL/retry | Mechanical inactive helper;caller ACL/root trust and output validation remain | Existing219 observation,isolated native CMake | Raw native output/uncertain HANDLE retained;no inferred clean absence | finite CTest;native syscall not cancel-safe | fixed leaf and borrowed original root | original handle cleanup only for known new fixtures | no credentials | raw build/CTest/IDs/cleanup receipts | local Windows only | fixture-only;source-only |
 
 | REQ-222 | MB-4 actual SYSTEM relative state creation | OriginalNtroot/221created/exact218SD/219IDs/8deny5 and fulloriginalcleanup | localSD/path-created evidence as combined acceptance,sharing32 as denial | Dedicatedfixture,no production activation | Frozen13native inputs/context | Raw native completion and all UNKNOWN preserved | unchanged15sframes/innerwaitmargin | immutable intent beforeSCM/fileeffects | original3objects/service/thread/process/SCM/3Jobs before117pins | no credentials | exact executed sources/160bytewire/corruptions | approvedprimaryWindows/readonlyLinux guards | fixture-only;source-only |
+
+| REQ-223 | MB-4 production state integration design | NativeheldHANDLE ownership/rootbootstrap vs runtime/newidentity/DPAPI+contentvalidation/durabilityfailure rules | LegacySQLite ACLswap/logasauthority/DPAPIbool/digestasauth | Docs-only design;runtime unverified | Actual13native and legacycode evidence | Explicit corrupt/unknown/backup/replay refusal | concretecaps deferred to implementation evidence | fixedservice remains unactivated | no savedPID/recovered authority | no credentials | code/API refs and future acceptance | no native/remote tests | source-only;manual-inspection |
 
 ## Master Backlog
 
@@ -1279437,6 +1279443,10 @@ TASK222 REQ222 MB4 actual SYSTEM retained-root creation acceptance. Copy immutab
 Exact explicit SYSTEMowner/group protected2ACE SD admitted by218 before any objecteffects. NtCreateFile anchor at new controlledprivateQApath with FILE_CREATE FILE_DIRECTORY_FILE synchronous,store fixedleaf relative originalanchor samecreate-only;retain3originalhandles. Product221state create receives originalNtstore and exactSD;retain complete StorageCreateResult inState beforecall;only exactcreated validnonnull transfer to stateobjects,unknown outputs retained/no retry. Actual GetSecurityInfo/218predicate/219metadata and full128IDs atcreation and beforecleanup. New160bytewire extends old16I with4I(outcome,status,completion,reserved) and uint64Information then3original IDs(offset88);nativeC/C++ staticasserts and Python exactschema;expectedcreated1/status0/completion0/infoFILE_CREATED2. Do not truncateULONG_PTR. Failedproof diagnostics bounded,not approval to clean.
 
 Actual restrictedself-token8opens onstore/file must deny5;sharing32 is failure,never relax221exclusivesharing/ACL or token. Revert/confirmnoThreadToken/close originaltokens/accesshandles before checkedmarker. Originalservice exactSD/IDs then consumed file/childdir/anchor dispositions/closes/independentabsence. Original processHANDLE naturalexit50/starter0/SCM1066+50/unchangedconfigSD/oneDelete/close/specific1060/allrefsclosed;3Jobs originalemptydrainedclosed before117reversepins. Immutable216readonly WFP2key/fullSD reader beforeafter,Windows92/Linux41sixoldmaps and256MiB reserve;unchanged originalRPC262144/image262144/stdout16384/raw65536. New raw create/run/coordinator byteexact files. Preserve failures and partialUNKNOWNs,never oldcleanup or boot substitution. Sameagent roles/localcommit,no independent certification. Production ancestor/installidentity/newstate/DPAPI/journal/IPC/recovery/fullproduct remain open.
+
+TASK223 REQ223 MB4 docs-only integration decision. Native fixedservice is sole original-handle statewriter;Pythonworker stays unprivileged in authority and cannot reopenpathSQLite/sidecars or inheritstorewrite handle. Legacy user/dynamicjournal/DPAPI/schema remain unchanged/historical,no migration or activation. Distinguish exclusive fresh installer bootstrap from runtime existing-only admission,OS-knownfolder/localfixed-drive lexical gates plus real original-ancestor metadata/security/pins,exactSYSTEM-serviceSID rootpolicy and independent installationidentity. Existingroot/state conflict or lost/malformed installationproof cannot recreate/adopt. DPAPI uses UI-forbidden currentuser underactualSystem,not machinewide flag;not isolation from otherSystem. Application-domain+digest/canonicalfields/context checks required afterdecrypt;digest detects corruption not auth/rollback. No redundant new cipher/genericVFS now. Native bounded records call Write/Flush/readback on samehandle,only exactcommitted state permits future sideeffect;partial/unknown latches unavailable/no retry/truncate. Service/policy/resource retirement separately proven beforeterminal state/pinrelease. Restoreoldvalidblob doesnot prove currentgeneration;backups/keyloss/truncation/tail/diskfault/oldwriter evidence matrix and staged implementation/native crossprocess/restart acceptance. Exactformat/capacity chosen in relevant code task from evidence,not arbitrary here. Seven docs only/source-manual review/no tests or production claim.
+
+TASK223 clarification before edits: Python action workers may run as SYSTEM for native effects;not granting store write through the protocol and not inheriting its HANDLE is a code/capability restriction,not OS isolation from another SYSTEM process. Prior phrase unprivileged in authority does not describe the Windows token. Any stronger worker token restriction requires actual separate acceptance;other SYSTEM remains privileged boundary. No product code or grant changed.
 ## Implementation Plan
 
 
@@ -1337676,3 +1337686,31 @@ Done Criteria:
 Planned Verification:
 - source-only: Pinned strict C11/C++20MSVC/22621SDK/W4WX/staticCRT/import/160byteABI/source/frozen/format/docs/index/secrets;hostproduct unchanged.
 - fixture-only: ActualprimaryWindows SYSTEM/SID3objects/relativecreation/8restricteddeny5/originallifetimes+reader/oldmaps/3Jobs-before117pins;typedwire/model/actualcorruption checks. Missingcontext/timeout/counterexample remainsfailure/UNKNOWN.
+
+### TASK-223: Define production owner-state integration boundaries
+Covers: REQ-223
+Gate Status: READY
+Files:
+- docs/windows-owner-state.md
+- docs/windows-persistent-owner.md
+- docs/windows-service-storage.md
+- docs/windows-service-entry.md
+- docs/security.md
+- docs/development.md
+- docs/repository-layout.md
+Execution Details:
+- Record code-grounded nativeoriginalHANDLE store/solewriter choice versus legacy pathSQLite;installer/bootstrap versusruntime-existing root/ancestor/identity admission. Define separateDPAPIuser/System/serviceSID boundaries,domain/digest/strictcontent checks beyond APIbool,write/flush/readback/unknown and exactreplay barriers;concrete next implementation sequence/failure acceptance. Newstate doc and six currentdiscovery links only,all historicalbytes preserved,manual/source/link/index/secrets review/localcommit;no codeactivation or tests rerun.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify actual private_storage/private_store/windows_udp_filter_journal and218/219/221 nativefunctions/222receipts,214architecture and officialDPAPI/Flush contracts;claims grounded to code not proposed genericframework.
+- Assumption Handling: Verify DPAPIcurrentuser underSystem differsfrom serviceSID authorization;knownfolder not trusted byname,digest not authorrollback. Concretefile/crypto/restart/root implementation remains unverified;do not infer production guarantees from fixtures/docs.
+- Scope Boundary: Verify TASK-223 REQ-223 seven enumerated docs files only;reject out-of-scope edits. Allcode/host/CMake/SDK/QA/evidence/UNKNOWN/local unchanged,no remote/native tests,installeractivation/newalgorithm/credential persistence.
+- Real Path / Mock Policy: Verify source-only/manual-inspection type,code/API references exact;future actualSYSTEM persist/reopen/fault/restart tests listed as obligations not results.
+- Regression Surface: Verify oldschemas/dynamicclosure/UNKNOWN remainhistorical;failure cases collision/ancestor drift/reparse/missingstate/wrongDPAPI/context/keyloss/stalebackup/partialwrite/flusherror/unknownwriter failclosed;no rewriting results.
+- Security/Safety Notes: Verify rootoriginalhandles/singlewriter/explicitSD/independentinstallationepoch/nonadoption beforestateuse;writescommitted before networksideeffects and no statewritehandle passed to Pythonexecutor. Oldwriters/retirementproof independent ofcrypto.
+- Shortcut Risk Check: Verify no implicitdefault/migration/pathreopen/fallback/appendtruncate/capraising/unknowncompaction or checksum-as-authority;no hardwaredurability claim from FlushFileBuffers success.
+- Reviewer Must Verify: Verify Implementation Quality Contract in same-agent review and obvious better alternative:minimal nativeownership+OSDPAPI/applicationvalidation versus genericVFS/newcipher or legacyrefactor;design supports actualnextimplementation and doesnot substitute for it.
+Done Criteria:
+- Seven docs state concrete selected integration/failure/nextimplementation evidence with accurate code/API sources and honest designonly boundary;all source/old docs/ledgerhistoricalrecords/links/index checked/localcommit. No runtime acceptance or fullphase claim.
+Planned Verification:
+- source-only: Exact referenced existing APIs/pathreopens/schema/nativeownership and MicrosoftDPAPI/Flush facts,unchangedcode/QA/frozen inputs,docslinks/diff/index/secrets.
+- manual-inspection: Same-agent userintent/alternative/security/failedstate/replay and next implementation sequence review;no new tests or serviceeffects.

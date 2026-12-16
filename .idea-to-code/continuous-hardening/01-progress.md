@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 production persistent root/identity and state/recovery integration next
-- Next gate: Trusted installer roots/ancestors and lifetime,new durable identity/state/DPAPI/IPC/crash proof beforehostactivation
+- Current focus: MB4 actual original ancestor/root admission and new protectedinstallationstate implementation next
+- Next gate: Production root/ancestor/originalidentity admission before statebootstrap;then actual boundedstate/DPAPI/persist/reopen/recovery before activation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-222 REQ-222 requirements/acceptance matrix underconfirmedMB4 and Controlled Exploration B/thirteenfileImplementation Quality Contract. ActualSYSTEM originalNtanchor/store and unchanged221statecreate plus218input/outputSD/219IDs;160byteABI,rawcompletion,8actualdenied5 notsharing32. Originalservice/process/thread/SCM/Jobs-beforepins and oldmaps/limits retained. New222ownedcontext only,alloldUNKNOWN/source/evidence preserved;no productionactivation/installer/DPAPI/fullrecovery. Sameagentexecutor,approvedprimaryhosts/stdin-onlycredentials. | REQ-222 |
-| Implementer | Implemented TASK-222 REQ-222 thirteen QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1102-20261216061113 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1102-20261216061151. New fixed Probe222 source/context derived from byteverified220template,all13product inputs including218/219/221 unchanged. Actual NtCreateFile anchor/store originals and product221state result retained/exactcreated beforetransfer;218input/outputSD/219IDs. Extended160byte native C/C++/Python ABI carries raw32bitstatus and64bitInformation. Dedicated actualSYSTEM/SID process beforego,8restrictedrealdeny5,originallifetimes/Jobs-beforepins. Sixdocs/ledger;no production activation/SCMoldadoption/WFP/network/SDKchanges. Ordinary gated patches afterpreedit;native interception host-required. Same-agent execution. | REQ-222 |
-| Validator | Validated TASK-222 REQ-222 source-only:pinnedMSVC19.36.32548/SDK10.0.22621 C11/C++20W4WX utf8/staticCRT C++permissive-,native160byteABI,imports/noforbiddenWFP/privilege/APIs,format+ruff exits0,13product/frozen142 SDK96 frozen98/history and oldcontexts/image unchanged.7modeltests original2399exit0 in25.346s observed toolstdout,not rawfilecapture. fixture-only:actual task222-storage-dba3ecee8a originalcoordinator26656exit0/logclosed. Actual221outcome1/status0/completion0/info2,3realSYSTEM/serviceSID objects beforeafter6exactSD+ID/frees,8real restrictedaccess deny5/notsharing32;restore/noThreadToken/tokensclosed beforemarker. Original3objects consumed dispositions/closes/independentabsence;original serviceHANDLE/process5204 naturalexit50/starter0/SCM1066+50/duplicate1073/unchangedconfigSD/oneDelete/specific1060/allrefsclosed.3originalJobs exit0/emptybefore/drained/closed before117reversepins,6oldmaps match;beforeafterreadonlyreader320bytes/EOF/engineclosed each,actor1357bytes/native2317bytes/minfree1471348736/originalcaps unchanged.88 actualreceiptcorruptions reject;exact executed source/RPC archives and rawwire decode match audit.260doclinks/historicalMB1-3records/217partial preserved. | REQ-222 |
-| Reviewer | Reviewed TASK-222 REQ-222 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:fresh narrowactualSYSTEM fixture versus inferring from current-user221/path-created220 or activating incompletehost;selected genuine fixed-scope integration. Originaldirectory handles directly Ntcreated,exact policy beforeeffects and actualoutputSD/IDs;completeState result retained,only knowncreated transfer,unexpectedoutput no retry/cleanupauthority. uint64Information preserved across native wire and everyword mutations;actualaccess returns5 despiteexclusivefile sharing,no weakening32asdenial. Original native process/thread/service/SCM/file lifetimes plus allJobs beforepins/oldpolicy/maps examined,not acceptance from STOPPED/name/PID alone. StaticOwner fixes inherited historical217starter lifetime only innewfixture,never edits old evidence. All13native productinputs exact/newcontext recorded;old215/220guards remain strict against incompatible currentcontexts,old220historicalcohort notrerun/rebound. No native failure or extra remoteattempt;preflight whitespace pattern failed afterformat then diagnostic matcher corrected,productassertionsunchanged. Parent/testactor controlled threat boundary,not production installer/hostile same-account/IPC/SYSTEMadmin resistance. No actualSYSTEMrename replay or unexpected native-combination injection,DPAPI/schema/durablejournal/restart/productionroot/IPC/fullVPN stillopen;217UNKNOWN/72289/72296/reparseSKIP1314 retained. | REQ-222 |
+| Planner | Planned TASK-223 REQ-223 requirements/acceptance matrix/seven-doc Controlled Exploration/qualitycontract. Clarified before editing that nativeowner sole storewriter and no Pythonwritehandle is code/protocol policy,not OS isolation from anotherSYSTEM worker;actual restrictedtoken work remains future. NativeheldHANDLE store versus pathSQLite,root/bootstrap/runtime identity,DPAPI+strictcontent corruptionchecks notauth/rollback;source/manual review only,no newcipher/runtimeclaims. Same-agent executor. | REQ-223 |
+| Implementer | Implemented TASK-223 REQ-223 seven-doc integration decision under READY_TASK_OUTPUT_ID continuous-hardening-r1108-20261216062836 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1108-20261216062910. New windows-owner-state plus six discovery links;native originalHANDLE solewriter versus legacy pathSQLite/sidecars,installerbootstrap vs runtimeexisting-only and independentprotected installationrecord;actualSD/ancestors/identity gates. OS DPAPIcurrentuser/System/serviceSID distinction,innerdomain/digest/strictcontext checks notauthorrollback,no secondcipher/genericVFS now. Write/flush/readback/commit/unknown/replay and concrete implementation/failure acceptance sequence. Clarified Pythonwritehandle restriction is code/protocol,not OS isolation fromanotherSystem. All historicaldocbytes/code/QA unchanged;no tests or hosteffects. Ordinary gatedpatches afterpreedit;nativeinterception host-required. Sameagent execution. | REQ-223 |
+| Validator | Validated TASK-223 REQ-223 source-only:actualprivate_store SQLite URI mode=rw/FULLsync/sidecars and private_storage profile-bound ACL/currentuserDPAPI/retainednativeoutput,oldUDPdynamicengine-key/schema32capacity versus native221exclusiveHANDLE/creation inspected. Official DPAPIcurrentuser/machinewide/UIforbidden/entropy/corrupt-success and FlushFileBuffers/systemvs hardwarecache contracts cited.274localdoclinks/diff and olddocbytes preserved,all13nativeinputs plus220/222rawQA/audits frozen exact,MB1-3historicalrecords and217partial remain. manual-inspection:same-agent selectednativeownership vs SQLiteVFS/extraAEAD/legacyrewrite,strictroot/identity/corrupt/stalebackup/partialwrite/diskfault/unknownwriter and implementationsequence reviewed. No tests rerun or native/remote/service/root changes;these are plans,not evidence of workingstorage/DPAPI/recovery. | REQ-223 |
+| Reviewer | Reviewed TASK-223 REQ-223 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:small originalHANDLE-native store and matureOSDPAPI/contentvalidation versus forcing legacy pathSQLite/customVFS or adding secondcipher/key/nonce state. Selecteddirectowner alignment;no speculative dataformat/capacity frozen beforeimplementationevidence. CurrentuserDPAPIunderSystem is not separate serviceSID cryptoidentity,publicSHA256digest detects corruption not auth/rollback,APIbool insufficient perofficialdoc. Stronger OS worker isolation is unimplemented;no inheritance/writecapability is codepolicy,not otherSystem resistance. Installerknownfolder is candidateonly/ancestors mustactuallypass,exclusiveinitialization neverfallback runtime-existing missing/corruptstate,newprotectedinstallationrecord mustcombineactualroot/SD/identity proof rather than selfassertIDs. Flush/readback no hardwarepowerloss theorem;actualrestart/fault/committedbeforeeffects/oldwriterretirement remainimplementationgates. Seven-doc scope preserves oldschemas/UNKNOWN/72289/72296/failureevidence and broadproductrequirements. Designonly doesnot closephase1/2,MB4,productioninstaller/state/DPAPI/IPC/recovery. | REQ-223 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20930,4 +20930,98 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK222 actual SYSTEM handle-relative state creation: Fresh dedicated nativeSYSTEM/SID fixture invokes exact218/219/221components on Nt-created originaldirectories,state output admission,real restrictednegativeaccess and complete originalretirement;productionhost unchanged; verified: source-only:pinnedstrictC11/C++20MSVC22621SDK/format/lint0/13frozenproductinputs/260links. fixture-only:7models originalexit0,actualcoordinator26656exit0/logclosed/3SYSTEMobjects/exactcreate+6SDIDs/8deny5,originalservice/process/thread/SCM/filesretired/3Jobs-before117pins/6oldmaps,88actualcorruptionsrejected;rawsources/RPC/wirebyteexact. Not productionstorage/IPC/recovery.; gate: pass
 - Covers: REQ-222
+
+### 2026-12-16T06:27:52+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1102-20261216062752: new-related-scope TASK223 production owner-state integration design
+
+### 2026-12-16T06:27:53+00:00 - requirement-add
+
+- Detail: REQ-223: MB-4 document code-grounded production service-store integration before further implementation:single native owner originalhandle store rather than path-reopening legacy SQLite,installer/runtime root distinction,new independent identity/schema and current-userDPAPI under actualSYSTEM,contentintegrity/context validation beyond APIbool,write-before-sideeffect/replay/corruptorrollback refusal,explicit next implementation acceptance. Documentation/source/manual review only;no storage or recovery acceptance.
+- Covers: REQ-223
+
+### 2026-12-16T06:27:57+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T06:27:59+00:00 - role-planner
+
+- Detail: Planned TASK-223 REQ-223 requirements/acceptance matrix and code-grounded Controlled Exploration B/seven-doc Implementation Quality Contract. NativeheldHANDLE singlewriter versus legacySQLitepath reopen/currentuser/dynamicschema;installer/runtime root/identity split,OSDPAPI+strictcontent/domain/digest (notauth/rollback),writeflush/unknown/nextactualimplementation. Source-only/manual-inspection planned,no runtime acceptance or native/remote test. Same-agentexecutor;all source/evidence/UNKNOWN preserved.
+- Covers: REQ-223
+
+### 2026-12-16T06:28:00+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1106-20261216062800
+
+### 2026-12-16T06:28:01+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-223; ready_output=continuous-hardening-r1106-20261216062800
+
+### 2026-12-16T06:28:34+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T06:28:35+00:00 - role-planner
+
+- Detail: Planned TASK-223 REQ-223 requirements/acceptance matrix/seven-doc Controlled Exploration/qualitycontract. Clarified before editing that nativeowner sole storewriter and no Pythonwritehandle is code/protocol policy,not OS isolation from anotherSYSTEM worker;actual restrictedtoken work remains future. NativeheldHANDLE store versus pathSQLite,root/bootstrap/runtime identity,DPAPI+strictcontent corruptionchecks notauth/rollback;source/manual review only,no newcipher/runtimeclaims. Same-agent executor.
+- Covers: REQ-223
+
+### 2026-12-16T06:28:36+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1108-20261216062836
+
+### 2026-12-16T06:28:38+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-223; ready_output=continuous-hardening-r1108-20261216062836
+
+### 2026-12-16T06:29:08+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1108-20261216062908 for TASK-223
+
+### 2026-12-16T06:29:09+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1108-20261216062909: agent owns TASK-223
+
+### 2026-12-16T06:29:10+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1108-20261216062910 for TASK-223
+
+### 2026-12-16T06:33:04+00:00 - role-implementer
+
+- Detail: Implemented TASK-223 REQ-223 seven-doc integration decision under READY_TASK_OUTPUT_ID continuous-hardening-r1108-20261216062836 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1108-20261216062910. New windows-owner-state plus six discovery links;native originalHANDLE solewriter versus legacy pathSQLite/sidecars,installerbootstrap vs runtimeexisting-only and independentprotected installationrecord;actualSD/ancestors/identity gates. OS DPAPIcurrentuser/System/serviceSID distinction,innerdomain/digest/strictcontext checks notauthorrollback,no secondcipher/genericVFS now. Write/flush/readback/commit/unknown/replay and concrete implementation/failure acceptance sequence. Clarified Pythonwritehandle restriction is code/protocol,not OS isolation fromanotherSystem. All historicaldocbytes/code/QA unchanged;no tests or hosteffects. Ordinary gatedpatches afterpreedit;nativeinterception host-required. Sameagent execution.
+- Covers: REQ-223
+
+### 2026-12-16T06:33:05+00:00 - role-validator
+
+- Detail: Validated TASK-223 REQ-223 source-only:actualprivate_store SQLite URI mode=rw/FULLsync/sidecars and private_storage profile-bound ACL/currentuserDPAPI/retainednativeoutput,oldUDPdynamicengine-key/schema32capacity versus native221exclusiveHANDLE/creation inspected. Official DPAPIcurrentuser/machinewide/UIforbidden/entropy/corrupt-success and FlushFileBuffers/systemvs hardwarecache contracts cited.274localdoclinks/diff and olddocbytes preserved,all13nativeinputs plus220/222rawQA/audits frozen exact,MB1-3historicalrecords and217partial remain. manual-inspection:same-agent selectednativeownership vs SQLiteVFS/extraAEAD/legacyrewrite,strictroot/identity/corrupt/stalebackup/partialwrite/diskfault/unknownwriter and implementationsequence reviewed. No tests rerun or native/remote/service/root changes;these are plans,not evidence of workingstorage/DPAPI/recovery.
+- Covers: REQ-223
+
+### 2026-12-16T06:33:06+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-223 REQ-223 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:small originalHANDLE-native store and matureOSDPAPI/contentvalidation versus forcing legacy pathSQLite/customVFS or adding secondcipher/key/nonce state. Selecteddirectowner alignment;no speculative dataformat/capacity frozen beforeimplementationevidence. CurrentuserDPAPIunderSystem is not separate serviceSID cryptoidentity,publicSHA256digest detects corruption not auth/rollback,APIbool insufficient perofficialdoc. Stronger OS worker isolation is unimplemented;no inheritance/writecapability is codepolicy,not otherSystem resistance. Installerknownfolder is candidateonly/ancestors mustactuallypass,exclusiveinitialization neverfallback runtime-existing missing/corruptstate,newprotectedinstallationrecord mustcombineactualroot/SD/identity proof rather than selfassertIDs. Flush/readback no hardwarepowerloss theorem;actualrestart/fault/committedbeforeeffects/oldwriterretirement remainimplementationgates. Seven-doc scope preserves oldschemas/UNKNOWN/72289/72296/failureevidence and broadproductrequirements. Designonly doesnot closephase1/2,MB4,productioninstaller/state/DPAPI/IPC/recovery.
+- Covers: REQ-223
+
+### 2026-12-16T06:33:06+00:00 - record-I
+
+- Detail: I-223: Learning:existingfunctional storage cannot be reused by nameonly when new nativeowner retains exclusiveHANDLE;SQLitepath+sidecars and userprofile/DPAPI/dynamicclosure are concrete boundaries. OfficialCryptUnprotectData warns successfulcorruptoutput;chosen appdomain/digest/strictcontext checks explicitly notauthorrollback rather than unnecessarynewcrypto. Beforeedits refined phrase unprivileged-in-authority to code/protocol writecapability restriction,not Systemtoken isolation;fullrefinedREADY displayed andrecorded/preedit beforedocs. No new runtimeevidence/tests,installedskill unchanged.
+- Covers: REQ-223
+
+## TASK223 production owner-state integration design (gate: pass)
+
+- Timestamp: 2026-12-16T06:33:07+00:00
+- Delivered: Seven-doc code-grounded nativeHANDLE-owned state/root-bootstrap vs runtime/installationidentity/DPAPI-content/durabilityfailure decision and concrete implementationacceptance sequence;no codeactivation
+- Verified: source-only:actualPython/nativecode/API contracts,274links/frozen13nativeinputs/220and222evidence/oldbytes. manual-inspection:same-agent alternatives/privilegedboundary/crypto-content-notauthority/unknown-replay and nextsteps. No new tests/native/root/serviceeffects;implementation/DPAPI/recovery unverified.
+- Next: Inspect exact11file docs/ledgerstage,index/secrets then localcommitTASK223;continue one-scoped implementation:production original ancestor/root admission and installer/bootstrap versus runtime-existing refusal,then newstate/installationidentity/actualDPAPI/filepersist/reopen/restart/fault proof. Measure actualknownfolder ACL rather than assuming ProgramData trustworthy;no hostACLrepair/fallback or old217adoption. PreserveUNKNOWN/72289/72296/rawfailures and no reboot/push.
+- Covers: REQ-223
+
+### Verification - TASK223 production owner-state integration design (gate: pass)
+
+- Timestamp: 2026-12-16T06:33:07+00:00
+- Verified: source-only:actualPython/nativecode/API contracts,274links/frozen13nativeinputs/220and222evidence/oldbytes. manual-inspection:same-agent alternatives/privilegedboundary/crypto-content-notauthority/unknown-replay and nextsteps. No new tests/native/root/serviceeffects;implementation/DPAPI/recovery unverified.
+- Covers: REQ-223
+
+### 2026-12-16T06:33:08+00:00 - checkpoint
+
+- Detail: TASK223 production owner-state integration design: Seven-doc code-grounded nativeHANDLE-owned state/root-bootstrap vs runtime/installationidentity/DPAPI-content/durabilityfailure decision and concrete implementationacceptance sequence;no codeactivation; verified: source-only:actualPython/nativecode/API contracts,274links/frozen13nativeinputs/220and222evidence/oldbytes. manual-inspection:same-agent alternatives/privilegedboundary/crypto-content-notauthority/unknown-replay and nextsteps. No new tests/native/root/serviceeffects;implementation/DPAPI/recovery unverified.; gate: pass
+- Covers: REQ-223
 

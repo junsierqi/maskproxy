@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T06:20:16+00:00",
+  "updated_at_utc": "2026-12-16T06:33:08+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1102-20261216061113",
-  "exploration_output_plan_revision": 1102,
-  "exploration_output_at_utc": "2026-12-16T06:11:13+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1108-20261216062836",
+  "exploration_output_plan_revision": 1108,
+  "exploration_output_at_utc": "2026-12-16T06:28:36+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1102-20261216061113",
-  "ready_task_output_plan_revision": 1102,
-  "ready_task_output_at_utc": "2026-12-16T06:11:13+00:00",
-  "current_focus": "MB4 production persistent root/identity and state/recovery integration next",
-  "next_gate": "Trusted installer roots/ancestors and lifetime,new durable identity/state/DPAPI/IPC/crash proof beforehostactivation",
+  "ready_task_output_id": "continuous-hardening-r1108-20261216062836",
+  "ready_task_output_plan_revision": 1108,
+  "ready_task_output_at_utc": "2026-12-16T06:28:36+00:00",
+  "current_focus": "MB4 actual original ancestor/root admission and new protectedinstallationstate implementation next",
+  "next_gate": "Production root/ancestor/originalidentity admission before statebootstrap;then actual boundedstate/DPAPI/persist/reopen/recovery before activation",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2647,6 +2647,18 @@
       "covers": [
         "REQ-222"
       ]
+    },
+    {
+      "name": "TASK223 production owner-state integration design",
+      "timestamp_utc": "2026-12-16T06:33:07+00:00",
+      "event_sequence": 3965,
+      "delivered": "Seven-doc code-grounded nativeHANDLE-owned state/root-bootstrap vs runtime/installationidentity/DPAPI-content/durabilityfailure decision and concrete implementationacceptance sequence;no codeactivation",
+      "verified": "source-only:actualPython/nativecode/API contracts,274links/frozen13nativeinputs/220and222evidence/oldbytes. manual-inspection:same-agent alternatives/privilegedboundary/crypto-content-notauthority/unknown-replay and nextsteps. No new tests/native/root/serviceeffects;implementation/DPAPI/recovery unverified.",
+      "next": "Inspect exact11file docs/ledgerstage,index/secrets then localcommitTASK223;continue one-scoped implementation:production original ancestor/root admission and installer/bootstrap versus runtime-existing refusal,then newstate/installationidentity/actualDPAPI/filepersist/reopen/restart/fault proof. Measure actualknownfolder ACL rather than assuming ProgramData trustworthy;no hostACLrepair/fallback or old217adoption. PreserveUNKNOWN/72289/72296/rawfailures and no reboot/push.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-223"
+      ]
     }
   ],
   "blocks": [
@@ -4233,10 +4245,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T06:11:06+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-223",
+      "description": "MB-4 document code-grounded production service-store integration before further implementation:single native owner originalhandle store rather than path-reopening legacy SQLite,installer/runtime root distinction,new independent identity/schema and current-userDPAPI under actualSYSTEM,contentintegrity/context validation beyond APIbool,write-before-sideeffect/replay/corruptorrollback refusal,explicit next implementation acceptance. Documentation/source/manual review only;no storage or recovery acceptance.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T06:27:53+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1102,
-  "event_sequence": 3947,
+  "plan_revision": 1108,
+  "event_sequence": 3966,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7501,6 +7520,26 @@
           "REQ-222"
         ],
         "plan_revision": 1102
+      },
+      {
+        "timestamp_utc": "2026-12-16T06:27:59+00:00",
+        "event_sequence": 3950,
+        "role": "planner",
+        "evidence": "Planned TASK-223 REQ-223 requirements/acceptance matrix and code-grounded Controlled Exploration B/seven-doc Implementation Quality Contract. NativeheldHANDLE singlewriter versus legacySQLitepath reopen/currentuser/dynamicschema;installer/runtime root/identity split,OSDPAPI+strictcontent/domain/digest (notauth/rollback),writeflush/unknown/nextactualimplementation. Source-only/manual-inspection planned,no runtime acceptance or native/remote test. Same-agentexecutor;all source/evidence/UNKNOWN preserved.",
+        "covers": [
+          "REQ-223"
+        ],
+        "plan_revision": 1106
+      },
+      {
+        "timestamp_utc": "2026-12-16T06:28:35+00:00",
+        "event_sequence": 3955,
+        "role": "planner",
+        "evidence": "Planned TASK-223 REQ-223 requirements/acceptance matrix/seven-doc Controlled Exploration/qualitycontract. Clarified before editing that nativeowner sole storewriter and no Pythonwritehandle is code/protocol policy,not OS isolation from anotherSYSTEM worker;actual restrictedtoken work remains future. NativeheldHANDLE store versus pathSQLite,root/bootstrap/runtime identity,DPAPI+strictcontent corruptionchecks notauth/rollback;source/manual review only,no newcipher/runtimeclaims. Same-agent executor.",
+        "covers": [
+          "REQ-223"
+        ],
+        "plan_revision": 1108
       }
     ],
     "implementer": [
@@ -9964,6 +10003,16 @@
           "REQ-222"
         ],
         "plan_revision": 1102
+      },
+      {
+        "timestamp_utc": "2026-12-16T06:33:04+00:00",
+        "event_sequence": 3962,
+        "role": "implementer",
+        "evidence": "Implemented TASK-223 REQ-223 seven-doc integration decision under READY_TASK_OUTPUT_ID continuous-hardening-r1108-20261216062836 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1108-20261216062910. New windows-owner-state plus six discovery links;native originalHANDLE solewriter versus legacy pathSQLite/sidecars,installerbootstrap vs runtimeexisting-only and independentprotected installationrecord;actualSD/ancestors/identity gates. OS DPAPIcurrentuser/System/serviceSID distinction,innerdomain/digest/strictcontext checks notauthorrollback,no secondcipher/genericVFS now. Write/flush/readback/commit/unknown/replay and concrete implementation/failure acceptance sequence. Clarified Pythonwritehandle restriction is code/protocol,not OS isolation fromanotherSystem. All historicaldocbytes/code/QA unchanged;no tests or hosteffects. Ordinary gatedpatches afterpreedit;nativeinterception host-required. Sameagent execution.",
+        "covers": [
+          "REQ-223"
+        ],
+        "plan_revision": 1108
       }
     ],
     "validator": [
@@ -12216,6 +12265,16 @@
           "REQ-222"
         ],
         "plan_revision": 1102
+      },
+      {
+        "timestamp_utc": "2026-12-16T06:33:05+00:00",
+        "event_sequence": 3963,
+        "role": "validator",
+        "evidence": "Validated TASK-223 REQ-223 source-only:actualprivate_store SQLite URI mode=rw/FULLsync/sidecars and private_storage profile-bound ACL/currentuserDPAPI/retainednativeoutput,oldUDPdynamicengine-key/schema32capacity versus native221exclusiveHANDLE/creation inspected. Official DPAPIcurrentuser/machinewide/UIforbidden/entropy/corrupt-success and FlushFileBuffers/systemvs hardwarecache contracts cited.274localdoclinks/diff and olddocbytes preserved,all13nativeinputs plus220/222rawQA/audits frozen exact,MB1-3historicalrecords and217partial remain. manual-inspection:same-agent selectednativeownership vs SQLiteVFS/extraAEAD/legacyrewrite,strictroot/identity/corrupt/stalebackup/partialwrite/diskfault/unknownwriter and implementationsequence reviewed. No tests rerun or native/remote/service/root changes;these are plans,not evidence of workingstorage/DPAPI/recovery.",
+        "covers": [
+          "REQ-223"
+        ],
+        "plan_revision": 1108
       }
     ],
     "reviewer": [
@@ -14438,6 +14497,16 @@
           "REQ-222"
         ],
         "plan_revision": 1102
+      },
+      {
+        "timestamp_utc": "2026-12-16T06:33:06+00:00",
+        "event_sequence": 3964,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-223 REQ-223 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:small originalHANDLE-native store and matureOSDPAPI/contentvalidation versus forcing legacy pathSQLite/customVFS or adding secondcipher/key/nonce state. Selecteddirectowner alignment;no speculative dataformat/capacity frozen beforeimplementationevidence. CurrentuserDPAPIunderSystem is not separate serviceSID cryptoidentity,publicSHA256digest detects corruption not auth/rollback,APIbool insufficient perofficialdoc. Stronger OS worker isolation is unimplemented;no inheritance/writecapability is codepolicy,not otherSystem resistance. Installerknownfolder is candidateonly/ancestors mustactuallypass,exclusiveinitialization neverfallback runtime-existing missing/corruptstate,newprotectedinstallationrecord mustcombineactualroot/SD/identity proof rather than selfassertIDs. Flush/readback no hardwarepowerloss theorem;actualrestart/fault/committedbeforeeffects/oldwriterretirement remainimplementationgates. Seven-doc scope preserves oldschemas/UNKNOWN/72289/72296/failureevidence and broadproductrequirements. Designonly doesnot closephase1/2,MB4,productioninstaller/state/DPAPI/IPC/recovery.",
+        "covers": [
+          "REQ-223"
+        ],
+        "plan_revision": 1108
       }
     ],
     "closer": []
@@ -14445,33 +14514,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3937,
+  "exploration_output_event_sequence": 3956,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3938,
+  "ready_task_output_event_sequence": 3957,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1021-20261215190603",
-      "timestamp_utc": "2026-12-15T19:06:03+00:00",
-      "plan_revision": 1021,
-      "event_sequence": 3585,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-205"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r1026-20261215194352",
-      "timestamp_utc": "2026-12-15T19:43:52+00:00",
-      "plan_revision": 1026,
-      "event_sequence": 3613,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-206"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1031-20261215195834",
       "timestamp_utc": "2026-12-15T19:58:34+00:00",
@@ -14669,15 +14716,37 @@
         "TASK-222"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1106-20261216062800",
+      "timestamp_utc": "2026-12-16T06:28:00+00:00",
+      "plan_revision": 1106,
+      "event_sequence": 3952,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-223"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1108-20261216062836",
+      "timestamp_utc": "2026-12-16T06:28:36+00:00",
+      "plan_revision": 1108,
+      "event_sequence": 3957,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-223"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-222",
-  "current_task_entered_at_utc": "2026-12-16T06:11:14+00:00",
-  "current_task_event_sequence": 3939,
-  "current_task_ready_output_id": "continuous-hardening-r1102-20261216061113",
+  "current_task_id": "TASK-223",
+  "current_task_entered_at_utc": "2026-12-16T06:28:38+00:00",
+  "current_task_event_sequence": 3958,
+  "current_task_ready_output_id": "continuous-hardening-r1108-20261216062836",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T06:20:16+00:00",
-  "current_task_closure_event_sequence": 3947,
+  "current_task_closed_at_utc": "2026-12-16T06:33:08+00:00",
+  "current_task_closure_event_sequence": 3966,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -16928,32 +16997,36 @@
       "event_sequence": 3947,
       "entry_event_sequence": 3939,
       "ready_task_output_id": "continuous-hardening-r1102-20261216061113"
+    },
+    {
+      "task_id": "TASK-223",
+      "status": "verified",
+      "reason": "checkpoint TASK223 production owner-state integration design: Seven-doc code-grounded nativeHANDLE-owned state/root-bootstrap vs runtime/installationidentity/DPAPI-content/durabilityfailure decision and concrete implementationacceptance sequence;no codeactivation",
+      "next": "Inspect exact11file docs/ledgerstage,index/secrets then localcommitTASK223;continue one-scoped implementation:production original ancestor/root admission and installer/bootstrap versus runtime-existing refusal,then newstate/installationidentity/actualDPAPI/filepersist/reopen/restart/fault proof. Measure actualknownfolder ACL rather than assuming ProgramData trustworthy;no hostACLrepair/fallback or old217adoption. PreserveUNKNOWN/72289/72296/rawfailures and no reboot/push.",
+      "timestamp_utc": "2026-12-16T06:33:08+00:00",
+      "event_sequence": 3966,
+      "entry_event_sequence": 3958,
+      "ready_task_output_id": "continuous-hardening-r1108-20261216062836"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1102-20261216061151",
-  "pre_edit_plan_revision": 1102,
-  "pre_edit_at_utc": "2026-12-16T06:11:51+00:00",
-  "pre_edit_event_sequence": 3942,
-  "pre_edit_task_id": "TASK-222",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1108-20261216062910",
+  "pre_edit_plan_revision": 1108,
+  "pre_edit_at_utc": "2026-12-16T06:29:10+00:00",
+  "pre_edit_event_sequence": 3961,
+  "pre_edit_task_id": "TASK-223",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task222_service_storage.py",
-    ".idea-to-code/continuous-hardening/artifacts/task222-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task222-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task222-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task222-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task222-storage-build.json",
-    ".idea-to-code/continuous-hardening/artifacts/task222-storage-audit.json",
+    "docs/windows-owner-state.md",
+    "docs/windows-persistent-owner.md",
     "docs/windows-service-storage.md",
     "docs/windows-service-entry.md",
-    "docs/windows-persistent-owner.md",
-    "docs/development.md",
     "docs/security.md",
+    "docs/development.md",
     "docs/repository-layout.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1102-20261216061113",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1102-20261216061113",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1108-20261216062836",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1108-20261216062836",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -25093,6 +25166,26 @@
       "plan_revision": 1102,
       "event_sequence": 3942,
       "at_utc": "2026-12-16T06:11:51+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1108-20261216062910",
+      "task_id": "TASK-223",
+      "owner": "agent",
+      "files": [
+        "docs/windows-owner-state.md",
+        "docs/windows-persistent-owner.md",
+        "docs/windows-service-storage.md",
+        "docs/windows-service-entry.md",
+        "docs/security.md",
+        "docs/development.md",
+        "docs/repository-layout.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1108-20261216062836",
+      "exploration_output_id": "continuous-hardening-explore-r1108-20261216062836",
+      "visible_output_id": "continuous-hardening-visible-r1108-20261216062908",
+      "plan_revision": 1108,
+      "event_sequence": 3961,
+      "at_utc": "2026-12-16T06:29:10+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -32831,6 +32924,25 @@
       "exploration_output_id": "continuous-hardening-explore-r1102-20261216061113",
       "event_sequence": 3941,
       "acquired_at_utc": "2026-12-16T06:11:50+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1108-20261216062909",
+      "owner": "agent",
+      "task_id": "TASK-223",
+      "files": [
+        "docs/windows-owner-state.md",
+        "docs/windows-persistent-owner.md",
+        "docs/windows-service-storage.md",
+        "docs/windows-service-entry.md",
+        "docs/security.md",
+        "docs/development.md",
+        "docs/repository-layout.md"
+      ],
+      "plan_revision": 1108,
+      "ready_task_output_id": "continuous-hardening-r1108-20261216062836",
+      "exploration_output_id": "continuous-hardening-explore-r1108-20261216062836",
+      "event_sequence": 3960,
+      "acquired_at_utc": "2026-12-16T06:29:09+00:00"
     }
   ],
   "delegation_records": [
@@ -34369,6 +34481,16 @@
       "plan_revision": 1098,
       "event_sequence": 3934,
       "recorded_at_utc": "2026-12-16T06:11:06+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1102-20261216062752",
+      "classification": "new-related-scope",
+      "summary": "TASK223 production owner-state integration design",
+      "rationale": "Confirmed MB4 next persistent root/identity/state integration needs code-grounded decision:existing SQLite reopens paths/private user DPAPI and dynamic journal schema cannot consume heldexclusive nativefile or persistentresource lifecycle. Avoid introducing duplicate generic persistence/cryptography before choosing correct boundary.",
+      "action": "Seven-doc architecture slice specifies native handle-owned store/root admission/independent identity and DPAPI/contentvalidation/replay durability requirements;explicit future execution acceptance,no productactivation/newcrypto/legacychanges.",
+      "plan_revision": 1102,
+      "event_sequence": 3948,
+      "recorded_at_utc": "2026-12-16T06:27:52+00:00"
     }
   ],
   "scope_override_records": [
@@ -35284,7 +35406,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1102-20261216061149",
+  "visible_output_id": "continuous-hardening-visible-r1108-20261216062908",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -38911,6 +39033,20 @@
       "at_utc": "2026-12-16T06:11:49+00:00",
       "assistant_body_sha256": "e4cc048845e95deaee876f99695778e0909e1b56de8f2e6934b703922ab598e5",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1108-20261216062908",
+      "task_id": "TASK-223",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1108-20261216062836",
+      "exploration_output_id": "continuous-hardening-explore-r1108-20261216062836",
+      "plan_revision": 1108,
+      "event_sequence": 3959,
+      "at_utc": "2026-12-16T06:29:08+00:00",
+      "assistant_body_sha256": "13a1ee6ba13143bb4d035e34f13055ca663c9d32da12e0ffb2a994651517ca61",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -39061,7 +39197,8 @@
         "TASK-210 actual installed96 original scoped parent accepted",
         "TASK220 actual SYSTEM service-storage components accepted",
         "TASK221 inactive handle-relative exclusive state creation",
-        "TASK222 actual SYSTEM handle-relative state creation"
+        "TASK222 actual SYSTEM handle-relative state creation",
+        "TASK223 production owner-state integration design"
       ],
       "covered_requirements": [
         "REQ-8",
@@ -39155,7 +39292,8 @@
         "REQ-210",
         "REQ-220",
         "REQ-221",
-        "REQ-222"
+        "REQ-222",
+        "REQ-223"
       ],
       "deferred_reason": "",
       "exploration_evidence": "MB-3 actual900second accounting/resource/fault/restore/cleanup accepted and QA removed. User explicitly selected standard OpenVPN plus registration tool, stable shared config owner self-service unbind distinct from certificate revoke, Windows/Linux first then macOS/Android/iOS. Independently explore existing identity/session/policy/admission/client code and mature extra-auth/local-key approaches before choosing executable requirements; same-IP oldTLS revival fence is required.",
@@ -39212,9 +39350,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T06:11:10+00:00",
-  "master_backlog_plan_revision": 1102,
-  "master_backlog_event_sequence": 3935,
+  "master_backlog_synced_at_utc": "2026-12-16T06:28:34+00:00",
+  "master_backlog_plan_revision": 1108,
+  "master_backlog_event_sequence": 3954,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -41491,6 +41629,17 @@
         "REQ-222"
       ],
       "plan_revision": 1102
+    },
+    {
+      "timestamp_utc": "2026-12-16T06:33:06+00:00",
+      "id": "I-223",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning:existingfunctional storage cannot be reused by nameonly when new nativeowner retains exclusiveHANDLE;SQLitepath+sidecars and userprofile/DPAPI/dynamicclosure are concrete boundaries. OfficialCryptUnprotectData warns successfulcorruptoutput;chosen appdomain/digest/strictcontext checks explicitly notauthorrollback rather than unnecessarynewcrypto. Beforeedits refined phrase unprivileged-in-authority to code/protocol writecapability restriction,not Systemtoken isolation;fullrefinedREADY displayed andrecorded/preedit beforedocs. No new runtimeevidence/tests,installedskill unchanged.",
+      "covers": [
+        "REQ-223"
+      ],
+      "plan_revision": 1108
     }
   ],
   "pending_plan_update_sections": [],
@@ -42028,8 +42177,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "9caeb34e64089233a67d2c3c73cafae07540a8c549cb28a35f7d25f924190d3d",
-  "ready_task_output_plan_fingerprint": "9caeb34e64089233a67d2c3c73cafae07540a8c549cb28a35f7d25f924190d3d",
+  "exploration_output_plan_fingerprint": "dbea2627cd11b90b2e0f70c5de93c16642c54c69471959d1dd458b6f35acc1e0",
+  "ready_task_output_plan_fingerprint": "dbea2627cd11b90b2e0f70c5de93c16642c54c69471959d1dd458b6f35acc1e0",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
