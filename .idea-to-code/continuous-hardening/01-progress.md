@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 original service ownership inspection acceptance
-- Next gate: REQ244 fixedfailureobserver accepted;REQ242actualservice andproduction authority remainpending
+- Current focus: MB4 bounded original query-reference retirement and service absence
+- Next gate: REQ242 partial:strictquerypositive observed but namespace/reference/manager retirement unknown;new246historicalUNKNOWN preserved
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-245 REQ-244 implementation plan requirements and acceptance matrix unchanged; controlled caller repair F244 no new product requirement. Fourfiles Implementation Quality Contract, source-grounded hostname schema helper beforecohort/sharedpureprepare/immutable244source-build-worker-firstfailure preserved. No oldmodulemutation/nativebuild/SDKpredicatechange. Oneactualprimary3Jobs/rawlogs114pins6guards/caps/receiptnegativeaudit orboundeddiagnosis. Same-agent review/localcommit;REQ242service pending. | REQ-244 |
-| Implementer | Implemented TASK-245 REQ-244 qa_task245_observer_primary.py andthree docs under READY_TASK_OUTPUT_ID continuous-hardening-r1203-20261216174029 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1203-20261216174054. Newdriver immutable244partial/facts and shared pureprepare; actual hostname schema checked beforecohort/connect. Trusted local inspected244remote definition reused in explicit namespace without oldmodule mutation. Worker/create/native bytes unchanged,no rebuild. Three docs record actual fixture and pendingREQ242. | REQ-244 |
-| Validator | Validated TASK-245 REQ-244 using checks.py/preflight.py/audit.py: source-only formatlintparse/exactsharedprepare/fourmodels/contextschema/actualconnectsource/product35/source142/SDK96/pkg98/old244failure exact. fixture-only soleprimary task245-observer-ef0d440f4d coordinator29460exit0/logclosed; originalchildren4004-4800-7764 approvedboot/SID/birth/image EOF/exits0-1-0,normalTrueFalseTrue/Jobscloseddrainedterminated/exitsconfirmed. Three exclusive logs two writes each/fsync/close/hashreadback/SFTP exact60-83-30 bytes, labelledsyntheticfailure13 andfourmalformedbytes preserved. Original3Jobs+3logs before114reversepins/sixguards.85 actualreceipt mutations refused. All startedcommands observed/no remotejobs detached. REQ244prerequisiteaccepted;REQ242service andproductionrecovery unaccepted. | REQ-244 |
-| Reviewer | Reviewed TASK-245 REQ-244 Implementation Quality Contract in same-agent review and scope/boundary review. Obvious better alternative: small versioned caller/schema guard versus editing244/rebuildingunchangednative or relaxingSDKnormalpredicate. Actual source-pinned stdio-onlychild observed nonzero failure andmalformeddata retainedbeforeinterpretation; naturalvsforcedKernel distinction preserved. Three rawlog hashes/downloads/close/85actualnegativeaudit independentlysameagent verified; no SCM/WFP/DPAPI/network/appstate/privilege child operations. ForcedKernel closure appliesonlyknownfixture,notservice-WFP-budgetcleanup. File fsync/readbacknotpowerlossdurability. Old244guard/sources/partial and243serviceUNKNOWN/217227/7228972296 unchanged;no savedPIDopen/reboot/push. MB1-3 historical unchanged/MB4active. Production serviceacceptanceREQ242 stillpending. | REQ-244 |
+| Planner | Planned TASK-246 REQ-242 implementation plan requirements and acceptance matrix unchanged. Controlled exploration sixnewQA/docs files Implementation Quality Contract: originalnew246neverstartednamespace/8rawSDreads,nullablepresenceasfactsnotproductpermission;strictSystem/Systempolicy unchanged. Originalphaseerrorfullpartialstate/rawlogsavebeforegates/failuredownload,onceSCMcleanup-knownSTOPPED0PID/absence-close vsforcedJobdistinction. Sourcepinnedbuild/localargs7/nogo/oneprimaryJob-log114pins6guards/actualnegativeaudit orboundedUNKNOWN. Preserve243oldunknown and245evidence,actualstrictpositiveindependentofobservationcomplete. No newproductrequirement. | REQ-242 |
+| Implementer | Implemented TASK-246 REQ-242 qa_task246_service_observation.py/newCpp-CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1206-20261216174829 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1206-20261216174857. New246namespace,nullablepresencefacts/fatalfullstate,rawbeforegates/failuredownload,exactproduct35policy unchanged. Originalfailure3671bytes retained andpartial docs/receipt. Firstbuilt snapshot preserved,INPUTSnamespace fix beforeanyremote/no native rebuild. | REQ-242 |
+| Validator | Validated TASK-246 REQ-242 checks.py/reviewed_checks.py/extra_checks.py/preflight.py/diagnose_document.py. source-only strictpinnedbuild/formatlintparse/product35/source142/SDK96/pkg98/old243245 exact. fixture-only fourmodels106generatednegatives/sevenactualargv/no-go13/two fullnullable-nonacceptance variants. Actual29368exit1/logclosed/native8060EOFexit1/raw3671bytes/logclosed+hashdownload/fourbefore-finallymaps. Independentlydecoded8rawSD/query observations;strictproductpositiveindices1-2-7 andfournegativeconflicts complete,actualowner-groupbothSystem. Nativephase6/error183/originalcreated1/STOPPEDPID0/Delete1/serviceclose1 butfirstnamedprobe path ambiguous reference-close-vs-explicit183;manager/2SDfrees unconfirmed. SDKforcedKernelcloseddrained/exitsconfirmed/naturalfalse;0of114pins/no trace. New246UNKNOWN preserved/no followup remote/savedPID. REQ242lifetimepartial,notproductionacceptance. Alloriginalcommandsobserved. | REQ-242 |
+| Reviewer | Reviewed TASK-246 REQ-242 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative forconfirmedremainingQAdefect: inNEWnamespace preown finite readonlyqueryslots,closeeachknownnewreference once,recordnativeclosevsclassification explicitly,continueexistingboundedabsencepollwithoutadopt/delete/reconfig;retainUNKNOWNoncloseuncertainty/deadline. Strictquerypositiveactualnotcompletecleanup. Missingowner/group speculation disprovenforthisrun;old243cause stillunknown. Error183 couldbequery-close errororintentionalclassification;recordcannotdistinguish,do notguess replacement/currentabsence. NativeoriginalDelete/serviceclose known butmanager/SD/114pins unconfirmed;forcedKernelnotSCMauthority. Rawfirstcaptureworkedfull3671 despitefailure. Product35/SDKnormalpredicate/caps/oldUNKNOWN/245proof unchanged;new246quarantined. No retry/querycleanup/no reboot/push. MasterMB4remainingnotcomplete. | REQ-242 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22839,4 +22839,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK245 accept fixed no-external-state failure observer: Versioned caller with actual hostname schema and three docs; immutable244native/worker accepted in fresh245context; verified: source-only:formatlintparse/sharedprepare/fourmodels/product35/source142/SDK96/pkg98/old244source-build-partial-log exact. fixture-only original29460exit0/logclosed;3children4004-4800-7764 EOF/exits0-1-0/normalTrueFalseTrue/originalJobscloseddrained. Three logs two writes/fsync/close/readback/download exact60-83-30 bytes.114reversepins after3Jobs3logs/sixguards/85actualreceipt mutations refused. Alloriginalresultsobserved;historicalUNKNOWN untouched. REQ244failurecapture accepted onlyfixedstdiofixture,notSCM/WFP/financialcleanup orproductiondurability. REQ242service stillunaccepted.; gate: pass
 - Covers: REQ-244
+
+### 2026-12-16T17:48:22+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1203-20261216174822: new-related-scope TASK246 actual original-service observation within existingREQ242
+
+### 2026-12-16T17:48:26+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T17:48:28+00:00 - role-planner
+
+- Detail: Planned TASK-246 REQ-242 implementation plan requirements and acceptance matrix unchanged. Controlled exploration sixnewQA/docs files Implementation Quality Contract: originalnew246neverstartednamespace/8rawSDreads,nullablepresenceasfactsnotproductpermission;strictSystem/Systempolicy unchanged. Originalphaseerrorfullpartialstate/rawlogsavebeforegates/failuredownload,onceSCMcleanup-knownSTOPPED0PID/absence-close vsforcedJobdistinction. Sourcepinnedbuild/localargs7/nogo/oneprimaryJob-log114pins6guards/actualnegativeaudit orboundedUNKNOWN. Preserve243oldunknown and245evidence,actualstrictpositiveindependentofobservationcomplete. No newproductrequirement.
+- Covers: REQ-242
+
+### 2026-12-16T17:48:29+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1206-20261216174829
+
+### 2026-12-16T17:48:31+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-246; ready_output=continuous-hardening-r1206-20261216174829
+
+### 2026-12-16T17:48:55+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1206-20261216174855 for TASK-246
+
+### 2026-12-16T17:48:56+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1206-20261216174856: agent owns TASK-246
+
+### 2026-12-16T17:48:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1206-20261216174857 for TASK-246
+
+### 2026-12-16T17:58:31+00:00 - role-implementer
+
+- Detail: Implemented TASK-246 REQ-242 qa_task246_service_observation.py/newCpp-CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1206-20261216174829 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1206-20261216174857. New246namespace,nullablepresencefacts/fatalfullstate,rawbeforegates/failuredownload,exactproduct35policy unchanged. Originalfailure3671bytes retained andpartial docs/receipt. Firstbuilt snapshot preserved,INPUTSnamespace fix beforeanyremote/no native rebuild.
+- Covers: REQ-242
+
+### 2026-12-16T17:58:32+00:00 - role-validator
+
+- Detail: Validated TASK-246 REQ-242 checks.py/reviewed_checks.py/extra_checks.py/preflight.py/diagnose_document.py. source-only strictpinnedbuild/formatlintparse/product35/source142/SDK96/pkg98/old243245 exact. fixture-only fourmodels106generatednegatives/sevenactualargv/no-go13/two fullnullable-nonacceptance variants. Actual29368exit1/logclosed/native8060EOFexit1/raw3671bytes/logclosed+hashdownload/fourbefore-finallymaps. Independentlydecoded8rawSD/query observations;strictproductpositiveindices1-2-7 andfournegativeconflicts complete,actualowner-groupbothSystem. Nativephase6/error183/originalcreated1/STOPPEDPID0/Delete1/serviceclose1 butfirstnamedprobe path ambiguous reference-close-vs-explicit183;manager/2SDfrees unconfirmed. SDKforcedKernelcloseddrained/exitsconfirmed/naturalfalse;0of114pins/no trace. New246UNKNOWN preserved/no followup remote/savedPID. REQ242lifetimepartial,notproductionacceptance. Alloriginalcommandsobserved.
+- Covers: REQ-242
+
+### 2026-12-16T17:58:33+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-246 REQ-242 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative forconfirmedremainingQAdefect: inNEWnamespace preown finite readonlyqueryslots,closeeachknownnewreference once,recordnativeclosevsclassification explicitly,continueexistingboundedabsencepollwithoutadopt/delete/reconfig;retainUNKNOWNoncloseuncertainty/deadline. Strictquerypositiveactualnotcompletecleanup. Missingowner/group speculation disprovenforthisrun;old243cause stillunknown. Error183 couldbequery-close errororintentionalclassification;recordcannotdistinguish,do notguess replacement/currentabsence. NativeoriginalDelete/serviceclose known butmanager/SD/114pins unconfirmed;forcedKernelnotSCMauthority. Rawfirstcaptureworkedfull3671 despitefailure. Product35/SDKnormalpredicate/caps/oldUNKNOWN/245proof unchanged;new246quarantined. No retry/querycleanup/no reboot/push. MasterMB4remainingnotcomplete.
+- Covers: REQ-242
+
+### 2026-12-16T17:58:33+00:00 - record-F
+
+- Detail: F-246-1: Actual246 fullraw3671 preserves8strictquery/conflictresults thenphase6/error183 afteroriginalDelete/serviceclose. First namedprobe enterssuccesspath; close failure183 versus explicit ERROR_ALREADY_EXISTS classification notseparatelyrecorded. Manager/2SDfrees/0of114pins unconfirmed;forcedKernelclosednotexternalcleanup. Preserve newMaskProxyDisabledProbe246/root9d1ad6d7aa4b UNKNOWN. Newnamespace-only nextfixture recordsboundedoriginalqueryslots/onceclose outcomes andmaycontinuefiniteabsencecheckingwithoutadoption;no productpolicy/cap relaxation.
+- Covers: REQ-242
+
+### 2026-12-16T17:58:34+00:00 - record-I
+
+- Detail: I-246: Learning: raw-before-normal/JSON andfinallyfullrawdownload workedonactualnativefailure;3671bytes retained. NullableSDmetadata wasvalidmodel concern,notactualcause;nativegroupownerSystempresent. Broadphase/sameDWORDsyntheticandnative errors stillambiguous; record operation and individual handleclose receipts. Querypositive andDeleteoriginal do notestablishabsence/manager/pinretirement. No skillchange installed.
+- Covers: REQ-242
+
+## TASK246 partial original service observation and retirement diagnosis (gate: partial)
+
+- Timestamp: 2026-12-16T17:58:35+00:00
+- Delivered: Three privateQA inputs/three docs;actual8rawSD-query-conflict observations andfullraw3671 failure captured,product35unchanged
+- Verified: source-only strictpinnedbuild/formatlintparse/immutable35-old243245. fixture-only4models106negatives/sevenargv/no-go/two nullablevariants. Actual29368exit1/logclosed/native8060exit1/EOF/fullraw3671hashdownload/logclosed/4maps. Actualstrictquerypositives1-2-7 plusallfourconflicts;owner-groupSystempresent. phase6/error183 afterDelete1/serviceclose1,firstnamedprobe branch ambiguous queryclosevsintentional183;manager/SDfrees unconfirmed. ForcedKernelclosednotSCMcleanup/0of114pins/new246UNKNOWN. No followup remoteoperations orsavedPID;alloriginalresultsobserved. REQ242lifetimepartial.
+- Next: Exact7tracked docs-ledger files andthreeprivateQA/secrets/indexreview/localpartialcommit,nopush. Then TASK247 existingREQ242 newnamespace/immutable246 preserved: preregister20boundedreadonlynamed-probe slots,closeonlyeachnewreferenceonce andrecordindividualopen-close-operation/native-vs-synthetic outcomes;successfulnameprobe maycontinueoriginalfiniteabsencepoll withoutadoption/delete/reconfig. Keep20*25ms window/original1060absence/STOPPEDPID0/Deleteonce/service-manager-SD-Job-log-before114pins/6maps mandatory;unknownclose/deadline retainsunknown,no retry. Actualquerypositivevscompletecleanup explicit. No old246or243service/root queries/adoptcleanup/reuse/savedPID;217227/7228972296 protected. Productionauthority/rollbackfaultcrash/IPCjournal/fullclients/masterrequirementscontinue.
+- Covers: REQ-242
+
+### Verification - TASK246 partial original service observation and retirement diagnosis (gate: partial)
+
+- Timestamp: 2026-12-16T17:58:35+00:00
+- Verified: source-only strictpinnedbuild/formatlintparse/immutable35-old243245. fixture-only4models106negatives/sevenargv/no-go/two nullablevariants. Actual29368exit1/logclosed/native8060exit1/EOF/fullraw3671hashdownload/logclosed/4maps. Actualstrictquerypositives1-2-7 plusallfourconflicts;owner-groupSystempresent. phase6/error183 afterDelete1/serviceclose1,firstnamedprobe branch ambiguous queryclosevsintentional183;manager/SDfrees unconfirmed. ForcedKernelclosednotSCMcleanup/0of114pins/new246UNKNOWN. No followup remoteoperations orsavedPID;alloriginalresultsobserved. REQ242lifetimepartial.
+- Covers: REQ-242
+
+### 2026-12-16T17:58:35+00:00 - checkpoint
+
+- Detail: TASK246 partial original service observation and retirement diagnosis: Three privateQA inputs/three docs;actual8rawSD-query-conflict observations andfullraw3671 failure captured,product35unchanged; verified: source-only strictpinnedbuild/formatlintparse/immutable35-old243245. fixture-only4models106negatives/sevenargv/no-go/two nullablevariants. Actual29368exit1/logclosed/native8060exit1/EOF/fullraw3671hashdownload/logclosed/4maps. Actualstrictquerypositives1-2-7 plusallfourconflicts;owner-groupSystempresent. phase6/error183 afterDelete1/serviceclose1,firstnamedprobe branch ambiguous queryclosevsintentional183;manager/SDfrees unconfirmed. ForcedKernelclosednotSCMcleanup/0of114pins/new246UNKNOWN. No followup remoteoperations orsavedPID;alloriginalresultsobserved. REQ242lifetimepartial.; gate: partial
+- Covers: REQ-242
 

@@ -805,3 +805,67 @@ untouched. Next use a new isolated service namespace and persist exact native
 phase/error/SCM ownership and cleanup receipts before any business assertion.
 Trusted production installer/image/service/root authority, journal/IPC,
 write-flush-release faults, crash/replay, full clients and master scope stay open.
+
+
+## TASK246 partial: strict query positives; retirement probe refused
+
+The new MaskProxyDisabledProbe246 fixture keeps product35 and the strict
+service security policy unchanged. It reports owner/group presence as actual
+metadata rather than treating a nullable field as generic fatal permission.
+Microsoft documents that successful owner/group retrieval may return NULL when
+the descriptor lacks that component; such metadata never grants authorization.
+See [GetSecurityDescriptorGroup](https://learn.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-getsecuritydescriptorgroup)
+and [GetSecurityDescriptorOwner](https://learn.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-getsecuritydescriptorowner).
+
+The strict pinned build, four local models,106 generated invalid receipts,
+seven actual invalid-argument refusals and actual no-go refusal pass. Two full
+nullable-metadata models correctly remain strict-policy nonacceptance. A local
+wrapper's missing INPUTS namespace entry was corrected before any remote run;
+the first successful native build/first source snapshot and failed checks remain
+preserved. The unchanged native image is not needlessly rebuilt.
+
+Actual cohort task246-service-1dfe820dc8 coordinator29368 exits1; its log closes.
+Original native8060 has observed approved boot/owner/birth/image, EOF and exit1.
+Unlike243, all3671 raw bytes survive: exclusive log is explicitly closed,
+memory/file download hashes agree, and the complete raw file is downloaded even
+when normal-retirement checking fails. The bounded1024-byte diagnosis prefix
+does not pretend to be the whole body. Four before/finally protection maps
+match; the normal after stage did not execute.
+
+All eight native observation records are independently decoded and agree with
+raw SD bytes. Actual owner/group are both present and SYSTEM in this run; nullable
+metadata is not its failure. Default SD is rejected. The legacy and modern DACL
+calls return0 and exact protected SYSTEM/Admin service DACL checks pass at
+indices1/2/7. Wrong image command, SID_NONE, narrower SYSTEM-only DACL and
+DEMAND_START are rejected; original DISABLED/SID/ACL values are restored.
+These actual strict query positives do not establish complete fixture retirement.
+
+The raw failure is phase6/error183 after created1, stopped1/PID0/state1/type16,
+one successful original DeleteService and original service-handle close.
+The first named presence probe reaches the success branch (absence_error remains0).
+The fixture then either fails closing that new query reference with183 or reaches
+its explicit ERROR_ALREADY_EXISTS classification; the record lacks a separate
+query-close result, so these paths cannot be distinguished. Do not call183 an
+observed CreateService conflict or claim the returned name is an original object
+or replacement. Manager close and the two descriptor frees are not confirmed.
+No retry, current-name query, saved PID lookup or follow-up remote cleanup occurs.
+
+SDK Kernel Job closed/exit-confirmed/drained/terminated are true, exit1, while
+natural-empty and normal-retirement are false. They do not prove external SCM
+cleanup. Zero of114 input pins close explicitly and no release trace exists.
+Preserve MaskProxyDisabledProbe246 and
+C:/Users/test/mpqa-20261210/t246-scm-9d1ad6d7aa4b with114 protections as a new
+historical UNKNOWN, in addition to243/217/227 and72289/72296. Full query/lifetime
+REQ242 remains partial. task246-service-partial.json and build/task246-plan/
+diagnosis.json preserve exact raw/source/build/observed state and hashes.
+
+Next use a new namespace and pre-owned bounded query-reference slots. A successful
+read-only named probe must close only its own reference, record that result, and
+may continue the existing finite absence observation without adopting, deleting
+or reconfiguring any named object. Unknown close still fails with no retry; a
+named object surviving the original bounded window is nonacceptance. Exact1060
+absence, original manager/descriptor/Job/log/pin retirement remain mandatory.
+Also record individual operation/close outcomes so a synthetic conflict cannot
+be confused with a native failure. Do not weaken product permissions or budgets.
+Trusted production initialization, faults/crash/replay, journal/IPC/fullclients
+and master remaining scope stay open. All started commands have observed exits.
