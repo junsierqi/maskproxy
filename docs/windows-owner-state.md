@@ -1,5 +1,7 @@
 # Windows 持久所有者：状态存储接线决定
 
+TASK226 records [combined SYSTEM root and identity-file evidence](windows-owner-state.md#task226-combined-system-root-and-identity-file-fixture): actual protected native file/DPAPI/new-object read, restricted access and original resource retirement. Production service, separate-process/restart and recovery acceptance remain pending; historical UNKNOWN is preserved.
+
 TASK225 adds an inactive [native protected identity file](windows-owner-state.md#task225-native-protected-installation-identity-file): fixed exclusive-create/existing-only handles, current-user DPAPI and strict context validation, actual local disk/negative tests. SYSTEM/root integration, restart and recovery acceptance remain pending; old UNKNOWN records are preserved.
 
 TASK224 adds inactive [original OS ancestor admission](windows-owner-state.md): fixedProgramFiles candidate,conservative native SD policy/originalNtHANDLE chain/explicit retirement,40SD+34lexical and actual local tests. No product root/state creation or SYSTEM bootstrap/recovery acceptance;old UNKNOWN preserved.
@@ -284,3 +286,35 @@ TASK225 local Windows evidence: strict MSVC C++20 `/W4 /WX` build and all six is
 Final observed results: 32 refusals; 33 fixture native allocations and nine fixture crypto outputs freed; 82 original fixture handles closed; four owned directories absent. Product output/file/query-token retirement is separately asserted. The original test process exited 0 and its logs closed. An intermediate review build failed on mixed DWORD initializer-list deduction; its logs and the first passing source/image snapshot are preserved before the explicit typed-array correction. Existing reparse fixture skip 1314 remains a skip.
 
 This proves current-user/new-object behavior only. Actual SYSTEM/service identity, combined original-root/protected-file admission, separate process/restart, disk/flush/release fault injection, installer receipts, operation journal and replay, IPC and activation remain pending. Flush/readback does not prove physical power-loss durability. Old TASK217 UNKNOWN, WFP 72289/72296 and all historical protection records remain untouched. Raw evidence stays in ignored `build/task225-plan` and `build/windows-owner-task225`; Git alone cannot restore it.
+
+
+## TASK226: combined SYSTEM root and identity-file fixture
+
+TASK226 / REQ-226 executes the unchanged TASK218/219/221/224/225 native components together in the new dedicated `MaskProxyStorageProbe226` service. The production service remains inactive. This is **fixture-only SYSTEM evidence**, not a production installer, separate-process reader, service restart, IPC or recovery acceptance.
+
+The new frozen context binds all 19 tracked native inputs, ten storage component source/header files, five private QA inputs, pinned compiler/linker/SDK, generated scripts and exact native images. Old TASK215/220/222 sources, images and acceptance records remain byte-exact. Their old source guards still refuse the new context; they were not relaxed. The QA-only host subset requires the admitted Program Files candidate to be `C:\Program Files` with two original ancestor handles. That explicit fixture condition is not a product path fallback or a portability claim.
+
+The SYSTEM service proves its native LocalSystem user, enabled exact service SID and absence of a thread token. It obtains the TASK224 original ancestor capability with bootstrap-parent access, then creates a fresh protected `MaskProxyQA226-<cohort>` directory under the original parent and a `store` child. Existing-name collision is refused, never adopted. TASK218 actual SD admission and TASK219 identity observation precede use. The TASK225 fixed `state` file is acquired, its actual SD checked, then committed using real SYSTEM current-user DPAPI, OS randomness, SHA256, one write, flush and original-handle readback.
+
+A metadata-only original file handle is opened before the writer closes: read attributes/control and synchronize, sharing read/write/delete, without data or DELETE access. It pins the original object while a new `StorageIdentity` object opens the existing file, passes actual SD admission and verifies the same nonce. This is a new object **in the same SYSTEM process**. The original directory handles and metadata pin remain live; no saved identifier or nonce becomes recovery authority.
+
+The restricted actor checks eight rights against the fresh protected store/state paths, all returning access denied 5, rather than sharing violation 32. These are path access denials; they do not independently identify which ancestor or leaf ACE caused refusal. Actual native SD checks separately validate the protected objects. QA control/proof files remain in an explicitly owned user cohort, so this does not prove a hostile same-account installer/control-channel boundary.
+
+| Observed native boundary | Final result |
+| --- | --- |
+| Original OS ancestor chain | Depth 2; 2 handles and 2 SD allocations retired; CoTaskMemFree returned normally |
+| Identity data | Written 1, read 1, nonce equality 1; actual ciphertext 390 bytes within the supported bound |
+| Identity resources | 3 native crypto calls, 3 outputs freed, 2 original data handles closed |
+| Protected object SDs | 7 successful actual SD checks with matching native allocation frees |
+| Original metadata / deletion | One metadata pin opened and closed; one new DELETE handle opened relative to the still-held original store, compared with the original pin before its consumed deletion/close |
+| Owned objects | Three created, removed and independently observed absent; original directory handles retired before the parent capability |
+| Service orchestration | Original SCM process and start thread naturally retired, exit 50; duplicate create rejected 1073; one DeleteService; specific service absence 1060; owned references closed |
+| Workers / old protection | Three Jobs empty/drained/closed before 117 file pins; six unchanged snapshots, two hosts at before/after/finally |
+
+The DELETE handle is acquired only after the data reader retires. The fixture retains original creation provenance, private directory handles and the metadata pin; it checks the current SD/object and consumes deletion once, closes the DELETE handle then original metadata pin and checks absence. This is controlled cleanup of newly created fixture objects, not existing-root admission or an implementation of recovery. Uncertain native/SCM outcomes must retain evidence and cannot grant cleanup authority.
+
+The actual cohort is `task226-storage-c9ffa377e0`; original local coordinator 30056 exited 0 and its log descriptor closed. Raw native RPC log is 2353 bytes. Eight parser/model tests passed before remote execution; the post-run audit rejected 111 mutations of the actual receipt, including root/data/resource counters, wrong ciphertext bounds/lifecycle, old boot, live process/thread/Job, missing pins, false absence and access results. This is parser evidence alongside the native experiment, not additional native fault injection. No unchanged production regression suite is claimed as newly run in TASK226; TASK225's six passing CTests remain its own evidence.
+
+Strict `/W4 /WX` C11/C++20 static-runtime builds and lint/format checks passed. The first build/image/source records were archived before review corrections: preserve component-returned Win32 errors instead of consulting stale GetLastError, and replace an inherited historical rebuild-reason label with an accurate pre-native review description. No failed remote attempt, reboot or native retry occurred in TASK226. All original build variants remain in `build/task226-native-*`; private QA sources, raw receipts and coordinator logs remain under the active bundle artifacts and `build/task226-plan`, excluded from Git. Preserve the whole workspace: this checkpoint alone cannot restore them.
+
+DPAPI uses the SYSTEM user identity, shared by other SYSTEM processes with different service SIDs; entropy and the public digest do not isolate services, authorize recovery, prevent rollback or establish freshness. OS-managed DPAPI profile/master-key/cache effects are not treated as fixture-owned files and are not deleted. Physical power-loss, separate-process reading, service crash/restart, disk/flush/release failures, trusted installation receipts, operation journal/replay, IPC and production activation remain pending. TASK217 UNKNOWN, rules 72289/72296 and all older protections remain unchanged.
