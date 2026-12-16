@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-15T23:12:57+00:00",
+  "updated_at_utc": "2026-12-16T01:50:43+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1061-20261215225444",
-  "exploration_output_plan_revision": 1061,
-  "exploration_output_at_utc": "2026-12-15T22:54:44+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1066-20261216014146",
+  "exploration_output_plan_revision": 1066,
+  "exploration_output_at_utc": "2026-12-16T01:41:46+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1061-20261215225444",
-  "ready_task_output_plan_revision": 1061,
-  "ready_task_output_at_utc": "2026-12-15T22:54:44+00:00",
-  "current_focus": "MB4 production ownership incomplete",
-  "next_gate": "Scoped native fixture",
+  "ready_task_output_id": "continuous-hardening-r1066-20261216014146",
+  "ready_task_output_plan_revision": 1066,
+  "ready_task_output_at_utc": "2026-12-16T01:41:46+00:00",
+  "current_focus": "MB4 production ownership implementation incomplete",
+  "next_gate": "Isolated service host and identity permission admission",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2537,6 +2537,18 @@
       "covers": [
         "REQ-213"
       ]
+    },
+    {
+      "name": "TASK214 production persistent owner architecture",
+      "timestamp_utc": "2026-12-16T01:49:48+00:00",
+      "event_sequence": 3826,
+      "delivered": "Inactive five-doc architecture for service principals,protected storage,authenticated fixed IPC,original lifecycle and recovery evidence;no product/native activation",
+      "verified": "source-only: check.py0/442unchanged/4old-docbytes/275links/source142/SDK96/frozen98/history9/accepted211-213 exact;fixture-only:controller gate10tests0skip0.043s original62547exit0;manual-inspection:same-agent architecture and threat/failure review",
+      "next": "Inspect exact stage/index and localcommit TASK214;then isolated fixed service host/token/permission admission before persistent writer. Keep72289/72296/allUNKNOWN/logs/local untouched;do not repeat211-213.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-214"
+      ]
     }
   ],
   "blocks": [
@@ -4053,10 +4065,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-15T22:54:11+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-214",
+      "description": "Define production Windows persistent owner privilege and recovery boundaries from actual SDK96 and native211-213 evidence; no activation claim.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T01:40:10+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1061,
-  "event_sequence": 3809,
+  "plan_revision": 1066,
+  "event_sequence": 3827,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -4186,6 +4205,15 @@
       "action": "Verify live state and gate, finish source transcript tests and retained-state checks.",
       "changes_plan": false,
       "plan_revision": 366
+    },
+    {
+      "timestamp_utc": "2026-12-16T01:40:09+00:00",
+      "summary": "Resume after host restart; inspect ledger and changes, deliver one scoped item at a time with quality and local checkpoints.",
+      "classification": "continue",
+      "rationale": "Existing MB and TASK213 next action remain authoritative; no new product requirement or permission needed.",
+      "action": "Preserve local and all UNKNOWN resources; resume production ownership design after verified TASK213 commit8d1fd55.",
+      "changes_plan": false,
+      "plan_revision": 1061
     }
   ],
   "pending_plan_update": false,
@@ -7173,6 +7201,26 @@
           "REQ-213"
         ],
         "plan_revision": 1061
+      },
+      {
+        "timestamp_utc": "2026-12-16T01:40:47+00:00",
+        "event_sequence": 3812,
+        "role": "planner",
+        "evidence": "Planned TASK-214 REQ-214 implementation plan and acceptance matrix under confirmed MB-4 from actual SDK96 parent/journal/private-storage/inactive-service/gate and native211-213 evidence plus Microsoft contracts. Controlled Exploration option B selects inactive one-service ownership architecture; five docs only, source-only/manual-inspection acceptance, original142/96/frozen98/history and old UNKNOWN preserved. Executor same-agent; no separate supervisor or subagent. No implementation activation.",
+        "covers": [
+          "REQ-214"
+        ],
+        "plan_revision": 1065
+      },
+      {
+        "timestamp_utc": "2026-12-16T01:41:45+00:00",
+        "event_sequence": 3816,
+        "role": "planner",
+        "evidence": "Planned TASK-214 REQ-214 implementation plan and acceptance matrix under confirmed MB-4 from actual SDK96 parent/journal/private-storage/inactive-service/gate and native211-213 evidence plus Microsoft contracts. Controlled Exploration B selects inactive one-service architecture; five docs only, source-only/manual-inspection acceptance, product/frozen/history and old UNKNOWN preserved. Earlier planning helper selected only Requirements body and left stale213 exploration; corrected by exact explicit section boundary before any tracked product/doc edit. Executor same-agent; no separate supervisor or subagent.",
+        "covers": [
+          "REQ-214"
+        ],
+        "plan_revision": 1066
       }
     ],
     "implementer": [
@@ -9546,6 +9594,16 @@
           "REQ-213"
         ],
         "plan_revision": 1061
+      },
+      {
+        "timestamp_utc": "2026-12-16T01:49:46+00:00",
+        "event_sequence": 3823,
+        "role": "implementer",
+        "evidence": "Implemented TASK-214 REQ-214 five-doc scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1066-20261216014325, READY_TASK_OUTPUT_ID continuous-hardening-r1066-20261216014146. New windows-persistent-owner.md and four byte-preserving links define principals, service token/storage/IPC, original-handle lifecycle, recovery failure table and next native admission. Recorded single-threaded SCM incompatibility and official provider serviceName wording ambiguity; no product activation or native call. Native edit interception remains host-required.",
+        "covers": [
+          "REQ-214"
+        ],
+        "plan_revision": 1066
       }
     ],
     "validator": [
@@ -11708,6 +11766,16 @@
           "REQ-213"
         ],
         "plan_revision": 1061
+      },
+      {
+        "timestamp_utc": "2026-12-16T01:49:46+00:00",
+        "event_sequence": 3824,
+        "role": "validator",
+        "evidence": "Validated TASK-214 REQ-214 source-only: python build/task214-plan/check.py exit0 confirms 442 unchanged tracked nonledger inputs, all four old doc bodies byte-exact, 275 local links, accepted211-213 plus source142/SDK96/frozen98/history9 exact; git -c core.whitespace=cr-at-eol diff --check0 preserves mixed historical bytes. Initial manager-venv source audit lacked paramiko and exited1 before checks; existing C:/miniconda3/python.exe read-only provenance succeeds without installing dependencies. fixture-only: manager-venv test_windows_controller_gate.py original exec session62547 exits0,10tests0skip0.043s; no native test or owned background resources. manual-inspection: architecture/source/official contracts and all acceptance boundaries reviewed; native service/globalVPN remain unverified.",
+        "covers": [
+          "REQ-214"
+        ],
+        "plan_revision": 1066
       }
     ],
     "reviewer": [
@@ -13840,6 +13908,16 @@
           "REQ-213"
         ],
         "plan_revision": 1061
+      },
+      {
+        "timestamp_utc": "2026-12-16T01:49:47+00:00",
+        "event_sequence": 3825,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-214 REQ-214 Implementation Quality Contract by same-agent review; no independent reviewer/subagent. User-intent fit: exactly TASK213 next production ownership architecture, no new product requirement or fictional phase completion. Considered the obvious better alternative: smaller reuse of approved parent/jobs/workers with a new OS service boundary versus saved-ID adoption,new driver or second Guardian; selected bounded inactive design. Acceptance/counterexamples cover spoofed IPC, user-writable roots, service rights, lost response, foreign ID/SD, writer death, cross-BFE ambiguity and disk loss. Single-threaded checks cannot be removed for SCM callbacks. All142/96/frozen98/history and old docs retained; no scripts/plugins/commands accepted from client. Native service token/rights, thread host, recoverable Jobs, actual crash/global policy, routes/DNS and fullVPN remain explicitly unverified. Source/manual evidence supports design only; public gate preserved. Branch closes architecture and continues isolated service admission.",
+        "covers": [
+          "REQ-214"
+        ],
+        "plan_revision": 1066
       }
     ],
     "closer": []
@@ -13847,33 +13925,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3791,
+  "exploration_output_event_sequence": 3817,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3792,
+  "ready_task_output_event_sequence": 3818,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r981-20261215161700",
-      "timestamp_utc": "2026-12-15T16:17:00+00:00",
-      "plan_revision": 981,
-      "event_sequence": 3393,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-197"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r986-20261215163211",
-      "timestamp_utc": "2026-12-15T16:32:11+00:00",
-      "plan_revision": 986,
-      "event_sequence": 3415,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-198"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r990-20261215164729",
       "timestamp_utc": "2026-12-15T16:47:29+00:00",
@@ -14071,15 +14127,37 @@
         "TASK-213"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1065-20261216014049",
+      "timestamp_utc": "2026-12-16T01:40:49+00:00",
+      "plan_revision": 1065,
+      "event_sequence": 3814,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-214"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1066-20261216014146",
+      "timestamp_utc": "2026-12-16T01:41:46+00:00",
+      "plan_revision": 1066,
+      "event_sequence": 3818,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-214"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-213",
-  "current_task_entered_at_utc": "2026-12-15T22:54:46+00:00",
-  "current_task_event_sequence": 3793,
-  "current_task_ready_output_id": "continuous-hardening-r1061-20261215225444",
+  "current_task_id": "TASK-214",
+  "current_task_entered_at_utc": "2026-12-16T01:41:47+00:00",
+  "current_task_event_sequence": 3819,
+  "current_task_ready_output_id": "continuous-hardening-r1066-20261216014146",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-15T23:12:57+00:00",
-  "current_task_closure_event_sequence": 3809,
+  "current_task_closed_at_utc": "2026-12-16T01:49:48+00:00",
+  "current_task_closure_event_sequence": 3827,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -16240,23 +16318,34 @@
       "event_sequence": 3809,
       "entry_event_sequence": 3793,
       "ready_task_output_id": "continuous-hardening-r1061-20261215225444"
+    },
+    {
+      "task_id": "TASK-214",
+      "status": "verified",
+      "reason": "checkpoint TASK214 production persistent owner architecture: Inactive five-doc architecture for service principals,protected storage,authenticated fixed IPC,original lifecycle and recovery evidence;no product/native activation",
+      "next": "Inspect exact stage/index and localcommit TASK214;then isolated fixed service host/token/permission admission before persistent writer. Keep72289/72296/allUNKNOWN/logs/local untouched;do not repeat211-213.",
+      "timestamp_utc": "2026-12-16T01:49:48+00:00",
+      "event_sequence": 3827,
+      "entry_event_sequence": 3819,
+      "ready_task_output_id": "continuous-hardening-r1066-20261216014146"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1061-20261215231206",
-  "pre_edit_plan_revision": 1061,
-  "pre_edit_at_utc": "2026-12-15T23:12:06+00:00",
-  "pre_edit_event_sequence": 3803,
-  "pre_edit_task_id": "TASK-213",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1066-20261216014325",
+  "pre_edit_plan_revision": 1066,
+  "pre_edit_at_utc": "2026-12-16T01:43:25+00:00",
+  "pre_edit_event_sequence": 3822,
+  "pre_edit_task_id": "TASK-214",
   "pre_edit_files": [
-    "docs/development.md",
-    "docs/device-client.md",
+    "docs/windows-persistent-owner.md",
+    "docs/windows-persistent-policy.md",
     "docs/security.md",
-    "docs/windows-persistent-policy.md"
+    "docs/device-client.md",
+    "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1061-20261215225444",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1061-20261215225444",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1066-20261216014146",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1066-20261216014146",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -24191,6 +24280,24 @@
       "plan_revision": 1061,
       "event_sequence": 3803,
       "at_utc": "2026-12-15T23:12:06+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1066-20261216014325",
+      "task_id": "TASK-214",
+      "owner": "agent",
+      "files": [
+        "docs/windows-persistent-owner.md",
+        "docs/windows-persistent-policy.md",
+        "docs/security.md",
+        "docs/device-client.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1066-20261216014146",
+      "exploration_output_id": "continuous-hardening-explore-r1066-20261216014146",
+      "visible_output_id": "continuous-hardening-visible-r1066-20261216014322",
+      "plan_revision": 1066,
+      "event_sequence": 3822,
+      "at_utc": "2026-12-16T01:43:25+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -31733,6 +31840,23 @@
       "exploration_output_id": "continuous-hardening-explore-r1061-20261215225444",
       "event_sequence": 3795,
       "acquired_at_utc": "2026-12-15T22:55:32+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1066-20261216014324",
+      "owner": "agent",
+      "task_id": "TASK-214",
+      "files": [
+        "docs/windows-persistent-owner.md",
+        "docs/windows-persistent-policy.md",
+        "docs/security.md",
+        "docs/device-client.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1066,
+      "ready_task_output_id": "continuous-hardening-r1066-20261216014146",
+      "exploration_output_id": "continuous-hardening-explore-r1066-20261216014146",
+      "event_sequence": 3821,
+      "acquired_at_utc": "2026-12-16T01:43:24+00:00"
     }
   ],
   "delegation_records": [
@@ -33181,6 +33305,16 @@
       "plan_revision": 1057,
       "event_sequence": 3788,
       "recorded_at_utc": "2026-12-15T22:54:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1061-20261216014009",
+      "classification": "new-related-scope",
+      "summary": "TASK214 production persistent owner privilege and recovery architecture",
+      "rationale": "Explicit TASK213 next action; dynamic parent cannot provide process-crash persistent policy ownership.",
+      "action": "Record source-grounded inactive design and ordered native acceptance gates without activating services or policy.",
+      "plan_revision": 1061,
+      "event_sequence": 3810,
+      "recorded_at_utc": "2026-12-16T01:40:09+00:00"
     }
   ],
   "scope_override_records": [
@@ -34096,7 +34230,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1061-20261215225530",
+  "visible_output_id": "continuous-hardening-visible-r1066-20261216014322",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -37597,6 +37731,20 @@
       "at_utc": "2026-12-15T22:55:30+00:00",
       "assistant_body_sha256": "2312689b0db6510528f77de752f28408c5ec555b10088f0addd95094a30aea02",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1066-20261216014322",
+      "task_id": "TASK-214",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "5305c53dbf6db4b2a9d6786440357d583fa14800734885f0a7f7e230644c8e13",
+      "ready_task_output_id": "continuous-hardening-r1066-20261216014146",
+      "exploration_output_id": "continuous-hardening-explore-r1066-20261216014146",
+      "plan_revision": 1066,
+      "event_sequence": 3820,
+      "at_utc": "2026-12-16T01:43:22+00:00",
+      "assistant_body_sha256": "0837f4c9cac83e2967262de3acfeca00926f95e2349af9a991319ed493579e7b",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -37896,9 +38044,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-15T22:54:41+00:00",
-  "master_backlog_plan_revision": 1061,
-  "master_backlog_event_sequence": 3789,
+  "master_backlog_synced_at_utc": "2026-12-16T01:41:43+00:00",
+  "master_backlog_plan_revision": 1066,
+  "master_backlog_event_sequence": 3815,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -40009,6 +40157,17 @@
         "REQ-213"
       ],
       "plan_revision": 1061
+    },
+    {
+      "timestamp_utc": "2026-12-16T01:50:43+00:00",
+      "id": "I-214",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "TASK214 workflow observation: planning helper initially selected only Requirements body, leaving stale TASK213 exploration; exact section-boundary assertion repaired before doc edits. Brief visibility translation was refused because controller requires plan-bound verbatim blocks; exact displayed pair then passed before lease/pre-edit. These are execution mistakes,not new skill rule gaps; no skill mutation. Initial provenance command in manager-venv lacked paramiko; existing original conda interpreter completed read-only facts,without installation or remote call. Default Git diff-check flags accepted CRLF under -text; explicit cr-at-eol check passes without rewriting frozen bytes. All failed tool attempts retained in session and build/task214-plan step records.",
+      "covers": [
+        "REQ-214"
+      ],
+      "plan_revision": 1066
     }
   ],
   "pending_plan_update_sections": [],
@@ -40546,15 +40705,15 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "a9e56025b2571348f21fbdc33c20af3dd393d009af107eafa66fde00243aef75",
-  "ready_task_output_plan_fingerprint": "a9e56025b2571348f21fbdc33c20af3dd393d009af107eafa66fde00243aef75",
+  "exploration_output_plan_fingerprint": "6aa02748a8ab02795906cebad25de32686a4f4635e3fa01c6e78c3d4ec4ace8d",
+  "ready_task_output_plan_fingerprint": "6aa02748a8ab02795906cebad25de32686a4f4635e3fa01c6e78c3d4ec4ace8d",
   "last_user_input_decision": {
-    "timestamp_utc": "2026-12-13T03:25:12+00:00",
-    "summary": "Resume paused TASK-75 after upgrade; Windows option1 already confirmed.",
+    "timestamp_utc": "2026-12-16T01:40:09+00:00",
+    "summary": "Resume after host restart; inspect ledger and changes, deliver one scoped item at a time with quality and local checkpoints.",
     "classification": "continue",
-    "rationale": "Explicit resume of active scoped work; no new policy decision.",
-    "action": "Verify live state and gate, finish source transcript tests and retained-state checks.",
+    "rationale": "Existing MB and TASK213 next action remain authoritative; no new product requirement or permission needed.",
+    "action": "Preserve local and all UNKNOWN resources; resume production ownership design after verified TASK213 commit8d1fd55.",
     "changes_plan": false,
-    "plan_revision": 366
+    "plan_revision": 1061
   }
 }

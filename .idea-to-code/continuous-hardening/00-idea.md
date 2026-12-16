@@ -1278291,6 +1278291,9 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278330,6 +1278333,7 @@ Actual approved3.14.11 root from TASK141 selected explicitly, normal release/EOF
 ### REQ-144 currentdev11 distribution/installed parity (MB-4)
 Freeze unchanged SDK71 from TASK142 plus metadata/README (73inputs) as new owned dev11 wheel/sdist, complete backend/RECORD/payload checks and pinned build tools. Preserve exact olddev6/dev5 artifacts and prior installed namespaces. Fresh actual Windows85/Linux99 offline installs with exact4wheel closure/current installed origins/dependency negative/CLI/boot/cold worker/TPM owned key retirement/IP/service/address-route and new installed fixed13-source capsule/typed worker contracts. Windows installed SDK additionally creates its own private official3.14.11 runtime37files and six fixed original supervisor scenarios, no guard bypass.
 Acceptance matrix: source/current archive/input changes or foreign origin/modified dependency refuse; actual installed capsule verifies13 immutable hashes and bounded frame, bad typed contracts reject without effects. Genuine installed Windows close/EOF/hold/invalid/abort/15s withholding retain distinct facts and child-before-pins, every loaded module remains installed. Linux uses fresh owned executable tmpfs, original192MiB root reserve/1GiB initial tmpfs+Mem admission,768MiB/512MiB continuing and observed128MiB budget, no mount change/unrelated deletion. Temporary bounds are observations/admission, not kernel quota or persistent install. Exact version71 current SDK not substituted with older archives.
+
 ## Intake Gate
 
 - Understanding: Continue autonomously, fix evidenced issues and complete feasible optimization/acceptance tasks until development list resolved.
@@ -1278342,30 +1278346,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK212 committed098e558 same-key refusal passes;DACL conflict and new positive observer branch remain unexecuted.
+- Trigger: TASK213 verified and committed8d1fd55; SDK96 parent still owns dynamic policy and cannot guarantee parent-crash ordering.
 - Constraints:
-  - Verify TASK-213 REQ-213 edits only nine enumerated Files. Preserve all142 product sources/SDK96/frozen98/history9/accepted211and212 artifacts,retained72289/old roots/UNKNOWN contexts. Only new own-image UDP17/192.0.2.20/1194 fixture on approved Windows85;Linux99 guard reads. No packets,global policy,shared container/provider/sublayer mutation,old adoption/cleanup,local169native,route/DNS/adapter/service/driver/BFE changes,reboot,log reset,push/publication.
+  - Design/docs only; no service installation, native network call, remote operation, old-state adoption, packaging or public gate change. Preserve local, retained72289/72296 and all UNKNOWN contexts.
 - Planned Scope:
-  - Required Now: TASK213 REQ213 / MB-4: observe exact protected DACL conflict refusal with zero native Delete,controlled original creator restoration and retirement,then actual original observer positive ID cleanup.
-  - Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-writer quiescence and cross-BFE recovery,global crash protection,route/DNS/fullVPN/device switch and MB5 remain open. SetSecurity is by key and outside transactions,so this controlled fixture is not an atomic SD compare-and-set or hostile same-account isolation guarantee.
-  - What READY Will Cover: New fixed C derived from212 trusted output/policy/security/count helpers;all Delete calls one-shot original-ID wrapper and all SetSecurity calls a counted wrapper. Original creator alone stores AddID and both explicit protected userGA+SYSTEMGA versus userGR+SYSTEMGA descriptors. After initial binding,creator validates its same originalID/full policy/SD and changes only its own DACL outside any transaction;checks exact restricted result. Observer receives deliberately negative removal request while controlled writer is live,reads exact known restricted SD and original policy in RW transaction,aborts0/refuses before Delete;this does not authorize production cleanup before writer retirement. Original creator confirms only its recorded restricted state,restores its own original DACL once outside transactions,checks exact original policy/SD,closes0/EOF/Job leaving policy. Parent then authorizes positive observer path only after original writer retirement;fresh ID/policy/SD proof precedes first DeleteById/commit0/specific ID+keyNOTFOUND/engineclose0. A known precondition conflict is distinct from unknown native outcome:no retry of unknown Set/Delete/close or guessed-key restore. Two read-only retained72289 guards remain branch-isolated before/after;four original Jobs,one immutable calling0 intent/derived115pins,256MiB reserve,raw65536/encoded16384/RPC262144/line8192/total16384 caps and10old92/41 maps. Eight source/receipt/count/order models,pinned13WFP import build,actual receipt corruptions/Ruff/docs/index and monitored coordinator. Review/localcommit,then production ownership architecture instead of further fixture-only loops.
+  - Required Now: TASK214/REQ214 under confirmed MB-4; production owner, ordinary-user isolation, protected history, lifecycle and recovery evidence architecture.
+  - Deferred: Service implementation and actual token/ACL tests, persistent writer and crash tests, cross-BFE/reboot recovery, global policy, route/DNS/fullVPN, device switch and later MB items.
+  - What READY Will Cover: One architecture document and links in persistent-policy/security/device/development docs; source inspection and explicit negative/recovery acceptance table. No new product module.
 - Options Considered:
-  - Option A: Ignore SD changes or restore any saved descriptor;rejected foreign/unknown mutation risk.
-  - Option B: Put SetSecurity inside WFP transaction;rejected official TXN_IN_PROGRESS contract.
-  - Option C: Original creator changes/restores only own recorded DACL,negative then post-retirement positive observer path;selected.
+  - Option A: User-owned persistent Python worker with saved IDs; rejected because same-user storage/SD and PID reuse cannot prove recovery ownership.
+  - Option B: Separate own-process privileged Windows service with service SID and protected installation/history; selected as inactive implementation direction with native permission admission first.
+  - Option C: New kernel driver; deferred because no evidence requires a new driver before testing user-mode WFP service ownership.
 - Decision:
-  - Chosen option: C, controlled original-owner DACL conflict.
-  - Decision reason: Tests exact safety precondition and positive cleanup without generic recovery authority.
-  - Rejected options: Forced ownership reset,old72289 adoption,transactional SetSecurity,generic foreign SD repair.
-  - Unverified items: Native DACL conflict/restoration pending;production privilege/epoch/global protection remain open.
+  - Chosen option: B, one privileged owner and unprivileged fixed-request client.
+  - Decision reason: Moves policy and core lifecycle out of GUI death while preserving existing strict original-handle and immutable-runtime rules; no second Guardian service unless evidence requires it.
+  - Rejected options: Saved-ID recovery, blanket SD repair, unrestricted client-supplied commands, immediate global activation.
+  - Unverified items: Native service rights and root-container admission, peer authentication, protected service storage, transactional recovery, cross-BFE identity, boot-time and global packet coverage.
   - Decision adequacy:
-    - Alternatives checked: qa_task212_persistent_aba.py fixed original Job/pin/intents;task212-persistent-creator.c inspect/security_equal/delete_once/retained branch;Microsoft FwpmFilterSetSecurityInfoByKey0/access-control require no transaction and owner WRITE_DAC semantics.
-    - Why selected path is better under current constraints: One original creator retains live Add/mutation context;explicit narrow SD state is read before each write,with no old resource adoption.
-    - Not-proven-optimal boundary: By-key setter read/write gap is not atomic CAS;only controlled writer experiment,not safe hostile concurrent generic restore.
+    - Alternatives checked: windows_wfp_udp_parent.py constructor/resume/close, windows_udp_filter_journal.py schema/actor, private_storage.py ACL, inactive service session/transcript, public controller gate, native211-213 reports; Microsoft access-control/object-management/service-SID/provider contracts.
+    - Why selected path is better under current constraints: Existing parent/worker components remain intact; new authority is introduced only behind a separately tested OS boundary, avoiding fake recovery from old rows or speculative driver work.
+    - Not-proven-optimal boundary: Architecture is a reviewable decision, not observed native service isolation or complete crash safety. Conflicting official serviceName descriptions stay unresolved until a dedicated isolated test.
 - Verification Plan:
-  - Source-only: Eight safety/protocol/count/limits models,pinned build/13WFP imports/source142/96/frozen98/history9/accepted211212/Ruff/docs/index and actualreceipt negatives.
-  - Fixture-only: Real exact SD change/refusal/owned restoration,original writer Job retirement then actual positive original observer cleanup,fourJobs/derivedpins/retained72289/10oldmaps.
-- Required User Input: none;strategy1/owned test scope/local commits already authorized.
+  - source-only: Compare design with actual owner/close/journal/gate code; check documentation links, scoped diff and product/frozen bytes unchanged.
+  - manual-inspection: Review threat principals, state transitions and failure/negative acceptance obligations, explicitly label every unimplemented branch.
+- Required User Input: none; this is the explicitly authorized reversible architecture next action, not service deployment or policy activation.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278412,6 +1278416,9 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-79 | Inactive native interface ID observations | Strict GUID/LUID/index, checked repeated bidirectional native conversions and exact expected mismatch refusal, actual readonly Windows plus hostile input/API fixtures | Alias/fixture as ownership, ignored status, index reuse, default compartment as thread authority, setters or old guard mutation | Component observations only; driver/core/compartment/IPC/native recovery remain separate |
 
 | REQ-80 | Private portable backup Windows context | Exact official archive/signature, current-token private path/ACLs, create-only bounded extraction, isolated native/model/DPAPI/origin evidence and preserved outside environment | PATH/old client/guard bypass, ancestor ACL repair, overwritten context/logs, installer/driver/reboot or TPM presence as physical proof | Source-validation context only; complete client/native lifecycle deferred |
+
+| REQ-214 | MB-4 persistent owner architecture | Explicit OS principals, fixed IPC, intent-before-effect, core-first retirement and qualified recovery | Saved PID/ID/SD treated as authority; old UNKNOWN adopted; design claimed native acceptance | Docs/source only, public gate unchanged | SDK96 parent/journal/storage/native211-213 | Peer spoof, foreign replacement, missing receipts, crash and BFE restart | Bounded admissions and no silent policy removal | Protected versioned future history; legacy unchanged | Unknown keeps policy/evidence and blocks new sessions | Static actionable unavailable/pending status | No secrets or raw acceptance in Git | source-only; manual-inspection |
+
 
 ## Master Backlog
 
@@ -1279293,10 +1279300,8 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 
 
 
-TASK213 REQ213 / MB-4: observe exact protected DACL conflict refusal with zero native Delete,controlled original creator restoration and retirement,then actual original observer positive ID cleanup.
-Verify TASK-213 REQ-213 edits only nine enumerated Files. Preserve all142 product sources/SDK96/frozen98/history9/accepted211and212 artifacts,retained72289/old roots/UNKNOWN contexts. Only new own-image UDP17/192.0.2.20/1194 fixture on approved Windows85;Linux99 guard reads. No packets,global policy,shared container/provider/sublayer mutation,old adoption/cleanup,local169native,route/DNS/adapter/service/driver/BFE changes,reboot,log reset,push/publication.
-New fixed C derived from212 trusted output/policy/security/count helpers;all Delete calls one-shot original-ID wrapper and all SetSecurity calls a counted wrapper. Original creator alone stores AddID and both explicit protected userGA+SYSTEMGA versus userGR+SYSTEMGA descriptors. After initial binding,creator validates its same originalID/full policy/SD and changes only its own DACL outside any transaction;checks exact restricted result. Observer receives deliberately negative removal request while controlled writer is live,reads exact known restricted SD and original policy in RW transaction,aborts0/refuses before Delete;this does not authorize production cleanup before writer retirement. Original creator confirms only its recorded restricted state,restores its own original DACL once outside transactions,checks exact original policy/SD,closes0/EOF/Job leaving policy. Parent then authorizes positive observer path only after original writer retirement;fresh ID/policy/SD proof precedes first DeleteById/commit0/specific ID+keyNOTFOUND/engineclose0. A known precondition conflict is distinct from unknown native outcome:no retry of unknown Set/Delete/close or guessed-key restore. Two read-only retained72289 guards remain branch-isolated before/after;four original Jobs,one immutable calling0 intent/derived115pins,256MiB reserve,raw65536/encoded16384/RPC262144/line8192/total16384 caps and10old92/41 maps. Eight source/receipt/count/order models,pinned13WFP import build,actual receipt corruptions/Ruff/docs/index and monitored coordinator. Review/localcommit,then production ownership architecture instead of further fixture-only loops.
-Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-writer quiescence and cross-BFE recovery,global crash protection,route/DNS/fullVPN/device switch and MB5 remain open. SetSecurity is by key and outside transactions,so this controlled fixture is not an atomic SD compare-and-set or hostile same-account isolation guarantee.
+
+TASK214 REQ214 / MB-4: inactive production ownership architecture. Define one own-process privileged service, service-SID identity and ordinary-user isolation; service-protected storage, fixed authenticated IPC, durable intent/effect/reconciliation and original core-first retirement. No saved ID/PID or matching metadata grants authority, no legacy adoption. Select initial LocalSystem plus service SID only as a native-tested admission candidate; restricted/least-privilege reduction cannot assume container access. Boot/global/cross-BFE claims require independent future gates. Source-only and manual-inspection acceptance, no product/native changes. Next scoped work is isolated service identity/permissions admission before any persistent writer.
 ## Implementation Plan
 
 
@@ -1337247,3 +1337252,30 @@ Done Criteria:
 Planned Verification:
 - source-only: Eight typed protocol/count/order/limits/readonly safety models,pinned compiler/headers/libs/13WFP imports,actualreceipt negatives and exact142/96/98/history/accepted211212/Ruff/docs/index.
 - fixture-only: Windows85 exact protected SD restriction/zeroDelete refusal/owned restoration/original writer retirement/positive original-ID cleanup,fourJobs/derived115pins/retained72289 beforeafter/10old92/41maps,original resource and receipt caps.
+
+### TASK-214: Define production persistent owner privilege and recovery architecture
+Covers: REQ-214
+Gate Status: READY
+Files:
+- docs/windows-persistent-owner.md
+- docs/windows-persistent-policy.md
+- docs/security.md
+- docs/device-client.md
+- docs/development.md
+Execution Details:
+- Write an inactive source-grounded architecture with principals, trust boundaries, fixed IPC, service install/admission, separate new storage/schema and no legacy migration, WFP lifetime/permission caveats, crash/recovery decision table, original-core retirement and ordered implementation acceptance. Link from four existing docs without rewriting historical evidence. Preserve all product142/SDK96/frozen98/history and old records. Verify links and exact bytes, review and focused local commit before next service admission slice.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify actual SDK96 parent constructor/resume/close, UDP journal actor/schema, private storage user ACL, inactive service session/transcript, controller policy gate and native211-213 reports.
+- Assumption Handling: Verify service SID alone is neither permission grant nor security clearance; LocalSystem and restricted candidates need actual token/root-container/ACL tests; provider serviceName official wording differs, so no boot guarantee.
+- Scope Boundary: Verify five docs only plus active bundle, generated local audit excluded. No service/process/network/registry modification, package rebuild, old-record adoption, local access, remote run, reboot or publication.
+- Real Path / Mock Policy: Verify design/source inspection is not runtime evidence; retain exact historic fixture-only boundaries and public Windows refusal.
+- Regression Surface: Verify local document links, preserved old doc bodies and unchanged product/frozen source; negative/recovery table covers unauthorized user, foreign object, lost response, crash, disk failure and BFE ambiguity.
+- Security/Safety Notes: Verify client cannot choose command/path/ID/SD or issue cleanup, original handles and pins retained, persistent protection not removed merely on UI/service death, no generic ownership repair.
+- Shortcut Risk Check: Verify no product API scaffold invented to satisfy docs, no new driver or second service without evidence, no fictional completed stage, no metadata equality as ownership.
+- Reviewer Must Verify: Verify same-agent review, user-intent fit and smaller existing-component reuse; scope/acceptance examples/counterexamples/risks and explicit native followups, no fullVPN claim.
+Done Criteria:
+- Reviewable architecture explains who may mutate each resource, what must be durable before effects, what evidence authorizes retirement/recovery and which states remain UNKNOWN; legacy72289/72296 remain protected.
+- Documentation links/source preservation/scoped diff pass, manual review separates decisions from facts and records residual risks; focused local Git checkpoint then next isolated service-admission scope.
+Planned Verification:
+- source-only: Actual source/docs comparison, local links, unchanged product and frozen inputs, scoped diff and index byte checks; no runtime claim.
+- manual-inspection: Threat/permission/IPC/storage/lifecycle/recovery acceptance table and smaller alternative review, all deferred native claims explicit.

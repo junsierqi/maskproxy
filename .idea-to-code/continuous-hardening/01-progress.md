@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 production ownership incomplete
-- Next gate: Scoped native fixture
+- Current focus: MB4 production ownership implementation incomplete
+- Next gate: Isolated service host and identity permission admission
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-213 REQ-213 Controlled Exploration/requirements acceptance matrix from immutable212 C inspect/security_equal/delete_once and actual original QA runtime/receipts. Official SetSecurityByKey requires no transaction;owned creator only records original AddID/two protected SD states,zeroDelete known-conflict request then owned restore/Job retirement before positive cleanup. Nine-file fixture scope,no production CAS or old cleanup authority. Executor agent same-agent,no separate supervisor/subagent. | REQ-213 |
-| Implementer | Implemented TASK-213 REQ-213 fixed original-owner DACL conflict/restore and observer cleanup,dual old readonly guards and docs;READY_TASK_OUTPUT_ID continuous-hardening-r1061-20261215225444;PRE_EDIT_OK_ID continuous-hardening-preedit-r1061-20261215231206. Preserved first failure and frozen product sources. | REQ-213 |
-| Validator | Validated TASK-213 REQ-213 source-only8models0skip4.491s/13imports/11actualreceipt corruptions/frozen142/96/98/history9/211212 exact. fixture-only task213-persistent-9aebea4bdc original6176exit0/logclosed,exact protected GA/GR/GA,conflict0Delete,creator2Set/0Delete retires thenobserver firstDelete/commit/ID+keyNOTFOUND;4Jobs/115pins/10oldmaps/dual retainedguards. Old72289/72296 UNKNOWN preserved,no fullVPN claim. | REQ-213 |
-| Reviewer | Reviewed TASK-213 REQ-213 Implementation Quality Contract by same-agent review,no independent review/subagent. Considered the obvious better alternative: a smaller,simpler original-owner controlled fixture versus generic foreign repair. Actual conflict and positive cleanup observed;field-only request fixes invalid flags without relaxing protected twoACE checks. By-key setter is non-atomic;known conflict differs from unknown write. Original Jobs/pins and dual retained guards inspected;first failed context never adopted. Product service ownership/globalVPN remains open,next production architecture. | REQ-213 |
+| Planner | Planned TASK-214 REQ-214 implementation plan and acceptance matrix under confirmed MB-4 from actual SDK96 parent/journal/private-storage/inactive-service/gate and native211-213 evidence plus Microsoft contracts. Controlled Exploration B selects inactive one-service architecture; five docs only, source-only/manual-inspection acceptance, product/frozen/history and old UNKNOWN preserved. Earlier planning helper selected only Requirements body and left stale213 exploration; corrected by exact explicit section boundary before any tracked product/doc edit. Executor same-agent; no separate supervisor or subagent. | REQ-214 |
+| Implementer | Implemented TASK-214 REQ-214 five-doc scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1066-20261216014325, READY_TASK_OUTPUT_ID continuous-hardening-r1066-20261216014146. New windows-persistent-owner.md and four byte-preserving links define principals, service token/storage/IPC, original-handle lifecycle, recovery failure table and next native admission. Recorded single-threaded SCM incompatibility and official provider serviceName wording ambiguity; no product activation or native call. Native edit interception remains host-required. | REQ-214 |
+| Validator | Validated TASK-214 REQ-214 source-only: python build/task214-plan/check.py exit0 confirms 442 unchanged tracked nonledger inputs, all four old doc bodies byte-exact, 275 local links, accepted211-213 plus source142/SDK96/frozen98/history9 exact; git -c core.whitespace=cr-at-eol diff --check0 preserves mixed historical bytes. Initial manager-venv source audit lacked paramiko and exited1 before checks; existing C:/miniconda3/python.exe read-only provenance succeeds without installing dependencies. fixture-only: manager-venv test_windows_controller_gate.py original exec session62547 exits0,10tests0skip0.043s; no native test or owned background resources. manual-inspection: architecture/source/official contracts and all acceptance boundaries reviewed; native service/globalVPN remain unverified. | REQ-214 |
+| Reviewer | Reviewed TASK-214 REQ-214 Implementation Quality Contract by same-agent review; no independent reviewer/subagent. User-intent fit: exactly TASK213 next production ownership architecture, no new product requirement or fictional phase completion. Considered the obvious better alternative: smaller reuse of approved parent/jobs/workers with a new OS service boundary versus saved-ID adoption,new driver or second Guardian; selected bounded inactive design. Acceptance/counterexamples cover spoofed IPC, user-writable roots, service rights, lost response, foreign ID/SD, writer death, cross-BFE ambiguity and disk loss. Single-threaded checks cannot be removed for SCM callbacks. All142/96/frozen98/history and old docs retained; no scripts/plugins/commands accepted from client. Native service token/rights, thread host, recoverable Jobs, actual crash/global policy, routes/DNS and fullVPN remain explicitly unverified. Source/manual evidence supports design only; public gate preserved. Branch closes architecture and continues isolated service admission. | REQ-214 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20125,4 +20125,98 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK213 owned DACL conflict: Controlled original SD restoration and post-retirement positive cleanup; verified: source-only:8models/11receipt corruptions/frozen sources;fixture-only:6176exit0/4Jobs/115pins/10maps/dual retainedguards; gate: pass
 - Covers: REQ-213
+
+### 2026-12-16T01:40:09+00:00 - user-input
+
+- Detail: continue: Resume after host restart; inspect ledger and changes, deliver one scoped item at a time with quality and local checkpoints.; action: Preserve local and all UNKNOWN resources; resume production ownership design after verified TASK213 commit8d1fd55.
+
+### 2026-12-16T01:40:09+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1061-20261216014009: new-related-scope TASK214 production persistent owner privilege and recovery architecture
+
+### 2026-12-16T01:40:10+00:00 - requirement-add
+
+- Detail: REQ-214: Define production Windows persistent owner privilege and recovery boundaries from actual SDK96 and native211-213 evidence; no activation claim.
+- Covers: REQ-214
+
+### 2026-12-16T01:40:14+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T01:40:47+00:00 - role-planner
+
+- Detail: Planned TASK-214 REQ-214 implementation plan and acceptance matrix under confirmed MB-4 from actual SDK96 parent/journal/private-storage/inactive-service/gate and native211-213 evidence plus Microsoft contracts. Controlled Exploration option B selects inactive one-service ownership architecture; five docs only, source-only/manual-inspection acceptance, original142/96/frozen98/history and old UNKNOWN preserved. Executor same-agent; no separate supervisor or subagent. No implementation activation.
+- Covers: REQ-214
+
+### 2026-12-16T01:40:49+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1065-20261216014049
+
+### 2026-12-16T01:41:43+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T01:41:45+00:00 - role-planner
+
+- Detail: Planned TASK-214 REQ-214 implementation plan and acceptance matrix under confirmed MB-4 from actual SDK96 parent/journal/private-storage/inactive-service/gate and native211-213 evidence plus Microsoft contracts. Controlled Exploration B selects inactive one-service architecture; five docs only, source-only/manual-inspection acceptance, product/frozen/history and old UNKNOWN preserved. Earlier planning helper selected only Requirements body and left stale213 exploration; corrected by exact explicit section boundary before any tracked product/doc edit. Executor same-agent; no separate supervisor or subagent.
+- Covers: REQ-214
+
+### 2026-12-16T01:41:46+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1066-20261216014146
+
+### 2026-12-16T01:41:47+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-214; ready_output=continuous-hardening-r1066-20261216014146
+
+### 2026-12-16T01:43:22+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1066-20261216014322 for TASK-214
+
+### 2026-12-16T01:43:24+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1066-20261216014324: agent owns TASK-214
+
+### 2026-12-16T01:43:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1066-20261216014325 for TASK-214
+
+### 2026-12-16T01:49:46+00:00 - role-implementer
+
+- Detail: Implemented TASK-214 REQ-214 five-doc scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1066-20261216014325, READY_TASK_OUTPUT_ID continuous-hardening-r1066-20261216014146. New windows-persistent-owner.md and four byte-preserving links define principals, service token/storage/IPC, original-handle lifecycle, recovery failure table and next native admission. Recorded single-threaded SCM incompatibility and official provider serviceName wording ambiguity; no product activation or native call. Native edit interception remains host-required.
+- Covers: REQ-214
+
+### 2026-12-16T01:49:46+00:00 - role-validator
+
+- Detail: Validated TASK-214 REQ-214 source-only: python build/task214-plan/check.py exit0 confirms 442 unchanged tracked nonledger inputs, all four old doc bodies byte-exact, 275 local links, accepted211-213 plus source142/SDK96/frozen98/history9 exact; git -c core.whitespace=cr-at-eol diff --check0 preserves mixed historical bytes. Initial manager-venv source audit lacked paramiko and exited1 before checks; existing C:/miniconda3/python.exe read-only provenance succeeds without installing dependencies. fixture-only: manager-venv test_windows_controller_gate.py original exec session62547 exits0,10tests0skip0.043s; no native test or owned background resources. manual-inspection: architecture/source/official contracts and all acceptance boundaries reviewed; native service/globalVPN remain unverified.
+- Covers: REQ-214
+
+### 2026-12-16T01:49:47+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-214 REQ-214 Implementation Quality Contract by same-agent review; no independent reviewer/subagent. User-intent fit: exactly TASK213 next production ownership architecture, no new product requirement or fictional phase completion. Considered the obvious better alternative: smaller reuse of approved parent/jobs/workers with a new OS service boundary versus saved-ID adoption,new driver or second Guardian; selected bounded inactive design. Acceptance/counterexamples cover spoofed IPC, user-writable roots, service rights, lost response, foreign ID/SD, writer death, cross-BFE ambiguity and disk loss. Single-threaded checks cannot be removed for SCM callbacks. All142/96/frozen98/history and old docs retained; no scripts/plugins/commands accepted from client. Native service token/rights, thread host, recoverable Jobs, actual crash/global policy, routes/DNS and fullVPN remain explicitly unverified. Source/manual evidence supports design only; public gate preserved. Branch closes architecture and continues isolated service admission.
+- Covers: REQ-214
+
+## TASK214 production persistent owner architecture (gate: pass)
+
+- Timestamp: 2026-12-16T01:49:48+00:00
+- Delivered: Inactive five-doc architecture for service principals,protected storage,authenticated fixed IPC,original lifecycle and recovery evidence;no product/native activation
+- Verified: source-only: check.py0/442unchanged/4old-docbytes/275links/source142/SDK96/frozen98/history9/accepted211-213 exact;fixture-only:controller gate10tests0skip0.043s original62547exit0;manual-inspection:same-agent architecture and threat/failure review
+- Next: Inspect exact stage/index and localcommit TASK214;then isolated fixed service host/token/permission admission before persistent writer. Keep72289/72296/allUNKNOWN/logs/local untouched;do not repeat211-213.
+- Covers: REQ-214
+
+### Verification - TASK214 production persistent owner architecture (gate: pass)
+
+- Timestamp: 2026-12-16T01:49:48+00:00
+- Verified: source-only: check.py0/442unchanged/4old-docbytes/275links/source142/SDK96/frozen98/history9/accepted211-213 exact;fixture-only:controller gate10tests0skip0.043s original62547exit0;manual-inspection:same-agent architecture and threat/failure review
+- Covers: REQ-214
+
+### 2026-12-16T01:49:48+00:00 - checkpoint
+
+- Detail: TASK214 production persistent owner architecture: Inactive five-doc architecture for service principals,protected storage,authenticated fixed IPC,original lifecycle and recovery evidence;no product/native activation; verified: source-only: check.py0/442unchanged/4old-docbytes/275links/source142/SDK96/frozen98/history9/accepted211-213 exact;fixture-only:controller gate10tests0skip0.043s original62547exit0;manual-inspection:same-agent architecture and threat/failure review; gate: pass
+- Covers: REQ-214
+
+### 2026-12-16T01:50:43+00:00 - record-I
+
+- Detail: I-214: TASK214 workflow observation: planning helper initially selected only Requirements body, leaving stale TASK213 exploration; exact section-boundary assertion repaired before doc edits. Brief visibility translation was refused because controller requires plan-bound verbatim blocks; exact displayed pair then passed before lease/pre-edit. These are execution mistakes,not new skill rule gaps; no skill mutation. Initial provenance command in manager-venv lacked paramiko; existing original conda interpreter completed read-only facts,without installation or remote call. Default Git diff-check flags accepted CRLF under -text; explicit cr-at-eol check passes without rewriting frozen bytes. All failed tool attempts retained in session and build/task214-plan step records.
+- Covers: REQ-214
 

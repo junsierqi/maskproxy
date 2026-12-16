@@ -1,5 +1,7 @@
 # 桌面设备工具
 
+TASK214 records the inactive [production owner, privilege and recovery architecture](windows-persistent-owner.md). Source/manual review only; service implementation, native isolation and crash recovery remain unverified. Public Windows networking stays unavailable; retained72289/72296 and all UNKNOWN contexts are preserved.
+
 TASK213 native QA-only exact DACL conflict/refusal and owned restoration/positive cleanup passes:4Jobs/115pins/10oldmaps;retained72289/72296 read-only guards pass. Product persistent ownership/global policy/fullVPN remain open. See [security conflict evidence](windows-persistent-policy.md#task213-security-conflict).
 
 
