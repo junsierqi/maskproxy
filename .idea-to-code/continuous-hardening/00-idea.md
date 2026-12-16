@@ -1278312,6 +1278312,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278364,30 +1278366,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK220 committed e5c1274 confirms dedicated SYSTEM/serviceSID ACL fixtures,not retained-directory relative creation or durable state. Read actual storage_security/object,CMake,214architecture and218-220 evidence before proposal.
+- Trigger: TASK221 committed51ee8bf mechanical create-only primitive passes16local native cases;actual SYSTEM/serviceSID integration untested. TASK220 frozen ACL fixture passes but creates by pathname. Confirmed MB4 next step combines unchanged218/219/221 functions in actual service context.
 - Constraints:
-  - Ten enumerated native/docs paths only;215host/image,218/219components,220QA/evidence,SDK and historic UNKNOWN unchanged. New local controlled fixtures only,no SCM/WFP/network/reboot/old cleanup or credentials. Root untracked local never read.
+  - Thirteen enumerated ignored-QA/docs paths only. All13native product inputs/currentCMake explicitly frozen,new fixed MaskProxyStorageProbe222 absent/exclusively created;never reuse/adopt217MaskProxyOwner or220probe/evidence. Original142/SDK96/frozen98/history,oldguards/72289/72296/UNKNOWN preserved. Primary approvedWindows only,readonlyLinux oldguards;no backup bypass/privilege enabling/sharedACL/WFP/network/reboot or credentials in files/argv/logs.
 - Planned Scope:
-  - Required Now: A small inactive no-allocation helper creates fixed single-component state relative to borrowed original NtCreateFile directory HANDLE with explicit complete stable native SD. Precheck original disk/directory using219 and native SD validity only;exact ACL policy remains caller218admission,not generic SD parser. Single NtCreateFile FILE_CREATE,OBJ_CASE_INSENSITIVE,non-directory/synchronous/open-reparse flags,exclusive sharing. Return raw status/completion/information/HANDLE plus not-attempted/created/refused/uncertain outcome. No auto close/retry/rename/delete/path fallback;unexpected native outputs retained for caller diagnosis,not converted to clean absence. Real original-dir rename/old-path trap,candidate-file/directory/hardlink collisions and concurrent one-winner creation;explicit original handles and cleanup receipts.
-  - Deferred: Installer/root/ancestor acquisition,serviceSID-authenticated ACL policy wiring,output admission,existing state opening,schema/DPAPI/journal/fsync/crash recovery/IPC and service activation. New fixture current-user SD is deliberately not accepted SYSTEM policy. Old217UNKNOWN and219reparseSKIP remain. No generic all-races/original-object-or-no-effect security theorem.
-  - What READY Will Cover: storage_create header/cpp/native test,existing isolated library/CTest and six docs;strict C++20/W4/WX/staticCRT native build,real file writes/readbacks/IDs/rename/collisions/concurrency and explicit cleanup,format/import/source/frozen/doc/index review and localcommit.
+  - Required Now: Dedicated fresh LocalSystem/SID1 fixture,original live process HANDLE/image/birth/System/enabledexactSID captured before go. Explicit218-valid SYSTEM/serviceSID SD;NtCreateFile FILE_CREATE anchor fullcontrolledfixture path,store relative to originalanchor,then actual221fixedstate relative originalstore. Exact successful created status/IOSB/info/nonnull HANDLE,no existingadoption. Actual GetSecurityInfo+218predicate/219objectIDs beforecleanup. Extended160byte fixed native wire carries actual creation outcome/status/completion/uint64information.8restricted-self-token real access opens must all deny5,not sharing32;restore/noThreadToken/tokenrefs closed before marker. Original file/dirs/SD/ID/absence/service/thread/process/SCM/3Jobs-before117pins and6oldmaps,typed corruption/models/docs/review/localcommit.
+  - Deferred: Production installer/ProgramData ancestors/SYSTEM root lifetime aftercrash,DPAPI/new schema/journal/IPC/fullVPN;fixtureparent owned by testuser remains controlled threat boundary,not hostile same-account proof. Original217UNKNOWN and219reparseSKIP retained. Mechanical221unexpectednative combos remain source-reviewed,not fault-injected by this successfulactual profile.
+  - What READY Will Cover: Fresh probe/actor/header/CMake/builder/buildreceipt/audit and six docs.220fixtures reused only as byte-verified source template copied to newname/newcontext,never edited/rebound. Freeze13product sources including unchanged221,strict native toolchain/image/IPC/reserve limits unchanged. New wire/protocol/parser models and actual receipt corruptions before/after original remote run.
 - Options Considered:
-  - Option A: Rebuild a full path then CreateFileW CREATE_NEW;rejected because old directory path may now name a replacement.
-  - Option B: Documented NtCreateFile RootDirectory with one fixed leaf and FILE_CREATE;selected,root must be retained from preceding NtCreateFile per public contract. Structural native SD check is distinct from exact218policy;no user data reaches this API.
-  - Option C: Generic storage manager/driver,new path traversal framework or production installer first;unnecessary to verify this bounded primitive,deferred.
+  - Option A: Treat local current-user221 or existing220ACL result as actual combined acceptance;rejected.
+  - Option B: Fresh narrow native service fixture invoking exact committed product functions with complete original lifetime/cleanup proof;selected.
+  - Option C: Activate productionhost,cleanup217/retry220 or broadenshared ACL/backuphost to force acceptance;rejected.
 - Decision:
-  - Chosen option: B,small mechanical exclusive handle-relative creation with caller-owned raw result.
-  - Decision reason: Public user-mode native API directly supports relative directory HANDLE plus create-only disposition;no allocation,hidden resource cleanup or path reconstruction is needed.
-  - Rejected options: Existing-file adoption,open-if/overwrite,lookup by savedID,unbounded retries,SDNULL/default ACL,claimed policy from IsValidSecurityDescriptor,activation in fixedhost or oldUNKNOWN cleanup.
-  - Unverified items: Public NtCreateFile Attributes contract lists0/OBJ_CASE_INSENSITIVE,so do not rely on generic OBJ_DONT_REPARSE claims. One fixed component plus FILE_CREATE does not prove all hostile concurrency,ancestor trust,filesystem filter behavior or durable recovery. Native synchronous syscall has no application deadline;CTest timeout is bounded diagnosis,not safe cleanup proof.
+  - Chosen option: B,new dedicated actualSYSTEM integration fixture.
+  - Decision reason: Exercises genuine service token,relative original directories,exact product creation and resulting permissions without exposing incomplete recovery/service capability.
+  - Rejected options: Fake native-success receipts,mock access claimed actual,sharing violation as ACLdenial,source substitution/capraising,old name/PID/ID adoption or retroactive cleanup.
+  - Unverified items: Native errors/timeout remain bounded failure/UNKNOWN with raw evidence. SYSTEM/admin/kernel and trusted QAactor/parent are controlled-fixture assumptions. Success does not prove hostile-root acquisition,durable recovery or productionIPC.
   - Decision adequacy:
-    - Alternatives checked: Actual isolated native library/helpers/build ownership;Microsoft NtCreateFile RootDirectory/FILE_CREATE/IO_STATUS_BLOCK/security descriptor/CreateOptions contracts and SDK declaration.
-    - Why selected path is better under current constraints: Fixed leaf prevents traversal/ADS inputs;retained original root avoids reconstructing a replaced full path;exact raw completion distinguishes successful new file from incomplete/unexpected output.
-    - Not-proven-optimal boundary: Trusted native memory/lifetimes and serialized output ownership remain caller duties. Local current-user controlled fixtures do not prove actual SYSTEM output ACL,production authenticated IPC,hostile-admin resistance or permanent flush.
+    - Alternatives checked: Actual221mechanical/native tests and218/219API code,220complete native coordinator/lifetime proofs,217capture deadline failure;Microsoft NtCreateFile RootDirectory/FILE_CREATE/options and public service/token/security contracts.
+    - Why selected path is better under current constraints: Uses existing narrow trusted fixture/lifetime machinery and exact new primitive;native directory creation directly supplies originalhandles without path reopening.
+    - Not-proven-optimal boundary: QAparent is not protected installer ancestor;filegates not authenticated productIPC;no all-races/no-sideeffects theorem or arbitrary filesystem guarantee.
 - Verification Plan:
-  - source-only: Strict isolated MSVC/C++20/W4/WX/staticCRT/format/import and source/diff/doc/index/frozen checks,host stays unlinked,no SDK edits.
-  - fixture-only: Actual local ordinary native SD,new files/directories/rename trap/IDs and content,existingfile/directory/hardlink refusal,concurrent one-winner/one-refusal,invalid roots/descriptor and explicit original cleanup. Observe original CTest exit or record timeout/unknown,never rerun unknown resources.
-- Required User Input: none;established MB4 architecture and authorized local scoped work/checkpoint.
+  - source-only: Strict C11/C++20MSVC W4 WX utf8/staticCRT/pinned22621SDK/native imports/ABI/source/provenance/format/docs/index/knownsecrets,all old bindings untouched.
+  - fixture-only: Actual primaryWindows originalSYSTEM/SID service3objects/exact creation completion/8deny5/original lifetimes and reader+oldmaps/Jobs-beforepins;strict wire/model/control/failure/corruption receipts. Unavailable/timeout does not become pass.
+- Required User Input: none;existing approved primary-host context/stdin-only credentials and scoped native test/localcheckpoint authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278445,6 +1278447,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-220 | MB-4 actual SYSTEM storage components | New protected anchor/store/file exactSD+native IDs,8actual restricted denials and original full cleanup | synthetic ACL or STOPPED/name/PID as proof,unknown217 reuse | Dedicated fixture only,no durable installer/IPC/fullstorage claim | Frozen218/219 exact functions/currentCMake bound separately | original construction/token/close/file/SCM failure records UNKNOWN | finite inner waits below15s outer cap | parent immutable calling0 before SCM effects | retire original files/service/threads/process/Jobs before pins | no credentials | raw exact executed sources/native proofs and oldmaps | actual approved Windows context/readonly Linux guards | fixture-only;source-only |
 
 | REQ-221 | MB-4 fixed-leaf original-directory exclusive creation | Actual rename/trap destination,existing file/dir/hardlink and concurrent one-winner | path re-resolution/open-if/adoption/defaultACL/retry | Mechanical inactive helper;caller ACL/root trust and output validation remain | Existing219 observation,isolated native CMake | Raw native output/uncertain HANDLE retained;no inferred clean absence | finite CTest;native syscall not cancel-safe | fixed leaf and borrowed original root | original handle cleanup only for known new fixtures | no credentials | raw build/CTest/IDs/cleanup receipts | local Windows only | fixture-only;source-only |
+
+| REQ-222 | MB-4 actual SYSTEM relative state creation | OriginalNtroot/221created/exact218SD/219IDs/8deny5 and fulloriginalcleanup | localSD/path-created evidence as combined acceptance,sharing32 as denial | Dedicatedfixture,no production activation | Frozen13native inputs/context | Raw native completion and all UNKNOWN preserved | unchanged15sframes/innerwaitmargin | immutable intent beforeSCM/fileeffects | original3objects/service/thread/process/SCM/3Jobs before117pins | no credentials | exact executed sources/160bytewire/corruptions | approvedprimaryWindows/readonlyLinux guards | fixture-only;source-only |
 
 ## Master Backlog
 
@@ -1279427,6 +1279431,12 @@ TASK221 REQ221 MB4 inactive handle-relative exclusive state creation. create_sto
 Result contains precondition Win32 error,raw NTSTATUS/completion-status/information and any output HANDLE. Outcome created only exact STATUS_SUCCESS on both completions,FILE_CREATED and valid non-null HANDLE. Refused only terminal negative native status with null output,which is not a general no-side-effect or cleanup receipt. Unexpected/pending/mixed results remain uncertain and retain raw output;caller must not authorize use/delete/retry from them. Initial sentinel and explicit not-attempted outcome distinguish precondition refusal. Function never closes output or borrowed root,no RAII discarding uncertainty,no allocation/callback/injected syscall. Future caller must hold result before call and retain unexpected refs until diagnosed,validate resulting SD/type/identity then implement durable schema separately.
 
 Native fixtures use preceding NtCreateFile root acquisition,owned build-dir scope/current-user explicit protected native SD. Rename original A to B while rootH retained,create trapA and existing state payload,relative create must produce B/state and preserve A/state independently. Inspect IDs/content via retained/independent native calls;existing file/directory/hardlink collision never opened/overwritten;two simultaneous calls hold outputs until both complete,exact one new file and one refusal. Invalid roots/descriptor refused before effect. Original handles consumed once,only new owned test objects deleted/absence checked,unknown retains directories and reports diagnosis. All original test/build/CTest coordinators observed;native timeout implies unknown,not cancellation cleanup success. Source-only versus actual controlled local filesystem fixture-only boundary explicit;actual SYSTEM integration and flush/recovery are later.
+
+TASK222 REQ222 MB4 actual SYSTEM retained-root creation acceptance. Copy immutable220QA template into new222files;retain all old files/hashes/audits/services. Native context explicitly13tracked product sources/currentCMake and unchanged218/219/221 functions. New fixed MaskProxyStorageProbe222 exclusive absent/CreateService enabledSID1;originalSCM/service/starterthread and independently authenticated original live process HANDLE/System+exactSID before go. Static process-duration Owner keeps threadrefs. Test service START_PENDING only and fixedprivate fixture gate,never RUNNING/production host.
+
+Exact explicit SYSTEMowner/group protected2ACE SD admitted by218 before any objecteffects. NtCreateFile anchor at new controlledprivateQApath with FILE_CREATE FILE_DIRECTORY_FILE synchronous,store fixedleaf relative originalanchor samecreate-only;retain3originalhandles. Product221state create receives originalNtstore and exactSD;retain complete StorageCreateResult inState beforecall;only exactcreated validnonnull transfer to stateobjects,unknown outputs retained/no retry. Actual GetSecurityInfo/218predicate/219metadata and full128IDs atcreation and beforecleanup. New160bytewire extends old16I with4I(outcome,status,completion,reserved) and uint64Information then3original IDs(offset88);nativeC/C++ staticasserts and Python exactschema;expectedcreated1/status0/completion0/infoFILE_CREATED2. Do not truncateULONG_PTR. Failedproof diagnostics bounded,not approval to clean.
+
+Actual restrictedself-token8opens onstore/file must deny5;sharing32 is failure,never relax221exclusivesharing/ACL or token. Revert/confirmnoThreadToken/close originaltokens/accesshandles before checkedmarker. Originalservice exactSD/IDs then consumed file/childdir/anchor dispositions/closes/independentabsence. Original processHANDLE naturalexit50/starter0/SCM1066+50/unchangedconfigSD/oneDelete/close/specific1060/allrefsclosed;3Jobs originalemptydrainedclosed before117reversepins. Immutable216readonly WFP2key/fullSD reader beforeafter,Windows92/Linux41sixoldmaps and256MiB reserve;unchanged originalRPC262144/image262144/stdout16384/raw65536. New raw create/run/coordinator byteexact files. Preserve failures and partialUNKNOWNs,never oldcleanup or boot substitution. Sameagent roles/localcommit,no independent certification. Production ancestor/installidentity/newstate/DPAPI/journal/IPC/recovery/fullproduct remain open.
 ## Implementation Plan
 
 
@@ -1337632,3 +1337642,37 @@ Done Criteria:
 Planned Verification:
 - source-only: Strict C++20 MSVC W4 WX utf8 permissive-/staticCRT,format/import/source/frozen/index/secrets/docs checks;unchanged215host/image,218/219sources,220QA/audit and all old UNKNOWN.
 - fixture-only: Actual local native fixed-leaf creation/rename trap/data/IDs/collisions/concurrency/negative roots/SD and original cleanup;existing native CTests;explicit inherited reparseSKIP1314 remains untested. No remote tests started for this scope.
+
+### TASK-222: Verify actual SYSTEM handle-relative state creation
+Covers: REQ-222
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task222_service_storage.py
+- .idea-to-code/continuous-hardening/artifacts/task222-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task222-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task222-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task222-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task222-storage-build.json
+- .idea-to-code/continuous-hardening/artifacts/task222-storage-audit.json
+- docs/windows-service-storage.md
+- docs/windows-service-entry.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+- docs/security.md
+- docs/repository-layout.md
+Execution Details:
+- Build new fixed222probe/actor/wire/template/coordinator from byte-verified220source with explicit13current native product bindings,unchanged218/219/221 functions. Original live SYSTEM/SID process verified before go;exclusive Ntanchor and relativeNtstore then actual221state create,retain raw native result/exact160bytewire. Actual output SD/object/IDs beforecleanup,8real restricted deny5,no sharing32 substitution. Originalfiles/service/thread/process/SCM/3Jobs-before117pins/sixoldmaps,strict typed models/corruptions/source/format/docs/index/secret checks,sameagentreview/localcommit. No host activation/old217reuse.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify immutable220complete original-handle native fixture/coordinator and217deadline failure,actual218/219/221 code/native tests;public NtCreateFile/service/token/security contracts.
+- Assumption Handling: Verify RootDirectory handles directly Nt-created and retained;exactSD admission distinctfrom mechanicalSDvalidity. No claim all-races/noeffect/productionIPC;QAparent/trustedactor controlled boundary. Uncertain native result retained,no auto cleanup/retry.
+- Scope Boundary: Verify TASK-222 REQ-222 thirteen enumerated QA/docs files only;reject out-of-scope edits. Frozen13product inputs/rootCMake/SDK/oldcontexts/logs/UNKNOWN/local unchanged,no WFP/network/reboot/backup/credential persistence.
+- Real Path / Mock Policy: Test actualSYSTEM/SID Ntcreate dirs and actual221create file,realGetSecurityInfo/218/219 outputchecks and restricted-self-token opens;wire/models not physicaldevice/installer/DPAPI or productrecovery proof.
+- Regression Surface: Test fixedabsent service/exclusivecreate/duplicate/SID/configSD/originalthreads/process/SCMretirement,all3nativeobjectSD/IDs and consumedcleanup,8actualdeny5/revert/tokenclosure,160bytewire everyfield/ID mismatch/schema/failure/corruption;oldmaps/sourcebindings.
+- Security/Safety Notes: Verify immutable calling0 beforeSCM and originalprocess proof beforefileeffects,onlynonnullsuccess handles adopted. Unknown create/close/token/writer prevents cleanupmarker/pinrelease. NondefaultprotectedSD exact before/after,original roots kept throughchildren. System/admin/kernel privileged boundary explicit.
+- Shortcut Risk Check: Verify no productionRUNNING/hosthold/privilegeenable/ACLrepair/raisedcaps/fallback or nativecompletion fabricated;no retry old217/220/backup or failures overwritten. Actual32sharing not5denial,negativeoutcome retainsresourcefacts separately.
+- Reviewer Must Verify: Verify Implementation Quality Contract in same-agent review and obvious better alternative:new narrow fixture vs premature productionactivation or local/mock inferredacceptance;all original lifetimes/receipts and limits,rawsourcehashes and explicit residual gaps.
+Done Criteria:
+- FreshactualSYSTEM originalNtroot/product221file passesexact nativecompletion/218SD/219IDs and8denials with fulloriginal object/service/thread/process/SCM/Jobs/pins/guard retirement;or record boundedUNKNOWN without acceptance. Strictmodels/build/source/format/docs/index reviewed/localcommit;no fullphase/storage/recovery claim.
+Planned Verification:
+- source-only: Pinned strict C11/C++20MSVC/22621SDK/W4WX/staticCRT/import/160byteABI/source/frozen/format/docs/index/secrets;hostproduct unchanged.
+- fixture-only: ActualprimaryWindows SYSTEM/SID3objects/relativecreation/8restricteddeny5/originallifetimes+reader/oldmaps/3Jobs-before117pins;typedwire/model/actualcorruption checks. Missingcontext/timeout/counterexample remainsfailure/UNKNOWN.

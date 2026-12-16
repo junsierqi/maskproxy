@@ -1,5 +1,7 @@
 # Windows 服务存储安全描述符组件
 
+TASK222 [actual SYSTEM handle-relative state creation](windows-service-storage.md) passes in a fresh dedicated fixture: exact committed221primitive/218SD/219IDs,8restricted deny5,original service/files/process/thread/SCM/3Jobs before117pins. Host and production persistence/IPC/recovery remain unimplemented;all old UNKNOWN preserved.
+
 TASK221 adds inactive [handle-relative exclusive state creation](windows-service-storage.md): actual renamed-directory/replacement trap,collision and concurrency fixtures pass16cases. Caller root/ACL admission and durable storage/recovery remain open;host unlinked,217 UNKNOWN and219 reparse skip preserved.
 
 TASK220 [actual SYSTEM/service-SID storage components](windows-service-storage.md) pass in a dedicated native fixture:3protected objects,8restricted access denials,original service/process/thread/files/SCM cleanup,3Jobs before117pins and6oldmaps. Product host/schema/IPC/crash/fullVPN remain unverified;217 UNKNOWN and219 reparse skip remain.
@@ -263,3 +265,60 @@ ctest --test-dir build/windows-owner-task221 -C Release --output-on-failure -V
 同一代理实施、验证和审核，无独立认证。SYSTEM 集成、安装目录及祖先准入、新 schema、
 既有状态打开、DPAPI、持久写前日志、崩溃重放和 IPC 仍需后续实现验收；217 UNKNOWN、
 旧72289/72296及原保护记录原样保留。本项不代表第1/2阶段或完整产品已完成。
+
+## TASK222：实际 SYSTEM 原目录句柄创建验收
+
+TASK-222 / REQ-222 / MB-4，source-only / fixture-only。
+本项在主 Windows 验收机的新专用服务 `MaskProxyStorageProbe222` 中，实际调用
+原字节的218、219、221组件；不是重跑或修补 TASK220，也不接管 TASK217 的
+`MaskProxyOwner` 服务。所有13个当前原生构建输入另行绑定，旧冻结检查继续拒绝
+变化后的 CMake；原源码、镜像、日志、UNKNOWN 及72289/72296保持不动。
+
+在原始活进程 HANDLE、镜像、创建时间、SYSTEM token 和 enabled 的确切服务 SID
+独立核对后，才通过测试 gate 允许文件效果。服务只报告 START_PENDING，最终以
+测试特定码50退出，未报告 RUNNING，也未修改生产服务宿主。
+
+本项输入 SD 先通过218策略，SYSTEM owner/group、受保护且恰有 SYSTEM/本服务 SID
+两项 full-control ACE。用 NtCreateFile FILE_CREATE 创建自有 anchor，随后相对其原
+HANDLE 创建固定子目录 store，再将原 store HANDLE 和 SD 传给实际221组件创建 state。
+目录句柄直接来自 NtCreateFile；没有按目录路径重新打开，再冒充原目录句柄。
+保留原生创建输出，只有双 STATUS_SUCCESS / FILE_CREATED / 有效 HANDLE 才接收新文件；
+异常结果保留且不给重试、清理权限。创建后及清理前，对三对象各执行真实 GetSecurityInfo、
+218策略及219元数据/完整128位 ID 检查，共6次描述符匹配/释放与对象核对。
+
+新私有 wire 严格160字节，增加原生 outcome、status、completion、reserved 和64位
+Information，三项 ID 从 offset88开始。C/C++ ABI 断言与 Python 严格 schema 相互核对；
+实际 ready/done 均为 created=1、status=0、completion=0、Information=FILE_CREATED(2)，
+未截断 ULONG_PTR。它是受控测试回执，不能作为生产 IPC 或物理设备证明。
+
+实际 cohort `task222-storage-dba3ecee8a`，原协调器26656取得退出码0且日志关闭。
+原服务进程5204以同一个原始 HANDLE 观察自然退出50，starter线程0；SCM状态1066/50，
+配置及完整 SD 不变，重复创建1073拒绝。消费一次原 Delete/Close，再另查明确1060缺失，
+原线程、进程、token、服务和SCM句柄均取得退役回执。未按保存 PID 重新打开或接管。
+
+真实受限自身 token 禁用 Administrators 和最大权限，核对有效用户、组及权限后，
+8次文件/目录读、写、改 DACL、删除访问均返回5；未以共享冲突32代替 ACL 拒绝。
+恢复后确认线程无 token、原 token 和访问句柄关闭，再发安全清理 marker。服务重查
+原 SD/ID 后，依次消费原文件、子目录、anchor 的 disposition/close，并独立确认缺失。
+
+actor四帧共1357字节；旧只读 reader 前后各320字节、EOF、engineclosed、原进程0。
+三个原始 Job 均exit0、关闭前为空、drained/closed，然后按逆序消费117个 pins；
+六份旧 Windows92项/Linux41项保护图一致。最小可用空间1471348736字节，超过原
+256MiB储备；RPC262144、单镜像262144、stdout16384、rawreceipt65536等上限未提高。
+原生 wire 日志2317字节。原始 create/run/coordinator 与实际归档逐字节一致。
+
+固定 MSVC19.36.32548 / SDK10.0.22621.0，C11/C++20 /W4 /WX /utf-8、静态CRT、C++
+/permissive-构建通过。actor167424字节，SHA256
+`c94f300e9e17f30928583773196bda8c5c289b846c7806ce0404e75509eae57b`；
+storage139776字节，SHA256
+`d076025f24955d2fbdd613217f843d1ab05ffc7ecac285966ee3e767d884fa92`。
+7项模型原协调器退出0；实际回执的88项字段/状态/权限/Job/pin等损坏样本逐项拒绝。
+原协调器源码 SHA256 `b80e20eaa02af7af2ab101579cfa95ed115406cd071c3b304da39fc940548720`，
+验收审计 SHA256 `0938255eddc49a832a26598c0be6e4f20fff9cc1bb137114f8faa884151dad01`。
+原材料保存在被忽略的活动 artifacts 和 build/task222-plan/；Git提交不能代替这些材料。
+
+同一代理实施、验证和审核，无独立认证。本项不重复221本机的 rename/trap试验，也未
+注入异常原生返回组合。测试父目录归测试用户所有，trusted actor/file gates只适用于
+受控验收，不证明恶意同账号、管理员或内核威胁下的安装祖先或生产 IPC 安全。
+真实持久根安装/固定祖先、schema、DPAPI、写前持久意图、崩溃重放、权限隔离接线和
+完整 VPN/设备/各协议仍未完成。217 UNKNOWN 和219 reparse SKIP1314均不因此补算通过。

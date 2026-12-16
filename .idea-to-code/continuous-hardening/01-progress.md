@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actualSYSTEM relative state creation and persistent owner integration next
-- Next gate: Trusted root/ancestor and SYSTEM/serviceSID policy/output admission plus durable state and lifetime before host activation
+- Current focus: MB4 production persistent root/identity and state/recovery integration next
+- Next gate: Trusted installer roots/ancestors and lifetime,new durable identity/state/DPAPI/IPC/crash proof beforehostactivation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-221 REQ-221 requirements and acceptance matrix with confirmed MB4 Controlled Exploration,tenfile scope and Implementation Quality Contract. Planned fixed-leaf RootDirectory FILE_CREATE/native raw result,caller-owned refs/trusted SD and218policy duty;219precheck not CAS. Planned actual rename/trap/collision/concurrent native fixtures and cleanup,source-only/fixture-only boundaries. No SCM/host/oldstate changes. Same-agent executor,production recovery deferred. | REQ-221 |
-| Implementer | Implemented TASK-221 REQ-221 ten enumerated native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1098-20261216055702 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1098-20261216055739. Single inactive no-allocation fixed-state-leaf NtCreateFile FILE_CREATE with borrowed original directory and explicit trusted native SD;219metadata precheck and reject missing/null/defaulted DACL,not exact218service policy. Raw NTSTATUS/completion/information/HANDLE preserved;created exact success only,unexpected uncertain/no implicit close/retry/adoption. Actual local native rename/trap/collision/concurrency/invalidinput fixture,isolated libraryCTest and six docs. No service linkage/SCM/WFP/network/runtime/SDK/oldcontext change. Ordinary gated patches afterpreedit;native interception host-required. Same-agent execution. | REQ-221 |
-| Validator | Validated TASK-221 REQ-221 source-only:original final format/build/CTest native subprocesses observed exit0/0/0;MSVC19.36.32548 SDK10.0.26100 C++20 W4 WX utf8 permissive-/staticCRT,254local links/diff/source/old142 SDK96 frozen98 history and215image exact. Object actual API refs IsValidSecurityDescriptor/GetSecurityDescriptorDacl plus NtCreateFile linker symbol;final testPE imports NtCreateFile and hostPE does not. fixture-only:ReleaseCTest4/4 0.16s,new16 actual local file cases,renamed retainedNtroot/replacementtrap/content/independent128IDs,existingfile/directory/case-insensitive hardlink collision exactC0000035/C00000BA,no outputhandle;2threads onecreate/onecollision. Invalid roots/SD/missingNULLdefaultedDACL beforecall.10originalhandles closed,5ownedfiles/7dirs independently absent,2threadsjoined/nativeSDfreed;all first/intermediate/final roots absent. Original8lifecycle/28SD/12object pass,reparseSKIP1314 explicit. Native unexpected completion/handle combinations source-reviewed only,not fault-injected. First failed sources/binary/logs archived and cleanupobserved;product not relaxed. | REQ-221 |
-| Reviewer | Reviewed TASK-221 REQ-221 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:direct documented fixed-leaf RootDirectory FILE_CREATE versus fullpath reconstruction or generic store/framework;selected minimal mechanical primitive. Actual destination confirmed by independent re-open/content/full128ID,oldpathtrap unchanged;real existingdir returns FILE_IS_A_DIRECTORY not namecollision,onlytestexpectedcode fixed. Explicit descriptor and nonNULL nondefaulted DACL prevent implicitdefault;valid SD still not exact service policy,caller218admission/root ancestors and output checks mandatory. Borrowed root must originate precedingNtCreateFile;219precheck not atomicCAS,exclusive fixed leaf does not prove all-races/originalobject-or-noeffect theorem. Created requires exact two success statuses/FILE_CREATED/nonnullvalidHANDLE;all raw uncertain output retained,no hidden cleanup,retry or path fallback. ActualSystem use/ACL/durability/DPAPI/IPC/crash not proven. Test token refs now in owningfixture before effects;unknown file refs block directoryrelease;controlled same-user fixture cleanup not hostile-peer authority. Existing217partialUNKNOWN/72289/72296/oldlogs and reparseSKIP retained;no product activation or fullphase completion. | REQ-221 |
+| Planner | Planned TASK-222 REQ-222 requirements/acceptance matrix underconfirmedMB4 and Controlled Exploration B/thirteenfileImplementation Quality Contract. ActualSYSTEM originalNtanchor/store and unchanged221statecreate plus218input/outputSD/219IDs;160byteABI,rawcompletion,8actualdenied5 notsharing32. Originalservice/process/thread/SCM/Jobs-beforepins and oldmaps/limits retained. New222ownedcontext only,alloldUNKNOWN/source/evidence preserved;no productionactivation/installer/DPAPI/fullrecovery. Sameagentexecutor,approvedprimaryhosts/stdin-onlycredentials. | REQ-222 |
+| Implementer | Implemented TASK-222 REQ-222 thirteen QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1102-20261216061113 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1102-20261216061151. New fixed Probe222 source/context derived from byteverified220template,all13product inputs including218/219/221 unchanged. Actual NtCreateFile anchor/store originals and product221state result retained/exactcreated beforetransfer;218input/outputSD/219IDs. Extended160byte native C/C++/Python ABI carries raw32bitstatus and64bitInformation. Dedicated actualSYSTEM/SID process beforego,8restrictedrealdeny5,originallifetimes/Jobs-beforepins. Sixdocs/ledger;no production activation/SCMoldadoption/WFP/network/SDKchanges. Ordinary gated patches afterpreedit;native interception host-required. Same-agent execution. | REQ-222 |
+| Validator | Validated TASK-222 REQ-222 source-only:pinnedMSVC19.36.32548/SDK10.0.22621 C11/C++20W4WX utf8/staticCRT C++permissive-,native160byteABI,imports/noforbiddenWFP/privilege/APIs,format+ruff exits0,13product/frozen142 SDK96 frozen98/history and oldcontexts/image unchanged.7modeltests original2399exit0 in25.346s observed toolstdout,not rawfilecapture. fixture-only:actual task222-storage-dba3ecee8a originalcoordinator26656exit0/logclosed. Actual221outcome1/status0/completion0/info2,3realSYSTEM/serviceSID objects beforeafter6exactSD+ID/frees,8real restrictedaccess deny5/notsharing32;restore/noThreadToken/tokensclosed beforemarker. Original3objects consumed dispositions/closes/independentabsence;original serviceHANDLE/process5204 naturalexit50/starter0/SCM1066+50/duplicate1073/unchangedconfigSD/oneDelete/specific1060/allrefsclosed.3originalJobs exit0/emptybefore/drained/closed before117reversepins,6oldmaps match;beforeafterreadonlyreader320bytes/EOF/engineclosed each,actor1357bytes/native2317bytes/minfree1471348736/originalcaps unchanged.88 actualreceiptcorruptions reject;exact executed source/RPC archives and rawwire decode match audit.260doclinks/historicalMB1-3records/217partial preserved. | REQ-222 |
+| Reviewer | Reviewed TASK-222 REQ-222 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:fresh narrowactualSYSTEM fixture versus inferring from current-user221/path-created220 or activating incompletehost;selected genuine fixed-scope integration. Originaldirectory handles directly Ntcreated,exact policy beforeeffects and actualoutputSD/IDs;completeState result retained,only knowncreated transfer,unexpectedoutput no retry/cleanupauthority. uint64Information preserved across native wire and everyword mutations;actualaccess returns5 despiteexclusivefile sharing,no weakening32asdenial. Original native process/thread/service/SCM/file lifetimes plus allJobs beforepins/oldpolicy/maps examined,not acceptance from STOPPED/name/PID alone. StaticOwner fixes inherited historical217starter lifetime only innewfixture,never edits old evidence. All13native productinputs exact/newcontext recorded;old215/220guards remain strict against incompatible currentcontexts,old220historicalcohort notrerun/rebound. No native failure or extra remoteattempt;preflight whitespace pattern failed afterformat then diagnostic matcher corrected,productassertionsunchanged. Parent/testactor controlled threat boundary,not production installer/hostile same-account/IPC/SYSTEMadmin resistance. No actualSYSTEMrename replay or unexpected native-combination injection,DPAPI/schema/durablejournal/restart/productionroot/IPC/fullVPN stillopen;217UNKNOWN/72289/72296/reparseSKIP1314 retained. | REQ-222 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20853,4 +20853,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK221 inactive handle-relative exclusive state creation: Fixed-state-leaf no-allocation NtCreateFile FILE_CREATE/native raw outcome;actual original-directory rename/replacementtrap/collision/concurrency fixtures and docs,host unlinked; verified: source-only:strict native build/format/API and PE imports/254links/frozen bytes. fixture-only:original exits0/0/0,Release4of4 0.16s,new16create+28SD+12object+8lifecycle;10handles/5files/7dirs/2threads/SDretirement observed. Existing reparseSKIP1314 and uncertain native combination source-only explicit. Initial native-directory error fixture failure archived,product not relaxed.; gate: pass
 - Covers: REQ-221
+
+### 2026-12-16T06:11:06+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1098-20261216061106: new-related-scope TASK222 actual SYSTEM handle-relative state creation
+
+### 2026-12-16T06:11:06+00:00 - requirement-add
+
+- Detail: REQ-222: MB-4 accept unchanged221 create_storage_state on original NtCreateFile protected SYSTEM/serviceSID directory,with218input/output SD policy and219actual object/ID checks. Fresh dedicated LocalSystem enabledSID fixture only;exact native completion in bounded wire,8actual restricted access denied5 and original objects/service/process/thread/SCM/Jobs/pins retirement. Preserve all old source/evidence/UNKNOWN;no full installer,durability or recovery claim.
+- Covers: REQ-222
+
+### 2026-12-16T06:11:10+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T06:11:12+00:00 - role-planner
+
+- Detail: Planned TASK-222 REQ-222 requirements/acceptance matrix underconfirmedMB4 and Controlled Exploration B/thirteenfileImplementation Quality Contract. ActualSYSTEM originalNtanchor/store and unchanged221statecreate plus218input/outputSD/219IDs;160byteABI,rawcompletion,8actualdenied5 notsharing32. Originalservice/process/thread/SCM/Jobs-beforepins and oldmaps/limits retained. New222ownedcontext only,alloldUNKNOWN/source/evidence preserved;no productionactivation/installer/DPAPI/fullrecovery. Sameagentexecutor,approvedprimaryhosts/stdin-onlycredentials.
+- Covers: REQ-222
+
+### 2026-12-16T06:11:13+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1102-20261216061113
+
+### 2026-12-16T06:11:15+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-222; ready_output=continuous-hardening-r1102-20261216061113
+
+### 2026-12-16T06:11:49+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1102-20261216061149 for TASK-222
+
+### 2026-12-16T06:11:50+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1102-20261216061150: agent owns TASK-222
+
+### 2026-12-16T06:11:51+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1102-20261216061151 for TASK-222
+
+### 2026-12-16T06:20:12+00:00 - role-implementer
+
+- Detail: Implemented TASK-222 REQ-222 thirteen QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1102-20261216061113 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1102-20261216061151. New fixed Probe222 source/context derived from byteverified220template,all13product inputs including218/219/221 unchanged. Actual NtCreateFile anchor/store originals and product221state result retained/exactcreated beforetransfer;218input/outputSD/219IDs. Extended160byte native C/C++/Python ABI carries raw32bitstatus and64bitInformation. Dedicated actualSYSTEM/SID process beforego,8restrictedrealdeny5,originallifetimes/Jobs-beforepins. Sixdocs/ledger;no production activation/SCMoldadoption/WFP/network/SDKchanges. Ordinary gated patches afterpreedit;native interception host-required. Same-agent execution.
+- Covers: REQ-222
+
+### 2026-12-16T06:20:13+00:00 - role-validator
+
+- Detail: Validated TASK-222 REQ-222 source-only:pinnedMSVC19.36.32548/SDK10.0.22621 C11/C++20W4WX utf8/staticCRT C++permissive-,native160byteABI,imports/noforbiddenWFP/privilege/APIs,format+ruff exits0,13product/frozen142 SDK96 frozen98/history and oldcontexts/image unchanged.7modeltests original2399exit0 in25.346s observed toolstdout,not rawfilecapture. fixture-only:actual task222-storage-dba3ecee8a originalcoordinator26656exit0/logclosed. Actual221outcome1/status0/completion0/info2,3realSYSTEM/serviceSID objects beforeafter6exactSD+ID/frees,8real restrictedaccess deny5/notsharing32;restore/noThreadToken/tokensclosed beforemarker. Original3objects consumed dispositions/closes/independentabsence;original serviceHANDLE/process5204 naturalexit50/starter0/SCM1066+50/duplicate1073/unchangedconfigSD/oneDelete/specific1060/allrefsclosed.3originalJobs exit0/emptybefore/drained/closed before117reversepins,6oldmaps match;beforeafterreadonlyreader320bytes/EOF/engineclosed each,actor1357bytes/native2317bytes/minfree1471348736/originalcaps unchanged.88 actualreceiptcorruptions reject;exact executed source/RPC archives and rawwire decode match audit.260doclinks/historicalMB1-3records/217partial preserved.
+- Covers: REQ-222
+
+### 2026-12-16T06:20:14+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-222 REQ-222 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:fresh narrowactualSYSTEM fixture versus inferring from current-user221/path-created220 or activating incompletehost;selected genuine fixed-scope integration. Originaldirectory handles directly Ntcreated,exact policy beforeeffects and actualoutputSD/IDs;completeState result retained,only knowncreated transfer,unexpectedoutput no retry/cleanupauthority. uint64Information preserved across native wire and everyword mutations;actualaccess returns5 despiteexclusivefile sharing,no weakening32asdenial. Original native process/thread/service/SCM/file lifetimes plus allJobs beforepins/oldpolicy/maps examined,not acceptance from STOPPED/name/PID alone. StaticOwner fixes inherited historical217starter lifetime only innewfixture,never edits old evidence. All13native productinputs exact/newcontext recorded;old215/220guards remain strict against incompatible currentcontexts,old220historicalcohort notrerun/rebound. No native failure or extra remoteattempt;preflight whitespace pattern failed afterformat then diagnostic matcher corrected,productassertionsunchanged. Parent/testactor controlled threat boundary,not production installer/hostile same-account/IPC/SYSTEMadmin resistance. No actualSYSTEMrename replay or unexpected native-combination injection,DPAPI/schema/durablejournal/restart/productionroot/IPC/fullVPN stillopen;217UNKNOWN/72289/72296/reparseSKIP1314 retained.
+- Covers: REQ-222
+
+### 2026-12-16T06:20:15+00:00 - record-I
+
+- Detail: I-222: Learning:separate actual component integration from inferred prior evidence. Fresh222Nt-created roots plus exact221state primitive,218SD/219IDs and realdeny5 passed with complete original retirement. New160bytewire retains ULONG_PTR asuint64 and88actualcorruptions coverbothhalves,not only counters. First preflight diagnostic expected one unformatted assignmentline and refused afterclang-format;corrected whitespace matcher only,priorlogs preserved,no product/native rerun or assertions relaxed. Current222source retains one inherited immutable220 diagnostic label;actual fixedservice/root/13sourcecontext/intent andwire are222 and strictlyvalidated,not oldcontext substitution. No useful new skill-rule finding,installedskill unchanged.
+- Covers: REQ-222
+
+## TASK222 actual SYSTEM handle-relative state creation (gate: pass)
+
+- Timestamp: 2026-12-16T06:20:15+00:00
+- Delivered: Fresh dedicated nativeSYSTEM/SID fixture invokes exact218/219/221components on Nt-created originaldirectories,state output admission,real restrictednegativeaccess and complete originalretirement;productionhost unchanged
+- Verified: source-only:pinnedstrictC11/C++20MSVC22621SDK/format/lint0/13frozenproductinputs/260links. fixture-only:7models originalexit0,actualcoordinator26656exit0/logclosed/3SYSTEMobjects/exactcreate+6SDIDs/8deny5,originalservice/process/thread/SCM/filesretired/3Jobs-before117pins/6oldmaps,88actualcorruptionsrejected;rawsources/RPC/wirebyteexact. Not productionstorage/IPC/recovery.
+- Next: Inspect exact10file docs/ledger stage,index/knownsecrets then localcommitTASK222,no rawQA/artifact/context staging or push. Continue MB4 productionroot/ancestor acquisition and installationidentity,newstate/schema/DPAPI/durableintent/replay/IPC design and implementation,oneboundedtask atatime. Preserve217UNKNOWN/72289/72296/alloldlogs/skips;no backupbypass or historicalguardrelaxation.
+- Covers: REQ-222
+
+### Verification - TASK222 actual SYSTEM handle-relative state creation (gate: pass)
+
+- Timestamp: 2026-12-16T06:20:15+00:00
+- Verified: source-only:pinnedstrictC11/C++20MSVC22621SDK/format/lint0/13frozenproductinputs/260links. fixture-only:7models originalexit0,actualcoordinator26656exit0/logclosed/3SYSTEMobjects/exactcreate+6SDIDs/8deny5,originalservice/process/thread/SCM/filesretired/3Jobs-before117pins/6oldmaps,88actualcorruptionsrejected;rawsources/RPC/wirebyteexact. Not productionstorage/IPC/recovery.
+- Covers: REQ-222
+
+### 2026-12-16T06:20:16+00:00 - checkpoint
+
+- Detail: TASK222 actual SYSTEM handle-relative state creation: Fresh dedicated nativeSYSTEM/SID fixture invokes exact218/219/221components on Nt-created originaldirectories,state output admission,real restrictednegativeaccess and complete originalretirement;productionhost unchanged; verified: source-only:pinnedstrictC11/C++20MSVC22621SDK/format/lint0/13frozenproductinputs/260links. fixture-only:7models originalexit0,actualcoordinator26656exit0/logclosed/3SYSTEMobjects/exactcreate+6SDIDs/8deny5,originalservice/process/thread/SCM/filesretired/3Jobs-before117pins/6oldmaps,88actualcorruptionsrejected;rawsources/RPC/wirebyteexact. Not productionstorage/IPC/recovery.; gate: pass
+- Covers: REQ-222
 
