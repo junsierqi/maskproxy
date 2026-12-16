@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T18:08:42+00:00",
+  "updated_at_utc": "2026-12-16T18:19:45+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1209-20261216180102",
-  "exploration_output_plan_revision": 1209,
-  "exploration_output_at_utc": "2026-12-16T18:01:02+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1212-20261216181201",
+  "exploration_output_plan_revision": 1212,
+  "exploration_output_at_utc": "2026-12-16T18:12:01+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1209-20261216180103",
-  "ready_task_output_plan_revision": 1209,
-  "ready_task_output_at_utc": "2026-12-16T18:01:03+00:00",
-  "current_focus": "MB4 actual generated worker dependency and whole service acceptance",
-  "next_gate": "REQ242partial:actualnative service/query retirement complete;outergeneratedstructimport failure leaves114protections unknown",
+  "ready_task_output_id": "continuous-hardening-r1212-20261216181201",
+  "ready_task_output_plan_revision": 1212,
+  "ready_task_output_at_utc": "2026-12-16T18:12:01+00:00",
+  "current_focus": "MB4 production trusted installer image service root composition",
+  "next_gate": "REQ242 native service inspection fixture accepted;production initialization authority and remaining full product requirements open",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2949,6 +2949,18 @@
       "covers": [
         "REQ-242"
       ]
+    },
+    {
+      "name": "TASK248 accept whole original service inspection fixture",
+      "timestamp_utc": "2026-12-16T18:19:44+00:00",
+      "event_sequence": 4334,
+      "delivered": "Versioned generatedstructimport repair/actualstdlib-only regression/three docs;immutable247native reused in fresh248root/cohort",
+      "verified": "source-only formatlintparse/exactprepare/4models/product35-source142-SDK96-pkg98/old247source-build-raw exact. fixture-only oldactualscriptNameError/new247actualnative-casepass/123native negatives. Original7056exit0/logclosed;native0EOF/normalJob/log2writes-fsync-close-readback-download,8rawSD/query-positive1-2-7+4conflicts/STOPPEDPID0/Delete1/serviceclose/queryref0close0/probe1absence1060/managerclose/2SDfrees/op72.114reversepins afteralloriginalowners/sixmaps/159actualreceiptmutationsrefused. Alloriginalcommandsobserved;oldUNKNOWN retained. REQ242 inactive read-only native service component fixture accepted,notproductioninitializer/recovery/fullproduct.",
+      "next": "Exact7tracked docs-ledgerfiles+oneprivateQA/secrets/indexreview/localcommit,nopush. Then MB4 productioncomposition: rereadTASK235installation contract/current215host and235-241nativeheaders/235design;identifyminimumtrustedpackage-image-SCM-root authority path andcomposefreshSysteminstaller context/originalservice/image/root capabilities beforeinitialization. Do nottreatpublicmarker/System/knownname/expectedhash-string aspermission orlinkrootcreationwithoutimage/packageauthority. PrefermatureMSI-ownedfacilities overbespokeinstallerframework,groundlicenses/tools/version policy. Needoriginalinitializerretirementbeforeenable,rollback/write-flush-releasefault/crash/replay/IPCjournal andfullnetwork-deviceclients/masterremainingrequirements. Keep247outer114/246243service217227UNKNOWN/7228972296 andallrawbuild evidence unchanged;no reboot/backupbypass/push.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-242"
+      ]
     }
   ],
   "blocks": [
@@ -4684,8 +4696,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1209,
-  "event_sequence": 4321,
+  "plan_revision": 1212,
+  "event_sequence": 4335,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8243,6 +8255,16 @@
           "REQ-242"
         ],
         "plan_revision": 1209
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:12:00+00:00",
+        "event_sequence": 4324,
+        "role": "planner",
+        "evidence": "Planned TASK-248 REQ-242 implementation plan requirements and acceptance matrix unchanged,fourdriver/docsfiles Implementation Quality Contract. F247actualmissingstruct vsinjectedtestglobals;newactualstdlib-only puredefinition regressionoldNameError/newactual247native-case-negativespass. Immutable247native/source/fullraw/outer114UNKNOWN,knownoriginal247SCM1060 permitsnewexclusiveCreate samefixednativebytes/new248rootcohort,no build/noadoption. OnewholeprimarySCM-Job-log114pins6maps/actualnegativeaudit orUNKNOWN;old246243untouched/productionauthoritypending.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1212
       }
     ],
     "implementer": [
@@ -10958,6 +10980,16 @@
           "REQ-242"
         ],
         "plan_revision": 1209
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:19:41+00:00",
+        "event_sequence": 4331,
+        "role": "implementer",
+        "evidence": "Implemented TASK-248 REQ-242 qa_task248_service_primary.py/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1212-20261216181201 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1212-20261216181231. Versionedwrapper addsactualstructimport/freshroot,actualscriptstdlib-only puredefinition regression,immutable247source/build/raw/nativecomplete+outerpartial pinned. No nativebuild/oldmodulemutation/product35change. New248wholefixture result/docs recorded.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1212
       }
     ],
     "validator": [
@@ -13462,6 +13494,16 @@
           "REQ-242"
         ],
         "plan_revision": 1209
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:19:42+00:00",
+        "event_sequence": 4332,
+        "role": "validator",
+        "evidence": "Validated TASK-248 REQ-242 checks.py/preflight.py/audit.py source-only:formatlintparse/exactsharedprepare/fourmodels/product35/source142/SDK96/pkg98/old247source-build-raw-partial unchanged. fixture-only actualstdlibimports-only oldNameError/newactual247native+innercasepass/123native negatives. Solewholeprimary task248-service-ffa88fe097 original7056exit0/logclosed;originalnative approvedboot-SID-birth-image/EOF0/normalJob/rawlog2writes-sync-close-readback-downloadmatch. Actual8SD/query/conflict records strictpositive1-2-7/fourcounterexamples;STOPPEDPID0/Deleteonce/serviceclose1/queryref0open-close0/probe1absence1060/managerclose1/2SDfrees/op72. AlloriginalSCM-Job-log before114reversepins/sixmaps.159actualreceiptmutations refuse,allstartedcommandsobserved. Inactivecomponentfixture accepted;productioninitializer/recovery/fullclients notaccepted,oldUNKNOWN untouched.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1212
       }
     ],
     "reviewer": [
@@ -15936,6 +15978,16 @@
           "REQ-242"
         ],
         "plan_revision": 1209
+      },
+      {
+        "timestamp_utc": "2026-12-16T18:19:43+00:00",
+        "event_sequence": 4333,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-248 REQ-242 Implementation Quality Contract in same-agent review and scope/boundary review. Obvious better alternative: oneimport+actualstdlib-only generatedgraph execution andversionedwrapper vsnative rebuild/refactor orfaultmaskingtestglobals. Oldmissingdependency reproduced/newactualdata+159negativeaudit pass withoutstructinjection. ActualwholeSCM-SD-query refs/Job-log/114pins6guards complete;name247exclusiveCreate reusedonlyafterverifiedoriginal2471060removal,notoldUNKNOWNadoption. Source/caps20*25ms/strictSD/SDKnormalpredicate unchanged. Old247outerroot114 and246243217227UNKNOWN/7228972296 remain,notretroaccepted. MB1-3 historical unchanged/MB4active. Necessarycomponentonly:productiontrustedpackage/image/root/initializerretirement/faultrollbackcrash/IPCjournal/fullclients remainopen.",
+        "covers": [
+          "REQ-242"
+        ],
+        "plan_revision": 1212
       }
     ],
     "closer": []
@@ -15943,22 +15995,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4311,
+  "exploration_output_event_sequence": 4325,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4312,
+  "ready_task_output_event_sequence": 4326,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1136-20261216102001",
-      "timestamp_utc": "2026-12-16T10:20:01+00:00",
-      "plan_revision": 1136,
-      "event_sequence": 4048,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-229"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1141-20261216104429",
       "timestamp_utc": "2026-12-16T10:44:29+00:00",
@@ -16167,15 +16208,26 @@
         "TASK-247"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1212-20261216181201",
+      "timestamp_utc": "2026-12-16T18:12:01+00:00",
+      "plan_revision": 1212,
+      "event_sequence": 4326,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-248"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-247",
-  "current_task_entered_at_utc": "2026-12-16T18:01:04+00:00",
-  "current_task_event_sequence": 4313,
-  "current_task_ready_output_id": "continuous-hardening-r1209-20261216180103",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-16T18:08:42+00:00",
-  "current_task_closure_event_sequence": 4321,
+  "current_task_id": "TASK-248",
+  "current_task_entered_at_utc": "2026-12-16T18:12:02+00:00",
+  "current_task_event_sequence": 4327,
+  "current_task_ready_output_id": "continuous-hardening-r1212-20261216181201",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-16T18:19:45+00:00",
+  "current_task_closure_event_sequence": 4335,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -18676,25 +18728,33 @@
       "event_sequence": 4321,
       "entry_event_sequence": 4313,
       "ready_task_output_id": "continuous-hardening-r1209-20261216180103"
+    },
+    {
+      "task_id": "TASK-248",
+      "status": "verified",
+      "reason": "checkpoint TASK248 accept whole original service inspection fixture: Versioned generatedstructimport repair/actualstdlib-only regression/three docs;immutable247native reused in fresh248root/cohort",
+      "next": "Exact7tracked docs-ledgerfiles+oneprivateQA/secrets/indexreview/localcommit,nopush. Then MB4 productioncomposition: rereadTASK235installation contract/current215host and235-241nativeheaders/235design;identifyminimumtrustedpackage-image-SCM-root authority path andcomposefreshSysteminstaller context/originalservice/image/root capabilities beforeinitialization. Do nottreatpublicmarker/System/knownname/expectedhash-string aspermission orlinkrootcreationwithoutimage/packageauthority. PrefermatureMSI-ownedfacilities overbespokeinstallerframework,groundlicenses/tools/version policy. Needoriginalinitializerretirementbeforeenable,rollback/write-flush-releasefault/crash/replay/IPCjournal andfullnetwork-deviceclients/masterremainingrequirements. Keep247outer114/246243service217227UNKNOWN/7228972296 andallrawbuild evidence unchanged;no reboot/backupbypass/push.",
+      "timestamp_utc": "2026-12-16T18:19:45+00:00",
+      "event_sequence": 4335,
+      "entry_event_sequence": 4327,
+      "ready_task_output_id": "continuous-hardening-r1212-20261216181201"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1209-20261216180128",
-  "pre_edit_plan_revision": 1209,
-  "pre_edit_at_utc": "2026-12-16T18:01:28+00:00",
-  "pre_edit_event_sequence": 4316,
-  "pre_edit_task_id": "TASK-247",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1212-20261216181231",
+  "pre_edit_plan_revision": 1212,
+  "pre_edit_at_utc": "2026-12-16T18:12:31+00:00",
+  "pre_edit_event_sequence": 4330,
+  "pre_edit_task_id": "TASK-248",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task247_service_retirement.py",
-    ".idea-to-code/continuous-hardening/artifacts/task247-service-query.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task247-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task248_service_primary.py",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1209-20261216180103",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1209-20261216180102",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1212-20261216181201",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1212-20261216181201",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -27390,6 +27450,23 @@
       "plan_revision": 1209,
       "event_sequence": 4316,
       "at_utc": "2026-12-16T18:01:28+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1212-20261216181231",
+      "task_id": "TASK-248",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task248_service_primary.py",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1212-20261216181201",
+      "exploration_output_id": "continuous-hardening-explore-r1212-20261216181201",
+      "visible_output_id": "continuous-hardening-visible-r1212-20261216181228",
+      "plan_revision": 1212,
+      "event_sequence": 4330,
+      "at_utc": "2026-12-16T18:12:31+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -35658,6 +35735,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1209-20261216180102",
       "event_sequence": 4315,
       "acquired_at_utc": "2026-12-16T18:01:27+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1212-20261216181230",
+      "owner": "agent",
+      "task_id": "TASK-248",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task248_service_primary.py",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1212,
+      "ready_task_output_id": "continuous-hardening-r1212-20261216181201",
+      "exploration_output_id": "continuous-hardening-explore-r1212-20261216181201",
+      "event_sequence": 4329,
+      "acquired_at_utc": "2026-12-16T18:12:30+00:00"
     }
   ],
   "delegation_records": [
@@ -37446,6 +37539,16 @@
       "plan_revision": 1206,
       "event_sequence": 4308,
       "recorded_at_utc": "2026-12-16T18:00:56+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1209-20261216181154",
+      "classification": "new-related-scope",
+      "summary": "TASK248 generated worker dependency repair within REQ242",
+      "rationale": "F247 actualnative completesstrictSCMquery/retirement butouterpurevalidatorNameErrorstructmissing;localtests injecteddependency. Preserve247outerUNKNOWN andall246oldUNKNOWN. No newrequirement.",
+      "action": "One versionedprivate driver/three docs; actualscriptimportstruct andactualimports-only puredefinition regression oldfails/newpasses actual247native/case/negative receipts. Reuseimmutable247nativebytes/no rebuild,new248root/cohort, exclusiveCreate247namespace onlybecauseoriginal247Delete+1060positivelyobserved;no oldroot/pins operations. Onewholeprimary114pins6guardsorboundeddiagnosis.",
+      "plan_revision": 1209,
+      "event_sequence": 4322,
+      "recorded_at_utc": "2026-12-16T18:11:54+00:00"
     }
   ],
   "scope_override_records": [
@@ -38361,7 +38464,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1209-20261216180126",
+  "visible_output_id": "continuous-hardening-visible-r1212-20261216181228",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -42352,6 +42455,20 @@
       "at_utc": "2026-12-16T18:01:26+00:00",
       "assistant_body_sha256": "64f3b9625233ab02bfa81fa93d08ee7fd5f70610078be5c24a0c7ea42c0dea42",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1212-20261216181228",
+      "task_id": "TASK-248",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1212-20261216181201",
+      "exploration_output_id": "continuous-hardening-explore-r1212-20261216181201",
+      "plan_revision": 1212,
+      "event_sequence": 4328,
+      "at_utc": "2026-12-16T18:12:28+00:00",
+      "assistant_body_sha256": "3e60aee586f669c6e8cbfff6a843f19cff392ea14fb8b5ae7d9fefe743da63a1",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -42659,9 +42776,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T18:01:00+00:00",
-  "master_backlog_plan_revision": 1209,
-  "master_backlog_event_sequence": 4309,
+  "master_backlog_synced_at_utc": "2026-12-16T18:11:58+00:00",
+  "master_backlog_plan_revision": 1212,
+  "master_backlog_event_sequence": 4323,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -45369,6 +45486,17 @@
         "REQ-242"
       ],
       "plan_revision": 1209
+    },
+    {
+      "timestamp_utc": "2026-12-16T18:19:44+00:00",
+      "id": "I-248",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: actualscriptstdlib-only puregraph execution reproducedF247 andpreventedglobalsinjectionmasking;fullwholeprimary thenpassed. Reuseunchangednativeimage afterpositivelyobservedoriginalnamespace1060 andnewexclusiveCreate avoidsunnecessaryrebuild whilepreservingoldouterUNKNOWN.159actualreceiptcounterexamples andsixoldmaps distinguishcompletedfixturefromproductionauthority. No skillchanges installed.",
+      "covers": [
+        "REQ-242"
+      ],
+      "plan_revision": 1212
     }
   ],
   "pending_plan_update_sections": [],
@@ -45906,8 +46034,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "549924180f5063ed1cf1a6bd43620b7e20e44fe14565289a96c93ba93e608878",
-  "ready_task_output_plan_fingerprint": "549924180f5063ed1cf1a6bd43620b7e20e44fe14565289a96c93ba93e608878",
+  "exploration_output_plan_fingerprint": "fe51cc2cd75b0471884b69815e8a49a3646418f09a383ef2a8bc88cc366a2b81",
+  "ready_task_output_plan_fingerprint": "fe51cc2cd75b0471884b69815e8a49a3646418f09a383ef2a8bc88cc366a2b81",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

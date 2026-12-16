@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual generated worker dependency and whole service acceptance
-- Next gate: REQ242partial:actualnative service/query retirement complete;outergeneratedstructimport failure leaves114protections unknown
+- Current focus: MB4 production trusted installer image service root composition
+- Next gate: REQ242 native service inspection fixture accepted;production initialization authority and remaining full product requirements open
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-247 REQ-242 implementation plan requirements and acceptance matrix unchanged; sixQA/docs files Implementation Quality Contract. Sourcegrounded246fullrawphase6/183ambiguity/nativeScm-loop;new247namespace20preownedreadonlyslots/individualopen-close/failurekind-operation;neveradopt/mutate/Deletebyname. Existing20*25ms/1060absence/originalSTOPPEDPID0/Deleteonce/allSCM-SD-Job-log114pins6maps mandatory;strictproduct35unchanged. Oneprimarystrictquerypositive+retirementorboundedUNKNOWN;old246immutable/noretry/productionpending. | REQ-242 |
-| Implementer | Implemented TASK-247 REQ-242 qa_task247_service_retirement.py/newCpp-CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1209-20261216180103 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1209-20261216180128. New247namespace/20preowned readonlyqueryslots/onceclose receipts/failurekind-operation;nativefullSCM positive observed,outermissingimportpartial recorded. Product35/SDKunchanged;rawfirst/failuredownload preserved. | REQ-242 |
-| Validator | Validated TASK-247 REQ-242 reviewed2_checks.py/extra_checks.py/preflight.py/diagnose_document.py source-only pinnedbuild/formatlintparse/exact35-old246. fixture-only five models123generatednegatives/7actualargv/no-go/20sampleboundary21refused. Actual10644exit1/logclosed, originalnative0/EOF/normalJobclosed/rawlogsyncclose-hashdownload. Exact8rawSD/query/conflicts/strictpositive1-2-7/STOPPEDPID0/Delete1/serviceclose1/queryslot0open-close0 then slot1absent1060/managerclose1/2SDfrees/op72. Completeactualnativecomponent accepted. Afterwards actualgeneratedvalidator NameError structmissing;testnamespaceinjectedstructmaskeddependency.0of114pins/no trace/4guards outerunaccepted. Preserveouterroot114UNKNOWN,nonewnative serviceUNKNOWN;old246untouched,no followupremote. Alloriginalcommandsobserved;REQ242end-to-endpartial. | REQ-242 |
-| Reviewer | Reviewed TASK-247 REQ-242 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative forremainingdefect: versioneddriver oneexplicitgeneratedstdlibimport plus actual-import-only puredefinition execution usingactual247native,not newnativeframework/rebuild or injectingdependencyin testnamespace. Sourcecompilation/model6globals missedrealworkerstructimport;nativeSCMpositive fullyobservedbutdoesnotfabricateouterpins/boot/free6maps. New247typedqueryslots actualfirstopen-close0second1060 proveonlyneworiginalnamespace,not246ambiguity. Productstrictpolicy20*25ms/SDKpredicate/caps unchanged;no objectadoption/savedPID/oldUNKNOWNcleanup. Outerroot114UNKNOWN retained,originalnativeSCMretired known. No productioninitializer/fullclientclaim. | REQ-242 |
+| Planner | Planned TASK-248 REQ-242 implementation plan requirements and acceptance matrix unchanged,fourdriver/docsfiles Implementation Quality Contract. F247actualmissingstruct vsinjectedtestglobals;newactualstdlib-only puredefinition regressionoldNameError/newactual247native-case-negativespass. Immutable247native/source/fullraw/outer114UNKNOWN,knownoriginal247SCM1060 permitsnewexclusiveCreate samefixednativebytes/new248rootcohort,no build/noadoption. OnewholeprimarySCM-Job-log114pins6maps/actualnegativeaudit orUNKNOWN;old246243untouched/productionauthoritypending. | REQ-242 |
+| Implementer | Implemented TASK-248 REQ-242 qa_task248_service_primary.py/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1212-20261216181201 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1212-20261216181231. Versionedwrapper addsactualstructimport/freshroot,actualscriptstdlib-only puredefinition regression,immutable247source/build/raw/nativecomplete+outerpartial pinned. No nativebuild/oldmodulemutation/product35change. New248wholefixture result/docs recorded. | REQ-242 |
+| Validator | Validated TASK-248 REQ-242 checks.py/preflight.py/audit.py source-only:formatlintparse/exactsharedprepare/fourmodels/product35/source142/SDK96/pkg98/old247source-build-raw-partial unchanged. fixture-only actualstdlibimports-only oldNameError/newactual247native+innercasepass/123native negatives. Solewholeprimary task248-service-ffa88fe097 original7056exit0/logclosed;originalnative approvedboot-SID-birth-image/EOF0/normalJob/rawlog2writes-sync-close-readback-downloadmatch. Actual8SD/query/conflict records strictpositive1-2-7/fourcounterexamples;STOPPEDPID0/Deleteonce/serviceclose1/queryref0open-close0/probe1absence1060/managerclose1/2SDfrees/op72. AlloriginalSCM-Job-log before114reversepins/sixmaps.159actualreceiptmutations refuse,allstartedcommandsobserved. Inactivecomponentfixture accepted;productioninitializer/recovery/fullclients notaccepted,oldUNKNOWN untouched. | REQ-242 |
+| Reviewer | Reviewed TASK-248 REQ-242 Implementation Quality Contract in same-agent review and scope/boundary review. Obvious better alternative: oneimport+actualstdlib-only generatedgraph execution andversionedwrapper vsnative rebuild/refactor orfaultmaskingtestglobals. Oldmissingdependency reproduced/newactualdata+159negativeaudit pass withoutstructinjection. ActualwholeSCM-SD-query refs/Job-log/114pins6guards complete;name247exclusiveCreate reusedonlyafterverifiedoriginal2471060removal,notoldUNKNOWNadoption. Source/caps20*25ms/strictSD/SDKnormalpredicate unchanged. Old247outerroot114 and246243217227UNKNOWN/7228972296 remain,notretroaccepted. MB1-3 historical unchanged/MB4active. Necessarycomponentonly:productiontrustedpackage/image/root/initializerretirement/faultrollbackcrash/IPCjournal/fullclients remainopen. | REQ-242 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22992,5 +22992,77 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-16T18:08:42+00:00 - checkpoint
 
 - Detail: TASK247 partial native service retirement and generated import diagnosis: New20slot native query-reference fixture/driver/three docs; actualstrictnative query+completeSCM lifetime,outermissingstruct preserved; verified: source-only strictpinnedbuild/formatlintparse/35-old246exact. fixture-only5models123negatives/7args/no-go/20sampleedge21refused. Actual10644exit1/logclosed;native0EOF/normalJob/logsyncedclosed/fullrawhash,8SDqueries-positive1-2-7/4negativeconflicts/STOPPEDPID0/Delete1/serviceclose1/ownquery0closed0 thenquery1absence1060/managerclose1/2SDfrees/op72. OuterNameErrorstruct dueactualscriptimportmissing,localnamespaceinjectionmasked;0of114pins/4guards. Nativecomponentaccepted,outerroot114UNKNOWNpreserved/no newnative serviceUNKNOWN/old246untouched. Alloriginalresultsobserved,REQ242end-to-endpartial.; gate: partial
+- Covers: REQ-242
+
+### 2026-12-16T18:11:54+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1209-20261216181154: new-related-scope TASK248 generated worker dependency repair within REQ242
+
+### 2026-12-16T18:11:58+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T18:12:00+00:00 - role-planner
+
+- Detail: Planned TASK-248 REQ-242 implementation plan requirements and acceptance matrix unchanged,fourdriver/docsfiles Implementation Quality Contract. F247actualmissingstruct vsinjectedtestglobals;newactualstdlib-only puredefinition regressionoldNameError/newactual247native-case-negativespass. Immutable247native/source/fullraw/outer114UNKNOWN,knownoriginal247SCM1060 permitsnewexclusiveCreate samefixednativebytes/new248rootcohort,no build/noadoption. OnewholeprimarySCM-Job-log114pins6maps/actualnegativeaudit orUNKNOWN;old246243untouched/productionauthoritypending.
+- Covers: REQ-242
+
+### 2026-12-16T18:12:01+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1212-20261216181201
+
+### 2026-12-16T18:12:03+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-248; ready_output=continuous-hardening-r1212-20261216181201
+
+### 2026-12-16T18:12:29+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1212-20261216181228 for TASK-248
+
+### 2026-12-16T18:12:30+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1212-20261216181230: agent owns TASK-248
+
+### 2026-12-16T18:12:31+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1212-20261216181231 for TASK-248
+
+### 2026-12-16T18:19:42+00:00 - role-implementer
+
+- Detail: Implemented TASK-248 REQ-242 qa_task248_service_primary.py/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1212-20261216181201 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1212-20261216181231. Versionedwrapper addsactualstructimport/freshroot,actualscriptstdlib-only puredefinition regression,immutable247source/build/raw/nativecomplete+outerpartial pinned. No nativebuild/oldmodulemutation/product35change. New248wholefixture result/docs recorded.
+- Covers: REQ-242
+
+### 2026-12-16T18:19:42+00:00 - role-validator
+
+- Detail: Validated TASK-248 REQ-242 checks.py/preflight.py/audit.py source-only:formatlintparse/exactsharedprepare/fourmodels/product35/source142/SDK96/pkg98/old247source-build-raw-partial unchanged. fixture-only actualstdlibimports-only oldNameError/newactual247native+innercasepass/123native negatives. Solewholeprimary task248-service-ffa88fe097 original7056exit0/logclosed;originalnative approvedboot-SID-birth-image/EOF0/normalJob/rawlog2writes-sync-close-readback-downloadmatch. Actual8SD/query/conflict records strictpositive1-2-7/fourcounterexamples;STOPPEDPID0/Deleteonce/serviceclose1/queryref0open-close0/probe1absence1060/managerclose1/2SDfrees/op72. AlloriginalSCM-Job-log before114reversepins/sixmaps.159actualreceiptmutations refuse,allstartedcommandsobserved. Inactivecomponentfixture accepted;productioninitializer/recovery/fullclients notaccepted,oldUNKNOWN untouched.
+- Covers: REQ-242
+
+### 2026-12-16T18:19:43+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-248 REQ-242 Implementation Quality Contract in same-agent review and scope/boundary review. Obvious better alternative: oneimport+actualstdlib-only generatedgraph execution andversionedwrapper vsnative rebuild/refactor orfaultmaskingtestglobals. Oldmissingdependency reproduced/newactualdata+159negativeaudit pass withoutstructinjection. ActualwholeSCM-SD-query refs/Job-log/114pins6guards complete;name247exclusiveCreate reusedonlyafterverifiedoriginal2471060removal,notoldUNKNOWNadoption. Source/caps20*25ms/strictSD/SDKnormalpredicate unchanged. Old247outerroot114 and246243217227UNKNOWN/7228972296 remain,notretroaccepted. MB1-3 historical unchanged/MB4active. Necessarycomponentonly:productiontrustedpackage/image/root/initializerretirement/faultrollbackcrash/IPCjournal/fullclients remainopen.
+- Covers: REQ-242
+
+### 2026-12-16T18:19:44+00:00 - record-I
+
+- Detail: I-248: Learning: actualscriptstdlib-only puregraph execution reproducedF247 andpreventedglobalsinjectionmasking;fullwholeprimary thenpassed. Reuseunchangednativeimage afterpositivelyobservedoriginalnamespace1060 andnewexclusiveCreate avoidsunnecessaryrebuild whilepreservingoldouterUNKNOWN.159actualreceiptcounterexamples andsixoldmaps distinguishcompletedfixturefromproductionauthority. No skillchanges installed.
+- Covers: REQ-242
+
+## TASK248 accept whole original service inspection fixture (gate: pass)
+
+- Timestamp: 2026-12-16T18:19:44+00:00
+- Delivered: Versioned generatedstructimport repair/actualstdlib-only regression/three docs;immutable247native reused in fresh248root/cohort
+- Verified: source-only formatlintparse/exactprepare/4models/product35-source142-SDK96-pkg98/old247source-build-raw exact. fixture-only oldactualscriptNameError/new247actualnative-casepass/123native negatives. Original7056exit0/logclosed;native0EOF/normalJob/log2writes-fsync-close-readback-download,8rawSD/query-positive1-2-7+4conflicts/STOPPEDPID0/Delete1/serviceclose/queryref0close0/probe1absence1060/managerclose/2SDfrees/op72.114reversepins afteralloriginalowners/sixmaps/159actualreceiptmutationsrefused. Alloriginalcommandsobserved;oldUNKNOWN retained. REQ242 inactive read-only native service component fixture accepted,notproductioninitializer/recovery/fullproduct.
+- Next: Exact7tracked docs-ledgerfiles+oneprivateQA/secrets/indexreview/localcommit,nopush. Then MB4 productioncomposition: rereadTASK235installation contract/current215host and235-241nativeheaders/235design;identifyminimumtrustedpackage-image-SCM-root authority path andcomposefreshSysteminstaller context/originalservice/image/root capabilities beforeinitialization. Do nottreatpublicmarker/System/knownname/expectedhash-string aspermission orlinkrootcreationwithoutimage/packageauthority. PrefermatureMSI-ownedfacilities overbespokeinstallerframework,groundlicenses/tools/version policy. Needoriginalinitializerretirementbeforeenable,rollback/write-flush-releasefault/crash/replay/IPCjournal andfullnetwork-deviceclients/masterremainingrequirements. Keep247outer114/246243service217227UNKNOWN/7228972296 andallrawbuild evidence unchanged;no reboot/backupbypass/push.
+- Covers: REQ-242
+
+### Verification - TASK248 accept whole original service inspection fixture (gate: pass)
+
+- Timestamp: 2026-12-16T18:19:44+00:00
+- Verified: source-only formatlintparse/exactprepare/4models/product35-source142-SDK96-pkg98/old247source-build-raw exact. fixture-only oldactualscriptNameError/new247actualnative-casepass/123native negatives. Original7056exit0/logclosed;native0EOF/normalJob/log2writes-fsync-close-readback-download,8rawSD/query-positive1-2-7+4conflicts/STOPPEDPID0/Delete1/serviceclose/queryref0close0/probe1absence1060/managerclose/2SDfrees/op72.114reversepins afteralloriginalowners/sixmaps/159actualreceiptmutationsrefused. Alloriginalcommandsobserved;oldUNKNOWN retained. REQ242 inactive read-only native service component fixture accepted,notproductioninitializer/recovery/fullproduct.
+- Covers: REQ-242
+
+### 2026-12-16T18:19:45+00:00 - checkpoint
+
+- Detail: TASK248 accept whole original service inspection fixture: Versioned generatedstructimport repair/actualstdlib-only regression/three docs;immutable247native reused in fresh248root/cohort; verified: source-only formatlintparse/exactprepare/4models/product35-source142-SDK96-pkg98/old247source-build-raw exact. fixture-only oldactualscriptNameError/new247actualnative-casepass/123native negatives. Original7056exit0/logclosed;native0EOF/normalJob/log2writes-fsync-close-readback-download,8rawSD/query-positive1-2-7+4conflicts/STOPPEDPID0/Delete1/serviceclose/queryref0close0/probe1absence1060/managerclose/2SDfrees/op72.114reversepins afteralloriginalowners/sixmaps/159actualreceiptmutationsrefused. Alloriginalcommandsobserved;oldUNKNOWN retained. REQ242 inactive read-only native service component fixture accepted,notproductioninitializer/recovery/fullproduct.; gate: pass
 - Covers: REQ-242
 

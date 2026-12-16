@@ -1278352,6 +1278352,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278404,28 +1278405,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: F246 fullraw identifiesphase6/error183 afteroriginalDelete/serviceclose; namedprobe close outcome vs explicitclassification ambiguous. Strictquerypositive alreadyobserved;REQ242retirement stillpending.
+- Trigger: F247 actualnative8queries+SCMretirement complete butgeneratedoutervalidator NameErrorstruct;testnamespace suppliedmissingdependency. REQ242wholefixturepending.
 - Constraints:
-  - SixQA/docs paths,product35/SDK96 unchanged. Preserveall246source/build/raw/UNKNOWN and243/217/227/72289/72296;no oldcontextquery/adoptcleanup/reuse/reboot/push.
+  - Four driver/docs files;247source/build/fullraw/outerroot114UNKNOWN immutable;product35/SDK96 unchanged,no old246243UNKNOWNoperations/reboot/push.
 - Planned Scope:
-  - Required Now: New247namespace,20preownedreadonlyqueryslots;eachsuccessfulOpenService onlycloseitsownreferenceonce/recordreceipt andcontinueexistingboundedabsencepoll. Record failurekind/operation andindividualclose errors.
-  - Deferred: Productioninitializationauthority/package-image-root/rollbackfault/crash/IPCjournal/fullclients/masterremaining scope.
-  - What READY Will Cover: Newnative/build/driver andthree docs, strictsource/receiptmodels/7argv/no-go/oneprimary8SDqueries+originalSCMcleanupJoblog114pins6guards/actualmutationaudit.
+  - Required Now: Addstruct innewversioned generatedworker only;realstdlibimport+puredefinition execution reproducesoldNameError/newactual247native+casepass/negatives withoutinjection. Onefresh248wholeprimary.
+  - Deferred: Productionpackage-image-root/initializerauthority/rollbackfault-crash/IPCjournal/fullclients/masterremainingrequirements.
+  - What READY Will Cover: Newdriver/three docs;immutable247native reused/no build,new248root/cohort,wholeoriginalSCM-Job-log114pins6guards orboundeddiagnosis,actualnegativeaudit/review/localcommit.
 - Options Considered:
-  - A Boundedreadonlyreference observation selected overfatalfirstpresence,queryingoldUNKNOWN,or changingpermissions/windows.
+  - A Smallversionedwrapper/explicitimport selected overeditingfrozen247 orrebuildingnative or maskingerrorswithtestglobals.
 - Decision:
-  - Chosen option: Eachof20queryslots existsbeforeSCMactions. Successfulnamedquery isnotoriginal/replacementownership;nevermutateit,onlyclosecurrentreturnedreferenceonce. Nativeopenerror/closeattempt/closeerror/closed flags distinct;failurekind+operation separate nativeAPIerrors from QAclassification.
-  - Decision reason: F246 provesnamedpresencecaninterruptabsenceobservation,notrevealidentity. Newprobe canobservefiniteabsencewithoutadoption andwithout weakeningrequired1060ororiginalresourcecloses.
-  - Rejected options: Reopen246namespace/oldPID,Deleteonname,assumereplacement,forceKernelimpliesSCMcleanup,extend20pollbudget,make183success,suppressclosefailureorproductstrictSD.
-  - Unverified items: Actualnewserviceboundedabsenceandalloriginalretirementuntilrun;old246close-vs-classification remainsunknown.
+  - Chosen option: New248facts freezes247partial/actualinnerretirement/source/build;run_source reuses247worker withfreshrootprefix andoneimport addition. Validationfunctions unchanged. Actualstdlibimports-only AST slice definesrequire/decode/sha/integer/SD/native/casefunctions andliteralexpectedconstants,executesactual247receipts.
+  - Decision reason: Directlytestsactualmissingdependency atsamepurecallpath;noSDKorNativeAPIchange needed. Oldsourceguardandfailedcohort remainintact.
+  - Rejected options: Injectstructintooldmodule,testglobalpatch,ignoreNameError,releaseoldpins,forceKernelimpliesSCMcleanup,rebuildu nch angednative,claimlocaltestasremoteacceptance.
+  - Unverified items: Whole248remoteSCM/query/log/Job/pin/6map untilrun;247outerUNKNOWN cannotretroaccept. Native247name mayonlybeexclusive-createdbecauseoriginal1072-free1060removalreceipt iscomplete.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected file task246-service-query.cpp loopfatalfirstpresence andScmclose;actual3671raw/fullpartialstate;qa246RawLog-before-gates/failuredownload;MicrosoftDeleteService documents removalafterallhandlesclosedandnotrunning,OpenService returnsprocess-localreference.
-    - Why selected path is better under current constraints: Twentyfixedpreownedslots/explicitonceclose/finiteobservation,no servicerecoveryframework ornewAPIpermissions. Productqueriesandstrictpolicy unchanged.
-    - Not-proven-optimal boundary: Read-onlyreturnedreference isonlyownedhandle,notownershipofnamedobject. Requireactual1060afteroriginalDelete;timeout/unknownclose remainsnonacceptance. Notproductioninstaller/recoveryauthority.
+    - Alternatives checked: Verify inspected file qa247run_source generatedimportblock lacksstruct thoughdescriptorglobalreadsstruct;actual247NameError andcompletednative/innerreceipt;extra_tests suppliedstruct;247originalDelete/2queryrefs/1060/manager/SD positive.
+    - Why selected path is better under current constraints: Oneimport plusstdlib-only execution test/versionedwrapper;reuseactualnativeimage/framework withno capabilityorpolicychange.
+    - Not-proven-optimal boundary: Reuseknown-removednative247name isnotreuseofUNKNOWN246243servicesor247outerroot. StillCreateServiceexclusive/noadoption. Source-onlyregressiondoesnotprovewholeprimary.
 - Verification Plan:
-  - source-only: Fixednewname/originalDeleteonce/noStart-noNamedwrites/20slotspreowned/individualerrors/rawbeforegates/fullfailuredownload/caps/frozen35-old246/history/formatlint/docssecretsindex.
-  - fixture-only: Strictnativebuild/7actualargv/no-go;completepresence-thenabsence/1072/missingclose/unknown/native-vs-synthetic cases;oneprimary8queries/onceSCMcleanup/originalJob-log114pins6maps/actualmutations orboundedUNKNOWN.
-- Required User Input: none;existingREQ242authorizedrepair,no newproductdecision.
+  - source-only: Frozen247source/build/raw/partial/product35/SDK96/caps/actualimportsdiff/noglobalinjection/formatlint/docssecretsindex.
+  - fixture-only: Actualgeneratedstdlibimports-only oldNameError/newactual247native+case/receiptnegatives;sharedprepare/contextschema/onefreshwholeprimary8queries+SCM-Job-log114pins6maps/actualmutationauditorUNKNOWN.
+- Required User Input: none;authorizedexistingREQ242repair,no newproductdecision.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279595,6 +1279596,8 @@ TASK245 versioned caller under REQ244, no new requirement. Preserve244 firstpart
 TASK246 existingREQ242 newisolated neverstarted MaskProxyDisabledProbe246 underordinaryapprovedactor/newt246scmUUID. Old242243source/build/root/serviceUNKNOWN immutable. Reuse8query/conflict originalhandle fixture;explicit owner_present/group_present native observations permit absentSID metadata,strictproductSystemowner/Systemgroup/protectedexacttwoACE unchanged. Fataloutputoriginalphase/error/created/Delete/SCM/SDslotstate plusfullpartialobservations beforeexit1;retainuncertainresources/no retries. Originalnormalcleanup onlycreatedneverstarted service afteractualSTOPPEDPID0,Deleteonce/serviceclose/boundednameabsence1060/managerclose/2SDLocalFree. Nativephase/error unknown untilactual; ordinarycaller notSystem initializer. NewPython reusesfixed244RawLog originalpreowned/exclusiveflushfsyncclose/readback beforeJob/businessgates,exacthostschema245helper, sourcepinnednewnative/CMake/product2build separatefromdriver. Failurepathmemoryprefix<=1024/fullrawfile saved beforeassert andSFTPdownloadreadonlyinfinally sofullnativefailure notlost. Noacceptanceonexit1/forceJobalone;114pins onlyafterknownnormalKernel+log+nativeexternalSCMcleanup exact. Source/imports forbidStart/Control/privadjust/Named/WFP;15s90s/16K262144256MiB caps unchanged. Localactualargs7/no-go noSCM,nullableSD/strictpolicy/parserreceiptnegatives,oneactual8observation context andactualreceiptmutations. Productstrictpositiveindependentfromcompletedobservation;REQ242partialifnoactualpositive. Docs/ledgerreviewlocalcommit.
 
 TASK247 existingREQ242. NewMaskProxyDisabledProbe247/t247scmUUID,immutable246fullpartial/raw/source/build andalloldUNKNOWN. Product35andstrictSD/querypolicy unchanged. NativeState preownsarray20Scm queryslots;afteroriginalcreated-neverstarted/STOPPEDPID0/Deleteonce/serviceclose,read-onlyOpenService eachslot recordsopenok/error andCloseattempt/error/knownclosed. Neveradopt/queryconfig/mutate/delete namedobjects. Successclose maycontinueoriginal20iterations*25ms poll;1072allowedpending,1060requiredterminal. Unknownclose orunexpectederror/deadline failretain,neverretryclose. Scm.close records nativeerror;Failurekind distinguishesapi-vs-QArequire-vs-classification andStateoperation marker. Fullpartialstate includesprobeTraceevenfatal;rawlog-first/preowned/exclusive/fsync-close-readback/finallydownload246pattern unchanged. Originalmanager/2SDfrees/Job/logbefore114pins6maps stillrequired,noforceKernelcleanupauthority. Buildercompilationcontextseparatefromdriver/no pointlessrebuild;exactproduct2/sources/toolsSDK. Syntheticmodels covernoPresence/onePresence/1072/lastsample/booltype/extra/duplicateindex/closeUnknown;actualnative7badargs/no-go noSCM. Onefreshprimary8query/conflict results+knownlifetime/strictpositive orboundedUNKNOWN. Docsledger/localreviewcommit only,nopush/fullproductclaim.
+
+TASK248 existingREQ242 driver-only. Newfacts verifies247partial/native_scope strictpositive + completeoriginalDelete/service/queryclose/1060/manager/2SD,actualoldouterNameError/114UNKNOWN,raw/source/build hashes. No oldmodulemutation. Newrun_source old247 exactworker changedonly t247scm->t248scm andone stdlibstruct addition,oldvalidators/nativeimage unchanged. Generatedpuretest AST executesonlyactualstdlibimports,literalexpectedconstants andrequire/decode/sha/integer/descriptor/native/casefunctions,startingbuiltins-only namespace;oldsource mustNameError/newsource actual247casepass+negatives. No convenientteststruct injection. Newremote definition uses248cohort/root andsameactualcontexthelper/sharedpureprepare. No --build:reuse247image fixednativeMaskProxyDisabledProbe247 namespace permittedonlybecauseoriginal247removal1060confirmed;CreateService exclusive collisionrefuses,noadoption. WholeknownSCMcleanup/normalJob/rawlogsyncclose/readback/114reversepins6maps stillrequired. Old247root/pins and246243217227Unknown/7228972296 untouched. Product35strictpolicy/20*25ms/caps preserved. Actualnegativeaudit/docsreview/localcommit,no fullproductionclaim.
 ## Implementation Plan
 
 
@@ -1338566,3 +1338569,28 @@ Done Criteria:
 Planned Verification:
 - source-only: twentyqueriespreowned/oncecloses/noStart-noadopt-namewrite/originalDeleteonce/caps/rawbeforegates/frozen35old246/formatlint/docssecretsindex.
 - fixture-only: strictbuild/7badargv/no-go;presence-absence/1072/unknownclose/index/type/budgetnegatives;oneprimary8reads/conflicts/originalSCMretirementJoblog114pins6guards/actualmutations orUNKNOWN.
+
+### TASK-248: Accept whole service fixture after generated import repair
+Covers: REQ-242
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task248_service_primary.py
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- New248driver freezes247failure/completeinnernative;actualstdlibstructimport andimports-only purecallregression. Reuseunchangednative/no build,newroot/cohort,exclusiveCreateknownremoved247name;onewholeprimarySCMJoblog114pins6guards/negativeaudit orUNKNOWN/docsreviewcommit.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected file qa247generatedrun actualimports/descriptor andactualpartialNameError+nativecomplete;extra_checks injectedstruct. Reuse247native/validators/worker/versioneddriver245pattern.
+- Assumption Handling: Verify completeinnernativevsfailedouter separate. Freshroot/oneimport actualpureexecution notmockglobals. Native247name freeonlyoriginal1060receipt,stillcollisionrefusal/noownershipbyname.
+- Scope Boundary: Verify TASK-248 REQ-242 fourdriver/docs files only,no nativebuild/sourceedit/SDKproduct35change orold247mutation. Oldouterroot/pins/246243UNKNOWN nooperations/reboot/push.
+- Real Path / Mock Policy: Test builtins-only pure namespace plusactualscriptstdlibimports/functions/literalconstants,actual247inner/native receipts asreplayfixture;oldNameError/newpass. Actualwholeprimary separatelysourcepinnednewcontext/unchangednative.
+- Regression Surface: Test actualimportsdiff/oldfails/newnative+case+negatives/sharedprepare/nativereuse/schema/caps;onewholeprimarySCM-Job-log114pins6maps/actualmutations/finiteoriginalcoordinator.
+- Security/Safety Notes: Verify no oldmoduleglobalsinjection/oldcohortretry/savedPID/UNKNOWNcleanup. Correcthostschema/credentialsstdinonly. Knownoriginal247SCMretirement prerequisiteforallnewexclusiveCreate,neveradoptcollision;114pinsafteralloriginalowners.
+- Shortcut Risk Check: Verify sourcecompilenotenough,actualpureexecutionneedsstructfromscript. No skippednativeparse/assertion/budgetrelaxation;no newnativebuildsincebytesunchanged. No falsewholeacceptancefrominnerpositive.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious better alternative: smallimportwrapper+actualimport-only regression vsframeworkcopy/native rebuild. Same-agent scope/actualwholelifetime/6maps andfrozen247evidence;productionauthority stillopen.
+Done Criteria:
+- Actualstdlib-only regressionoldfails/newnative-case-negativespass;wholefreshprimarystrictquery+SCM-Job-log114pins6maps onlypassorboundeddiagnosis. Old247outerUNKNOWN/frozen evidence protected,review/docs/localcommit.
+Planned Verification:
+- source-only: old247frozen/nativebytes/no rebuild/product35/SDK96/caps/actualoneimportchange/contextschema/docssecretsindex.
+- fixture-only: actualstdlib-only generateddefinitionexecution/oldNameError/new247receipts-negative/sharedprepare;onewholeprimary8queries/knownSCM-Job-log114pins6maps/actualmutationsorUNKNOWN.

@@ -928,3 +928,54 @@ and only the native namespace whose original removal was positively observed;
 CreateService remains exclusive and collision-refusing. Never rerun the old
 cohort or manipulate its pins. Native retirement does not establish production
 installer/image/root authority, physical durability, recovery or full clients.
+
+
+## TASK248 whole original service inspection fixture accepted
+
+REQ242's bounded native service inspection acceptance now passes in new cohort
+task248-service-ffa88fe097. The versioned driver changes the generated worker
+only by the new t248-scm root prefix and the missing explicit struct import.
+It reuses immutable247 native bytes without rebuilding. Its facts require247's
+positively observed original service removal before allowing another exclusive
+CreateService of that native fixed name; collision still refuses. No old
+outer-root/pin context is reused, adopted, queried or cleaned.
+
+Four local models pass. The pure regression starts with builtins only and
+executes standard imports, literal expected constants and pure definitions
+actually found in the generated script. The old script reproduces NameError
+for struct; the new script validates actual247 native and inner-case receipts,
+then rejects123 mutated native receipts. There is no test-supplied struct,
+old module mutation or dependency injection to hide missing imports.
+
+Original coordinator7056 exits0 and its log closes. The original native child
+has the approved boot/account SID, observed birth and exact image, EOF, exit0
+and normal original Kernel Job retirement. The exclusive raw log records two
+writes, flush/fsync/close/readback; normal and finally downloads match exactly.
+All eight raw SD observations agree with independent decoding and native
+product results. Default SD is rejected; strict protected SYSTEM/Admin
+service-rights policy is positive at1/2/7. Wrong image command, SID_NONE,
+SYSTEM-only DACL and DEMAND_START are rejected, with restored original values.
+
+Original STOPPED/PID0 precedes one DeleteService and original service close.
+The first read-only named reference is closed once with error0; the second
+probe returns1060. The original manager closes, both descriptors free and final
+operation72 is observed. Service/query/manager/descriptors, original Job and log
+retire before all114 reverse-order input pins close. Six before/after/finally
+Windows/Linux historical protection maps match. The same-agent actual-receipt
+audit rejects159 mutations, including123 native graph/SD/query-trace mutations
+and malformed Job/log/identity/pin/lifetime claims through actual-import code.
+
+Audit/source/build/raw hashes remain in task248-service-audit.json and
+build/task248-plan/actual-review.json. Product35, SDK96, source142, package98,
+old failures and all original protected data remain exact. All started tests
+have observed exits and closed logs. Old247 outer-root114 UNKNOWN and246/243
+service UNKNOWN,217/227 and72289/72296 remain historical and untouched; this
+acceptance does not retroactively close their resources or authorize cleanup.
+
+This is fixture-only acceptance of the inactive read-only original-handle
+service inspection component. It is not production installer or initialization
+authority, trusted packaged image/root composition, service token minimum
+privilege, restart/crash/rollback or physical durability. The product host
+remains unlinked to these components and networking remains gated. Continue
+the production composition and remaining master requirements; full product
+development and Windows/Linux/multiplatform client acceptance are not complete.
