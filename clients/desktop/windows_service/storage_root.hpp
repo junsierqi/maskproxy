@@ -19,6 +19,36 @@ bool storage_root_path_matches(std::wstring_view path) noexcept;
 // not let traversal skip that subdirectory's physical ancestors.
 DWORD inspect_storage_volume_root(HANDLE original) noexcept;
 
+enum class StorageDirectoryOutcome { not_attempted, created, opened, refused, uncertain };
+
+struct StorageDirectoryResult {
+  StorageDirectoryOutcome outcome = StorageDirectoryOutcome::not_attempted;
+  DWORD validation_error = ERROR_INVALID_DATA;
+  LONG status = static_cast<LONG>(0xC0000001UL);
+  LONG completion_status = static_cast<LONG>(0xC0000001UL);
+  ULONG_PTR information = 0;
+  HANDLE handle = nullptr;
+};
+
+// Inactive mechanical acquisition of the fixed "MaskProxyOwner" directory.
+// original_parent must come from NtCreateFile and remain held. Production
+// callers separately admit the complete ancestor chain, service identity and
+// installation context. A successful acquisition does NOT admit the returned
+// object's type/reparse/security policy or prove installation ownership.
+// Before child I/O, inspect the actual original HANDLE with storage_object and
+// storage_security; runtime admission additionally needs the installation receipt.
+//
+// Create requires a complete trusted native SD with a present, non-null,
+// non-defaulted DACL. It never adopts a collision. Open-existing never creates
+// or changes security. Both retain every native output, including unexpected
+// handles, for caller diagnosis and explicit retirement; no close/delete/retry.
+// Read/write sharing permits separate metadata readers; no delete sharing pins
+// the acquired directory. The open-existing access mask is smaller, but is not
+// a security boundary against other APIs run by the same principal.
+StorageDirectoryResult create_storage_owner_directory(HANDLE original_parent,
+                                                      PSECURITY_DESCRIPTOR descriptor) noexcept;
+StorageDirectoryResult open_storage_owner_directory(HANDLE original_parent) noexcept;
+
 enum class StorageRootMode { inspect, bootstrap_parent };
 enum class StorageRootState { fresh, rejected, admitted, unknown, closed };
 

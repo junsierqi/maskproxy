@@ -1278334,6 +1278334,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278386,30 +1278387,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Actual227 partial query/assertion failure; accepted228local and229primary whole-Job traces disprove cumulative count1 as lifetime invariant. Original227 precise counters remain unknown.
+- Trigger: TASK223 protected-root integration stillpending after230 accepted independent reader. Inspected storage_root.hpp/cpp exposes ancestor capability only;storage_create.cpp fixedstate andstorage_identity.cpp existingstate do not acquire product directory.
 - Constraints:
-  - Ten enumerated new QA/docs files only;19 product inputs and all old evidence/UNKNOWN/72289/72296 byte-exact. No reboot,old PID adoption,backup-host bypass,production activation or credentials on disk/argv.
+  - Seven enumerated source/docs paths;no hostlink/production directory/SCM/network/runtime/frozenQA edits. Preserve old raw corpus/UNKNOWN/72289/72296 and public Windows gate. Native context becomes20 inputs;historical19source QA stays frozen and must not be rerun against new sources.
 - Planned Scope:
-  - Required Now: Fresh MaskProxyStorageProbe230 and new QA230 UUID root. Existing protected ancestor/SD/identity primitives unchanged. Native child helper closes original process/thread handles only after observed exits, then queries original Job accounting and current PID list with explicit BOOL/error/counters before checks. Remove TotalProcesses==1; wait both Active0 and empty member list under finite deadline. Record cumulative count as observation,never open reported PID. Keep root/store/metadata handles until whole Job retirement and exact96byte nonce proof plus pipe EOF. Failed queries/timeouts/uncertain closes retain state. New wire adds query telemetry; strict typed parser and corruption models. Worker consumes original actor EOF/process/Job facts before storage/case business parsing; SDK lifecycle checks and caps unchanged. Verify actual rpc binding before connect. Fresh primary SYSTEM experiment monitored to original result or bounded diagnosis,actual receipt mutations,docs/review/local checkpoint.
-  - Deferred: Production service activation,installer bootstrap receipt,existing-root admission,operation journal,IPC,restart/fault recovery,other MB4/platform/protocol and later backlog work. No claim this completes phases or product.
-  - What READY Will Cover: Seven new private QA inputs and three docs;source-only and fixture-only verification,old-input guards,secrets/index and local checkpoint.
+  - Required Now: Fixed internal leaf MaskProxyOwner chosen to match existing service identity and keep owner data separate from application binaries. Two mechanical APIs in existing storage_root module,create-only with explicit trusted SD andexisting-only without SD,one NtCreateFile each relativecaller originalparent. Complete result holds original handle/native completion before call;known native failure distinct from uncertain outputs. FILE_DIRECTORY_FILE/synchronous/no-reparse processing,shareREAD|WRITE withoutDELETE. Create requests traverse/readattrs/readcontrol/sync andADD_FILE forsubsequentstate creation;existing open omitsADD_FILE,without claiming thismask isolates other APIs executedby sameprincipal. Validate original parent through219;create SD must be nativevalid/presentnonnullnondefaultedDACL,notpolicyadmission. Caller must admit actual acquired object/218SD andservice/ancestor/installation context beforeuse;rootcreating notinstallation authority. No genericname/pathargument orretry. Actual owned local directory fixtures undernewbuild tree:collision/missing/filecollision/invalidparent/SD,concurrentonlyonecreator,renameoriginalparent thenreplacementtrap,existingobjectidentity andno-deletepin. Explicit finite joinedthreads andowned-only cleanup receipts. One newtesttarget plus relatednative regressions,pinnedtoolchain,docs andreview/localcommit.
+  - Deferred: Production SYSTEM root composition,installerreceipt,existingroot authentication,DPAPI/journal/IPC/restart/crash/fullclientacceptance. LocaluserSD fixtures aremechanical evidence,notSYSTEMACL orinstalleracceptance.
+  - What READY Will Cover: Four native/CMake paths andthree docs,source-only andfixture-only checks;no new remoteexperiment ormodulemove.
 - Options Considered:
-  - Option A: Retry227 or edit its frozen inputs;rejected to preserve failure identity and UNKNOWN protections.
-  - Option B: Fresh versioned experiment with whole-original-Job retirement and observed telemetry;selected from actual229 evidence.
-  - Option C: Ignore Job membership or accept original child exit alone;rejected because descendants/extra associated members may hold inherited resources.
+  - Option A: General directory/path abstraction or reuseQAvariableleafhelper;rejected broad trustsurface andunclear ownership.
+  - Option B: Two fixedleafmechanical functions inexistingrootmodule withsharedprivate acquisition,explicit result;selected.
+  - Option C: Implement full installer/receipt/recovery inonepatch;deferred sinceeach hasunverified independentstate/fault contracts.
 - Decision:
-  - Chosen option: B, fresh versioned SYSTEM experiment with original whole Job retirement, query telemetry and strict independent nonce proof.
-  - Decision reason: Minimal evidence-based lifecycle correction in QA only; no speculative product refactor.
-  - Rejected options: Counter equality,raising limits,skipping accounting,guessing transient member identity,claiming new success resolves old227 retirement.
-  - Unverified items: Fresh SYSTEM child proof and full scoped cleanup until executed. Original227 exact query result and helper identity remain unknown.
+  - Chosen option: B,fixed MaskProxyOwner create-only/existing-only native acquisition inexistingrootmodule withreal localfilesystem tests.
+  - Decision reason: Fills evidenced missingrootoperation using221native-output pattern without inventing installer authority orspeculative framework.
+  - Rejected options: FILE_OPEN_IF,collisionadoption,ACLrepair,pathfallback,destructorcleanup,claimingopenedirectory provesinstallation oroldwriterdeath.
+  - Unverified items: Native error details/concurrency/sharing/renamed-parent behavior until actualtests;SYSTEM protectedroot andinstallerreceipt requirefuturefreshscope.
   - Decision adequacy:
-    - Alternatives checked: Verify task227-child-reader.cpp query-before-TotalProcesses assertion and held process handles;task229-job-audit.json actual local/primary current-member traces and final empty receipts;qa227 run_source parses zero storage before actor lifecycle.
-    - Why selected path is better under current constraints: Preserve originals; require more complete membership evidence while removing an invalid cumulative-count premise.
-    - Not-proven-optimal boundary: No arbitrary helper identification,forced cleanup or service recovery design from ordinary traces.
+    - Alternatives checked: Verify inspected storage_root.cpp originalancestor chain,storage_create.cpp fixedstate result andstorage_identity.cpp strict existingstate. Official NtCreateFile FILE_CREATE/FILE_OPEN/RootDirectory/share/options contract checked.
+    - Why selected path is better under current constraints: Reusesexistingmodule andcalleradmission pattern,two specificfunctions ratherthannewgeneral IO class.
+    - Not-proven-optimal boundary: Fixednamespace isinternaldesign,nothardcodedexternaluserrequirement;noresourceownershiporrollbackclaimfrommechanicalsuccess.
 - Verification Plan:
-  - source-only: Ten-file scope,original19/SDK/failure hashes,actual API binding,strict wire/source/lint/format/docs/secrets/index checks.
-  - fixture-only: Fresh primary SYSTEM/independent child/current-user DPAPI nonce/whole Job/SCM/object cleanup/pins/6maps;typed negatives and mutations of actual receipt. Record any failed build or run unchanged.
-- Required User Input: none;existing authorization and approved test context.
+  - source-only: Exactfiles/oldfrozenbuildinputs/unchangedhost/publicgate/nativeAPI masks-dispositions/callerresponsibilities,format/docs/secrets/index.
+  - fixture-only: Pinnedlocalnativebuild/actualdirectorynegative-concurrency-relativehandle-pin tests/allrelatedCTest originalresults andownedcleanup;no remoteSYSTEM/installerclaim.
+- Required User Input: none;existing autonomous MB4implementation authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278485,6 +1278486,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-229 | MB4 corrected primary Job coordinator | Actual callable rpc/signature/source and original primary worker/native/Job/pins/6maps | Monkeypatch/rebind/recompile/false228completion | Current driver229,immutable probe228;REQ227 pending | Actual pre-RPC error and successful227API | Original result or bounded diagnosis | Old caps/one fresh user cohort | No SCM/root/DPAPI/WFP/oldPID actions | Fresh UUID/unchanged pinned image/context | stdin credentials only | source/models/actual primary/mutations | Ordinary context only | source-only;fixture-only |
 
 | REQ-230 | MB4 fresh independent SYSTEM reader lifecycle | Original Job query telemetry/empty membership and strict nonce proof | Query failure/unknown close/extra proof bytes | Old227 UNKNOWN retained | Actual229 whole Job evidence | Original coordinator/SCM/Jobs/pins/maps | Existing caps and finite waits | Original handles only | Fresh dedicated root/service | stdin credentials | Actual SYSTEM/negative models | No restart/product claim | source-only;fixture-only |
+
+| REQ-231 | MB4 fixed native owner directory | Create-only/open-existing original parent and retained native results | Missing/collision/concurrent/renamedparent/pin | No SD-policy orinstallation authority | Inspected root/state gap | Explicit caller lifetime | Single boundedcall | No fallback/delete/repair | Local owneduserfixture only | No credentials | Actual native/regression/cleanup | SYSTEM/installer pending | source-only;fixture-only |
 
 ## Master Backlog
 
@@ -1279517,6 +1279520,8 @@ Freeze19 unchanged native inputs,old142/SDK96/history/215image/accepted226/faile
 TASK229 coversREQ228primary plusREQ229coordinatorrepair. New driver calls actual transport.rpc with callable/signature validation and source hash before connect. Original approved interpreter/oldcore bootstrap/SDK/privateACL/read pins and native228 image/source/CMake/build/local audit remain immutable,validated by imported228.native(). Its create_source/run_source/validate_remote functions reused unchanged;never call228.remote or monkeypatch modules. Runtime root remains originalapproved t228-job-freshUUID fromimmutable script/schema,whilelocalevidencecohort task229-job-UUID andcurrentdriverQAhash are separate. Raw data and reported paths are not rewritten. Record originalbuilder build object,228source/local/partial/failedcohort hashes,current229source andtransportsource/signature,script hashes,coordinatorlog/results and6oldmaps. OldScalarSDK10.0.22621.0/262144image+RPC/16384output/65536raw/256MiBreserve unchanged. Worker closes originalprocess/outerJob andnativeproducer before strict data parse andpin release,as228 source contract. RecordnativeTotal/Active/Terminated/PIDlist5stages includinganytransientmember,noRootcauseguess/savedPIDOpen. Models checkAPIbinding andtypedreceipts;actualrawreceiptmutationsafterexecution. Onfailure preservefreshoriginalscope/diagnosis,neverold227adoption. No newnativecompile/localrun/SCM/root/DPAPI/activation;19productinputs unchanged. CompleteREQ228onlyactualprimaryobserved,REQ227stayspending. This is concrete source/build ownership separation,not generic runtime-version framework.
 
 TASK230 implements REQ227 follow-up and REQ230 in new QA files only. Preserve original227/217 UNKNOWN and229 evidence. Original process/thread waits and exits precede explicit handle close; then native original Job accounting and PID-list outputs recorded before assertions. Require successful queries,Active0 and assigned/listed0 under finite deadline; cumulativeTotal diagnostic only. No savedPID opens or forced termination. Original root/store/file metadata pins remain until exact private96byte child nonce proof and EOF,then explicit Job and filesystem cleanup. Extend wire with twelve query telemetry DWORDs and strict typed parser/models. Actor raw output/original lifecycle collected before storage/case business parsing; strict SDK close semantics unchanged. Fresh MaskProxyStorageProbe230/QA230 root only. Production19/native algorithms/build responsibility unchanged. Same-account DPAPI does not isolate otherSYSTEM or prove rollback/freshness. No restart,installer,journal,IPC or product acceptance inferred.
+
+TASK231 adds fixed MaskProxyOwner directory acquisition toexistingrootmodule. Internalnamespace matchesfixedserviceidentity,not arbitraryuserpath. Create_storage_owner_directory andopen_storage_owner_directory shareprivatehelper butfixeddispositionsCREATE/OPEN,neverOPEN_IF. Originalparent native219admission,explicitvalidnativeSD/DACL oncreate,alloutputsregisteredbeforecall. Directorysynch/OPEN_REPARSE,READWRITEsharing/noDELETE;createADD_FILE/openomits it;notprincipalcapabilityisolation. Resultcreated/opened/refused/uncertain retainsallnativeoutputs,neverclose/delete/retry/adopt. Actual returnedobject/SD/service/ancestor/installationreceiptadmission requiredbeforeuse. StandalonelocaluserSD fixture ismechanicalonly andnamesfixedleafundernewownedtestparent;allthreadsjoined/refsretired/ownedobjectsabsent. Existingrootancestorandidentity algorithms/hostlinkstayunchanged. RootCMake/Pythonpackagingunaffected;newstandalonetesttarget. Historical19sourceQA/images remainfrozen;new20sourcecontext separate. SYSTEMrootcomposition/installerreceipt/journal/IPC/recoveryfuture.
 ## Implementation Plan
 
 
@@ -1338000,3 +1338005,31 @@ Done Criteria:
 Planned Verification:
 - source-only: New inputs,unchanged native19/SDK/old artifacts,API binding,lint/format/wire/order/docs/secrets/index.
 - fixture-only: Fresh SYSTEM independent reader/private nonce/whole Job/SCM/files/pins/maps and receipt mutations;bounded failure preserved.
+
+### TASK-231: Add fixed native owner-directory acquisition
+Covers: REQ-231
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/storage_root.hpp
+- clients/desktop/windows_service/storage_root.cpp
+- clients/desktop/windows_service/storage_directory_test.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-owner-state.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+Execution Details:
+- Add two fixedleaf native functions/result inexistingrootmodule,one newrealfilesystemtest andstandaloneCMake target. Pinnedlocalbuild/relatedCTest,explicit threads/ownedcleanup,docs/negativeevidence/review/secrets/index/localcommit. No hostactivation orremoteactions.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify storage_create.cpp preregistered native result/no retry,storage_root.cpp originalparent observation andstorage_identity.cpp existing-only exactcompletion. Keep currentarchitecture ratherthannewpathframework.
+- Assumption Handling: Verify mechanicaldirectorysuccess isnotACL/root/installationadmission. Callerowns originalparent andalloutputrefs,actual219object/218SD/service/receiptrequired. No sharingmask claimedtoisolate anotherSYSTEM orsameprincipalAPI.
+- Scope Boundary: Verify TASK-231 REQ-231 sevenlistedfiles only,newnativecontext20/old19frozenQA exact. No servicehostlink,productionroot/SCM/remote/WFP/reboot/publicgatechange orpush.
+- Real Path / Mock Policy: Test actual NtCreateFile/directorycollision/concurrentcreators/renamedparenttrap/metadataidentity/nodelesharing andoriginalthreadjoins/cleanup. LocalusernativeSD explicitfixture,not fakeSystemadmission.
+- Regression Surface: Test missingexisting no create,invalidparent/nativeSD/nullDACL,existingfilecollision,oneconcurrentcreator,sameoriginalobject andpathreplacementtrap;runrelatednativeCTests. Preservefirstfailures,noguesscleanup.
+- Security/Safety Notes: Verify singlefixedleaf/dispositions/no pathinput/shareREADWRITE-noDELETE/minimalrights/sync-nofollow/rawstatusretention. Callercloseexplicit;uncertainoutputsretained,neverdestructorcleanup,ACLrepairoradoption.
+- Shortcut Risk Check: Verify no OPEN_IF/fallback/noerrorassertionrelaxation orclaimfunctionsuccessauthorizesrecovery. Avoidgenerichelpers orunrelatedformatting;changesfitexistingrootmodule.
+- Reviewer Must Verify: Verify Implementation Quality Contract in same-agent review and obvious better alternative:twofixedfunctions versusgeneralpathabstraction orfullinstallerpatch. Nativeproof/lifetime/callertrust boundaries andoldfrozenevidence preserved.
+Done Criteria:
+- Exactboundedsourcechange,pinnedbuild andactualnativecases/relatedCTest withobservedcleanup orrecordedfailure;docs/index/secrets/review/localcommit. No SYSTEM/installer/recoveryacceptance.
+Planned Verification:
+- source-only: File/API/mask/disposition/callercontract/frozenoldQA/hostgate/docs/format/secrets/index.
+- fixture-only: Localnativeactualnegative/concurrency/rename/pin/cleanup plusrelatedCTest,pinnedMSVC/SDK. No remoteSystemtest.

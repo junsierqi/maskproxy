@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 production protected store integration after accepted fresh independentSYSTEM component
-- Next gate: FreshindependentSYSTEMreaderfixturecomplete;productioninstaller-rootadmission/ownershipreceipt/journal/IPC/restart/recovery remainrequired
+- Current focus: MB4 protected production store composition after fixed directory component
+- Next gate: Mechanicaldirectorycomponentaccepted;actualprotectedcomposition/installerreceipt/operationaljournal-IPC-recoveryandfullclientremainrequired
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-230 implementation plan for REQ-227 and REQ-230 in plan revision1141 after concretechosenoption correction andbacklogsync. Requirements acceptance matrix/Controlled Exploration B/ten-file Implementation Quality Contract. Actual227 source and229 traces support fresh SYSTEM whole Job telemetry andstrictproof;preserveoldUNKNOWN. No planchangeafterREADY;earlierplannerwasforpreviousrevision1140 andcurrentrevisionrolebindingisrecordedexplicitlybeforeimplementer. Same-agent executor,actualresultrequired. | REQ-227, REQ-230 |
-| Implementer | Implemented TASK-230 REQ-227 REQ-230 ten scoped QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1141-20261216104429 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1141-20261216104531. New seven-input dedicated230 fixture preserves227 and19productnative/SDK. Original child process/thread exits observed then handles closed;accounting and current PID list status/error/counts captured before checks,whole original Job active0/listempty before96byte private nonce proof/EOF. Cumulative total diagnostic,notfixed1. Twelve telemetry DWORDs extend private proof320bytes. Actor rawEOF/process/Job collected before strict business parse,owned rawfile preserved,SDK closure policy unchanged. Actual RPC callable/signature checked beforeconnect. Three docs record actual scope/negative proof/limits. All new native activity monitored;no oldUNKNOWN adoption orproductionactivation. Host-required ordinary edits;same-agent executor. | REQ-227, REQ-230 |
-| Validator | Validated TASK-230 REQ-227 REQ-230 source-only:pinned MSVC14.36.32532 SDK10.0.22621.0 C11/C++20 staticCRT W4WX build0,lint/autoformat/parse0,native19/old227source-artifacts/SDK/MB1to3byteexact/151links. fixture-only:9existingmodels/11querynegatives/4alloweddynamicdiagnostics/3actorcollection-orderfixtures,7actual local grammar87;actual primary task230-storage-34648682f7 original29116exit0/logclosed. ActualSYSTEM child1848 exits0/private96nonceproof+EOF;originalprocess-threadHclosed beforewholeJobpolls,2accounting+2membershipqueries successful error0,finalTotal2Active0Terminated0/list0,extra_member_observed1 identityunconfirmed. Fourparentpipe/inheritedH/twochildinheritedH/Jobclosed;originalroot/store/metadatapins keptuntilknownproof,7actualobjectSDchecks/3crypto3free/2dataH,3objectsremoved/absent. OriginalSCM1660natural50/startthread0/duplicate1073/oneDelete/specificabsence1060/allrefsclose;3workerJobsbefore117reversepins/6oldmaps. Actual132receiptmutationsrefused(originalauditor48492exit0observed),rawRPC2413bytes. Pre-native schemaKeyError/format/newline checking failures preserved,neverremote successes. Old217/227UNKNOWNretained;no restart/rollback/production installer/IPC/recoveryclaim. | REQ-227, REQ-230 |
-| Reviewer | Reviewed TASK-230 REQ-227 REQ-230 Implementation Quality Contract in same-agent review,no independent security clearance. Considered obvious better alternative:smallnewversionedlifecyclecorrectionusingactual229evidence versus editing227 frozenproof or ignoringwholeJob. Process/threadoriginalcompletionandgroupretirement remain separate;closeoriginalrefs afterobservedexits,queryBOOL/error/countersbeforeassertion,requireactive0ANDsuccessfulassigned/listed0,holdmetadata/rootpins untilstrictnonce/EOF. No count1premise,skippedquery,limitraise,forcedcleanup,storedPIDopen orcredentialfallback. ActualSystemTotal2/extramember confirmsordinaryevidence relevance butdoesnotidentifyhelper orpreciseold227cause. Parser permitsdiagnostic variation whilemustrejectfailedqueries/nonemptyJob/wrongproof;132actualmutations andactualownedcleanup/117pins/6maps reviewed. Collector preserves rawEOF/lifecyclebeforestrictbusinessparser;3sourcefixtures verifyorderonly,notfault-recoveryacceptance. CopiedQA source isversionedprivate controlledacceptance pattern,product19unchanged;no newgenericframework orspeculativedirectoryrefactor. Three docs sufficient/oldbytesexact;old227partialand217UNKNOWN remain protected. REQ227 independentreader evidence accepted onlynewscope;productionstoreinstaller/journal/IPC/restart/fullVPNstillpending. | REQ-227, REQ-230 |
+| Planner | Planned TASK-231 implementation plan for REQ-231 requirements/acceptance matrix/Controlled Exploration B/seven-file Implementation Quality Contract. Inspectedroot/state gap andactual nativeRootDirectory/CREATE/OPEN contract supporttwofixedfunctions/localmechanicaltests,notinstallerownership. Preserveold19QA/UNKNOWN andhostactivationgate;same-agent executor. | REQ-231 |
+| Implementer | Implemented TASK-231 REQ-231 seven source/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1145-20261216110745 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1145-20261216110905. Existing storage_root.hpp/cpp nowtwofixedMaskProxyOwner create-only/existing-only functions andexplicitnativeoutputresult,oneprivateNtCreateFile helper. Validoriginalparent/nativeSD-DACL guards;CREATEorOPEN only,dir-sync-nofollow/readwriteshare-noDELETE/minimalrights,created/opened/refused/uncertain retainrawoutputs,nocleanup/retry/pathargument. Fourproduction/testCMake paths/three docs,nohostlinkoractivation. Newrealuserfixturetesttarget coversnegative/concurrent/renamedparent/pin cases andexplicitnativeworkerjoins/cleanup. Calleractualobject/SD/service/ancestor/installationreceipt admission remainsmandatory. Ordinaryhost-required gatededits,same-agent executor. | REQ-231 |
+| Validator | Validated TASK-231 REQ-231 source-only:format/check0,pinnedMSVC14.36.32532 compiler19.36.32548.0 SDK10.0.22621.0 C++20W4WXstaticCRT configure/build0;oldancestorcppbody/headerdeclarationsandotherCMakebytesexact,new20sourcecontext,old230QA/build/audit andaccepted19sourcespreservedusingoldbytecopies wherecurrentrootsourceintentionallychanged;154links/MB1to3exact/host-rootCMake-package-publicgateunchanged. fixture-only:originalnativecoordinator73166exit0observed;7relatedCTestpassed0.84s. New20actualcases:invalidparent/descriptors/refusalbeforeNT,missingexistingnodircreation,directory/filecollision-markerKEEPsame,existingactualIDsame,DELETEopenrefused32,2originalconcurrentthreads exit0/joined/exactonecreator,renamedoriginalparentreplacementtrapnotused.15originalhandlesclosed/descriptorfree/11ownedobjectsabsent. Existing12object/16statecreate/ancestor/32identitynegatives pass;reparsefixtureexplicitSKIP1314,notnewreparseattackproof. No newremote/SYSTEM/ProgramFilesinstaller/restart/recoveryacceptance;allrawoutputs/logsclosedandpreserved. | REQ-231 |
+| Reviewer | Reviewed TASK-231 REQ-231 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:twofixedfunctions inexistingrootmodule withsharedprivateonecallversusgeneralpath/IOframework orlargeinstallerpatch. Fourtargetednativepaths,oldancestorbody/declarationsbyteexact,no refactor/hostlink. Nativeoutputclassificationstrict expectedinfo/status/handle;invaliddescriptorsnopermissionfallback,missingOPENnocreate/collisionCREATEnoadopt. No destructorcleanup orfalseclaim smallergrantedmaskisolatesotherAPIsby sameprincipal. Returnedhandle muststillpassactualobject/reparse/SD/service/installationreceiptadmission beforechildIO;mechanicalsuccessisnotownership. UnitfixtureexplicitcurrentuserSD andcontrollednewbuildparent,notproductionSYSTEM orrecovery. Raceworkers useoriginalthreadH/wait/code0 beforecleanup,noPIDlookup;renamedparenttrap comparesactualID. Existingreparse1314skipkeptvisible. Local20cases/7CTest/rawresultssourcehashes verified,154links/old23019sourceevidence andUNKNOWN preserved. No mocksorunrelateddependency/modulemoves. Remainingprotectedcomposition/installerreceipt/journal/IPC/faultworkexplicit. | REQ-231 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21642,4 +21642,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK230 accept fresh independent SYSTEM reader fixture: VersionedQAwholeoriginalJobretirement/querytelemetry/lifecyclebeforebusinessparse/strict320byteproof andactualSYSTEMnonce;three targeted docs;REQ227independentreader evidence completed onlynewscope; verified: source-only:pinnedbuild/lint/format/parse/old19native-SDK-227sources/151links/MB1to3exact. fixture-only:9models+11querynegatives+4dynamicdiagnostics+3actororderfixtures+7grammar87;actualprimarycohort34648682f7 original29116exit0/logclosed,child1848private96proof/nonce/EOF/group2pollsTotal2Active0Term0/list0,SCM1660natural50/oneDelete/absence1060,3objectsabsent,3workerJobs+1nativeJobbefore117pins/6maps;132actualreceiptmutationsrefused,auditor48492exit0collected. OldUNKNOWNunchanged;no restart/productionrecoveryclaim.; gate: pass
 - Covers: REQ-227, REQ-230
+
+### 2026-12-16T11:07:37+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1141-20261216110737: new-related-scope TASK231 fixed native owner-directory create-only and existing-only acquisition
+
+### 2026-12-16T11:07:38+00:00 - requirement-add
+
+- Detail: REQ-231: MB4 implement inactive fixed MaskProxyOwner directory acquisition relative to caller original Nt directory. Separate FILE_CREATE new-only and FILE_OPEN existing-only APIs;explicit trusted native SD for create,presentnonnullnondefaultedDACL;no adopt/repair/truncate/delete/fallback. Preserve preregistered handle/status/completion/information and uncertainty,caller closes explicitly after actual object/SD checks. Share read/write without delete,request only needed directory rights,no pathname resolution. Actual local collision/concurrency/missing/fileparent/renamedparent-trap/handle-pin tests and native regressions. This mechanical component doesnot prove ProgramFiles/SYSTEM/installation receipt/runtime admission/recovery.
+- Covers: REQ-231
+
+### 2026-12-16T11:07:42+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T11:07:44+00:00 - role-planner
+
+- Detail: Planned TASK-231 implementation plan for REQ-231 requirements/acceptance matrix/Controlled Exploration B/seven-file Implementation Quality Contract. Inspectedroot/state gap andactual nativeRootDirectory/CREATE/OPEN contract supporttwofixedfunctions/localmechanicaltests,notinstallerownership. Preserveold19QA/UNKNOWN andhostactivationgate;same-agent executor.
+- Covers: REQ-231
+
+### 2026-12-16T11:07:45+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1145-20261216110745
+
+### 2026-12-16T11:07:47+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-231; ready_output=continuous-hardening-r1145-20261216110745
+
+### 2026-12-16T11:09:03+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1145-20261216110903 for TASK-231
+
+### 2026-12-16T11:09:04+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1145-20261216110904: agent owns TASK-231
+
+### 2026-12-16T11:09:06+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1145-20261216110905 for TASK-231
+
+### 2026-12-16T11:19:10+00:00 - role-implementer
+
+- Detail: Implemented TASK-231 REQ-231 seven source/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1145-20261216110745 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1145-20261216110905. Existing storage_root.hpp/cpp nowtwofixedMaskProxyOwner create-only/existing-only functions andexplicitnativeoutputresult,oneprivateNtCreateFile helper. Validoriginalparent/nativeSD-DACL guards;CREATEorOPEN only,dir-sync-nofollow/readwriteshare-noDELETE/minimalrights,created/opened/refused/uncertain retainrawoutputs,nocleanup/retry/pathargument. Fourproduction/testCMake paths/three docs,nohostlinkoractivation. Newrealuserfixturetesttarget coversnegative/concurrent/renamedparent/pin cases andexplicitnativeworkerjoins/cleanup. Calleractualobject/SD/service/ancestor/installationreceipt admission remainsmandatory. Ordinaryhost-required gatededits,same-agent executor.
+- Covers: REQ-231
+
+### 2026-12-16T11:19:10+00:00 - role-validator
+
+- Detail: Validated TASK-231 REQ-231 source-only:format/check0,pinnedMSVC14.36.32532 compiler19.36.32548.0 SDK10.0.22621.0 C++20W4WXstaticCRT configure/build0;oldancestorcppbody/headerdeclarationsandotherCMakebytesexact,new20sourcecontext,old230QA/build/audit andaccepted19sourcespreservedusingoldbytecopies wherecurrentrootsourceintentionallychanged;154links/MB1to3exact/host-rootCMake-package-publicgateunchanged. fixture-only:originalnativecoordinator73166exit0observed;7relatedCTestpassed0.84s. New20actualcases:invalidparent/descriptors/refusalbeforeNT,missingexistingnodircreation,directory/filecollision-markerKEEPsame,existingactualIDsame,DELETEopenrefused32,2originalconcurrentthreads exit0/joined/exactonecreator,renamedoriginalparentreplacementtrapnotused.15originalhandlesclosed/descriptorfree/11ownedobjectsabsent. Existing12object/16statecreate/ancestor/32identitynegatives pass;reparsefixtureexplicitSKIP1314,notnewreparseattackproof. No newremote/SYSTEM/ProgramFilesinstaller/restart/recoveryacceptance;allrawoutputs/logsclosedandpreserved.
+- Covers: REQ-231
+
+### 2026-12-16T11:19:11+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-231 REQ-231 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:twofixedfunctions inexistingrootmodule withsharedprivateonecallversusgeneralpath/IOframework orlargeinstallerpatch. Fourtargetednativepaths,oldancestorbody/declarationsbyteexact,no refactor/hostlink. Nativeoutputclassificationstrict expectedinfo/status/handle;invaliddescriptorsnopermissionfallback,missingOPENnocreate/collisionCREATEnoadopt. No destructorcleanup orfalseclaim smallergrantedmaskisolatesotherAPIsby sameprincipal. Returnedhandle muststillpassactualobject/reparse/SD/service/installationreceiptadmission beforechildIO;mechanicalsuccessisnotownership. UnitfixtureexplicitcurrentuserSD andcontrollednewbuildparent,notproductionSYSTEM orrecovery. Raceworkers useoriginalthreadH/wait/code0 beforecleanup,noPIDlookup;renamedparenttrap comparesactualID. Existingreparse1314skipkeptvisible. Local20cases/7CTest/rawresultssourcehashes verified,154links/old23019sourceevidence andUNKNOWN preserved. No mocksorunrelateddependency/modulemoves. Remainingprotectedcomposition/installerreceipt/journal/IPC/faultworkexplicit.
+- Covers: REQ-231
+
+### 2026-12-16T11:19:12+00:00 - record-I
+
+- Detail: I-231: Learning:no newworkflow rulegap. Existingrootmodule plusfixed221nativeoutputpattern fitsdirectoryacquisitionwithoutgeneralpathframework. Creation/openmechanics andactualinstallation/SD/root/oldwriteradmissionmustremainseparate;smallerhandleaccessisnotprincipal-isolation. Reviewer caughtanindependentmetadatafixtureopenrequestingDELETEbeforetests;changedonlyfixtureopen tominimalrights beforefirstbuildbecauseproductdirectorypinsintentionallydenyDELETEshare. Firstpinnedbuild/7CTestpassed;20actualnewcases/2originalthreads/15H/11absence. HistoricalreparseSKIP1314remains,notmaskedbynewsuccess. Nativecontext20differsfromold19;compareacceptedoldrootsourcebytecopiesandfrozenQA ratherthanrerunoldhashguardagainstnewworkspace. No skillfileschanged orinstalled.
+- Covers: REQ-231
+
+## TASK231 add fixed native owner-directory acquisition (gate: pass)
+
+- Timestamp: 2026-12-16T11:19:13+00:00
+- Delivered: InactivefixedMaskProxyOwnerdirectorycreate-only/existing-onlynativefunctions/outputresult inexistingrootmodule;newactualfilesystemtest/standaloneCMaketarget/three docs. No hostlinkorinstallationauthority
+- Verified: source-only:format/check/configure/build0,pinnedMSVC14.36.32532 SDK10.0.22621.0W4WX/new20sourcecontext/oldancestorbodyand19sourceQAproofpreserved/154links/MB1to3exact. fixture-only:original73166exit0observed,7CTestpassed0.84s,new20directorycases/oneconcurrentcreator/2originalthreads0joined/15handlesclosed/11ownedobjectsabsent/descriptorfree;oldreparseSKIP1314explicit. Alltestresultscollected;no remoteSystem/installer/restart/recoveryclaim.
+- Next: Inspect exacteleven source-docs-ledgerfiles/secrets/index andcreatefocusedlocalTASK231commit,no privateQA/rawlogs/build stagedorpush. Then inspectboundednativeprotected-directory/object/SDadmissionandinstaller-receiptcomposition requirementbeforeREADY. Existing230independentSYSTEMevidence isexacthistorical19sources,newworkingnativecontext20needsfreshversionedcontextfornewSystemtests;neverrebind/rerunoldQA. Keepnewinstallationcreateonly/existingruntimeopenonly distinct,do notauthorizeadoptionfrommechanicalrootacquisition. Operationaljournal/IPC/crash/restart/fullclientandmasterbacklogremainopen;preserve217/227UNKNOWN/117oldprotections/72289/72296,no reboot/backupbypass.
+- Covers: REQ-231
+
+### Verification - TASK231 add fixed native owner-directory acquisition (gate: pass)
+
+- Timestamp: 2026-12-16T11:19:13+00:00
+- Verified: source-only:format/check/configure/build0,pinnedMSVC14.36.32532 SDK10.0.22621.0W4WX/new20sourcecontext/oldancestorbodyand19sourceQAproofpreserved/154links/MB1to3exact. fixture-only:original73166exit0observed,7CTestpassed0.84s,new20directorycases/oneconcurrentcreator/2originalthreads0joined/15handlesclosed/11ownedobjectsabsent/descriptorfree;oldreparseSKIP1314explicit. Alltestresultscollected;no remoteSystem/installer/restart/recoveryclaim.
+- Covers: REQ-231
+
+### 2026-12-16T11:19:13+00:00 - checkpoint
+
+- Detail: TASK231 add fixed native owner-directory acquisition: InactivefixedMaskProxyOwnerdirectorycreate-only/existing-onlynativefunctions/outputresult inexistingrootmodule;newactualfilesystemtest/standaloneCMaketarget/three docs. No hostlinkorinstallationauthority; verified: source-only:format/check/configure/build0,pinnedMSVC14.36.32532 SDK10.0.22621.0W4WX/new20sourcecontext/oldancestorbodyand19sourceQAproofpreserved/154links/MB1to3exact. fixture-only:original73166exit0observed,7CTestpassed0.84s,new20directorycases/oneconcurrentcreator/2originalthreads0joined/15handlesclosed/11ownedobjectsabsent/descriptorfree;oldreparseSKIP1314explicit. Alltestresultscollected;no remoteSystem/installer/restart/recoveryclaim.; gate: pass
+- Covers: REQ-231
 

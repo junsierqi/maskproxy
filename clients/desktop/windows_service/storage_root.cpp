@@ -368,4 +368,62 @@ bool StorageRoot::close() noexcept {
   return true;
 }
 
+namespace {
+
+StorageDirectoryResult acquire_owner_directory(HANDLE original_parent,
+                                               PSECURITY_DESCRIPTOR descriptor,
+                                               bool create) noexcept {
+  StorageDirectoryResult result;
+  const auto parent = observe_storage_object(original_parent, StorageObjectKind::directory);
+  if (!parent.identity) {
+    result.validation_error = parent.error ? parent.error : ERROR_INVALID_DATA;
+    return result;
+  }
+  if (create) {
+    BOOL present = FALSE, defaulted = FALSE;
+    PACL dacl = nullptr;
+    if (!descriptor || !IsValidSecurityDescriptor(descriptor) ||
+        !GetSecurityDescriptorDacl(descriptor, &present, &dacl, &defaulted) || !present || !dacl ||
+        defaulted) {
+      result.validation_error = ERROR_INVALID_SECURITY_DESCR;
+      return result;
+    }
+  }
+  wchar_t leaf[] = L"MaskProxyOwner";
+  UNICODE_STRING name{sizeof(leaf) - sizeof(wchar_t), sizeof(leaf), leaf};
+  OBJECT_ATTRIBUTES attributes{};
+  InitializeObjectAttributes(&attributes, &name, OBJ_CASE_INSENSITIVE, original_parent, descriptor);
+  IO_STATUS_BLOCK completion{};
+  completion.Status = result.completion_status;
+  result.validation_error = ERROR_SUCCESS;
+  result.outcome = StorageDirectoryOutcome::uncertain;
+  const ACCESS_MASK access = FILE_TRAVERSE | FILE_READ_ATTRIBUTES | READ_CONTROL | SYNCHRONIZE |
+                             (create ? FILE_ADD_FILE : 0);
+  result.status = NtCreateFile(
+      &result.handle, access, &attributes, &completion, nullptr, FILE_ATTRIBUTE_DIRECTORY,
+      FILE_SHARE_READ | FILE_SHARE_WRITE, create ? FILE_CREATE : FILE_OPEN,
+      FILE_DIRECTORY_FILE | FILE_SYNCHRONOUS_IO_NONALERT | FILE_OPEN_REPARSE_POINT, nullptr, 0);
+  result.completion_status = completion.Status;
+  result.information = completion.Information;
+  const ULONG_PTR expected = create ? FILE_CREATED : FILE_OPENED;
+  if (result.status == 0 && result.completion_status == 0 && result.information == expected &&
+      result.handle && result.handle != INVALID_HANDLE_VALUE) {
+    result.outcome = create ? StorageDirectoryOutcome::created : StorageDirectoryOutcome::opened;
+  } else if (result.status < 0 && !result.handle) {
+    result.outcome = StorageDirectoryOutcome::refused;
+  }
+  return result;
+}
+
+} // namespace
+
+StorageDirectoryResult create_storage_owner_directory(HANDLE original_parent,
+                                                      PSECURITY_DESCRIPTOR descriptor) noexcept {
+  return acquire_owner_directory(original_parent, descriptor, true);
+}
+
+StorageDirectoryResult open_storage_owner_directory(HANDLE original_parent) noexcept {
+  return acquire_owner_directory(original_parent, nullptr, false);
+}
+
 } // namespace maskproxy::owner

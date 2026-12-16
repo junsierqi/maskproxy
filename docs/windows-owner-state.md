@@ -1,5 +1,7 @@
 # Windows 持久所有者：状态存储接线决定
 
+TASK231 adds inactive [fixed owner-directory acquisition](windows-owner-state.md#task231-fixed-owner-directory-acquisition-component): separate create-only/existing-only calls,20 actual local cases and7 related CTests. New native context20; historical19-source SYSTEM evidence remains frozen. Production root admission,installer receipt and recovery remain pending;old UNKNOWN stays protected.
+
 TASK230 accepts a [fresh independent SYSTEM reader fixture](windows-owner-state.md#task230-independent-system-reader-fixture-accepted): exact private nonce proof, whole original Job empty, SCM/object cleanup,117 pins and6 old snapshots. REQ-227 independent-reader evidence is complete in this new scope; old227/217 UNKNOWN remains protected. Production owner,installer,restart and recovery remain pending.
 
 TASK229 completes [primary ordinary Job-accounting observations](windows-owner-state.md#task229-primary-ordinary-job-observations-complete) with immutable228 image reuse, a transient second member, known native/outer Job closure,114 pins and6 old snapshots. REQ-227 SYSTEM reader/recovery remains pending; all old UNKNOWN scopes are preserved.
@@ -448,3 +450,40 @@ This is separate-process evidence in one live SYSTEM service run. Current-user D
 Reproduction uses the private .idea-to-code/continuous-hardening/artifacts/qa_task230_service_identity.py --self-test and its pinned standalone CMake inputs. The one already-executed --remote context must not be retried or rebound; future experiments need their own scoped source and fresh context. Credentials are supervised stdin only. Preserve all private QA inputs, build variants, source hashes, raw receipts and original coordinator logs in the workspace; the Git checkpoint contains sanitized documentation and ledger, not the ignored acceptance corpus.
 
 Next: inspect the remaining production store integration requirements before selecting the next bounded component. Installer-only fresh bootstrap, existing-only runtime admission, durable operation ownership, IPC, revocation/abnormal-exit recovery and full client acceptance remain work under MB-4. Keep public Windows networking unavailable until its full safety prerequisites are actually verified.
+
+
+## TASK231: fixed owner-directory acquisition component
+
+TASK231 / REQ-231 adds inactive create-only and existing-only directory acquisition to the existing native storage_root module. The internal fixed leaf is MaskProxyOwner, matching the service name and separating owner data from application binaries. This is an implementation namespace choice, not a new user-facing requirement. The standalone native context now contains20 files; the historical19-source SYSTEM QA/build inputs remain frozen and must not be rerun against changed working sources. The service host and public Windows network gate are unchanged.
+
+create_storage_owner_directory(original_parent, trusted_native_SD) performs one handle-relative NtCreateFile with FILE_CREATE. open_storage_owner_directory(original_parent) performs one FILE_OPEN with no security descriptor. Neither accepts a path/name argument, falls back to FILE_OPEN_IF, adopts a collision, repairs permissions or deletes/retries anything. The original parent must have been acquired with NtCreateFile and remain held. Parent object observation precedes acquisition; create also requires a valid complete native descriptor with a present, non-null, non-defaulted DACL. This mechanical check does not replace the exact SYSTEM/service-SID policy.
+
+The [native API contract](https://learn.microsoft.com/en-us/windows/win32/api/winternl/nf-winternl-ntcreatefile) defines relative RootDirectory lookup, failure on existing FILE_CREATE names and failure on missing FILE_OPEN names. The component requests directory/synchronous/no-reparse processing, READ_CONTROL/read-attributes/traverse/synchronize, and read/write sharing without delete sharing. Create additionally requests ADD_FILE for later fixed state-file initialization; open-existing omits it. This smaller mask does not isolate other APIs run by the same principal or itself prohibit every possible creation path. Runtime non-initialization still requires the explicit existing-only control flow and full admission.
+
+StorageDirectoryResult retains the handle, raw status, completion status/information and validation error. Outputs exist before the native call. Only exact success, expected FILE_CREATED/FILE_OPENED and a valid output handle classify as created/opened. Negative native status with no handle is refused; unexpected combinations remain uncertain. No automatic cleanup occurs. The caller must retain the complete result, admit the **actual acquired** object and descriptor with the existing219/218 checks before any child I/O, and retire known references explicitly. Native acquisition alone does not prove reparse/type/ACL admission, installation ownership, a valid receipt or prior-writer retirement.
+
+Actual local tests use a fresh private build-directory fixture with an explicit current-user descriptor, deliberately not the production SYSTEM policy:
+
+| Verification | Actual result |
+| --- | --- |
+| Parent / descriptor guards | Null/invalid/file parent; null, absent, null-DACL and defaulted-DACL descriptors refuse before acquisition |
+| Existing-only / collisions | Missing directory is not initialized; existing directory create refuses; same-name file stays byte-exact KEEP after both operations refuse |
+| Original object / sharing | Existing-only open observes the same opaque identity; live directory pins reject a DELETE open with sharing violation32 |
+| Concurrent creation | Two original native threads released by one event; exactly one creator, one refusal; both original thread exits0 observed and joined |
+| Original parent / pathname trap | Parent renamed and its old name replaced before creation; the product child is created only under the original renamed parent and matches an independent metadata observation |
+| Fixture retirement |20 cases pass;15 original handles closed, descriptor freed,11 newly owned files/directories removed and independently absent |
+
+Pinned MSVC14.36.32532 / compiler19.36.32548.0 and SDK10.0.22621.0 built C++20 /W4 /WX static-runtime targets. Automatic formatting/check, configure and build all exited0. The original native coordinator was observed through exit0; seven related CTests passed in0.84 seconds, including service entry, descriptor policy, object, fixed-state create, ancestor, new directory and identity tests. The existing object reparse fixture again explicitly skipped with privilege error1314; no privilege enabling or fallback occurred. The new directory test does not establish a reparse-attack fixture or SYSTEM/ProgramFiles admission. The existing identity test remains current-user/new-instance evidence. Encrypted fixture corpus and full logs remain in the new build tree; this is not installer, restart or power-loss acceptance.
+
+Reproduce from the repository root on the documented Windows toolchain:
+
+```powershell
+cmake -S clients/desktop/windows_service -B build/windows-owner-task231 -G "Visual Studio 17 2022" -A x64 -T "v143,version=14.36.32532,host=x64" -DCMAKE_SYSTEM_VERSION=10.0.22621.0
+cmake --build build/windows-owner-task231 --config Release -- /nr:false /m:1
+ctest --test-dir build/windows-owner-task231 -C Release --output-on-failure
+ctest --test-dir build/windows-owner-task231 -C Release -R "^storage_directory$" --output-on-failure -V
+```
+
+The four changed native/CMake paths belong to this standalone Windows component; root CMake and Python/Web/desktop package ownership are unchanged. Existing ancestor and identity algorithms were not refactored. No SCM service or actual production directory was created, and no remote test was started. TASK230 remains accepted historical independent-SYSTEM evidence for its exact19-source snapshot. TASK217/227 UNKNOWN,117 old protections, WFP72289/72296 and all raw failure evidence are preserved.
+
+Next: compose actual ancestor admission, exact protected directory/file descriptors and strict installation identity/receipt handling in a fresh bounded scope. New installation and existing-only runtime admission remain separate, with missing/corrupt/conflicting state unavailable rather than initialized or repaired. The installer receipt, operational journal, authenticated IPC, crash/restart recovery and full client behavior are not implemented by this component.

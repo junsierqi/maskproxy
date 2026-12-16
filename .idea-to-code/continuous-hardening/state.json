@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T11:02:07+00:00",
+  "updated_at_utc": "2026-12-16T11:19:13+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1141-20261216104429",
-  "exploration_output_plan_revision": 1141,
-  "exploration_output_at_utc": "2026-12-16T10:44:29+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1145-20261216110745",
+  "exploration_output_plan_revision": 1145,
+  "exploration_output_at_utc": "2026-12-16T11:07:45+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1141-20261216104429",
-  "ready_task_output_plan_revision": 1141,
-  "ready_task_output_at_utc": "2026-12-16T10:44:29+00:00",
-  "current_focus": "MB4 production protected store integration after accepted fresh independentSYSTEM component",
-  "next_gate": "FreshindependentSYSTEMreaderfixturecomplete;productioninstaller-rootadmission/ownershipreceipt/journal/IPC/restart/recovery remainrequired",
+  "ready_task_output_id": "continuous-hardening-r1145-20261216110745",
+  "ready_task_output_plan_revision": 1145,
+  "ready_task_output_at_utc": "2026-12-16T11:07:45+00:00",
+  "current_focus": "MB4 protected production store composition after fixed directory component",
+  "next_gate": "Mechanicaldirectorycomponentaccepted;actualprotectedcomposition/installerreceipt/operationaljournal-IPC-recoveryandfullclientremainrequired",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2745,6 +2745,18 @@
         "REQ-227",
         "REQ-230"
       ]
+    },
+    {
+      "name": "TASK231 add fixed native owner-directory acquisition",
+      "timestamp_utc": "2026-12-16T11:19:13+00:00",
+      "event_sequence": 4086,
+      "delivered": "InactivefixedMaskProxyOwnerdirectorycreate-only/existing-onlynativefunctions/outputresult inexistingrootmodule;newactualfilesystemtest/standaloneCMaketarget/three docs. No hostlinkorinstallationauthority",
+      "verified": "source-only:format/check/configure/build0,pinnedMSVC14.36.32532 SDK10.0.22621.0W4WX/new20sourcecontext/oldancestorbodyand19sourceQAproofpreserved/154links/MB1to3exact. fixture-only:original73166exit0observed,7CTestpassed0.84s,new20directorycases/oneconcurrentcreator/2originalthreads0joined/15handlesclosed/11ownedobjectsabsent/descriptorfree;oldreparseSKIP1314explicit. Alltestresultscollected;no remoteSystem/installer/restart/recoveryclaim.",
+      "next": "Inspect exacteleven source-docs-ledgerfiles/secrets/index andcreatefocusedlocalTASK231commit,no privateQA/rawlogs/build stagedorpush. Then inspectboundednativeprotected-directory/object/SDadmissionandinstaller-receiptcomposition requirementbeforeREADY. Existing230independentSYSTEMevidence isexacthistorical19sources,newworkingnativecontext20needsfreshversionedcontextfornewSystemtests;neverrebind/rerunoldQA. Keepnewinstallationcreateonly/existingruntimeopenonly distinct,do notauthorizeadoptionfrommechanicalrootacquisition. Operationaljournal/IPC/crash/restart/fullclientandmasterbacklogremainopen;preserve217/227UNKNOWN/117oldprotections/72289/72296,no reboot/backupbypass.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-231"
+      ]
     }
   ],
   "blocks": [
@@ -4387,10 +4399,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T10:43:02+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-231",
+      "description": "MB4 implement inactive fixed MaskProxyOwner directory acquisition relative to caller original Nt directory. Separate FILE_CREATE new-only and FILE_OPEN existing-only APIs;explicit trusted native SD for create,presentnonnullnondefaultedDACL;no adopt/repair/truncate/delete/fallback. Preserve preregistered handle/status/completion/information and uncertainty,caller closes explicitly after actual object/SD checks. Share read/write without delete,request only needed directory rights,no pathname resolution. Actual local collision/concurrency/missing/fileparent/renamedparent-trap/handle-pin tests and native regressions. This mechanical component doesnot prove ProgramFiles/SYSTEM/installation receipt/runtime admission/recovery.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T11:07:38+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1141,
-  "event_sequence": 4073,
+  "plan_revision": 1145,
+  "event_sequence": 4087,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7768,6 +7787,16 @@
           "REQ-230"
         ],
         "plan_revision": 1141
+      },
+      {
+        "timestamp_utc": "2026-12-16T11:07:44+00:00",
+        "event_sequence": 4076,
+        "role": "planner",
+        "evidence": "Planned TASK-231 implementation plan for REQ-231 requirements/acceptance matrix/Controlled Exploration B/seven-file Implementation Quality Contract. Inspectedroot/state gap andactual nativeRootDirectory/CREATE/OPEN contract supporttwofixedfunctions/localmechanicaltests,notinstallerownership. Preserveold19QA/UNKNOWN andhostactivationgate;same-agent executor.",
+        "covers": [
+          "REQ-231"
+        ],
+        "plan_revision": 1145
       }
     ],
     "implementer": [
@@ -10313,6 +10342,16 @@
           "REQ-230"
         ],
         "plan_revision": 1141
+      },
+      {
+        "timestamp_utc": "2026-12-16T11:19:10+00:00",
+        "event_sequence": 4083,
+        "role": "implementer",
+        "evidence": "Implemented TASK-231 REQ-231 seven source/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1145-20261216110745 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1145-20261216110905. Existing storage_root.hpp/cpp nowtwofixedMaskProxyOwner create-only/existing-only functions andexplicitnativeoutputresult,oneprivateNtCreateFile helper. Validoriginalparent/nativeSD-DACL guards;CREATEorOPEN only,dir-sync-nofollow/readwriteshare-noDELETE/minimalrights,created/opened/refused/uncertain retainrawoutputs,nocleanup/retry/pathargument. Fourproduction/testCMake paths/three docs,nohostlinkoractivation. Newrealuserfixturetesttarget coversnegative/concurrent/renamedparent/pin cases andexplicitnativeworkerjoins/cleanup. Calleractualobject/SD/service/ancestor/installationreceipt admission remainsmandatory. Ordinaryhost-required gatededits,same-agent executor.",
+        "covers": [
+          "REQ-231"
+        ],
+        "plan_revision": 1145
       }
     ],
     "validator": [
@@ -12647,6 +12686,16 @@
           "REQ-230"
         ],
         "plan_revision": 1141
+      },
+      {
+        "timestamp_utc": "2026-12-16T11:19:10+00:00",
+        "event_sequence": 4084,
+        "role": "validator",
+        "evidence": "Validated TASK-231 REQ-231 source-only:format/check0,pinnedMSVC14.36.32532 compiler19.36.32548.0 SDK10.0.22621.0 C++20W4WXstaticCRT configure/build0;oldancestorcppbody/headerdeclarationsandotherCMakebytesexact,new20sourcecontext,old230QA/build/audit andaccepted19sourcespreservedusingoldbytecopies wherecurrentrootsourceintentionallychanged;154links/MB1to3exact/host-rootCMake-package-publicgateunchanged. fixture-only:originalnativecoordinator73166exit0observed;7relatedCTestpassed0.84s. New20actualcases:invalidparent/descriptors/refusalbeforeNT,missingexistingnodircreation,directory/filecollision-markerKEEPsame,existingactualIDsame,DELETEopenrefused32,2originalconcurrentthreads exit0/joined/exactonecreator,renamedoriginalparentreplacementtrapnotused.15originalhandlesclosed/descriptorfree/11ownedobjectsabsent. Existing12object/16statecreate/ancestor/32identitynegatives pass;reparsefixtureexplicitSKIP1314,notnewreparseattackproof. No newremote/SYSTEM/ProgramFilesinstaller/restart/recoveryacceptance;allrawoutputs/logsclosedandpreserved.",
+        "covers": [
+          "REQ-231"
+        ],
+        "plan_revision": 1145
       }
     ],
     "reviewer": [
@@ -14951,6 +15000,16 @@
           "REQ-230"
         ],
         "plan_revision": 1141
+      },
+      {
+        "timestamp_utc": "2026-12-16T11:19:11+00:00",
+        "event_sequence": 4085,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-231 REQ-231 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:twofixedfunctions inexistingrootmodule withsharedprivateonecallversusgeneralpath/IOframework orlargeinstallerpatch. Fourtargetednativepaths,oldancestorbody/declarationsbyteexact,no refactor/hostlink. Nativeoutputclassificationstrict expectedinfo/status/handle;invaliddescriptorsnopermissionfallback,missingOPENnocreate/collisionCREATEnoadopt. No destructorcleanup orfalseclaim smallergrantedmaskisolatesotherAPIsby sameprincipal. Returnedhandle muststillpassactualobject/reparse/SD/service/installationreceiptadmission beforechildIO;mechanicalsuccessisnotownership. UnitfixtureexplicitcurrentuserSD andcontrollednewbuildparent,notproductionSYSTEM orrecovery. Raceworkers useoriginalthreadH/wait/code0 beforecleanup,noPIDlookup;renamedparenttrap comparesactualID. Existingreparse1314skipkeptvisible. Local20cases/7CTest/rawresultssourcehashes verified,154links/old23019sourceevidence andUNKNOWN preserved. No mocksorunrelateddependency/modulemoves. Remainingprotectedcomposition/installerreceipt/journal/IPC/faultworkexplicit.",
+        "covers": [
+          "REQ-231"
+        ],
+        "plan_revision": 1145
       }
     ],
     "closer": []
@@ -14958,22 +15017,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4062,
+  "exploration_output_event_sequence": 4077,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4063,
+  "ready_task_output_event_sequence": 4078,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1065-20261216014049",
-      "timestamp_utc": "2026-12-16T01:40:49+00:00",
-      "plan_revision": 1065,
-      "event_sequence": 3814,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-214"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1066-20261216014146",
       "timestamp_utc": "2026-12-16T01:41:46+00:00",
@@ -15182,15 +15230,26 @@
         "TASK-230"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1145-20261216110745",
+      "timestamp_utc": "2026-12-16T11:07:45+00:00",
+      "plan_revision": 1145,
+      "event_sequence": 4078,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-231"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-230",
-  "current_task_entered_at_utc": "2026-12-16T10:44:30+00:00",
-  "current_task_event_sequence": 4064,
-  "current_task_ready_output_id": "continuous-hardening-r1141-20261216104429",
+  "current_task_id": "TASK-231",
+  "current_task_entered_at_utc": "2026-12-16T11:07:47+00:00",
+  "current_task_event_sequence": 4079,
+  "current_task_ready_output_id": "continuous-hardening-r1145-20261216110745",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T11:02:07+00:00",
-  "current_task_closure_event_sequence": 4073,
+  "current_task_closed_at_utc": "2026-12-16T11:19:13+00:00",
+  "current_task_closure_event_sequence": 4087,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -17521,29 +17580,36 @@
       "event_sequence": 4073,
       "entry_event_sequence": 4064,
       "ready_task_output_id": "continuous-hardening-r1141-20261216104429"
+    },
+    {
+      "task_id": "TASK-231",
+      "status": "verified",
+      "reason": "checkpoint TASK231 add fixed native owner-directory acquisition: InactivefixedMaskProxyOwnerdirectorycreate-only/existing-onlynativefunctions/outputresult inexistingrootmodule;newactualfilesystemtest/standaloneCMaketarget/three docs. No hostlinkorinstallationauthority",
+      "next": "Inspect exacteleven source-docs-ledgerfiles/secrets/index andcreatefocusedlocalTASK231commit,no privateQA/rawlogs/build stagedorpush. Then inspectboundednativeprotected-directory/object/SDadmissionandinstaller-receiptcomposition requirementbeforeREADY. Existing230independentSYSTEMevidence isexacthistorical19sources,newworkingnativecontext20needsfreshversionedcontextfornewSystemtests;neverrebind/rerunoldQA. Keepnewinstallationcreateonly/existingruntimeopenonly distinct,do notauthorizeadoptionfrommechanicalrootacquisition. Operationaljournal/IPC/crash/restart/fullclientandmasterbacklogremainopen;preserve217/227UNKNOWN/117oldprotections/72289/72296,no reboot/backupbypass.",
+      "timestamp_utc": "2026-12-16T11:19:13+00:00",
+      "event_sequence": 4087,
+      "entry_event_sequence": 4079,
+      "ready_task_output_id": "continuous-hardening-r1145-20261216110745"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1141-20261216104531",
-  "pre_edit_plan_revision": 1141,
-  "pre_edit_at_utc": "2026-12-16T10:45:31+00:00",
-  "pre_edit_event_sequence": 4067,
-  "pre_edit_task_id": "TASK-230",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1145-20261216110905",
+  "pre_edit_plan_revision": 1145,
+  "pre_edit_at_utc": "2026-12-16T11:09:05+00:00",
+  "pre_edit_event_sequence": 4082,
+  "pre_edit_task_id": "TASK-231",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task230_service_identity.py",
-    ".idea-to-code/continuous-hardening/artifacts/task230-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task230-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task230-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task230-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task230-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task230-child-reader.cpp",
+    "clients/desktop/windows_service/storage_root.hpp",
+    "clients/desktop/windows_service/storage_root.cpp",
+    "clients/desktop/windows_service/storage_directory_test.cpp",
+    "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-state.md",
     "docs/windows-persistent-owner.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1141-20261216104429",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1141-20261216104429",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1145-20261216110745",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1145-20261216110745",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -25862,6 +25928,26 @@
       "plan_revision": 1141,
       "event_sequence": 4067,
       "at_utc": "2026-12-16T10:45:31+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1145-20261216110905",
+      "task_id": "TASK-231",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/storage_root.hpp",
+        "clients/desktop/windows_service/storage_root.cpp",
+        "clients/desktop/windows_service/storage_directory_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-state.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1145-20261216110745",
+      "exploration_output_id": "continuous-hardening-explore-r1145-20261216110745",
+      "visible_output_id": "continuous-hardening-visible-r1145-20261216110903",
+      "plan_revision": 1145,
+      "event_sequence": 4082,
+      "at_utc": "2026-12-16T11:09:05+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -33771,6 +33857,25 @@
       "exploration_output_id": "continuous-hardening-explore-r1141-20261216104429",
       "event_sequence": 4066,
       "acquired_at_utc": "2026-12-16T10:45:30+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1145-20261216110904",
+      "owner": "agent",
+      "task_id": "TASK-231",
+      "files": [
+        "clients/desktop/windows_service/storage_root.hpp",
+        "clients/desktop/windows_service/storage_root.cpp",
+        "clients/desktop/windows_service/storage_directory_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-state.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1145,
+      "ready_task_output_id": "continuous-hardening-r1145-20261216110745",
+      "exploration_output_id": "continuous-hardening-explore-r1145-20261216110745",
+      "event_sequence": 4081,
+      "acquired_at_utc": "2026-12-16T11:09:04+00:00"
     }
   ],
   "delegation_records": [
@@ -35389,6 +35494,16 @@
       "plan_revision": 1136,
       "event_sequence": 4058,
       "recorded_at_utc": "2026-12-16T10:43:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1141-20261216110737",
+      "classification": "new-related-scope",
+      "summary": "TASK231 fixed native owner-directory create-only and existing-only acquisition",
+      "rationale": "TASK223 requires original-handle protected root bootstrap and existing-only runtime entry. StorageRoot admits OS ancestors,StorageIdentity manages fixedstate,but production has no fixed directory acquisition primitive;QA still constructs its own variable named directories. Accepted230 proves independent data reader only.",
+      "action": "Add bounded mechanical fixed MaskProxyOwner directory create/open functions to existing root module and actual local filesystem tests. Preserve caller root/actualSD/service auth/receipt responsibilities;not installer ownership orhostactivation. No general path/name API.",
+      "plan_revision": 1141,
+      "event_sequence": 4074,
+      "recorded_at_utc": "2026-12-16T11:07:37+00:00"
     }
   ],
   "scope_override_records": [
@@ -36304,7 +36419,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1141-20261216104529",
+  "visible_output_id": "continuous-hardening-visible-r1145-20261216110903",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -40043,6 +40158,20 @@
       "at_utc": "2026-12-16T10:45:29+00:00",
       "assistant_body_sha256": "d28c925c0715dccbf7365512a5a2587f1c172d82c91c39641138ec0c918246c5",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1145-20261216110903",
+      "task_id": "TASK-231",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1145-20261216110745",
+      "exploration_output_id": "continuous-hardening-explore-r1145-20261216110745",
+      "plan_revision": 1145,
+      "event_sequence": 4080,
+      "at_utc": "2026-12-16T11:09:03+00:00",
+      "assistant_body_sha256": "205b0f105af5e5a6f2cdd89076255020292c605b97a067b33deacb7273b4d80d",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -40350,9 +40479,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T10:44:27+00:00",
-  "master_backlog_plan_revision": 1141,
-  "master_backlog_event_sequence": 4061,
+  "master_backlog_synced_at_utc": "2026-12-16T11:07:42+00:00",
+  "master_backlog_plan_revision": 1145,
+  "master_backlog_event_sequence": 4075,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -42818,6 +42947,17 @@
         "REQ-230"
       ],
       "plan_revision": 1141
+    },
+    {
+      "timestamp_utc": "2026-12-16T11:19:12+00:00",
+      "id": "I-231",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning:no newworkflow rulegap. Existingrootmodule plusfixed221nativeoutputpattern fitsdirectoryacquisitionwithoutgeneralpathframework. Creation/openmechanics andactualinstallation/SD/root/oldwriteradmissionmustremainseparate;smallerhandleaccessisnotprincipal-isolation. Reviewer caughtanindependentmetadatafixtureopenrequestingDELETEbeforetests;changedonlyfixtureopen tominimalrights beforefirstbuildbecauseproductdirectorypinsintentionallydenyDELETEshare. Firstpinnedbuild/7CTestpassed;20actualnewcases/2originalthreads/15H/11absence. HistoricalreparseSKIP1314remains,notmaskedbynewsuccess. Nativecontext20differsfromold19;compareacceptedoldrootsourcebytecopiesandfrozenQA ratherthanrerunoldhashguardagainstnewworkspace. No skillfileschanged orinstalled.",
+      "covers": [
+        "REQ-231"
+      ],
+      "plan_revision": 1145
     }
   ],
   "pending_plan_update_sections": [],
@@ -43355,8 +43495,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "608acd635b3cb3655402147baa0c8a1bb7d2aae500cbbaa1c23894f1789a9db5",
-  "ready_task_output_plan_fingerprint": "608acd635b3cb3655402147baa0c8a1bb7d2aae500cbbaa1c23894f1789a9db5",
+  "exploration_output_plan_fingerprint": "a2e8597b7bf8d1ac85e7c1c94b3c1c0eef8311c80b608921906db352a9eb8b37",
+  "ready_task_output_plan_fingerprint": "a2e8597b7bf8d1ac85e7c1c94b3c1c0eef8311c80b608921906db352a9eb8b37",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
