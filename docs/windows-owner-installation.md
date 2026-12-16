@@ -451,3 +451,73 @@ Do not turn context admission into a public initializer or create-on-missing
 runtime fallback. Installer rollback, write/flush/release faults, crash/replay,
 original-writer retirement, IPC/journal and all remaining master requirements
 stay open. Preserve all ignored build/bundle evidence and old UNKNOWN objects.
+
+
+## TASK240 actual SYSTEM deferred-session component
+
+Fresh isolated cohort `task240-storage-15a66c2a03` invokes the exact TASK239
+`InstallerSession` product component in an actual SDK-authored MSI. All three
+phases receive the same public `MaskProxyOwner/initialize/v1` marker, so stage
+refusal is not inferred merely from different input strings. The 32 product
+files, including 18 compiled code/header inputs, remain unchanged. Eleven new
+private QA inputs and three documentation additions are this task's scope.
+
+The actual immediate and commit calls return ERROR_INVALID_DATA(13), do not
+admit and close zero product query tokens. The actual deferred call returns
+zero, admits, then closes one original product query token. All three explicit
+closes succeed. The separate QA principal query observes SYSTEM/no thread token
+in each phase; deferred admission with a contradictory thread-token observation
+is refused by native actor, client callback and decoder. Product token policy
+was not relaxed. This is the first actual SYSTEM positive for this component;
+TASK238 remains evidence for its different read-only probe implementation.
+
+MSI returns zero with three checked synchronous action records. Own QA product
+state is INSTALLSTATE_UNKNOWN before and after. Original callback and immutable
+package resources retire before the isolated store fixture starts. Shared MSI
+services/hosts remain unowned, untouched and not claimed retired. Original
+coordinator 29552 exits zero, its log closes, and raw start/exit/hash receipts
+remain in `build/task240-plan` with the ignored executed cohort.
+
+The original isolated store graph still creates and removes four objects;
+12 restricted path attempts refuse. Independent SYSTEM reader 6824 exits zero;
+private runtime proof checks three descriptors and two decryptions. Original
+process/thread and whole Job retire before EOF/proof acceptance; two successful
+accounting/membership queries observe Total2/Active0/listed0. The extra member
+observation does not identify its image. SCM, original metadata/no-DELETE
+transition and known scoped cleanup pass. Three worker Jobs plus one native
+child Job retire before all 118 pins close, including every old protected input.
+Six Windows/Linux old protection maps match. Old UNKNOWN records are unchanged.
+
+New public wire version5 is 576 bytes: 120 DWORDs, four object IDs at offset480.
+Each MSI phase contains its old eight observations plus product result,
+admission, explicit-close and closed-token count. Actual received proof/outer
+mutations refuse 258 cases, including same-length historical version4 and
+unknown version6, aliases, phase counters and incomplete lifetime results.
+Private runtime proof remains 96 bytes with a distinct new magic.
+
+Pinned MSVC 14.36.32532/compiler 19.36.32548.0/SDK 10.0.22621.0, C++20/static
+CRT and /W4 /WX build pass, with format/lint/parse and 11 local models. Also pass:
+50 additional negatives, five diagnostic variants, seven actual role-grammar
+refusals, three invalid package variants and six actual invalid-session DLL
+refusals. All 374 acquired local MSI SDK handles close. No product CTest rerun
+was needed for unchanged product32; TASK239's 11 native CTests remain historical.
+Original image/package/output/RPC/memory caps and 8s/15s/90s budgets are unchanged.
+
+Before remote execution, review corrected C++ DLL exports to explicit C names
+and checked the actual export table. Earlier built sources/packages/logs remain
+preserved. Review also corrected a model alias mutation to preserve record
+length and added refusal of contradictory deferred impersonation observations.
+Historical accepted contexts were not edited or rebound. The actual-receipt
+auditors separately checked same-length aliases in TASK238 and this task.
+Local helper quoting and preflight expected-count substitution errors were
+observed and corrected; neither caused native remote execution. All original
+coordinators and local commands have observed exits; no test remains detached.
+
+This same-agent source/fixture acceptance establishes a necessary native entry
+context, not sufficient initialization permission, trusted package provenance,
+exclusive production SCM/image/root ownership, rollback or crash recovery.
+No production service, store, network activation, reboot, alternate host, tool
+license/payment agreement or shared-host cleanup occurred. Preserve every
+build/bundle/raw artifact; Git checkpoints alone cannot restore ignored data.
+Continue trusted initializer/service-image-root composition, native failure and
+crash/replay ownership, IPC/journal and the remaining full product requirements.

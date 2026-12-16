@@ -1278344,6 +1278344,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278396,28 +1278397,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: Actual238 phase/token measurement exists but product has no native MSI session guard;235 requires deferred-only actual identity without treating public data as permission.
+- Trigger: Product InstallerSession has only local negative evidence;actual238 SYSTEM observations belong to another implementation.
 - Constraints:
-  - Seven paths only,new inactive component. No production ProductCode invented,MSI execution,host/service/root/network activation,old UNKNOWN changes,tool/license commitment or push.
+  - Fourteen newQA/docs paths only,product32 immutable. One fresh primary attempt;no old238 rebind,sharedMSIhost ownership,productioninstaller/root/network/reboot/backup/tool/payment/push.
 - Planned Scope:
-  - Required Now: Native borrowed-session mode/data and actual token query owner,strict fixed initialization protocol marker,explicit close;local native negatives/regressions/docs.
-  - Deferred: Trusted package/source and service-image-root binding,store initialization,MSI positive integration,rollback/fault/crash/IPC/journal/full client.
-  - What READY Will Cover: Three new C++ files,standalone CMake andthree docs;component library separate from host/storage,11 CTests,format/build/review/localcommit.
+  - Required Now: Invoke actual product guard in three actual same-marker MSI contexts,measure admission/refusal and explicit query-token retirement,retain original118pin/6guard lifecycle.
+  - Deferred: Trusted package/source and exclusive production service/image/root initialization;rollback/fault/crash/IPC/journal/fullclient.
+  - What READY Will Cover: Eleven privateQA sources plusthree docs,new fixedservice/GUID/cohort,strictpinnedbuild/SDKpackageinspection/models/oneprimaryrun/actualnegatives/review/localcommit.
 - Options Considered:
-  - A direct small native session owner reusing actual238 supported-query/token pattern; selected over copying QA records/callbacks/installer database authoring into product.
+  - A invoke exact component with same publicmarker in allthree modes in a fresh MSI;selected over extrapolating239 negatives or238 differentimplementation.
 - Decision:
-  - Chosen option: Separate InstallerSession without storage create capability or mutable child owners. Fixed public marker constrains data only; actual supported query success before mode checks avoids invalid-session false flags.
-  - Decision reason: Establishes necessary entry preconditions without claiming sufficient authority or coupling storage library to MSI.
-  - Rejected options: Public initialize switch,ProductCode/name as credential,create-on-missing,borrowing QA package builder for production,refactoring old frozen identity code.
-  - Unverified items: Actual SYSTEM deferred positive for this component,hostile token changes/native release errors, trusted package/source authority and production service/root composition.
+  - Chosen option: Dedicated QA only;public576byteversion5 extends MSI phase8 to12 words(result,admitted,closed,tokens),total120DWORD andIDs480. PrivateRuntime96 onlynewmagic.
+  - Decision reason: Actual OS engine/token and product source execute together,while unchanged original isolatedstore cleanup validates owned graph.
+  - Rejected options: Old fixture rebind,publicmarker-as-permission,MSIsharedhostkill,productionbuilder adoption,source/tests-as-nativepositive.
+  - Unverified items: Actual deferredcomponent admission/tokenclose andimmediatecommit refusal,MSIresults andownedlifetime untilrun. Installerpermission/sharedhostdeath/fault/rollback remainunproved.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected file service_host.cpp token buffer/impersonation/known-close logic,storage_runtime.cpp outcome andpreowned outputs,task238-msi-probe.c supported borrowedsession queries andactual phase observations. Microsoft deferredcontext/security contracts.
-    - Why selected path is better under current constraints: Direct typed lifecycle with no configurable callback/policy or new transaction framework; MSI link only new separate library.
-    - Not-proven-optimal boundary: Admission is necessary context observation,not installer authorization or continuous thread-token proof; caller must use inside original trusted synchronous CA and retain owner through action.
+    - Alternatives checked: Verify inspected file installer_session.cpp supportedquery/mode-beforetoken/onceclose;task238-msi-probe.c original preownedcalls/defaultcheckedreturns,task238-msi-client.cpp callbackraw-beforepolicy,qa_task238_msi_context.py collector-before-parser andoriginal118pins.
+    - Why selected path is better under current constraints: Small direct component call andfour phasefields,without new product APIs/configuration or testbuilderframework.
+    - Not-proven-optimal boundary: Samepublicmarker makes phase discrimination meaningful but isnot authorization;MSI0/defaultcheckedCAreturn provesknownentryresources,notsharedhostdeath.
 - Verification Plan:
-  - source-only: exact unrelated/frozen inputs,callgraph no mutations,explicit cleanup/output guards,fixed marker,length/mode predicates,CMake target separation,format/docs/secrets/index.
-  - fixture-only: Actual local invalid session/real non-session MSI record handles;mode/data bounds negative table;explicit close/reentry/borrowed handle survival,all11 native CTests with existing skips preserved.
-- Required User Input: none;within existing autonomous MB4 scope, no product activation or license decision.
+  - source-only: Product32 frozen/current18headerscode exact,old238actual/frozen142SDK96pkg98/UNKNOWN exact;strict576v5/nativeC++DLL/callback/knownclose/caps/build/format/lint/docs/secrets/index.
+  - fixture-only: ActualSDKdatabase/readback/3badpackages/invalidsession andmodels;oneprimaryactual3phasegate plusoriginalstorePIwholeJobSCMmetadata118pins6maps,actualproofmutations/finitepoll/originalexit.
+- Required User Input: none;existing approved testcontext andautonomous reversible scope.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278511,6 +1278512,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-238 | MB4 actual MSI context prerequisite | Three native mode/token/property receipts | Invalid handle/table/phase/counter refusal | No product publication or CA mutation | Actual237SDK/root lifetime | Synchronous checked CA returns and callback retirement | Originalimage/RPC/memorycaps;newboundedready8s | Shared MSI hosts unowned | Fresh primary/118pins/6maps | stdin credentials | SDK data+actual native+mutations | Not initializer/rollback authority | source-only;fixture-only |
 
 | REQ-239 | MB4 installer entry prerequisite | Native actual session guard | Invalid handle/mode/data/reentry refusal | No initializer authority or mutation | Explicit original owner lifetime | No runtime fallback | Fixed small buffers | Known token outputs/no retry | Local native only | No secrets | Native actual refusals/table/regression | SYSTEMpositive/packageauth pending | source-only;fixture-only |
+
+| REQ-240 | MB4 actual InstallerSession | Native3phase same-marker gate | Mode/data/token/proof refusals | Not initializerauth | Product32/18 plusownedgraph | Knownentryclose notsharedhostdeath | Oldcaps unchanged | No tokenrevert orsharedservicekill | Freshprimary118pins6maps | stdin secrets | Actualnative/negative receipts | Rollbackfaultproductionpending | source-only;fixture-only |
 
 ## Master Backlog
 
@@ -1279563,6 +1279566,8 @@ TASK238 test-only SDK MSI/BinaryDLL with fixedfreshQA ProductCode/PackageCode,Pr
 TASK238 pre-native self-challenge: Microsoft Service Startup and ServiceMain contracts state SCM can retain startup lock until RUNNING; indirectly starting sharedWindowsInstaller while temporaryprobe is START_PENDING can block. No native test has started and no observed product defect is claimed. Revise only new QA host:actualfixedSystem/enabledserviceSID/noThread/context checks,report RUNNING with controls0,then security/control/MSI sequence;STOPPED remains last operation. QAstatusisnotproductionavailability,product215/29/publicWindowsgate unchanged. Do not use unverified service dependencies,heartbeat or timeout extension to hide the lock. Existing8snewready/15souter/90sRPC bounds unchanged. Source inspector mustcheck actualSetServiceStatus success beforeMSI and rawSource/nativefailure preserved.
 
 TASK239 InstallerSession is a separate inactive native MSI context owner. Borrow MSIHANDLE during original synchronous trusted CA;actual bounded CustomActionData equals fixed public MaskProxyOwner/initialize/v1 marker,then actual scheduled true rollback/commit false. No arbitrary expecteddata/path/service/SID arguments or ProductCode-as-auth. Query current thread token first, refuse any token evenSystem;require ERROR_NO_TOKEN/null then actualprimarySystem contained SID. Preowned token query slots known/error/output and close-attempt flags; explicit close once,unknown blocks allparent-release/retry,noncopy/no destructor cleanup. State fresh/refused/admitted/native_unknown/closed; actual snapshot validonlycurrent admitted owner,not continuous token monitor. New marker has no secret/authorization meaning. Caller remains responsible for trusted packagedDLL/source,exclusive service/image/root and originalinitializer retirement. No store call,no host link,no packagebuilder/execution. Separate static owner_installer_session links msi/advapi only;owner_storage_security unaffected except CMake addsnewtarget/test. Local actual invalid MSI zero/arbitrary/real record handles and borrowed-recordsurvival/reentry/close pluspurephase-databounds table. PositiveSystemdeferred/fault/packageauth unverified. Preserve old29 snapshot/CMakearchive andhistory unchanged.
+
+TASK240 freshQAonly original238framework with exactnewproduct239component. Product32/18compiledcodeheaders immutable;MSIDLL compiledC++20 andlinks actualinstaller_session.cpp,privatepreownedCalls contain noncopyInstallerSession. Samefixedpublicmarker in immediate/deferred/commit supportedCustomActionData,actualmode expectedscheduledonlydeferred;callinspect,recordresult/admittedbeforeclose/closebool/tokencloses. Expectedphase1,3 invaliddata13/notadmitted/closed1/tokens0;phase2 result0/admitted1/closed1/token1. ActualprimarySystem/noThread stillrequiredbyproductguard;QAprobe independentlyrecordSystem/threadcontext asbefore. DLLdefaultcheckedsync0onlyafterknownentryresourcecloses,notsharedhostdeath;no storage/asyncmutationsinCA. Newpublic576v5 total120DWORDs/IDs480:phase12words(old8+4gate),privateRuntime96newmagic. Dedicatednewservice/UUIDanchor/GUID/noappresourcepublication unchanged;old238oneactual remains immutable. All118pins6maps/oldaggregate3*262144/packageandimagecaps/stdoutraw/256MiBreserve/newactor8s/outer15sRPC90s unchanged. No retry/rebind afterexecution;failure UNKNOWN preserves original graph. Models/actualpackage variants/actualproofmutations/finitecoordinator observations/docsreviewlocalcommit. Productioninitializerauthority/rollback/fault/crash/sharedhostdeath/fullclient notclaimed.
 ## Implementation Plan
 
 
@@ -1338313,3 +1338318,38 @@ Done Criteria:
 Planned Verification:
 - source-only: fixedmode/data/query/token/onceclose guards,targetseparation/oldfrozen/hasharchive/format/docs/secrets/index.
 - fixture-only: actualinvalid/non-session handles/borrowedrecord/explicitlifecycle,phase-data negativecases and11nativeCTest,original commands observed.
+
+### TASK-240: Accept actual SYSTEM installer session gate
+Covers: REQ-240
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task240_installer_session.py
+- .idea-to-code/continuous-hardening/artifacts/task240-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task240-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task240-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task240-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task240-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task240-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task240-msi-probe.c
+- .idea-to-code/continuous-hardening/artifacts/task240-msi-client.hpp
+- .idea-to-code/continuous-hardening/artifacts/task240-msi-client.cpp
+- .idea-to-code/continuous-hardening/artifacts/task240-msi-package.py
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- Newprivate11 QAinputs usefixedactualInstallerSession underengine threephases,576v5proof/120words,product32frozen,old118pins6guards/caps;strictchecks/oneprimaryattempt/actualnegatives/docsreviewcommit.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected file installer_session.cpp actual supportedquery/mode/noThread/primarySystem/onceclose andprivate task238-msi-client.cpp static callback/currentprocess lifetime,task238-service-actor.c QA RUNNING andwholeJob/SCM/metadata pattern. Preserve exactproduct32.
+- Assumption Handling: Verify same public marker in allthree actual contexts so phase refusal not merelydata mismatch. Product actualdeferred positive required;old238 cannot substitute. Marker/System flags notinitializerpermission;sharedhost notowned.
+- Scope Boundary: Verify TASK-240 REQ-240 fourteen listednewQA/docs paths only;no productedit/oldcontextrebind/productionname/root/network/reboot/toolagreement/payment/push. NewGUID isQAdata.
+- Real Path / Mock Policy: Test actual Windows Installer engine andexactproductcomponent,actualquerytokencounts/close/phaseflags. Pure models andnegativepackages separate;no injectedresponse advertisedasnative. Original SYSTEMstore fixture remainsisolated.
+- Regression Surface: Test 576v5 publicABI/120words/IDs480/12wordphases/defaultcheckedreturns/packagebinary/context/sourcebind/JobSCMmetadata118pins6guards,oldfrozen/UNKNOWN unchanged. New32map distinctfromold29archive.
+- Security/Safety Notes: Verify preownedCall slots include actualnoncopyproductowner;defaultcheckedCA0onlyafterknownclose. Unknown no retry/releaseparent,borrowedMSIsessionneverclosed,noThreadrevert. SharedInstallerhosts untouched. Actualsource32/18,originalcaps andready8s preserved.
+- Shortcut Risk Check: Verify no validcontextclaimedfrominvalidfalseflags,no markercredential/ProductCodeauth/noRecordbeforecloseconfusion/noMsi0assharedhostdeath,no capincrease/oldskiprelaxation/noDLLasync. Nativeproducer-client-parser allupdated beforeexecution.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious better alternative:smaller direct productcall withfourphasefields versus extraneouspackageframework/genericpolicy. Actualphaseandtokenreceipt/sourcepins supportscope,notproductionauth/crashacceptance.
+Done Criteria:
+- Actual3phase productgate andknownownedlifetime118pins6guards acceptedorboundedUNKNOWN;rawfailurespreserved/docsreviewlocalcommit. No productionauthority/sharedhostdeath/rollback/fault/fullclientclaim.
+Planned Verification:
+- source-only: product32/18/currentnewQA/old238/frozenUNKNOWN;strictbuildABI/callgraph/caps/formatlint/docs/secrets/index.
+- fixture-only: actualSDKpackage/readbackvariants/invalidsession/models;onefreshprimary3phaseproductgate/wholeJobSCMmetadata118pins6maps andactualreceiptmutations,originalfinitepoll/exit.

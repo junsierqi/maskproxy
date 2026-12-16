@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual installer context gate integration and trusted initializer/service-root composition
-- Next gate: Inactive native prerequisite accepted with local negative evidence;SYSTEMpositive/installer authority/fullproduct remain required
+- Current focus: MB4 trusted production service-image-root and fresh initialization composition
+- Next gate: Actual necessary installer context component accepted;production authority andcompleteproduct remain required
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-239 implementation plan REQ-239 existingMB4/235 native deferred MSI session prerequisite,Controlled Exploration no-fork and acceptance matrix/seven-file Implementation Quality Contract. Separate small owner/no storage hostlink,no initpermission. Actualsession supported query,phase publicmarker constraints and actualSystem/noThread token with known explicitlifetime;actual invalidhandle/recordhandle negatives andpuremode-data tables plus11nativeCTest. Same-agent execution;positiveSYSTEM/packageauth/fault/composition remainpending. | REQ-239 |
-| Implementer | Implemented TASK-239 REQ-239 seven listedfiles under READY_TASK_OUTPUT_ID continuous-hardening-r1181-20261216153025 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1181-20261216153050. New InstallerSession native noncopy owner,actual supported MSI property query beforemode/publicmarker thennoThread/primarySystem/containedSID;preowned token knownoutputs/onceclose/nativeunknown. No borrowedMSIclose/storagecalls/hostlink/installeractivation. New separate staticmsi-advapi target andnative tests;3append-onlydocs,oldCMakearchivedbeforeedit/old29bytesexcepttargetaddition exact. Same-agent executor. | REQ-239 |
-| Validator | Validated TASK-239 REQ-239 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0staticW4WX/formatcheck0. review.py original91863exit1 identified ledger baseline excluded incorrectly;corrected expectedledger-only exclusion,rerunexit0/allunrelatedtrackedexact/old29archive/new32/contextseparation/sourcecallgraph/147links/old23811QA+227sourcesartifacts/UNKNOWN exact. fixture-only:original80685exit0/full11CTest0,reported1.30s/coordinatormeasured1.396s,explicitoldreparseSKIP1314preserved. Actual4invalid/non-sessionMSIrefusals including originalrecord usableafterborrow/closedonce,8purephasecases/6puredatanegatives,refused-closedreentry/freshclose/noquerytokensoninvalid. PositiveSYSTEMcomponentbranch/tokenreleasefaults notexecuted;238positiveotherimplementation notsubstituted. Allcommands observed,no remotetests. | REQ-239 |
-| Reviewer | Reviewed TASK-239 REQ-239 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller direct separate MSI context owner rather than generic policy engine orcopyingQA database/callbackframework. Necessary context guard doesnot confertrustedpackage/initpermission;fixedpublicmarker constrainsdata only,noProductionGUIDinvented. Actualsupportedquery first preventsinvalidfalseflags,fullboundnativeSID beforeAPIs,nothreadrevert,noarbitrarypaths,preownedtokens/error-output classification/attemptbeforeclose/unknownretention. Borrowedsessionneverclosed,sourcehasno storage/service/network mutations,host-storage dependencies unchanged. ActualpositiveSYSTEM/hostilethreadchanges/nativeoutputs-releasesfaults andservice-image-root composition remainpending,notmaskedbylocalnegativeor238historicalpositive. Ledgerbaselinecheckerfailure correctedscope notrelaxedsecurityassertion;originalfailureevidence in tool exit. No unrelatedrefactor/frozen rewrite/push. | REQ-239 |
+| Planner | Planned TASK-240 implementation plan for REQ-240 existingMB4/235239 actualcomponentSYSTEMgap. Controlled Exploration no-fork/acceptance matrix/fourteenfiles Implementation Quality Contract. FreshQA product32/18 exact,actualsame-marker immediate-deferred-commit with4gatefields each,576v5/120words/IDs480,old118pins6maps/caps8s15s90s unchanged. Actualdeferredpositive notextrapolatedfromold238;old executed contexts not rebound. Same-agent execution,no separate supervisor;productioninitpermission/rollbackfault/crash/sharedhostdeath remainpending. | REQ-240 |
+| Implementer | Implemented TASK-240 REQ-240 fourteen new QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1185-20261216153833 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1185-20261216153900. Product32/18 compiled inputs unchanged. Exact InstallerSession linked into C++ QA MSI DLL,three same-marker actual contexts;four productgate DWORDs perphase/public576v5/120wordsIDs480/private96newmagic. Freshservice/cohort/GUID;old238 not rebound. Cexports explicitly checked actualDLL table;nativeactor/client/decoder allreject deferredthread contradictory to productadmission. Original118pins6guards/SCMJobmetadata/caps8s15s90s unchanged. Three append-only docs;no productioninitpermission oractivation. | REQ-240 |
+| Validator | Validated TASK-240 REQ-240 source-only:strictpinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/format-lint-parse0/actualunmangledexports/product32frozen18compileinputs/old23811QAandUNKNOWN exact/149links. fixture-only:11models50extra5diagnostic7grammar87/3badMSIvariants6invalidsession1603/374MSIhandlesclosed. Actualprimarytask240-storage-15a66c2a03 original29552exit0/logclosed,product deferred result0/admit1/close1/token1 versusactualimmediatecommit13/admit0/close1/token0,allsamemarker/System/noThread. MSI0/ownGUIDUnknownbeforeafter/3records/callbackrestored/packageclosed. Child6824exit0/privateRuntime3SD2decrypt/2wholeJobqueriesTotal2Active0listed0/EOF;store4objectsabsent/12deny5/metadataNoDELETEtransition/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6maps. Auditor83400exit0/258actualmutationsrefused inclsame-lengthv4/v6/aliases. Originalfirst2779 reviewed75021 final93413all0;allcommandsclosed. Localhelperquote/preflight504expected substitution errors preserved/corrected no remoteeffect. ProductCTestnotrerun unchanged32;23911CTesthistorical. | REQ-240 |
+| Reviewer | Reviewed TASK-240 REQ-240 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller direct exactcomponent call plusfour phasefields ratherthan QA/installerframework copying orsource-onlyextrapolation. Samedata eachphase distinguishes actualmodeguard;deferred positive sourcepin/actualtoken-close verified. ActualCexports afterC++ switch checked,firstbuild sources/packages logs preserved. Inheritedaliasmodel usedlength-changing slice;newmodel fixedsame-lengthalias andactualauditors238/240separatelyalreadystrict aliases. Nativeproducer/client/decoderreject contradictory deferredthread+admit,notrelaxproductnoThread. SynchronouscheckedCA0afterknowncloses gives entryresult,notunownedsharedMSIhostdeath. Product32 immutable/original118pins6guards/caps andold238actual sources/old217227UNKNOWN exact. No productionGUID/namechoice,MSItoolagreement/payment,installernetwork/reboot/backupbypass. Necessarycontext accepted;trustedpackage/source/exclusiveSCM-image-root/initializerretirement/faultrollbackcrashdurability/IPCjournal/fullclient remainpending. | REQ-240 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22372,4 +22372,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK239 add native deferred installer session prerequisite: Three new nativeInstallerSession files,separateCMake target/test,threeappend-onlydocs;old29archive andnew32context; verified: source-only:strictpinnedbuild/staticW4WX/format0/nativequery-token-onceclosecallgraph/targetseparation/old29archive/allunrelatedbytes/old23811QA-227UNKNOWNexact/147links. fixture-only:original80685exit0/all11CTestpass reported1.30s/coordinator1.396s/SKIP1314preserved;4actualinvalid/non-sessionMSIrefusals/borrowedrecordusableclosedonce/8purephase6puredatacases/reentry/freshclose. Alloriginalcommandsobserved;positiveSYSTEMcomponent/nativefault/productionauthority unverified.; gate: pass
 - Covers: REQ-239
+
+### 2026-12-16T15:38:25+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1181-20261216153825: new-related-scope TASK240 actual SYSTEM MSI integration of product InstallerSession
+
+### 2026-12-16T15:38:26+00:00 - requirement-add
+
+- Detail: REQ-240: Existing MB4/REQ235239 missing actual MSI productgate integration: new approved primarySYSTEM fixture calls exact InstallerSession in actual immediate/deferred/commit with samefixed publicmarker. Require deferredadmit/known1tokenclosed,otherphasesrefuse/noquerytoken;all explicitclose and observedstates. Freshversion5 proof576 with12DWORDphase records;immutable32product18codeheaders,old238/privatefailures/UNKNOWN preserved. No initializationpermission/productionpackage/rollback/fault claim. Oneattempt originalcoordinator monitored throughownedJobsSCM118pins6guards orboundedUNKNOWN,actualreceiptnegatives/docs/review/localcommit.
+- Covers: REQ-240
+
+### 2026-12-16T15:38:30+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T15:38:31+00:00 - role-planner
+
+- Detail: Planned TASK-240 implementation plan for REQ-240 existingMB4/235239 actualcomponentSYSTEMgap. Controlled Exploration no-fork/acceptance matrix/fourteenfiles Implementation Quality Contract. FreshQA product32/18 exact,actualsame-marker immediate-deferred-commit with4gatefields each,576v5/120words/IDs480,old118pins6maps/caps8s15s90s unchanged. Actualdeferredpositive notextrapolatedfromold238;old executed contexts not rebound. Same-agent execution,no separate supervisor;productioninitpermission/rollbackfault/crash/sharedhostdeath remainpending.
+- Covers: REQ-240
+
+### 2026-12-16T15:38:33+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1185-20261216153833
+
+### 2026-12-16T15:38:34+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-240; ready_output=continuous-hardening-r1185-20261216153833
+
+### 2026-12-16T15:38:58+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1185-20261216153858 for TASK-240
+
+### 2026-12-16T15:38:59+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1185-20261216153859: agent owns TASK-240
+
+### 2026-12-16T15:39:01+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1185-20261216153900 for TASK-240
+
+### 2026-12-16T15:51:56+00:00 - role-implementer
+
+- Detail: Implemented TASK-240 REQ-240 fourteen new QA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1185-20261216153833 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1185-20261216153900. Product32/18 compiled inputs unchanged. Exact InstallerSession linked into C++ QA MSI DLL,three same-marker actual contexts;four productgate DWORDs perphase/public576v5/120wordsIDs480/private96newmagic. Freshservice/cohort/GUID;old238 not rebound. Cexports explicitly checked actualDLL table;nativeactor/client/decoder allreject deferredthread contradictory to productadmission. Original118pins6guards/SCMJobmetadata/caps8s15s90s unchanged. Three append-only docs;no productioninitpermission oractivation.
+- Covers: REQ-240
+
+### 2026-12-16T15:51:56+00:00 - role-validator
+
+- Detail: Validated TASK-240 REQ-240 source-only:strictpinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticW4WX/format-lint-parse0/actualunmangledexports/product32frozen18compileinputs/old23811QAandUNKNOWN exact/149links. fixture-only:11models50extra5diagnostic7grammar87/3badMSIvariants6invalidsession1603/374MSIhandlesclosed. Actualprimarytask240-storage-15a66c2a03 original29552exit0/logclosed,product deferred result0/admit1/close1/token1 versusactualimmediatecommit13/admit0/close1/token0,allsamemarker/System/noThread. MSI0/ownGUIDUnknownbeforeafter/3records/callbackrestored/packageclosed. Child6824exit0/privateRuntime3SD2decrypt/2wholeJobqueriesTotal2Active0listed0/EOF;store4objectsabsent/12deny5/metadataNoDELETEtransition/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6maps. Auditor83400exit0/258actualmutationsrefused inclsame-lengthv4/v6/aliases. Originalfirst2779 reviewed75021 final93413all0;allcommandsclosed. Localhelperquote/preflight504expected substitution errors preserved/corrected no remoteeffect. ProductCTestnotrerun unchanged32;23911CTesthistorical.
+- Covers: REQ-240
+
+### 2026-12-16T15:51:57+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-240 REQ-240 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller direct exactcomponent call plusfour phasefields ratherthan QA/installerframework copying orsource-onlyextrapolation. Samedata eachphase distinguishes actualmodeguard;deferred positive sourcepin/actualtoken-close verified. ActualCexports afterC++ switch checked,firstbuild sources/packages logs preserved. Inheritedaliasmodel usedlength-changing slice;newmodel fixedsame-lengthalias andactualauditors238/240separatelyalreadystrict aliases. Nativeproducer/client/decoderreject contradictory deferredthread+admit,notrelaxproductnoThread. SynchronouscheckedCA0afterknowncloses gives entryresult,notunownedsharedMSIhostdeath. Product32 immutable/original118pins6guards/caps andold238actual sources/old217227UNKNOWN exact. No productionGUID/namechoice,MSItoolagreement/payment,installernetwork/reboot/backupbypass. Necessarycontext accepted;trustedpackage/source/exclusiveSCM-image-root/initializerretirement/faultrollbackcrashdurability/IPCjournal/fullclient remainpending.
+- Covers: REQ-240
+
+### 2026-12-16T15:51:58+00:00 - record-I
+
+- Detail: I-240: Learning: C-to-C++ QA DLL compilation needs explicitCexports;actualdump plusdirectGetProcAddress calls verify runtimecontract beforeMSI. Samepublicmarker acrossphases isolates modeguard. Admission/token observations acrossproducer-client-parser mustreject inconsistentdeferredimpersonation. Aliasnegative mustpreservewirelength;oldmodel-onlyslice flaw doesnot invalidate separatelystrictactualauditor238aliases,oldacceptedQA remainsimmutable. First/reviewed snapshots completedbeforeedits,alloriginalcommandsobserved. Localquoting/preflightstring-substitution errors didnotexecute remote;avoid shellinlinePython andbroadnumericreplacements. No skillchanges installed.
+- Covers: REQ-240
+
+## TASK240 accept actual SYSTEM installer session component (gate: pass)
+
+- Timestamp: 2026-12-16T15:51:58+00:00
+- Delivered: Eleven new privateQA inputs andthree append-onlydocs;actualexactproductInstallerSession3phase evidence/public576v5,product32unchanged
+- Verified: source-only:strictpinnedC++20staticW4WX/buildformatlintparse0/actualCexports/product32and18codeheaders/old23811QAandUNKNOWNexact/149links. fixture-only:11models50negative5diagnostic7grammar3badpackages6invalidsessions374SDKhandlesclosed. Soleprimary15a66c2a03 original29552exit0/logclosed,actualsame-marker deferred0-admit1-close1-token1/immediatecommit13-admit0-close1-token0,MSI0/ownGUIDUnknownbeforeafter/3records/clientresourcesclosed. Originalchild6824exit0/private3SD2decrypt/wholeJobempty/SCMmetadata4objects3Jobs+1nativebefore118pins6guards.258actualmutationsrefused/auditor83400exit0. Alloriginalresultsobserved/no retry. No initializerpermission/productioninstaller/rollbackfaultcrash/fullproductclaim.
+- Next: Exact7tracked docs-ledgerfiles plus11privateQA/secrets/index review/localTASK240commit,nopush. Then MB4 production service/image/root composition and explicit fresh-initializer authority:inspect selected235 installation contract/current215oldstub/32components,choose minimal trusted packaged-code/service namespace and originalimage capability,bind actual disabled freshSCMservice+SID and fixedOSroot beforeinitialization. Never treat admittedInstallerSession/publicmarker/System/ProductCode as permission;no publicinitflag/createfallback/adoptcollision. Prefer mature installer facilities over customtransactionframework;toollicense/source policy mustbe grounded,notinvent productioncredential. Originalinitializer/writers/children knownretired beforeenable;repairrollback/crashunknown preserveobjects. Need nativewrite-flush-releasefault/crashreplay/IPCjournal/fullnetworkdeviceclientandremainingMB. Preserveold217227UNKNOWN/7228972296/no reboot/backupbypass/rawcleanup.
+- Covers: REQ-240
+
+### Verification - TASK240 accept actual SYSTEM installer session component (gate: pass)
+
+- Timestamp: 2026-12-16T15:51:58+00:00
+- Verified: source-only:strictpinnedC++20staticW4WX/buildformatlintparse0/actualCexports/product32and18codeheaders/old23811QAandUNKNOWNexact/149links. fixture-only:11models50negative5diagnostic7grammar3badpackages6invalidsessions374SDKhandlesclosed. Soleprimary15a66c2a03 original29552exit0/logclosed,actualsame-marker deferred0-admit1-close1-token1/immediatecommit13-admit0-close1-token0,MSI0/ownGUIDUnknownbeforeafter/3records/clientresourcesclosed. Originalchild6824exit0/private3SD2decrypt/wholeJobempty/SCMmetadata4objects3Jobs+1nativebefore118pins6guards.258actualmutationsrefused/auditor83400exit0. Alloriginalresultsobserved/no retry. No initializerpermission/productioninstaller/rollbackfaultcrash/fullproductclaim.
+- Covers: REQ-240
+
+### 2026-12-16T15:51:59+00:00 - checkpoint
+
+- Detail: TASK240 accept actual SYSTEM installer session component: Eleven new privateQA inputs andthree append-onlydocs;actualexactproductInstallerSession3phase evidence/public576v5,product32unchanged; verified: source-only:strictpinnedC++20staticW4WX/buildformatlintparse0/actualCexports/product32and18codeheaders/old23811QAandUNKNOWNexact/149links. fixture-only:11models50negative5diagnostic7grammar3badpackages6invalidsessions374SDKhandlesclosed. Soleprimary15a66c2a03 original29552exit0/logclosed,actualsame-marker deferred0-admit1-close1-token1/immediatecommit13-admit0-close1-token0,MSI0/ownGUIDUnknownbeforeafter/3records/clientresourcesclosed. Originalchild6824exit0/private3SD2decrypt/wholeJobempty/SCMmetadata4objects3Jobs+1nativebefore118pins6guards.258actualmutationsrefused/auditor83400exit0. Alloriginalresultsobserved/no retry. No initializerpermission/productioninstaller/rollbackfaultcrash/fullproductclaim.; gate: pass
+- Covers: REQ-240
 
