@@ -1,5 +1,7 @@
 # Windows 持久所有者、权限与恢复架构
 
+TASK234 accepts a fresh [SYSTEM state/installation-receipt independent-reader fixture](windows-owner-state.md#task234-system-installation-receipt-and-independent-reader-fixture): four objects,two-file private nonce proof,whole Job/SCM cleanup,117 pins and6 old snapshots. Native26 unchanged;installer/runtime composition,fault/restart/recovery remain pending. Old UNKNOWN is preserved.
+
 TASK233 adds an inactive [protected installation-receipt file](windows-owner-state.md#task233-protected-installation-receipt-file-component): verified-state context,current-user DPAPI/one-write-flush-readback,27 local refusals and9 related CTests. New native context26;SYSTEM/installer/fault/recovery integration remains pending. Old UNKNOWN and raw evidence are preserved.
 
 TASK232 adds an inactive [canonical installation-receipt data codec](windows-owner-state.md#task232-canonical-installation-receipt-data-codec): fixed184 bytes,independent SHA256 vector,427 refusals and8 related CTests. New native context23;no persistent receipt,DPAPI or installer/recovery admission. Historical evidence and UNKNOWN remain preserved.
