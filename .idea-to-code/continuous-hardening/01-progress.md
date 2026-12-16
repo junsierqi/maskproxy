@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 production ownership implementation incomplete
-- Next gate: Isolated service host and identity permission admission
+- Current focus: MB4 actual service identity and permission admission pending
+- Next gate: Actual isolated SCM/token and original-resource admission
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-214 REQ-214 implementation plan and acceptance matrix under confirmed MB-4 from actual SDK96 parent/journal/private-storage/inactive-service/gate and native211-213 evidence plus Microsoft contracts. Controlled Exploration B selects inactive one-service architecture; five docs only, source-only/manual-inspection acceptance, product/frozen/history and old UNKNOWN preserved. Earlier planning helper selected only Requirements body and left stale213 exploration; corrected by exact explicit section boundary before any tracked product/doc edit. Executor same-agent; no separate supervisor or subagent. | REQ-214 |
-| Implementer | Implemented TASK-214 REQ-214 five-doc scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1066-20261216014325, READY_TASK_OUTPUT_ID continuous-hardening-r1066-20261216014146. New windows-persistent-owner.md and four byte-preserving links define principals, service token/storage/IPC, original-handle lifecycle, recovery failure table and next native admission. Recorded single-threaded SCM incompatibility and official provider serviceName wording ambiguity; no product activation or native call. Native edit interception remains host-required. | REQ-214 |
-| Validator | Validated TASK-214 REQ-214 source-only: python build/task214-plan/check.py exit0 confirms 442 unchanged tracked nonledger inputs, all four old doc bodies byte-exact, 275 local links, accepted211-213 plus source142/SDK96/frozen98/history9 exact; git -c core.whitespace=cr-at-eol diff --check0 preserves mixed historical bytes. Initial manager-venv source audit lacked paramiko and exited1 before checks; existing C:/miniconda3/python.exe read-only provenance succeeds without installing dependencies. fixture-only: manager-venv test_windows_controller_gate.py original exec session62547 exits0,10tests0skip0.043s; no native test or owned background resources. manual-inspection: architecture/source/official contracts and all acceptance boundaries reviewed; native service/globalVPN remain unverified. | REQ-214 |
-| Reviewer | Reviewed TASK-214 REQ-214 Implementation Quality Contract by same-agent review; no independent reviewer/subagent. User-intent fit: exactly TASK213 next production ownership architecture, no new product requirement or fictional phase completion. Considered the obvious better alternative: smaller reuse of approved parent/jobs/workers with a new OS service boundary versus saved-ID adoption,new driver or second Guardian; selected bounded inactive design. Acceptance/counterexamples cover spoofed IPC, user-writable roots, service rights, lost response, foreign ID/SD, writer death, cross-BFE ambiguity and disk loss. Single-threaded checks cannot be removed for SCM callbacks. All142/96/frozen98/history and old docs retained; no scripts/plugins/commands accepted from client. Native service token/rights, thread host, recoverable Jobs, actual crash/global policy, routes/DNS and fullVPN remain explicitly unverified. Source/manual evidence supports design only; public gate preserved. Branch closes architecture and continues isolated service admission. | REQ-214 |
+| Planner | Planned TASK-215 REQ-215 first bounded TASK214 architecture implementation,Controlled Exploration no-fork/acceptance matrix/eight-file plan. Source-grounded SCM main-thread versus Python main-thread constraint,own-process serviceName table behavior and terminal SetServiceStatus rules. Explicit adapter fixture tests,strict native build and original console87/1063 path;no actual SCM/token/ACL acceptance. Build_desktop.capture reads only explicit SDK package;new native sibling is separate,no physical moves. Executor same-agent,no separate supervisor/subagent. Keep142/96/frozen98/history and old UNKNOWN. | REQ-215 |
+| Implementer | Implemented TASK-215 REQ-215 eight-file scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1070-20261216015648 and READY_TASK_OUTPUT_ID continuous-hardening-r1070-20261216015543. Separate desktop C++20 target,real fixed SCM entry/bounded original token verifier,portable entry logic and eight adapter-fixture cases;four docs/build ownership/evidence. Exact actual ServiceMain name checked because OWN_PROCESS table name is ignored. Always unavailable,no SERVICE_RUNNING/install/debug/network/core path. SDK96/package/root CMake/old records unchanged; native edit interception host-required. | REQ-215 |
+| Validator | Validated TASK-215 REQ-215 source-only: actual VS2022 MSVC19.36.32548/SDK10.0.26100.0 C++20/W4/WX/utf8/permissive/staticCRT Release build0,format0,11exact ADVAPI imports plus KERNEL32/no WFP/Winsock/process-create imports;CRT file imports explicitly retained as limitation. check.py0 confirms142/SDK96/frozen98/history9/444oldtracked/3old-doc bodies/134links. fixture-only: original ctest1/1/8lifecycle cases0skip0.04s,Release checks remain active;existing desktop builder11tests0skip4.575s original22942exit0. real-product-path limited to console refusal:console.py original0,exact executable SHAe3a7a151bb373ce8b1a232aedd2acac0c98835e5688803bb1b42b747a516c239,original children87/1063 within10s/empty outputs/logsclosed. No service installed/SCM positive/token path/network operation. All started tests/coordinators exited;no background test left. | REQ-215 |
+| Reviewer | Reviewed TASK-215 REQ-215 Implementation Quality Contract by same-agent review,no independent review/subagent. User-intent fit:first native entry slice from TASK214,not new protocol/installer requirement. Considered the obvious better alternative:a smaller standalone SCM boundary versus generic service framework or relaxing Python main-thread checks;selected four-source standalone module preserves existing build ownership. Acceptance examples/counterexamples cover success still unavailable,invalid start before identity,register/pending failures and four error codes;native adapter token/SCM/close-failure branches source-only and require actual next cohort. Examined bounded SID outputs,no impersonation fallback,exact ServiceMain name,token close before final STOPPED/no retry,no running state/arbitrary commands. CRT imports prevent broad no-file-effects assertion;source code has no product file/network/child effect. Scoped diff/oldbytes/package/source gates pass. Residual risks:actual SID lookup type,SCM permissions/identity/ACL,process retirement,service storage/IPC/crash and globalVPN unverified. Close source/console slice,continue actual approved service admission;do not infer full recovery or erase72289/72296/UNKNOWN. | REQ-215 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20219,4 +20219,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: I-214: TASK214 workflow observation: planning helper initially selected only Requirements body, leaving stale TASK213 exploration; exact section-boundary assertion repaired before doc edits. Brief visibility translation was refused because controller requires plan-bound verbatim blocks; exact displayed pair then passed before lease/pre-edit. These are execution mistakes,not new skill rule gaps; no skill mutation. Initial provenance command in manager-venv lacked paramiko; existing original conda interpreter completed read-only facts,without installation or remote call. Default Git diff-check flags accepted CRLF under -text; explicit cr-at-eol check passes without rewriting frozen bytes. All failed tool attempts retained in session and build/task214-plan step records.
 - Covers: REQ-214
+
+### 2026-12-16T01:55:35+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1066-20261216015535: new-related-scope TASK215 fixed native service entry and token admission source slice
+
+### 2026-12-16T01:55:36+00:00 - requirement-add
+
+- Detail: REQ-215: Stage a fixed native Windows SCM entry with strict startup and service identity admission,always unavailable network terminal;verify lifecycle models and real console refusals,not service isolation acceptance.
+- Covers: REQ-215
+
+### 2026-12-16T01:55:40+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T01:55:42+00:00 - role-planner
+
+- Detail: Planned TASK-215 REQ-215 first bounded TASK214 architecture implementation,Controlled Exploration no-fork/acceptance matrix/eight-file plan. Source-grounded SCM main-thread versus Python main-thread constraint,own-process serviceName table behavior and terminal SetServiceStatus rules. Explicit adapter fixture tests,strict native build and original console87/1063 path;no actual SCM/token/ACL acceptance. Build_desktop.capture reads only explicit SDK package;new native sibling is separate,no physical moves. Executor same-agent,no separate supervisor/subagent. Keep142/96/frozen98/history and old UNKNOWN.
+- Covers: REQ-215
+
+### 2026-12-16T01:55:43+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1070-20261216015543
+
+### 2026-12-16T01:55:44+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-215; ready_output=continuous-hardening-r1070-20261216015543
+
+### 2026-12-16T01:56:46+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1070-20261216015646 for TASK-215
+
+### 2026-12-16T01:56:47+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1070-20261216015647: agent owns TASK-215
+
+### 2026-12-16T01:56:48+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1070-20261216015648 for TASK-215
+
+### 2026-12-16T02:03:57+00:00 - role-implementer
+
+- Detail: Implemented TASK-215 REQ-215 eight-file scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1070-20261216015648 and READY_TASK_OUTPUT_ID continuous-hardening-r1070-20261216015543. Separate desktop C++20 target,real fixed SCM entry/bounded original token verifier,portable entry logic and eight adapter-fixture cases;four docs/build ownership/evidence. Exact actual ServiceMain name checked because OWN_PROCESS table name is ignored. Always unavailable,no SERVICE_RUNNING/install/debug/network/core path. SDK96/package/root CMake/old records unchanged; native edit interception host-required.
+- Covers: REQ-215
+
+### 2026-12-16T02:03:57+00:00 - role-validator
+
+- Detail: Validated TASK-215 REQ-215 source-only: actual VS2022 MSVC19.36.32548/SDK10.0.26100.0 C++20/W4/WX/utf8/permissive/staticCRT Release build0,format0,11exact ADVAPI imports plus KERNEL32/no WFP/Winsock/process-create imports;CRT file imports explicitly retained as limitation. check.py0 confirms142/SDK96/frozen98/history9/444oldtracked/3old-doc bodies/134links. fixture-only: original ctest1/1/8lifecycle cases0skip0.04s,Release checks remain active;existing desktop builder11tests0skip4.575s original22942exit0. real-product-path limited to console refusal:console.py original0,exact executable SHAe3a7a151bb373ce8b1a232aedd2acac0c98835e5688803bb1b42b747a516c239,original children87/1063 within10s/empty outputs/logsclosed. No service installed/SCM positive/token path/network operation. All started tests/coordinators exited;no background test left.
+- Covers: REQ-215
+
+### 2026-12-16T02:03:58+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-215 REQ-215 Implementation Quality Contract by same-agent review,no independent review/subagent. User-intent fit:first native entry slice from TASK214,not new protocol/installer requirement. Considered the obvious better alternative:a smaller standalone SCM boundary versus generic service framework or relaxing Python main-thread checks;selected four-source standalone module preserves existing build ownership. Acceptance examples/counterexamples cover success still unavailable,invalid start before identity,register/pending failures and four error codes;native adapter token/SCM/close-failure branches source-only and require actual next cohort. Examined bounded SID outputs,no impersonation fallback,exact ServiceMain name,token close before final STOPPED/no retry,no running state/arbitrary commands. CRT imports prevent broad no-file-effects assertion;source code has no product file/network/child effect. Scoped diff/oldbytes/package/source gates pass. Residual risks:actual SID lookup type,SCM permissions/identity/ACL,process retirement,service storage/IPC/crash and globalVPN unverified. Close source/console slice,continue actual approved service admission;do not infer full recovery or erase72289/72296/UNKNOWN.
+- Covers: REQ-215
+
+### 2026-12-16T02:03:59+00:00 - record-I
+
+- Detail: I-215: TASK215 no new skill rule gap;verbatim visibility assertion initially lacked required full Display Layer/not tool stdout wording and was refused before edits,then corrected. PATH Chromium clang-format wrapper could not locate checkout;existing VS LLVM formatter used without installation or old-source formatting. Source build and tests had no failed product cohort. Preserve native adapter/SCM/token gap explicitly;model pass is not native acceptance. No skill mutation or added acceptance claim.
+- Covers: REQ-215
+
+## TASK215 fixed native service entry source slice (gate: pass)
+
+- Timestamp: 2026-12-16T02:03:59+00:00
+- Delivered: Separate desktop C++20 SCM-only fixed entry with strict token admission code and always unavailable terminal;8lifecycle fixtures/docs,not service isolation acceptance
+- Verified: source-only:strict MSVC build/imports/format/check142/96/frozen98/history9/134links;fixture-only:CTest1of1/8cases and builder11tests;real-product-path:original console87/1063 emptylogs/all exited;actual SCM/token unverified
+- Next: Review exact stage/index and localcommit TASK215;then plan actual approved SCM/token identity and permission admission with original service/process/handle retirement. Preserve old72289/72296/UNKNOWN/local and all logs;no networking activation.
+- Covers: REQ-215
+
+### Verification - TASK215 fixed native service entry source slice (gate: pass)
+
+- Timestamp: 2026-12-16T02:03:59+00:00
+- Verified: source-only:strict MSVC build/imports/format/check142/96/frozen98/history9/134links;fixture-only:CTest1of1/8cases and builder11tests;real-product-path:original console87/1063 emptylogs/all exited;actual SCM/token unverified
+- Covers: REQ-215
+
+### 2026-12-16T02:04:00+00:00 - checkpoint
+
+- Detail: TASK215 fixed native service entry source slice: Separate desktop C++20 SCM-only fixed entry with strict token admission code and always unavailable terminal;8lifecycle fixtures/docs,not service isolation acceptance; verified: source-only:strict MSVC build/imports/format/check142/96/frozen98/history9/134links;fixture-only:CTest1of1/8cases and builder11tests;real-product-path:original console87/1063 emptylogs/all exited;actual SCM/token unverified; gate: pass
+- Covers: REQ-215
 

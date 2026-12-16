@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T01:50:43+00:00",
+  "updated_at_utc": "2026-12-16T02:04:00+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1066-20261216014146",
-  "exploration_output_plan_revision": 1066,
-  "exploration_output_at_utc": "2026-12-16T01:41:46+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1070-20261216015543",
+  "exploration_output_plan_revision": 1070,
+  "exploration_output_at_utc": "2026-12-16T01:55:43+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1066-20261216014146",
-  "ready_task_output_plan_revision": 1066,
-  "ready_task_output_at_utc": "2026-12-16T01:41:46+00:00",
-  "current_focus": "MB4 production ownership implementation incomplete",
-  "next_gate": "Isolated service host and identity permission admission",
+  "ready_task_output_id": "continuous-hardening-r1070-20261216015543",
+  "ready_task_output_plan_revision": 1070,
+  "ready_task_output_at_utc": "2026-12-16T01:55:43+00:00",
+  "current_focus": "MB4 actual service identity and permission admission pending",
+  "next_gate": "Actual isolated SCM/token and original-resource admission",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2549,6 +2549,18 @@
       "covers": [
         "REQ-214"
       ]
+    },
+    {
+      "name": "TASK215 fixed native service entry source slice",
+      "timestamp_utc": "2026-12-16T02:03:59+00:00",
+      "event_sequence": 3840,
+      "delivered": "Separate desktop C++20 SCM-only fixed entry with strict token admission code and always unavailable terminal;8lifecycle fixtures/docs,not service isolation acceptance",
+      "verified": "source-only:strict MSVC build/imports/format/check142/96/frozen98/history9/134links;fixture-only:CTest1of1/8cases and builder11tests;real-product-path:original console87/1063 emptylogs/all exited;actual SCM/token unverified",
+      "next": "Review exact stage/index and localcommit TASK215;then plan actual approved SCM/token identity and permission admission with original service/process/handle retirement. Preserve old72289/72296/UNKNOWN/local and all logs;no networking activation.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-215"
+      ]
     }
   ],
   "blocks": [
@@ -4072,10 +4084,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T01:40:10+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-215",
+      "description": "Stage a fixed native Windows SCM entry with strict startup and service identity admission,always unavailable network terminal;verify lifecycle models and real console refusals,not service isolation acceptance.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T01:55:36+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1066,
-  "event_sequence": 3827,
+  "plan_revision": 1070,
+  "event_sequence": 3841,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7221,6 +7240,16 @@
           "REQ-214"
         ],
         "plan_revision": 1066
+      },
+      {
+        "timestamp_utc": "2026-12-16T01:55:42+00:00",
+        "event_sequence": 3830,
+        "role": "planner",
+        "evidence": "Planned TASK-215 REQ-215 first bounded TASK214 architecture implementation,Controlled Exploration no-fork/acceptance matrix/eight-file plan. Source-grounded SCM main-thread versus Python main-thread constraint,own-process serviceName table behavior and terminal SetServiceStatus rules. Explicit adapter fixture tests,strict native build and original console87/1063 path;no actual SCM/token/ACL acceptance. Build_desktop.capture reads only explicit SDK package;new native sibling is separate,no physical moves. Executor same-agent,no separate supervisor/subagent. Keep142/96/frozen98/history and old UNKNOWN.",
+        "covers": [
+          "REQ-215"
+        ],
+        "plan_revision": 1070
       }
     ],
     "implementer": [
@@ -9604,6 +9633,16 @@
           "REQ-214"
         ],
         "plan_revision": 1066
+      },
+      {
+        "timestamp_utc": "2026-12-16T02:03:57+00:00",
+        "event_sequence": 3837,
+        "role": "implementer",
+        "evidence": "Implemented TASK-215 REQ-215 eight-file scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1070-20261216015648 and READY_TASK_OUTPUT_ID continuous-hardening-r1070-20261216015543. Separate desktop C++20 target,real fixed SCM entry/bounded original token verifier,portable entry logic and eight adapter-fixture cases;four docs/build ownership/evidence. Exact actual ServiceMain name checked because OWN_PROCESS table name is ignored. Always unavailable,no SERVICE_RUNNING/install/debug/network/core path. SDK96/package/root CMake/old records unchanged; native edit interception host-required.",
+        "covers": [
+          "REQ-215"
+        ],
+        "plan_revision": 1070
       }
     ],
     "validator": [
@@ -11776,6 +11815,16 @@
           "REQ-214"
         ],
         "plan_revision": 1066
+      },
+      {
+        "timestamp_utc": "2026-12-16T02:03:57+00:00",
+        "event_sequence": 3838,
+        "role": "validator",
+        "evidence": "Validated TASK-215 REQ-215 source-only: actual VS2022 MSVC19.36.32548/SDK10.0.26100.0 C++20/W4/WX/utf8/permissive/staticCRT Release build0,format0,11exact ADVAPI imports plus KERNEL32/no WFP/Winsock/process-create imports;CRT file imports explicitly retained as limitation. check.py0 confirms142/SDK96/frozen98/history9/444oldtracked/3old-doc bodies/134links. fixture-only: original ctest1/1/8lifecycle cases0skip0.04s,Release checks remain active;existing desktop builder11tests0skip4.575s original22942exit0. real-product-path limited to console refusal:console.py original0,exact executable SHAe3a7a151bb373ce8b1a232aedd2acac0c98835e5688803bb1b42b747a516c239,original children87/1063 within10s/empty outputs/logsclosed. No service installed/SCM positive/token path/network operation. All started tests/coordinators exited;no background test left.",
+        "covers": [
+          "REQ-215"
+        ],
+        "plan_revision": 1070
       }
     ],
     "reviewer": [
@@ -13918,6 +13967,16 @@
           "REQ-214"
         ],
         "plan_revision": 1066
+      },
+      {
+        "timestamp_utc": "2026-12-16T02:03:58+00:00",
+        "event_sequence": 3839,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-215 REQ-215 Implementation Quality Contract by same-agent review,no independent review/subagent. User-intent fit:first native entry slice from TASK214,not new protocol/installer requirement. Considered the obvious better alternative:a smaller standalone SCM boundary versus generic service framework or relaxing Python main-thread checks;selected four-source standalone module preserves existing build ownership. Acceptance examples/counterexamples cover success still unavailable,invalid start before identity,register/pending failures and four error codes;native adapter token/SCM/close-failure branches source-only and require actual next cohort. Examined bounded SID outputs,no impersonation fallback,exact ServiceMain name,token close before final STOPPED/no retry,no running state/arbitrary commands. CRT imports prevent broad no-file-effects assertion;source code has no product file/network/child effect. Scoped diff/oldbytes/package/source gates pass. Residual risks:actual SID lookup type,SCM permissions/identity/ACL,process retirement,service storage/IPC/crash and globalVPN unverified. Close source/console slice,continue actual approved service admission;do not infer full recovery or erase72289/72296/UNKNOWN.",
+        "covers": [
+          "REQ-215"
+        ],
+        "plan_revision": 1070
       }
     ],
     "closer": []
@@ -13925,22 +13984,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3817,
+  "exploration_output_event_sequence": 3831,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3818,
+  "ready_task_output_event_sequence": 3832,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r990-20261215164729",
-      "timestamp_utc": "2026-12-15T16:47:29+00:00",
-      "plan_revision": 990,
-      "event_sequence": 3439,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-199"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r993-20261215165950",
       "timestamp_utc": "2026-12-15T16:59:50+00:00",
@@ -14149,15 +14197,26 @@
         "TASK-214"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1070-20261216015543",
+      "timestamp_utc": "2026-12-16T01:55:43+00:00",
+      "plan_revision": 1070,
+      "event_sequence": 3832,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-215"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-214",
-  "current_task_entered_at_utc": "2026-12-16T01:41:47+00:00",
-  "current_task_event_sequence": 3819,
-  "current_task_ready_output_id": "continuous-hardening-r1066-20261216014146",
+  "current_task_id": "TASK-215",
+  "current_task_entered_at_utc": "2026-12-16T01:55:44+00:00",
+  "current_task_event_sequence": 3833,
+  "current_task_ready_output_id": "continuous-hardening-r1070-20261216015543",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T01:49:48+00:00",
-  "current_task_closure_event_sequence": 3827,
+  "current_task_closed_at_utc": "2026-12-16T02:04:00+00:00",
+  "current_task_closure_event_sequence": 3841,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -16328,24 +16387,37 @@
       "event_sequence": 3827,
       "entry_event_sequence": 3819,
       "ready_task_output_id": "continuous-hardening-r1066-20261216014146"
+    },
+    {
+      "task_id": "TASK-215",
+      "status": "verified",
+      "reason": "checkpoint TASK215 fixed native service entry source slice: Separate desktop C++20 SCM-only fixed entry with strict token admission code and always unavailable terminal;8lifecycle fixtures/docs,not service isolation acceptance",
+      "next": "Review exact stage/index and localcommit TASK215;then plan actual approved SCM/token identity and permission admission with original service/process/handle retirement. Preserve old72289/72296/UNKNOWN/local and all logs;no networking activation.",
+      "timestamp_utc": "2026-12-16T02:04:00+00:00",
+      "event_sequence": 3841,
+      "entry_event_sequence": 3833,
+      "ready_task_output_id": "continuous-hardening-r1070-20261216015543"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1066-20261216014325",
-  "pre_edit_plan_revision": 1066,
-  "pre_edit_at_utc": "2026-12-16T01:43:25+00:00",
-  "pre_edit_event_sequence": 3822,
-  "pre_edit_task_id": "TASK-214",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1070-20261216015648",
+  "pre_edit_plan_revision": 1070,
+  "pre_edit_at_utc": "2026-12-16T01:56:48+00:00",
+  "pre_edit_event_sequence": 3836,
+  "pre_edit_task_id": "TASK-215",
   "pre_edit_files": [
+    "clients/desktop/windows_service/CMakeLists.txt",
+    "clients/desktop/windows_service/service_entry.hpp",
+    "clients/desktop/windows_service/service_host.cpp",
+    "clients/desktop/windows_service/service_entry_test.cpp",
+    "docs/windows-service-entry.md",
     "docs/windows-persistent-owner.md",
-    "docs/windows-persistent-policy.md",
-    "docs/security.md",
-    "docs/device-client.md",
-    "docs/development.md"
+    "docs/development.md",
+    "docs/repository-layout.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1066-20261216014146",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1066-20261216014146",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1070-20261216015543",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1070-20261216015543",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -24298,6 +24370,27 @@
       "plan_revision": 1066,
       "event_sequence": 3822,
       "at_utc": "2026-12-16T01:43:25+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1070-20261216015648",
+      "task_id": "TASK-215",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "clients/desktop/windows_service/service_entry.hpp",
+        "clients/desktop/windows_service/service_host.cpp",
+        "clients/desktop/windows_service/service_entry_test.cpp",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/repository-layout.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1070-20261216015543",
+      "exploration_output_id": "continuous-hardening-explore-r1070-20261216015543",
+      "visible_output_id": "continuous-hardening-visible-r1070-20261216015646",
+      "plan_revision": 1070,
+      "event_sequence": 3836,
+      "at_utc": "2026-12-16T01:56:48+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -31857,6 +31950,26 @@
       "exploration_output_id": "continuous-hardening-explore-r1066-20261216014146",
       "event_sequence": 3821,
       "acquired_at_utc": "2026-12-16T01:43:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1070-20261216015647",
+      "owner": "agent",
+      "task_id": "TASK-215",
+      "files": [
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "clients/desktop/windows_service/service_entry.hpp",
+        "clients/desktop/windows_service/service_host.cpp",
+        "clients/desktop/windows_service/service_entry_test.cpp",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/repository-layout.md"
+      ],
+      "plan_revision": 1070,
+      "ready_task_output_id": "continuous-hardening-r1070-20261216015543",
+      "exploration_output_id": "continuous-hardening-explore-r1070-20261216015543",
+      "event_sequence": 3835,
+      "acquired_at_utc": "2026-12-16T01:56:47+00:00"
     }
   ],
   "delegation_records": [
@@ -33315,6 +33428,16 @@
       "plan_revision": 1061,
       "event_sequence": 3810,
       "recorded_at_utc": "2026-12-16T01:40:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1066-20261216015535",
+      "classification": "new-related-scope",
+      "summary": "TASK215 fixed native service entry and token admission source slice",
+      "rationale": "First bounded implementation slice from accepted TASK214 architecture; avoids Python SCM-thread assertion relaxation and network activation.",
+      "action": "Stage separate desktop native CMake target with exact service name,SCM-only startup,LocalSystem/enabled-service-SID admission and fixed unavailable terminal;validate models/build/console negatives before actual SCM task.",
+      "plan_revision": 1066,
+      "event_sequence": 3828,
+      "recorded_at_utc": "2026-12-16T01:55:35+00:00"
     }
   ],
   "scope_override_records": [
@@ -34230,7 +34353,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1066-20261216014322",
+  "visible_output_id": "continuous-hardening-visible-r1070-20261216015646",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -37745,6 +37868,20 @@
       "at_utc": "2026-12-16T01:43:22+00:00",
       "assistant_body_sha256": "0837f4c9cac83e2967262de3acfeca00926f95e2349af9a991319ed493579e7b",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1070-20261216015646",
+      "task_id": "TASK-215",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1070-20261216015543",
+      "exploration_output_id": "continuous-hardening-explore-r1070-20261216015543",
+      "plan_revision": 1070,
+      "event_sequence": 3834,
+      "at_utc": "2026-12-16T01:56:46+00:00",
+      "assistant_body_sha256": "43ca7c13ce6c59c5ab214c3bb27f6c3442c53738d6a15de1ab85f90abf8e3478",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -38044,9 +38181,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T01:41:43+00:00",
-  "master_backlog_plan_revision": 1066,
-  "master_backlog_event_sequence": 3815,
+  "master_backlog_synced_at_utc": "2026-12-16T01:55:40+00:00",
+  "master_backlog_plan_revision": 1070,
+  "master_backlog_event_sequence": 3829,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -40168,6 +40305,17 @@
         "REQ-214"
       ],
       "plan_revision": 1066
+    },
+    {
+      "timestamp_utc": "2026-12-16T02:03:59+00:00",
+      "id": "I-215",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "TASK215 no new skill rule gap;verbatim visibility assertion initially lacked required full Display Layer/not tool stdout wording and was refused before edits,then corrected. PATH Chromium clang-format wrapper could not locate checkout;existing VS LLVM formatter used without installation or old-source formatting. Source build and tests had no failed product cohort. Preserve native adapter/SCM/token gap explicitly;model pass is not native acceptance. No skill mutation or added acceptance claim.",
+      "covers": [
+        "REQ-215"
+      ],
+      "plan_revision": 1070
     }
   ],
   "pending_plan_update_sections": [],
@@ -40705,8 +40853,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "6aa02748a8ab02795906cebad25de32686a4f4635e3fa01c6e78c3d4ec4ace8d",
-  "ready_task_output_plan_fingerprint": "6aa02748a8ab02795906cebad25de32686a4f4635e3fa01c6e78c3d4ec4ace8d",
+  "exploration_output_plan_fingerprint": "53a7014d4782daf97428313207c7f8ed9a403a9d3c96b66199ed592be230e77f",
+  "ready_task_output_plan_fingerprint": "53a7014d4782daf97428313207c7f8ed9a403a9d3c96b66199ed592be230e77f",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T01:40:09+00:00",
     "summary": "Resume after host restart; inspect ledger and changes, deliver one scoped item at a time with quality and local checkpoints.",

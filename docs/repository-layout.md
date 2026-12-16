@@ -11,6 +11,7 @@
 | [nodes/openvpn/](../nodes/openvpn/) | OpenVPN 节点控制、准入和预算策略执行。 |
 | [nodes/wireguard/](../nodes/wireguard/) | 共享 nftables 支持与历史 WireGuard 回归；目录名不表示 WireGuard 是新的产品入口。 |
 | [clients/desktop/](../clients/desktop/) | Windows/Linux 设备注册、受保护密钥、批准运行时、系统适配和桌面 Python 包。组件通过不等于完整安装包或 VPN 通过。 |
+| [clients/desktop/windows_service/](../clients/desktop/windows_service/) | Separate C++20 fixed Windows service entry and CTest; source/console refusal stage only, no installer, network executor or Python package input. |
 | [web/](../web/) | Vue/TypeScript 官网、用户控制台与管理界面。 |
 | [api/](../api/) | 对外接口合约。 |
 | [tests/](../tests/) | 跨模块、协议、计费和真实平台验收工具；模块自己的单元测试也保留在相应模块附近。 |
@@ -55,3 +56,5 @@
 - 每次实体拆分须同时核对包发现与资源、导入/worker 路径、构建输入和归档验证，并验证 wheel/sdist 内容及新安装上下文中的 CLI/worker。旧归档和历史回执不能冒充新路径的验证结果。
 
 目录整理不改变预算、设备绑定或系统恢复规则。当前 Windows 首次安装任务仍有未退役记录与严格校验失败；常用协议集成、国际化及后续平台等仍见活动账本，不能通过整理目录宣称它们完成。
+
+TASK215 standalone native entry commands and limits: [Windows service entry](windows-service-entry.md). Root CMake and Python wheel/sdist ownership remain unchanged.

@@ -1278294,6 +1278294,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278344,32 +1278346,25 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 ## Controlled Exploration
 
-- Exploration Needed: yes
-- Exploration Mode: option-comparison
-- Trigger: TASK213 verified and committed8d1fd55; SDK96 parent still owns dynamic policy and cannot guarantee parent-crash ordering.
+- Exploration Needed: no
+- Exploration Mode: no-fork
+- Trigger: TASK214 committed4b35cea selects separate service ownership; first native entry slice cannot run Python parent on SCM callback threads.
 - Constraints:
-  - Design/docs only; no service installation, native network call, remote operation, old-state adoption, packaging or public gate change. Preserve local, retained72289/72296 and all UNKNOWN contexts.
+  - Eight enumerated source/docs files only, separate native desktop build, no service install/start/stop/delete, no WFP or network changes. Preserve source142/SDK96/frozen98/history9/local/retained72289/72296/UNKNOWN.
 - Planned Scope:
-  - Required Now: TASK214/REQ214 under confirmed MB-4; production owner, ordinary-user isolation, protected history, lifecycle and recovery evidence architecture.
-  - Deferred: Service implementation and actual token/ACL tests, persistent writer and crash tests, cross-BFE/reboot recovery, global policy, route/DNS/fullVPN, device switch and later MB items.
-  - What READY Will Cover: One architecture document and links in persistent-policy/security/device/development docs; source inspection and explicit negative/recovery acceptance table. No new product module.
-- Options Considered:
-  - Option A: User-owned persistent Python worker with saved IDs; rejected because same-user storage/SD and PID reuse cannot prove recovery ownership.
-  - Option B: Separate own-process privileged Windows service with service SID and protected installation/history; selected as inactive implementation direction with native permission admission first.
-  - Option C: New kernel driver; deferred because no evidence requires a new driver before testing user-mode WFP service ownership.
+  - Required Now: TASK215 REQ215 / MB-4 fixed SCM-only service entry,request/name refusal and real process-token identity check,always network-unavailable terminal.
+  - Deferred: Actual SCM positive/token/ACL admission,service installation/storage/IPC,production policy/core execution,crash/recovery/globalVPN and later MB items.
+  - What READY Will Cover: Standalone C++20 target and persistent lifecycle tests; actual strict Windows build and two original bounded console rejection paths;docs/build ownership and source-only evidence.
 - Decision:
-  - Chosen option: B, one privileged owner and unprivileged fixed-request client.
-  - Decision reason: Moves policy and core lifecycle out of GUI death while preserving existing strict original-handle and immutable-runtime rules; no second Guardian service unless evidence requires it.
-  - Rejected options: Saved-ID recovery, blanket SD repair, unrestricted client-supplied commands, immediate global activation.
-  - Unverified items: Native service rights and root-container admission, peer authentication, protected service storage, transactional recovery, cross-BFE identity, boot-time and global packet coverage.
-  - Decision adequacy:
-    - Alternatives checked: windows_wfp_udp_parent.py constructor/resume/close, windows_udp_filter_journal.py schema/actor, private_storage.py ACL, inactive service session/transcript, public controller gate, native211-213 reports; Microsoft access-control/object-management/service-SID/provider contracts.
-    - Why selected path is better under current constraints: Existing parent/worker components remain intact; new authority is introduced only behind a separately tested OS boundary, avoiding fake recovery from old rows or speculative driver work.
-    - Not-proven-optimal boundary: Architecture is a reviewable decision, not observed native service isolation or complete crash safety. Conflicting official serviceName descriptions stay unresolved until a dedicated isolated test.
+  - Chosen option: One native entry with a small platform-independent lifecycle template and direct Win32 identity adapter;no product networking or installer.
+  - Decision reason: Preserves Python single-threaded contract and implements fixed service boundary without a generic broker or dummy ready state.
+  - Rejected options: Relaxing Python main-thread assertions,commandline service install/debug fallback,reporting SERVICE_RUNNING before network readiness.
+  - Unverified items: Positive SCM invocation,actual service token SID/rights,SCM and filesystem isolation require next approved native cohort;current console negatives exercise dispatcher refusal only.
 - Verification Plan:
-  - source-only: Compare design with actual owner/close/journal/gate code; check documentation links, scoped diff and product/frozen bytes unchanged.
-  - manual-inspection: Review threat principals, state transitions and failure/negative acceptance obligations, explicitly label every unimplemented branch.
-- Required User Input: none; this is the explicitly authorized reversible architecture next action, not service deployment or policy activation.
+  - fixture-only: C++ lifecycle success-to-unavailable and failure/order/no-retry models through real entry logic with explicit native adapter substitute.
+  - source-only: Strict MSVC C++20/W4/WX build,imports,docs links,unchanged142/96/frozen98/history and reviewed source scope.
+  - real-product-path: Bounded original local process invoking fixed new executable with extra argument and as console;observe87 and1063 exits,stdout/stderr empty,no service installation.
+- Required User Input: none;source and reversible owned console tests within ongoing development authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279208,6 +1279203,8 @@ New fixed C derived from212 trusted output/policy/security/count helpers;all Del
 Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-writer quiescence and cross-BFE recovery,global crash protection,route/DNS/fullVPN/device switch and MB5 remain open. SetSecurity is by key and outside transactions,so this controlled fixture is not an atomic SD compare-and-set or hostile same-account isolation guarantee.
 
 | REQ-213 | DACL conflict | Exact restricted state/refusal/restoration | Original creator only | Nine files | Approved212/tools | Unknown no retry | Original caps/reserve |142/96/98/history exact | Four Jobs then pins | Calling0 no recovery authority | Native conflict and positive cleanup | No production CAS claim | fixture-only |
+
+| REQ-215 | MB-4 fixed native service entry | Strict SCM/name/argument/token checks and unavailable terminal | Console debug fallback,arbitrary command or premature RUNNING | No installer/network/SDK/package changes | New desktop native CMake separate | Register/start/auth/stop faults,impersonation and missing SID | Bounded token buffers/no retry | No saved identity adoption | STOPPED last,no post-stop work | Static exit codes,no secrets | Original executable console negatives | fixture-only;source-only;real-product-path |
 ## Design
 
 
@@ -1279301,7 +1279298,8 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 
 
 
-TASK214 REQ214 / MB-4: inactive production ownership architecture. Define one own-process privileged service, service-SID identity and ordinary-user isolation; service-protected storage, fixed authenticated IPC, durable intent/effect/reconciliation and original core-first retirement. No saved ID/PID or matching metadata grants authority, no legacy adoption. Select initial LocalSystem plus service SID only as a native-tested admission candidate; restricted/least-privilege reduction cannot assume container access. Boot/global/cross-BFE claims require independent future gates. Source-only and manual-inspection acceptance, no product/native changes. Next scoped work is isolated service identity/permissions admission before any persistent writer.
+
+TASK215 REQ215 MB-4: native fixed MaskProxyOwner service entry in a separate clients/desktop/windows_service CMake project,not Python package/root aggregate. No install mode,SCM-only wmain/no args;ServiceMain exactname/oneargument check,register then START_PENDING/no controls. Current process token must be LocalSystem with enabled exact NT SERVICE SID and no thread impersonation;bounded caller buffers and original token close before STOPPED. Valid identity still returns service-specific ERROR_NOT_SUPPORTED and never SERVICE_RUNNING or network effects. Small portable lifecycle template plus negative models;actual source-build and bounded original console87/1063 checks. Actual positive SCM/token/permissions belong next scope.
 ## Implementation Plan
 
 
@@ -1337279,3 +1337277,34 @@ Done Criteria:
 Planned Verification:
 - source-only: Actual source/docs comparison, local links, unchanged product and frozen inputs, scoped diff and index byte checks; no runtime claim.
 - manual-inspection: Threat/permission/IPC/storage/lifecycle/recovery acceptance table and smaller alternative review, all deferred native claims explicit.
+
+### TASK-215: Stage fixed native Windows service entry and identity admission
+Covers: REQ-215
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/CMakeLists.txt
+- clients/desktop/windows_service/service_entry.hpp
+- clients/desktop/windows_service/service_host.cpp
+- clients/desktop/windows_service/service_entry_test.cpp
+- docs/windows-service-entry.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+- docs/repository-layout.md
+Execution Details:
+- Add separate desktop C++20 CMake target for fixed SCM-only service host and portable lifecycle helper/tests. No installer,network or core launch. Validate current-process LocalSystem and enabled exact service SID only after exact ServiceMain name/arguments;reject impersonation;always unavailable after admission. Build strict native host/tests,run finite real console argument87/dispatcher1063 cases,inspect original exits/no output/imports and preserved sources. Document exact commands,build ownership/evidence/limits;review and focused localcommit before actual approved SCM identity/permission admission.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify TASK214 architecture,SDK96 single_threaded and original owner rules,build_desktop.capture sibling versus explicit SDK inputs;Microsoft StartServiceCtrlDispatcher/ServiceMain/SetServiceStatus/GetTokenInformation and SID contracts.
+- Assumption Handling: Verify service table name is ignored for own-process services,so validate actual ServiceMain name;token group admission is not filesystem/WFP permission proof. No native-positive claim from model data.
+- Scope Boundary: Verify eight files plus active ledger;no shared root CMake,Python SDK/package metadata,service registration or network changes;old guards/UNKNOWN/local untouched.
+- Real Path / Mock Policy: Verify fake adapter tests execute product lifecycle helper;strict compiled native console refusal is real entry path but does not execute SCM positive/token branch.
+- Regression Surface: Test registration/start/auth/status failures,invalid arguments bypass auth,valid identity still unavailable,stop once and no post-stop calls;compiled source imports/buffer/handle logic and original process exit evidence.
+- Security/Safety Notes: Verify no debug/install switches,candidate path/ID/SD/client commands,native network/process/file mutation APIs. Original process token query only,impersonation rejected,failed closes do not retry or grant readiness;STOPPED is final substantive action.
+- Shortcut Risk Check: Verify no SERVICE_RUNNING from admission,no service identity from username/claim/env,zero-test Release assertions avoided,pure models not native proof and no PATH core/runtime fallback.
+- Reviewer Must Verify: Verify same-agent Implementation Quality Contract review,smaller fixed boundary over generic service framework,actual console/source evidence and explicit SCM/token/ACL/crash/globalVPN limits.
+Done Criteria:
+- Fixed host has no install/debug/network path,no arbitrary service name/argument,no premature ready state;portable lifecycle failure/negative models pass without NDEBUG omission.
+- Actual strict Windows build and bounded original console exits87/1063 pass;source142/96/frozen98/history/old states preserved,docs/format/index pass,review/localcommit. Actual SCM/token/ACL remain explicitly unverified for next cohort.
+Planned Verification:
+- fixture-only: Portable C++ product lifecycle with explicit adapter substitutes,success-to-unavailable and all failure/ordering/no-retry branches.
+- source-only: MSVC strict C++20,Win32 imports/direct token checks,format/local links/source preservation and index bytes.
+- real-product-path: Two finite original native process console rejection cases87/1063,empty outputs and observed completion;no service creation or network operation.
