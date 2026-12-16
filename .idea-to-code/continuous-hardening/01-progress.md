@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 diagnose actual native Job accounting and failure observer before independent reader acceptance
-- Next gate: REQ227 partial: independent child proof/lifetime notaccepted;new227UNKNOWN quarantined;Jobcounters/error mustbeobservedwithoutanotherSCM/rootexperiment
+- Current focus: MB4 correct versioned ordinary Job coordinator and complete primary observations
+- Next gate: REQ228partial:localobservationscomplete,primaryblockedbeforeRPC;REQ227pending/oldUNKNOWNprotected
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-227 REQ-227 requirements/acceptance matrix/ControlledExplorationB/fourteenfilequalitycontract. Explicitinspected226probe/actor and225identitycpp/rootheader/docpaths addedafterplan-check identifiedunanchoredsourceevidence;no editsstarted. IndependentSystemsameimagechild/narrowinheritedoriginalNtstore/private96byteproof/272outer/ownedatomicJob/originalprocess-thread-token-image-birth/knownretirement,notrestart orproductionIPC. SevenQAinputs/seven docs/native19unchanged/oldUNKNOWN/nativecaps preserved. Same-agent executor. | REQ-227 |
-| Implementer | Implemented TASK-227 REQ-227 fourteen scoped newQA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1127-20261216084728 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1127-20261216084810. Separatechildhelper/7QAinputs/new272byteproof/96privateephemeralmessage,unchanged19productinputs. New227serviceknownwriterclose/originalroot-store-metadatapin;2narrowinheritedhandles/atomicJoblist/suspendedsameimagechild/actualtoken-image-birth-JobmembershipbeforeResume/nativeexisting-onlySD+DPAPIread/explicitoriginalwaits/nonceproof/sourcewipememoryonly. Knowncompletedchildresourcecleanup separatedfrombadbusinessresult;uncertainJobquery/wait/close stopsfilesystemcleanup. Rawpartialtelemetrycopiedbeforechildresultthrow/writerknowncountersbeforechild. ActualremoteFAILED atJobaccounting,notcompletedreadacceptance. FrozenfailedQA/imagesnotrebound/retried;7docs recordUNKNOWN. Ordinarygatedpatches/hostinterception host-required,same-agent executor. | REQ-227 |
-| Validator | Validated TASK-227 REQ-227 source-only:finalpinnedMSVC14.36.32532/SDK10.0.22621.0 C11C++20W4WX/staticCRT/format/lint/parse/build originalexits0;19productinputs/oldfrozen142SDK96history/226acceptedcontext exact,303doclinks/MB1to3 exact/217partialUNKNOWN preserved. fixture-only:9parsermodels/7actualgrammarrefusals87 pass. Remoteonlycohorttask227-storage-bf02900904 original28556exit1/logclosed1474bytes;rawNativeRPCrejectszero544hexready/done,cipherdomainassertfailsbeforecaseframeconsumption. Originaldiagnosis services_absentfalse/0of117pinsreleased/no pintrace;beforeJobexit0/emptytrue;actorJobexitnull/emptybeforeclosefalse despiteclose/drainflags,notfullretirement.4oldmapsbefore/finally match,not6. readonlylatersample original30348exit0/logclosed/SFTPSSHclosed yieldsfailed.bin272phase3error13stage42/rootdepth2/written1/parentcrypto2freed2/dataH1closed/3newobjects0removed. Reportschild1580exit0/process+threadcompletion/token-image-initialJobmembership butJobempty0/Jobclosed0/pipebytes0/read0/nonce0. LaterfileNOToriginalretirement/cleanupauthority. ExactJobqueryerror/TotalProcessesuncaptured,rootcauseunconfirmed. Allstartedlocalcoordinatorscollected;originalremoteSCM/actor/nativeJob/protections boundedUNKNOWNpreserved. No independentread/restart/installer/IPCacceptance. | REQ-227 |
-| Reviewer | Reviewed TASK-227 REQ-227 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:smallcontrolledindependentchildwithoriginalcapabilities/atomicJobversusprematureproductionIPC/secondSCM;afteractualJobfailure nextsmallnonSCMJobcountermeasurement isbetterthanrepeatedSystemrootexperiments. NewchildnoOpenProcess/PATH/allhandles/breakaway/privilegeenable;oldactorlegitimatefreshSCMoriginalcaptureunchanged,preflightglobalOpenProcessmatcherwronglynarrowedscopecorrectlytochild ratherthanweakeningnativeguard. CurrentfullreadacceptanceFAIL:parentdoesnotconsume96byteproof becauseJobaccountingboundaryerror13. Cannotinferrootcausefrommissingcounter/queryerror orclaimnonceequalityfromchildexit0;laterfailurefileisnotoriginallifecycleauthority. Workerstrictstorageparserrunsbeforecase/actorcompletionanditsrejectionpreemptsfullfailurefacts,confirmedharnessgap;mustimprovenewcontextwithoutrebind227. New227service/Rootfiles/117logicalprotections remainUNKNOWN,nofuturecleanupbyname/PID. Sourcefailuremetadata/explicitknownwriterstats/privatepurememorywipeexamined;no desctructorhandlecleanup. C4324paddingfixnativewordstoragekeeps8192/alignment/W4WX;SDKnamespacecopytypo caughtbyguard,allhashconstantsexact/finalcorrectSDKbeforeonlyremoterun. Old226/217/72289/72296evidence preserved. No caps/financialassertionsrelaxed/no fullphaseclaim. Nextactualcounterinstrumentation/failureobservationbeforefreshindependentreadacceptance. | REQ-227 |
+| Planner | Planned TASK-228 REQ-228 requirements/acceptance matrix,Controlled Exploration B and six-file Implementation Quality Contract. Explicit Verify source pattern wording satisfies quality-field keyword gate; actual inspected227 query loop/failed sample/originalworker order unchanged. Full implementation update omits leading historical blank prefix to avoid known duplicate-prefix bug. Five native status/raw/PID-list samples,original lifecycle and actual local+primary observation;no Total assumption,no SCM/root/DPAPI,REQ227 pending. Approved frozen runtime and old UNKNOWN preserved. Same-agent executor. | REQ-228 |
+| Implementer | Implemented TASK-228 REQ-228 six scoped privateQA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1132-20261216092815 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1132-20261216092914. SmallKernel32 ordinary-process probe/event+pipe/twoHANDLE_LIST+oneJOB_LIST/limit1/kill-on-close/originalProcessInformation;five status/error/return/raw48accounting and independentPIDlist samples beforeinterpretation,then originalprocess-thread-handle/Job/pipeclosure. Coordinator freezes19unchangednative/old227partial/localbuilder/image/SDK andpreservespre-nativevariants;worker closesoriginalscopebeforestrictdata parse. TypedJSONwaiting handlesCRLF andexacttypes. Localactualresultcomplete;remoteFAILED beforefirstRPC duewrongrun_rpc attribute,notprimaryacceptance. Three targeted docs,no productcode/corebuild changes. No oldtransportmonkeypatch/sourceguardrelaxation/227retry. Ordinarygatedpatches,hostinterception host-required,same-agent executor. | REQ-228 |
+| Validator | Validated TASK-228 REQ-228 source-only:pinnedMSVC14.36.32532 SDK10.0.22621.0 C++20W4WX/staticCRT/ABI48offset36,40,44/sourceimports/noSCM-DPAPI-WFP;checkedformat/lint/parse/build/7models originalexitsall0;onecompleteoutermodel/15corruptions refused;19nativeinputs/oldSDK/227partial evidence exact. fixture-only:original localcoordinator session80365exit0/log/resultcollected;NativeScopeComplete/6parenthandlesclosed/eventpipe4byteproof+EOF/process-threadexit0/finaloriginalJobPIDlist0after2polls. ParentinJobtrue;stagesinitial0,0,0;created1,1,0;attrsdeleted1,1,0;exitheld2,1,0;handlesclosed2,1,0 (total,active,limit-terminated);allqueryTRUE/error0/raw48independentlydecoded. Originalchild18472 andlatertransientJobmember8344 observed,no originalH/imageidentityforlatter/no savedPIDopen. Remoteonlycohorttask228-job-9acd5f4589 original14680exit1/logclosed;AttributeError transport.run_rpc beforefirstRPC,finallyclose/emptyguards{}.0RPC/0nativeprocess/0upload/0remoteprobedir,not6snapshotpass/no newnativeUNKNOWN. Alllocalcoordinatorsobserved;no currentunmonitoredtest. REQ228primarypending/REQ227notaccepted. | REQ-228 |
+| Reviewer | Reviewed TASK-228 REQ-228 Implementation Quality Contract in same-agent review,no independentclearance. Considered obvious better alternative:smallordinarynativecountertraceversusanotherSYSTEMroot/serviceorreplacingTotal1withguessed2. NativeactualtraceidentifiesasecondtransientPID;notmerelyduplicatecounterinterpretation,andidentity/causeunconfirmed. Active-limit1 boundsconcurrency,nottotalmembership;mustretainoriginalJobuntilindependentPIDlistempty,notonlyleaderexit. OfficialTotalincludesfailedlimitassociations,observedterm0doesnotidentifyhelper. Localordinaryevent/pipe/parentalreadyinJob differsfrom227SystemDPAPI,parentcontextunrecordedthere;cannotretroactivelyacceptnonce/read/retirement. MissingactualcountersdiagnosedwithoutSCM/root effects. Newworker source/modelcollectsoriginalbeforebusinessparse butremoteexecutionnotreached. Wrongtransportmethodisrealcoordinatorbug;callable/signaturepreflightneededbeforeSSH. Preserveoriginalbuilder/source/localproof/failingcoordinatoranduseversionednewdriverreusingunchangedimage,notmutatingoldmoduleorweakeningfrozenhash. Guardmap0not6;no newremote nativeUNKNOWN,old217/227/72289/72296preserved. Namespacechangesonlyliteralprefix/mode,SDKunchanged;dictliteralstylewithunshadowedbuiltin andnarrowtrustedlocalexecannotation reviewed. No phase/production/independentreaderclaim. | REQ-228 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21388,4 +21388,95 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: I-227-ledger-prefix-exact: Exact ledger repair counts from byte comparison: original historical leading blank prefix112724bytes/56362CRLF blanklines retained;only newly duplicated112726bytes/56363CRLF lines removed. The earlier56365-ish phrase was an imprecise pre-execution estimate and is superseded by these measured counts. All historical implementation body bytes beforeTASK227 equal3820d23;newTASK227 semanticbody andotherbytes unchanged. Badwholefile/sourcefunction/rawmanifest preserved;no skillfiles/statecounters/manualacceptance changes.
 - Covers: REQ-227
+
+### 2026-12-16T09:26:31+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1127-20261216092631: new-related-scope TASK228 observe native Job accounting without SCM
+
+### 2026-12-16T09:26:32+00:00 - requirement-add
+
+- Detail: REQ-228: MB4 diagnose the evidenced REQ227 Job-accounting gap with a small native ordinary-process experiment: capture Boolean/error/returned length and raw48-byte basic accounting before assertions at initial, suspended-created, attributes-deleted, exit-held and process-handles-closed stages; capture PID-list membership independently. Same-image child,exact two inherited event/pipe handles,atomic one-process kill-on-close Job,no PATH. Observe original process/thread exit,pipe proof/EOF,Job emptiness and explicit handle closure. Collect original worker retirement before strict business parsing. Counts are observations,not assumed unique-process authority. Preserve all227 inputs/UNKNOWN;no independent reader/restart/production acceptance.
+- Covers: REQ-228
+
+### 2026-12-16T09:26:36+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T09:28:13+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T09:28:14+00:00 - role-planner
+
+- Detail: Planned TASK-228 REQ-228 requirements/acceptance matrix,Controlled Exploration B and six-file Implementation Quality Contract. Explicit Verify source pattern wording satisfies quality-field keyword gate; actual inspected227 query loop/failed sample/originalworker order unchanged. Full implementation update omits leading historical blank prefix to avoid known duplicate-prefix bug. Five native status/raw/PID-list samples,original lifecycle and actual local+primary observation;no Total assumption,no SCM/root/DPAPI,REQ227 pending. Approved frozen runtime and old UNKNOWN preserved. Same-agent executor.
+- Covers: REQ-228
+
+### 2026-12-16T09:28:16+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1132-20261216092815
+
+### 2026-12-16T09:28:17+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-228; ready_output=continuous-hardening-r1132-20261216092815
+
+### 2026-12-16T09:29:12+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1132-20261216092912 for TASK-228
+
+### 2026-12-16T09:29:13+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1132-20261216092913: agent owns TASK-228
+
+### 2026-12-16T09:29:14+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1132-20261216092914 for TASK-228
+
+### 2026-12-16T10:14:07+00:00 - role-implementer
+
+- Detail: Implemented TASK-228 REQ-228 six scoped privateQA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1132-20261216092815 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1132-20261216092914. SmallKernel32 ordinary-process probe/event+pipe/twoHANDLE_LIST+oneJOB_LIST/limit1/kill-on-close/originalProcessInformation;five status/error/return/raw48accounting and independentPIDlist samples beforeinterpretation,then originalprocess-thread-handle/Job/pipeclosure. Coordinator freezes19unchangednative/old227partial/localbuilder/image/SDK andpreservespre-nativevariants;worker closesoriginalscopebeforestrictdata parse. TypedJSONwaiting handlesCRLF andexacttypes. Localactualresultcomplete;remoteFAILED beforefirstRPC duewrongrun_rpc attribute,notprimaryacceptance. Three targeted docs,no productcode/corebuild changes. No oldtransportmonkeypatch/sourceguardrelaxation/227retry. Ordinarygatedpatches,hostinterception host-required,same-agent executor.
+- Covers: REQ-228
+
+### 2026-12-16T10:14:08+00:00 - role-validator
+
+- Detail: Validated TASK-228 REQ-228 source-only:pinnedMSVC14.36.32532 SDK10.0.22621.0 C++20W4WX/staticCRT/ABI48offset36,40,44/sourceimports/noSCM-DPAPI-WFP;checkedformat/lint/parse/build/7models originalexitsall0;onecompleteoutermodel/15corruptions refused;19nativeinputs/oldSDK/227partial evidence exact. fixture-only:original localcoordinator session80365exit0/log/resultcollected;NativeScopeComplete/6parenthandlesclosed/eventpipe4byteproof+EOF/process-threadexit0/finaloriginalJobPIDlist0after2polls. ParentinJobtrue;stagesinitial0,0,0;created1,1,0;attrsdeleted1,1,0;exitheld2,1,0;handlesclosed2,1,0 (total,active,limit-terminated);allqueryTRUE/error0/raw48independentlydecoded. Originalchild18472 andlatertransientJobmember8344 observed,no originalH/imageidentityforlatter/no savedPIDopen. Remoteonlycohorttask228-job-9acd5f4589 original14680exit1/logclosed;AttributeError transport.run_rpc beforefirstRPC,finallyclose/emptyguards{}.0RPC/0nativeprocess/0upload/0remoteprobedir,not6snapshotpass/no newnativeUNKNOWN. Alllocalcoordinatorsobserved;no currentunmonitoredtest. REQ228primarypending/REQ227notaccepted.
+- Covers: REQ-228
+
+### 2026-12-16T10:14:08+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-228 REQ-228 Implementation Quality Contract in same-agent review,no independentclearance. Considered obvious better alternative:smallordinarynativecountertraceversusanotherSYSTEMroot/serviceorreplacingTotal1withguessed2. NativeactualtraceidentifiesasecondtransientPID;notmerelyduplicatecounterinterpretation,andidentity/causeunconfirmed. Active-limit1 boundsconcurrency,nottotalmembership;mustretainoriginalJobuntilindependentPIDlistempty,notonlyleaderexit. OfficialTotalincludesfailedlimitassociations,observedterm0doesnotidentifyhelper. Localordinaryevent/pipe/parentalreadyinJob differsfrom227SystemDPAPI,parentcontextunrecordedthere;cannotretroactivelyacceptnonce/read/retirement. MissingactualcountersdiagnosedwithoutSCM/root effects. Newworker source/modelcollectsoriginalbeforebusinessparse butremoteexecutionnotreached. Wrongtransportmethodisrealcoordinatorbug;callable/signaturepreflightneededbeforeSSH. Preserveoriginalbuilder/source/localproof/failingcoordinatoranduseversionednewdriverreusingunchangedimage,notmutatingoldmoduleorweakeningfrozenhash. Guardmap0not6;no newremote nativeUNKNOWN,old217/227/72289/72296preserved. Namespacechangesonlyliteralprefix/mode,SDKunchanged;dictliteralstylewithunshadowedbuiltin andnarrowtrustedlocalexecannotation reviewed. No phase/production/independentreaderclaim.
+- Covers: REQ-228
+
+### 2026-12-16T10:14:09+00:00 - record-F
+
+- Detail: F-228-1: NewQA initiallint reported20C408dictconstructorstyle,2explicit-subprocess-check andSIM117. Builtindict unshadowed confirmedAST,onlyC408literal conversions applied,explicitcheckFalse preservesnativefailurelogs,nestedSFTPcontextscombined. Laternewtyped-JSONCRLFparsertest triggeredS102;onlytwoimmutabletrustedlocalfunctiondefinitions annotated,neverreceiveddata. Finalcheckedstrictbuild/7models pass. Allpre-nativebuilder/source/imagevariants retained beforelocalexecution;no nativefailureclaimfortheselintissues.
+- Covers: REQ-228
+
+### 2026-12-16T10:14:10+00:00 - record-F
+
+- Detail: F-228-2: Primaryonlycoordinatortask228-job-9acd5f4589 failedbeforefirstRPC:transportmoduleqa_task71_package exposesrpc,notrun_rpc. Original14680exit1/logclosed;beforeandfinallyguardcallsbothAttributeErroratlookup,no remotecommandexecuted;clientclose returned/guards{}.No input.json,remoteimage/probedir/nativeprocess/SCM/root creation andno newremote nativeUNKNOWN. Originalsource/generatedscripts/logs/partialJSON retained;canonical228sourceandlocalrecordremainimmutable. REQ228primaryobservationpending;newversionedcoordinatorwilluseactualrpc/callablepreflightandunchangedcompiled228image. No monkeypatch/rebindoldfacts.
+- Covers: REQ-228
+
+### 2026-12-16T10:14:10+00:00 - record-I
+
+- Detail: I-228: Learning:localactualCreatedTotal1/Active1 becomesTotal2/Active1 afteroriginalchildexits;PIDlistshowsdifferenttransientmember,thenemptyafter2polls. Thisisbothactualadditionalmembershipandcumulativecounterdata,notproofabouthelperidentityororiginalSystemDPAPI. KeeporiginalJobcapabilityuntilPIDlistempty;leaderexit/closedH notwholeJobretirement. RecordactualBool/error/rawbeforeassertion;falsequeriesmustnullnotfakezero. PinSDK/interpreter/image andcollectoriginalworkerbeforestrictbusinessparse;remoteordercurrentlysource/modelonly. PlainWindowsCRTJSONcanuseCRLF;typedexactJSONhandshakeavoidsrawlineendingassumptions. FrozenoldtransportAPIneededcallable/signaturepreflight,notcompileonlymodels. Separateoriginalbuilder/nativeinputs/localobservationfromnewcoordinatorversionwithoutrewritingoldsource/proof. ExplicitVerifysourcepatternwordingrequiredbyqualitykeywordgate;fullsectionupdateomittedleadingblankprefix,avoiding227largecopybug. No skillfileschanged orinstalled.
+- Covers: REQ-228
+
+## TASK228 partial ordinary Job accounting diagnosis (gate: partial)
+
+- Timestamp: 2026-12-16T10:14:11+00:00
+- Delivered: Smallnativeordinaryevent-pipeJobtrace/actuallocal5stages+knownscopeclosure/parsermodels/three docs;primarycoordinatorbugbeforeRPC preserved.19productnativeinputsunchanged
+- Verified: source-only:pinnedMSVCSDK/W4WX/ABI/format/lint/7models/15outercorruptions/frozenoldfacts. fixture-only:localoriginalexit0/Raw48statusalltrue/Total1to2/actualtransientsecondPID/finalPIDlist0after2polls/6parenthandles+pipe+originalprocess-threadJobclosed. Primaryoriginal14680exit1/logclosed/0RPC/0nativeprocess/0upload/0guards;notprimaryacceptance. No newremotenativeUNKNOWN,old227/217/protections preserved.
+- Next: Inspect exactseven docs+ledgerpaths/secrets/index andlocalcommitexplicitpartial,no privateQA/rawlogs/build stagedorpush. Then newscopedversionedcoordinatorcorrectsrpcAPI/callable-signaturepreflight,reusesimmutable228Cppimage/builder/localrecordwithseparatecurrentdriverhash,collectsprimarynormalprocessandouterJob/pins/6guardsbeforecompletingREQ228. Preservefailed228source/logs,no oldmodulemonkeypatch/hashrelaxation. REQ227independentSystemreadstillpending;do notquery/adopt/rerun/delete227service/cohort/PFroot/savedPID/117UNKNOWNprotections;retain217/72289/72296,no reboot.
+- Covers: REQ-228
+
+### Verification - TASK228 partial ordinary Job accounting diagnosis (gate: partial)
+
+- Timestamp: 2026-12-16T10:14:11+00:00
+- Verified: source-only:pinnedMSVCSDK/W4WX/ABI/format/lint/7models/15outercorruptions/frozenoldfacts. fixture-only:localoriginalexit0/Raw48statusalltrue/Total1to2/actualtransientsecondPID/finalPIDlist0after2polls/6parenthandles+pipe+originalprocess-threadJobclosed. Primaryoriginal14680exit1/logclosed/0RPC/0nativeprocess/0upload/0guards;notprimaryacceptance. No newremotenativeUNKNOWN,old227/217/protections preserved.
+- Covers: REQ-228
+
+### 2026-12-16T10:14:12+00:00 - checkpoint
+
+- Detail: TASK228 partial ordinary Job accounting diagnosis: Smallnativeordinaryevent-pipeJobtrace/actuallocal5stages+knownscopeclosure/parsermodels/three docs;primarycoordinatorbugbeforeRPC preserved.19productnativeinputsunchanged; verified: source-only:pinnedMSVCSDK/W4WX/ABI/format/lint/7models/15outercorruptions/frozenoldfacts. fixture-only:localoriginalexit0/Raw48statusalltrue/Total1to2/actualtransientsecondPID/finalPIDlist0after2polls/6parenthandles+pipe+originalprocess-threadJobclosed. Primaryoriginal14680exit1/logclosed/0RPC/0nativeprocess/0upload/0guards;notprimaryacceptance. No newremotenativeUNKNOWN,old227/217/protections preserved.; gate: partial
+- Covers: REQ-228
 

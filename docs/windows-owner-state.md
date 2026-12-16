@@ -1,5 +1,7 @@
 # Windows 持久所有者：状态存储接线决定
 
+TASK228 has [actual local Job-accounting observations](windows-owner-state.md#task228-local-job-observations-primary-run-still-pending), including a transient second member and known final resource closure. The primary coordinator failed before RPC; REQ-228 and independent-reader acceptance remain pending. Old UNKNOWN scopes stay protected.
+
 TASK227 is [partial: independent reader experiment](windows-owner-state.md#task227-independent-reader-experiment-remains-partial). Remote Job-accounting failure has no complete child/SCM retirement or nonce proof; retain the new service/cohort/117 protections as UNKNOWN. TASK226 remains separate accepted fixture evidence; no production activation or restart acceptance.
 
 TASK226 records [combined SYSTEM root and identity-file evidence](windows-owner-state.md#task226-combined-system-root-and-identity-file-fixture): actual protected native file/DPAPI/new-object read, restricted access and original resource retirement. Production service, separate-process/restart and recovery acceptance remain pending; historical UNKNOWN is preserved.
@@ -352,3 +354,30 @@ Immutable source places the error after the recorded child process/thread wait a
 The first preflight matcher also incorrectly prohibited the actor's established fresh-SCM process capture; it was narrowed to prohibit saved-PID opens in the new child helper, while retaining the unchanged actor's original service/token/image binding. A Windows separator mismatch in archive verification was corrected to compare archived bytes. These were review-helper defects, not weakened native acceptance. All test and diagnostic coordinators have observed exits; original remote uncertainties have this bounded recorded diagnosis, not a false cleanup receipt.
 
 Next: a separate small Job-accounting experiment, without creating an SCM service or protected directory, must record query status and actual counters before drawing a conclusion. Strengthen new test failure observation so malformed business data does not preempt collection of original worker/lifetime facts. REQ-227 remains pending until fresh, complete evidence; do not rebind or retry this cohort. Private QA inputs, source/image variants, raw logs and failure receipts stay ignored in the bundle artifacts and `build/task227-plan`; preserve the complete workspace.
+
+
+## TASK228: local Job observations, primary run still pending
+
+TASK228 / REQ-228 is partial. It adds a small ordinary-process experiment using one native image, a signaled event and anonymous pipe, with no SCM service, protected directory, DPAPI, WFP or data-file operation. Product code and all 19 native inputs remain unchanged. REQ-227 independent-reader acceptance is still pending; TASK227/217 UNKNOWN and old 72289/72296 protections are untouched.
+
+The probe captures the Boolean, error, return length and raw 48-byte basic accounting result before interpreting it. An independent PID-list query is captured at each stage. False queries have null raw/counter fields, not successful zeros. The original process/thread are waited before closing their handles, then the still-held original Job is sampled again. Complete resource evidence requires a successful final empty PID list, fixed pipe proof/EOF and explicit closes. No saved PID is opened.
+
+[Microsoft's basic accounting contract](https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_accounting_information) says cumulative TotalProcesses includes failed limit associations and describes ActiveProcesses reference/termination timing. This is not a unique-writer or ownership counter. The experiment records values; it does not weaken TASK227's frozen assertion or authorize recovery.
+
+The strict pinned SDK10.0.22621.0/MSVC C++20 /W4 /WX build, format/lint, seven parser tests, a complete outer-receipt model and 15 outer-receipt corruptions pass. The actual local coordinator exited 0. Its parent was already in a Job. All five accounting queries succeeded with error0:
+
+| Local phase | Total | Active | Limit-terminated | Assigned / listed |
+| --- | --- | --- | --- | --- |
+| initial | 0 | 0 | 0 | 0 / 0 |
+| created | 1 | 1 | 0 | 1 / 1 |
+| attributes-deleted | 1 | 1 | 0 | 1 / 1 |
+| exit-held | 2 | 1 | 0 | 1 / 1 |
+| handles-closed | 2 | 1 | 0 | 1 / 1 |
+
+The original child PID was 18472. After it exited, PID-list samples showed another transient member, 8344; no original handle or executable identity was acquired for that member, so its program and reason are unconfirmed. These observations show an additional member, not merely a guessed counter error. Active-process limit1 constrains simultaneous membership, not lifetime cumulative membership. The final PID-list query reported assigned/listed0 after 2 polls; the original Job and six owned parent handles were closed, pipe proof/EOF observed, and process/thread exits were0. Do not use the recorded PIDs for later operations. This ordinary event/pipe workload is not SYSTEM DPAPI evidence and cannot retroactively complete TASK227.
+
+The intended primary run did not reach its first RPC. Original coordinator14680 exited1 with its log closed. It called the nonexistent transport.run_rpc; the previously successful coordinator uses transport.rpc. The Windows SSH client close returned in the finally path, and guards.json is empty. There was no remote native process, uploaded image, probe directory, service or protected root created, and no new remote native UNKNOWN protection scope. Zero guard snapshots is not a six-snapshot pass. The generated scripts and failing coordinator/log remain in task228-job-9acd5f4589.
+
+The new worker design collects original stdout EOF, process exit and owned outer-Job retirement before strict business-data parsing. Source/model evidence checks that order, but it has not yet run on the primary host. The fixed waiting frame uses typed JSON equality, allowing normal CRLF whitespace while rejecting wrong types/fields. Before any native run, original build/source variants were retained when review added explicit immutable dependency binding and this framing test. Lint-only failures and their fixes are separate from native execution; the narrowly annotated exec in the parser test loads two immutable local function definitions, never received data.
+
+Preserve the immutable TASK228 image/build/local audit and this failed coordinator. Next use a new versioned coordinator with the correct callable RPC binding and explicit original-builder/current-driver provenance, reusing the unchanged native image. Do not monkeypatch old transport modules, rewrite old observations, rerun TASK227 or relax its source guards. Primary observations and original worker/pin closure are still required before completing REQ-228. Raw QA sources, build variants and receipts stay ignored; preserve the complete workspace.

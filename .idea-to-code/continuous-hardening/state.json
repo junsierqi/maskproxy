@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T09:18:02+00:00",
+  "updated_at_utc": "2026-12-16T10:14:12+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1127-20261216084728",
-  "exploration_output_plan_revision": 1127,
-  "exploration_output_at_utc": "2026-12-16T08:47:28+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1132-20261216092815",
+  "exploration_output_plan_revision": 1132,
+  "exploration_output_at_utc": "2026-12-16T09:28:15+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1127-20261216084728",
-  "ready_task_output_plan_revision": 1127,
-  "ready_task_output_at_utc": "2026-12-16T08:47:28+00:00",
-  "current_focus": "MB4 diagnose actual native Job accounting and failure observer before independent reader acceptance",
-  "next_gate": "REQ227 partial: independent child proof/lifetime notaccepted;new227UNKNOWN quarantined;Jobcounters/error mustbeobservedwithoutanotherSCM/rootexperiment",
+  "ready_task_output_id": "continuous-hardening-r1132-20261216092815",
+  "ready_task_output_plan_revision": 1132,
+  "ready_task_output_at_utc": "2026-12-16T09:28:15+00:00",
+  "current_focus": "MB4 correct versioned ordinary Job coordinator and complete primary observations",
+  "next_gate": "REQ228partial:localobservationscomplete,primaryblockedbeforeRPC;REQ227pending/oldUNKNOWNprotected",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2707,6 +2707,18 @@
       "covers": [
         "REQ-227"
       ]
+    },
+    {
+      "name": "TASK228 partial ordinary Job accounting diagnosis",
+      "timestamp_utc": "2026-12-16T10:14:11+00:00",
+      "event_sequence": 4042,
+      "delivered": "Smallnativeordinaryevent-pipeJobtrace/actuallocal5stages+knownscopeclosure/parsermodels/three docs;primarycoordinatorbugbeforeRPC preserved.19productnativeinputsunchanged",
+      "verified": "source-only:pinnedMSVCSDK/W4WX/ABI/format/lint/7models/15outercorruptions/frozenoldfacts. fixture-only:localoriginalexit0/Raw48statusalltrue/Total1to2/actualtransientsecondPID/finalPIDlist0after2polls/6parenthandles+pipe+originalprocess-threadJobclosed. Primaryoriginal14680exit1/logclosed/0RPC/0nativeprocess/0upload/0guards;notprimaryacceptance. No newremotenativeUNKNOWN,old227/217/protections preserved.",
+      "next": "Inspect exactseven docs+ledgerpaths/secrets/index andlocalcommitexplicitpartial,no privateQA/rawlogs/build stagedorpush. Then newscopedversionedcoordinatorcorrectsrpcAPI/callable-signaturepreflight,reusesimmutable228Cppimage/builder/localrecordwithseparatecurrentdriverhash,collectsprimarynormalprocessandouterJob/pins/6guardsbeforecompletingREQ228. Preservefailed228source/logs,no oldmodulemonkeypatch/hashrelaxation. REQ227independentSystemreadstillpending;do notquery/adopt/rerun/delete227service/cohort/PFroot/savedPID/117UNKNOWNprotections;retain217/72289/72296,no reboot.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-228"
+      ]
     }
   ],
   "blocks": [
@@ -4328,10 +4340,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T08:46:37+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-228",
+      "description": "MB4 diagnose the evidenced REQ227 Job-accounting gap with a small native ordinary-process experiment: capture Boolean/error/returned length and raw48-byte basic accounting before assertions at initial, suspended-created, attributes-deleted, exit-held and process-handles-closed stages; capture PID-list membership independently. Same-image child,exact two inherited event/pipe handles,atomic one-process kill-on-close Job,no PATH. Observe original process/thread exit,pipe proof/EOF,Job emptiness and explicit handle closure. Collect original worker retirement before strict business parsing. Counts are observations,not assumed unique-process authority. Preserve all227 inputs/UNKNOWN;no independent reader/restart/production acceptance.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T09:26:32+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1127,
-  "event_sequence": 4028,
+  "plan_revision": 1132,
+  "event_sequence": 4043,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7666,6 +7685,16 @@
           "REQ-227"
         ],
         "plan_revision": 1127
+      },
+      {
+        "timestamp_utc": "2026-12-16T09:28:14+00:00",
+        "event_sequence": 4032,
+        "role": "planner",
+        "evidence": "Planned TASK-228 REQ-228 requirements/acceptance matrix,Controlled Exploration B and six-file Implementation Quality Contract. Explicit Verify source pattern wording satisfies quality-field keyword gate; actual inspected227 query loop/failed sample/originalworker order unchanged. Full implementation update omits leading historical blank prefix to avoid known duplicate-prefix bug. Five native status/raw/PID-list samples,original lifecycle and actual local+primary observation;no Total assumption,no SCM/root/DPAPI,REQ227 pending. Approved frozen runtime and old UNKNOWN preserved. Same-agent executor.",
+        "covers": [
+          "REQ-228"
+        ],
+        "plan_revision": 1132
       }
     ],
     "implementer": [
@@ -10179,6 +10208,16 @@
           "REQ-227"
         ],
         "plan_revision": 1127
+      },
+      {
+        "timestamp_utc": "2026-12-16T10:14:07+00:00",
+        "event_sequence": 4039,
+        "role": "implementer",
+        "evidence": "Implemented TASK-228 REQ-228 six scoped privateQA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1132-20261216092815 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1132-20261216092914. SmallKernel32 ordinary-process probe/event+pipe/twoHANDLE_LIST+oneJOB_LIST/limit1/kill-on-close/originalProcessInformation;five status/error/return/raw48accounting and independentPIDlist samples beforeinterpretation,then originalprocess-thread-handle/Job/pipeclosure. Coordinator freezes19unchangednative/old227partial/localbuilder/image/SDK andpreservespre-nativevariants;worker closesoriginalscopebeforestrictdata parse. TypedJSONwaiting handlesCRLF andexacttypes. Localactualresultcomplete;remoteFAILED beforefirstRPC duewrongrun_rpc attribute,notprimaryacceptance. Three targeted docs,no productcode/corebuild changes. No oldtransportmonkeypatch/sourceguardrelaxation/227retry. Ordinarygatedpatches,hostinterception host-required,same-agent executor.",
+        "covers": [
+          "REQ-228"
+        ],
+        "plan_revision": 1132
       }
     ],
     "validator": [
@@ -12481,6 +12520,16 @@
           "REQ-227"
         ],
         "plan_revision": 1127
+      },
+      {
+        "timestamp_utc": "2026-12-16T10:14:08+00:00",
+        "event_sequence": 4040,
+        "role": "validator",
+        "evidence": "Validated TASK-228 REQ-228 source-only:pinnedMSVC14.36.32532 SDK10.0.22621.0 C++20W4WX/staticCRT/ABI48offset36,40,44/sourceimports/noSCM-DPAPI-WFP;checkedformat/lint/parse/build/7models originalexitsall0;onecompleteoutermodel/15corruptions refused;19nativeinputs/oldSDK/227partial evidence exact. fixture-only:original localcoordinator session80365exit0/log/resultcollected;NativeScopeComplete/6parenthandlesclosed/eventpipe4byteproof+EOF/process-threadexit0/finaloriginalJobPIDlist0after2polls. ParentinJobtrue;stagesinitial0,0,0;created1,1,0;attrsdeleted1,1,0;exitheld2,1,0;handlesclosed2,1,0 (total,active,limit-terminated);allqueryTRUE/error0/raw48independentlydecoded. Originalchild18472 andlatertransientJobmember8344 observed,no originalH/imageidentityforlatter/no savedPIDopen. Remoteonlycohorttask228-job-9acd5f4589 original14680exit1/logclosed;AttributeError transport.run_rpc beforefirstRPC,finallyclose/emptyguards{}.0RPC/0nativeprocess/0upload/0remoteprobedir,not6snapshotpass/no newnativeUNKNOWN. Alllocalcoordinatorsobserved;no currentunmonitoredtest. REQ228primarypending/REQ227notaccepted.",
+        "covers": [
+          "REQ-228"
+        ],
+        "plan_revision": 1132
       }
     ],
     "reviewer": [
@@ -14753,6 +14802,16 @@
           "REQ-227"
         ],
         "plan_revision": 1127
+      },
+      {
+        "timestamp_utc": "2026-12-16T10:14:08+00:00",
+        "event_sequence": 4041,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-228 REQ-228 Implementation Quality Contract in same-agent review,no independentclearance. Considered obvious better alternative:smallordinarynativecountertraceversusanotherSYSTEMroot/serviceorreplacingTotal1withguessed2. NativeactualtraceidentifiesasecondtransientPID;notmerelyduplicatecounterinterpretation,andidentity/causeunconfirmed. Active-limit1 boundsconcurrency,nottotalmembership;mustretainoriginalJobuntilindependentPIDlistempty,notonlyleaderexit. OfficialTotalincludesfailedlimitassociations,observedterm0doesnotidentifyhelper. Localordinaryevent/pipe/parentalreadyinJob differsfrom227SystemDPAPI,parentcontextunrecordedthere;cannotretroactivelyacceptnonce/read/retirement. MissingactualcountersdiagnosedwithoutSCM/root effects. Newworker source/modelcollectsoriginalbeforebusinessparse butremoteexecutionnotreached. Wrongtransportmethodisrealcoordinatorbug;callable/signaturepreflightneededbeforeSSH. Preserveoriginalbuilder/source/localproof/failingcoordinatoranduseversionednewdriverreusingunchangedimage,notmutatingoldmoduleorweakeningfrozenhash. Guardmap0not6;no newremote nativeUNKNOWN,old217/227/72289/72296preserved. Namespacechangesonlyliteralprefix/mode,SDKunchanged;dictliteralstylewithunshadowedbuiltin andnarrowtrustedlocalexecannotation reviewed. No phase/production/independentreaderclaim.",
+        "covers": [
+          "REQ-228"
+        ],
+        "plan_revision": 1132
       }
     ],
     "closer": []
@@ -14760,22 +14819,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4018,
+  "exploration_output_event_sequence": 4033,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4019,
+  "ready_task_output_event_sequence": 4034,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1053-20261215220628",
-      "timestamp_utc": "2026-12-15T22:06:28+00:00",
-      "plan_revision": 1053,
-      "event_sequence": 3737,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-211"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1057-20261215223902",
       "timestamp_utc": "2026-12-15T22:39:02+00:00",
@@ -14984,15 +15032,26 @@
         "TASK-227"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1132-20261216092815",
+      "timestamp_utc": "2026-12-16T09:28:15+00:00",
+      "plan_revision": 1132,
+      "event_sequence": 4034,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-228"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-227",
-  "current_task_entered_at_utc": "2026-12-16T08:47:29+00:00",
-  "current_task_event_sequence": 4020,
-  "current_task_ready_output_id": "continuous-hardening-r1127-20261216084728",
+  "current_task_id": "TASK-228",
+  "current_task_entered_at_utc": "2026-12-16T09:28:17+00:00",
+  "current_task_event_sequence": 4035,
+  "current_task_ready_output_id": "continuous-hardening-r1132-20261216092815",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-16T09:14:08+00:00",
-  "current_task_closure_event_sequence": 4028,
+  "current_task_closed_at_utc": "2026-12-16T10:14:12+00:00",
+  "current_task_closure_event_sequence": 4043,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -17293,33 +17352,35 @@
       "event_sequence": 4028,
       "entry_event_sequence": 4020,
       "ready_task_output_id": "continuous-hardening-r1127-20261216084728"
+    },
+    {
+      "task_id": "TASK-228",
+      "status": "partial",
+      "reason": "checkpoint TASK228 partial ordinary Job accounting diagnosis: Smallnativeordinaryevent-pipeJobtrace/actuallocal5stages+knownscopeclosure/parsermodels/three docs;primarycoordinatorbugbeforeRPC preserved.19productnativeinputsunchanged",
+      "next": "Inspect exactseven docs+ledgerpaths/secrets/index andlocalcommitexplicitpartial,no privateQA/rawlogs/build stagedorpush. Then newscopedversionedcoordinatorcorrectsrpcAPI/callable-signaturepreflight,reusesimmutable228Cppimage/builder/localrecordwithseparatecurrentdriverhash,collectsprimarynormalprocessandouterJob/pins/6guardsbeforecompletingREQ228. Preservefailed228source/logs,no oldmodulemonkeypatch/hashrelaxation. REQ227independentSystemreadstillpending;do notquery/adopt/rerun/delete227service/cohort/PFroot/savedPID/117UNKNOWNprotections;retain217/72289/72296,no reboot.",
+      "timestamp_utc": "2026-12-16T10:14:12+00:00",
+      "event_sequence": 4043,
+      "entry_event_sequence": 4035,
+      "ready_task_output_id": "continuous-hardening-r1132-20261216092815"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1127-20261216084810",
-  "pre_edit_plan_revision": 1127,
-  "pre_edit_at_utc": "2026-12-16T08:48:10+00:00",
-  "pre_edit_event_sequence": 4023,
-  "pre_edit_task_id": "TASK-227",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1132-20261216092914",
+  "pre_edit_plan_revision": 1132,
+  "pre_edit_at_utc": "2026-12-16T09:29:14+00:00",
+  "pre_edit_event_sequence": 4038,
+  "pre_edit_task_id": "TASK-228",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task227_service_identity.py",
-    ".idea-to-code/continuous-hardening/artifacts/task227-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task227-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task227-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task227-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task227-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task227-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task228_job_accounting.py",
+    ".idea-to-code/continuous-hardening/artifacts/task228-job-accounting.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task228-native-cmake.txt",
     "docs/windows-owner-state.md",
-    "docs/windows-service-storage.md",
     "docs/windows-persistent-owner.md",
-    "docs/windows-service-entry.md",
-    "docs/development.md",
-    "docs/security.md",
-    "docs/repository-layout.md"
+    "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1127-20261216084728",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1127-20261216084728",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1132-20261216092815",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1132-20261216092815",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -25579,6 +25640,25 @@
       "plan_revision": 1127,
       "event_sequence": 4023,
       "at_utc": "2026-12-16T08:48:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1132-20261216092914",
+      "task_id": "TASK-228",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task228_job_accounting.py",
+        ".idea-to-code/continuous-hardening/artifacts/task228-job-accounting.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task228-native-cmake.txt",
+        "docs/windows-owner-state.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1132-20261216092815",
+      "exploration_output_id": "continuous-hardening-explore-r1132-20261216092815",
+      "visible_output_id": "continuous-hardening-visible-r1132-20261216092912",
+      "plan_revision": 1132,
+      "event_sequence": 4038,
+      "at_utc": "2026-12-16T09:29:14+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -33432,6 +33512,24 @@
       "exploration_output_id": "continuous-hardening-explore-r1127-20261216084728",
       "event_sequence": 4022,
       "acquired_at_utc": "2026-12-16T08:48:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1132-20261216092913",
+      "owner": "agent",
+      "task_id": "TASK-228",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task228_job_accounting.py",
+        ".idea-to-code/continuous-hardening/artifacts/task228-job-accounting.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task228-native-cmake.txt",
+        "docs/windows-owner-state.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1132,
+      "ready_task_output_id": "continuous-hardening-r1132-20261216092815",
+      "exploration_output_id": "continuous-hardening-explore-r1132-20261216092815",
+      "event_sequence": 4037,
+      "acquired_at_utc": "2026-12-16T09:29:13+00:00"
     }
   ],
   "delegation_records": [
@@ -35020,6 +35118,16 @@
       "plan_revision": 1122,
       "event_sequence": 4014,
       "recorded_at_utc": "2026-12-16T08:46:36+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1127-20261216092631",
+      "classification": "new-related-scope",
+      "summary": "TASK228 observe native Job accounting without SCM",
+      "rationale": "REQ227 remains partial. Its failure did not capture the accounting query status or actual counters. Need a small ordinary-process measurement before another SYSTEM/root experiment. Preserve the failed227 service/cohort/pins as UNKNOWN.",
+      "action": "Standalone same-image native child with atomic Job list and two inherited pipe/event handles. Record accounting status/raw bytes/PID list at five stages, original process/thread/Job closure. Local and primary Windows user context only; no SCM,protected-root creation or DPAPI.",
+      "plan_revision": 1127,
+      "event_sequence": 4029,
+      "recorded_at_utc": "2026-12-16T09:26:31+00:00"
     }
   ],
   "scope_override_records": [
@@ -35935,7 +36043,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1127-20261216084808",
+  "visible_output_id": "continuous-hardening-visible-r1132-20261216092912",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -39632,6 +39740,20 @@
       "at_utc": "2026-12-16T08:48:08+00:00",
       "assistant_body_sha256": "00eb7e47d37aa35d65a9979c81061557b8358da434cefc5d4459bccc84b1b19e",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1132-20261216092912",
+      "task_id": "TASK-228",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1132-20261216092815",
+      "exploration_output_id": "continuous-hardening-explore-r1132-20261216092815",
+      "plan_revision": 1132,
+      "event_sequence": 4036,
+      "at_utc": "2026-12-16T09:29:12+00:00",
+      "assistant_body_sha256": "d3ef3e1e1161b230d64670fb083c1bbd7f1a85d2d15eafb8437a5084ebbc3084",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -39939,9 +40061,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T08:47:27+00:00",
-  "master_backlog_plan_revision": 1127,
-  "master_backlog_event_sequence": 4017,
+  "master_backlog_synced_at_utc": "2026-12-16T09:28:13+00:00",
+  "master_backlog_plan_revision": 1132,
+  "master_backlog_event_sequence": 4031,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -42350,6 +42472,39 @@
         "REQ-227"
       ],
       "plan_revision": 1127
+    },
+    {
+      "timestamp_utc": "2026-12-16T10:14:09+00:00",
+      "id": "F-228-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "NewQA initiallint reported20C408dictconstructorstyle,2explicit-subprocess-check andSIM117. Builtindict unshadowed confirmedAST,onlyC408literal conversions applied,explicitcheckFalse preservesnativefailurelogs,nestedSFTPcontextscombined. Laternewtyped-JSONCRLFparsertest triggeredS102;onlytwoimmutabletrustedlocalfunctiondefinitions annotated,neverreceiveddata. Finalcheckedstrictbuild/7models pass. Allpre-nativebuilder/source/imagevariants retained beforelocalexecution;no nativefailureclaimfortheselintissues.",
+      "covers": [
+        "REQ-228"
+      ],
+      "plan_revision": 1132
+    },
+    {
+      "timestamp_utc": "2026-12-16T10:14:10+00:00",
+      "id": "F-228-2",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Primaryonlycoordinatortask228-job-9acd5f4589 failedbeforefirstRPC:transportmoduleqa_task71_package exposesrpc,notrun_rpc. Original14680exit1/logclosed;beforeandfinallyguardcallsbothAttributeErroratlookup,no remotecommandexecuted;clientclose returned/guards{}.No input.json,remoteimage/probedir/nativeprocess/SCM/root creation andno newremote nativeUNKNOWN. Originalsource/generatedscripts/logs/partialJSON retained;canonical228sourceandlocalrecordremainimmutable. REQ228primaryobservationpending;newversionedcoordinatorwilluseactualrpc/callablepreflightandunchangedcompiled228image. No monkeypatch/rebindoldfacts.",
+      "covers": [
+        "REQ-228"
+      ],
+      "plan_revision": 1132
+    },
+    {
+      "timestamp_utc": "2026-12-16T10:14:10+00:00",
+      "id": "I-228",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning:localactualCreatedTotal1/Active1 becomesTotal2/Active1 afteroriginalchildexits;PIDlistshowsdifferenttransientmember,thenemptyafter2polls. Thisisbothactualadditionalmembershipandcumulativecounterdata,notproofabouthelperidentityororiginalSystemDPAPI. KeeporiginalJobcapabilityuntilPIDlistempty;leaderexit/closedH notwholeJobretirement. RecordactualBool/error/rawbeforeassertion;falsequeriesmustnullnotfakezero. PinSDK/interpreter/image andcollectoriginalworkerbeforestrictbusinessparse;remoteordercurrentlysource/modelonly. PlainWindowsCRTJSONcanuseCRLF;typedexactJSONhandshakeavoidsrawlineendingassumptions. FrozenoldtransportAPIneededcallable/signaturepreflight,notcompileonlymodels. Separateoriginalbuilder/nativeinputs/localobservationfromnewcoordinatorversionwithoutrewritingoldsource/proof. ExplicitVerifysourcepatternwordingrequiredbyqualitykeywordgate;fullsectionupdateomittedleadingblankprefix,avoiding227largecopybug. No skillfileschanged orinstalled.",
+      "covers": [
+        "REQ-228"
+      ],
+      "plan_revision": 1132
     }
   ],
   "pending_plan_update_sections": [],
@@ -42887,8 +43042,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "dc9d9ddc3ad905a03a8932175faa21b29c493ed2ee4565e6027f2b6a39076bd5",
-  "ready_task_output_plan_fingerprint": "dc9d9ddc3ad905a03a8932175faa21b29c493ed2ee4565e6027f2b6a39076bd5",
+  "exploration_output_plan_fingerprint": "0b4ed6e6a7000af67092cfef906ed07f9f310bc0f315d1fe7bcb34831ea97ed8",
+  "ready_task_output_plan_fingerprint": "0b4ed6e6a7000af67092cfef906ed07f9f310bc0f315d1fe7bcb34831ea97ed8",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

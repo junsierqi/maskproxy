@@ -1,5 +1,7 @@
 # Windows 持久所有者、权限与恢复架构
 
+TASK228 has [actual local Job-accounting observations](windows-owner-state.md#task228-local-job-observations-primary-run-still-pending), including a transient second member and known final resource closure. The primary coordinator failed before RPC; REQ-228 and independent-reader acceptance remain pending. Old UNKNOWN scopes stay protected.
+
 TASK227 is [partial: independent reader experiment](windows-owner-state.md#task227-independent-reader-experiment-remains-partial). Remote Job-accounting failure has no complete child/SCM retirement or nonce proof; retain the new service/cohort/117 protections as UNKNOWN. TASK226 remains separate accepted fixture evidence; no production activation or restart acceptance.
 
 TASK226 records [combined SYSTEM root and identity-file evidence](windows-owner-state.md#task226-combined-system-root-and-identity-file-fixture): actual protected native file/DPAPI/new-object read, restricted access and original resource retirement. Production service, separate-process/restart and recovery acceptance remain pending; historical UNKNOWN is preserved.
