@@ -1148,3 +1148,96 @@ inherited-file refusal and restricted-client access. Then compose the admitted
 OS ancestors and authenticated release/MSI/original-service context before any
 protected state creation. Journal/IPC, fault/rollback/crash/replay, full clients
 and master remaining requirements stay open.
+
+## TASK251 actual SYSTEM protected image object gate
+
+TASK251 accepts a new isolated SYSTEM fixture for the exact TASK249 image reader
+and TASK250 file-aware security gate. Production native context42 remains
+byte-exact. Nine new private QA sources reuse the accepted TASK237 original
+service/storage/independent-reader owner, with a new service name, private
+cohort and protected anchor. No historical executed source or UNKNOWN resource
+was rebound. This is component fixture evidence, not production installation,
+authenticated release, PE validation or permission to initialize storage.
+
+The new688-byte version4 proof retains the original76 DWORD fields/four24-byte
+object IDs and appends72 DWORDs: eight eight-word case records plus eight
+aggregate fields. Each case records native result, actual descriptor queries,
+hash calls, bytes read, image HANDLE closes, descriptor frees, record publication
+and explicit owner close. Fields are saved before policy assertions; a failure
+does not trigger guessed cleanup. Separate deletion slots verify original
+file IDs; only the fixture's fresh objects may be removed.
+
+The actual primary SYSTEM/no-thread-token run passed all eight cases:
+
+| Case | Result | SD queries/frees | Hash calls/bytes | Image HANDLE closes |
+| --- | --- | --- | --- | --- |
+| Protected SYSTEM/Admin directory and plain file | 0; record published | 2/2 | 1/3 | 1 |
+| Wrong digest | 13; refused | 2/2 | 1/3 | 1 |
+| Inherited file ACEs | 5; refused | 2/2 | 0/0 | 1 |
+| Wrong file ACL | 5; refused | 2/2 | 0/0 | 1 |
+| Wrong directory ACL | 5; refused before image open | 1/1 | 0/0 | 0 |
+| Hardlink | 13; refused | 1/1 | 0/0 | 1 |
+| Missing image | 2; refused | 1/1 | 0/0 | 0 |
+| Directory as image | 5 on this host; refused | 1/1 | 0/0 | 0 |
+
+The fixed independent SHA256/abc vector exercises actual bytes and descriptor
+ordering; it is not an executable or authenticated release claim. Production
+code still takes only a held original directory and trusted digest. QA hardlink
+setup uses the supported CreateHardLinkW API after a bounded original-HANDLE
+final-path query and fixed private251 prefix/hex/Image5 checks; deletion remains
+relative to original directories and checks original IDs. The initial attempt
+to use nonexistent SDK FILE_LINK_INFO/FileLinkInfo failed compilation and its
+source/build/logs remain preserved. No product API/policy or cap was relaxed.
+See Microsoft's [file information classes](https://learn.microsoft.com/en-us/windows/win32/api/minwinbase/ne-minwinbase-file_info_by_handle_class)
+and [CreateHardLinkW](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-createhardlinkw).
+
+The restricted actor acquires the original Image0 directory before restricted
+impersonation, then makes two NtCreateFile-relative image read/write attempts;
+both deny5. Thus these two results do not rely on an ancestor-path denial.
+The original twelve storage probes also deny5. Revert/no-thread checks and
+original image-parent close complete before control I/O continues. All eight
+product owners close, freeing12 queried descriptors and closing5 image HANDLEs;
+five construction descriptors and24 QA HANDLEs retire. Nine created directory
+entries and seven file entries (including the hardlink alias) have16 known
+removals before the original anchor's retirement.
+
+Strict pinned MSVC14.36.32532/SDK10.0.22621.0 C++20 /W4 /WX/static CRT builds pass:
+actor169472 and storage208384 bytes remain within the original262144-byte
+per-image cap; the aggregate three-image cap/deadlines/reserve remain unchanged.
+Local format/lint and12 tests pass, including the actual generated worker's
+stdlib imports/decoder and raw-before-parse/release ordering. The initial model
+version3 mismatch was corrected to actual producer/parser version4; that
+failure, the pre-build receipt-field failure and all local logs remain distinct.
+
+Original local coordinator31052 failed importing paramiko before main/context
+read/cohort creation, with no SSH/RPC/upload/native operation. Its exit1 and
+closed original log are retained. Diagnosis showed Node's subprocess lacked
+the user-site dependency path used by the successful local checks. A private
+explicit bootstrap adds that same existing local dependency directory; no
+installation, PATH fallback or host-key-policy change occurs. The exact
+coordinator interpreter/home and dependency import were checked before using
+stdin-only contexts. This did not rebind an executed remote cohort.
+
+The first actual remote cohort is task251-storage-4727e886df. Original
+coordinator3412 exits0 and its log closes. The original native actor reports
+known service/process/thread/SCM retirement and all three outer Jobs plus the
+independent reader's child Job close before117 reverse-order pins; all six old
+protection snapshots match. The raw actor stream is written in two chunks
+before parsing/child release, fsynced, closed and hash-read back. Its3481 bytes
+download identically, with four raw frames matching the accepted receipt.
+There are172 rejected mutations of these actual image/access/resource/log/Job
+receipts; generated-decoder tests use actual stdlib imports, not injected
+convenience globals. Exact42/142/SDK96/package98 and historical sources match.
+
+Private sources/build receipts/audit/raw output remain under the active bundle's
+artifacts and build/task251-plan. Executable builds and raw evidence are not Git
+content. The old failed native build, pre-remote build and superseded receipt
+are retained; original command/session results and logs have been observed.
+No old SCM/WFP/UNKNOWN context was adopted or cleaned, no reboot or push occurred.
+
+Next inspect the existing fixed-directory, service-command and release-digest
+contracts, then compose production original OS image ancestors, authenticated
+release/package and MSI/original-service authority before protected state
+creation. This fixture does not cover native release faults, continuous ACL
+changes, rollback/write/flush failure, crash/replay, IPC/journal or full clients.
+The remaining master requirements stay open.

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual SYSTEM protected image admission and production composition
-- Next gate: REQ250 file-aware object gate source/fixtures accepted;actualSYSTEMpositive andfullinitializer/recovery/product scope open
+- Current focus: MB4 production image ancestor and initializer composition
+- Next gate: REQ251 actualSYSTEMobject gate fixture accepted;productionauthority/releasefault/crash/fullproductopen
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned revised TASK-250 REQ-250 implementation plan requirements acceptance matrix/Implementation Quality Contract basedonD2502actual4rawSDdiagnosis:fileGetKernelomits0x10inheritedmarker retainedbyGetSecurityInfo. Preservefileprofilezero-flags,selectcorrectfile-awareAPI ratherthanmaskdifference. Same7files42context,explicitpreownednativeSDowner/onceLocalFree/error+nonnullUNKNOWN/8192acceptedlengthnotallocationbound;privatechildDirSD-fileSD-beforehash. installation_image_security_test.cpp actualsemanticmarkerregression/nativeallocationretirement/14CTest/newbuild;firsttwofailuresfrozen/old39snapshot/frozen142. SYSTEMpositive/OSancestor/packageauthoritystillnext,no newproductdecision. | REQ-250 |
-| Implementer | Implemented final TASK-250 REQ-250 installation_image_security.hpp/.cpp/_test.cpp/CMake+three docs under refreshed READY_TASK_OUTPUT_ID continuous-hardening-r1224-20261216191825 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1224-20261216191857. InitialGetKernel choice correctedafteractualsavedSDdifference;file-aware GetSecurityInfo nativeSDowner/preownedoutput/onceFree-UNKNOWN/8192acceptedlength notallocationcap. Private249wrapper enforcesactualDirSD-beforeopen/FileSD-beforehash/IDs/child-before-SDclose. Strictprofilesunchanged. First4failurecontexts preserved/new42finalinputs/old39snapshot38unchanged;hostunlinked. | REQ-250 |
-| Validator | Validated TASK-250 REQ-250 source-only and fixture-only using final_checks.py/review.py actual14CTest0/2.24s/strictMSVC14.36.32532SDK10.0.22621 C++20W4WXstaticbuild0/format. source-only42finalinputs exact/39oldarchived38unchanged/source142SDK96pkg98exact/callorder/no namedquery-repairprivilege-codeexecute. fixture-only71nativeSDmodels73fixturefrees/twoactualcrossqueries/inheritedmarker0x10preserved/nineactualrefusals/fourqueryallocationfrees/fourfixtureHANDLEcloses/hash0actualbadDir. Correctedactualpost-set10928descriptor rejected1338 with8KiBcapunchanged;repeated601ACEinput12052->observable128 earlierfixtureassumption diagnosednotproductbug. Fourfailures/source-buildlogs frozen;firstrawmissing thenfull4rawSDs saved beforeassertion. Old13pass/newimage1314+oldobject1314SKIPs explicit. Original18186exit0/finalnative17028exit0 andall13920-2291-66269-66173failures/59224-82158preservers observed/logsclosed. No SYSTEMpositive orreleasefault/nativeSCM acceptance claimed. | REQ-250 |
-| Reviewer | Reviewed TASK-250 REQ-250 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative basedonrealSDs: usefile-awareGetSecurityInfo plusminimalfile-specificallocationowner,notmaskINHERITEDflagorrelaxstrictpolicy/genericframework. InitialGetKernel losesfile0x10;properactualregressionrequiresrightmarker/otherACEdataagreement. Actualstoredsizeprecondition fixesduplicateACEfixture12052->128;distinctsyntheticSIDs yield10928andreal1338refusal,8KiBacceptance notallocationpromise. Queryfacts vsfreeoutcomes separate/privatechildren/callorder/oncecloseUNKNOWN/sourceguards verified.71models+actualbadSDquery/hash0/nativefrees/14CTest pass;SYSTEMpositive/OSancestor/package/SystemMSI-serviceauthority/faultrelease unverified next. All4failures preservednotretroaccepted,old39snapshot/new42/frozen142 exact/hostunlinked/legacyUNKNOWN unchanged. No remoteSCM/reboot/push ornewuserfeature. | REQ-250 |
+| Planner | Planned TASK-251 REQ-251 MB4 actualSYSTEMcomponent acceptance requirements acceptance matrix/controlled no-fork and Implementation Quality Contract. NineprivateQA/three docs; frozen42context plus142/SDK96/pkg98. task237 native original SYSTEM/SCM/child owner andtask245 rawlog inspected; eight imagecases/688v4 wire/heldparent restricted relativeopens,exact20productcodeheaders. qa_task251_image_system.py --self-test/CMake strictbuild/native receipt negatives/originalgraph,capsunchanged. No productionauth/releasefault/crash/fullclients scope. | REQ-251 |
+| Implementer | Implemented TASK-251 REQ-251 nineprivateQA/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1228-20261216194659 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1228-20261216194728. Fresh251 cloneofmature237owner/688v4wire/eightisolatedSystemAdmin imagecases exact249250/heldparent-relative restrictedopens/preowned deletion slots/originalIDs. RawLog preopen/chunks-before-policy/fsync-close-readback beforechildclose/parse;20productcompiled/native42frozen. CorrectedQA SDKhardlinkAPI/modelversion/receiptfield;explicitsame dependency bootstrap addressesbeforemainimport-onlyfailure. Everyoriginalfailure/build/log retained;no oldcontextrebind/productedit/privilegechange. | REQ-251 |
+| Validator | Validated TASK-251 REQ-251 source-only exact42/142/SDK96/pkg98/historicalQA/strictMSVC14.36.32532SDK10.0.22621C++20W4WXstaticbuild/format/lint/generatedactualimports/raworder/oldcaps. fixture-only12localtests/onefreshprimarySYSTEM/noThreadactual8cases/14deny5 including2heldparentNt-relative readwrite/12queriedSDfrees5imagecloses/5constructionfrees24QAcloses16removals. Original3412exit0/logclosed;raw3481bytes2writes/fourframes/fsync-close-hash-readback/downloadexact;wholeoriginalSCMprocess/thread/3outerJobs/childJob before117pins6oldmaps. actual_review.py172actualreceiptmutationsreject. Original31052import-onlyexit1/logclosed/zeroSSH-RPC-native;firstactualcohort4727e886df separate/no rebind. Otherlocalcompiler/model/preflightfailures observed/preserved. No authenticatedrelease/productioninitializer/releasefault/crash/fullclient proof. | REQ-251 |
+| Reviewer | Reviewed TASK-251 REQ-251 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative:smallQAextensionofaccepted237originalowner ratherthannewserviceframework oroldcohortreplay;exact product42unmodified. Relativefileprobes useheldoriginalimageparent,soancestorpathdenialcannotexplainnew2results. Actual688v4 producer/parser plusstrictcasequery/hash/free/closecounts,knownoriginalIDcleanup/nativegraph/raw-before-policy and172actualrefusals supportboundedSYSTEMcomponentonly. WrongSDnohash/inheritedmarkerpreserved/abcindependentnotreleasePEauth. FixedbadQA API/version/receiptkey;import-onlydependencydiagnosis usesexplicitexistingpath/no installorPATHfallback. AlloldUNKNOWN/failuresraws/caps/historypreserved;prodOSancestor/release/package/MSI-servicefreshstatecomposition/faultcrash/IPC/fullclients pending. | REQ-251 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23272,4 +23272,106 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK250 accept inactive file-aware image object gate: Explicitimagefile-directorySDprofiles/nativefile-awarequeryowners/private249SD-before-content wrapper+CMake/three docs;new42context; verified: source-only finalstrictC++20MSVC14.36.32532SDK10.0.22621staticW4WX/format/native42snapshot/old39archive38unchanged/source142SDK96pkg98exact/callorder/onceFreeUNKNOWN/no policyrelax. fixture-only14CTest0/2.24s/71SDmodels73fixturefrees/twoactualquerypairs/oneinheritedmarkerdiff/fourproduct-queryfrees/nineactualrefusals/fouroriginalHANDLEcloses/hash0badDir. Actual10928descriptorrefuses1338/8192limitunchanged;duplicateACEfixture12052->128 diagnosed. Fourfailedbuilds/source/raws retained/notretroaccepted. Old13pass andobject-image1314SKIPs explicit. Alloriginalcoordinatorsobserved/logsclosed/no remoteSCM. ActualSYSTEMpositive/releasefault/OSancestor/package-initializerauthority unverified.; gate: pass
 - Covers: REQ-250
+
+### 2026-12-16T19:46:52+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1224-20261216194651: new-related-scope TASK251 MB4 actual SYSTEM image object gate acceptance
+
+### 2026-12-16T19:46:52+00:00 - requirement-add
+
+- Detail: REQ-251: MB4 REQ249250 actualSYSTEM acceptance: execute exact frozen42 installation image reader/security gate on fresh isolated protected System/Admin directory/file objects under original SYSTEM primary/no-thread identity. Eight native cases: positive, wrong digest, inherited file ACE, wrong file ACL, wrong directory ACL, hardlink, missing file, directory-as-image. Record actual per-case error/query/hash/bytes/handle/SD frees and known explicit owner closure before original SCM/Job/pins release; add restricted actor relative-file read/write denials using held original image parent. Preserve old fixture caps, raw-before-parse output, old guards/UNKNOWN and native42/source142/SDK96/pkg98. QA abc digest is an independent known vector, not authenticated release/PE proof. Failure bounded UNKNOWN; OSancestor/release/package initializer composition, native releasefault/crash/fullclient remain open.
+- Covers: REQ-251
+
+### 2026-12-16T19:46:56+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T19:46:58+00:00 - role-planner
+
+- Detail: Planned TASK-251 REQ-251 MB4 actualSYSTEMcomponent acceptance requirements acceptance matrix/controlled no-fork and Implementation Quality Contract. NineprivateQA/three docs; frozen42context plus142/SDK96/pkg98. task237 native original SYSTEM/SCM/child owner andtask245 rawlog inspected; eight imagecases/688v4 wire/heldparent restricted relativeopens,exact20productcodeheaders. qa_task251_image_system.py --self-test/CMake strictbuild/native receipt negatives/originalgraph,capsunchanged. No productionauth/releasefault/crash/fullclients scope.
+- Covers: REQ-251
+
+### 2026-12-16T19:46:59+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1228-20261216194659
+
+### 2026-12-16T19:47:01+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-251; ready_output=continuous-hardening-r1228-20261216194659
+
+### 2026-12-16T19:47:26+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1228-20261216194726 for TASK-251
+
+### 2026-12-16T19:47:27+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1228-20261216194727: agent owns TASK-251
+
+### 2026-12-16T19:47:29+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1228-20261216194728 for TASK-251
+
+### 2026-12-16T19:54:32+00:00 - record-F
+
+- Detail: F-251-1: Local pre-build call failed before compiler/SSH/RPC/native: accepted245 hash field was incorrectly read as top-level qa_sha256; actual receipt uses frozen.driver_sha256. Preserve before-build-failure source9/diagnosis,tool output contains traceback,not separate rawlog. Also black unavailable;repoactualruff has9style findings. Correct receipt field andformat without oldguard/policy changes;no native execution/rebind.
+- Covers: REQ-251
+
+### 2026-12-16T19:56:45+00:00 - record-F
+
+- Detail: F-251-2: Local strict native build failed before remote: QA hardlink setup mistakenly used nonexistent SDK FILE_LINK_INFO/FileLinkInfo. Preserve task251-native-kro5a695 source/product/logs/actor image and third-local result; actor compiles, storage fails. Correct QA setup to supported CreateHardLinkW with bounded original HANDLE finalpath fixed251prefix/hex/Image5 checks; original IDs still verified before cleanup. Product unchanged; no compiler/cap/assertion relaxation. Preflight repair script syntax failed before write; original source unchanged, first and second lint-only failures preserved.
+- Covers: REQ-251
+
+### 2026-12-16T19:59:17+00:00 - record-F
+
+- Detail: F-251-3: Fourth-local strict pinned build passes actor169472/storage208384 within unchanged262144 caps. Nine local receipt tests ran, four error because model wire kept version3 while actual native producer/parser require4. Preserve original build record/images/sources and fourth-local9inputs/logs. Correct model4 and add final generated-worker actualstdlib/decoder negative tests plus raw-before-close checks; explicit preremote rebuild archives original build receipt. No SSH/native SYSTEM attempt yet; no policy/assertion relaxation.
+- Covers: REQ-251
+
+### 2026-12-16T20:03:20+00:00 - record-F
+
+- Detail: F-251-4: Original local coordinator31052 exits1 during moduleimport before main/contextread/cohort creation;log closed/hash4cb9110cbd18ec67488b09af162baf361d2fb4f09f400c76685d1e5f7416566a. Node subprocess omits user-site dependency path present in successful PowerShell localchecks: paramiko unavailable. Zero SSH/RPC/uploads/nativecohorts confirmed source entry/import failure and no251directories. No new native UNKNOWN. Preserve exact original log/observed receipt;no savedPID reacquisition.
+- Covers: REQ-251
+
+### 2026-12-16T20:03:21+00:00 - record-D
+
+- Detail: D-251-1: Explicit coordinator bootstrap uses same approved C:/miniconda3/python.exe and exact already-installed local Python313 user-site dependency directory observed in successfulchecks; controlled sys.path inserts only, no install/PATHfallback/hostkeypolicychange. Dependency import and Path.home match checked before credentials. New log/coordinator for first actual remote cohort remains within251 one-fresh-native-attempt boundary because31052failed before module/main/contextread and zero remote. Frozen QA/native inputs unchanged;remote_original2 log and separate observed receipt,stdin-only contexts. Launcher underbuild only,not product or runtime trust evidence.
+- Covers: REQ-251
+
+### 2026-12-16T20:07:01+00:00 - role-implementer
+
+- Detail: Implemented TASK-251 REQ-251 nineprivateQA/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1228-20261216194659 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1228-20261216194728. Fresh251 cloneofmature237owner/688v4wire/eightisolatedSystemAdmin imagecases exact249250/heldparent-relative restrictedopens/preowned deletion slots/originalIDs. RawLog preopen/chunks-before-policy/fsync-close-readback beforechildclose/parse;20productcompiled/native42frozen. CorrectedQA SDKhardlinkAPI/modelversion/receiptfield;explicitsame dependency bootstrap addressesbeforemainimport-onlyfailure. Everyoriginalfailure/build/log retained;no oldcontextrebind/productedit/privilegechange.
+- Covers: REQ-251
+
+### 2026-12-16T20:07:02+00:00 - role-validator
+
+- Detail: Validated TASK-251 REQ-251 source-only exact42/142/SDK96/pkg98/historicalQA/strictMSVC14.36.32532SDK10.0.22621C++20W4WXstaticbuild/format/lint/generatedactualimports/raworder/oldcaps. fixture-only12localtests/onefreshprimarySYSTEM/noThreadactual8cases/14deny5 including2heldparentNt-relative readwrite/12queriedSDfrees5imagecloses/5constructionfrees24QAcloses16removals. Original3412exit0/logclosed;raw3481bytes2writes/fourframes/fsync-close-hash-readback/downloadexact;wholeoriginalSCMprocess/thread/3outerJobs/childJob before117pins6oldmaps. actual_review.py172actualreceiptmutationsreject. Original31052import-onlyexit1/logclosed/zeroSSH-RPC-native;firstactualcohort4727e886df separate/no rebind. Otherlocalcompiler/model/preflightfailures observed/preserved. No authenticatedrelease/productioninitializer/releasefault/crash/fullclient proof.
+- Covers: REQ-251
+
+### 2026-12-16T20:07:03+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-251 REQ-251 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative:smallQAextensionofaccepted237originalowner ratherthannewserviceframework oroldcohortreplay;exact product42unmodified. Relativefileprobes useheldoriginalimageparent,soancestorpathdenialcannotexplainnew2results. Actual688v4 producer/parser plusstrictcasequery/hash/free/closecounts,knownoriginalIDcleanup/nativegraph/raw-before-policy and172actualrefusals supportboundedSYSTEMcomponentonly. WrongSDnohash/inheritedmarkerpreserved/abcindependentnotreleasePEauth. FixedbadQA API/version/receiptkey;import-onlydependencydiagnosis usesexplicitexistingpath/no installorPATHfallback. AlloldUNKNOWN/failuresraws/caps/historypreserved;prodOSancestor/release/package/MSI-servicefreshstatecomposition/faultcrash/IPC/fullclients pending.
+- Covers: REQ-251
+
+### 2026-12-16T20:07:04+00:00 - record-I
+
+- Detail: I-251: Learning: includefinal generatedworkeractualstdlib/importeddecoder andextendednativewiremodelversion inpreflight;sourceunitpassesalonecouldmissABIorimportcontext. LocalNodeandPowerShellsameinterpretermayhave differentuser-sitepaths;checkexplicitdependencies/home beforestdin contexts. First31052failurewasbeforemain,no remote; preserveit andusefreshoriginallog forfirstactualcohortratherthanclaimre-runofnativecontext. UsepublicWin32hardlinkAPI notinventedSDKclass. Holdoriginalparentforrestrictedrelativefileprobe toseparatefileACLfromancestorpathdenial. Workflowexecutionfixes recorded,no installedskillchanges.
+- Covers: REQ-251
+
+## TASK251 accept actual SYSTEM image object gate fixture (gate: pass)
+
+- Timestamp: 2026-12-16T20:07:04+00:00
+- Delivered: FreshprivateSYSTEMimage8cases/heldparent2relativeprobes/688v4nativewire/rawlogbeforepolicy/three docs;product42unchanged
+- Verified: source-only strictpinnedC++20W4WXstaticbuild/formatlint/source42-142-SDK96-pkg98/historicalQA/oldcaps. fixture-only12localtests/actualSYSTEM8cases14deny5/12querySDfrees5imagecloses/5constructionfrees24QAcloses16removals;original3412exit0/logclosed/raw3481bytes2writes/fourframes/downloadhashsame/wholeSCM3outerJobschildJob before117reversepins6oldmaps.172actualreceiptnegativesreject. Original31052import-onlyexit1/logclosed/zeroSSHnative diagnosedexplicitdependencycontext;localreceiptkey/compileAPI/modelABI failurespreserved,no retroaccept. No release/initializer/crash/fullclientclaim.
+- Next: Inspectexact7tracked doc-ledger files/nineignoredQAhashes/secret/indexbytecheck,localcommitnopush. Then TASK252 MB4 productionimage originalOSancestor/release/initializerauthority composition: firstreadactualfixedimage-directory/servicecommand/releasecontract toselectminimalexistingpattern,notinventpathornewframework. Buildactualinstallerownedfresh-state authoritywithSystemMSI/originalservice/protectedimage prerequisites beforecreate;runtimeexisting-only. Continue fault/rollback/writeflush/release/crashreplay/IPCjournal/fullWindowsLinuxclients andremainingmasterrequirements. Preserve251allrawbuilds/importfailure,247outer114/246243service217227UNKNOWN and7228972296. No reboot oroldnamespaceadoption.
+- Covers: REQ-251
+
+### Verification - TASK251 accept actual SYSTEM image object gate fixture (gate: pass)
+
+- Timestamp: 2026-12-16T20:07:04+00:00
+- Verified: source-only strictpinnedC++20W4WXstaticbuild/formatlint/source42-142-SDK96-pkg98/historicalQA/oldcaps. fixture-only12localtests/actualSYSTEM8cases14deny5/12querySDfrees5imagecloses/5constructionfrees24QAcloses16removals;original3412exit0/logclosed/raw3481bytes2writes/fourframes/downloadhashsame/wholeSCM3outerJobschildJob before117reversepins6oldmaps.172actualreceiptnegativesreject. Original31052import-onlyexit1/logclosed/zeroSSHnative diagnosedexplicitdependencycontext;localreceiptkey/compileAPI/modelABI failurespreserved,no retroaccept. No release/initializer/crash/fullclientclaim.
+- Covers: REQ-251
+
+### 2026-12-16T20:07:05+00:00 - checkpoint
+
+- Detail: TASK251 accept actual SYSTEM image object gate fixture: FreshprivateSYSTEMimage8cases/heldparent2relativeprobes/688v4nativewire/rawlogbeforepolicy/three docs;product42unchanged; verified: source-only strictpinnedC++20W4WXstaticbuild/formatlint/source42-142-SDK96-pkg98/historicalQA/oldcaps. fixture-only12localtests/actualSYSTEM8cases14deny5/12querySDfrees5imagecloses/5constructionfrees24QAcloses16removals;original3412exit0/logclosed/raw3481bytes2writes/fourframes/downloadhashsame/wholeSCM3outerJobschildJob before117reversepins6oldmaps.172actualreceiptnegativesreject. Original31052import-onlyexit1/logclosed/zeroSSHnative diagnosedexplicitdependencycontext;localreceiptkey/compileAPI/modelABI failurespreserved,no retroaccept. No release/initializer/crash/fullclientclaim.; gate: pass
+- Covers: REQ-251
 
