@@ -1278298,6 +1278298,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278350,30 +1278352,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Primary Windows readonly preflight refuses old boot after restart;new native marker win-system-v1:134418326493704163 stable3,selected old92/41 maps match before/finally. No service created.
+- Trigger: TASK216 committeddf7f929 establishes a separate new-boot readonly context;frozen215 host only console/model tested,actual SCM/token branch open.
 - Constraints:
-  - Nine enumerated QA/docs files only,all142 product/SDK96/frozen98/history9 and215fourC++ unchanged. No service/WFP mutation,network packets,old adoption,reboot,local access or credential persistence.
+  - Ten enumerated QA/docs files only. Frozen215host105984 SHAe3a7a151bb373ce8b1a232aedd2acac0c98835e5688803bb1b42b747a516c239 and216 QA/C/context,product142/SDK96/frozen98/history9 unchanged. Primary approved Windows new disposable service only;no WFP/network/route/DNS/sharedACL/reboot/local access or credentials in files/args/logs.
 - Planned Scope:
-  - Required Now: TASK216 REQ216 / MB-4 separate new-boot acceptance context with original read-only process/Job/pins and exact retained-key policy/SD observations.
-  - Deferred: SCM service creation/positive token/ACL,global policy/recovery/route/DNS/fullVPN/device switch and later MB items. New observations never retire old UNKNOWN.
-  - What READY Will Cover: Fixed readonly C getter by two known GUID keys,strict source/build/import/schema models,actual approved new-boot two-host guarded readonly cohort,context receipt and five docs.
+  - Required Now: TASK217 REQ217 / MB-4 actual fixed MaskProxyOwner service enabledSID1->50,missingSID0->5,extraServiceMainarg->87;original actor/SCM/native thread/verified live process retirement,exact own removal and oldguards.
+  - Deferred: Ordinary-user SCM/image/state ACL isolation,IPC/service storage/DPAPI,production installer/policy/core/crash/reopen/globalVPN/route/DNS/device switch and later MBs.
+  - What READY Will Cover: Fixed native QA actor and strict coordinator/build/receipt models,actual frozen215 host in three exclusive new demand-start service profiles,duplicate-create refusal,readonly216 beforeafter/original Job/pins/finally maps,six docs and focused localcommit.
 - Options Considered:
-  - Option A: Replace historical boot or reuse saved runtime IDs as identity;rejected because it rewrites evidence and crosses BFE generations.
-  - Option B: Separate new context,fixed key read-only observation and actual current runtime IDs as data;selected,no cleanup authority.
-  - Option C: Use backup host or restart again;rejected as unnecessary and cannot establish primary old-state continuity.
+  - Option A: Trust START_PENDING PID or STOPPED alone;rejected by Microsoft API contract and missing process retirement.
+  - Option B: Treat pending PID only as hint,verify fresh retained HANDLE/image/creation-window/LocalSystem/token-groups against unique pinned fixture,and wait same HANDLE;selected controlled experiment.
+  - Option C: Change host to fake RUNNING or add test-only startup hold;rejected because it changes the product under test just for acceptance.
 - Decision:
-  - Chosen option: B,separate new readonly context.
-  - Decision reason: Establishes a truthful prerequisite for new service tests while keeping original boot,72289/72296 metadata and UNKNOWN contexts intact.
-  - Rejected options: Old guard reset,old creator execution,old resource deletion/adoption,unqualified START_PENDING PID capture.
-  - Unverified items: Retained full policy/SD and original new readonly Job/pins pending;actual SCM/token service permission and recovery remain open.
+  - Chosen option: B,fixed owned native SCM fixture with independent live-handle checks.
+  - Decision reason: Exercises unchanged product token checks while refusing unverified PID hints and requiring process/thread/service absence before release.
+  - Rejected options: SavedPID adoption,privilege or ACL repair,unknown effect retry,cleaning by old name,blanket service stop,fake RUNNING.
+  - Unverified items: Live capture and native token branch may fail;then retain bounded diagnosis/owned UNKNOWN instead of claiming cleanup. Other malicious SYSTEM/admin code is outside this controlled fixture;this is not generic service recovery proof.
   - Decision adequacy:
-    - Alternatives checked: Actual readonly boot refusal/diagnosis and old guard maps;task213 C policy_equal/security_equal/read-only branch;approved installed96 common/NativePins/originalNativeProcess;Microsoft QueryServiceStatusEx START_PENDING PID caveat and persistent object lifetimes.
-    - Why selected path is better under current constraints: No product or legacy schema change;fixed read-only imports cannot mutate policy,full properties distinguish metadata observation from ownership.
-    - Not-proven-optimal boundary: By-key snapshots are not atomic ownership proof,not proof of old process/handle retirement;current runtime IDs are not cross-BFE generation guarantees.
+    - Alternatives checked: Exact215 service_host/entry/tests/CMake and image hash;216 accepted boot/context/readonly getter/Job/pins/oldmaps;CreateService/StartService/QueryServiceStatusEx/DeleteService/SERVICE_SID_INFO and LSAT NT SERVICE SidTypeWellKnownGroup contracts.
+    - Why selected path is better under current constraints: No product drift or new public broker;one actor owns original created service handles and native starter thread;independent native token-group reads support actual admission.
+    - Not-proven-optimal boundary: Fresh path/timestamp/SID observations are controlled-fixture affiliation,not hostile SYSTEM protection or arbitrary OS service-generation CAS;no guarantee every short-lived process can be captured.
 - Verification Plan:
-  - source-only: Immutable213 helper lineage,strict native compile and readonly WFP import list,product142/96/frozen98/history9/215bytes,format/docs/index.
-  - fixture-only: Strict receipt/schema/counterexample/source models and actual current-boot Windows fixed two-key policy/SD observation/original Job-before-pins;old92/41 guarded before/after/finally.
-- Required User Input: none;user restored primary and backup test credentials;primary new readonly context is a reversible authorized prerequisite.
+  - source-only: Strict pinned C11/W4/WX/MT/ABI/import/source/limit checks,all frozen216/215/product/package bytes,QA formatting/docs/index.
+  - fixture-only: Strict full receipt/model/corruption cases and actual Windows three service profiles,duplicate-create refusal,original native thread/process/SCM/Job-before-pins and independent216 old-policy/92and41 guard maps.
+- Required User Input: none;user explicitly restored authorized test hosts,ongoing reversible scoped native acceptance/local commits already authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279216,6 +1279218,8 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 | REQ-215 | MB-4 fixed native service entry | Strict SCM/name/argument/token checks and unavailable terminal | Console debug fallback,arbitrary command or premature RUNNING | No installer/network/SDK/package changes | New desktop native CMake separate | Register/start/auth/stop faults,impersonation and missing SID | Bounded token buffers/no retry | No saved identity adoption | STOPPED last,no post-stop work | Static exit codes,no secrets | Original executable console negatives | fixture-only;source-only;real-product-path |
 
 | REQ-216 | MB-4 fresh boot context | New exact context and readonly retained-policy/fullSD/original-resource evidence | Old boot reset or metadata granted cleanup | No product/service/network change | Existing96 and current SDK source preserved | Missing/malformed/mutated receipts and old identity refuse | Original bounded child/Job before pins | Legacy contexts byte-exact | Unknown retains evidence | Static diagnostic only | Credentials stdin/memory,no local | source-only;fixture-only |
+
+| REQ-217 | MB-4 real service token admission | Frozen host50/5/87 under real SCM,exclusive own service,verified live handles and full retirement | PendingPID/STOPPED/delete-success alone as proof,old adoption | Fixed fixture only,no production isolation claim | Immutable215/216 and installed96 tooling | Existing service/duplicate/create/start/read/close/cleanup failure retain | Original deadlines/caps/no retries | Calling0 intent before actor go | Retire native threads/process/services/Jobs before pins | Typed native errors,no secrets | Real native fixture and strict source/model evidence | fixture-only;source-only |
 ## Design
 
 
@@ -1279311,7 +1279315,68 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 
 
 
-TASK216 REQ216 MB-4: separate exact win-system-v1:134418326493704163 context for new readonly work only. Reuse immutable213 policy/SD helpers in a new fixed two-GUID getter with no Add/Delete/Set/transaction mutation imports. Query keys and report current runtime IDs as data,never grant recovery authority or run old creator binaries. Approved installed96 interpreter/metadata/source pins and original new query Job retire before pins;old92/41 maps stay exact. Preserve prior boot refusal and all old contexts,72289/72296/UNKNOWN/root/logs. No service creation or network activation. Actual current-boot component observation remains fixture-only;next service cohort must handle QueryServiceStatusEx pending PID invalidity using independently verified live handles,not savedPID authority.
+
+TASK217 REQ217 MB-4
+# Native SCM admission design notes (not READY)
+
+Resume TASK216 commitdf7f929 / confirmed MB-4. Keep all eight user product goals.
+Primary contexts restored by user; memory/stdin only. Backup authorized but unused.
+
+Actual product under test: unchanged TASK215 four C++ sources and exact host image
+e3a7a151bb373ce8b1a232aedd2acac0c98835e5688803bb1b42b747a516c239.
+New boot-bound QA context is immutable TASK216 JSON31f6e35338d370112c933870ce32b65030cff297e4d4b70c11d3c23a4623ebf0.
+No service/policy/route/DNS/core activation beyond a disposable demand-start service
+that always self-reports network unavailable; public Windows gate remains closed.
+
+Three candidates to verify in one fixed native QA actor:
+- exact MaskProxyOwner + LocalSystem + unrestricted dedicated service SID ->50
+- exact MaskProxyOwner + LocalSystem + SID typeNONE ->5
+- exact MaskProxyOwner + SID type1 + extra ServiceMain arg ->87
+All must stop without SERVICE_RUNNING, and each profile must be removed before
+creating the next fresh service. Never open/adopt a preexisting service.
+
+Actor starts in original QA NativeWindowsProcess Job, emits waiting, waits for a
+single3-byte go. Parent saves/fsyncs/pins immutable calling0 intent with actor
+identity,source/binary hashes,three profiles and duplicate-create negative intent.
+Only then actor can open SCM/create the fixed service under the new private root.
+Use original CreateService SC_HANDLE; read config/SID back; no shared ACL change.
+One deliberate same-name CreateService negative after known own success must get
+ERROR_SERVICE_EXISTS and must not change the original config. This is a separate
+controlled negative operation, never a retry after an unknown result.
+
+StartServiceW runs in one original bounded native thread. Poll QueryServiceStatusEx
+from original new service handle; START_PENDING PID is only an untrusted hint.
+Never use pending/STOPPED PID alone. Candidate live OpenProcess handles need image
+path equal to unique pinned source,actual creation within this run,LocalSystem
+TokenUser and expected enabled service SID membership from native TokenGroups.
+Close rejected read handles once,never act on them. The controlled fixture excludes
+other malicious SYSTEM/admin code; this is not a general hostile-SCM ownership proof.
+No saved PID reopening,debug privilege enabling,process ACL changes or fake RUNNING
+state just to obtain a valid PID. Failure to capture/validate must refuse with an
+explicit bounded UNKNOWN diagnosis,not clean by name or assume the process exited.
+
+Retain the same validated live process HANDLE to wait/exit. Join original starter
+thread and observe service STOPPED/specific result;process exit should equal50/5/87.
+All these are separate facts. If a validated owned instance hangs,at most one
+explicit original-HANDLE terminate may be used for failed-cohort containment,then
+wait and record forced/unknown truthfully;never call it on an unverified PID hint.
+No positive acceptance from forced termination. On unknown service/process outcome
+keep owned records/root/evidence;no generic cleanup or second Start/Delete/close.
+
+Only after known original process and thread retirement can DeleteService be
+called once on original created handle. Close original service handle once;query
+name separately for ERROR_SERVICE_DOES_NOT_EXIST,not MARKED_FOR_DELETE. Read-only
+known-present/marked-delete observations may be bounded;no native delete retry.
+Then close manager and actor original Job;release pinned files last. Before/after
+fixed TASK216 readonly reader Jobs verify72289/72296 properties/SD,plus unchanged
+old92Windows/41Linux before/after/finally maps. No old resources are retired/adopted.
+
+Scope left open: ordinary-user SCM/image/state ACL refusal,authenticated IPC and
+service storage/DPAPI,production install/upgrade,writer/core/persistent policy,
+service crash/reopen,global protection,route/DNS/fullVPN/device switch and later MBs.
+Native actor/QA interfaces and exact file plan must be finalized before READY;
+implementation requires visible READY/lease/pre-edit. These are candidate design
+notes,not actual service acceptance or a launched test.
 ## Implementation Plan
 
 
@@ -1337351,3 +1337416,35 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact helper derivation and readonly imports,approved compiler/library/header fingerprints,142/96/frozen98/history9/215 hashes,format/docs/index bytes.
 - fixture-only: Strict receipt/source/alias/corruption models and actual current-boot Windows original readonly query/Job/pins/oldtwohostmaps within unchanged original limits;no packets/service/policy mutation.
+
+### TASK-217: Verify actual fixed SCM service identity and owned lifetime
+Covers: REQ-217
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task217_native_service.py
+- .idea-to-code/continuous-hardening/artifacts/task217-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task217-service-build.json
+- .idea-to-code/continuous-hardening/artifacts/task217-service-audit.json
+- docs/windows-native-service-admission.md
+- docs/windows-service-entry.md
+- docs/windows-service-context.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+- docs/security.md
+Execution Details:
+- Build a new fixed C actor for three sequential exclusive demand-start MaskProxyOwner profiles using unchanged215 image. Parent persists/fsyncs/pins calling0 intent before go. Actor checks absence,original CreateService/config/SID,controlled duplicate-create ERROR_SERVICE_EXISTS,one original starter thread,live pending PID hints verified by original process HANDLE/image/creation-window/LocalSystem/native TokenGroups,then known STOPPED/error50or5or87/same-handle process and thread retirement. Delete once original created SC_HANDLE,close once and independently verify specific service absence;unknown refuses/no adoption or privilege repair. Fixed216 readonly beforeafter Jobs and old92/41 finally maps,all original actor/SCM/process resources before pins. Validate strict schemas/source/negative models/native receipts/imports/frozen provenance,update six docs,review/localcommit. No new production service/policy API or network activation.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify exact215 host/entry/thread/token code and builtimage;216 common/reader/source/context/failure/FileIO/NativePins/Job and current boot;documented native SCM and SID contracts.
+- Assumption Handling: Verify pending PID only query hint,not authority;independent current HANDLE identity in a controlled SYSTEM fixture is not generic hostile-SYSTEM recovery. Capture failure remains UNKNOWN,never cleanup by name or claim no process.
+- Scope Boundary: Verify ten QA/docs files only and new owned private resources;all216/215/product142/SDK96/frozen98/history/oldcontexts unchanged. No existing service/SCM or Engine ACL edits,debug privilege enabling,old cleanup,local test-host install,reboot or credential persistence.
+- Real Path / Mock Policy: Verify actual frozen service binary under SCM;C actor/QA are task fixtures. Model facts do not become token or cleanup witnesses;normal native wait and forced containment distinguished.
+- Regression Surface: Test exclusive absence/Create/duplicate/config/SID/start/50or5or87/neverRUNNING/native thread/same process handle/oneDelete/specificabsence and complete Job/pin traces;failed constructors/control/receipts cannot fabricate success.
+- Security/Safety Notes: Verify original refs before constructors,immutable intent before first service effect,only fixed own service/root/image,success-nonnull output ownership and consumed close/delete attempts. Only independently verified original process HANDLE permits bounded failed-cohort containment,no savedPID kill or broad stop.
+- Shortcut Risk Check: Verify no product source drift,fake RUNNING/hold/debug/CLI bypass,pendingPID-only claim,foreign service adoption,unknown close retry,increased caps,cleared failures or old UNKNOWN relief.
+- Reviewer Must Verify: Verify same-agent quality/scope/intent/counterexample review,smaller unchanged-product experiment than generic service framework,actual native receipts and preservation;ordinary-user ACL/IPC/storage/crash/globalVPN remain open.
+Done Criteria:
+- Three real service profiles yield exact50/5/87 with neverRUNNING,controlled duplicate creation refused,original processes/threads/SCM/service deletion/absence and three original actor/query Jobs observed before pins;old policies/maps match,or preserve bounded failure diagnosis without acceptance.
+- Strict build/source/ABI/import/schema/actual-corruption/format/docs/index and frozen provenance pass;review/focused localcommit,then remaining service privilege/IPC/storage/ownership work without declaring fullVPN.
+Planned Verification:
+- source-only: Pinned C11 compiler/headers/libs/ABI/imports,frozen215image/216reader/context/product142/96/frozen98/history,limits,format/docs/index bytes.
+- fixture-only: Source/receipt/counterexample models plus actual new-boot Windows three original service/token/lifetime cases,duplicate refusal,original Jobs/pins and independent old-policy/92and41 maps;no WFP/network operation.

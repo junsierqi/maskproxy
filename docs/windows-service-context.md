@@ -1,5 +1,7 @@
 # 重启后的只读 Windows 验收上下文
 
+TASK217 [native SCM admission](windows-native-service-admission.md) is partial: enabled/missing SID cases complete with50/5; extra-argument case has only later readonly STOPPED/87, not original retirement. Retain UNKNOWN service and117 unreleased protection references; no full acceptance, production isolation or recovery authority.
+
 TASK-216 / REQ-216 / MB-4，fixture-only / source-only。
 这是[持久所有者架构](windows-persistent-owner.md)下一项服务测试的前置上下文，
 不是服务安装、权限隔离、持久恢复或完整 VPN 验收。Windows 公开入口继续拒绝，

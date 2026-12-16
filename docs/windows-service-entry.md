@@ -1,5 +1,7 @@
 # Windows 固定服务入口：源码阶段
 
+TASK217 [native SCM admission](windows-native-service-admission.md) is partial: enabled/missing SID cases complete with50/5; extra-argument case has only later readonly STOPPED/87, not original retirement. Retain UNKNOWN service and117 unreleased protection references; no full acceptance, production isolation or recovery authority.
+
 TASK216 accepts a separate [post-restart readonly context](windows-service-context.md): both retained policies/SD observed,original query Job before114 pins,six old protection maps match. Old UNKNOWN stays protected;actual SCM/token/service isolation and full VPN remain unverified.
 
 TASK-215 / REQ-215 / MB-4，接续[持久所有者架构](windows-persistent-owner.md)。

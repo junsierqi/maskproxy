@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual native service admission pending
-- Next gate: Original SCM service/token/process lifetime acceptance
+- Current focus: MB4 production persistent owner/storage/lifecycle;217 full native acceptance open
+- Next gate: New scoped owner component with strict failures;original217 service lifetime remains UNKNOWN
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-216 REQ-216 Controlled Exploration B,new context acceptance matrix/nine-file implementation plan under confirmed MB-4. Actual preflight old boot refused,new native marker stable3/old92and41 fourmaps match/no service created;immutable213 helper/current96/pin/Job paths inspected. New readonly by-key observer and explicit source/schema models,actual fixture-only native cohort,all old context and215 product bytes preserved. User restored credentials held memory/stdin only. Same-agent executor,no separate supervisor/subagent;not permission to recover old resources or activate network. | REQ-216 |
-| Implementer | Implemented TASK-216 REQ-216 nine-file QA/docs scope under PRE_EDIT_OK_ID continuous-hardening-preedit-r1074-20261216023516 and READY_TASK_OUTPUT_ID continuous-hardening-r1074-20261216023445. New fixed two-key readonly C observer reuses immutable213 policy/SD helpers with six readonly WFP imports;new exact-boot QA/strict schema/FileIO one-write model/actual guarded context and five docs. No product142/SDK96/frozen98/history9/215C++ change,no service/network/policy activation. Native edit interception host-required. Preserved first boot refusal and failed13600 cohort/missing retirement evidence as UNKNOWN. | REQ-216 |
-| Validator | Validated TASK-216 REQ-216 source-only: strict original MSVC/SDK C11/W4/WX/MT build156672/six readonly WFP imports;Ruff/format0,old142/SDK96/frozen98/history9/215fourproducts exact and doc/source baseline preserved. fixture-only:7source/schema/FileIO models0skip11.799s plus documented single model1test0.001s;28actual-receipt corruptions refuse. Actual task216-context-211b786755 original coordinator20880 exit0/logclosed;full policies/protectedSD/current IDs72289/72296,query engineclose0/native fourframes320bytes/EOF/original child0/Jobempty-before/drained/closed before114unique reverse pins. Six old92Windows/41Linux maps equal,minfree1474740224/original256MiB,encoded1264/original16384cap. Six fresh boot observations stable. First13600 exit1/FileIO.write_all beforego has no complete original retirement receipt;retained UNKNOWN,not promoted. No service created/local observer/WFP mutation/traffic/fullVPN. | REQ-216 |
-| Reviewer | Reviewed TASK-216 REQ-216 Implementation Quality Contract by same-agent review,no independent review/subagent. User-intent fit:full eight product goals remain,not two invented phases;new reboot context prerequisite only. Considered the obvious better alternative:reuse old by-ID guard versus fixed by-key readonly observer;selected new getter avoids treating runtime IDs as cross-BFE identity while retaining exact policy/SD/helper checks and six readonly imports. Verified native full receipts/source/archive/oldguards/original Job-before114pins;strict types/independent pin-count calculation and28counterexamples reject fake safety claims. Raw coordinator/C/package bytes exact;CRLF convenience script copies only text-compared,exact RPC strings reconstructed separately and explicitly not raw captures. No SDK or old context adoption,old images never executed,FileIO correction not security relaxation. Residual:old UNKNOWN persists,first failed216 retirement receipt missing;new equality does not grant cleanup. Actual SCM/token/ACL/storage/IPC/crash/globalVPN and other MB work open. Close readonly prerequisite then native service admission,not packaging-only loop. | REQ-216 |
+| Planner | Planned TASK-217 REQ-217 Controlled Exploration B/acceptance matrix/ten-file native QA plan from exact215 source/image,accepted216 new-boot readonly context and Microsoft SCM/SID contracts. Three fixed service profiles50/5/87,exclusive original service handles/duplicate refusal/native starter thread and independently verified live process HANDLE;pending PID only hint,never saved authority. Fixed216 query Jobs/oldguards and original resources before pins. Full service isolation/IPC/storage/crash/globalVPN deferred,all old/frozen bytes preserved. Same-agent executor,no separate supervisor/subagent;explicit user test-host authorization and stdin-only credentials. | REQ-217 |
+| Implementer | Implemented TASK-217 REQ-217 ten-file QA/docs scope under READY_TASK_OUTPUT_ID continuous-hardening-r1078-20261216030424 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1078-20261216030535. Frozen215 real host,three-profile fixed C actor,immutable calling0 before go,parent per-profile next ACK,original handles/strict receipts and six docs. Kept product215four/216QA-C-context/source142/SDK96/frozen98/history9 exact. No WFP/network/sharedACL/reboot/backup retry or old recovery. Raw ignored QA/evidence remains local,not in Git. Same-agent executor,no separate supervisor. | REQ-217 |
+| Validator | Validated TASK-217 REQ-217 source-only:C11 W4 WX MT strictbuild161280/import boundaries and frozen inputs,Ruff0/formatcheck,6models15.394s,30corruptions of two ACTUAL complete case receipts refuse,sixdocs/local links/oldbytes. fixture-only PARTIAL:cohort c31603a407 original12588 exits1/logclosed;enabled50 and missingSID5 complete true/1066/expected,same verified live HANDLE exit,starterThread0,duplicateCreate1073,one originalDelete/config-SD unchanged/specific1060/SCM-process-thread handles closed. Third no complete frame by15sec. finally readerJob0 empty/closed/drained;actor originalJob terminated/drained/closed but emptybeforeFalse and naturalexitNone;SCM service process outsideactorJob remains UNKNOWN. No after fullWFP observation,117refs not explicitly closed. Readonly diagnosis27236 exit0/logclosed shows service still present STOPPED1066/87/PIDhint0,query2handles closed;not original retirement. Four finally/before old92and41 maps plus2diagnostic maps equal. No fullacceptance/globalVPN. | REQ-217 |
+| Reviewer | Reviewed TASK-217 REQ-217 Implementation Quality Contract by same-agent review,no independent safety clearance. Fit established MB4 owner prerequisite/full eight goals,no invented phase completion. Considered the obvious better alternative: a smaller unchanged-host actor chosen over generic manager or fakeRUNNING/delay/debug bypass. Two real admission cases are useful;third result cannot be promoted from later SCM STOPPED/87. Parent15sec equals actor15sec capturedeadline,so original failureframe may be preempted;record limitation rather than claim exact internal phase. ActorJob cannot retire SCM-created process;current service config/name/PIDhint cannot recover old authority. Preserve UNKNOWN service/117unreleased pin receipts and all historical records/72289/72296. Post-run lint-only changes compared against immutable executed source;no remote rerun claim. Remaining ACL/IPC/storage/stable service supervision/crash/fullnetwork and later MB scope open. Separate next inactive storage/lifecycle work does not resolve failed217 or authorize production activation. | REQ-217 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20404,4 +20404,90 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK216 separate post-restart readonly context: New explicit boot-bound readonly context and fixed two-GUID full policy/SD observer;original query lifecycle,no old recovery or service authority; verified: source-only:strict native156672/six readonly imports/Ruff/format/142/96/frozen98/history9/215exact/docs;fixture-only:7models+single1/28actualmutations,20880exit0/fourframes320bytes/engineclose0/Job0-before114pins/sixoldmaps/minfree1474740224; gate: pass
 - Covers: REQ-216
+
+### 2026-12-16T03:04:17+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1074-20261216030417: new-related-scope TASK217 actual fixed SCM service token admission and owned lifetime
+
+### 2026-12-16T03:04:18+00:00 - requirement-add
+
+- Detail: REQ-217: Verify real frozen Windows service entry under SCM with enabled/missing service SID and extra argument rejection;prove original owned service/process lifetime and cleanup without granting production recovery authority.
+- Covers: REQ-217
+
+### 2026-12-16T03:04:22+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T03:04:23+00:00 - role-planner
+
+- Detail: Planned TASK-217 REQ-217 Controlled Exploration B/acceptance matrix/ten-file native QA plan from exact215 source/image,accepted216 new-boot readonly context and Microsoft SCM/SID contracts. Three fixed service profiles50/5/87,exclusive original service handles/duplicate refusal/native starter thread and independently verified live process HANDLE;pending PID only hint,never saved authority. Fixed216 query Jobs/oldguards and original resources before pins. Full service isolation/IPC/storage/crash/globalVPN deferred,all old/frozen bytes preserved. Same-agent executor,no separate supervisor/subagent;explicit user test-host authorization and stdin-only credentials.
+- Covers: REQ-217
+
+### 2026-12-16T03:04:25+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1078-20261216030424
+
+### 2026-12-16T03:04:26+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-217; ready_output=continuous-hardening-r1078-20261216030424
+
+### 2026-12-16T03:05:33+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1078-20261216030533 for TASK-217
+
+### 2026-12-16T03:05:34+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1078-20261216030534: agent owns TASK-217
+
+### 2026-12-16T03:05:35+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1078-20261216030535 for TASK-217
+
+### 2026-12-16T03:37:36+00:00 - role-implementer
+
+- Detail: Implemented TASK-217 REQ-217 ten-file QA/docs scope under READY_TASK_OUTPUT_ID continuous-hardening-r1078-20261216030424 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1078-20261216030535. Frozen215 real host,three-profile fixed C actor,immutable calling0 before go,parent per-profile next ACK,original handles/strict receipts and six docs. Kept product215four/216QA-C-context/source142/SDK96/frozen98/history9 exact. No WFP/network/sharedACL/reboot/backup retry or old recovery. Raw ignored QA/evidence remains local,not in Git. Same-agent executor,no separate supervisor.
+- Covers: REQ-217
+
+### 2026-12-16T03:37:36+00:00 - role-validator
+
+- Detail: Validated TASK-217 REQ-217 source-only:C11 W4 WX MT strictbuild161280/import boundaries and frozen inputs,Ruff0/formatcheck,6models15.394s,30corruptions of two ACTUAL complete case receipts refuse,sixdocs/local links/oldbytes. fixture-only PARTIAL:cohort c31603a407 original12588 exits1/logclosed;enabled50 and missingSID5 complete true/1066/expected,same verified live HANDLE exit,starterThread0,duplicateCreate1073,one originalDelete/config-SD unchanged/specific1060/SCM-process-thread handles closed. Third no complete frame by15sec. finally readerJob0 empty/closed/drained;actor originalJob terminated/drained/closed but emptybeforeFalse and naturalexitNone;SCM service process outsideactorJob remains UNKNOWN. No after fullWFP observation,117refs not explicitly closed. Readonly diagnosis27236 exit0/logclosed shows service still present STOPPED1066/87/PIDhint0,query2handles closed;not original retirement. Four finally/before old92and41 maps plus2diagnostic maps equal. No fullacceptance/globalVPN.
+- Covers: REQ-217
+
+### 2026-12-16T03:38:05+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-217 REQ-217 Implementation Quality Contract by same-agent review,no independent safety clearance. Fit established MB4 owner prerequisite/full eight goals,no invented phase completion. Considered the obvious better alternative: a smaller unchanged-host actor chosen over generic manager or fakeRUNNING/delay/debug bypass. Two real admission cases are useful;third result cannot be promoted from later SCM STOPPED/87. Parent15sec equals actor15sec capturedeadline,so original failureframe may be preempted;record limitation rather than claim exact internal phase. ActorJob cannot retire SCM-created process;current service config/name/PIDhint cannot recover old authority. Preserve UNKNOWN service/117unreleased pin receipts and all historical records/72289/72296. Post-run lint-only changes compared against immutable executed source;no remote rerun claim. Remaining ACL/IPC/storage/stable service supervision/crash/fullnetwork and later MB scope open. Separate next inactive storage/lifecycle work does not resolve failed217 or authorize production activation.
+- Covers: REQ-217
+
+### 2026-12-16T03:38:06+00:00 - record-F
+
+- Detail: F-217-1: Native task217-service-c31603a407 original12588 exit1/logclosed:two real complete50/5 cases clean,third parent15sec frame deadline. Original actor capture deadline also15sec,so no complete failure frame or exact internal diagnosis. Original Job terminated/drained/closed does not cover SCM-created process;third original thread/process/SCM retirement and service deletion unknown,117pin release receipts absent. Readonly27236 exit0 STOPPED1066/87/service stillpresent with2newqueryhandles closed;no old authority. Preserve cohort and UNKNOWN;do not cleanup/retry by name/PID or backup. Actual former2cases30mutations refuse;6oldguard maps match;post fullWFP observation absent.
+- Covers: REQ-217
+
+### 2026-12-16T03:38:06+00:00 - record-I
+
+- Detail: I-217: Learning:per-profile parentACK prevents unintended subsequent resource creation after a rejected frame;added within registered three-case safety scope. A short-lived real service may exit before independent live HANDLE capture;statusStopped/errorcode is insufficient to retrofit original retirement. Equal outer/inner deadlines can destroy useful failure diagnostics;future protocol must reserve within existing outer bound for original failure/cleanup receipts. No increased cap or assertion relaxation. Lint output was present but launch proceeded before enforcing the result:post-run corrected three local style findings,archived actual executed QA remains immutable;future preflight must fail closed before remote launch. No skill change/install proposed.
+- Covers: REQ-217
+
+### 2026-12-16T03:38:07+00:00 - implementation-close-task
+
+- Detail: TASK-217 -> partial: Two native admission cases complete;third original lifetime unknown and service remains protected. Full REQ-217 not verified.
+
+## TASK217 native admission PARTIAL (gate: partial)
+
+- Timestamp: 2026-12-16T03:38:08+00:00
+- Delivered: Actual frozen host enabled/missing SID50/5 with original cleanup;bounded failed extra-argument diagnosis,UNKNOWN service retained;strict native QA and docs
+- Verified: source-only:strictbuild/Ruff/format/frozenbytes/sixdocs;fixture-only:6models/30actualcasecorruptions/two native cases50and5/6oldmaps. PARTIAL:third missing original receipts,117pin releases absent;12588exit1 and readonly27236exit0 logsclosed.
+- Next: Inspect exact stage/index and focused localcommit of partial217. Then register next inactive owner storage/lifecycle task,keeping REQ217 unverified/UNKNOWN service protected;no name cleanup,backup retry,push,oldlog overwrite or fullVPN claim.
+- Covers: REQ-217
+
+### Verification - TASK217 native admission PARTIAL (gate: partial)
+
+- Timestamp: 2026-12-16T03:38:08+00:00
+- Verified: source-only:strictbuild/Ruff/format/frozenbytes/sixdocs;fixture-only:6models/30actualcasecorruptions/two native cases50and5/6oldmaps. PARTIAL:third missing original receipts,117pin releases absent;12588exit1 and readonly27236exit0 logsclosed.
+- Covers: REQ-217
+
+### 2026-12-16T03:38:08+00:00 - checkpoint
+
+- Detail: TASK217 native admission PARTIAL: Actual frozen host enabled/missing SID50/5 with original cleanup;bounded failed extra-argument diagnosis,UNKNOWN service retained;strict native QA and docs; verified: source-only:strictbuild/Ruff/format/frozenbytes/sixdocs;fixture-only:6models/30actualcasecorruptions/two native cases50and5/6oldmaps. PARTIAL:third missing original receipts,117pin releases absent;12588exit1 and readonly27236exit0 logsclosed.; gate: partial
+- Covers: REQ-217
 
