@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 trusted installer initialization authority and production composition after actual reader fixture
-- Next gate: Actual SYSTEM existing-only reader component accepted;productioninstaller/service-root/fault-recovery and complete product remain required
+- Current focus: MB4 trusted fresh initialization authority and production service-image-root composition
+- Next gate: Normal read-only MSI fixture accepted only;production installer and fullproduct remain required
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-237 implementation plan for REQ-237 existingMB4/REQ-236 actualSystemgap, Controlled Exploration no-fork, acceptance matrix and eleven-file Implementation Quality Contract. Preserveold8192manualSDboundinruntimecomponent,new29/16freeze/version3sevenQAinputs,3actualSD/2DPAPI/96privateproof/originalPI-Job-SCM-metadata117pins6maps. Planlocal10CTest/models/grammar/oneprimarynativeattempt/actualreceiptnegativeevidence. Same-agent execution,no separate supervisor assigned;no installer/network/oldcontext activation. | REQ-237 |
-| Implementer | Implemented TASK-237 REQ-237 elevenpaths under READY_TASK_OUTPUT_ID continuous-hardening-r1170-20261216133835 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1170-20261216133917. Onlyproductedit StorageRuntime validnativeSD/length<=8192 refusal before218,exactold236bytesrestoredbyremovingguard. New7privateQAinputs/freshMaskProxyStorageProbe237/UUIDanchor/29source16codeheaders/version3public400-private96. ChildusesprivateRuntime ratherthanmanualfilechecks;actual3SD/2decrypt resourcecounters checkedbeforeandafterclose/privatecouplednonce2cipherproof. Existing234originaltoken-image-birth-suspendedPI/atomicJob/HANDLE_LIST/wholeJob/metadata-noDELETEtransition/SCM/117pins6maps unchangedpattern,oldQAand26untouched. Three docs discloseactualscope/remainingwork,source142SDK96frozen98unchanged. Same-agent executor,host-required gates followed. | REQ-237 |
-| Validator | Validated TASK-237 REQ-237 source-only:review.pyoriginal8696exit0/143links/current29 andoneguardonly/old23426+23629archives/230/142SDK96frozen98/227partial7sourcesartifacts/history exact. PinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0C++20staticCRT W4WX/local10CTest1.25s/format-lint-parse0,actor168448/storage187904 under262144caps. fixture-only:9models/22extraquery-cipher-versionnegatives/5diagnosticvariants/7actualrole87;actualprimarytask237-storage-a4da109f83 original24764exit0/logclosedSHA296c76edc0ae7c74af5f232fad15a37da46f09a9e33db950d9a1189d938add73. Child6236SystemenabledSID/token-image-birth/process-thread0,2successfulwholeJobqueriesTotal2Active0Term0/list0/extramember1identityunconfirmed;privateversion3prooffromactualreader3SDfrees/2DPAPI2frees2dataH/couplednonce-ciphercontext/EOF. Global6DPAPI6frees4dataH,parent9child3protectedSD+2ancestorSD,4objectsabsent/3meta3DELETE/noDELETE32transition,12pathdeny5. SCM6248natural50/startthreadretired/dupe1073/oneDelete/absence1060/allrefsclosed;3workerJobs+1nativeJobbefore117pins/6maps. Actualauditor4297exit0/170receiptmutationsrefused incloldversionpair. Alloriginallocalcoordinatorscommandsobserved;SKIP1314preserved.No productioninstaller/restart/fault/fullclientclaim. | REQ-237 |
-| Reviewer | Reviewed TASK-237 REQ-237 Implementation Quality Contract in same-agent review. Scopefits236missingactualpositive;obvious better alternative check:freshversionedQA/directRuntimeversusold234rebind/manualpositiveextrapolation. Runtimecompositionmustpreserveoldmanual8192SDbound;oneguardadditionreviewedbyte-exactwithold236source,notinventedobservedproductiondefect. Actualnativeprivate96receiverrequiresversion3/3SDmatches3frees/2DPAPI2frees2dataH andnonce-ciphercontext afteroriginalchild/thread/wholeJobempty;public400version3layoutunchangedanddoesnotaddSDDWORDs. Sourcepins+originalnativeproducer/proofchecks support3SDclaim,notindependentpubliccounterornegativeprivatefaultinjection. 170actualpublic/outermutationsrefuse,includingoldversion2same-lengthpair/unknownv4/queryfalse/liveJob/missingSCM-pins/aliases/contextflags. StoreoriginalNoDELETEpintransitionretainsknowncreation/privateparent/liveMeta/currentSD-ID/knownwriterretirement,notnameorIDauthority. Total2diagnostic/transientmemberimageunconfirmed,noPIDopens. Old234acceptedcontext26/old236guardlessarchive/142SDK96frozen98/allUNKNOWNandrawcorpora exact. No capincrease/SDKcopy/reboot/backupbypass/credentialfileargv/hostactivation;privateQAcontrolledcontextnotproductionhostileSystemisolation. Nativeoversizedoutput/release/write-flushfaults/crash/rollback/installer/service-image-rootauth/IPC/journal/client acceptanceexplicitlystillrequired. | REQ-237 |
+| Planner | Replanned TASK-238 implementation plan for REQ-238 Controlled Exploration B/acceptance matrix after pre-native MicrosoftSCM startup-lock counterexample. Samefourteenfiles/current14pathscope;temporaryQA fixedidentity-context thenRUNNING controls0 beforeMSI,STOPPEDlast/productgateunchanged. AllnativeMSI/table/pin/cap/receipt/resource checks retained,8sready/15souter90s unchanged. Same-agent execution,no separate supervisor. No native test started,oldpre-editworkremainsboundedsourceonly. | REQ-238 |
+| Implementer | Implemented TASK-238 eleven new private QA inputs and three append-only docs under READY_TASK_OUTPUT_ID continuous-hardening-r1177-20261216142607 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1177-20261216142648. Product29 byte-exact. SDK-only MSI database/read-only DLL/synchronous original client;actual immediate/deferred/commit context records before isolated store creation. Newversion4public528/private96,118pins preservesold117. ActualQAidentity/context before RUNNING(no controls) before MSI,producer and nativeactor both admit this explicit state;producthost unchanged. Ready8s pre-registered,outer15s/RPC90s/caps unchanged. SharedInstaller hosts unowned;no product install/init authority claimed. | REQ-238 |
+| Validator | Validated TASK-238 REQ-238 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0 C11/C++20staticW4WX,format/lint/parse0,product29 old237exact/oldfrozen142SDK96pkg98/UNKNOWN exact;145docslinks. fixture-only:10models/36extra negatives/5diagnostic/7actualgrammar87/3badMSIvariants/6invalidsessions1603/364localSDKhandlesclosed. Actualprimary task238-storage-662314d04e original26440exit0/logclosed,three MSI modes actualSystem/threadabsent/tokenclose1/contextchecked,clientMSI0/ownGUIDUnknownbeforeafter/3records/callbackrestored/packageHclosed. Store4objectsremoved,12deny5,child5048exit0/3SD2decrypt/private96/2wholeJobqueriesTotal2Active0listed0;originalmetadataNoDELETEtransition/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards. Actualauditor original10958exit0/234actualmutationsrefused. ProductCTest not rerun,test-only scope. All original test commands observed;no remote retry. Review stdout retained an inherited obsolete170/117 label; structured review and actual-check explicitly234/118 and assertions use those actual values. | REQ-238 |
+| Reviewer | Same-agent review TASK-238 REQ-238 Implementation Quality Contract: scoped SDK testdata versus obvious better alternative: the smaller simpler direct SDK fixture; productioncompiler adoption deferred pendingauthoritydesign;no tool/license/payment commitment. Actual normal MSI entry results are not initializerpermission/sharedhostdeath/rollback/crash proof. Source DLL has no mutations/asynchronouswork;checked synchronous returns imply known closes only. Client atomic callback accepting fence/staticoriginalprocess lifetime retains uncertainty; packagehash originalhandle pinned and no arbitrary data-as-auth. Facts copied before policy checks,threadpresence allowed0/1 tiedclosecount not inferredfromflags. SCMstartup producer/consumer admission both reviewed before sole remoteattempt;readiness8s planned,no postfailuretimeoutincrease. All oldfrozen/privateQA/UNKNOWN/resources preserved;onecurrentbuild/actual executedsourcebinding. 234actualmutations includingoldv3/futurev5 refuse. No nativefault/releasefailure/productionhostileSYSTEMisolation/physicaldurability/fullclient claims. Follow productioncomposition next,do not proliferate QA as completion. | REQ-238 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22189,4 +22189,110 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK237 accept SYSTEM existing-only reader fixture: Onebounded8192SDguard/sevennewprivate29sourceQAinputs/version3proofs/actualStorageRuntimeSystemindependentreader andthree docs;old234acceptance preserved; verified: source-only:strictpinnedbuild/10CTest1.25s/format-lint-parse0/29sources16codeheaders/oneproductguardonly/old23426-23629archives/142SDK96frozen98/UNKNOWN exact/143links. fixture-only:9models+22negative+5diagnostic+7grammar87;actualprimarya4da109f83 original24764exit0/logclosed,child6236System-SID/private3SD/2DPAPI/proofEOF/originalprocess-thread0/wholeJob2successfulqueriesTotal2Active0/list0.6DPAPI6free4dataH/12protectedSD+2ancestorSD/4objectsabsent/meta3deleteH3/noDELETE32transition/12deny5;SCM6248natural50/threadretired/oneDelete/absence1060/3workerJobs+1nativeJobbefore117pins/6maps.170actualreceiptmutationsrejected,auditor4297exit0. Alloriginalcommandsobserved;no productioninstaller/restart/fault/fullclientacceptance.; gate: pass
 - Covers: REQ-237
+
+### 2026-12-16T14:10:36+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1170-20261216141036: new-related-scope TASK238 actual read-only Windows Installer session/context fixture
+
+### 2026-12-16T14:10:36+00:00 - requirement-add
+
+- Detail: REQ-238: Existing MB4/REQ214235237 installer prerequisite: measure actual immediate/deferred-NoImpersonate/commit-NoImpersonate MSI session/principal/property context in a fresh read-only test package, with original client/callback/package/CA known-resource result and ownProductGUID unregistered before/after. Preserve existing native29/oldfixtures/UNKNOWN and all strict resource/cap checks. Package is QA data,not a production installer/initialization permit;no product store mutation by custom actions,rollback/fault/restart/production authority remain unverified.
+- Covers: REQ-238
+
+### 2026-12-16T14:10:41+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T14:10:42+00:00 - role-planner
+
+- Detail: Planned TASK-238 implementation plan for REQ-238 existingMB4/REQ-235237 MSIcontextgap,Controlled Exploration B,acceptance matrix/fourteen-file Implementation Quality Contract. Newtest-onlySDKpackage/read-onlyDLL/structuredcallback/no resource-publication actions/three normalphase facts beforeexisting237storefixture. Planfixed528v4/newdatafile118pins/registeredready8s oldouter15s90s/caps/actual source29 preservation andoneprimary result witholdUNKNOWN intact. Same-agent execution,no separate supervisor;no productionpackage,tool agreement/payment orinitializerauthority.
+- Covers: REQ-238
+
+### 2026-12-16T14:10:44+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1174-20261216141043
+
+### 2026-12-16T14:10:45+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-238; ready_output=continuous-hardening-r1174-20261216141043
+
+### 2026-12-16T14:11:37+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1174-20261216141137 for TASK-238
+
+### 2026-12-16T14:11:38+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1174-20261216141138: agent owns TASK-238
+
+### 2026-12-16T14:11:40+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1174-20261216141139 for TASK-238
+
+### 2026-12-16T14:26:04+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T14:26:05+00:00 - role-planner
+
+- Detail: Replanned TASK-238 implementation plan for REQ-238 Controlled Exploration B/acceptance matrix after pre-native MicrosoftSCM startup-lock counterexample. Samefourteenfiles/current14pathscope;temporaryQA fixedidentity-context thenRUNNING controls0 beforeMSI,STOPPEDlast/productgateunchanged. AllnativeMSI/table/pin/cap/receipt/resource checks retained,8sready/15souter90s unchanged. Same-agent execution,no separate supervisor. No native test started,oldpre-editworkremainsboundedsourceonly.
+- Covers: REQ-238
+
+### 2026-12-16T14:26:07+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1177-20261216142607
+
+### 2026-12-16T14:26:08+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-238; ready_output=continuous-hardening-r1177-20261216142607
+
+### 2026-12-16T14:26:45+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1177-20261216142645 for TASK-238
+
+### 2026-12-16T14:26:46+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1177-20261216142646: agent owns TASK-238
+
+### 2026-12-16T14:26:48+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1177-20261216142648 for TASK-238
+
+### 2026-12-16T15:26:55+00:00 - role-implementer
+
+- Detail: Implemented TASK-238 eleven new private QA inputs and three append-only docs under READY_TASK_OUTPUT_ID continuous-hardening-r1177-20261216142607 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1177-20261216142648. Product29 byte-exact. SDK-only MSI database/read-only DLL/synchronous original client;actual immediate/deferred/commit context records before isolated store creation. Newversion4public528/private96,118pins preservesold117. ActualQAidentity/context before RUNNING(no controls) before MSI,producer and nativeactor both admit this explicit state;producthost unchanged. Ready8s pre-registered,outer15s/RPC90s/caps unchanged. SharedInstaller hosts unowned;no product install/init authority claimed.
+- Covers: REQ-238
+
+### 2026-12-16T15:27:04+00:00 - role-validator
+
+- Detail: Validated TASK-238 REQ-238 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0 C11/C++20staticW4WX,format/lint/parse0,product29 old237exact/oldfrozen142SDK96pkg98/UNKNOWN exact;145docslinks. fixture-only:10models/36extra negatives/5diagnostic/7actualgrammar87/3badMSIvariants/6invalidsessions1603/364localSDKhandlesclosed. Actualprimary task238-storage-662314d04e original26440exit0/logclosed,three MSI modes actualSystem/threadabsent/tokenclose1/contextchecked,clientMSI0/ownGUIDUnknownbeforeafter/3records/callbackrestored/packageHclosed. Store4objectsremoved,12deny5,child5048exit0/3SD2decrypt/private96/2wholeJobqueriesTotal2Active0listed0;originalmetadataNoDELETEtransition/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards. Actualauditor original10958exit0/234actualmutationsrefused. ProductCTest not rerun,test-only scope. All original test commands observed;no remote retry. Review stdout retained an inherited obsolete170/117 label; structured review and actual-check explicitly234/118 and assertions use those actual values.
+- Covers: REQ-238
+
+### 2026-12-16T15:27:15+00:00 - role-reviewer
+
+- Detail: Same-agent review TASK-238 REQ-238 Implementation Quality Contract: scoped SDK testdata versus obvious better alternative: the smaller simpler direct SDK fixture; productioncompiler adoption deferred pendingauthoritydesign;no tool/license/payment commitment. Actual normal MSI entry results are not initializerpermission/sharedhostdeath/rollback/crash proof. Source DLL has no mutations/asynchronouswork;checked synchronous returns imply known closes only. Client atomic callback accepting fence/staticoriginalprocess lifetime retains uncertainty; packagehash originalhandle pinned and no arbitrary data-as-auth. Facts copied before policy checks,threadpresence allowed0/1 tiedclosecount not inferredfromflags. SCMstartup producer/consumer admission both reviewed before sole remoteattempt;readiness8s planned,no postfailuretimeoutincrease. All oldfrozen/privateQA/UNKNOWN/resources preserved;onecurrentbuild/actual executedsourcebinding. 234actualmutations includingoldv3/futurev5 refuse. No nativefault/releasefailure/productionhostileSYSTEMisolation/physicaldurability/fullclient claims. Follow productioncomposition next,do not proliferate QA as completion.
+- Covers: REQ-238
+
+### 2026-12-16T15:27:16+00:00 - record-I
+
+- Detail: I-238: Learning: inspect whole producer-consumer protocol when introducing QA RUNNING state; old Python assertion and nativeactor Pending-only gate both needed targeted source followthrough before execution. SCMstartup locking requires QA service readiness before MSI service startup; product readiness unchanged. Preserve raw observed mode/token facts before policyrefusal. ExistingSDK sufficed for test-onlyMSI without newWiXagreement; actualSystem/noThread thisrun cannot establish initializerauthority or sharedhostretirement. Firstbuild/model/helper errors preserved; final commands observed. Review helper stdout inherited old170/117label but actual assertions/report234/118; use structured evidence. No skill changes installed.
+- Covers: REQ-238
+
+## TASK238 accept read-only MSI execution context (gate: pass)
+
+- Timestamp: 2026-12-16T15:27:16+00:00
+- Delivered: Eleven test-only SDK MSI/native/client QA inputs and three append-only docs; product29 unchanged
+- Verified: source-only:pinnedstrictbuild/format-lint-parse0/product29frozenandUNKNOWN exact/145links. fixture-only:10models36extra5diagnostic7grammar3badpackages6invalidsessions364SDKhandlesclosed;soleprimary662314d04e original26440exit0/logclosed. Actual3MSIphaseSystem/noThread/tokenclose1/client0/ownGUIDUnknownbeforeafter/callbackrestored/packageclosed;store4objects/child5048exit0/private3SD2decrypt/wholeJobempty/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards.234actualreceiptmutationsrefused. No productioninstaller/initpermission/sharedhostdeath/rollback/crash/fullclientacceptance.
+- Next: Inspect exact7 tracked docs/ledger files plus11privateQA for secrets/index bytes; focusedlocalTASK238commit withoutpush. Then resume MB4 production persistent-owner architecture: inspect 235initializer contract, existing-only Runtime and WindowsInstaller actual contexts; define minimal explicit trusted installation capability and service/image/root composition with fail-closed unknown/rollback boundary before writing product integration. Prefer mature standard installer ownership,avoid bespoke package framework or publicinit flag. ActualQA proof is not permission. Need originalinitializer/writer/child retirement despite sharedMSIhosts; knownresources only,old217/227UNKNOWN and72289/72296 preserved. Nativewrite/flush/releasefaults/crash-replay/IPCjournal/fullnetworkdeviceclientandremainingMB stayopen.
+- Covers: REQ-238
+
+### Verification - TASK238 accept read-only MSI execution context (gate: pass)
+
+- Timestamp: 2026-12-16T15:27:16+00:00
+- Verified: source-only:pinnedstrictbuild/format-lint-parse0/product29frozenandUNKNOWN exact/145links. fixture-only:10models36extra5diagnostic7grammar3badpackages6invalidsessions364SDKhandlesclosed;soleprimary662314d04e original26440exit0/logclosed. Actual3MSIphaseSystem/noThread/tokenclose1/client0/ownGUIDUnknownbeforeafter/callbackrestored/packageclosed;store4objects/child5048exit0/private3SD2decrypt/wholeJobempty/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards.234actualreceiptmutationsrefused. No productioninstaller/initpermission/sharedhostdeath/rollback/crash/fullclientacceptance.
+- Covers: REQ-238
+
+### 2026-12-16T15:27:17+00:00 - checkpoint
+
+- Detail: TASK238 accept read-only MSI execution context: Eleven test-only SDK MSI/native/client QA inputs and three append-only docs; product29 unchanged; verified: source-only:pinnedstrictbuild/format-lint-parse0/product29frozenandUNKNOWN exact/145links. fixture-only:10models36extra5diagnostic7grammar3badpackages6invalidsessions364SDKhandlesclosed;soleprimary662314d04e original26440exit0/logclosed. Actual3MSIphaseSystem/noThread/tokenclose1/client0/ownGUIDUnknownbeforeafter/callbackrestored/packageclosed;store4objects/child5048exit0/private3SD2decrypt/wholeJobempty/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards.234actualreceiptmutationsrefused. No productioninstaller/initpermission/sharedhostdeath/rollback/crash/fullclientacceptance.; gate: pass
+- Covers: REQ-238
 

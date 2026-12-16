@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T13:49:53+00:00",
+  "updated_at_utc": "2026-12-16T15:27:17+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1170-20261216133835",
-  "exploration_output_plan_revision": 1170,
-  "exploration_output_at_utc": "2026-12-16T13:38:35+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1177-20261216142607",
+  "exploration_output_plan_revision": 1177,
+  "exploration_output_at_utc": "2026-12-16T14:26:07+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1170-20261216133835",
-  "ready_task_output_plan_revision": 1170,
-  "ready_task_output_at_utc": "2026-12-16T13:38:35+00:00",
-  "current_focus": "MB4 trusted installer initialization authority and production composition after actual reader fixture",
-  "next_gate": "Actual SYSTEM existing-only reader component accepted;productioninstaller/service-root/fault-recovery and complete product remain required",
+  "ready_task_output_id": "continuous-hardening-r1177-20261216142607",
+  "ready_task_output_plan_revision": 1177,
+  "ready_task_output_at_utc": "2026-12-16T14:26:07+00:00",
+  "current_focus": "MB4 trusted fresh initialization authority and production service-image-root composition",
+  "next_gate": "Normal read-only MSI fixture accepted only;production installer and fullproduct remain required",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2829,6 +2829,18 @@
       "covers": [
         "REQ-237"
       ]
+    },
+    {
+      "name": "TASK238 accept read-only MSI execution context",
+      "timestamp_utc": "2026-12-16T15:27:16+00:00",
+      "event_sequence": 4194,
+      "delivered": "Eleven test-only SDK MSI/native/client QA inputs and three append-only docs; product29 unchanged",
+      "verified": "source-only:pinnedstrictbuild/format-lint-parse0/product29frozenandUNKNOWN exact/145links. fixture-only:10models36extra5diagnostic7grammar3badpackages6invalidsessions364SDKhandlesclosed;soleprimary662314d04e original26440exit0/logclosed. Actual3MSIphaseSystem/noThread/tokenclose1/client0/ownGUIDUnknownbeforeafter/callbackrestored/packageclosed;store4objects/child5048exit0/private3SD2decrypt/wholeJobempty/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards.234actualreceiptmutationsrefused. No productioninstaller/initpermission/sharedhostdeath/rollback/crash/fullclientacceptance.",
+      "next": "Inspect exact7 tracked docs/ledger files plus11privateQA for secrets/index bytes; focusedlocalTASK238commit withoutpush. Then resume MB4 production persistent-owner architecture: inspect 235initializer contract, existing-only Runtime and WindowsInstaller actual contexts; define minimal explicit trusted installation capability and service/image/root composition with fail-closed unknown/rollback boundary before writing product integration. Prefer mature standard installer ownership,avoid bespoke package framework or publicinit flag. ActualQA proof is not permission. Need originalinitializer/writer/child retirement despite sharedMSIhosts; knownresources only,old217/227UNKNOWN and72289/72296 preserved. Nativewrite/flush/releasefaults/crash-replay/IPCjournal/fullnetworkdeviceclientandremainingMB stayopen.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-238"
+      ]
     }
   ],
   "blocks": [
@@ -4520,10 +4532,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T13:38:28+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-238",
+      "description": "Existing MB4/REQ214235237 installer prerequisite: measure actual immediate/deferred-NoImpersonate/commit-NoImpersonate MSI session/principal/property context in a fresh read-only test package, with original client/callback/package/CA known-resource result and ownProductGUID unregistered before/after. Preserve existing native29/oldfixtures/UNKNOWN and all strict resource/cap checks. Package is QA data,not a production installer/initialization permit;no product store mutation by custom actions,rollback/fault/restart/production authority remain unverified.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T14:10:36+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1170,
-  "event_sequence": 4173,
+  "plan_revision": 1177,
+  "event_sequence": 4195,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7971,6 +7990,26 @@
           "REQ-237"
         ],
         "plan_revision": 1170
+      },
+      {
+        "timestamp_utc": "2026-12-16T14:10:42+00:00",
+        "event_sequence": 4176,
+        "role": "planner",
+        "evidence": "Planned TASK-238 implementation plan for REQ-238 existingMB4/REQ-235237 MSIcontextgap,Controlled Exploration B,acceptance matrix/fourteen-file Implementation Quality Contract. Newtest-onlySDKpackage/read-onlyDLL/structuredcallback/no resource-publication actions/three normalphase facts beforeexisting237storefixture. Planfixed528v4/newdatafile118pins/registeredready8s oldouter15s90s/caps/actual source29 preservation andoneprimary result witholdUNKNOWN intact. Same-agent execution,no separate supervisor;no productionpackage,tool agreement/payment orinitializerauthority.",
+        "covers": [
+          "REQ-238"
+        ],
+        "plan_revision": 1174
+      },
+      {
+        "timestamp_utc": "2026-12-16T14:26:05+00:00",
+        "event_sequence": 4184,
+        "role": "planner",
+        "evidence": "Replanned TASK-238 implementation plan for REQ-238 Controlled Exploration B/acceptance matrix after pre-native MicrosoftSCM startup-lock counterexample. Samefourteenfiles/current14pathscope;temporaryQA fixedidentity-context thenRUNNING controls0 beforeMSI,STOPPEDlast/productgateunchanged. AllnativeMSI/table/pin/cap/receipt/resource checks retained,8sready/15souter90s unchanged. Same-agent execution,no separate supervisor. No native test started,oldpre-editworkremainsboundedsourceonly.",
+        "covers": [
+          "REQ-238"
+        ],
+        "plan_revision": 1177
       }
     ],
     "implementer": [
@@ -10586,6 +10625,16 @@
           "REQ-237"
         ],
         "plan_revision": 1170
+      },
+      {
+        "timestamp_utc": "2026-12-16T15:26:55+00:00",
+        "event_sequence": 4191,
+        "role": "implementer",
+        "evidence": "Implemented TASK-238 eleven new private QA inputs and three append-only docs under READY_TASK_OUTPUT_ID continuous-hardening-r1177-20261216142607 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1177-20261216142648. Product29 byte-exact. SDK-only MSI database/read-only DLL/synchronous original client;actual immediate/deferred/commit context records before isolated store creation. Newversion4public528/private96,118pins preservesold117. ActualQAidentity/context before RUNNING(no controls) before MSI,producer and nativeactor both admit this explicit state;producthost unchanged. Ready8s pre-registered,outer15s/RPC90s/caps unchanged. SharedInstaller hosts unowned;no product install/init authority claimed.",
+        "covers": [
+          "REQ-238"
+        ],
+        "plan_revision": 1177
       }
     ],
     "validator": [
@@ -12990,6 +13039,16 @@
           "REQ-237"
         ],
         "plan_revision": 1170
+      },
+      {
+        "timestamp_utc": "2026-12-16T15:27:04+00:00",
+        "event_sequence": 4192,
+        "role": "validator",
+        "evidence": "Validated TASK-238 REQ-238 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0 C11/C++20staticW4WX,format/lint/parse0,product29 old237exact/oldfrozen142SDK96pkg98/UNKNOWN exact;145docslinks. fixture-only:10models/36extra negatives/5diagnostic/7actualgrammar87/3badMSIvariants/6invalidsessions1603/364localSDKhandlesclosed. Actualprimary task238-storage-662314d04e original26440exit0/logclosed,three MSI modes actualSystem/threadabsent/tokenclose1/contextchecked,clientMSI0/ownGUIDUnknownbeforeafter/3records/callbackrestored/packageHclosed. Store4objectsremoved,12deny5,child5048exit0/3SD2decrypt/private96/2wholeJobqueriesTotal2Active0listed0;originalmetadataNoDELETEtransition/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards. Actualauditor original10958exit0/234actualmutationsrefused. ProductCTest not rerun,test-only scope. All original test commands observed;no remote retry. Review stdout retained an inherited obsolete170/117 label; structured review and actual-check explicitly234/118 and assertions use those actual values.",
+        "covers": [
+          "REQ-238"
+        ],
+        "plan_revision": 1177
       }
     ],
     "reviewer": [
@@ -15364,6 +15423,16 @@
           "REQ-237"
         ],
         "plan_revision": 1170
+      },
+      {
+        "timestamp_utc": "2026-12-16T15:27:15+00:00",
+        "event_sequence": 4193,
+        "role": "reviewer",
+        "evidence": "Same-agent review TASK-238 REQ-238 Implementation Quality Contract: scoped SDK testdata versus obvious better alternative: the smaller simpler direct SDK fixture; productioncompiler adoption deferred pendingauthoritydesign;no tool/license/payment commitment. Actual normal MSI entry results are not initializerpermission/sharedhostdeath/rollback/crash proof. Source DLL has no mutations/asynchronouswork;checked synchronous returns imply known closes only. Client atomic callback accepting fence/staticoriginalprocess lifetime retains uncertainty; packagehash originalhandle pinned and no arbitrary data-as-auth. Facts copied before policy checks,threadpresence allowed0/1 tiedclosecount not inferredfromflags. SCMstartup producer/consumer admission both reviewed before sole remoteattempt;readiness8s planned,no postfailuretimeoutincrease. All oldfrozen/privateQA/UNKNOWN/resources preserved;onecurrentbuild/actual executedsourcebinding. 234actualmutations includingoldv3/futurev5 refuse. No nativefault/releasefailure/productionhostileSYSTEMisolation/physicaldurability/fullclient claims. Follow productioncomposition next,do not proliferate QA as completion.",
+        "covers": [
+          "REQ-238"
+        ],
+        "plan_revision": 1177
       }
     ],
     "closer": []
@@ -15371,33 +15440,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4163,
+  "exploration_output_event_sequence": 4185,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4164,
+  "ready_task_output_event_sequence": 4186,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1094-20261216042646",
-      "timestamp_utc": "2026-12-16T04:26:46+00:00",
-      "plan_revision": 1094,
-      "event_sequence": 3910,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-220"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r1098-20261216055702",
-      "timestamp_utc": "2026-12-16T05:57:02+00:00",
-      "plan_revision": 1098,
-      "event_sequence": 3924,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-221"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1102-20261216061113",
       "timestamp_utc": "2026-12-16T06:11:13+00:00",
@@ -15595,15 +15642,37 @@
         "TASK-237"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1174-20261216141043",
+      "timestamp_utc": "2026-12-16T14:10:43+00:00",
+      "plan_revision": 1174,
+      "event_sequence": 4178,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-238"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1177-20261216142607",
+      "timestamp_utc": "2026-12-16T14:26:07+00:00",
+      "plan_revision": 1177,
+      "event_sequence": 4186,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-238"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-237",
-  "current_task_entered_at_utc": "2026-12-16T13:38:36+00:00",
-  "current_task_event_sequence": 4165,
-  "current_task_ready_output_id": "continuous-hardening-r1170-20261216133835",
+  "current_task_id": "TASK-238",
+  "current_task_entered_at_utc": "2026-12-16T14:26:08+00:00",
+  "current_task_event_sequence": 4187,
+  "current_task_ready_output_id": "continuous-hardening-r1177-20261216142607",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T13:49:53+00:00",
-  "current_task_closure_event_sequence": 4173,
+  "current_task_closed_at_utc": "2026-12-16T15:27:17+00:00",
+  "current_task_closure_event_sequence": 4195,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -18004,30 +18073,43 @@
       "event_sequence": 4173,
       "entry_event_sequence": 4165,
       "ready_task_output_id": "continuous-hardening-r1170-20261216133835"
+    },
+    {
+      "task_id": "TASK-238",
+      "status": "verified",
+      "reason": "checkpoint TASK238 accept read-only MSI execution context: Eleven test-only SDK MSI/native/client QA inputs and three append-only docs; product29 unchanged",
+      "next": "Inspect exact7 tracked docs/ledger files plus11privateQA for secrets/index bytes; focusedlocalTASK238commit withoutpush. Then resume MB4 production persistent-owner architecture: inspect 235initializer contract, existing-only Runtime and WindowsInstaller actual contexts; define minimal explicit trusted installation capability and service/image/root composition with fail-closed unknown/rollback boundary before writing product integration. Prefer mature standard installer ownership,avoid bespoke package framework or publicinit flag. ActualQA proof is not permission. Need originalinitializer/writer/child retirement despite sharedMSIhosts; knownresources only,old217/227UNKNOWN and72289/72296 preserved. Nativewrite/flush/releasefaults/crash-replay/IPCjournal/fullnetworkdeviceclientandremainingMB stayopen.",
+      "timestamp_utc": "2026-12-16T15:27:17+00:00",
+      "event_sequence": 4195,
+      "entry_event_sequence": 4187,
+      "ready_task_output_id": "continuous-hardening-r1177-20261216142607"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1170-20261216133917",
-  "pre_edit_plan_revision": 1170,
-  "pre_edit_at_utc": "2026-12-16T13:39:17+00:00",
-  "pre_edit_event_sequence": 4168,
-  "pre_edit_task_id": "TASK-237",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1177-20261216142648",
+  "pre_edit_plan_revision": 1177,
+  "pre_edit_at_utc": "2026-12-16T14:26:48+00:00",
+  "pre_edit_event_sequence": 4190,
+  "pre_edit_task_id": "TASK-238",
   "pre_edit_files": [
-    "clients/desktop/windows_service/storage_runtime.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task237_runtime_store.py",
-    ".idea-to-code/continuous-hardening/artifacts/task237-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task237-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task237-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task237-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task237-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task237-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task238_msi_context.py",
+    ".idea-to-code/continuous-hardening/artifacts/task238-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task238-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task238-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task238-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task238-msi-probe.c",
+    ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task238-msi-package.py",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1170-20261216133835",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1170-20261216133835",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1177-20261216142607",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1177-20261216142607",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -26492,6 +26574,60 @@
       "plan_revision": 1170,
       "event_sequence": 4168,
       "at_utc": "2026-12-16T13:39:17+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1174-20261216141139",
+      "task_id": "TASK-238",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task238_msi_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/task238-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task238-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task238-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-probe.c",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-package.py",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1174-20261216141043",
+      "exploration_output_id": "continuous-hardening-explore-r1174-20261216141043",
+      "visible_output_id": "continuous-hardening-visible-r1174-20261216141137",
+      "plan_revision": 1174,
+      "event_sequence": 4182,
+      "at_utc": "2026-12-16T14:11:39+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1177-20261216142648",
+      "task_id": "TASK-238",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task238_msi_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/task238-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task238-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task238-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-probe.c",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-package.py",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1177-20261216142607",
+      "exploration_output_id": "continuous-hardening-explore-r1177-20261216142607",
+      "visible_output_id": "continuous-hardening-visible-r1177-20261216142645",
+      "plan_revision": 1177,
+      "event_sequence": 4190,
+      "at_utc": "2026-12-16T14:26:48+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -34540,6 +34676,58 @@
       "exploration_output_id": "continuous-hardening-explore-r1170-20261216133835",
       "event_sequence": 4167,
       "acquired_at_utc": "2026-12-16T13:39:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1174-20261216141138",
+      "owner": "agent",
+      "task_id": "TASK-238",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task238_msi_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/task238-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task238-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task238-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-probe.c",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-package.py",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1174,
+      "ready_task_output_id": "continuous-hardening-r1174-20261216141043",
+      "exploration_output_id": "continuous-hardening-explore-r1174-20261216141043",
+      "event_sequence": 4181,
+      "acquired_at_utc": "2026-12-16T14:11:38+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1177-20261216142646",
+      "owner": "agent",
+      "task_id": "TASK-238",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task238_msi_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/task238-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task238-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task238-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-probe.c",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task238-msi-package.py",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1177,
+      "ready_task_output_id": "continuous-hardening-r1177-20261216142607",
+      "exploration_output_id": "continuous-hardening-explore-r1177-20261216142607",
+      "event_sequence": 4189,
+      "acquired_at_utc": "2026-12-16T14:26:46+00:00"
     }
   ],
   "delegation_records": [
@@ -36228,6 +36416,16 @@
       "plan_revision": 1166,
       "event_sequence": 4160,
       "recorded_at_utc": "2026-12-16T13:38:27+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1170-20261216141036",
+      "classification": "new-related-scope",
+      "summary": "TASK238 actual read-only Windows Installer session/context fixture",
+      "rationale": "TASK237 actual SYSTEM runtime reader accepted, but no MSI session or custom-action principal has been observed. Docs distinguish initializer authority from System/SID/data; NoImpersonate must not be guessed equivalent to no thread token. ReadactualMicrosoftmode/context/return-processing contracts and installedSDKheaders/lib.",
+      "action": "Fourteen newQA/docs paths only,product29 unchanged. Test-only SDK-authored minimalMSI/DLL with no app file/registry/service or product-publication actions;actual immediate/deferred/commit mode/effectiveSystem/thread-token facts before existing isolated store fixture. OriginalMSIclient/context callback/package pin retire;sharedOSInstallerhosts neverowned/killed. Onefreshprimarycontext,newproof528/version4 and118pins including one newdatafile;old117protected inputs preserved.",
+      "plan_revision": 1170,
+      "event_sequence": 4174,
+      "recorded_at_utc": "2026-12-16T14:10:36+00:00"
     }
   ],
   "scope_override_records": [
@@ -37143,7 +37341,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1170-20261216133914",
+  "visible_output_id": "continuous-hardening-visible-r1177-20261216142645",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -40980,6 +41178,34 @@
       "at_utc": "2026-12-16T13:39:14+00:00",
       "assistant_body_sha256": "cf98a8f52faab27cc557b5e61686a407b341b44e368a76b4976bd96eb766f0a3",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1174-20261216141137",
+      "task_id": "TASK-238",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1174-20261216141043",
+      "exploration_output_id": "continuous-hardening-explore-r1174-20261216141043",
+      "plan_revision": 1174,
+      "event_sequence": 4180,
+      "at_utc": "2026-12-16T14:11:37+00:00",
+      "assistant_body_sha256": "8998a45c358ce1a6e6064c52fac3e260142d85ed94e306c2665a2680f0d406a6",
+      "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1177-20261216142645",
+      "task_id": "TASK-238",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1177-20261216142607",
+      "exploration_output_id": "continuous-hardening-explore-r1177-20261216142607",
+      "plan_revision": 1177,
+      "event_sequence": 4188,
+      "at_utc": "2026-12-16T14:26:45+00:00",
+      "assistant_body_sha256": "91e55a5c1db45a881fca71fb95eed253ef87c9879750bc7bb6afa94050b03bc8",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -41287,9 +41513,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T13:38:32+00:00",
-  "master_backlog_plan_revision": 1170,
-  "master_backlog_event_sequence": 4161,
+  "master_backlog_synced_at_utc": "2026-12-16T14:26:04+00:00",
+  "master_backlog_plan_revision": 1177,
+  "master_backlog_event_sequence": 4183,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -43832,6 +44058,17 @@
         "REQ-237"
       ],
       "plan_revision": 1170
+    },
+    {
+      "timestamp_utc": "2026-12-16T15:27:16+00:00",
+      "id": "I-238",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: inspect whole producer-consumer protocol when introducing QA RUNNING state; old Python assertion and nativeactor Pending-only gate both needed targeted source followthrough before execution. SCMstartup locking requires QA service readiness before MSI service startup; product readiness unchanged. Preserve raw observed mode/token facts before policyrefusal. ExistingSDK sufficed for test-onlyMSI without newWiXagreement; actualSystem/noThread thisrun cannot establish initializerauthority or sharedhostretirement. Firstbuild/model/helper errors preserved; final commands observed. Review helper stdout inherited old170/117label but actual assertions/report234/118; use structured evidence. No skill changes installed.",
+      "covers": [
+        "REQ-238"
+      ],
+      "plan_revision": 1177
     }
   ],
   "pending_plan_update_sections": [],
@@ -44369,8 +44606,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "d24055a38dfb09797a9b94b0dde4637aeb0c3c8be8e0efa1b590de053527c269",
-  "ready_task_output_plan_fingerprint": "d24055a38dfb09797a9b94b0dde4637aeb0c3c8be8e0efa1b590de053527c269",
+  "exploration_output_plan_fingerprint": "fd9ec5aeaa004323cd6dc82988185c4f8d9b21eced122c5ab0078bade4c9e001",
+  "ready_task_output_plan_fingerprint": "fd9ec5aeaa004323cd6dc82988185c4f8d9b21eced122c5ab0078bade4c9e001",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

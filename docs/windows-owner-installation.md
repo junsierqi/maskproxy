@@ -323,3 +323,77 @@ crash/restart, physical durability or operational recovery. Installer authority,
 service/image/root composition, write/flush/release faults, original-writer
 retirement across crashes, journal/IPC and complete networking/device/client
 acceptance remain required. The MB/REQ/TASK master ledger stays authoritative.
+
+
+## TASK238 actual read-only MSI session context
+
+This is a test-only Windows Installer SDK fixture, not a production installer
+or an initialization permit. The 29 product inputs remain byte-exact with
+TASK237. Eleven new private QA inputs build and inspect a bounded MSI database,
+read-only custom-action DLL and original synchronous client. There are no
+application file, registry, service, product publication or reboot actions.
+The fixed QA ProductCode is data, not authorization. Three checked synchronous
+actions observe immediate, deferred NoImpersonate and commit NoImpersonate
+contexts. No custom action creates or initializes the product store.
+
+Actual primary cohort `task238-storage-662314d04e` completed once. Original
+coordinator26440 exited0, its log descriptor closed, and its start/exit/hash
+receipts remain in `build/task238-plan`. The client received MSI result0 and
+three structured records; own ProductCode state was INSTALLSTATE_UNKNOWN(-1)
+before and after. Callback registration/restoration and the original immutable
+package handle closed successfully. The three phase records respectively show
+mode/flags `[1,0,0,0]`, `[2,1,0,0]`, `[3,0,0,1]`; all observed primary/effective
+SYSTEM, no thread token, one query-token close and checked supported context
+data. No-thread-token is this run's observation, not a guarantee inferred from
+NoImpersonate. Default checked synchronous action returns and known resource
+close paths establish bounded entry results, not death of shared MSI hosts.
+Shared Windows Installer services/processes remain unowned and untouched.
+
+The temporary QA service reports RUNNING with no accepted controls after actual
+identity/context checks and before invoking MSI. SCM startup locking can block
+starting another service while START_PENDING; both producer and native actor
+were updated before execution to admit this explicit QA state. Product service
+host behavior is unchanged and never reports RUNNING. The new actor's bounded
+ready wait8s was registered before execution; outer15s/RPC90s, image262144,
+stdout/raw and memory reserve bounds remain unchanged. No retry after execution.
+See Microsoft [service startup](https://learn.microsoft.com/en-us/windows/win32/services/service-startup)
+and [custom action security](https://learn.microsoft.com/en-us/windows/win32/msi/custom-action-security).
+
+After MSI returned and owned client resources closed, the existing isolated
+store fixture created and removed four objects. Independent SYSTEM reader5048
+retired with process/thread exit0, private96-byte runtime proof checking three
+actual descriptors and two decryptions, EOF, and two successful whole-Job
+queries: Total2/Active0/listed0. The extra membership observation does not identify
+another process. Public version4 proof is528 bytes, adding32 MSI DWORDs to the
+previous76; original lifetime and metadata no-DELETE transition checks remain.
+Three worker Jobs plus the native child Job retired before118 pins closed;
+this includes every old117 input and one new immutable package pin. Six old
+Windows/Linux protection maps matched. Twelve restricted path attempts refused.
+Known creation/private parent/live metadata/current descriptor and identity plus
+original writer retirement authorize scoped cleanup, not path or identity alone.
+
+Pinned MSVC14.36.32532/compiler19.36.32548.0/SDK10.0.22621.0, static CRT and
+/W4 /WX builds pass. Final actor/storage images are168448/191488 bytes; MSI is
+131072 bytes, SHA256 cf1216a9eab9803fabe1e0b36eb64baabb9b922d624eeedd969471e9336355d7.
+Local checks pass:10 models,36 additional negatives,5 diagnostic variants,
+7 actual role-grammar refusals,3 bad package variants,6 invalid-session DLL
+refusals, and364 acquired SDK handles closed. Actual received proof/outer
+mutations refused234 cases. Format/lint/parse pass. Product native CTests were
+not rerun in this test-only task; TASK237's10 CTests remain historical evidence.
+
+Preserved failures include the initial Windows/MSI header-order compilation
+failure, the obsolete never-RUNNING model assertion, and local helper quoting
+errors. Reviewed replacements passed before the sole remote execution; no
+failed logs, earlier packages/builds, UNKNOWN records or frozen inputs were
+rewritten. Source/fixture review is by the same agent, not independent review.
+No WiX installation/license agreement/payment, backup-host bypass, reboot,
+production namespace, installer activation or network activation occurred.
+
+Preserve `build/task238-plan`, every task238 native build directory and the
+ignored cohort with executed sources and raw receipts. Local Git does not
+contain these raw materials. Old217/227 UNKNOWN and rules72289/72296 remain.
+Next work must establish explicit fresh-initializer authority and production
+service/image/root composition. Normal MSI context does not prove rollback,
+fault/crash/replay recovery, shared-host retirement, physical durability or
+hostile SYSTEM isolation. IPC/journal, complete networking/device/client and
+remaining MB requirements stay open.

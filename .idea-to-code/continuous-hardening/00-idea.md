@@ -1278341,6 +1278341,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278391,30 +1278393,32 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 ## Controlled Exploration
 
-- Exploration Needed: no
-- Exploration Mode: no-fork
-- Trigger: TASK236 has no actual SYSTEM positive. TASK234 provides the original child/Job/metadata-root/SCM pattern but is frozen to26 sources and manual file admission. Its8192 SD bound must remain when the new reader takes over.
+- Exploration Needed: yes
+- Exploration Mode: option-comparison
+- Trigger: Actual MSI execution/session context is missing. Installed fixedSDK has MsiQuery.h/msi.lib; no WiX command was found. A production package choice is premature before this narrow context experiment.
 - Constraints:
-  - Eleven listed paths; only product change is the existing8192 native descriptor-size refusal. New service/UUID/context/proof, no old QA/source rebind, old UNKNOWN/WFP72289/72296/117 protections preserved. No reboot or backup-host bypass.
+  - Fourteen listed new private QA/docs paths;product29/old237/234/236/142SDK96frozen98 and all UNKNOWN exact. No new tool/EULA/payment,production installer/service/root activation,reboot or backup bypass.
 - Planned Scope:
-  - Required Now: Verify the existing-only reader in a fresh SYSTEM independent child, preserving descriptor bounds and all original resource/protection checks.
-  - Deferred: Production installer/service/root activation, fault/crash/replay/IPC/journal/network/device/full-client acceptance and remaining master backlog.
-  - What READY Will Cover: One bounded product guard,seven new private QA inputs and three docs;strict local checks,one monitored primary native attempt,actual-proof negatives,review/local commit.
+  - Required Now: Measure actual MSI session modes and SYSTEM context in a fresh read-only native fixture; retain all original lifecycle and protection checks.
+  - Deferred: Production package/tool choice,initializer permission,rollback/fault/crash/replay,service-image-root composition,IPC/journal/full-client and remaining master backlog.
+  - What READY Will Cover: Eleven new private QA sources and three docs;SDK-only minimal package/DLL build and inspection,models/invalid-session negatives,one monitored primary context,actual-receipt negatives,review/local commit.
 - Options Considered:
-  - No fork: Clone the frozen234 fixture into a new versioned237 context, replace manual child state/receipt admission with the236 reader and retain original ownership/lifecycle machinery.
+  - Option A: Assume MSI flags imply the required service/no-thread context; rejected as unobserved and not initializer authority.
+  - Option B: Small test-only Windows Installer SDK database plus read-only DLL, actual normal transaction and strict mode/token/context receipts; selected.
+  - Option C: Adopt a production installer compiler or custom installation engine now; deferred because the context question can be answered without tool/packaging commitments.
 - Decision:
-  - Chosen option: Fresh29-source fixture using StorageRuntime and version3 native/private proofs, with the existing8192 descriptor refusal in the component before policy admission.
-  - Decision reason: Adds the missing actual principal/process evidence without retrying old contexts or relaxing the manual checker being replaced.
-  - Rejected options: Rebind234,drop8192 guard,claim local refusals prove SYSTEM success,relax Job/caps/SD or use old service names.
-  - Unverified items: Actual new build/SYSTEM/cleanup outcome and transient Job membership until observed. This is an isolated protected anchor,not production installation authority or hostile SYSTEM isolation.
+  - Chosen option: B, a narrowly authored read-only QA MSI; the temporary probe reports QA RUNNING with no controls after fixed identity/context checks and before MSI APIs, releasing the SCM startup lock. No production service or network activation.
+  - Decision reason: Measures the missing native context without production changes; Microsoft documents that calling another service during START_PENDING can block, so the dedicated QA host must release that startup state before invoking MSI.
+  - Rejected options: System/SID/ProductCode/NoImpersonate-as-authority,paid tool agreement without authorization,oldfixture rebind,sharedMSIhost termination or automatic product cleanup.
+  - Unverified items: Actual MSI tables/runtime behavior,mode/effective-primarySystem/thread-token observations,shared-host lifetime and ownProductGUID state until executed. Rollback and failures are outside this normal-flow experiment.
   - Decision adequacy:
-    - Alternatives checked: Inspected file task234-child-reader.cpp actual token/image/birth/private96 message/manual2SD/wholeJob handling, storage_runtime.cpp private coupled owners/3SD queries/ordered close and task234-storage-probe.cpp original metadata/noDELETE store transition. Existing guard length<=8192 is explicit in the manual path.
-    - Why selected path is better under current constraints: Direct reader integration with preserved source limits and new evidence identity avoids rewriting accepted primitives, generalized harnesses or installer work before native admission passes.
-    - Not-proven-optimal boundary: Actual query-output/release faults, restart and installer authorization remain separate; current-user/SYSTEM DPAPI is not service-peer isolation or rollback prevention.
+    - Alternatives checked: Inspected file task237-child-reader.cpp original child/Job sequence,task237-storage-probe.cpp before-create/SD/metadata/STOPPED-last pattern and qa_task237_runtime_store.py original SDK pins/collector-before-parser. Microsoft deferred-context/return-processing/record-UI APIs and fixed22621 SDK headers/lib are available.
+    - Why selected path is better under current constraints: QA database rows exercise OS MSI directly without a production builder. Separate record callback observes structured mode/token facts; the actual store write remains in existing controlled fixture after MSI completes.
+    - Not-proven-optimal boundary: QA RUNNING is only the temporary process-host status with controls0,not product readiness. No custom action initializes product state. SharedWindowsInstaller processes are unowned OS infrastructure,not a Job to terminate. Successful synchronous MSI with checked CA returns and no asynchronous writes is the bounded entry-result evidence,not shared host process-death proof.
 - Verification Plan:
-  - source-only: Exact29 source freeze with only bounded runtime guard change,old26/CMake archive/142SDK96frozen98/QA/UNKNOWN,strictversion3 wire and actualRPC/caps/staticowners/format/lint/docs/secrets/index.
-  - fixture-only: Local10CTest/models/role-grammar refusals;freshprimarySYSTEM reader3SD/2DPAPI/privateproof/wholeJob/12accessdenials/4objects/SCM/117pins/6maps andactualreceipt mutations. Every original coordinator/ownedJob/process/cleanup observed or bounded UNKNOWN retained.
-- Required User Input: none; existing approved primary test contexts and autonomous reversible test authorization.
+  - source-only: No file/registry/service/product-publication/reboot actions in MSI;fixedGUID/data/Type flags/Binary stream hash,known original MSI/client resources,source29/oldfrozen/caps/collector-order/strict528proof/format/lint/docs/secrets/index.
+  - fixture-only: Actual SDK package build/readback/negative variants and invalid-session DLL refusals,models;freshprimary actual3phase context followed by unchanged store-reader/SCM/wholeJob/6guards.118pins includes new immutable package file in addition to original117. Finite original coordinator monitoring,failures retained/no executed-context retry.
+- Required User Input: none;existing approved primary contexts and autonomous reversible test authorization. No payment/tool-license commitment.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278504,6 +1278508,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-236 | MB4 inactive runtime reader | Actual SD-before-data/private coupled owners | Invalid/kind/SD/impersonation refusal | No initialization | Existing225233 | Explicit ordered close | Bounded3SD | Borrowed original context not auth | Local negative only | No client SID input | Native CTest/source-only | SYSTEM positive pending | fixture-only;source-only |
 
 | REQ-237 | MB4 SYSTEM runtime reader | Original3SD/2DPAPI/couplednonce | Strict3version proofs/query failures | WholeJob/SCM/pins/cleanup | 234lifetime/236reader | Actual original context | Existing8192/caps | No old adoption | Fresh primary fixture | stdin credentials | Native actual+mutations | Not installer/restart | fixture-only;source-only |
+
+| REQ-238 | MB4 actual MSI context prerequisite | Three native mode/token/property receipts | Invalid handle/table/phase/counter refusal | No product publication or CA mutation | Actual237SDK/root lifetime | Synchronous checked CA returns and callback retirement | Originalimage/RPC/memorycaps;newboundedready8s | Shared MSI hosts unowned | Fresh primary/118pins/6maps | stdin credentials | SDK data+actual native+mutations | Not initializer/rollback authority | source-only;fixture-only |
 
 ## Master Backlog
 
@@ -1279550,7 +1279556,12 @@ TASK235 documents the missing trusted initializer/runtime composition contract a
 TASK236 inactive StorageRuntime reader takes caller-retained original admitted directory and trusted complete serviceSID;outer fixedservice/image/224ancestor authentication remains required. Reject impersonation,validateSID/219dir,query actual3SD allocations retained in preowned slots and218admit directory then225state beforeverify then233receipt beforeverify. Children private;only optionalcoupledrecord after alladmitted/context recheck,not authority. No create/commit/delete/ACL/missing-repair path. Explicitclose receipt,state,reverseSD,threadtoken;unknownchild/nativeoutput/release blocks remaining parent retirement and keeps stable owner. Borrowed directory neverclosed. Existingformats/code untouched;new29source context/CMake standaloneonly. Local native negatives/resource/sentinel checks and9regressions,positiveSYSTEM nextfreshfixture;no full runtime/installer acceptance.
 
 TASK237 freshMaskProxyStorageProbe237/t237-store-UUID/MaskProxyQA237 context,version3 400-byte public/96-byte private proofs. ProductStorageRuntime adds GetSecurityDescriptorLength<=8192 check before218 for eachsuccessfulknownSD,retaining old234manual bound. Freezeall29(new16codeheaders),local10CTest. Clone234 original224/231/225/233 parent creation/SD/metadata/noDELETEtransition andSCM/Jobs-before117pins/6maps withoutoldcontext rebind. Independentchild usesprivateRuntime reader,actualSystem/enabledSID andoriginalinheriteddirectoryfromauthenticatedparent;require3SDqueries/admissions/frees and2state+receiptDPAPIcalls/frees/dataH,knownclose/privatecontext-nonce/2cipherlengths. Allnewoutputs/lifetimesstaticoriginalowners;wholeoriginalJobqueryTRUE/active0/assigned-list0 before96proofEOF/cleanup. Nativeversion3 strictdecoder andmodels/actualmutations;ordinarycumulativeprocessTotal remainsdiagnostic. Old234accepted26/oldUNKNOWN/rawlogs/corpora exact. No installer/productionroot ornetworkmutation/restart/faultrecoveryclaim.
+
+TASK238 test-only SDK MSI/BinaryDLL with fixedfreshQA ProductCode/PackageCode,Property/Binary/CustomAction/sequence and minimalcostschema;no appFile/Registry/ServiceInstall/ServiceControl/RegisterProduct/PublishProduct/rebootactions. Three synchronous checked CAs:immediateType1,deferred3073,commit3585;fixedboundedCustomActionData for deferred/commit and ProductCode onlysupportedcontexts. DLL reads actualmode,primary/effectiveSystem,threadtokenpresence andclosesknownquerytokens/recordbefore0return;no asyncwork/mutation. Threadpresence is measured0or1,notassumedNoImpersonate=>NoThread;existingproductno-impersonationguardsunchanged. Sourcechecked normalMsiInstallProduct0 withdefaultcheckedCAreturns establishesCAknownclose;notsharedhostdeath. DedicatedSystemparent callsMSIbeforeexistingRootstorecreation,record-basedUIhandler preownedfixedbuffers/noasync/callbackretirement/defaultrestore;originalpackageH/hashpin/read-only,REBOOT=ReallySuppress/noUI/ownGUIDUnknownbefore-after. SharedOSMSIservice/CAhosts notowned/killed/claimedretired. Publicproofversion4 extends76DWORD by32 MSIwords(8client+3*8phase) =>108DWORD/IDs432/size528;existingprivateRuntime96 proof onlynewmagic. Parent/currentRoot4objects/3SDRuntime/PI-Job-SCM-6maps pattern unchanged. Newpackage data assethasownpin:118derived closure includingold117,aggregate3*262144 remains;package/DLL <=262144 andstdout16K/raw65K/reserve256MiB unchanged. Newactorreadybudget8s forMSIcoldstart versusold2372s,registeredbeforetest;outer15sworker/RPC90s unchanged,no retry onbusy1618/timeout. Inspect actualpackage tables/stream/no registration andnegativevariants;actual engine state notinferred from packagegeneration. Product29/native andolderQAexact. No productioninstaller/init/rollback/fault/crash/fullclientclaim.
+
+TASK238 pre-native self-challenge: Microsoft Service Startup and ServiceMain contracts state SCM can retain startup lock until RUNNING; indirectly starting sharedWindowsInstaller while temporaryprobe is START_PENDING can block. No native test has started and no observed product defect is claimed. Revise only new QA host:actualfixedSystem/enabledserviceSID/noThread/context checks,report RUNNING with controls0,then security/control/MSI sequence;STOPPED remains last operation. QAstatusisnotproductionavailability,product215/29/publicWindowsgate unchanged. Do not use unverified service dependencies,heartbeat or timeout extension to hide the lock. Existing8snewready/15souter/90sRPC bounds unchanged. Source inspector mustcheck actualSetServiceStatus success beforeMSI and rawSource/nativefailure preserved.
 ## Implementation Plan
+
 
 
 
@@ -1338236,3 +1338247,38 @@ Done Criteria:
 Planned Verification:
 - source-only: Current29/old26and142SDK96frozen98/oldQA/caps/staticowner/strict3wire/format/lint/docs/secrets/index.
 - fixture-only: Local10CTest/models/grammar;freshprimarySYSTEM/privateproof/wholeJob/12deny5/4objects/SCM/117pins/6maps/actualreceiptnegatives;finiteoriginalcoordinator monitoring and UNKNOWN preservation.
+
+### TASK-238: Measure actual read-only MSI session context
+Covers: REQ-238
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task238_msi_context.py
+- .idea-to-code/continuous-hardening/artifacts/task238-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task238-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task238-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task238-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task238-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task238-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task238-msi-probe.c
+- .idea-to-code/continuous-hardening/artifacts/task238-msi-client.hpp
+- .idea-to-code/continuous-hardening/artifacts/task238-msi-client.cpp
+- .idea-to-code/continuous-hardening/artifacts/task238-msi-package.py
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- New11privateQAinputs clone237 ownership framework plus SDK-only MSI builder/readback,read-only nativeDLL and synchronous client before originalstorecreation. TemporaryQAservice must verify fixed identity/context then report RUNNING with no controls before MSI to release SCM startup lock;this is not product readiness. Three actual mode/token/property phases,defaultcheckedCAreturns/no product-registration actions;528proof/version4/118pins(newpackage),newready8s budget/oldouter15s90s/caps unchanged. Strictbuild/models/invalid-session/oneprimaryrun/actualnegatives/docs/review/localcommit;alloriginalresults orboundedUNKNOWN,sharedMSIhosts untouched.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Microsoft Service Startup/ServiceMain contracts establish startup-lock counterexample; verify existing237 STOPPED-last remains, but add QA-only RUNNING/no-controls after real identity/context and before system/MSI calls. Verify inspected file qa_task237_runtime_store.py original bootstrap/SDK pin loop and collector-before-parser,task237-storage-probe.cpp original parent/root/metadata/STOPPED-last and task237-child-reader.cpp actual PI/wholeJob. Reuse product29 unchanged. MSI SDK tables/API are test data construction,not a production installer framework.
+- Assumption Handling: Verify actual mode/principal/thread presence and boundedProperty values,not flags-as-auth. Primary/effectiveSystem required;threadtoken presence diagnostic tied to actual close count,never RevertToSelf on engine thread. OwnGUIDUnknown(-1) is a specific query result,not query-error-as-empty. Sharedhost lifetime is not owned process proof.
+- Scope Boundary: Verify TASK-238 REQ-238 fourteenlistedpaths/newprivate11+3docs only;product29/oldcontexts/UNKNOWN untouched,no installertool/EULA/payment/productionnetwork/reboot/backupbypass/push. QA fresh GUID is not a production ProductCode or credential.
+- Real Path / Mock Policy: Test actual OS MSI database/stream/phase execution/native token and record callbacks;models/table variants separate. No customaction appstate write,asyncchild/thread creation or fakeinstallerresponse. Existingrootfixture remains explicitly isolated and does not confer productionauthority.
+- Regression Surface: Test fixedBinarySHA/schema/actionTypes/sequence/no registration andpackagevariants/invalidsession;strict528v4/mode/counter/UI/packagepin/ProductState/Job/SCM/guard negatives. Exactly118 reversepinsafterallownedJobs/SCM andMSIentryreturn;old117 protections preserved,source29 remains hash-exact.
+- Security/Safety Notes: Verify no MSI or indirectly started sharedservice while QA START_PENDING; RUNNING means only controlled temporary host with controls0. STOPPED remains last,product215 host/public gate unchanged. Verify every nativequery/MSIrecord/package/clientcallback output preowned andsuccess/error/output distinguished. CA0returnonlyafterknowncloses;normalglobalMSI0 pluscheckedreturns supportscloseclaim,notunownedhostdeath. No sharedserviceStop/kill orcacheglob cleanup,unexpectedactiveMSI/timeout no retry. Packageoriginalhash/read-no-write/delete pinheld,no arbitrarypropertypaths. UIquiet/ReallySuppress/no rebootactions;new8sreadyboundexplicit,oldSDK/aggregatecaps unchanged.
+- Shortcut Risk Check: Verify no dropped218/8192/wholeJob/protection assertions,unregister-as-callbackdeath assumption,defaultReturnContinue/async flags,productionbuilderclaim orskipNoImp measurement. Nativecallbacks fixedbuffers/thread-safe/failclosed;known completion before originalstorewrites. Never clean arbitraryProductCode orstopsharedInstaller to pass.
+- Reviewer Must Verify: Verify Implementation Quality Contract in same-agent review and obvious better alternative check:small SDK-only no-resource probe versus premature productiontool/installerengine. Sourcecallgraph and actualphase/return/pin facts must support reported boundaries. Actualthreadcontext/primary-effectiveSystem,ownGUIDstate,callback/resource closure and sharedhost limits are explicit;rollback/installerpermission remain pending.
+Done Criteria:
+- Actual package build/inspection/localnegatives/strictmodels andoneprimary normalMSI mode/context result plusknown original graph/118pins/6maps completeorboundedpartialdiagnosis. Allrawinputs/results preserved,docs/secrets/index/review/localcommit;no productioninstaller/rollback/fault/fullclientacceptance.
+Planned Verification:
+- source-only: Exactproduct29/old23723426/142SDK96frozen98/QA/UNKNOWN,table/CAcallgraph/returnchecked/caps/528ABI/callbackorder/format/lint/docs/secrets/index.
+- fixture-only: SDK MSI readback/negativevariants/DLLinvalidsession/models;freshprimary actual3phaseMSI+originalstore-reader/PI-Job-SCM/118pins6guards/actualreceiptmutations,finite monitoring andUNKNOWN preservation.
