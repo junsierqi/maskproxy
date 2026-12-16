@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T05:41:11+00:00",
+  "updated_at_utc": "2026-12-16T06:07:33+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1094-20261216042646",
-  "exploration_output_plan_revision": 1094,
-  "exploration_output_at_utc": "2026-12-16T04:26:46+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1098-20261216055702",
+  "exploration_output_plan_revision": 1098,
+  "exploration_output_at_utc": "2026-12-16T05:57:02+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1094-20261216042646",
-  "ready_task_output_plan_revision": 1094,
-  "ready_task_output_at_utc": "2026-12-16T04:26:46+00:00",
-  "current_focus": "MB4 production service-state root and persistence admission next;old217 lifetime open",
-  "next_gate": "Concrete protected-root/installer identity/durable state integration before service networking activation",
+  "ready_task_output_id": "continuous-hardening-r1098-20261216055702",
+  "ready_task_output_plan_revision": 1098,
+  "ready_task_output_at_utc": "2026-12-16T05:57:02+00:00",
+  "current_focus": "MB4 actualSYSTEM relative state creation and persistent owner integration next",
+  "next_gate": "Trusted root/ancestor and SYSTEM/serviceSID policy/output admission plus durable state and lifetime before host activation",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2623,6 +2623,18 @@
         "REQ-218",
         "REQ-219"
       ]
+    },
+    {
+      "name": "TASK221 inactive handle-relative exclusive state creation",
+      "timestamp_utc": "2026-12-16T06:07:33+00:00",
+      "event_sequence": 3932,
+      "delivered": "Fixed-state-leaf no-allocation NtCreateFile FILE_CREATE/native raw outcome;actual original-directory rename/replacementtrap/collision/concurrency fixtures and docs,host unlinked",
+      "verified": "source-only:strict native build/format/API and PE imports/254links/frozen bytes. fixture-only:original exits0/0/0,Release4of4 0.16s,new16create+28SD+12object+8lifecycle;10handles/5files/7dirs/2threads/SDretirement observed. Existing reparseSKIP1314 and uncertain native combination source-only explicit. Initial native-directory error fixture failure archived,product not relaxed.",
+      "next": "Inspect exact14file stage/index/secrets and localcommit TASK221. Then inspect actual SYSTEM retained-root relative creation integration under separately owned approved native context,followed by production installer/root lifetime,newstate schema/DPAPI/durable intent/IPC/recovery. Preserve217UNKNOWN/oldguards/72289/72296 and all raw failures;no backup bypass or push. Continue established full MB scope.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-221"
+      ]
     }
   ],
   "blocks": [
@@ -4195,10 +4207,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T04:26:21+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-221",
+      "description": "MB-4 inactive fixed-name statefile creation relative to original retained NtCreateFile directory HANDLE,explicit trusted native SD and FILE_CREATE only. No caller-selected path,open-existing,overwrite,fallback or implicit retry. Return complete native result including any unexpected HANDLE without discarding ownership uncertainty. Validate real renamed original directory versus replacement old path,existing files/directories/hardlinks and concurrent exclusive creation. Mechanical primitive only:caller must still authenticate root/ancestors/ACL and validate exact SYSTEM/serviceSID policy and output before use.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T05:56:46+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1094,
-  "event_sequence": 3919,
+  "plan_revision": 1098,
+  "event_sequence": 3933,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7443,6 +7462,16 @@
           "REQ-220"
         ],
         "plan_revision": 1094
+      },
+      {
+        "timestamp_utc": "2026-12-16T05:57:01+00:00",
+        "event_sequence": 3922,
+        "role": "planner",
+        "evidence": "Planned TASK-221 REQ-221 requirements and acceptance matrix with confirmed MB4 Controlled Exploration,tenfile scope and Implementation Quality Contract. Planned fixed-leaf RootDirectory FILE_CREATE/native raw result,caller-owned refs/trusted SD and218policy duty;219precheck not CAS. Planned actual rename/trap/collision/concurrent native fixtures and cleanup,source-only/fixture-only boundaries. No SCM/host/oldstate changes. Same-agent executor,production recovery deferred.",
+        "covers": [
+          "REQ-221"
+        ],
+        "plan_revision": 1098
       }
     ],
     "implementer": [
@@ -9886,6 +9915,16 @@
           "REQ-220"
         ],
         "plan_revision": 1094
+      },
+      {
+        "timestamp_utc": "2026-12-16T06:07:12+00:00",
+        "event_sequence": 3929,
+        "role": "implementer",
+        "evidence": "Implemented TASK-221 REQ-221 ten enumerated native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1098-20261216055702 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1098-20261216055739. Single inactive no-allocation fixed-state-leaf NtCreateFile FILE_CREATE with borrowed original directory and explicit trusted native SD;219metadata precheck and reject missing/null/defaulted DACL,not exact218service policy. Raw NTSTATUS/completion/information/HANDLE preserved;created exact success only,unexpected uncertain/no implicit close/retry/adoption. Actual local native rename/trap/collision/concurrency/invalidinput fixture,isolated libraryCTest and six docs. No service linkage/SCM/WFP/network/runtime/SDK/oldcontext change. Ordinary gated patches afterpreedit;native interception host-required. Same-agent execution.",
+        "covers": [
+          "REQ-221"
+        ],
+        "plan_revision": 1098
       }
     ],
     "validator": [
@@ -12118,6 +12157,16 @@
           "REQ-220"
         ],
         "plan_revision": 1094
+      },
+      {
+        "timestamp_utc": "2026-12-16T06:07:12+00:00",
+        "event_sequence": 3930,
+        "role": "validator",
+        "evidence": "Validated TASK-221 REQ-221 source-only:original final format/build/CTest native subprocesses observed exit0/0/0;MSVC19.36.32548 SDK10.0.26100 C++20 W4 WX utf8 permissive-/staticCRT,254local links/diff/source/old142 SDK96 frozen98 history and215image exact. Object actual API refs IsValidSecurityDescriptor/GetSecurityDescriptorDacl plus NtCreateFile linker symbol;final testPE imports NtCreateFile and hostPE does not. fixture-only:ReleaseCTest4/4 0.16s,new16 actual local file cases,renamed retainedNtroot/replacementtrap/content/independent128IDs,existingfile/directory/case-insensitive hardlink collision exactC0000035/C00000BA,no outputhandle;2threads onecreate/onecollision. Invalid roots/SD/missingNULLdefaultedDACL beforecall.10originalhandles closed,5ownedfiles/7dirs independently absent,2threadsjoined/nativeSDfreed;all first/intermediate/final roots absent. Original8lifecycle/28SD/12object pass,reparseSKIP1314 explicit. Native unexpected completion/handle combinations source-reviewed only,not fault-injected. First failed sources/binary/logs archived and cleanupobserved;product not relaxed.",
+        "covers": [
+          "REQ-221"
+        ],
+        "plan_revision": 1098
       }
     ],
     "reviewer": [
@@ -14320,6 +14369,16 @@
           "REQ-220"
         ],
         "plan_revision": 1094
+      },
+      {
+        "timestamp_utc": "2026-12-16T06:07:13+00:00",
+        "event_sequence": 3931,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-221 REQ-221 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:direct documented fixed-leaf RootDirectory FILE_CREATE versus fullpath reconstruction or generic store/framework;selected minimal mechanical primitive. Actual destination confirmed by independent re-open/content/full128ID,oldpathtrap unchanged;real existingdir returns FILE_IS_A_DIRECTORY not namecollision,onlytestexpectedcode fixed. Explicit descriptor and nonNULL nondefaulted DACL prevent implicitdefault;valid SD still not exact service policy,caller218admission/root ancestors and output checks mandatory. Borrowed root must originate precedingNtCreateFile;219precheck not atomicCAS,exclusive fixed leaf does not prove all-races/originalobject-or-noeffect theorem. Created requires exact two success statuses/FILE_CREATED/nonnullvalidHANDLE;all raw uncertain output retained,no hidden cleanup,retry or path fallback. ActualSystem use/ACL/durability/DPAPI/IPC/crash not proven. Test token refs now in owningfixture before effects;unknown file refs block directoryrelease;controlled same-user fixture cleanup not hostile-peer authority. Existing217partialUNKNOWN/72289/72296/oldlogs and reparseSKIP retained;no product activation or fullphase completion.",
+        "covers": [
+          "REQ-221"
+        ],
+        "plan_revision": 1098
       }
     ],
     "closer": []
@@ -14327,22 +14386,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3909,
+  "exploration_output_event_sequence": 3923,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3910,
+  "ready_task_output_event_sequence": 3924,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1013-20261215182136",
-      "timestamp_utc": "2026-12-15T18:21:36+00:00",
-      "plan_revision": 1013,
-      "event_sequence": 3543,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-203"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1017-20261215183307",
       "timestamp_utc": "2026-12-15T18:33:07+00:00",
@@ -14551,15 +14599,26 @@
         "TASK-220"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1098-20261216055702",
+      "timestamp_utc": "2026-12-16T05:57:02+00:00",
+      "plan_revision": 1098,
+      "event_sequence": 3924,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-221"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-220",
-  "current_task_entered_at_utc": "2026-12-16T04:26:48+00:00",
-  "current_task_event_sequence": 3911,
-  "current_task_ready_output_id": "continuous-hardening-r1094-20261216042646",
+  "current_task_id": "TASK-221",
+  "current_task_entered_at_utc": "2026-12-16T05:57:04+00:00",
+  "current_task_event_sequence": 3925,
+  "current_task_ready_output_id": "continuous-hardening-r1098-20261216055702",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T05:41:11+00:00",
-  "current_task_closure_event_sequence": 3919,
+  "current_task_closed_at_utc": "2026-12-16T06:07:33+00:00",
+  "current_task_closure_event_sequence": 3933,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -16790,22 +16849,29 @@
       "event_sequence": 3919,
       "entry_event_sequence": 3911,
       "ready_task_output_id": "continuous-hardening-r1094-20261216042646"
+    },
+    {
+      "task_id": "TASK-221",
+      "status": "verified",
+      "reason": "checkpoint TASK221 inactive handle-relative exclusive state creation: Fixed-state-leaf no-allocation NtCreateFile FILE_CREATE/native raw outcome;actual original-directory rename/replacementtrap/collision/concurrency fixtures and docs,host unlinked",
+      "next": "Inspect exact14file stage/index/secrets and localcommit TASK221. Then inspect actual SYSTEM retained-root relative creation integration under separately owned approved native context,followed by production installer/root lifetime,newstate schema/DPAPI/durable intent/IPC/recovery. Preserve217UNKNOWN/oldguards/72289/72296 and all raw failures;no backup bypass or push. Continue established full MB scope.",
+      "timestamp_utc": "2026-12-16T06:07:33+00:00",
+      "event_sequence": 3933,
+      "entry_event_sequence": 3925,
+      "ready_task_output_id": "continuous-hardening-r1098-20261216055702"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1094-20261216042734",
-  "pre_edit_plan_revision": 1094,
-  "pre_edit_at_utc": "2026-12-16T04:27:34+00:00",
-  "pre_edit_event_sequence": 3914,
-  "pre_edit_task_id": "TASK-220",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1098-20261216055739",
+  "pre_edit_plan_revision": 1098,
+  "pre_edit_at_utc": "2026-12-16T05:57:39+00:00",
+  "pre_edit_event_sequence": 3928,
+  "pre_edit_task_id": "TASK-221",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task220_service_storage.py",
-    ".idea-to-code/continuous-hardening/artifacts/task220-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task220-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task220-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task220-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task220-storage-build.json",
-    ".idea-to-code/continuous-hardening/artifacts/task220-storage-audit.json",
+    "clients/desktop/windows_service/storage_create.hpp",
+    "clients/desktop/windows_service/storage_create.cpp",
+    "clients/desktop/windows_service/storage_create_test.cpp",
+    "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-service-storage.md",
     "docs/windows-service-entry.md",
     "docs/windows-persistent-owner.md",
@@ -16814,8 +16880,8 @@
     "docs/repository-layout.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1094-20261216042646",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1094-20261216042646",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1098-20261216055702",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1098-20261216055702",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -24906,6 +24972,29 @@
       "plan_revision": 1094,
       "event_sequence": 3914,
       "at_utc": "2026-12-16T04:27:34+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1098-20261216055739",
+      "task_id": "TASK-221",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/storage_create.hpp",
+        "clients/desktop/windows_service/storage_create.cpp",
+        "clients/desktop/windows_service/storage_create_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-service-storage.md",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1098-20261216055702",
+      "exploration_output_id": "continuous-hardening-explore-r1098-20261216055702",
+      "visible_output_id": "continuous-hardening-visible-r1098-20261216055737",
+      "plan_revision": 1098,
+      "event_sequence": 3928,
+      "at_utc": "2026-12-16T05:57:39+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -32597,6 +32686,28 @@
       "exploration_output_id": "continuous-hardening-explore-r1094-20261216042646",
       "event_sequence": 3913,
       "acquired_at_utc": "2026-12-16T04:27:33+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1098-20261216055738",
+      "owner": "agent",
+      "task_id": "TASK-221",
+      "files": [
+        "clients/desktop/windows_service/storage_create.hpp",
+        "clients/desktop/windows_service/storage_create.cpp",
+        "clients/desktop/windows_service/storage_create_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-service-storage.md",
+        "docs/windows-service-entry.md",
+        "docs/windows-persistent-owner.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "plan_revision": 1098,
+      "ready_task_output_id": "continuous-hardening-r1098-20261216055702",
+      "exploration_output_id": "continuous-hardening-explore-r1098-20261216055702",
+      "event_sequence": 3927,
+      "acquired_at_utc": "2026-12-16T05:57:38+00:00"
     }
   ],
   "delegation_records": [
@@ -34115,6 +34226,16 @@
       "plan_revision": 1089,
       "event_sequence": 3905,
       "recorded_at_utc": "2026-12-16T04:26:20+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1094-20261216055646",
+      "classification": "new-related-scope",
+      "summary": "TASK221 handle-relative exclusive statefile creation",
+      "rationale": "Confirmed MB4 durable owner requires creating state relative to retained original directory rather than resolving a reusable full pathname. TASK220 tests SYSTEM ACL on path-created fixtures only;new production helper must preserve native evidence and never adopt existing file.",
+      "action": "Implement one inactive fixed-leaf NtCreateFile FILE_CREATE primitive,real local rename/trap/collision/concurrent tests,isolated CMake/docs/localcommit. No service activation or old-state cleanup.",
+      "plan_revision": 1094,
+      "event_sequence": 3920,
+      "recorded_at_utc": "2026-12-16T05:56:46+00:00"
     }
   ],
   "scope_override_records": [
@@ -35030,7 +35151,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1094-20261216042732",
+  "visible_output_id": "continuous-hardening-visible-r1098-20261216055737",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -38629,6 +38750,20 @@
       "at_utc": "2026-12-16T04:27:32+00:00",
       "assistant_body_sha256": "6235d75b6734467aba5ab94133fc7c68955297f535e493c6b84c2b6536036e14",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1098-20261216055737",
+      "task_id": "TASK-221",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1098-20261216055702",
+      "exploration_output_id": "continuous-hardening-explore-r1098-20261216055702",
+      "plan_revision": 1098,
+      "event_sequence": 3926,
+      "at_utc": "2026-12-16T05:57:37+00:00",
+      "assistant_body_sha256": "ed730d14d2e756b7665a96cce7b5805efa7ba8e9c26413856ced4dd7c03231b5",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -38777,7 +38912,8 @@
         "TASK-208 dev23 SDK96 immutable distribution accepted",
         "TASK-209 actual installed dev23 SDK96 accepted",
         "TASK-210 actual installed96 original scoped parent accepted",
-        "TASK220 actual SYSTEM service-storage components accepted"
+        "TASK220 actual SYSTEM service-storage components accepted",
+        "TASK221 inactive handle-relative exclusive state creation"
       ],
       "covered_requirements": [
         "REQ-8",
@@ -38869,7 +39005,8 @@
         "REQ-208",
         "REQ-209",
         "REQ-210",
-        "REQ-220"
+        "REQ-220",
+        "REQ-221"
       ],
       "deferred_reason": "",
       "exploration_evidence": "MB-3 actual900second accounting/resource/fault/restore/cleanup accepted and QA removed. User explicitly selected standard OpenVPN plus registration tool, stable shared config owner self-service unbind distinct from certificate revoke, Windows/Linux first then macOS/Android/iOS. Independently explore existing identity/session/policy/admission/client code and mature extra-auth/local-key approaches before choosing executable requirements; same-IP oldTLS revival fence is required.",
@@ -38926,9 +39063,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T04:26:44+00:00",
-  "master_backlog_plan_revision": 1094,
-  "master_backlog_event_sequence": 3907,
+  "master_backlog_synced_at_utc": "2026-12-16T05:56:50+00:00",
+  "master_backlog_plan_revision": 1098,
+  "master_backlog_event_sequence": 3921,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -41172,6 +41309,28 @@
         "REQ-220"
       ],
       "plan_revision": 1094
+    },
+    {
+      "timestamp_utc": "2026-12-16T06:07:14+00:00",
+      "id": "F-221-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "First native CTest passes3/4 but storage_create fails expectedcode for existing-directory leaf:actual C00000BA STATUS_FILE_IS_A_DIRECTORY rather than filecollision C0000035. Both native rejection/nooutputHANDLE;first original fixture cleanupobserved and root independently absent. Before changingtest archived source/header/CMake/exe/lib and hashes;first logs retained. Onlytest changed to separate exacttypederror,productclassification unchanged. Later review added explicit missing/NULL/defaulted DACL precondition to uphold planned noimplicitdefault and independent destination fileID witness;firstpassing snapshot retained. Final actual16cases/4of4/cleanup pass.",
+      "covers": [
+        "REQ-221"
+      ],
+      "plan_revision": 1098
+    },
+    {
+      "timestamp_utc": "2026-12-16T06:07:32+00:00",
+      "id": "I-221",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning:separate valid native refusal outcomes by objectkind rather than assuming one shared collisionerror. Preserve original failure sources/image+cleanup before correctivefixture. Object COFF NtCreateFile external symbol is not prefixed __imp_ in installedSDK declaration;source-only inspection first mistakenly expected identicalimport spelling. Corrected inspection to exact external symbol plus actual finalPE imports,not product/API/frozen-source changes. Planner first evidence matcher rejected phrasing;recorded requirements+acceptance matrix explicitly before READY. Initial learning text rejected one nonASCII word,then corrected before checkpoint. No installed skill changes or new governance proposed.",
+      "covers": [
+        "REQ-221"
+      ],
+      "plan_revision": 1098
     }
   ],
   "pending_plan_update_sections": [],
@@ -41709,8 +41868,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "50b04f6dcf231607d86155468d0a8b580f8132e94ed24ca08d08489912e61bc1",
-  "ready_task_output_plan_fingerprint": "50b04f6dcf231607d86155468d0a8b580f8132e94ed24ca08d08489912e61bc1",
+  "exploration_output_plan_fingerprint": "cbead9a1a15185d7c925ed1c9beefcd1dd04c0e044053149957da8bafd2a3182",
+  "ready_task_output_plan_fingerprint": "cbead9a1a15185d7c925ed1c9beefcd1dd04c0e044053149957da8bafd2a3182",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

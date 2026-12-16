@@ -1,5 +1,7 @@
 # Windows 服务存储安全描述符组件
 
+TASK221 adds inactive [handle-relative exclusive state creation](windows-service-storage.md): actual renamed-directory/replacement trap,collision and concurrency fixtures pass16cases. Caller root/ACL admission and durable storage/recovery remain open;host unlinked,217 UNKNOWN and219 reparse skip preserved.
+
 TASK220 [actual SYSTEM/service-SID storage components](windows-service-storage.md) pass in a dedicated native fixture:3protected objects,8restricted access denials,original service/process/thread/files/SCM cleanup,3Jobs before117pins and6oldmaps. Product host/schema/IPC/crash/fullVPN remain unverified;217 UNKNOWN and219 reparse skip remain.
 
 TASK219 adds inactive [original-handle storage object observations](windows-service-storage.md): actual file/directory/hardlink/pending-delete/pipe fixtures pass;reparse fixture explicitly skipped1314. No filesystem ownership/ACL/recovery authority;host unlinked and217 UNKNOWN preserved.
@@ -199,3 +201,65 @@ python .idea-to-code/continuous-hardening/artifacts/qa_task220_service_storage.p
 内核以及同账号恶意代码不在此夹具威胁假设内。普通用户访问拒绝不等于 System 最小
 权限已经成立。实际安装根/祖先固定、新独立 schema/DPAPI、精确持久重放、生产 IPC、
 服务崩溃恢复和完整 VPN/设备闭环仍须实现和验收；219的 reparse 原生跳过仍保留。
+
+## TASK221：相对原目录句柄的排他文件创建
+
+TASK-221 / REQ-221 / MB-4，source-only / fixture-only。
+[create_storage_state](../clients/desktop/windows_service/storage_create.cpp) 是未接入服务的
+机械文件创建组件，不是持久状态存储或 ACL 准入。调用方须始终保有原始目录 HANDLE，
+并且按 [NtCreateFile 的 RootDirectory 合约](https://learn.microsoft.com/en-us/windows/win32/api/winternl/nf-winternl-ntcreatefile)
+由之前的 NtCreateFile 取得该句柄；可信祖先、安装身份、目录 ACL 和固定服务身份
+仍须独立核对。219 的对象检查仅是调用前观察，不构成原子安全屏障。
+
+组件只创建一个固定单段名称 `state`，不接受路径、任意名称或 disposition 参数。
+只调用一次 NtCreateFile：FILE_CREATE、OBJ_CASE_INSENSITIVE、显式 SD、排他共享，
+FILE_NON_DIRECTORY_FILE / FILE_SYNCHRONOUS_IO_NONALERT / FILE_OPEN_REPARSE_POINT；
+不按旧路径重开，不打开已有对象，不覆盖，不回退、重试、自动关闭或清理。
+原生调用同步但没有应用级超时；CTest 的10秒上限只界定失败诊断，不能把超时杀进程
+称为文件清理成功。没有根据较宽泛的 OBJECT_ATTRIBUTES 说明，声称此处具备
+OBJ_DONT_REPARSE 的跨版本保证；实际调用不使用该标志。
+
+输入 SD 必须是完整、稳定、可信的原生分配，拒绝空/无效描述符，以及缺失、NULL、
+defaulted DACL。**这仍不是 SYSTEM/服务 SID 策略检查**：ACE 权限、继承保护和属主等
+必须由调用方另行使用218组件准入，创建后也须检查真实对象。当前测试的当前用户
+受保护 DACL 故意不符合218策略，不能当成实际 SYSTEM 存储验收。
+
+结果保留前置检查错误、原始 NTSTATUS、completion status、Information 及任何返回
+HANDLE。只有双 STATUS_SUCCESS、FILE_CREATED 和有效非空 HANDLE 才分类为 created，
+随后仍需输出准入。负 NTSTATUS 且无输出句柄分类 refused，仅表示原生拒绝，不能
+推出任意文件系统/过滤器下均无副作用，或据此作持久恢复。其他结果（包括 pending、
+不完整成功、异常句柄）均为 uncertain，调用方须保留完整结果诊断，不得自动关闭、
+重试或据名称清理。异常原生组合只做源码审核，本项没有故障注入证明这些分支。
+
+本机 MSVC19.36.32548 / SDK10.0.26100.0，C++20 /W4 /WX /utf-8 /permissive-、静态CRT，
+独立服务 CMake 构建和 Release CTest 4/4 通过。新增16个实际文件系统检查：
+
+- 保持原 NtCreateFile 目录句柄，将目录改名，在旧路径创建替代目录和同名诱饵文件；
+  新文件出现在改名后的原目录，独立重开读取内容、原生完整128位 ID 比较确认目的地，
+  诱饵内容和对象保持独立。
+- 已有文件、已有目录、大写同名硬链接均明确拒绝且不返回句柄；原文件内容不变。
+  两线程从同一个原始目录句柄竞争，一方创建，一方拒绝；双方结束后才检查结果。
+- 空/无效/文件类型根句柄，空/无效 SD，以及缺失、NULL、defaulted DACL 在调用前拒绝。
+- 显式消费10个原始句柄关闭（含准备阶段 token），5个新自有文件和7个新自有目录
+  逐项删除后另查缺失，两个线程 join、原生 SD 释放完成。未知原句柄不重复关闭，
+  子文件退役未知时不释放目录句柄。仅限受控新夹具，非恶意同账号并发恢复证明。
+
+首次 CTest 失败源于测试把所有碰撞都写成 STATUS_OBJECT_NAME_COLLISION；实际已有
+目录因 FILE_NON_DIRECTORY_FILE 返回 STATUS_FILE_IS_A_DIRECTORY。两者都是明确拒绝、
+无输出句柄，首次夹具清理已观察。仅修正测试分别核对准确错误码，不改产品分类或
+限制。首次失败、首次通过及审核中间版本的源码、原生镜像、原始日志均保留在
+build/task221-plan/，最终原协调器结果另记，不覆盖旧证据。
+
+原8个生命周期、28个 SD、12个对象场景回归通过；继承的 reparse 创建仍 SKIP1314，
+未启用权限或改用备用机。215宿主/原镜像、218/219组件及220原始验收材料保持原字节；
+库依赖 ntdll，服务宿主仍只链接 advapi32，未开放连接/恢复入口。
+
+```powershell
+cmake -S clients/desktop/windows_service -B build/windows-owner-task221 -G "Visual Studio 17 2022" -A x64
+cmake --build build/windows-owner-task221 --config Release -- /nr:false /m:1
+ctest --test-dir build/windows-owner-task221 -C Release --output-on-failure -V
+```
+
+同一代理实施、验证和审核，无独立认证。SYSTEM 集成、安装目录及祖先准入、新 schema、
+既有状态打开、DPAPI、持久写前日志、崩溃重放和 IPC 仍需后续实现验收；217 UNKNOWN、
+旧72289/72296及原保护记录原样保留。本项不代表第1/2阶段或完整产品已完成。

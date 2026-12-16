@@ -1278310,6 +1278310,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278362,30 +1278364,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK219 committed1c5fa54 actual current-user filesystem observations pass12cases/reparseSKIP1314;218 descriptor semantics pass28fixtures. Actual SYSTEM/serviceSID native file ACL and restricted-account access remain unverified under confirmed MB4.
+- Trigger: TASK220 committed e5c1274 confirms dedicated SYSTEM/serviceSID ACL fixtures,not retained-directory relative creation or durable state. Read actual storage_security/object,CMake,214architecture and218-220 evidence before proposal.
 - Constraints:
-  - Thirteen listed ignored-QA/docs paths only;production215/218/219 code/CMake,original215image,142/SDK96/frozen98/history and all old216/217/218/219 sources/evidence remain exact. Dedicated MaskProxyStorageProbe220 name must be absent/exclusively created;never touch retained MaskProxyOwner217 service/UNKNOWN117refs or72289/72296. Primary approved Windows only,new private cohort;Linux readonly old guards,backup not used. No WFP/network/host reboot/sharedACL/privilege enabling or credentials in files/args/logs.
+  - Ten enumerated native/docs paths only;215host/image,218/219components,220QA/evidence,SDK and historic UNKNOWN unchanged. New local controlled fixtures only,no SCM/WFP/network/reboot/old cleanup or credentials. Root untracked local never read.
 - Planned Scope:
-  - Required Now: Native dedicated LocalSystem/SID1 probe executes actual frozen218/219 functions on new protected anchor/store dirs and statefile. SYSTEMowner/group,protected exact SYSTEM/probeSID2ACE,actual GetSecurityInfo/metadata. Actor verifies original live service process HANDLE independently from PID hint before authorizing file effects;probe waits only for its fixture protocol,no product-host delay or fakeRUNNING. Restricted self-token disables Administrators and maxprivileges,checks effective identity/groups/privileges;8 real read/write/security/delete opens must deny5,known unexpected successful handles closed once. Revert and verify no thread token before own control I/O. Then exact-ID/SD checks and original file/dir retirement/absence,original service/thread/process/config/SD/Delete/absence and parent query Jobs before pins.
-  - Deferred: Production installer/ProgramData ancestor lifetime,SYSTEM storage schema/DPAPI/persistence/IPC/restart recovery and fullVPN/device/protocol/product work. Probe root is in an owned controlled fixture,not a hostile same-account or durable installer boundary. Original217 native lifetime remains UNKNOWN;219 native reparseSKIP1314 remains untested.
-  - What READY Will Cover: New fixed probe C++/actor C/private fixed-size wire header/CMake template/builder-coordinator/build-audit,actual one storage profile and strict models/receipts;current CMake/native sources explicitly frozen in new generated context while old guards stay refusing;216 fixed readonly reader beforeafter/old92and41 maps,original resources-before117pins/six docs and localcommit.
+  - Required Now: A small inactive no-allocation helper creates fixed single-component state relative to borrowed original NtCreateFile directory HANDLE with explicit complete stable native SD. Precheck original disk/directory using219 and native SD validity only;exact ACL policy remains caller218admission,not generic SD parser. Single NtCreateFile FILE_CREATE,OBJ_CASE_INSENSITIVE,non-directory/synchronous/open-reparse flags,exclusive sharing. Return raw status/completion/information/HANDLE plus not-attempted/created/refused/uncertain outcome. No auto close/retry/rename/delete/path fallback;unexpected native outputs retained for caller diagnosis,not converted to clean absence. Real original-dir rename/old-path trap,candidate-file/directory/hardlink collisions and concurrent one-winner creation;explicit original handles and cleanup receipts.
+  - Deferred: Installer/root/ancestor acquisition,serviceSID-authenticated ACL policy wiring,output admission,existing state opening,schema/DPAPI/journal/fsync/crash recovery/IPC and service activation. New fixture current-user SD is deliberately not accepted SYSTEM policy. Old217UNKNOWN and219reparseSKIP remain. No generic all-races/original-object-or-no-effect security theorem.
+  - What READY Will Cover: storage_create header/cpp/native test,existing isolated library/CTest and six docs;strict C++20/W4/WX/staticCRT native build,real file writes/readbacks/IDs/rename/collisions/concurrency and explicit cleanup,format/import/source/frozen/doc/index review and localcommit.
 - Options Considered:
-  - Option A: Current-account descriptor conversion or synthetic AccessCheck only;insufficient real SYSTEM file/object access evidence,rejected as full acceptance.
-  - Option B: Independent dedicated SCM LocalSystem/serviceSID fixture with gate before file effects,original retained handles,restricted self-token negative and explicit original retirement;selected.
-  - Option C: Reuse/clean unknown217 service,change frozen product host to hold for capture,enable privileges,widen ACL or substitute backup host;rejected.
+  - Option A: Rebuild a full path then CreateFileW CREATE_NEW;rejected because old directory path may now name a replacement.
+  - Option B: Documented NtCreateFile RootDirectory with one fixed leaf and FILE_CREATE;selected,root must be retained from preceding NtCreateFile per public contract. Structural native SD check is distinct from exact218policy;no user data reaches this API.
+  - Option C: Generic storage manager/driver,new path traversal framework or production installer first;unnecessary to verify this bounded primitive,deferred.
 - Decision:
-  - Chosen option: B,new narrowly owned native storage acceptance fixture using unchanged product functions.
-  - Decision reason: Exercises genuine filesystem SD and effective token access across privilege boundary without production installer activation or prior-service authority assumptions.
-  - Rejected options: SavedPID/name adoption,unknown cleanup/retry,default ACL inference,synthetic token as actualservice proof,fullstorage claims from fixtures and credential persistence.
-  - Unverified items: SCM/native token/file operations may fail;retain bounded diagnostics and actual UNKNOWN rather than relax checks. Non-malicious trusted QA actor/current-account and other SYSTEM/admin/kernel are controlled-fixture threat assumptions,not production IPC or hostile-user path ownership proof.
+  - Chosen option: B,small mechanical exclusive handle-relative creation with caller-owned raw result.
+  - Decision reason: Public user-mode native API directly supports relative directory HANDLE plus create-only disposition;no allocation,hidden resource cleanup or path reconstruction is needed.
+  - Rejected options: Existing-file adoption,open-if/overwrite,lookup by savedID,unbounded retries,SDNULL/default ACL,claimed policy from IsValidSecurityDescriptor,activation in fixedhost or oldUNKNOWN cleanup.
+  - Unverified items: Public NtCreateFile Attributes contract lists0/OBJ_CASE_INSENSITIVE,so do not rely on generic OBJ_DONT_REPARSE claims. One fixed component plus FILE_CREATE does not prove all hostile concurrency,ancestor trust,filesystem filter behavior or durable recovery. Native synchronous syscall has no application deadline;CTest timeout is bounded diagnosis,not safe cleanup proof.
   - Decision adequacy:
-    - Alternatives checked: frozen218SD/219HANDLE actual code/build/results,214 storage/privilege architecture,217 short-process capture and equal-deadline failure;public SCM/serviceSID/token/file/security contracts.
-    - Why selected path is better under current constraints: Stable fixture phase gate gives real original process capture before writing;separate protected anchor limits parent delete-child ambiguity;restrict rather than enable privileges;no new production API or service-host behavior.
-    - Not-proven-optimal boundary: Private file gates are a test protocol,not authenticated production IPC. PID only hint;original HANDLE/image/time/token validation is controlled affiliation,not generic SCM generation CAS. Parent-owned cohort is not a production trusted ancestor after pins/service crash.
+    - Alternatives checked: Actual isolated native library/helpers/build ownership;Microsoft NtCreateFile RootDirectory/FILE_CREATE/IO_STATUS_BLOCK/security descriptor/CreateOptions contracts and SDK declaration.
+    - Why selected path is better under current constraints: Fixed leaf prevents traversal/ADS inputs;retained original root avoids reconstructing a replaced full path;exact raw completion distinguishes successful new file from incomplete/unexpected output.
+    - Not-proven-optimal boundary: Trusted native memory/lifetimes and serialized output ownership remain caller duties. Local current-user controlled fixtures do not prove actual SYSTEM output ACL,production authenticated IPC,hostile-admin resistance or permanent flush.
 - Verification Plan:
-  - source-only: Strict C11/C++20/W4/WX/staticCRT/pinned native toolchain/API/ABI/source/archive hashes;new explicit source bindings and old frozen guard refusal preserved;format/docs/index/secrets.
-  - fixture-only: Native probe realSYSTEM objects3,actual SD+metadata/8restricted access errors,original same-HANDLE/process/thread/SCM/file cleanup;old fixed readonly policy+SD beforeafter/six oldmaps and3Jobs-before117pins. Typed receipt/source/failure/corruption models,known inner waits reserve margin within unchanged15sec parent frames;failure bounded UNKNOWN.
-- Required User Input: none;ongoing user-authorized test-host acceptance and local checkpoints,stdin-only current-session credentials.
+  - source-only: Strict isolated MSVC/C++20/W4/WX/staticCRT/format/import and source/diff/doc/index/frozen checks,host stays unlinked,no SDK edits.
+  - fixture-only: Actual local ordinary native SD,new files/directories/rename trap/IDs and content,existingfile/directory/hardlink refusal,concurrent one-winner/one-refusal,invalid roots/descriptor and explicit original cleanup. Observe original CTest exit or record timeout/unknown,never rerun unknown resources.
+- Required User Input: none;established MB4 architecture and authorized local scoped work/checkpoint.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278441,6 +1278443,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-219 | MB-4 original-handle object observations | Actual file/directory/opaque IDs and hardlink/invalid refusal | path/saved IDs as ownership or permissive fallback | No ACL/install/mutation authority | Caller-held original HANDLE only | invalid handle/kind/reparse/delete/multiplelinks | fixed bounded same-handle samples | no state persistence | no cleanup authorization | Typed native failure | native fixture observations/cleanup | actual owned local filesystem and strict build | fixture-only;source-only |
 
 | REQ-220 | MB-4 actual SYSTEM storage components | New protected anchor/store/file exactSD+native IDs,8actual restricted denials and original full cleanup | synthetic ACL or STOPPED/name/PID as proof,unknown217 reuse | Dedicated fixture only,no durable installer/IPC/fullstorage claim | Frozen218/219 exact functions/currentCMake bound separately | original construction/token/close/file/SCM failure records UNKNOWN | finite inner waits below15s outer cap | parent immutable calling0 before SCM effects | retire original files/service/threads/process/Jobs before pins | no credentials | raw exact executed sources/native proofs and oldmaps | actual approved Windows context/readonly Linux guards | fixture-only;source-only |
+
+| REQ-221 | MB-4 fixed-leaf original-directory exclusive creation | Actual rename/trap destination,existing file/dir/hardlink and concurrent one-winner | path re-resolution/open-if/adoption/defaultACL/retry | Mechanical inactive helper;caller ACL/root trust and output validation remain | Existing219 observation,isolated native CMake | Raw native output/uncertain HANDLE retained;no inferred clean absence | finite CTest;native syscall not cancel-safe | fixed leaf and borrowed original root | original handle cleanup only for known new fixtures | no credentials | raw build/CTest/IDs/cleanup receipts | local Windows only | fixture-only;source-only |
 
 ## Master Backlog
 
@@ -1279417,6 +1279421,12 @@ Probe rechecks exact SD and original IDs,then one original-handle file dispositi
 New source context explicitly binds current product CMake and native functions;old216/217 guards stay byteexact/refuse changedCMake. Reuse only byte-verified readonly216reader asset/common generated boot selector;not old facts bypass. Source142/SDK96/meta4/frozen98/history9 exact and noSDKcopy. Native images<=262144 each,total3asset cap unchanged;RPC262144/log16384/rawreceipt65536 and256MiB reserve unchanged. New header actorSID from accepted216 native principal metadata (not credentials),current native token must match;runtime context only primary approved host,credential JSON stdin/memory,never CLI/disk/log. Original before/after WFP2key policy/SD observers and Windows92/Linux41 beforeafterfinally maps;old217 service untouched/UNKNOWN.
 
 Native fixtures and strict models/source/import/wire/schema/actual receipt-corruption tests;same-agent implementation/validation/review and local checkpoint,not complete ACL installer/DPAPI/storage/IPC/crash/globalVPN. Raw QA/evidence ignored and preserved. Existing component acceptance matrix rows218/219 explicitly related toMB4 without upgrading prior evidence;original historical checkpoints unchanged.
+
+TASK221 REQ221 MB4 inactive handle-relative exclusive state creation. create_storage_state takes borrowed original directory HANDLE obtained with NtCreateFile plus complete stable trusted native SD,not client bytes. Caller authenticates root/ancestors/serviceSID/ACL with218 and owns root lifetime.219 validates current root type/metadata before one call;this precheck is not atomic security admission. Fixed state leaf,FILE_CREATE only,explicit SD,OBJ_CASE_INSENSITIVE,FILE_NON_DIRECTORY_FILE|FILE_SYNCHRONOUS_IO_NONALERT|FILE_OPEN_REPARSE_POINT,read/write/attributes/READ_CONTROL/DELETE/SYNCHRONIZE and no sharing. No path,disposition or flags parameters. No OBJ_DONT_REPARSE reliance,open-existing/overwrite/fallback/repair/retry/flush/cleanup. Structural SD validity not exact permission proof;current-user test SD intentionally differs from service policy. No host linkage/activation.
+
+Result contains precondition Win32 error,raw NTSTATUS/completion-status/information and any output HANDLE. Outcome created only exact STATUS_SUCCESS on both completions,FILE_CREATED and valid non-null HANDLE. Refused only terminal negative native status with null output,which is not a general no-side-effect or cleanup receipt. Unexpected/pending/mixed results remain uncertain and retain raw output;caller must not authorize use/delete/retry from them. Initial sentinel and explicit not-attempted outcome distinguish precondition refusal. Function never closes output or borrowed root,no RAII discarding uncertainty,no allocation/callback/injected syscall. Future caller must hold result before call and retain unexpected refs until diagnosed,validate resulting SD/type/identity then implement durable schema separately.
+
+Native fixtures use preceding NtCreateFile root acquisition,owned build-dir scope/current-user explicit protected native SD. Rename original A to B while rootH retained,create trapA and existing state payload,relative create must produce B/state and preserve A/state independently. Inspect IDs/content via retained/independent native calls;existing file/directory/hardlink collision never opened/overwritten;two simultaneous calls hold outputs until both complete,exact one new file and one refusal. Invalid roots/descriptor refused before effect. Original handles consumed once,only new owned test objects deleted/absence checked,unknown retains directories and reports diagnosis. All original test/build/CTest coordinators observed;native timeout implies unknown,not cancellation cleanup success. Source-only versus actual controlled local filesystem fixture-only boundary explicit;actual SYSTEM integration and flush/recovery are later.
 ## Implementation Plan
 
 
@@ -1337591,3 +1337601,34 @@ Done Criteria:
 Planned Verification:
 - source-only: strict native compiler/C11-C++20/W4/WX/staticCRT/import/ABI/source/limit/frozen currentCMake and218/219/SDK provenance,format/docs/index/secrets.
 - fixture-only: actual primaryWindows SYSTEM/serviceSID3objects/8restricted opens/original lifetimes and old policy/maps/3Jobs-before117pins;strict source/schema/control/failure/corruption models;unavailable path leaves recorded UNKNOWN,not skipped into pass.
+
+### TASK-221: Add fixed-leaf handle-relative exclusive state creation
+Covers: REQ-221
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/storage_create.hpp
+- clients/desktop/windows_service/storage_create.cpp
+- clients/desktop/windows_service/storage_create_test.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-service-storage.md
+- docs/windows-service-entry.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+- docs/security.md
+- docs/repository-layout.md
+Execution Details:
+- Implement inactive no-allocation fixed-leaf FILE_CREATE native helper/result,borrowed original NtCreateFile root/trusted explicit native SD. Reuse219 precheck;single synchronous NtCreateFile/exclusive sharing,no fallback or automatic cleanup. Complete native outputs retained,created only exact successful FILE_CREATED,HANDLE valid;terminal negative null refusal is not safe recovery proof,others uncertain. Actual owned local rename/replacement trap,collision file/dir/hardlink,concurrency one-winner and invalid-input fixtures;explicit original handle/file/dir cleanup receipts. Extend existing isolated library/CTest only;strict build/format/import/frozen/docs/index review,localcommit.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify actual218nativeSD and219borrowedHANDLE result patterns,220actualSYSTEM fixture boundaries,214persistent architecture and isolated CMake;Microsoft user-mode NtCreateFile contract and SDK declaration.
+- Assumption Handling: Verify complete stable native memory/root lifetime and caller policy admission. SD structural validity is not exact service policy;root precheck not race-proof,C++ no allocation/auto cleanup. Raw unexpected native output cannot be silently dropped or grant use/deletion.
+- Scope Boundary: Verify TASK-221 REQ-221 ten enumerated native/docs files only;reject out-of-scope edits. No product host/service activation,SCM/WFP/network/runtime/package/SDK changes,old log/UNKNOWN/local access,credential handling or backup tests.
+- Real Path / Mock Policy: Test actual NtCreateFile/filesystem calls with current-user explicit SD,real rename/trap/data/IDs/negative collisions/concurrency. Not actual SYSTEM integrated admission,DPAPI,durability,IPC or all-races proof;no mocked native success claimed real.
+- Regression Surface: Test invalid null/invalid/file root,null/invalid native descriptor,existing file/case/directory/hardlink refusal,preserved payload/trap and actual one-winner concurrent effects,original handle retirement/independent absence;existing native lifecycle/SD/object regressions retain skips.
+- Security/Safety Notes: Verify FILE_CREATE/fixed leaf/no path inputs and no permissive default/null descriptor. Caller218policy remains required;new primitive not public host. Refused native status not durable no-effect guarantee;uncertain output never auto closed/retried/deleted. Owned fixtures cleanup once,keepdirectory pins on unknown refs.
+- Shortcut Risk Check: Verify no overwritten failed logs,removed assertions,inventedzeroID rule,OBJ_DONT_REPARSE unsupported guarantee,path fallback,shared ancestor ACL repair,privilege enabling or passing build advertised as recovery acceptance.
+- Reviewer Must Verify: Verify Implementation Quality Contract in same-agent review and obvious better alternative:small direct native helper versus path reconstruction or generic framework;check real destination/content/IDs/concurrency/cleanup and raw output ownership. Preserve all historical state and scopes.
+Done Criteria:
+- Strict native build and existing/new real filesystem CTest pass or bounded explicit failure/UNKNOWN retained;rename trap/content/collision/concurrency prove selected limited behavior,original owned cleanup/absence observed. Docs/ledger/frozen/index reviewed/localcommit. No wholeproduct/storage/recovery acceptance.
+Planned Verification:
+- source-only: Strict C++20 MSVC W4 WX utf8 permissive-/staticCRT,format/import/source/frozen/index/secrets/docs checks;unchanged215host/image,218/219sources,220QA/audit and all old UNKNOWN.
+- fixture-only: Actual local native fixed-leaf creation/rename trap/data/IDs/collisions/concurrency/negative roots/SD and original cleanup;existing native CTests;explicit inherited reparseSKIP1314 remains untested. No remote tests started for this scope.

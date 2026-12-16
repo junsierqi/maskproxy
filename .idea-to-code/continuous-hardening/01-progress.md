@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 production service-state root and persistence admission next;old217 lifetime open
-- Next gate: Concrete protected-root/installer identity/durable state integration before service networking activation
+- Current focus: MB4 actualSYSTEM relative state creation and persistent owner integration next
+- Next gate: Trusted root/ancestor and SYSTEM/serviceSID policy/output admission plus durable state and lifetime before host activation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-220 REQ-220 Controlled Exploration B/acceptance matrix/13file implementation plan. Dedicated new Probe220 SYSTEM/serviceSID objects3 using frozen218/219;8real restricted-self-token denials,no privilege enabling. Original service/process/thread/files/SCM/Jobs-beforepins and old policy/maps,resource facts separated from business outcome,bounded inner deadlines below15sec. New exact currentCMake binding preserves oldguards/refusals/217UNKNOWN;no production IPC/storage/installer or fullVPN claim. Same-agent executor,no separate supervisor;approved primary hosts/stdin-only credentials. | REQ-220 |
-| Implementer | Implemented TASK-220 REQ-220 thirteen ignored-QA/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1094-20261216042646 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1094-20261216042734. Dedicated MaskProxyStorageProbe220 native C++ SYSTEM/SID fixture plus original-ref C actor/private136wire/strict CMake builder/new explicit source binding and typed coordinator. Actual frozen218SD/219HANDLE functions,protected anchor/store/file and public8byte payload,restricted self-token8accessattempts/revert before control,exact original SD/ID/disposition/close/absence;original same-handle SCM/process/thread/Jobs/pins and old readonly guards. No product code/CMake/SDK/core/network/WFP/sharedACL/old217 service change. Native edits ordinary gated patch,interception host-required. Same-agent executor,no separate supervisor;credentials memory/stdin only. | REQ-220 |
-| Validator | Validated TASK-220 REQ-220 source-only:MSVC19.36.32548 SDK10.0.22621 C11/C++20 W4 WX/staticCRT,exact native images167424SHA b2e702931f36bb0dc3637ee0617e8d522281ff589b6d2ab77a91c3210c97fded and137728SHA1fc88c7c596a783ec58d13438acaf94f635a598af381012054a9f9cc1579f403,imports/ABI/format/Ruff direct0,247doclinks/oldbodybytes/product10/142/SDK96/meta4/frozen98/history exact,old CMake guards unchanged/refuse. fixture-only:7models/direct0 and76ACTUAL receipt corruptions refuse. Actual task220-storage-4e5ca2b950 original21956 exits0/logclosed;System/SID3newobjects,6nativeSD+IDchecks/6querySDfrees/public8byte writeflushread,8effective restricted-user opens eachERROR_ACCESS_DENIED5/Adminsdenyonly/maxprivdisabled exceptNotify/noSYS-or-serviceSID/revertNoThreadToken/tokens-accesshandlesclosed. Original SysprocessPID380 retainedsameHANDLE exits50,starter0,SCM1066/50/configSDsame/duplicate1073/oneDelete/specific1060/allrefsclosed/no forcedtermination. Actor4frames1260 and two readonly4frame320 observers/engineclose/EOF0/3Jobs0empty-beforecloseddrained then117unique reversepins,6oldmaps equal,minfree1472278528 and original caps. Raw encoded2305;executed coordinator/create/run byteexact;SDKcopy0. Production storage/IPC/recovery/fullVPN not accepted;217UNKNOWN/219reparseskip preserved. | REQ-220 |
-| Reviewer | Reviewed TASK-220 REQ-220 Implementation Quality Contract in same-agent review,no independent security certification. Fit established MB4 actual SYSTEM storage prerequisite,not full product/subscription/protocol/client completion. Considered obvious better alternative:small independent native OS fixture using unchanged production predicates versus synthetic ACL-only tests or generic broker;selected fixed new service and protected nested anchor to isolate parentDeleteChild ambiguity. Verified actual native source/execution hashes/private signed-principal context/full original resources and76counterexamples;resource closure separated from access outcome so failed business cannot become pass. PID hint only,retained fresh live HANDLE/image/time/token required before file effects;test protocol hold belongs fixture,product host unchanged/no fakeRUNNING. Current-user SID metadata not physical device/certificate proof or production IPC authorization. Actual restricted-token group/privilege checks and8kerneldenials,no privilege enabling. Other SYSTEM/admin/kernel and malicious same-account outsidecontrolledfixture;parentcohort not durable installer ancestor,LocalSystem notleastprivilege. Reparse1314skip and old217UNKNOWN remain. First strict build failed include order,not SDK defect;native source review found starter-pointer stack lifetime on earlyfail,220singlecase nowstaticOwner/old217 untouched;old successful images/receipt/source archivedexact before pre-remote rebuild,no originalNativeRun or log overwritten. Initial model wrong exception type correctedonlytest. Oldfrozen guard not weakened,new CMake/product bindings explicit. All product code unchanged and source checkpoints historical;actual installer/pins/durable schema/DPAPI/IPC/crash/native original215extra and fullnetwork/device/MBlater work open. | REQ-220 |
+| Planner | Planned TASK-221 REQ-221 requirements and acceptance matrix with confirmed MB4 Controlled Exploration,tenfile scope and Implementation Quality Contract. Planned fixed-leaf RootDirectory FILE_CREATE/native raw result,caller-owned refs/trusted SD and218policy duty;219precheck not CAS. Planned actual rename/trap/collision/concurrent native fixtures and cleanup,source-only/fixture-only boundaries. No SCM/host/oldstate changes. Same-agent executor,production recovery deferred. | REQ-221 |
+| Implementer | Implemented TASK-221 REQ-221 ten enumerated native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1098-20261216055702 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1098-20261216055739. Single inactive no-allocation fixed-state-leaf NtCreateFile FILE_CREATE with borrowed original directory and explicit trusted native SD;219metadata precheck and reject missing/null/defaulted DACL,not exact218service policy. Raw NTSTATUS/completion/information/HANDLE preserved;created exact success only,unexpected uncertain/no implicit close/retry/adoption. Actual local native rename/trap/collision/concurrency/invalidinput fixture,isolated libraryCTest and six docs. No service linkage/SCM/WFP/network/runtime/SDK/oldcontext change. Ordinary gated patches afterpreedit;native interception host-required. Same-agent execution. | REQ-221 |
+| Validator | Validated TASK-221 REQ-221 source-only:original final format/build/CTest native subprocesses observed exit0/0/0;MSVC19.36.32548 SDK10.0.26100 C++20 W4 WX utf8 permissive-/staticCRT,254local links/diff/source/old142 SDK96 frozen98 history and215image exact. Object actual API refs IsValidSecurityDescriptor/GetSecurityDescriptorDacl plus NtCreateFile linker symbol;final testPE imports NtCreateFile and hostPE does not. fixture-only:ReleaseCTest4/4 0.16s,new16 actual local file cases,renamed retainedNtroot/replacementtrap/content/independent128IDs,existingfile/directory/case-insensitive hardlink collision exactC0000035/C00000BA,no outputhandle;2threads onecreate/onecollision. Invalid roots/SD/missingNULLdefaultedDACL beforecall.10originalhandles closed,5ownedfiles/7dirs independently absent,2threadsjoined/nativeSDfreed;all first/intermediate/final roots absent. Original8lifecycle/28SD/12object pass,reparseSKIP1314 explicit. Native unexpected completion/handle combinations source-reviewed only,not fault-injected. First failed sources/binary/logs archived and cleanupobserved;product not relaxed. | REQ-221 |
+| Reviewer | Reviewed TASK-221 REQ-221 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:direct documented fixed-leaf RootDirectory FILE_CREATE versus fullpath reconstruction or generic store/framework;selected minimal mechanical primitive. Actual destination confirmed by independent re-open/content/full128ID,oldpathtrap unchanged;real existingdir returns FILE_IS_A_DIRECTORY not namecollision,onlytestexpectedcode fixed. Explicit descriptor and nonNULL nondefaulted DACL prevent implicitdefault;valid SD still not exact service policy,caller218admission/root ancestors and output checks mandatory. Borrowed root must originate precedingNtCreateFile;219precheck not atomicCAS,exclusive fixed leaf does not prove all-races/originalobject-or-noeffect theorem. Created requires exact two success statuses/FILE_CREATED/nonnullvalidHANDLE;all raw uncertain output retained,no hidden cleanup,retry or path fallback. ActualSystem use/ACL/durability/DPAPI/IPC/crash not proven. Test token refs now in owningfixture before effects;unknown file refs block directoryrelease;controlled same-user fixture cleanup not hostile-peer authority. Existing217partialUNKNOWN/72289/72296/oldlogs and reparseSKIP retained;no product activation or fullphase completion. | REQ-221 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -20771,4 +20771,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK220 actual SYSTEM service-storage components accepted: Dedicated realSYSTEM/serviceSID3objects plus8restricted kernelaccessdenials using exact218/219 components;full original service/file/thread/process/SCM and Job-beforepin receipts,new explicit source context/docs; verified: source-only:strict C11/C++20/W4/WX/staticCRT/import/ABI/Ruff/format/frozenbytes/247links;fixture-only:7models/76actualcorruptions,21956exit0-logclosed/System3objects/8denials5/6SDchecks/public8bytes,Syspeer380exit50/starter0/oneDelete-specific1060/3Jobs0before117pins/6oldmaps/minfree1472278528/raw2305. Exactexecuted sources. No production storage/IPC/recovery/fullVPN;old217UNKNOWN and219reparseSKIP remain.; gate: pass
 - Covers: REQ-220, REQ-218, REQ-219
+
+### 2026-12-16T05:56:46+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1094-20261216055646: new-related-scope TASK221 handle-relative exclusive statefile creation
+
+### 2026-12-16T05:56:46+00:00 - requirement-add
+
+- Detail: REQ-221: MB-4 inactive fixed-name statefile creation relative to original retained NtCreateFile directory HANDLE,explicit trusted native SD and FILE_CREATE only. No caller-selected path,open-existing,overwrite,fallback or implicit retry. Return complete native result including any unexpected HANDLE without discarding ownership uncertainty. Validate real renamed original directory versus replacement old path,existing files/directories/hardlinks and concurrent exclusive creation. Mechanical primitive only:caller must still authenticate root/ancestors/ACL and validate exact SYSTEM/serviceSID policy and output before use.
+- Covers: REQ-221
+
+### 2026-12-16T05:56:50+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T05:57:01+00:00 - role-planner
+
+- Detail: Planned TASK-221 REQ-221 requirements and acceptance matrix with confirmed MB4 Controlled Exploration,tenfile scope and Implementation Quality Contract. Planned fixed-leaf RootDirectory FILE_CREATE/native raw result,caller-owned refs/trusted SD and218policy duty;219precheck not CAS. Planned actual rename/trap/collision/concurrent native fixtures and cleanup,source-only/fixture-only boundaries. No SCM/host/oldstate changes. Same-agent executor,production recovery deferred.
+- Covers: REQ-221
+
+### 2026-12-16T05:57:02+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1098-20261216055702
+
+### 2026-12-16T05:57:04+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-221; ready_output=continuous-hardening-r1098-20261216055702
+
+### 2026-12-16T05:57:37+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1098-20261216055737 for TASK-221
+
+### 2026-12-16T05:57:38+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1098-20261216055738: agent owns TASK-221
+
+### 2026-12-16T05:57:39+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1098-20261216055739 for TASK-221
+
+### 2026-12-16T06:07:12+00:00 - role-implementer
+
+- Detail: Implemented TASK-221 REQ-221 ten enumerated native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1098-20261216055702 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1098-20261216055739. Single inactive no-allocation fixed-state-leaf NtCreateFile FILE_CREATE with borrowed original directory and explicit trusted native SD;219metadata precheck and reject missing/null/defaulted DACL,not exact218service policy. Raw NTSTATUS/completion/information/HANDLE preserved;created exact success only,unexpected uncertain/no implicit close/retry/adoption. Actual local native rename/trap/collision/concurrency/invalidinput fixture,isolated libraryCTest and six docs. No service linkage/SCM/WFP/network/runtime/SDK/oldcontext change. Ordinary gated patches afterpreedit;native interception host-required. Same-agent execution.
+- Covers: REQ-221
+
+### 2026-12-16T06:07:12+00:00 - role-validator
+
+- Detail: Validated TASK-221 REQ-221 source-only:original final format/build/CTest native subprocesses observed exit0/0/0;MSVC19.36.32548 SDK10.0.26100 C++20 W4 WX utf8 permissive-/staticCRT,254local links/diff/source/old142 SDK96 frozen98 history and215image exact. Object actual API refs IsValidSecurityDescriptor/GetSecurityDescriptorDacl plus NtCreateFile linker symbol;final testPE imports NtCreateFile and hostPE does not. fixture-only:ReleaseCTest4/4 0.16s,new16 actual local file cases,renamed retainedNtroot/replacementtrap/content/independent128IDs,existingfile/directory/case-insensitive hardlink collision exactC0000035/C00000BA,no outputhandle;2threads onecreate/onecollision. Invalid roots/SD/missingNULLdefaultedDACL beforecall.10originalhandles closed,5ownedfiles/7dirs independently absent,2threadsjoined/nativeSDfreed;all first/intermediate/final roots absent. Original8lifecycle/28SD/12object pass,reparseSKIP1314 explicit. Native unexpected completion/handle combinations source-reviewed only,not fault-injected. First failed sources/binary/logs archived and cleanupobserved;product not relaxed.
+- Covers: REQ-221
+
+### 2026-12-16T06:07:13+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-221 REQ-221 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:direct documented fixed-leaf RootDirectory FILE_CREATE versus fullpath reconstruction or generic store/framework;selected minimal mechanical primitive. Actual destination confirmed by independent re-open/content/full128ID,oldpathtrap unchanged;real existingdir returns FILE_IS_A_DIRECTORY not namecollision,onlytestexpectedcode fixed. Explicit descriptor and nonNULL nondefaulted DACL prevent implicitdefault;valid SD still not exact service policy,caller218admission/root ancestors and output checks mandatory. Borrowed root must originate precedingNtCreateFile;219precheck not atomicCAS,exclusive fixed leaf does not prove all-races/originalobject-or-noeffect theorem. Created requires exact two success statuses/FILE_CREATED/nonnullvalidHANDLE;all raw uncertain output retained,no hidden cleanup,retry or path fallback. ActualSystem use/ACL/durability/DPAPI/IPC/crash not proven. Test token refs now in owningfixture before effects;unknown file refs block directoryrelease;controlled same-user fixture cleanup not hostile-peer authority. Existing217partialUNKNOWN/72289/72296/oldlogs and reparseSKIP retained;no product activation or fullphase completion.
+- Covers: REQ-221
+
+### 2026-12-16T06:07:14+00:00 - record-F
+
+- Detail: F-221-1: First native CTest passes3/4 but storage_create fails expectedcode for existing-directory leaf:actual C00000BA STATUS_FILE_IS_A_DIRECTORY rather than filecollision C0000035. Both native rejection/nooutputHANDLE;first original fixture cleanupobserved and root independently absent. Before changingtest archived source/header/CMake/exe/lib and hashes;first logs retained. Onlytest changed to separate exacttypederror,productclassification unchanged. Later review added explicit missing/NULL/defaulted DACL precondition to uphold planned noimplicitdefault and independent destination fileID witness;firstpassing snapshot retained. Final actual16cases/4of4/cleanup pass.
+- Covers: REQ-221
+
+### 2026-12-16T06:07:32+00:00 - record-I
+
+- Detail: I-221: Learning:separate valid native refusal outcomes by objectkind rather than assuming one shared collisionerror. Preserve original failure sources/image+cleanup before correctivefixture. Object COFF NtCreateFile external symbol is not prefixed __imp_ in installedSDK declaration;source-only inspection first mistakenly expected identicalimport spelling. Corrected inspection to exact external symbol plus actual finalPE imports,not product/API/frozen-source changes. Planner first evidence matcher rejected phrasing;recorded requirements+acceptance matrix explicitly before READY. Initial learning text rejected one nonASCII word,then corrected before checkpoint. No installed skill changes or new governance proposed.
+- Covers: REQ-221
+
+## TASK221 inactive handle-relative exclusive state creation (gate: pass)
+
+- Timestamp: 2026-12-16T06:07:33+00:00
+- Delivered: Fixed-state-leaf no-allocation NtCreateFile FILE_CREATE/native raw outcome;actual original-directory rename/replacementtrap/collision/concurrency fixtures and docs,host unlinked
+- Verified: source-only:strict native build/format/API and PE imports/254links/frozen bytes. fixture-only:original exits0/0/0,Release4of4 0.16s,new16create+28SD+12object+8lifecycle;10handles/5files/7dirs/2threads/SDretirement observed. Existing reparseSKIP1314 and uncertain native combination source-only explicit. Initial native-directory error fixture failure archived,product not relaxed.
+- Next: Inspect exact14file stage/index/secrets and localcommit TASK221. Then inspect actual SYSTEM retained-root relative creation integration under separately owned approved native context,followed by production installer/root lifetime,newstate schema/DPAPI/durable intent/IPC/recovery. Preserve217UNKNOWN/oldguards/72289/72296 and all raw failures;no backup bypass or push. Continue established full MB scope.
+- Covers: REQ-221
+
+### Verification - TASK221 inactive handle-relative exclusive state creation (gate: pass)
+
+- Timestamp: 2026-12-16T06:07:33+00:00
+- Verified: source-only:strict native build/format/API and PE imports/254links/frozen bytes. fixture-only:original exits0/0/0,Release4of4 0.16s,new16create+28SD+12object+8lifecycle;10handles/5files/7dirs/2threads/SDretirement observed. Existing reparseSKIP1314 and uncertain native combination source-only explicit. Initial native-directory error fixture failure archived,product not relaxed.
+- Covers: REQ-221
+
+### 2026-12-16T06:07:33+00:00 - checkpoint
+
+- Detail: TASK221 inactive handle-relative exclusive state creation: Fixed-state-leaf no-allocation NtCreateFile FILE_CREATE/native raw outcome;actual original-directory rename/replacementtrap/collision/concurrency fixtures and docs,host unlinked; verified: source-only:strict native build/format/API and PE imports/254links/frozen bytes. fixture-only:original exits0/0/0,Release4of4 0.16s,new16create+28SD+12object+8lifecycle;10handles/5files/7dirs/2threads/SDretirement observed. Existing reparseSKIP1314 and uncertain native combination source-only explicit. Initial native-directory error fixture failure archived,product not relaxed.; gate: pass
+- Covers: REQ-221
 
