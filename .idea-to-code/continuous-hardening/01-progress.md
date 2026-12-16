@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 correct versioned ordinary Job coordinator and complete primary observations
-- Next gate: REQ228partial:localobservationscomplete,primaryblockedbeforeRPC;REQ227pending/oldUNKNOWNprotected
+- Current focus: MB4 fresh SYSTEM independent reader with evidence-based whole-Job retirement next
+- Next gate: REQ228ordinarydiagnosticcomplete;REQ227independentSystemproof/lifetime stillrequired before installer/journal/IPC/recovery
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-228 REQ-228 requirements/acceptance matrix,Controlled Exploration B and six-file Implementation Quality Contract. Explicit Verify source pattern wording satisfies quality-field keyword gate; actual inspected227 query loop/failed sample/originalworker order unchanged. Full implementation update omits leading historical blank prefix to avoid known duplicate-prefix bug. Five native status/raw/PID-list samples,original lifecycle and actual local+primary observation;no Total assumption,no SCM/root/DPAPI,REQ227 pending. Approved frozen runtime and old UNKNOWN preserved. Same-agent executor. | REQ-228 |
-| Implementer | Implemented TASK-228 REQ-228 six scoped privateQA/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1132-20261216092815 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1132-20261216092914. SmallKernel32 ordinary-process probe/event+pipe/twoHANDLE_LIST+oneJOB_LIST/limit1/kill-on-close/originalProcessInformation;five status/error/return/raw48accounting and independentPIDlist samples beforeinterpretation,then originalprocess-thread-handle/Job/pipeclosure. Coordinator freezes19unchangednative/old227partial/localbuilder/image/SDK andpreservespre-nativevariants;worker closesoriginalscopebeforestrictdata parse. TypedJSONwaiting handlesCRLF andexacttypes. Localactualresultcomplete;remoteFAILED beforefirstRPC duewrongrun_rpc attribute,notprimaryacceptance. Three targeted docs,no productcode/corebuild changes. No oldtransportmonkeypatch/sourceguardrelaxation/227retry. Ordinarygatedpatches,hostinterception host-required,same-agent executor. | REQ-228 |
-| Validator | Validated TASK-228 REQ-228 source-only:pinnedMSVC14.36.32532 SDK10.0.22621.0 C++20W4WX/staticCRT/ABI48offset36,40,44/sourceimports/noSCM-DPAPI-WFP;checkedformat/lint/parse/build/7models originalexitsall0;onecompleteoutermodel/15corruptions refused;19nativeinputs/oldSDK/227partial evidence exact. fixture-only:original localcoordinator session80365exit0/log/resultcollected;NativeScopeComplete/6parenthandlesclosed/eventpipe4byteproof+EOF/process-threadexit0/finaloriginalJobPIDlist0after2polls. ParentinJobtrue;stagesinitial0,0,0;created1,1,0;attrsdeleted1,1,0;exitheld2,1,0;handlesclosed2,1,0 (total,active,limit-terminated);allqueryTRUE/error0/raw48independentlydecoded. Originalchild18472 andlatertransientJobmember8344 observed,no originalH/imageidentityforlatter/no savedPIDopen. Remoteonlycohorttask228-job-9acd5f4589 original14680exit1/logclosed;AttributeError transport.run_rpc beforefirstRPC,finallyclose/emptyguards{}.0RPC/0nativeprocess/0upload/0remoteprobedir,not6snapshotpass/no newnativeUNKNOWN. Alllocalcoordinatorsobserved;no currentunmonitoredtest. REQ228primarypending/REQ227notaccepted. | REQ-228 |
-| Reviewer | Reviewed TASK-228 REQ-228 Implementation Quality Contract in same-agent review,no independentclearance. Considered obvious better alternative:smallordinarynativecountertraceversusanotherSYSTEMroot/serviceorreplacingTotal1withguessed2. NativeactualtraceidentifiesasecondtransientPID;notmerelyduplicatecounterinterpretation,andidentity/causeunconfirmed. Active-limit1 boundsconcurrency,nottotalmembership;mustretainoriginalJobuntilindependentPIDlistempty,notonlyleaderexit. OfficialTotalincludesfailedlimitassociations,observedterm0doesnotidentifyhelper. Localordinaryevent/pipe/parentalreadyinJob differsfrom227SystemDPAPI,parentcontextunrecordedthere;cannotretroactivelyacceptnonce/read/retirement. MissingactualcountersdiagnosedwithoutSCM/root effects. Newworker source/modelcollectsoriginalbeforebusinessparse butremoteexecutionnotreached. Wrongtransportmethodisrealcoordinatorbug;callable/signaturepreflightneededbeforeSSH. Preserveoriginalbuilder/source/localproof/failingcoordinatoranduseversionednewdriverreusingunchangedimage,notmutatingoldmoduleorweakeningfrozenhash. Guardmap0not6;no newremote nativeUNKNOWN,old217/227/72289/72296preserved. Namespacechangesonlyliteralprefix/mode,SDKunchanged;dictliteralstylewithunshadowedbuiltin andnarrowtrustedlocalexecannotation reviewed. No phase/production/independentreaderclaim. | REQ-228 |
+| Planner | Planned TASK-229 REQ-228 REQ-229 requirements/acceptance matrix/Controlled Exploration B/four-file qualitycontract. Actual227rpc API and228failure/local trace show precise coordinator repair. Newdriver reusesimmutable228 image/scripts/schema andfreshUUID;source/signature preflight andseparatebuilder/currentdriver provenance,notoldmodulemutation orrecompile. Actualprimary/originalresourceevidence required;REQ227pending. Same-agent executor. | REQ-228, REQ-229 |
+| Implementer | Implemented TASK-229 REQ-228 REQ-229 four scoped coordinator/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1136-20261216102001 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1136-20261216102208. Newversioneddriver usesactualtransport.rpc/callable-signature-sourcechecks beforeconnect,oldcaps andfreshUUID. Importsunchanged228native/create/run/schema,nevercallsbrokenremote/mutatesoldmodules/rebindsbuild. Separatecurrent229sourcehashandoriginal228builder/image/local/partial/failure hashes. Byteexact228scripts/currentt228runtimeprefixcontract reused withfreshUUID,localartifacttask229prefix.No data/pathtransformation ornativecompile/localrerun. Actualprimarycomplete;three targeted docs. Ordinarygatedpatches/hostinterception host-required,same-agent executor. | REQ-228, REQ-229 |
+| Validator | Validated TASK-229 REQ-228 REQ-229 source-only:lint/format/parse/3actualAPI-signature-source/immutablecontractmodels pluscompleteoutermodel/15negativecases all0;19productinputs/oldSDK/frozen227-228/transportsourceexact/148doclinks/MB1to3exact. fixture-only:cohorttask229-job-bb3133f73b original3900exit0/logclosed;approvedprimaryoriginalworkeridentity/image/birth/UserSID/EOF/exit0/outerJob emptydrainedclosed before114pins inexactreverseorder;6oldmapsmatch. Native5queriesTRUE/error0/raw48:initial0,0,0;created1,1,0;attrs1,1,0;exitheld2,1,0;handlesclosed2,1,0(total,active,limit-terminated),sameaslocal. Originalnativeprocess/threadexit0,4bytepipeproof/EOF/6parenthandles/Jobclosed/finalsuccessfulPIDlist0. DifferenttransientJobmemberobserved,imageidentityunconfirmed/no savedPIDopen.48actualreceiptmutations rejected/originalauditsession59171exit0. RawRPC1592bytes. No SystemDPAPI/nonce/restart/recovery/productionacceptance;REQ227pending and217/227UNKNOWN preserved. No original228source/localrecord rewritten. | REQ-228, REQ-229 |
+| Reviewer | Reviewed TASK-229 REQ-228 REQ-229 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:thinnewversionedcoordinatorreusingimmutable228contracts/image versuseditingoldsource-proof/monkeypatchtransport/recompilingunchangedCpp. Actualrpc API/sig/sourcepreflight beforeconnect resolvesconfirmedfailurewithoutchangingnativealgorithm orcaps. Reusingoriginalapprovedt228prefixwithfreshUUID isexplicitcontract,notdatarewriting/oldcohortreplay;current229driverandoriginalbuilderhashes separate. Actualprimarysamecumulative1to2/transientdifferentPID confirmsgroup-lifetimechecksneeded,notleader-onlycompletion;memberimage/original227counterunconfirmed. QueryBool/raw/valuebindingandindependentPIDlistempty checked;alloriginalnative/outerJob/EOF/pins/guards mappedtoreceipts. Resourcefactsbeforestrictbusinessparse avoids228/227preemptionpattern;no finitefakeproof.AcceptanceisordinarydiagnosticREQ228only,notSystemreader/journal/installer/rollback/securityclearance. FrozenTask228partial/Task227UNKNOWN/old217/72289/72296 remainunchanged,neverreclaimbyPID/name/newnormaldata. NewSystemscope mustinstrumentactualqueryandwholeJobmembershipbeforeindependentreadacceptance. Three docs sufficient/no unrelatedmodulemoves ordependencyframework. | REQ-228, REQ-229 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21479,4 +21479,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK228 partial ordinary Job accounting diagnosis: Smallnativeordinaryevent-pipeJobtrace/actuallocal5stages+knownscopeclosure/parsermodels/three docs;primarycoordinatorbugbeforeRPC preserved.19productnativeinputsunchanged; verified: source-only:pinnedMSVCSDK/W4WX/ABI/format/lint/7models/15outercorruptions/frozenoldfacts. fixture-only:localoriginalexit0/Raw48statusalltrue/Total1to2/actualtransientsecondPID/finalPIDlist0after2polls/6parenthandles+pipe+originalprocess-threadJobclosed. Primaryoriginal14680exit1/logclosed/0RPC/0nativeprocess/0upload/0guards;notprimaryacceptance. No newremotenativeUNKNOWN,old227/217/protections preserved.; gate: partial
 - Covers: REQ-228
+
+### 2026-12-16T10:18:45+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1132-20261216101845: new-related-scope TASK229 complete primary Job observations with corrected coordinator
+
+### 2026-12-16T10:18:46+00:00 - requirement-add
+
+- Detail: REQ-229: MB4 repair the confirmed pre-RPC coordinator defect and complete REQ228 primary ordinary Job observations. New source binds original228 builder/image/local/partial audit and its own driver hash separately. Use actual frozen transport.rpc and inspect its signature/callability before connect;reuse unchanged native image and generated scripts/validator with fresh approved t228-job UUID. No old module monkeypatch,source guard relaxation,recompile,SCM/root/DPAPI/WFP action. Observe original coordinator/native/outerJob/EOF/pins/6oldmaps and negative receipt evidence. REQ227 remains pending.
+- Covers: REQ-229
+
+### 2026-12-16T10:18:50+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T10:20:00+00:00 - role-planner
+
+- Detail: Planned TASK-229 REQ-228 REQ-229 requirements/acceptance matrix/Controlled Exploration B/four-file qualitycontract. Actual227rpc API and228failure/local trace show precise coordinator repair. Newdriver reusesimmutable228 image/scripts/schema andfreshUUID;source/signature preflight andseparatebuilder/currentdriver provenance,notoldmodulemutation orrecompile. Actualprimary/originalresourceevidence required;REQ227pending. Same-agent executor.
+- Covers: REQ-228, REQ-229
+
+### 2026-12-16T10:20:01+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1136-20261216102001
+
+### 2026-12-16T10:20:03+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-229; ready_output=continuous-hardening-r1136-20261216102001
+
+### 2026-12-16T10:22:06+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1136-20261216102205 for TASK-229
+
+### 2026-12-16T10:22:07+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1136-20261216102207: agent owns TASK-229
+
+### 2026-12-16T10:22:08+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1136-20261216102208 for TASK-229
+
+### 2026-12-16T10:32:54+00:00 - role-implementer
+
+- Detail: Implemented TASK-229 REQ-228 REQ-229 four scoped coordinator/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1136-20261216102001 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1136-20261216102208. Newversioneddriver usesactualtransport.rpc/callable-signature-sourcechecks beforeconnect,oldcaps andfreshUUID. Importsunchanged228native/create/run/schema,nevercallsbrokenremote/mutatesoldmodules/rebindsbuild. Separatecurrent229sourcehashandoriginal228builder/image/local/partial/failure hashes. Byteexact228scripts/currentt228runtimeprefixcontract reused withfreshUUID,localartifacttask229prefix.No data/pathtransformation ornativecompile/localrerun. Actualprimarycomplete;three targeted docs. Ordinarygatedpatches/hostinterception host-required,same-agent executor.
+- Covers: REQ-228, REQ-229
+
+### 2026-12-16T10:32:55+00:00 - role-validator
+
+- Detail: Validated TASK-229 REQ-228 REQ-229 source-only:lint/format/parse/3actualAPI-signature-source/immutablecontractmodels pluscompleteoutermodel/15negativecases all0;19productinputs/oldSDK/frozen227-228/transportsourceexact/148doclinks/MB1to3exact. fixture-only:cohorttask229-job-bb3133f73b original3900exit0/logclosed;approvedprimaryoriginalworkeridentity/image/birth/UserSID/EOF/exit0/outerJob emptydrainedclosed before114pins inexactreverseorder;6oldmapsmatch. Native5queriesTRUE/error0/raw48:initial0,0,0;created1,1,0;attrs1,1,0;exitheld2,1,0;handlesclosed2,1,0(total,active,limit-terminated),sameaslocal. Originalnativeprocess/threadexit0,4bytepipeproof/EOF/6parenthandles/Jobclosed/finalsuccessfulPIDlist0. DifferenttransientJobmemberobserved,imageidentityunconfirmed/no savedPIDopen.48actualreceiptmutations rejected/originalauditsession59171exit0. RawRPC1592bytes. No SystemDPAPI/nonce/restart/recovery/productionacceptance;REQ227pending and217/227UNKNOWN preserved. No original228source/localrecord rewritten.
+- Covers: REQ-228, REQ-229
+
+### 2026-12-16T10:32:56+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-229 REQ-228 REQ-229 Implementation Quality Contract in same-agent review,noindependentclearance. Considered obvious better alternative:thinnewversionedcoordinatorreusingimmutable228contracts/image versuseditingoldsource-proof/monkeypatchtransport/recompilingunchangedCpp. Actualrpc API/sig/sourcepreflight beforeconnect resolvesconfirmedfailurewithoutchangingnativealgorithm orcaps. Reusingoriginalapprovedt228prefixwithfreshUUID isexplicitcontract,notdatarewriting/oldcohortreplay;current229driverandoriginalbuilderhashes separate. Actualprimarysamecumulative1to2/transientdifferentPID confirmsgroup-lifetimechecksneeded,notleader-onlycompletion;memberimage/original227counterunconfirmed. QueryBool/raw/valuebindingandindependentPIDlistempty checked;alloriginalnative/outerJob/EOF/pins/guards mappedtoreceipts. Resourcefactsbeforestrictbusinessparse avoids228/227preemptionpattern;no finitefakeproof.AcceptanceisordinarydiagnosticREQ228only,notSystemreader/journal/installer/rollback/securityclearance. FrozenTask228partial/Task227UNKNOWN/old217/72289/72296 remainunchanged,neverreclaimbyPID/name/newnormaldata. NewSystemscope mustinstrumentactualqueryandwholeJobmembershipbeforeindependentreadacceptance. Three docs sufficient/no unrelatedmodulemoves ordependencyframework.
+- Covers: REQ-228, REQ-229
+
+### 2026-12-16T10:32:57+00:00 - record-I
+
+- Detail: I-229: Learning:correct actual transport.rpc callable/signature/source preflight before any connection catchesmethod-namegapthatcompile-onlymodels missed. Immutable nativebuilder/image/localtrace andnewcurrentcoordinatorsourceareseparateprovenance;versionedthinwrapper reusesoldcontractwithoutrelaxingoldhashes orrecompilingCpp. PrimaryordinarydatareproduceslocalTotal1to2anddifferenttransientJobmemberafteroriginalchildexit;Active-limit1 isconcurrent,notlifetime. Neitherhelperidentity norpreciseold227causecanbeclaimedfromordinarysamples. WaitwholeoriginalJobuntilsuccessfulPIDlistempty/keepfilepins,recordaccountingbeforeassertions;newSystemreaderneedsfreshscope.Actual48corruptions/114pintrace/6maps/originalexit0completebeforeclosingREQ228. CLIcoversusescommaseparatedIDs;firstplannerinvalidargumentrejectedbeforeREADY/edits,corrected. Documentationwordingpositive-modelpass versusnegative-refusal clarified beforecommit. No skillfilesmodified/install.
+- Covers: REQ-228, REQ-229
+
+## TASK229 complete primary ordinary Job observations (gate: pass)
+
+- Timestamp: 2026-12-16T10:32:57+00:00
+- Delivered: ThinversionedcorrectRPCcoordinator/immutable228image-scripts-localproofreuse/actualprimary5stageJobmembershipandoriginalresourceevidence/three docs;REQ228primarypartcompleted
+- Verified: source-only:APIcallable-signature-source/3models+15outernegatives/lint/format/parse/frozen19native-old227228/148links. fixture-only:original3900exit0/logclosed/cohortbb3133f73b/primary1to2like local/differenttransientmember/finalPIDlist0/process-thread0/pipeproof-EOF/native6H+Job/outerJobbefore114pins/6maps;48actualreceiptmutationsrejected/rawRPC1592bytes.Alltestcoordinatorscollected.No Systemreader/nonce/recovery/productionclaim.
+- Next: Inspect exactseven docs+ledgerpaths/secrets/index/localcommitTASK229,no privateQA/rawlogs/build stagedorpush.Then registerfreshSYSTEMreader scopeusingactualwhole-Jobmembership/recordedquerydataandfailure-observationordering,insteadofunsupportedTotalProcesses==1 assumption;retainoriginalroot/metadatapinsuntilallactualchildJobmembersretireandnonceproofconsumed. Freshservice/contextonly,no227retry/adoption/cleanup. REQ227stillpending;old217/227/117protections/72289/72296 unchanged.No reboot.
+- Covers: REQ-228, REQ-229
+
+### Verification - TASK229 complete primary ordinary Job observations (gate: pass)
+
+- Timestamp: 2026-12-16T10:32:57+00:00
+- Verified: source-only:APIcallable-signature-source/3models+15outernegatives/lint/format/parse/frozen19native-old227228/148links. fixture-only:original3900exit0/logclosed/cohortbb3133f73b/primary1to2like local/differenttransientmember/finalPIDlist0/process-thread0/pipeproof-EOF/native6H+Job/outerJobbefore114pins/6maps;48actualreceiptmutationsrejected/rawRPC1592bytes.Alltestcoordinatorscollected.No Systemreader/nonce/recovery/productionclaim.
+- Covers: REQ-228, REQ-229
+
+### 2026-12-16T10:32:58+00:00 - checkpoint
+
+- Detail: TASK229 complete primary ordinary Job observations: ThinversionedcorrectRPCcoordinator/immutable228image-scripts-localproofreuse/actualprimary5stageJobmembershipandoriginalresourceevidence/three docs;REQ228primarypartcompleted; verified: source-only:APIcallable-signature-source/3models+15outernegatives/lint/format/parse/frozen19native-old227228/148links. fixture-only:original3900exit0/logclosed/cohortbb3133f73b/primary1to2like local/differenttransientmember/finalPIDlist0/process-thread0/pipeproof-EOF/native6H+Job/outerJobbefore114pins/6maps;48actualreceiptmutationsrejected/rawRPC1592bytes.Alltestcoordinatorscollected.No Systemreader/nonce/recovery/productionclaim.; gate: pass
+- Covers: REQ-228, REQ-229
 

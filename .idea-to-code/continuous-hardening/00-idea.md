@@ -1278330,6 +1278330,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278382,30 +1278384,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: TASK227 partial a1912e6. Later failed.bin reports child exit/thread completion but error13 before Jobempty, without query status or TotalProcesses. The worker parsed the failed business frame before collecting remaining lifecycle facts.
+- Trigger: TASK228 partial b254eee,local Total1to2 and transient member measured,but remote coordinator AttributeError before RPC. Actual previously successful227 code calls transport.rpc.
 - Constraints:
-  - Six enumerated private QA/docs files. All19 product native inputs, old QA/SDK/images, failed227 source/cohort/117 protections and old217/72289/72296 remain unchanged. No SCM, protected directory, DPAPI, WFP, reboot, saved-PID opens or backup host substitution. Credentials through stdin only.
+  - Four listed new coordinator/docs paths only. Keep228 coordinator/build/local/failed attempt and227/217UNKNOWN/117oldprotections/72289/72296 byte-exact. No compile or new native code,SCM,protected root,DPAPI,WFP,reboot,backup host or savedPID action. Credentials stdin only.
 - Planned Scope:
-  - Required Now: One standalone native probe and pinned CMake, one coordinator, three relevant docs. Ordinary local and approved primary Windows user context. Create one unnamed active-limit1/kill-on-close Job and same-image suspended child using HANDLE_LIST exactly2 and JOB_LIST exactly1. Replace the directory capability with a signaled event; the other inherited handle is an anonymous pipe writer. Child checks event, writes fixed4-byte proof, closes both and exits0; no filesystem data operation. Capture initialized native accounting Boolean/error/returned-size/raw48bytes and independent PID-list result at initial,created,attributes-deleted,exit-held,handles-closed stages. Record parent-in-Job and original child image/PID/birth/process/thread waits. Close original process/thread handles only after observed completion, then sample the still-held original Job again. Require known PID-list emptiness and bounded pipe/EOF/owned Job closure for complete resource evidence. Do not assume TotalProcesses equals unique PIDs. Query failure is explicit null/diagnostic data,never a zero-success fallback. New worker collects EOF/process/owned outer Job result before strict parsing, with image/SDK/interpreter pins retained until original completion. Old native/RPC/output/free-space caps remain; no arbitrary cap raise.
-  - Deferred: Original227 Job/root/service recovery, independent identity-reader acceptance, SYSTEM-specific interpretation, production IPC/installer/journal/restart/fault work. A normal-user event/pipe probe is not the same workload as SYSTEM DPAPI; any difference remains explicit. Later comparison routes require evidence,not speculation.
-  - What READY Will Cover: Exact six QA/docs paths, pinned strict build/lint/format, parser negatives distinguishing failed query from valid zero/nonone counters, local and primary native traces, original worker and child retirement, frozen sources/old guard maps/docs/index/secrets/review/local checkpoint. REQ227 remains pending.
+  - Required Now: New small coordinator source and three targeted docs. Resolve exact legacy transport module,check connect/rpc callable and inspect.signature.bind before any connection. Hash its actual source. Reuse frozen228 native(),create_source(),run_source(),validate_remote() as an immutable library;never call its broken remote(). Reuse the byte-exact original probe image and script bytes. Fresh runtime user directory keeps the already approved t228-job prefix with a new UUID;the local audit cohort is task229-job UUID. This is a new invocation,not replay of failed9acd or227. Separate original builder/image/local evidence from current driver source/hash in new record. Original caps/SDK/private-ACL/interpreter/read pins and worker-before-parser order stay unchanged. Primary5samples/currentPID-list/knownnative+outerJob/EOF/pintrace/6oldmaps;actual receipt negative tests and exact local comparison. REQ228 completed only after actual primary evidence;REQ227 remains pending.
+  - Deferred: SYSTEM reader,Job helper identity,original227 lifetime/recovery,production owner/IPC/installer/journal/restart/fault work. Ordinary context does not identify original failure cause or authorize cleanup.
+  - What READY Will Cover: Four enumerated files,source/lint/format/API-binding/signature/preflight/models,actual primary run monitored to original result or bounded diagnosis,old-input guards,docs/index/secrets/review/local checkpoint. No new production source or build responsibility.
 - Options Considered:
-  - Option A: Retry227 or another SYSTEM root/service now; rejected because it adds UNKNOWN without recording the missing datum.
-  - Option B: Small ordinary-process accounting trace with original handles and no privileged state; selected.
-  - Option C: Relax TotalProcesses==1 or replace it with a guessed2; rejected. Gather actual data before changing any acceptance rule.
+  - Option A: Edit228 and rebind its original builder/local record;rejected because it destroys source/evidence identity.
+  - Option B: New versioned coordinator imports unchanged228 library/contracts and uses the correct rpc callable;selected.
+  - Option C: Monkeypatch old transport or recompile unchanged native probe;rejected as unnecessary and harder to audit.
 - Decision:
-  - Chosen option: B,observe the native accounting contract and resource order.
-  - Decision reason: Isolates the exact failing API and retained-handle timing without another SCM/protected-root experiment or production change.
-  - Rejected options: Treating models as native evidence, using later PIDs as authority, silently mapping query failure to zero, treating cumulative counts as billing/rollback authority, or claiming REQ227 complete.
-  - Unverified items: Actual local/primary counters, query errors and inherited outer-Job effects until execution. Native resource fault branches remain untested. No conclusion about the original SYSTEM workload solely from this reduced probe.
+  - Chosen option: B,separate current coordinator provenance from immutable builder/probe provenance.
+  - Decision reason: Small actual defect fix without altering validated C++ or old failure evidence;established repository versioned QA pattern.
+  - Rejected options: Data/root-name transformation,pretending failed228 ran,using changed scripts with old hashes,changing caps/count assertions or claiming independentSystemread.
+  - Unverified items: Primary native counters/member timing and full worker/Job/pin closure until actual execution. Transient member identity is not queried or guessed.
   - Decision adequacy:
-    - Alternatives checked: Inspected task227-child-reader.cpp accounting loop, failure-wire-decoded.json and original executed-run.py parse-before-finish order. Microsoft basic accounting documentation says TotalProcesses includes failed limit associations; ActiveProcesses has reference/termination timing. No unique-PID conclusion is assumed.
-    - Why selected path is better under current constraints: A fixed small trace separates observations from validity decisions and tests whether handle release changes accounting before a new privileged experiment.
-    - Not-proven-optimal boundary: Parent may already be in a worker Job; record it. Event/pipe child has no DPAPI/profile work. These context differences limit diagnosis,not reasons to hide data or relax old assertions.
+    - Alternatives checked: Verify inspected qa_task227_service_identity.py remote_run uses transport.rpc;qa_task228_job_accounting.py exposes native/create_source/run_source/validate_remote independent from its wrong remote method. Local actual audit and failed-before-RPC trace are distinct.
+    - Why selected path is better under current constraints: One new controller with preflight binding checks and byte-exact reused artifacts,not another build or privileged experiment.
+    - Not-proven-optimal boundary: Original t228 runtime prefix remains part of immutable execution contract;new UUID prevents collision. Current source is229 and recorded separately,not falsely labeled228 execution.
 - Verification Plan:
-  - source-only: Strict pinned MSVC/SDK/C++20/staticCRT, source/image/bootstrap hashes, native ABI48bytes and field offsets, no SCM/WFP/file-write/DPAPI/PATH/breakaway/savedPID code, docs and secret/index review.
-  - fixture-only: Actual local and primary ordinary child/accounting/PID-list/native resource trace. Parser corruption tests and explicit false/null query values. Original worker EOF/exit/Job closure before strict data validation and pin release; old before/after/finally guard maps. No SYSTEM-reader or restart acceptance.
-- Required User Input: none; continued scoped diagnostics and primary host are authorized.
+  - source-only: Actual rpc function/module source/signature,immutable228 contracts/image/local/partial source hashes,19unchangednative/frozenSDK,lint/format/generated code compile,typed receipt negatives/docs/index/secrets.
+  - fixture-only: Fresh primary ordinary probe/original wrapper exit/EOF/outerJob/nativeJob/currentPIDlist/pins/6snapshots and actual receipt mutations. No local native rerun or SYSTEM/DPAPI/recovery claim.
+- Required User Input: none;existing authorized primary test context and ongoing repair.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278477,6 +1278479,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-227 | MB4 independent SYSTEM identity reader | Newprocess/reducedinheritedNtstore/actualSD+DPAPI/96bytepipeproof/originalJob-process-thread-retirement | stalePID/allinherit/PATH/nonce-log/oldstateauthority | QAonly;parentalive/notrestart | 225226native+Windowsattributecontracts | Unknownkeepsoriginalrefs/state;boundeddiagnosis | 3s waits/onechild/272bytewire/oldcaps | System+exactSID/token/image/narrowcapabilities | Originalpinnedfile/dirs untilchildallretired | credentialsstdin/nonceephemeralwipe | source/models/actualSystemprocess/mutations | no restart/IPCproductionclaim | source-only;fixture-only |
 
 | REQ-228 | MB4 native Job accounting diagnosis | Five actual status/raw-accounting/PID-list stages and original process/thread/Job/pipe retirement | AssumedTotal=1 or failure-as-zero | Ordinary process only;REQ227 pending | Actual227 failure and official accounting contract | Uncertain resources retain pins;bounded diagnosis | One child,five samples,old caps | No SCM/root/DPAPI/WFP;two inherited handles | Original H only;no saved-PID adoption | stdin credentials;fixed public pipe proof | source/models/local+primary trace | Not original SYSTEM workload acceptance | source-only;fixture-only |
+
+| REQ-229 | MB4 corrected primary Job coordinator | Actual callable rpc/signature/source and original primary worker/native/Job/pins/6maps | Monkeypatch/rebind/recompile/false228completion | Current driver229,immutable probe228;REQ227 pending | Actual pre-RPC error and successful227API | Original result or bounded diagnosis | Old caps/one fresh user cohort | No SCM/root/DPAPI/WFP/oldPID actions | Fresh UUID/unchanged pinned image/context | stdin credentials only | source/models/actual primary/mutations | Ordinary context only | source-only;fixture-only |
 
 ## Master Backlog
 
@@ -1279505,6 +1279509,8 @@ TASK228 observational native Job experiment,not a replacement acceptance for227.
 Original process/thread are waited and exit observed before closing their handles;sample Job again after their close. Original Job remains held until known independent PID-list emptiness,owned pipe4byteproof+EOF and all references retire. Capture status/counters before any invariant check. All resource close attempts are explicit/once;unexpected outputs retained and partial diagnosis,not guessed cleanup. No destructor native cleanup;no SCM,protectedroot,datafile,DPAPI,WFP,network,privilege or savedPID action. New remote worker uses exact approved interpreter/immutable nine-module bootstrap and installedSDK source/metadata/private-ACL/read pins. It finishes original output/process/outerJob before strict parsing;resource completeness is distinct from observation values. Probe0 means observed native resource closure,not TotalProcesses==1 or independent-reader acceptance. If parsing fails after known producer and outerJob completion,do not preempt their evidence. On uncertain native/outer scope retain pins/diagnosis.
 
 Freeze19 unchanged native inputs,old142/SDK96/history/215image/accepted226/failed227partialJSON/cohort source/images,old guard snapshots and newthree QA inputs/compiler/image. One native image under old262144 cap,stdout16384/raw65536/RPC262144/free256MiB bounds unchanged. Local subprocess is original owned process;remote approved NativeWindowsProcess owns outerJob/readpipe and image pins. No old SCM queries or227cleanup;no namespace-wide numeric replacements. Document ordinary context/parent Job differences and facts before proposing a fresh SYSTEM attempt. Three docs sufficient: owner-state evidence,persistent-owner pending boundary,development commands. Official https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_accounting_information and existing Job/attribute docs. Allrawfiles ignored/preserved;focusedlocalcheckpoint,no push.
+
+TASK229 coversREQ228primary plusREQ229coordinatorrepair. New driver calls actual transport.rpc with callable/signature validation and source hash before connect. Original approved interpreter/oldcore bootstrap/SDK/privateACL/read pins and native228 image/source/CMake/build/local audit remain immutable,validated by imported228.native(). Its create_source/run_source/validate_remote functions reused unchanged;never call228.remote or monkeypatch modules. Runtime root remains originalapproved t228-job-freshUUID fromimmutable script/schema,whilelocalevidencecohort task229-job-UUID andcurrentdriverQAhash are separate. Raw data and reported paths are not rewritten. Record originalbuilder build object,228source/local/partial/failedcohort hashes,current229source andtransportsource/signature,script hashes,coordinatorlog/results and6oldmaps. OldScalarSDK10.0.22621.0/262144image+RPC/16384output/65536raw/256MiBreserve unchanged. Worker closes originalprocess/outerJob andnativeproducer before strict data parse andpin release,as228 source contract. RecordnativeTotal/Active/Terminated/PIDlist5stages includinganytransientmember,noRootcauseguess/savedPIDOpen. Models checkAPIbinding andtypedreceipts;actualrawreceiptmutationsafterexecution. Onfailure preservefreshoriginalscope/diagnosis,neverold227adoption. No newnativecompile/localrun/SCM/root/DPAPI/activation;19productinputs unchanged. CompleteREQ228onlyactualprimaryobserved,REQ227stayspending. This is concrete source/build ownership separation,not generic runtime-version framework.
 ## Implementation Plan
 
 
@@ -1337932,3 +1337938,28 @@ Done Criteria:
 Planned Verification:
 - source-only: Pinned compilerSDK/C++20W4WX/staticCRT/format/lint/ABI/source/import/hash/frozen/no privileged APIs/docs/index/secrets.
 - fixture-only: Actual ordinary native local+primary Job accounting and PID-list trace,original process/thread/Job/pipe/outer-worker closure before strict parsing,parser corruption/null/type/lifecycle tests and old snapshots. No SYSTEM/DPAPI/restart claim.
+
+### TASK-229: Complete primary Job observations with corrected coordinator
+Covers: REQ-228, REQ-229
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task229_job_primary.py
+- docs/windows-owner-state.md
+- docs/windows-persistent-owner.md
+- docs/development.md
+Execution Details:
+- New coordinator imports immutable228 image/scripts/schema,checks actual transport.rpc signature/source beforeconnect,records distinct current driver andoriginalbuilder provenance. Fresh approved ordinary user cohort,primary trace/completeoriginalworker-nativeJob-pins-oldmaps/actualreceiptnegatives,three docs/review/secrets/index/localcommit;no build/native/local rerun or oldscope change.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected .idea-to-code/continuous-hardening/artifacts/qa_task227_service_identity.py remote_run transport.rpc and qa_task228_job_accounting.py native/create_source/run_source/validate_remote. Actual228local audit and failure-before-RPC logs support precise new driver scope;no new native algorithm.
+- Assumption Handling: Verify callable/signature from actual frozen module beforeconnection,source/image/local evidence byte-exact. Primary values are unknown until native run;ordinary event/pipe notSYSTEMDPAPI or227retirement. Original t228 path contract reused withfreshUUID,not transformed receipt.
+- Scope Boundary: Verify TASK-229 REQ-228 REQ-229 four listed files only. Preserve228/227/217sources/images/UNKNOWN/protections/native19/SDK/72289/72296. No compile,oldcohort replay,SCM/root/DPAPI/WFP/reboot/backuphost/push or credentialfile/argv.
+- Real Path / Mock Policy: Test actual primary RPC/frozen runtime/image/nativecounter/PIDlist/workerJob/pintrace,with separate parser models/actualreceiptcorruptions. No function monkeypatch or fake matching data.
+- Regression Surface: Test rpc callable/signature/source binding,payload cap,source provenance/old hashes/generatedcode,typed receipt native/resource/PID/pin/boot/space negatives. Consume actual originalEOF/process/Jobbefore parse;no local native rerun.
+- Security/Safety Notes: Verify exactapproved tool/hash/privateACL/readpins andoriginalhandles/context,stdincredentials/noPATH oroldPIDopens. FreshUUID only,alloriginal resultsobserved orboundeddiagnosis. KeepoldUNKNOWNandrawfailurefacts;no adoption/cleanupauthority fromnewvalues.
+- Shortcut Risk Check: Verify no transport.run_rpc,oldmodulemutation/rebinding,rawroot rewriting,capraise orclaim ordinaryprimarydata acceptsSystemreader. No duplicate CMake/probe/framework;reuseimmutablecontract.
+- Reviewer Must Verify: Verify Implementation Quality Contract in same-agent review and obvious better alternative:newsmallversioned driver versus changing228proof/monkeypatch/recompilingunchangedbinary. Actual primary lifecycle/guard/provenance andpendingREQ227 must be explicit.
+Done Criteria:
+- Source/APIpreflight/models andactual primary originalresult/Job/pins/6maps pass orboundedfailurepreserved;docs/index/secrets/review/localcheckpoint. REQ228completedonlyactualprimary;no independentSystem/restart/productionclaim.
+Planned Verification:
+- source-only: Actualrpcmodule/signature/hash andimmutable228/19native/SDK/source/lint/format/generatedscripts/docs/index/secrets.
+- fixture-only: Primaryordinarynative5stages/originalworker+nativeJob/PIDlist/EOF/pins/6snapshots/actualreceiptmutations;no nativecompile/localrun/Systemroot.

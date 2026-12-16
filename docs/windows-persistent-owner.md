@@ -1,5 +1,7 @@
 # Windows 持久所有者、权限与恢复架构
 
+TASK229 completes [primary ordinary Job-accounting observations](windows-owner-state.md#task229-primary-ordinary-job-observations-complete) with immutable228 image reuse, a transient second member, known native/outer Job closure,114 pins and6 old snapshots. REQ-227 SYSTEM reader/recovery remains pending; all old UNKNOWN scopes are preserved.
+
 TASK228 has [actual local Job-accounting observations](windows-owner-state.md#task228-local-job-observations-primary-run-still-pending), including a transient second member and known final resource closure. The primary coordinator failed before RPC; REQ-228 and independent-reader acceptance remain pending. Old UNKNOWN scopes stay protected.
 
 TASK227 is [partial: independent reader experiment](windows-owner-state.md#task227-independent-reader-experiment-remains-partial). Remote Job-accounting failure has no complete child/SCM retirement or nonce proof; retain the new service/cohort/117 protections as UNKNOWN. TASK226 remains separate accepted fixture evidence; no production activation or restart acceptance.
