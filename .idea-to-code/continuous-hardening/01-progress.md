@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual SYSTEM rootparent/bootstrap and new protected installation state next
-- Next gate: ActualSYSTEM originalroot/bootstrap and independentdurableinstallationidentity/state before existing-only recovery/IPC/hostactivation
+- Current focus: MB4 combined actual SYSTEM originalroot and native protected identity file next
+- Next gate: ActualSYSTEM originalroot/protectedfile/fixedservice identity and crossprocess evidence before installer/recovery/IPC activation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-224 REQ-224 requirements/acceptance matrix and code-grounded Controlled Exploration B/elevenfileImplementation Quality Contract. Actualreadonly primary1877d41af1 original28648exit0/logclosed/6oldmaps supportsfixedProgramFiles/cautiousrootpolicy,not Systemchainproof. Nativefixedknownfolder DONTVERIFY/lexical/OSresolvedTI/originalexistingNtchain/219meta/actualSD,boundedretainedoutputs/explicitclose;nativeSD/path/localroot tests andsource checks planned. No rootcreation/hostactivation/oldstate edits. Same-agent executor. | REQ-224 |
-| Implementer | Implemented TASK-224 REQ-224 eleven native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1112-20261216064518 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1112-20261216064717. Inactive storage_root cohesive lexical/ancestorSD/originalNtchain capability,fixedProgramFiles DONTVERIFY nofallback,OSboundTrustedInstaller,existing-only/noFollow/nodeletesharing/219metadata/actualSD beforechild. Bounded16slots/1023path/255component/32ACE and explicit oneconsumed reverseclose/nativeoutputs retained;no destructor cleanup. Sourceaudit added same-HANDLE normalizedvolume-relative root verification so logicalsubdir roots cannot omit physicalancestors;actualnonrootdir negative,not aliasattack reproduction. Nativefixture/root/token-negative andseven docs/isolatedCMake;no productroot/statecreation/SCM/WFP/network/oldsource/SDK effects. Ordinary gatedpatches afterpreedit;hostinterception host-required. Same-agent execution. | REQ-224 |
-| Validator | Validated TASK-224 REQ-224 source-only:MSVC19.36.32548 SDK10.0.26100 C++20W4WX utf8/permissive-/staticCRT,final formatter/check/build/CTest originalexits0/0/0/0;COFF25import-prefixed read/close APIs plus bare NtCreateFile/RtlNtStatusToDosError/SHGetKnownFolderPath and actualPE imports reviewed,hostPE lacks root APIs,282doclinks/alloldcode/frozen142 SDK96 frozen98/history/215image/220and222QA audits exact. fixture-only:ReleaseCTest5/5 0.21s,new40nativeSD/SID+34lexical,40nativefixtureallocations freed. Actuallocal Croot/ProgramFiles2originalNtHANDLEs/2SDs/CoTaskMemFree return retired;independent128ID/same-HANDLEvolume-root/nonroot-dir/invalidH/reopenrefusal pass. Bootstrap-parent request actual5/C0000022,knownparentrefs retired,notSYSTEMpositive. ActualImpersonateSelf rejects beforefolder/path,originalquerytokenclosed1/RevertToSelf once/independentNO_TOKEN. Existing8lifecycle/28SD/12objects/16create pass/reparseSKIP1314 retained. readonlyprimary1877d41af1 original28648exit0/logclosed/2CoTaskFree returns/emptysecurityregistry/6oldmaps,source rawhash and3SDDLfixtures verified,not actualSYSTEMrootchain. Two initialfailures/source/images/logs/nativeSIDdiagnosis preserved and actualnewfixture roots absent. | REQ-224 |
-| Reviewer | Reviewed TASK-224 REQ-224 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:narrowfixedOSancestor capability withactualoriginalhandles/conservativeeffectiveACL versus ProgramDataname/default/ACLrepair/genericrootframework oruserfallback. PrimaryProgramDataBU0x116 includeswriteEA/attrs/addfile;rejectratherthan loosensafety;fixedProgramFilescandidate stillrequiresperhost admission,private state separatefromimmutableimages. TI fixednativefullyqualifiedlookup/type/actualSID32,not arbitraryserviceprefix;cbSidcapacity68 mistakenproductassertion corrected toactualGetLengthSid withoutweakeningidentity. OA-noGUID nativeconversionnormalizesordinaryACE,fixture nowindependentlyassertstype andgenuineGUIDobjectACErefusal. FullSIDbounds/ordinaryACEflags/inherit-onlyaftervalidation/effectiveMapGenericMask/read+create-subdir only;newchildmustexclusiveprotected,ancestorrights notchildownership. Rootphysicalvolume checkadded fromsourceaudit toavoidlogicaldriveancestor omission;actualrootpositive/nonrootnegative,fullaliasattack nottested/no drive mappingcreated. SameoriginalSD/HANDLEs/noDeleteSharing/perchildadmission/explicitreverseconsumeonce;unknownfree/close blocksparents/no retry. No destructorrelease andcaller mustretainobject/singleowner;not rootfileauthority orCAS/otherSystem resistance. Actuallocalnegativebootstrap andthreadtokencleanup examined;SYSTEMrootbootstrap/installationreceipt/state/DPAPI/IPC/crash remainfuture. Old217UNKNOWN/72289/72296/reparseSKIP andcomplete productrequirements preserved;no fullphase orproductionsecurity claim. | REQ-224 |
+| Planner | Planned TASK-225 REQ-225 requirements/acceptance matrix andrefined Controlled Exploration/qualitycontract beforeedits. Explicitcreate/open then calleractualSDadmission thencommit/verify avoids one-shot dataI/O beforefilepolicy inspection;no callbacks/testpolicy switches. Onefileowner/onceonlydataattempt andtokenchecks at both boundaries,160plain96entropy24outer16KiBcipher/OSDPAPI+SHA256/context,realcurrent-user disk/semanticnegative tests thencombinedSystem/root acceptance. No hostactivation/oldstatechanges;Source/fixture evidence boundaries explicit. Same-agent executor. | REQ-225 |
+| Implementer | Implemented TASK-225 REQ-225 eleven scoped native/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1118-20261216075519 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1118-20261216075612. Separate fixedleaf create/open and commit/verify permits actualfileSD admission before dataI/O. Exact221create/219metadata;nativeexisting-only Ntopen/exclusive/nonreparse;threadtoken rejects at acquisition anddataoperation.160plain96entropy24outer16384cipher supportedbound,OSRNG/SHA256/current-userUIforbiddenDPAPI,oneWrite/Flush/originalreadback. Noncopy explicitclose/originalfileandnativeoutputs retained/no retries/truncate/delete/fallback. Added actualcurrent-user disk/nativecrypto/corruption/nativeauthenticatedbadplaintext/context/impersonation fixtures andseven docs,isolatedCMake. No host/oldschema/oldQA/rootactivation. Ordinary gatedpatches;hostinterception host-required. Same-agent execution. | REQ-225 |
+| Validator | Validated TASK-225 REQ-225 source-only: strictMSVC C++20W4WX/staticCRT/formatter;final original format/check/build/CTest exits0/0/0/0. COFF nativeI/O+cryptoAPI andPEimports reviewed,hostPE lacksDPAPI/RNG;289doclinks;all unlistedtracked/frozen142 SDK96/history/215image/220and222QA/audits byteexact,217partialUNKNOWN unchanged,MB1to3 exact. fixture-only:6of6 final0.68s,current-useractualnewfile/nativeDPAPI/RNG/hash/fullwriteflushsameHreadback/newobjectexistingread.32negativecases including24samefilecorruptions/eightvalidDPAPImalformedplaintext,exclusivecollision/live-reader32/missingfile/nativeselfimpersonation AFTERcreateandopen beforecommitandverify. Refusedbytes unchanged,fixtureonlyrestoration verified.33fixturememory/9fixturecrypto outputs/82originalfixturehandles retired/fourowned directories absent,productoutput/file/tokencloseassertions passed.48encryptedcorpus files acrossfirst/finalruns preserved,firstsource/imagearchive andreviewcompilerfailure logs retained. OldreparseSKIP1314 remains. NoSYSTEM/crossprocess/restart/diskfault/releasefault acceptance. | REQ-225 |
+| Reviewer | Reviewed TASK-225 REQ-225 Implementation Quality Contract in same-agent review,notindependent securityclearance. Considered obvious better alternative:smallfixed nativeidentityfile withmatureOScrypto versususerSQLite/pathfallback/genericjournalVFS/secondAEAD. Selectedcomponent matches223held-HANDLE architecture andcallerSDbeforedata boundary;no callbacks/policybool orhostlink. Explicitnativeoutputownership/consumeonce,knownrelease distinctwrite_unknown;currentuserSIDprefix/context notauth. Strictdomain/length/reserved/metadata/digest rejectsDPAPIvalid malformedplaintext,noncecomparisonnewwriteonly. Publicdigest/entropy/IDs/validrecord provide nofreshness/rollback/Systemisolation oroldwriterdeath. Uncertainnativeoutputs retained withoutcloseguessing;failurebranches reviewedbutnotfaultinjected. Nativecipher390sample isnotformatrequirement,reviewreplacedtesthardcodeswithactualsize;ciphercapunchanged. Actualwrite/readimpersonationguards bothnegativelytested. Fixturepathcleanup scopedtofreshcontrolledobjects,notadversarialinstallerproof. Noextraformats/framework/oldschema changes. ImportantremainingcombinedSYSTEMoriginalroot/protectedfile/SID/crossprocess/restart/IPC/journal recovery;old217UNKNOWN/72289/72296 preserved;nofullphase/productclaim. | REQ-225 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21106,4 +21106,103 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK224 inactive original system ancestor admission: FixedProgramFiles originalNtancestor capability/conservativeSD+lexical/physicalroot checks/retainedoutputs-explicitclose,40SD+34lexical/actuallocalroot andthreadtokennegative plusdocs;hostunlinked; verified: source-only:strictMSVC/C++20/format/build/COFF+PE/frozen/282links. fixture-only:finaloriginalexits0/0/0/0,5of5 0.21s/40SD+34lexical/40frees/2originaldirs+SD+CoTaskFree andphysicalroot/nonroot/negativebootstrap5/tokenquery1/revertNO_TOKEN;old8+28+12+16/reparseSKIP1314. Primaryreadonly28648exit0/logclosed/6oldmaps notSystemchainproof. Failures/diagnosis/source/images retained. No state/installer/recoveryacceptance.; gate: pass
 - Covers: REQ-224
+
+### 2026-12-16T07:49:50+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1112-20261216074950: new-related-scope TASK225 native protected installation identity file
+
+### 2026-12-16T07:49:50+00:00 - requirement-add
+
+- Detail: REQ-225: MB-4 inactive native installation identity statefile:fixed state leaf initialize via221FILE_CREATE only,existing-only NtRootDirectory reader/no fallback;originaldir/file219metadata,32byte OSnonce and canonicaldomain/serviceSID/root+fileidentity binding,UI-forbidden current-userDPAPI plusSHA256/contentvalidation,oneWrite/Flush/originalreadback before writtenverified. Ownoriginal file+nativeoutputs/explicitclose;failure latches/no retry/truncate/delete/reinitialize. Actualcurrent-user localfiles/nativecrypto/newinstance reopen/exclusivewriter/corrupt authenticatedplaintext/tail/length/context/impersonation negatives. Not root/SD/service authorization,operationjournal/recovery authority or SYSTEM acceptance;caller must complete218/224andfixedservice authentication beforeproductionuse.
+- Covers: REQ-225
+
+### 2026-12-16T07:49:54+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T07:49:56+00:00 - role-planner
+
+- Detail: Planned TASK-225 REQ-225 requirements/acceptance matrix/Controlled Exploration B/elevenfile Implementation Quality Contract. Actualnative160plain96entropy390cipher currentuserexploration/old16KiBrowbound supportsfiniteformat;fixedfile/nativeHANDLE/create+existing-only/OSDPAPI+strictcontext/hash/writeflushreadback/explicitclose. Localcurrent-userdisk/corrupt-but-nativeauthenticateddata/newinstance evidence,notSYSTEM/crossprocess;combinedRoot224+newfileSystemproof plannedaftercode notskipped. No runtimeactivation/oldstatechanges. Same-agent executor.
+- Covers: REQ-225
+
+### 2026-12-16T07:49:57+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1116-20261216074957
+
+### 2026-12-16T07:49:59+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-225; ready_output=continuous-hardening-r1116-20261216074957
+
+### 2026-12-16T07:55:16+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T07:55:18+00:00 - role-planner
+
+- Detail: Planned TASK-225 REQ-225 requirements/acceptance matrix andrefined Controlled Exploration/qualitycontract beforeedits. Explicitcreate/open then calleractualSDadmission thencommit/verify avoids one-shot dataI/O beforefilepolicy inspection;no callbacks/testpolicy switches. Onefileowner/onceonlydataattempt andtokenchecks at both boundaries,160plain96entropy24outer16KiBcipher/OSDPAPI+SHA256/context,realcurrent-user disk/semanticnegative tests thencombinedSystem/root acceptance. No hostactivation/oldstatechanges;Source/fixture evidence boundaries explicit. Same-agent executor.
+- Covers: REQ-225
+
+### 2026-12-16T07:55:19+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1118-20261216075519
+
+### 2026-12-16T07:55:20+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-225; ready_output=continuous-hardening-r1118-20261216075519
+
+### 2026-12-16T07:56:10+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1118-20261216075610 for TASK-225
+
+### 2026-12-16T07:56:11+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1118-20261216075611: agent owns TASK-225
+
+### 2026-12-16T07:56:12+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1118-20261216075612 for TASK-225
+
+### 2026-12-16T08:21:20+00:00 - role-implementer
+
+- Detail: Implemented TASK-225 REQ-225 eleven scoped native/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1118-20261216075519 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1118-20261216075612. Separate fixedleaf create/open and commit/verify permits actualfileSD admission before dataI/O. Exact221create/219metadata;nativeexisting-only Ntopen/exclusive/nonreparse;threadtoken rejects at acquisition anddataoperation.160plain96entropy24outer16384cipher supportedbound,OSRNG/SHA256/current-userUIforbiddenDPAPI,oneWrite/Flush/originalreadback. Noncopy explicitclose/originalfileandnativeoutputs retained/no retries/truncate/delete/fallback. Added actualcurrent-user disk/nativecrypto/corruption/nativeauthenticatedbadplaintext/context/impersonation fixtures andseven docs,isolatedCMake. No host/oldschema/oldQA/rootactivation. Ordinary gatedpatches;hostinterception host-required. Same-agent execution.
+- Covers: REQ-225
+
+### 2026-12-16T08:21:21+00:00 - role-validator
+
+- Detail: Validated TASK-225 REQ-225 source-only: strictMSVC C++20W4WX/staticCRT/formatter;final original format/check/build/CTest exits0/0/0/0. COFF nativeI/O+cryptoAPI andPEimports reviewed,hostPE lacksDPAPI/RNG;289doclinks;all unlistedtracked/frozen142 SDK96/history/215image/220and222QA/audits byteexact,217partialUNKNOWN unchanged,MB1to3 exact. fixture-only:6of6 final0.68s,current-useractualnewfile/nativeDPAPI/RNG/hash/fullwriteflushsameHreadback/newobjectexistingread.32negativecases including24samefilecorruptions/eightvalidDPAPImalformedplaintext,exclusivecollision/live-reader32/missingfile/nativeselfimpersonation AFTERcreateandopen beforecommitandverify. Refusedbytes unchanged,fixtureonlyrestoration verified.33fixturememory/9fixturecrypto outputs/82originalfixturehandles retired/fourowned directories absent,productoutput/file/tokencloseassertions passed.48encryptedcorpus files acrossfirst/finalruns preserved,firstsource/imagearchive andreviewcompilerfailure logs retained. OldreparseSKIP1314 remains. NoSYSTEM/crossprocess/restart/diskfault/releasefault acceptance.
+- Covers: REQ-225
+
+### 2026-12-16T08:21:22+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-225 REQ-225 Implementation Quality Contract in same-agent review,notindependent securityclearance. Considered obvious better alternative:smallfixed nativeidentityfile withmatureOScrypto versususerSQLite/pathfallback/genericjournalVFS/secondAEAD. Selectedcomponent matches223held-HANDLE architecture andcallerSDbeforedata boundary;no callbacks/policybool orhostlink. Explicitnativeoutputownership/consumeonce,knownrelease distinctwrite_unknown;currentuserSIDprefix/context notauth. Strictdomain/length/reserved/metadata/digest rejectsDPAPIvalid malformedplaintext,noncecomparisonnewwriteonly. Publicdigest/entropy/IDs/validrecord provide nofreshness/rollback/Systemisolation oroldwriterdeath. Uncertainnativeoutputs retained withoutcloseguessing;failurebranches reviewedbutnotfaultinjected. Nativecipher390sample isnotformatrequirement,reviewreplacedtesthardcodeswithactualsize;ciphercapunchanged. Actualwrite/readimpersonationguards bothnegativelytested. Fixturepathcleanup scopedtofreshcontrolledobjects,notadversarialinstallerproof. Noextraformats/framework/oldschema changes. ImportantremainingcombinedSYSTEMoriginalroot/protectedfile/SID/crossprocess/restart/IPC/journal recovery;old217UNKNOWN/72289/72296 preserved;nofullphase/productclaim.
+- Covers: REQ-225
+
+### 2026-12-16T08:21:22+00:00 - record-F
+
+- Detail: F-225-1: First strictbuild/CTest6of6 passed;source/testimage/lib snapshot retained before reviewrefinement. Reviewremovedassumption ciphertext always390 and added actual impersonationafteropen beforeverify. Intermediate strictbuild failed C3535/C2398 DWORD mixedinitializerlist deduction,not a testexecution or productnativefailure. Originalbuildexit1 observed/logclosed,reviewed-build.log preserved,noCTeststarted. Explicit std::array<DWORD,4> correctedfixturetype withoutwarningrelaxation. Finalformat/check/build/CTestoriginalexitsall0,6of6,32negativecases/resourcecleanup pass.
+- Covers: REQ-225
+
+### 2026-12-16T08:21:23+00:00 - record-I
+
+- Detail: I-225: Learning:separate resourceacquisition fromdataoperation letscaller inspectactualSD beforedecryption/write,withoutcallbacks orpolicybooleans. TestnativeDPAPIcipherlength fromactualoutput,notcurrent390byteobservation;fixed160plain/96entropy/24outer remainformatcontracts and16KiB supportedbound notallOSprofileguarantee. StrictactualAPI/format/type checks exposefixtureassumptions;reviewcompilerDWORDlistfailure preserved andfixedexplicitarray,notweakerflags. Testselfimpersonation atbothpost-acquisitiondata boundaries,notonlyearlyentry. Existingoriginalcoordinator monitoring/frozenchecks andexplicitcode/evidenceboundaries remainuseful;noskillrulechange/install.
+- Covers: REQ-225
+
+## TASK225 inactive native protected identity file (gate: pass)
+
+- Timestamp: 2026-12-16T08:21:24+00:00
+- Delivered: Fixedcreate/existing-only originalfile component/nativecurrent-userDPAPI canonicalcontext/hash/onewriteflushreadback/explicitresourceclose,actualdisk/nativecrypto/32refusals andseven docs;hostunlinked
+- Verified: source-only:strictMSVC/format/build/COFF+PE/289links/frozeninputs. fixture-only:finaloriginalexits0/0/0/0,6of6 0.68s,24corruptions/eightauthenticatedbadplaintext/32refusals,33fixturememory9crypto82handles/fourowneddirsabsent,bothpost-acquisitionimpersonationnegatives. Firstpassarchive/reviewcompilerfailure/48encryptedinputs retained. NoSYSTEM/crossprocess/restart/fault/installer/journalrecoveryacceptance.
+- Next: Inspect exact15file stage/index/secrets and localcommitTASK225,no rawQA/privatecontexts/logs staged orpush. Then registercombinedactualSYSTEM originalroot/protectedidentityfile/serviceidentity andfreshprocessread evidence usingnew frozen acceptancecontext,explicitownedresources/retirement beforepins/oldguards. Do not loosenold215/222sourceguards orreuseoldSCMauthority;productioninstaller/recovery/journal/IPC remainfurtherwork. PreserveUNKNOWN/72289/72296/allrawfailures/skips,no reboot.
+- Covers: REQ-225
+
+### Verification - TASK225 inactive native protected identity file (gate: pass)
+
+- Timestamp: 2026-12-16T08:21:24+00:00
+- Verified: source-only:strictMSVC/format/build/COFF+PE/289links/frozeninputs. fixture-only:finaloriginalexits0/0/0/0,6of6 0.68s,24corruptions/eightauthenticatedbadplaintext/32refusals,33fixturememory9crypto82handles/fourowneddirsabsent,bothpost-acquisitionimpersonationnegatives. Firstpassarchive/reviewcompilerfailure/48encryptedinputs retained. NoSYSTEM/crossprocess/restart/fault/installer/journalrecoveryacceptance.
+- Covers: REQ-225
+
+### 2026-12-16T08:21:24+00:00 - checkpoint
+
+- Detail: TASK225 inactive native protected identity file: Fixedcreate/existing-only originalfile component/nativecurrent-userDPAPI canonicalcontext/hash/onewriteflushreadback/explicitresourceclose,actualdisk/nativecrypto/32refusals andseven docs;hostunlinked; verified: source-only:strictMSVC/format/build/COFF+PE/289links/frozeninputs. fixture-only:finaloriginalexits0/0/0/0,6of6 0.68s,24corruptions/eightauthenticatedbadplaintext/32refusals,33fixturememory9crypto82handles/fourowneddirsabsent,bothpost-acquisitionimpersonationnegatives. Firstpassarchive/reviewcompilerfailure/48encryptedinputs retained. NoSYSTEM/crossprocess/restart/fault/installer/journalrecoveryacceptance.; gate: pass
+- Covers: REQ-225
 

@@ -1,5 +1,7 @@
 # Windows 持久所有者：状态存储接线决定
 
+TASK225 adds an inactive [native protected identity file](windows-owner-state.md#task225-native-protected-installation-identity-file): fixed exclusive-create/existing-only handles, current-user DPAPI and strict context validation, actual local disk/negative tests. SYSTEM/root integration, restart and recovery acceptance remain pending; old UNKNOWN records are preserved.
+
 TASK224 adds inactive [original OS ancestor admission](windows-owner-state.md): fixedProgramFiles candidate,conservative native SD policy/originalNtHANDLE chain/explicit retirement,40SD+34lexical and actual local tests. No product root/state creation or SYSTEM bootstrap/recovery acceptance;old UNKNOWN preserved.
 
 TASK-223 / REQ-223 / MB-4，source-only / manual-inspection。
@@ -245,3 +247,40 @@ ctest --test-dir build/windows-owner-task224 -C Release --output-on-failure -V
 验证主测试机 SYSTEM 原始祖先链、产品 bootstrap 或跨服务崩溃恢复。下一项须在新
 独立原生上下文用真实 SYSTEM/服务身份接入此父能力和新受保护状态初始化；旧217
 UNKNOWN、72289/72296和原日志均继续保留。完整产品及第1/2阶段仍未完成。
+
+
+## TASK225: native protected installation identity file
+
+`storage_identity.hpp/.cpp` implements an inactive data component in the isolated Windows storage library. It is not linked into `maskproxy-owner`. Existing Python state, SQLite schemas, frozen acceptance sources and installed clients are unchanged. This is one bounded step in the TASK223 architecture, not installer, recovery, IPC or product acceptance.
+
+### Acquisition and caller policy
+
+`create(original_directory, native_SD, expected_service_SID)` uses unchanged TASK221 exclusive `FILE_CREATE` for the fixed `state` leaf. `open_existing(original_directory, expected_service_SID)` uses a single handle-relative `NtCreateFile(FILE_OPEN)` with no reparse following, synchronous non-directory access and exclusive sharing. It never initializes a missing or invalid runtime file. Both methods acquire only: the caller must inspect the actual file security descriptor through the borrowed `file()` before calling `commit()` or `verify()`. TASK218 policy, TASK224 original ancestor admission and fixed service authentication remain caller responsibilities. The SID structure check here is a context-format check, not authentication.
+
+The noncopy object retains its original file, native output slots and any thread-query handle. The caller retains the original directory and the whole object until explicit `close()` succeeds. There is no automatic destructor cleanup or retry. Native results with uncertain ownership remain `native_unknown`; closing known resources does not establish recovery authority. Thread impersonation is rejected at acquisition and again before either data operation.
+
+### Version 1 bytes and native crypto
+
+All integers are little endian; no C++ structure is serialized. The 16-byte plaintext/entropy domain is ASCII `MPOWNERSTATE`, followed by version byte 1 and four zero bytes. The distinct file domain is ASCII `MPOWNERFILE`, version byte 1 and five zero bytes.
+
+| Record | Layout |
+| --- | --- |
+| Plaintext, exactly 160 bytes | Domain/version 16; OS random nonce 32; expected service SID 32; original directory volume 8 and file ID 16; original state-file volume 8 and file ID 16; SHA256 of the preceding 128 bytes, 32 |
+| Optional entropy, exactly 96 bytes | Plaintext domain 16; expected SID 32; original directory identity 24; original file identity 24 |
+| Disk envelope | File domain 16; ciphertext length 4; reserved zero 4; exactly that many opaque DPAPI bytes, no tail |
+
+Ciphertext support is bounded to 1..16384 bytes, reusing the existing bounded-record size after a native 160-byte plaintext/96-byte entropy sample produced 390 ciphertext bytes. **390 is an observation, not a format requirement or OS guarantee.** Tests use the actual native length. Larger outputs are refused. OS internal allocations are not bounded solely by this input limit.
+
+Nonce generation uses `BCryptGenRandom` with the system-preferred RNG; SHA256 uses `CryptHashCertificate2`. DPAPI uses current-user protection and `CRYPTPROTECT_UI_FORBIDDEN`, without machine-wide protection, prompts or a second cipher. Successful decryption is followed by exact length, domain/version/reserved, original identity/SID context and inner digest validation; write readback additionally compares the newly generated nonce. DPAPI documentation allows corrupted output even after a successful API return, so its BOOL alone is insufficient. See [CryptUnprotectData](https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptunprotectdata).
+
+The context, digest and nonce are not authorization, freshness, rollback prevention or proof that a prior writer retired. Other SYSTEM processes share the SYSTEM DPAPI identity even with different service SIDs; optional entropy is public context, not a secret or service isolation boundary.
+
+### Data outcomes and acceptance boundary
+
+`commit()` permits one attempt on a newly created empty original file: protect, one complete write, flush and strict readback through that same handle. A partial write, failed flush or invalid readback latches `write_unknown`; there is no overwrite, truncate, delete or retry path. `verify()` permits one existing-file read. A refused read leaves its bytes unchanged. Both recheck original TASK219 metadata before using the context. `valid_record()` and `nonce()` are available only after successful write/read verification and before close; they do not authorize installation or recovery.
+
+TASK225 local Windows evidence: strict MSVC C++20 `/W4 /WX` build and all six isolated CTests pass. The new test uses actual disk files, native DPAPI/RNG/hash, full write/flush/readback and a new object reopening the same file. It checks exclusive-create and live-reader refusals, missing-file noncreation, invalid inputs, copied context and actual self-impersonation introduced after acquisition for both commit and verify. All 24 damaged inputs are retained as encrypted synthetic evidence: truncation/header/length/tail/ciphertext cases and eight independently DPAPI-protected but semantically invalid plaintexts. Refused inputs remain byte-exact; fixture-only restoration of the original controlled object is not a product repair path.
+
+Final observed results: 32 refusals; 33 fixture native allocations and nine fixture crypto outputs freed; 82 original fixture handles closed; four owned directories absent. Product output/file/query-token retirement is separately asserted. The original test process exited 0 and its logs closed. An intermediate review build failed on mixed DWORD initializer-list deduction; its logs and the first passing source/image snapshot are preserved before the explicit typed-array correction. Existing reparse fixture skip 1314 remains a skip.
+
+This proves current-user/new-object behavior only. Actual SYSTEM/service identity, combined original-root/protected-file admission, separate process/restart, disk/flush/release fault injection, installer receipts, operation journal and replay, IPC and activation remain pending. Flush/readback does not prove physical power-loss durability. Old TASK217 UNKNOWN, WFP 72289/72296 and all historical protection records remain untouched. Raw evidence stays in ignored `build/task225-plan` and `build/windows-owner-task225`; Git alone cannot restore it.

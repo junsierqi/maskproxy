@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T07:19:49+00:00",
+  "updated_at_utc": "2026-12-16T08:21:24+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1112-20261216064517",
-  "exploration_output_plan_revision": 1112,
-  "exploration_output_at_utc": "2026-12-16T06:45:17+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1118-20261216075519",
+  "exploration_output_plan_revision": 1118,
+  "exploration_output_at_utc": "2026-12-16T07:55:19+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1112-20261216064518",
-  "ready_task_output_plan_revision": 1112,
-  "ready_task_output_at_utc": "2026-12-16T06:45:18+00:00",
-  "current_focus": "MB4 actual SYSTEM rootparent/bootstrap and new protected installation state next",
-  "next_gate": "ActualSYSTEM originalroot/bootstrap and independentdurableinstallationidentity/state before existing-only recovery/IPC/hostactivation",
+  "ready_task_output_id": "continuous-hardening-r1118-20261216075519",
+  "ready_task_output_plan_revision": 1118,
+  "ready_task_output_at_utc": "2026-12-16T07:55:19+00:00",
+  "current_focus": "MB4 combined actual SYSTEM originalroot and native protected identity file next",
+  "next_gate": "ActualSYSTEM originalroot/protectedfile/fixedservice identity and crossprocess evidence before installer/recovery/IPC activation",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2671,6 +2671,18 @@
       "covers": [
         "REQ-224"
       ]
+    },
+    {
+      "name": "TASK225 inactive native protected identity file",
+      "timestamp_utc": "2026-12-16T08:21:24+00:00",
+      "event_sequence": 3998,
+      "delivered": "Fixedcreate/existing-only originalfile component/nativecurrent-userDPAPI canonicalcontext/hash/onewriteflushreadback/explicitresourceclose,actualdisk/nativecrypto/32refusals andseven docs;hostunlinked",
+      "verified": "source-only:strictMSVC/format/build/COFF+PE/289links/frozeninputs. fixture-only:finaloriginalexits0/0/0/0,6of6 0.68s,24corruptions/eightauthenticatedbadplaintext/32refusals,33fixturememory9crypto82handles/fourowneddirsabsent,bothpost-acquisitionimpersonationnegatives. Firstpassarchive/reviewcompilerfailure/48encryptedinputs retained. NoSYSTEM/crossprocess/restart/fault/installer/journalrecoveryacceptance.",
+      "next": "Inspect exact15file stage/index/secrets and localcommitTASK225,no rawQA/privatecontexts/logs staged orpush. Then registercombinedactualSYSTEM originalroot/protectedidentityfile/serviceidentity andfreshprocessread evidence usingnew frozen acceptancecontext,explicitownedresources/retirement beforepins/oldguards. Do not loosenold215/222sourceguards orreuseoldSCMauthority;productioninstaller/recovery/journal/IPC remainfurtherwork. PreserveUNKNOWN/72289/72296/allrawfailures/skips,no reboot.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-225"
+      ]
     }
   ],
   "blocks": [
@@ -4271,10 +4283,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T06:45:11+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-225",
+      "description": "MB-4 inactive native installation identity statefile:fixed state leaf initialize via221FILE_CREATE only,existing-only NtRootDirectory reader/no fallback;originaldir/file219metadata,32byte OSnonce and canonicaldomain/serviceSID/root+fileidentity binding,UI-forbidden current-userDPAPI plusSHA256/contentvalidation,oneWrite/Flush/originalreadback before writtenverified. Ownoriginal file+nativeoutputs/explicitclose;failure latches/no retry/truncate/delete/reinitialize. Actualcurrent-user localfiles/nativecrypto/newinstance reopen/exclusivewriter/corrupt authenticatedplaintext/tail/length/context/impersonation negatives. Not root/SD/service authorization,operationjournal/recovery authority or SYSTEM acceptance;caller must complete218/224andfixedservice authentication beforeproductionuse.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T07:49:50+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1112,
-  "event_sequence": 3980,
+  "plan_revision": 1118,
+  "event_sequence": 3999,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -7569,6 +7588,26 @@
           "REQ-224"
         ],
         "plan_revision": 1112
+      },
+      {
+        "timestamp_utc": "2026-12-16T07:49:56+00:00",
+        "event_sequence": 3983,
+        "role": "planner",
+        "evidence": "Planned TASK-225 REQ-225 requirements/acceptance matrix/Controlled Exploration B/elevenfile Implementation Quality Contract. Actualnative160plain96entropy390cipher currentuserexploration/old16KiBrowbound supportsfiniteformat;fixedfile/nativeHANDLE/create+existing-only/OSDPAPI+strictcontext/hash/writeflushreadback/explicitclose. Localcurrent-userdisk/corrupt-but-nativeauthenticateddata/newinstance evidence,notSYSTEM/crossprocess;combinedRoot224+newfileSystemproof plannedaftercode notskipped. No runtimeactivation/oldstatechanges. Same-agent executor.",
+        "covers": [
+          "REQ-225"
+        ],
+        "plan_revision": 1116
+      },
+      {
+        "timestamp_utc": "2026-12-16T07:55:18+00:00",
+        "event_sequence": 3988,
+        "role": "planner",
+        "evidence": "Planned TASK-225 REQ-225 requirements/acceptance matrix andrefined Controlled Exploration/qualitycontract beforeedits. Explicitcreate/open then calleractualSDadmission thencommit/verify avoids one-shot dataI/O beforefilepolicy inspection;no callbacks/testpolicy switches. Onefileowner/onceonlydataattempt andtokenchecks at both boundaries,160plain96entropy24outer16KiBcipher/OSDPAPI+SHA256/context,realcurrent-user disk/semanticnegative tests thencombinedSystem/root acceptance. No hostactivation/oldstatechanges;Source/fixture evidence boundaries explicit. Same-agent executor.",
+        "covers": [
+          "REQ-225"
+        ],
+        "plan_revision": 1118
       }
     ],
     "implementer": [
@@ -10052,6 +10091,16 @@
           "REQ-224"
         ],
         "plan_revision": 1112
+      },
+      {
+        "timestamp_utc": "2026-12-16T08:21:20+00:00",
+        "event_sequence": 3995,
+        "role": "implementer",
+        "evidence": "Implemented TASK-225 REQ-225 eleven scoped native/docs files under READY_TASK_OUTPUT_ID continuous-hardening-r1118-20261216075519 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1118-20261216075612. Separate fixedleaf create/open and commit/verify permits actualfileSD admission before dataI/O. Exact221create/219metadata;nativeexisting-only Ntopen/exclusive/nonreparse;threadtoken rejects at acquisition anddataoperation.160plain96entropy24outer16384cipher supportedbound,OSRNG/SHA256/current-userUIforbiddenDPAPI,oneWrite/Flush/originalreadback. Noncopy explicitclose/originalfileandnativeoutputs retained/no retries/truncate/delete/fallback. Added actualcurrent-user disk/nativecrypto/corruption/nativeauthenticatedbadplaintext/context/impersonation fixtures andseven docs,isolatedCMake. No host/oldschema/oldQA/rootactivation. Ordinary gatedpatches;hostinterception host-required. Same-agent execution.",
+        "covers": [
+          "REQ-225"
+        ],
+        "plan_revision": 1118
       }
     ],
     "validator": [
@@ -12324,6 +12373,16 @@
           "REQ-224"
         ],
         "plan_revision": 1112
+      },
+      {
+        "timestamp_utc": "2026-12-16T08:21:21+00:00",
+        "event_sequence": 3996,
+        "role": "validator",
+        "evidence": "Validated TASK-225 REQ-225 source-only: strictMSVC C++20W4WX/staticCRT/formatter;final original format/check/build/CTest exits0/0/0/0. COFF nativeI/O+cryptoAPI andPEimports reviewed,hostPE lacksDPAPI/RNG;289doclinks;all unlistedtracked/frozen142 SDK96/history/215image/220and222QA/audits byteexact,217partialUNKNOWN unchanged,MB1to3 exact. fixture-only:6of6 final0.68s,current-useractualnewfile/nativeDPAPI/RNG/hash/fullwriteflushsameHreadback/newobjectexistingread.32negativecases including24samefilecorruptions/eightvalidDPAPImalformedplaintext,exclusivecollision/live-reader32/missingfile/nativeselfimpersonation AFTERcreateandopen beforecommitandverify. Refusedbytes unchanged,fixtureonlyrestoration verified.33fixturememory/9fixturecrypto outputs/82originalfixturehandles retired/fourowned directories absent,productoutput/file/tokencloseassertions passed.48encryptedcorpus files acrossfirst/finalruns preserved,firstsource/imagearchive andreviewcompilerfailure logs retained. OldreparseSKIP1314 remains. NoSYSTEM/crossprocess/restart/diskfault/releasefault acceptance.",
+        "covers": [
+          "REQ-225"
+        ],
+        "plan_revision": 1118
       }
     ],
     "reviewer": [
@@ -14566,6 +14625,16 @@
           "REQ-224"
         ],
         "plan_revision": 1112
+      },
+      {
+        "timestamp_utc": "2026-12-16T08:21:22+00:00",
+        "event_sequence": 3997,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-225 REQ-225 Implementation Quality Contract in same-agent review,notindependent securityclearance. Considered obvious better alternative:smallfixed nativeidentityfile withmatureOScrypto versususerSQLite/pathfallback/genericjournalVFS/secondAEAD. Selectedcomponent matches223held-HANDLE architecture andcallerSDbeforedata boundary;no callbacks/policybool orhostlink. Explicitnativeoutputownership/consumeonce,knownrelease distinctwrite_unknown;currentuserSIDprefix/context notauth. Strictdomain/length/reserved/metadata/digest rejectsDPAPIvalid malformedplaintext,noncecomparisonnewwriteonly. Publicdigest/entropy/IDs/validrecord provide nofreshness/rollback/Systemisolation oroldwriterdeath. Uncertainnativeoutputs retained withoutcloseguessing;failurebranches reviewedbutnotfaultinjected. Nativecipher390sample isnotformatrequirement,reviewreplacedtesthardcodeswithactualsize;ciphercapunchanged. Actualwrite/readimpersonationguards bothnegativelytested. Fixturepathcleanup scopedtofreshcontrolledobjects,notadversarialinstallerproof. Noextraformats/framework/oldschema changes. ImportantremainingcombinedSYSTEMoriginalroot/protectedfile/SID/crossprocess/restart/IPC/journal recovery;old217UNKNOWN/72289/72296 preserved;nofullphase/productclaim.",
+        "covers": [
+          "REQ-225"
+        ],
+        "plan_revision": 1118
       }
     ],
     "closer": []
@@ -14573,33 +14642,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 3970,
+  "exploration_output_event_sequence": 3989,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 3971,
+  "ready_task_output_event_sequence": 3990,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1035-20261215202429",
-      "timestamp_utc": "2026-12-15T20:24:29+00:00",
-      "plan_revision": 1035,
-      "event_sequence": 3661,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-208"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r1039-20261215203722",
-      "timestamp_utc": "2026-12-15T20:37:22+00:00",
-      "plan_revision": 1039,
-      "event_sequence": 3681,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-209"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1042-20261215204829",
       "timestamp_utc": "2026-12-15T20:48:29+00:00",
@@ -14797,15 +14844,37 @@
         "TASK-224"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1116-20261216074957",
+      "timestamp_utc": "2026-12-16T07:49:57+00:00",
+      "plan_revision": 1116,
+      "event_sequence": 3985,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-225"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1118-20261216075519",
+      "timestamp_utc": "2026-12-16T07:55:19+00:00",
+      "plan_revision": 1118,
+      "event_sequence": 3990,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-225"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-224",
-  "current_task_entered_at_utc": "2026-12-16T06:45:19+00:00",
-  "current_task_event_sequence": 3972,
-  "current_task_ready_output_id": "continuous-hardening-r1112-20261216064518",
+  "current_task_id": "TASK-225",
+  "current_task_entered_at_utc": "2026-12-16T07:55:20+00:00",
+  "current_task_event_sequence": 3991,
+  "current_task_ready_output_id": "continuous-hardening-r1118-20261216075519",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T07:19:49+00:00",
-  "current_task_closure_event_sequence": 3980,
+  "current_task_closed_at_utc": "2026-12-16T08:21:24+00:00",
+  "current_task_closure_event_sequence": 3999,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -17076,18 +17145,28 @@
       "event_sequence": 3980,
       "entry_event_sequence": 3972,
       "ready_task_output_id": "continuous-hardening-r1112-20261216064518"
+    },
+    {
+      "task_id": "TASK-225",
+      "status": "verified",
+      "reason": "checkpoint TASK225 inactive native protected identity file: Fixedcreate/existing-only originalfile component/nativecurrent-userDPAPI canonicalcontext/hash/onewriteflushreadback/explicitresourceclose,actualdisk/nativecrypto/32refusals andseven docs;hostunlinked",
+      "next": "Inspect exact15file stage/index/secrets and localcommitTASK225,no rawQA/privatecontexts/logs staged orpush. Then registercombinedactualSYSTEM originalroot/protectedidentityfile/serviceidentity andfreshprocessread evidence usingnew frozen acceptancecontext,explicitownedresources/retirement beforepins/oldguards. Do not loosenold215/222sourceguards orreuseoldSCMauthority;productioninstaller/recovery/journal/IPC remainfurtherwork. PreserveUNKNOWN/72289/72296/allrawfailures/skips,no reboot.",
+      "timestamp_utc": "2026-12-16T08:21:24+00:00",
+      "event_sequence": 3999,
+      "entry_event_sequence": 3991,
+      "ready_task_output_id": "continuous-hardening-r1118-20261216075519"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1112-20261216064717",
-  "pre_edit_plan_revision": 1112,
-  "pre_edit_at_utc": "2026-12-16T06:47:17+00:00",
-  "pre_edit_event_sequence": 3975,
-  "pre_edit_task_id": "TASK-224",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1118-20261216075612",
+  "pre_edit_plan_revision": 1118,
+  "pre_edit_at_utc": "2026-12-16T07:56:12+00:00",
+  "pre_edit_event_sequence": 3994,
+  "pre_edit_task_id": "TASK-225",
   "pre_edit_files": [
-    "clients/desktop/windows_service/storage_root.hpp",
-    "clients/desktop/windows_service/storage_root.cpp",
-    "clients/desktop/windows_service/storage_root_test.cpp",
+    "clients/desktop/windows_service/storage_identity.hpp",
+    "clients/desktop/windows_service/storage_identity.cpp",
+    "clients/desktop/windows_service/storage_identity_test.cpp",
     "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-state.md",
     "docs/windows-service-storage.md",
@@ -17098,8 +17177,8 @@
     "docs/repository-layout.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1112-20261216064518",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1112-20261216064517",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1118-20261216075519",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1118-20261216075519",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -25283,6 +25362,30 @@
       "plan_revision": 1112,
       "event_sequence": 3975,
       "at_utc": "2026-12-16T06:47:17+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1118-20261216075612",
+      "task_id": "TASK-225",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/storage_identity.hpp",
+        "clients/desktop/windows_service/storage_identity.cpp",
+        "clients/desktop/windows_service/storage_identity_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-state.md",
+        "docs/windows-service-storage.md",
+        "docs/windows-persistent-owner.md",
+        "docs/windows-service-entry.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1118-20261216075519",
+      "exploration_output_id": "continuous-hardening-explore-r1118-20261216075519",
+      "visible_output_id": "continuous-hardening-visible-r1118-20261216075610",
+      "plan_revision": 1118,
+      "event_sequence": 3994,
+      "at_utc": "2026-12-16T07:56:12+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -33063,6 +33166,29 @@
       "exploration_output_id": "continuous-hardening-explore-r1112-20261216064517",
       "event_sequence": 3974,
       "acquired_at_utc": "2026-12-16T06:47:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1118-20261216075611",
+      "owner": "agent",
+      "task_id": "TASK-225",
+      "files": [
+        "clients/desktop/windows_service/storage_identity.hpp",
+        "clients/desktop/windows_service/storage_identity.cpp",
+        "clients/desktop/windows_service/storage_identity_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-state.md",
+        "docs/windows-service-storage.md",
+        "docs/windows-persistent-owner.md",
+        "docs/windows-service-entry.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "plan_revision": 1118,
+      "ready_task_output_id": "continuous-hardening-r1118-20261216075519",
+      "exploration_output_id": "continuous-hardening-explore-r1118-20261216075519",
+      "event_sequence": 3993,
+      "acquired_at_utc": "2026-12-16T07:56:11+00:00"
     }
   ],
   "delegation_records": [
@@ -34621,6 +34747,16 @@
       "plan_revision": 1108,
       "event_sequence": 3967,
       "recorded_at_utc": "2026-12-16T06:45:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1112-20261216074950",
+      "classification": "new-related-scope",
+      "summary": "TASK225 native protected installation identity file",
+      "rationale": "ConfirmedMB4 next includes new independent identity/state/DPAPI;224rootcomponent and222protectedSYSTEMfiles exist separately. Implement real fixedfile/crypto first,then combine unchangedroot+identity in onefreshSYSTEM acceptance rather than another root-only probe. ExistinguserSQLite/path/dynamicschema cannot serve this boundary.",
+      "action": "Inactive native fixed-state file initialize/existing-only reader,originalHANDLE I/O and current-userDPAPI+strictcanonicalcontext/digest;actual local current-user disk/negative/corruption evidence. No production root/auth/host activation;SYSTEM/crossprocess/restart/fault acceptance remains next.",
+      "plan_revision": 1112,
+      "event_sequence": 3981,
+      "recorded_at_utc": "2026-12-16T07:49:50+00:00"
     }
   ],
   "scope_override_records": [
@@ -35536,7 +35672,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1112-20261216064715",
+  "visible_output_id": "continuous-hardening-visible-r1118-20261216075610",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -39191,6 +39327,20 @@
       "at_utc": "2026-12-16T06:47:15+00:00",
       "assistant_body_sha256": "da32a906f013368107cf174ace3e4500e26f534a4b3443d377f36049d6116433",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1118-20261216075610",
+      "task_id": "TASK-225",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1118-20261216075519",
+      "exploration_output_id": "continuous-hardening-explore-r1118-20261216075519",
+      "plan_revision": 1118,
+      "event_sequence": 3992,
+      "at_utc": "2026-12-16T07:56:10+00:00",
+      "assistant_body_sha256": "9444f19f5d31faf7b737fb307e8eeaf6a97826ad51f990089fa2b6270d234bf2",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -39343,7 +39493,8 @@
         "TASK221 inactive handle-relative exclusive state creation",
         "TASK222 actual SYSTEM handle-relative state creation",
         "TASK223 production owner-state integration design",
-        "TASK224 inactive original system ancestor admission"
+        "TASK224 inactive original system ancestor admission",
+        "TASK225 inactive native protected identity file"
       ],
       "covered_requirements": [
         "REQ-8",
@@ -39439,7 +39590,8 @@
         "REQ-221",
         "REQ-222",
         "REQ-223",
-        "REQ-224"
+        "REQ-224",
+        "REQ-225"
       ],
       "deferred_reason": "",
       "exploration_evidence": "MB-3 actual900second accounting/resource/fault/restore/cleanup accepted and QA removed. User explicitly selected standard OpenVPN plus registration tool, stable shared config owner self-service unbind distinct from certificate revoke, Windows/Linux first then macOS/Android/iOS. Independently explore existing identity/session/policy/admission/client code and mature extra-auth/local-key approaches before choosing executable requirements; same-IP oldTLS revival fence is required.",
@@ -39496,9 +39648,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T06:45:15+00:00",
-  "master_backlog_plan_revision": 1112,
-  "master_backlog_event_sequence": 3968,
+  "master_backlog_synced_at_utc": "2026-12-16T07:55:16+00:00",
+  "master_backlog_plan_revision": 1118,
+  "master_backlog_event_sequence": 3987,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -41808,6 +41960,28 @@
         "REQ-224"
       ],
       "plan_revision": 1112
+    },
+    {
+      "timestamp_utc": "2026-12-16T08:21:22+00:00",
+      "id": "F-225-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "First strictbuild/CTest6of6 passed;source/testimage/lib snapshot retained before reviewrefinement. Reviewremovedassumption ciphertext always390 and added actual impersonationafteropen beforeverify. Intermediate strictbuild failed C3535/C2398 DWORD mixedinitializerlist deduction,not a testexecution or productnativefailure. Originalbuildexit1 observed/logclosed,reviewed-build.log preserved,noCTeststarted. Explicit std::array<DWORD,4> correctedfixturetype withoutwarningrelaxation. Finalformat/check/build/CTestoriginalexitsall0,6of6,32negativecases/resourcecleanup pass.",
+      "covers": [
+        "REQ-225"
+      ],
+      "plan_revision": 1118
+    },
+    {
+      "timestamp_utc": "2026-12-16T08:21:23+00:00",
+      "id": "I-225",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning:separate resourceacquisition fromdataoperation letscaller inspectactualSD beforedecryption/write,withoutcallbacks orpolicybooleans. TestnativeDPAPIcipherlength fromactualoutput,notcurrent390byteobservation;fixed160plain/96entropy/24outer remainformatcontracts and16KiB supportedbound notallOSprofileguarantee. StrictactualAPI/format/type checks exposefixtureassumptions;reviewcompilerDWORDlistfailure preserved andfixedexplicitarray,notweakerflags. Testselfimpersonation atbothpost-acquisitiondata boundaries,notonlyearlyentry. Existingoriginalcoordinator monitoring/frozenchecks andexplicitcode/evidenceboundaries remainuseful;noskillrulechange/install.",
+      "covers": [
+        "REQ-225"
+      ],
+      "plan_revision": 1118
     }
   ],
   "pending_plan_update_sections": [],
@@ -42345,8 +42519,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "79462dd3368447b505a134f5c48c34f1e7d8ea1c2a0b995296ad796c60312de2",
-  "ready_task_output_plan_fingerprint": "79462dd3368447b505a134f5c48c34f1e7d8ea1c2a0b995296ad796c60312de2",
+  "exploration_output_plan_fingerprint": "e11ab4a27d30d7efabc33058e8f3dab7e8486080295f1bc253aa800328a25767",
+  "ready_task_output_plan_fingerprint": "e11ab4a27d30d7efabc33058e8f3dab7e8486080295f1bc253aa800328a25767",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
