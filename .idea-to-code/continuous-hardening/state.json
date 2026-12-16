@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T15:27:17+00:00",
+  "updated_at_utc": "2026-12-16T15:35:25+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1177-20261216142607",
-  "exploration_output_plan_revision": 1177,
-  "exploration_output_at_utc": "2026-12-16T14:26:07+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1181-20261216153025",
+  "exploration_output_plan_revision": 1181,
+  "exploration_output_at_utc": "2026-12-16T15:30:25+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1177-20261216142607",
-  "ready_task_output_plan_revision": 1177,
-  "ready_task_output_at_utc": "2026-12-16T14:26:07+00:00",
-  "current_focus": "MB4 trusted fresh initialization authority and production service-image-root composition",
-  "next_gate": "Normal read-only MSI fixture accepted only;production installer and fullproduct remain required",
+  "ready_task_output_id": "continuous-hardening-r1181-20261216153025",
+  "ready_task_output_plan_revision": 1181,
+  "ready_task_output_at_utc": "2026-12-16T15:30:25+00:00",
+  "current_focus": "MB4 actual installer context gate integration and trusted initializer/service-root composition",
+  "next_gate": "Inactive native prerequisite accepted with local negative evidence;SYSTEMpositive/installer authority/fullproduct remain required",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -2841,6 +2841,18 @@
       "covers": [
         "REQ-238"
       ]
+    },
+    {
+      "name": "TASK239 add native deferred installer session prerequisite",
+      "timestamp_utc": "2026-12-16T15:35:25+00:00",
+      "event_sequence": 4208,
+      "delivered": "Three new nativeInstallerSession files,separateCMake target/test,threeappend-onlydocs;old29archive andnew32context",
+      "verified": "source-only:strictpinnedbuild/staticW4WX/format0/nativequery-token-onceclosecallgraph/targetseparation/old29archive/allunrelatedbytes/old23811QA-227UNKNOWNexact/147links. fixture-only:original80685exit0/all11CTestpass reported1.30s/coordinator1.396s/SKIP1314preserved;4actualinvalid/non-sessionMSIrefusals/borrowedrecordusableclosedonce/8purephase6puredatacases/reentry/freshclose. Alloriginalcommandsobserved;positiveSYSTEMcomponent/nativefault/productionauthority unverified.",
+      "next": "Exact11trackedfiles/secrets/index review andfocusedlocalTASK239commit,nopush. Then freshregisteredSYSTEMMSIfixture invokesactualnewInstallerSession in deferred/immediate/commit contexts;no old238rebind. Need prove actualadmitteddeferred andactualrefusedotherphases/nativequerytokenretirement beforetrustedinitializercomposition. Do notcopyQApackageframeworkintoproduct orclaimmarker/System-as-auth. Then fixedservice-image-root authorization,exclusiveinitialization/unknownrollback/oldwriterretirement;nativewrite-flush-releasefault/crashreplay/IPCjournal/fullclientandmasterbacklog remain. Preserveold217227UNKNOWN/7228972296/no reboot/backupbypass/rawcleanup.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-239"
+      ]
     }
   ],
   "blocks": [
@@ -4539,10 +4551,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T14:10:36+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-239",
+      "description": "Existing MB4/REQ235 installer prerequisite: native inactive noncopy InstallerSession validates actual borrowed MSI session supported fixed CustomActionData, scheduled-only notrollback/notcommit, actual SYSTEM primary and no thread impersonation. Preowned token outputs and explicit once-only retirement with native unknown retention. No caller path/SID/service or public initializer. Component not trusted package/source authorization,not service-root ownership; no storage writes/host activation. Meaningful actual invalid-session/record-handle and phase-data negatives plus allnative regression,docs/review/localcommit; SYSTEM deferred positive remains separately unverified.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T15:30:18+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1177,
-  "event_sequence": 4195,
+  "plan_revision": 1181,
+  "event_sequence": 4209,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8010,6 +8029,16 @@
           "REQ-238"
         ],
         "plan_revision": 1177
+      },
+      {
+        "timestamp_utc": "2026-12-16T15:30:24+00:00",
+        "event_sequence": 4198,
+        "role": "planner",
+        "evidence": "Planned TASK-239 implementation plan REQ-239 existingMB4/235 native deferred MSI session prerequisite,Controlled Exploration no-fork and acceptance matrix/seven-file Implementation Quality Contract. Separate small owner/no storage hostlink,no initpermission. Actualsession supported query,phase publicmarker constraints and actualSystem/noThread token with known explicitlifetime;actual invalidhandle/recordhandle negatives andpuremode-data tables plus11nativeCTest. Same-agent execution;positiveSYSTEM/packageauth/fault/composition remainpending.",
+        "covers": [
+          "REQ-239"
+        ],
+        "plan_revision": 1181
       }
     ],
     "implementer": [
@@ -10635,6 +10664,16 @@
           "REQ-238"
         ],
         "plan_revision": 1177
+      },
+      {
+        "timestamp_utc": "2026-12-16T15:35:22+00:00",
+        "event_sequence": 4205,
+        "role": "implementer",
+        "evidence": "Implemented TASK-239 REQ-239 seven listedfiles under READY_TASK_OUTPUT_ID continuous-hardening-r1181-20261216153025 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1181-20261216153050. New InstallerSession native noncopy owner,actual supported MSI property query beforemode/publicmarker thennoThread/primarySystem/containedSID;preowned token knownoutputs/onceclose/nativeunknown. No borrowedMSIclose/storagecalls/hostlink/installeractivation. New separate staticmsi-advapi target andnative tests;3append-onlydocs,oldCMakearchivedbeforeedit/old29bytesexcepttargetaddition exact. Same-agent executor.",
+        "covers": [
+          "REQ-239"
+        ],
+        "plan_revision": 1181
       }
     ],
     "validator": [
@@ -13049,6 +13088,16 @@
           "REQ-238"
         ],
         "plan_revision": 1177
+      },
+      {
+        "timestamp_utc": "2026-12-16T15:35:23+00:00",
+        "event_sequence": 4206,
+        "role": "validator",
+        "evidence": "Validated TASK-239 REQ-239 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0staticW4WX/formatcheck0. review.py original91863exit1 identified ledger baseline excluded incorrectly;corrected expectedledger-only exclusion,rerunexit0/allunrelatedtrackedexact/old29archive/new32/contextseparation/sourcecallgraph/147links/old23811QA+227sourcesartifacts/UNKNOWN exact. fixture-only:original80685exit0/full11CTest0,reported1.30s/coordinatormeasured1.396s,explicitoldreparseSKIP1314preserved. Actual4invalid/non-sessionMSIrefusals including originalrecord usableafterborrow/closedonce,8purephasecases/6puredatanegatives,refused-closedreentry/freshclose/noquerytokensoninvalid. PositiveSYSTEMcomponentbranch/tokenreleasefaults notexecuted;238positiveotherimplementation notsubstituted. Allcommands observed,no remotetests.",
+        "covers": [
+          "REQ-239"
+        ],
+        "plan_revision": 1181
       }
     ],
     "reviewer": [
@@ -15433,6 +15482,16 @@
           "REQ-238"
         ],
         "plan_revision": 1177
+      },
+      {
+        "timestamp_utc": "2026-12-16T15:35:23+00:00",
+        "event_sequence": 4207,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-239 REQ-239 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller direct separate MSI context owner rather than generic policy engine orcopyingQA database/callbackframework. Necessary context guard doesnot confertrustedpackage/initpermission;fixedpublicmarker constrainsdata only,noProductionGUIDinvented. Actualsupportedquery first preventsinvalidfalseflags,fullboundnativeSID beforeAPIs,nothreadrevert,noarbitrarypaths,preownedtokens/error-output classification/attemptbeforeclose/unknownretention. Borrowedsessionneverclosed,sourcehasno storage/service/network mutations,host-storage dependencies unchanged. ActualpositiveSYSTEM/hostilethreadchanges/nativeoutputs-releasesfaults andservice-image-root composition remainpending,notmaskedbylocalnegativeor238historicalpositive. Ledgerbaselinecheckerfailure correctedscope notrelaxedsecurityassertion;originalfailureevidence in tool exit. No unrelatedrefactor/frozen rewrite/push.",
+        "covers": [
+          "REQ-239"
+        ],
+        "plan_revision": 1181
       }
     ],
     "closer": []
@@ -15440,22 +15499,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4185,
+  "exploration_output_event_sequence": 4199,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4186,
+  "ready_task_output_event_sequence": 4200,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1102-20261216061113",
-      "timestamp_utc": "2026-12-16T06:11:13+00:00",
-      "plan_revision": 1102,
-      "event_sequence": 3938,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-222"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1106-20261216062800",
       "timestamp_utc": "2026-12-16T06:28:00+00:00",
@@ -15664,15 +15712,26 @@
         "TASK-238"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1181-20261216153025",
+      "timestamp_utc": "2026-12-16T15:30:25+00:00",
+      "plan_revision": 1181,
+      "event_sequence": 4200,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-239"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-238",
-  "current_task_entered_at_utc": "2026-12-16T14:26:08+00:00",
-  "current_task_event_sequence": 4187,
-  "current_task_ready_output_id": "continuous-hardening-r1177-20261216142607",
+  "current_task_id": "TASK-239",
+  "current_task_entered_at_utc": "2026-12-16T15:30:27+00:00",
+  "current_task_event_sequence": 4201,
+  "current_task_ready_output_id": "continuous-hardening-r1181-20261216153025",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T15:27:17+00:00",
-  "current_task_closure_event_sequence": 4195,
+  "current_task_closed_at_utc": "2026-12-16T15:35:25+00:00",
+  "current_task_closure_event_sequence": 4209,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -18083,33 +18142,36 @@
       "event_sequence": 4195,
       "entry_event_sequence": 4187,
       "ready_task_output_id": "continuous-hardening-r1177-20261216142607"
+    },
+    {
+      "task_id": "TASK-239",
+      "status": "verified",
+      "reason": "checkpoint TASK239 add native deferred installer session prerequisite: Three new nativeInstallerSession files,separateCMake target/test,threeappend-onlydocs;old29archive andnew32context",
+      "next": "Exact11trackedfiles/secrets/index review andfocusedlocalTASK239commit,nopush. Then freshregisteredSYSTEMMSIfixture invokesactualnewInstallerSession in deferred/immediate/commit contexts;no old238rebind. Need prove actualadmitteddeferred andactualrefusedotherphases/nativequerytokenretirement beforetrustedinitializercomposition. Do notcopyQApackageframeworkintoproduct orclaimmarker/System-as-auth. Then fixedservice-image-root authorization,exclusiveinitialization/unknownrollback/oldwriterretirement;nativewrite-flush-releasefault/crashreplay/IPCjournal/fullclientandmasterbacklog remain. Preserveold217227UNKNOWN/7228972296/no reboot/backupbypass/rawcleanup.",
+      "timestamp_utc": "2026-12-16T15:35:25+00:00",
+      "event_sequence": 4209,
+      "entry_event_sequence": 4201,
+      "ready_task_output_id": "continuous-hardening-r1181-20261216153025"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1177-20261216142648",
-  "pre_edit_plan_revision": 1177,
-  "pre_edit_at_utc": "2026-12-16T14:26:48+00:00",
-  "pre_edit_event_sequence": 4190,
-  "pre_edit_task_id": "TASK-238",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1181-20261216153050",
+  "pre_edit_plan_revision": 1181,
+  "pre_edit_at_utc": "2026-12-16T15:30:50+00:00",
+  "pre_edit_event_sequence": 4204,
+  "pre_edit_task_id": "TASK-239",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task238_msi_context.py",
-    ".idea-to-code/continuous-hardening/artifacts/task238-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task238-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task238-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task238-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task238-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task238-msi-probe.c",
-    ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task238-msi-client.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task238-msi-package.py",
+    "clients/desktop/windows_service/installer_session.hpp",
+    "clients/desktop/windows_service/installer_session.cpp",
+    "clients/desktop/windows_service/installer_session_test.cpp",
+    "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1177-20261216142607",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1177-20261216142607",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1181-20261216153025",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1181-20261216153025",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -26628,6 +26690,26 @@
       "plan_revision": 1177,
       "event_sequence": 4190,
       "at_utc": "2026-12-16T14:26:48+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1181-20261216153050",
+      "task_id": "TASK-239",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/installer_session.hpp",
+        "clients/desktop/windows_service/installer_session.cpp",
+        "clients/desktop/windows_service/installer_session_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1181-20261216153025",
+      "exploration_output_id": "continuous-hardening-explore-r1181-20261216153025",
+      "visible_output_id": "continuous-hardening-visible-r1181-20261216153048",
+      "plan_revision": 1181,
+      "event_sequence": 4204,
+      "at_utc": "2026-12-16T15:30:50+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -34728,6 +34810,25 @@
       "exploration_output_id": "continuous-hardening-explore-r1177-20261216142607",
       "event_sequence": 4189,
       "acquired_at_utc": "2026-12-16T14:26:46+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1181-20261216153049",
+      "owner": "agent",
+      "task_id": "TASK-239",
+      "files": [
+        "clients/desktop/windows_service/installer_session.hpp",
+        "clients/desktop/windows_service/installer_session.cpp",
+        "clients/desktop/windows_service/installer_session_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1181,
+      "ready_task_output_id": "continuous-hardening-r1181-20261216153025",
+      "exploration_output_id": "continuous-hardening-explore-r1181-20261216153025",
+      "event_sequence": 4203,
+      "acquired_at_utc": "2026-12-16T15:30:49+00:00"
     }
   ],
   "delegation_records": [
@@ -36426,6 +36527,16 @@
       "plan_revision": 1170,
       "event_sequence": 4174,
       "recorded_at_utc": "2026-12-16T14:10:36+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1177-20261216153017",
+      "classification": "new-related-scope",
+      "summary": "TASK239 native deferred installer session admission component",
+      "rationale": "REQ235 explicit initializer prerequisite after actual238 MSI contexts; no product MSI session API exists. Separate actual session/principal checks from future trusted package/service-image-root authority.",
+      "action": "Seven product/test/docs paths only; new inactive InstallerSession owner library and local native negative tests, no host/storage link or package execution. Preserve old29 archives and UNKNOWN. This gate never authorizes store initialization alone.",
+      "plan_revision": 1177,
+      "event_sequence": 4196,
+      "recorded_at_utc": "2026-12-16T15:30:17+00:00"
     }
   ],
   "scope_override_records": [
@@ -37341,7 +37452,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1177-20261216142645",
+  "visible_output_id": "continuous-hardening-visible-r1181-20261216153048",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -41206,6 +41317,20 @@
       "at_utc": "2026-12-16T14:26:45+00:00",
       "assistant_body_sha256": "91e55a5c1db45a881fca71fb95eed253ef87c9879750bc7bb6afa94050b03bc8",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1181-20261216153048",
+      "task_id": "TASK-239",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1181-20261216153025",
+      "exploration_output_id": "continuous-hardening-explore-r1181-20261216153025",
+      "plan_revision": 1181,
+      "event_sequence": 4202,
+      "at_utc": "2026-12-16T15:30:48+00:00",
+      "assistant_body_sha256": "bfb6db3082026453d8ad29e32f8a75bb60b6452fbde8a0a0afad9ce8817b5802",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -41513,9 +41638,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T14:26:04+00:00",
-  "master_backlog_plan_revision": 1177,
-  "master_backlog_event_sequence": 4183,
+  "master_backlog_synced_at_utc": "2026-12-16T15:30:22+00:00",
+  "master_backlog_plan_revision": 1181,
+  "master_backlog_event_sequence": 4197,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -44069,6 +44194,17 @@
         "REQ-238"
       ],
       "plan_revision": 1177
+    },
+    {
+      "timestamp_utc": "2026-12-16T15:35:24+00:00",
+      "id": "I-239",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: MSI false mode flags cannot distinguish invalidhandles from validimmediate;require supported querysuccess first. Necessary context owner intentionally separate from trustedpackage/service-root auth,no publicmarker-as-credential. Actualnon-sessionrecord ownership tested ratherthanonlyarbitraryhandleconstants. Reviewbaseline must exclude anticipatedactiveledgerwrites explicitly;firstreviewfailureexpectedledgerdiff,subsequentallunrelatedproduct bytes stillstrict. No skillchange installed.",
+      "covers": [
+        "REQ-239"
+      ],
+      "plan_revision": 1181
     }
   ],
   "pending_plan_update_sections": [],
@@ -44606,8 +44742,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "fd9ec5aeaa004323cd6dc82988185c4f8d9b21eced122c5ab0078bade4c9e001",
-  "ready_task_output_plan_fingerprint": "fd9ec5aeaa004323cd6dc82988185c4f8d9b21eced122c5ab0078bade4c9e001",
+  "exploration_output_plan_fingerprint": "f4540518a03c4fab0209b7f5c2d77c028dbd089cc9b514624377a79345604592",
+  "ready_task_output_plan_fingerprint": "f4540518a03c4fab0209b7f5c2d77c028dbd089cc9b514624377a79345604592",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 trusted fresh initialization authority and production service-image-root composition
-- Next gate: Normal read-only MSI fixture accepted only;production installer and fullproduct remain required
+- Current focus: MB4 actual installer context gate integration and trusted initializer/service-root composition
+- Next gate: Inactive native prerequisite accepted with local negative evidence;SYSTEMpositive/installer authority/fullproduct remain required
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Replanned TASK-238 implementation plan for REQ-238 Controlled Exploration B/acceptance matrix after pre-native MicrosoftSCM startup-lock counterexample. Samefourteenfiles/current14pathscope;temporaryQA fixedidentity-context thenRUNNING controls0 beforeMSI,STOPPEDlast/productgateunchanged. AllnativeMSI/table/pin/cap/receipt/resource checks retained,8sready/15souter90s unchanged. Same-agent execution,no separate supervisor. No native test started,oldpre-editworkremainsboundedsourceonly. | REQ-238 |
-| Implementer | Implemented TASK-238 eleven new private QA inputs and three append-only docs under READY_TASK_OUTPUT_ID continuous-hardening-r1177-20261216142607 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1177-20261216142648. Product29 byte-exact. SDK-only MSI database/read-only DLL/synchronous original client;actual immediate/deferred/commit context records before isolated store creation. Newversion4public528/private96,118pins preservesold117. ActualQAidentity/context before RUNNING(no controls) before MSI,producer and nativeactor both admit this explicit state;producthost unchanged. Ready8s pre-registered,outer15s/RPC90s/caps unchanged. SharedInstaller hosts unowned;no product install/init authority claimed. | REQ-238 |
-| Validator | Validated TASK-238 REQ-238 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0 C11/C++20staticW4WX,format/lint/parse0,product29 old237exact/oldfrozen142SDK96pkg98/UNKNOWN exact;145docslinks. fixture-only:10models/36extra negatives/5diagnostic/7actualgrammar87/3badMSIvariants/6invalidsessions1603/364localSDKhandlesclosed. Actualprimary task238-storage-662314d04e original26440exit0/logclosed,three MSI modes actualSystem/threadabsent/tokenclose1/contextchecked,clientMSI0/ownGUIDUnknownbeforeafter/3records/callbackrestored/packageHclosed. Store4objectsremoved,12deny5,child5048exit0/3SD2decrypt/private96/2wholeJobqueriesTotal2Active0listed0;originalmetadataNoDELETEtransition/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards. Actualauditor original10958exit0/234actualmutationsrefused. ProductCTest not rerun,test-only scope. All original test commands observed;no remote retry. Review stdout retained an inherited obsolete170/117 label; structured review and actual-check explicitly234/118 and assertions use those actual values. | REQ-238 |
-| Reviewer | Same-agent review TASK-238 REQ-238 Implementation Quality Contract: scoped SDK testdata versus obvious better alternative: the smaller simpler direct SDK fixture; productioncompiler adoption deferred pendingauthoritydesign;no tool/license/payment commitment. Actual normal MSI entry results are not initializerpermission/sharedhostdeath/rollback/crash proof. Source DLL has no mutations/asynchronouswork;checked synchronous returns imply known closes only. Client atomic callback accepting fence/staticoriginalprocess lifetime retains uncertainty; packagehash originalhandle pinned and no arbitrary data-as-auth. Facts copied before policy checks,threadpresence allowed0/1 tiedclosecount not inferredfromflags. SCMstartup producer/consumer admission both reviewed before sole remoteattempt;readiness8s planned,no postfailuretimeoutincrease. All oldfrozen/privateQA/UNKNOWN/resources preserved;onecurrentbuild/actual executedsourcebinding. 234actualmutations includingoldv3/futurev5 refuse. No nativefault/releasefailure/productionhostileSYSTEMisolation/physicaldurability/fullclient claims. Follow productioncomposition next,do not proliferate QA as completion. | REQ-238 |
+| Planner | Planned TASK-239 implementation plan REQ-239 existingMB4/235 native deferred MSI session prerequisite,Controlled Exploration no-fork and acceptance matrix/seven-file Implementation Quality Contract. Separate small owner/no storage hostlink,no initpermission. Actualsession supported query,phase publicmarker constraints and actualSystem/noThread token with known explicitlifetime;actual invalidhandle/recordhandle negatives andpuremode-data tables plus11nativeCTest. Same-agent execution;positiveSYSTEM/packageauth/fault/composition remainpending. | REQ-239 |
+| Implementer | Implemented TASK-239 REQ-239 seven listedfiles under READY_TASK_OUTPUT_ID continuous-hardening-r1181-20261216153025 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1181-20261216153050. New InstallerSession native noncopy owner,actual supported MSI property query beforemode/publicmarker thennoThread/primarySystem/containedSID;preowned token knownoutputs/onceclose/nativeunknown. No borrowedMSIclose/storagecalls/hostlink/installeractivation. New separate staticmsi-advapi target andnative tests;3append-onlydocs,oldCMakearchivedbeforeedit/old29bytesexcepttargetaddition exact. Same-agent executor. | REQ-239 |
+| Validator | Validated TASK-239 REQ-239 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0staticW4WX/formatcheck0. review.py original91863exit1 identified ledger baseline excluded incorrectly;corrected expectedledger-only exclusion,rerunexit0/allunrelatedtrackedexact/old29archive/new32/contextseparation/sourcecallgraph/147links/old23811QA+227sourcesartifacts/UNKNOWN exact. fixture-only:original80685exit0/full11CTest0,reported1.30s/coordinatormeasured1.396s,explicitoldreparseSKIP1314preserved. Actual4invalid/non-sessionMSIrefusals including originalrecord usableafterborrow/closedonce,8purephasecases/6puredatanegatives,refused-closedreentry/freshclose/noquerytokensoninvalid. PositiveSYSTEMcomponentbranch/tokenreleasefaults notexecuted;238positiveotherimplementation notsubstituted. Allcommands observed,no remotetests. | REQ-239 |
+| Reviewer | Reviewed TASK-239 REQ-239 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller direct separate MSI context owner rather than generic policy engine orcopyingQA database/callbackframework. Necessary context guard doesnot confertrustedpackage/initpermission;fixedpublicmarker constrainsdata only,noProductionGUIDinvented. Actualsupportedquery first preventsinvalidfalseflags,fullboundnativeSID beforeAPIs,nothreadrevert,noarbitrarypaths,preownedtokens/error-output classification/attemptbeforeclose/unknownretention. Borrowedsessionneverclosed,sourcehasno storage/service/network mutations,host-storage dependencies unchanged. ActualpositiveSYSTEM/hostilethreadchanges/nativeoutputs-releasesfaults andservice-image-root composition remainpending,notmaskedbylocalnegativeor238historicalpositive. Ledgerbaselinecheckerfailure correctedscope notrelaxedsecurityassertion;originalfailureevidence in tool exit. No unrelatedrefactor/frozen rewrite/push. | REQ-239 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -22295,4 +22295,81 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK238 accept read-only MSI execution context: Eleven test-only SDK MSI/native/client QA inputs and three append-only docs; product29 unchanged; verified: source-only:pinnedstrictbuild/format-lint-parse0/product29frozenandUNKNOWN exact/145links. fixture-only:10models36extra5diagnostic7grammar3badpackages6invalidsessions364SDKhandlesclosed;soleprimary662314d04e original26440exit0/logclosed. Actual3MSIphaseSystem/noThread/tokenclose1/client0/ownGUIDUnknownbeforeafter/callbackrestored/packageclosed;store4objects/child5048exit0/private3SD2decrypt/wholeJobempty/SCMnatural50-deleteabsence/3workerJobs+1nativeJob before118pins/6guards.234actualreceiptmutationsrefused. No productioninstaller/initpermission/sharedhostdeath/rollback/crash/fullclientacceptance.; gate: pass
 - Covers: REQ-238
+
+### 2026-12-16T15:30:17+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1177-20261216153017: new-related-scope TASK239 native deferred installer session admission component
+
+### 2026-12-16T15:30:18+00:00 - requirement-add
+
+- Detail: REQ-239: Existing MB4/REQ235 installer prerequisite: native inactive noncopy InstallerSession validates actual borrowed MSI session supported fixed CustomActionData, scheduled-only notrollback/notcommit, actual SYSTEM primary and no thread impersonation. Preowned token outputs and explicit once-only retirement with native unknown retention. No caller path/SID/service or public initializer. Component not trusted package/source authorization,not service-root ownership; no storage writes/host activation. Meaningful actual invalid-session/record-handle and phase-data negatives plus allnative regression,docs/review/localcommit; SYSTEM deferred positive remains separately unverified.
+- Covers: REQ-239
+
+### 2026-12-16T15:30:22+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T15:30:24+00:00 - role-planner
+
+- Detail: Planned TASK-239 implementation plan REQ-239 existingMB4/235 native deferred MSI session prerequisite,Controlled Exploration no-fork and acceptance matrix/seven-file Implementation Quality Contract. Separate small owner/no storage hostlink,no initpermission. Actualsession supported query,phase publicmarker constraints and actualSystem/noThread token with known explicitlifetime;actual invalidhandle/recordhandle negatives andpuremode-data tables plus11nativeCTest. Same-agent execution;positiveSYSTEM/packageauth/fault/composition remainpending.
+- Covers: REQ-239
+
+### 2026-12-16T15:30:25+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1181-20261216153025
+
+### 2026-12-16T15:30:27+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-239; ready_output=continuous-hardening-r1181-20261216153025
+
+### 2026-12-16T15:30:48+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1181-20261216153048 for TASK-239
+
+### 2026-12-16T15:30:49+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1181-20261216153049: agent owns TASK-239
+
+### 2026-12-16T15:30:50+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1181-20261216153050 for TASK-239
+
+### 2026-12-16T15:35:22+00:00 - role-implementer
+
+- Detail: Implemented TASK-239 REQ-239 seven listedfiles under READY_TASK_OUTPUT_ID continuous-hardening-r1181-20261216153025 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1181-20261216153050. New InstallerSession native noncopy owner,actual supported MSI property query beforemode/publicmarker thennoThread/primarySystem/containedSID;preowned token knownoutputs/onceclose/nativeunknown. No borrowedMSIclose/storagecalls/hostlink/installeractivation. New separate staticmsi-advapi target andnative tests;3append-onlydocs,oldCMakearchivedbeforeedit/old29bytesexcepttargetaddition exact. Same-agent executor.
+- Covers: REQ-239
+
+### 2026-12-16T15:35:23+00:00 - role-validator
+
+- Detail: Validated TASK-239 REQ-239 source-only:pinnedMSVC14.36.32532compiler19.36.32548.0SDK10.0.22621.0staticW4WX/formatcheck0. review.py original91863exit1 identified ledger baseline excluded incorrectly;corrected expectedledger-only exclusion,rerunexit0/allunrelatedtrackedexact/old29archive/new32/contextseparation/sourcecallgraph/147links/old23811QA+227sourcesartifacts/UNKNOWN exact. fixture-only:original80685exit0/full11CTest0,reported1.30s/coordinatormeasured1.396s,explicitoldreparseSKIP1314preserved. Actual4invalid/non-sessionMSIrefusals including originalrecord usableafterborrow/closedonce,8purephasecases/6puredatanegatives,refused-closedreentry/freshclose/noquerytokensoninvalid. PositiveSYSTEMcomponentbranch/tokenreleasefaults notexecuted;238positiveotherimplementation notsubstituted. Allcommands observed,no remotetests.
+- Covers: REQ-239
+
+### 2026-12-16T15:35:23+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-239 REQ-239 Implementation Quality Contract in same-agent review. Obvious better alternative: smaller direct separate MSI context owner rather than generic policy engine orcopyingQA database/callbackframework. Necessary context guard doesnot confertrustedpackage/initpermission;fixedpublicmarker constrainsdata only,noProductionGUIDinvented. Actualsupportedquery first preventsinvalidfalseflags,fullboundnativeSID beforeAPIs,nothreadrevert,noarbitrarypaths,preownedtokens/error-output classification/attemptbeforeclose/unknownretention. Borrowedsessionneverclosed,sourcehasno storage/service/network mutations,host-storage dependencies unchanged. ActualpositiveSYSTEM/hostilethreadchanges/nativeoutputs-releasesfaults andservice-image-root composition remainpending,notmaskedbylocalnegativeor238historicalpositive. Ledgerbaselinecheckerfailure correctedscope notrelaxedsecurityassertion;originalfailureevidence in tool exit. No unrelatedrefactor/frozen rewrite/push.
+- Covers: REQ-239
+
+### 2026-12-16T15:35:24+00:00 - record-I
+
+- Detail: I-239: Learning: MSI false mode flags cannot distinguish invalidhandles from validimmediate;require supported querysuccess first. Necessary context owner intentionally separate from trustedpackage/service-root auth,no publicmarker-as-credential. Actualnon-sessionrecord ownership tested ratherthanonlyarbitraryhandleconstants. Reviewbaseline must exclude anticipatedactiveledgerwrites explicitly;firstreviewfailureexpectedledgerdiff,subsequentallunrelatedproduct bytes stillstrict. No skillchange installed.
+- Covers: REQ-239
+
+## TASK239 add native deferred installer session prerequisite (gate: pass)
+
+- Timestamp: 2026-12-16T15:35:25+00:00
+- Delivered: Three new nativeInstallerSession files,separateCMake target/test,threeappend-onlydocs;old29archive andnew32context
+- Verified: source-only:strictpinnedbuild/staticW4WX/format0/nativequery-token-onceclosecallgraph/targetseparation/old29archive/allunrelatedbytes/old23811QA-227UNKNOWNexact/147links. fixture-only:original80685exit0/all11CTestpass reported1.30s/coordinator1.396s/SKIP1314preserved;4actualinvalid/non-sessionMSIrefusals/borrowedrecordusableclosedonce/8purephase6puredatacases/reentry/freshclose. Alloriginalcommandsobserved;positiveSYSTEMcomponent/nativefault/productionauthority unverified.
+- Next: Exact11trackedfiles/secrets/index review andfocusedlocalTASK239commit,nopush. Then freshregisteredSYSTEMMSIfixture invokesactualnewInstallerSession in deferred/immediate/commit contexts;no old238rebind. Need prove actualadmitteddeferred andactualrefusedotherphases/nativequerytokenretirement beforetrustedinitializercomposition. Do notcopyQApackageframeworkintoproduct orclaimmarker/System-as-auth. Then fixedservice-image-root authorization,exclusiveinitialization/unknownrollback/oldwriterretirement;nativewrite-flush-releasefault/crashreplay/IPCjournal/fullclientandmasterbacklog remain. Preserveold217227UNKNOWN/7228972296/no reboot/backupbypass/rawcleanup.
+- Covers: REQ-239
+
+### Verification - TASK239 add native deferred installer session prerequisite (gate: pass)
+
+- Timestamp: 2026-12-16T15:35:25+00:00
+- Verified: source-only:strictpinnedbuild/staticW4WX/format0/nativequery-token-onceclosecallgraph/targetseparation/old29archive/allunrelatedbytes/old23811QA-227UNKNOWNexact/147links. fixture-only:original80685exit0/all11CTestpass reported1.30s/coordinator1.396s/SKIP1314preserved;4actualinvalid/non-sessionMSIrefusals/borrowedrecordusableclosedonce/8purephase6puredatacases/reentry/freshclose. Alloriginalcommandsobserved;positiveSYSTEMcomponent/nativefault/productionauthority unverified.
+- Covers: REQ-239
+
+### 2026-12-16T15:35:25+00:00 - checkpoint
+
+- Detail: TASK239 add native deferred installer session prerequisite: Three new nativeInstallerSession files,separateCMake target/test,threeappend-onlydocs;old29archive andnew32context; verified: source-only:strictpinnedbuild/staticW4WX/format0/nativequery-token-onceclosecallgraph/targetseparation/old29archive/allunrelatedbytes/old23811QA-227UNKNOWNexact/147links. fixture-only:original80685exit0/all11CTestpass reported1.30s/coordinator1.396s/SKIP1314preserved;4actualinvalid/non-sessionMSIrefusals/borrowedrecordusableclosedonce/8purephase6puredatacases/reentry/freshclose. Alloriginalcommandsobserved;positiveSYSTEMcomponent/nativefault/productionauthority unverified.; gate: pass
+- Covers: REQ-239
 

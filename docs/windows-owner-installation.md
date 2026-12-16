@@ -397,3 +397,57 @@ service/image/root composition. Normal MSI context does not prove rollback,
 fault/crash/replay recovery, shared-host retirement, physical durability or
 hostile SYSTEM isolation. IPC/journal, complete networking/device/client and
 remaining MB requirements stay open.
+
+
+## TASK239 native deferred-session prerequisite
+
+The separate inactive `owner_installer_session` target adds `InstallerSession`.
+It borrows the original synchronous custom-action MSI session and first requires
+a successful bounded supported `CustomActionData` query. It then requires the
+actual scheduled mode, rejects rollback and commit, and compares the exact public
+`MaskProxyOwner/initialize/v1` protocol marker. Empty, altered, oversized or
+embedded-NUL data cannot substitute for that marker. The marker is public data,
+not a credential, ProductCode or installation permission.
+
+Only after session/data checks does the owner query the actual thread token.
+Any impersonation token is refused, including SYSTEM impersonation; it never
+reverts the engine thread. It requires a primary SYSTEM token, checking the
+native SID is fully contained in its bounded query buffer before Win32 SID
+operations. Original token outputs and known close attempts stay in the noncopy,
+nonmove owner. Explicit close retires known handles once; uncertain outputs or
+release failures retain `native_unknown` and never retry. The borrowed MSI
+handle is never closed. State is an observation, not continuous token monitoring.
+
+The component does not authenticate the package, grant fresh initialization,
+create files/services, change ACLs or invoke storage. A trusted packaged-code
+entry, exclusive SCM/image/root evidence and known initializer retirement remain
+caller obligations. Neither the current service host nor storage library links
+this target. No production service namespace or ProductCode was selected.
+
+Pinned MSVC 14.36.32532/compiler 19.36.32548.0/SDK 10.0.22621.0, static CRT and
+`/W4 /WX` build and format checks pass. All 11 standalone native CTests pass
+(CTest reports 1.30 seconds; coordinator measured 1.40 seconds); the historical
+reparse privilege skip 1314 remains explicit.
+New test evidence is four actual invalid/non-session MSI handle refusals,
+including an actual caller-owned MSI record that remains usable afterward;
+that original record is closed once. Eight phase combinations and six invalid
+data cases are pure fixtures. Refused/closed reentry and fresh/idempotent close
+are checked. These local tests do not exercise this component's positive SYSTEM
+deferred branch or native token/release failures. TASK238's actual SYSTEM
+observations remain historical evidence for a different implementation.
+
+The original build/test coordinator exited zero and its command results/logs
+are preserved in `build/task239-plan`. The old 29-file context is preserved with
+the old CMake bytes archived before edits; only CMake target/test additions
+change those existing inputs. Three new C++ files bring this native context to
+32 files. Other product inputs, old QA, UNKNOWN records and raw evidence remain
+unchanged. No remote test, installer execution, new tool agreement, service,
+root, network or recovery activation occurred. Same-agent source/fixture review
+does not establish production installation or full client acceptance.
+
+Next validate the actual new gate in a fresh approved SYSTEM MSI context and
+compose the trusted initializer with fixed service/image/root authorization.
+Do not turn context admission into a public initializer or create-on-missing
+runtime fallback. Installer rollback, write/flush/release faults, crash/replay,
+original-writer retirement, IPC/journal and all remaining master requirements
+stay open. Preserve all ignored build/bundle evidence and old UNKNOWN objects.
