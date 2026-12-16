@@ -1278358,6 +1278358,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278410,28 +1278411,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: TASK251 actualSYSTEM image-object gate still requires admitted original OS ancestors; source confirms no fixed binary-directory composition yet.
+- Trigger: Actual252 image context still takes independently trusted digest; old receipt lacks release/image binding and old host accepts only legacy name.
 - Constraints:
-  - Seven native/build/docs and nine new private QA inputs. Old42 snapshot/CMake-only prior-native change, new45 exactmap;142/96/98 and oldUNKNOWN unchanged. No production service activation/data initialization/repair/privilege adjustment/reboot/push.
+  - Seven native/build/docs files; old45 byteexact archive/CMake-only prior-native change, new48 context. No oldcodec/DPAPI/storage/host/network/SCM/UNKNOWN edits, file I/O, signing-key choice, reboot or push.
 - Planned Scope:
-  - Required Now: Minimal existing-only InstallationImageRoot privately composes StorageRoot inspect/fixedMaskProxy directory/ProtectedInstallationImage and bounded quotedcommand. Actual original chain and image retained through once-close; publish only admitted record/command. Strict45/15CTest plus one freshSYSTEM original-owner fixture including4newroot cases andold8image cases/restrictedprobes/ownedgraph.
-  - Deferred: Authenticated release/package, original production SCM creation and MSI-state initialization authority, runtime service integration, native release/write/flush faults, rollback/crash/replay/IPC/journal/fullclients.
-  - What READY Will Cover: Sixteen listed paths; fixed binary namespace decision/collision-refusing isolated fresh QA creation, local and actual primary evidence/negative receipts/docs/review/localcommit.
+  - Required Now: Canonical352byte binding data codec embedding unchanged184receipt plus three new originalIDs/image digest/size, strict domains/length/reserved/IDs/bounds, outputunchanged, independentvector/negative16CTest/docs/review/localcommit.
+  - Deferred: Protected System file/DPAPI and actualSD-context admission, trusted MSI/source release and original newdisabledservice/freshstore, runtime composition, native faults/crash/replay/IPC/journal/fullclients.
+  - What READY Will Cover: Three new native files/CMake/three docs, source48/16CTest and semantic rehash tests. Codec is data only, not initialization or authentication.
 - Options Considered:
-  - A private composition using existing StorageRoot and image gate, selected over asking every caller to reimplement ancestor/command/retirement or introducing a configurable path/provider.
+  - A separate coupled record reusing184 codec andexistingSHA256, selected over modifyingfrozenreceipt, client-providedhash/selfhash-as-auth, or a new signing/registry framework.
 - Decision:
-  - Chosen option: Existing-only fixed ProgramFiles/MaskProxy/maskproxy-owner.exe. Data stays MaskProxyOwner. Namespace follows existing241 sample; it is not an already-installed/owned directory or active service.
-  - Decision reason: Concrete original chain closes the known caller gap with small reused components and no generic policy/path surface.
-  - Rejected options: Caller paths or callbacks, create-on-missing, shared data/image directory ACL, old UNKNOWN namespace migration, source/models as actualSYSTEMpositive.
-  - Unverified items: Actual45-source composite SYSTEM positive, original lifecycle and command agreement untilrun. DOS mapping/ACL observations are not continuous hostile-admin resistance; releaseauth/initialization/fault/crash remain unproved.
+  - Chosen option: Fixed352 layout: domain16,embedded184receipt,releaseID24,imageDirID24,imageFileID24,digest32,size4,reserved12,publicdigest32. Sixdistinctsame-volumeIDs and existing249 image1..16MiB bound.
+  - Decision reason: Directly represents confirmedmissing install-to-image context without changing olddata semantics or choosing signer infrastructure. Reuseoldcanonicalvalidation/hash APIs.
+  - Rejected options: Newfeatures/oldreceipt rewrite, opaquezerosasinvalididentity, hash/parsedreceiptaspermission, filecodecpassasSYSTEMpersistentproof.
+  - Unverified items: Protectedpersistence/actualSystemfile andfullinitializer/runtime authority. Publicchecksum cannotauthenticate/reject an attacker who recomputes it.
   - Decision adequacy:
-    - Alternatives checked: Read storage_root.cpp original-knownfolder/Ntchain/noDeleteShare/SD/once-close, service_installation.cpp trusted quotedcommand boundary and test sampleMaskProxy; installation_image_security.cpp private child/SD ownership and original249hash. Read251 original native fixture/rawlog/688wire andactual117pins.
-    - Why selected path is better under current constraints: Reuses existing immutable parent/security/hash owners; one small readonly wrapper and formatting helper rather than configurable loader or install framework.
-    - Not-proven-optimal boundary: Fixedbinarynamespace mustremaincollision-refusing in installer. Context itself opensexistingonly and doesnotauthorizecreation. QA ownsitsnewfixedimagefolder onlyafterexclusivecreation;preexistingcollisionendsattemptwithoutreading/adoptingit.
+    - Alternatives checked: Inspected StorageInstallation originalstate coupling/DPAPI/oncewrite-flush-readback, StorageRuntime privatecoupledreceipt, storage_receipt184 fields and integrity layout,252 trustedimage prerequisite/old215 fixedlegacy entry and240 MSI necessarycontext-only.
+    - Why selected path is better under current constraints: Reuse stable old codec withsmall boundedextension; no generalmanifest/schema/signature service or new product UI.
+    - Not-proven-optimal boundary: Canonical parseddata isnottrustedrelease untilprotectednativefile/actualSDownership/coupledstate and trustedinitializer establish provenance. Authenticatedrelease/source andfinalruntime checks staymandatory.
 - Verification Plan:
-  - source-only: Old42 byteexactsnapshot/41unchanged,new45/current22compiledQAproduct/142SDK96pkg98/old251QA,strictpinnedbuild/formatlint/originalcaps/actualgeneratedimports/docs/secrets/index.
-  - fixture-only: Boundedcommandformatnegative/actualread-onlyrefusals/15CTest;freshprimarySYSTEM4compositioncases+old8objectcases/14restricteddeny/onceclose-originalIDs/root-childcleanup/117pins6maps;actualreceiptnegatives/originalexit/logs.
-- Required User Input: none; existing autonomous engineering and approved isolated testmachine authorization. This makes no product feature or signing-identity decision.
+  - source-only: Old45 snapshot44unchanged/new48/source142SDK96pkg98/history, strictpinnedCMake/format/nativeAPIbounds/no newI/O/rolecurrentrevision/docs/secrets/index.
+  - fixture-only: IndependentPythonhashlib352vector/encode-decode/unalignedbuffer/outputunchanged/alltruncations/allbytecorruption/rehashedsemanticID-volume-size-domain-reserved/refusal andopaquevalidfields/all16CTest. No livefile/SYSTEM/newSCM teststarted.
+- Required User Input: none; technical representation withinconfirmedMB4,notnew signingidentity orpublicrelease approval.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278537,6 +1278538,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-249 | MB4 original image prerequisite | Fixedleaf FILE_OPEN/readshare | Samehandle hash32+IDs | Bounded16MiB/explicitclose | ActualSD-package-parent caller duty | No initpermission | Original39source/13CTest | No write/execute/fallback | Nativefile negatives/tworeaders | ActualbuiltHost CMakeSHA256oracle | Preserveold35snapshots | Fixture-only;source-only |\n\n| REQ-250 | MB4 actual image SD prerequisite | FixedSystem/Admin FILE rights | File0/dirOI-CI | File-aware originalHANDLE SDlength<=8192 | SD-before-content privatechild | No repair/authpermission | 42source/14CTest | No policycallbacks/path | NativeSDmodel+badSDnohash | SYSTEMpositive deferred | Old39snapshot | source-only;fixture-only |\n\n| REQ-251 | MB4 actual SYSTEM image gate | Eight original native cases | ACL/digest/shape denials | Not release/initializer auth | Frozen42 and owned graph | Known close or UNKNOWN | Old caps | No privilege/repair | Fresh primary original owner | stdin secrets | Native and receipt refusals | Fault/crash/fullclients pending | source-only;fixture-only |
 
 | REQ-252 | MB4 original image ancestor composition | Fixed existing OS chain/command | Missing/digest/impersonation refusal | Not release/init auth | New45 and whole QA graph | Child-before-parent/UNKNOWN | Old caps | No create/repair product | Fresh exclusive fixedimage QA | stdin secrets | Native15CTest/actual4+8cases | Fault/crash/fullclients pending | source-only;fixture-only |
+
+| REQ-253 | MB4 releasebindingdata | Fixed352canonicalrecord | Truncation/corruption/rehashedsemanticrefusals | Not auth/freshness | Old184reused/new48 | No resourceownership | Existing16MiB bound | No persistence | NativeCrypto codec fixtures | No secretinputs | Independentvector/16CTest | Systemfile/initializerpending | source-only;fixture-only |
 
 ## Master Backlog
 
@@ -1279619,6 +1279622,8 @@ TASK251 fresh QA only. Clone accepted237 private storage owner into new251 names
 TASK252 minimal inactive InstallationImageRoot: privateStorageRoot inspect only; NtCreateFile fixedMaskProxy relativeoriginalProgramFiles FILE_OPEN/noDeleteShare/READ_CONTROL-TRAVERSE-READ_ATTRIBUTES-SYNCHRONIZE; preownedHANDLE/IOSTATUS/known-close flags. Actual250directorySD-beforechild/fileSD-beforehash;samevolume/requeryoriginalProgramFilesID/directorydistinction. Fixedquotedcommand fromvalidatedOSProgramFiles+MaskProxy/maskproxy-owner.exe usingboundedarray1152/pureformathelper/no allocation/no userpath surface. Onlywhileadmitted publishfile/record/command,child-owner thenbinarydir thenOSroot explicitonceclose,unknownretainswholechain;no destructorretry/create/write/ACLrepair/SCM/execute. Fixedpathobservations notcontinuousDOSmapping orhostileadmin guarantee;authenticated32byterelease remainscallerresponsibility. Local45strict/15CTest commandpositive-negative/currenthostreadonly/impersonation; old42snapshot41unchanged. Fresh252QA clones accepted251 originalowner/rawlog to848-byteversion5 proof (old688+4eight-wordrootrecords+8aggregatewords). Extra4rootrecords(error,parentdepth,hashcalls,bytes,totalclosedhandles,totalfreedSDs,record,closed),aggregatecompleted4/createddir1/file1/removed2/QAhandles3/3zeroreserved. OriginalbootstrapProgramFiles mustexclusiveFILE_CREATEMaskProxy firstorrefusecollisionbeforeexistingfolderread;SYAdminOI-CIdir/plainfileabc, no execute. Actualroot cases0missingfile,1positiveexactcommand/IDs,2wrongdigest,3actualself-impersonationrefusal-beforepath andknownrevert/noThread. AllrootchildrenclosebeforeQAfile/diroriginalIDdelete andbeforeoldanchorcleanup; old8imagecases/14relative-access/sourceguards/117pins6maps/caps unchanged. New22QAproduct/45wholemap distinctfromold42;preserve251allraws/UNKNOWN. Oneactualnativecohort monitoredtooriginalownedgraphknownresultorboundedUNKNOWN;preimportfailuresbeforemain maygetexplicitnewlog/bootstrap within sameunexecutednative scope. No releaseauth/MSI-service-state/fault/crash/fullclient claim.
 
 TASK252 QA ABI clarification before execution: same848v5 size andfour8wordrootcases. Extra8root aggregatewords are completed/createddir/createdfile/removed/QAhandlecloses/native_status/completion_status/information. SuccessfulexclusivefixedMaskProxycreation expects0/0/FILE_CREATED2;statusfacts saved before assertion alsoonfailure. QAroot originalcreationhandle deliberately requestsnoDELETE so productionNoDeleteShare image-directoryopen doesnotconflict;cleanup usesseparateoriginal-IDchecked directoryDELETEslot afterallproductownersclose,thus4QAhandlecloses(not earlier3). WholeoriginalProgramFiles retained. Actualself-impersonationcase alwaysattempts itsownonceRevert/noThread verification;diagnosticfile I/O blockedifthreadcontextunknown. TheseareexplicitQAownership/observationdetails,notproductauthorityornewscope.
+
+TASK253 inactiveReleaseBindingData embedsInstallationReceiptData,ownreleaseStorageObjectIdentity andInstallationImageRecord. New352byte domainversion1 layout D2531; pureencode/decode completeboundedbytebuffers/no allocate/file/DPAPI/SCM/serializedSIDcast. Reuseunchangedencode/decode_installation_receipt184 andCryptHashCertificate2 SHA256 toavoidoldcodecduplication; canonicalLEIDs/size,12reservedzero,exact352/domain. SixoriginalobjectIDs allsamevolume/distinct; imagebytes1..InstallationImage.max_bytes16MiB; nonce/digest/IDbytesopaque allowingzeros ifshapevalid. Publicouterchecksum damageonly; rehashedvalidopaquechanges deliberatelyacceptedtoavoidpretendingauth. Encode/decode publishonlyaftersuccess;unalignedinputspan safe. IndependentPythonhashlib golden352vector(actual184innerhash/outerhash), exhaustive352truncations+352byteflips,overlong/domain/reserved/size and15IDalias/5volume rehashed negatives,malformedembeddedSID/innerhash,validmax/opaque/min fields. Old45snapshotted/CMakeonlyoldnativechange/new48 strictpinnedbuild16CTest;source142SDK96pkg98/history unchanged. No file/actualSYSTEMresource testornewhostactivation. NextprotectedreleasefilemustuseexistingSystemDPAPI/canonicalpayload/actualSDandoriginalfileID/coupledreceipt context,thentrustedpackagedMSIoriginalservicefreshstate/fullruntime;notclientpath/hashpermission. F2522lesson: all design/plan edits beforefreshPlanner/READY/visible/lease/preedit;anylatermaterialappendrefreshimmediately,nobackdating.
 ## Implementation Plan
 
 
@@ -1338744,3 +1338749,31 @@ Done Criteria:
 Planned Verification:
 - source-only: old42snapshot41unchanged/new45/142SDK96pkg98/old251QA;strictpinnedbuild/formatlint/actualgeneratedimports/caps/docs/secrets/index.
 - fixture-only: boundedcommandformatpositive-negative/currenthostreadonly/impersonation/15CTest;actualfreshSYSTEM4root+8imagecases14deny/knownoriginalIDcleanupSCMwholeJobs117pins6maps andactualreceiptmutations/originalfiniteexit.
+
+### TASK-253: Encode coupled installation release binding data
+Covers: REQ-253
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/release_binding.hpp
+- clients/desktop/windows_service/release_binding.cpp
+- clients/desktop/windows_service/release_binding_test.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- New352codec/184reuse/SHA256/6IDs/exactdomain-size-reserved/outputunchanged andindependentvector+semanticnegative tests;new48/16CTest/three docs/review/localcommit.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify storage_receipt.hpp/.cpp unchanged184/domain/hash/fieldvalidity and252imageRecord/16MiB; StorageInstallation/Runtime caller trust/DPAPI/retirement andoldlegacyhost read. Newcodec reusesoldfunctions,not refactor.
+- Assumption Handling: Test nonce/digest/IDopaque bytes includingzeros;onlydefinedSID/contextshape/IDs uniqueness/volume/imagebound enforced. Publichash isnotauth orrollback protection;rehashedvalidchanges canparse. No productionpolicyinvented.
+- Scope Boundary: Verify TASK-253 REQ-253 sevenlistednative/build/docs paths/new48;no files/DPAPI/SYSTEM/SCM/host/storageoldbytes/new signingframework/key/network/reboot/push.
+- Real Path / Mock Policy: Test actualnativeCryptHashCertificate2 plusindependentPythonhashlib fixed352vector; nativecodecfixtureonly,no injectedSys/persistence/auth claim. Actualfileintegration mandatorynext.
+- Regression Surface: Test release_binding_test.cpp andall16CTest underpinnedCMake/clangformat;184inner vector/publicouter digest/domain/LEoffsets/unaligned/unchangedoutputs/semanticrehashed negatives;old45snapshot44unchanged/14296pkg98.
+- Security/Safety Notes: Verify exactlength-beforeaccess/domain/reserved/checksum/oldreceiptvalidation; nevercastbyteinputtoSID. No file/resource sideeffect;failureleavesoutputunchanged. Reuse16MiBbound,notnewceilings.
+- Shortcut Risk Check: Verify no checksum-as-credential/actualSystemclaim/oldschema edits/opaquezero ban/semanticnegativeswithonlybrokenhash;recomputevalidinner-outer hashes toexerciseactualinvalidfields.
+- Reviewer Must Verify: Verify Implementation Quality Contract and obvious better alternative:smallcoupleddataextension reusing184 versusnewgenericmanifest oroldformatmutation. Testsproveformatnotinitializer/releaseauth. Currentrole/gate revision matches beforeedits.
+Done Criteria:
+- Strict48/all16CTest plusindependentgolden/negative evidence/docssame-agentreview/localcommit. No file/System/auth/runtime/initializerclaim;nextprotectedpersistence remainsopen.
+Planned Verification:
+- source-only: old45archive44unchanged/new48/14296pkg98/history/strictCMake/format/bounds/noI/O/currentrevision/docs/secrets/index.
+- fixture-only: independenthashlib352vector/alltruncations-byteflips/rehashedsemantic/domain-reserved-size/6IDs/opaquevalidfields/unaligned/outputunchanged andall16CTest.

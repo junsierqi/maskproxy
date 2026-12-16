@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T20:38:50+00:00",
+  "updated_at_utc": "2026-12-16T20:58:14+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1233-20261216203621",
-  "exploration_output_plan_revision": 1233,
-  "exploration_output_at_utc": "2026-12-16T20:36:21+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1237-20261216204906",
+  "exploration_output_plan_revision": 1237,
+  "exploration_output_at_utc": "2026-12-16T20:49:06+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1233-20261216203621",
-  "ready_task_output_plan_revision": 1233,
-  "ready_task_output_at_utc": "2026-12-16T20:36:21+00:00",
-  "current_focus": "MB4 trusted release and installer-owned service/state composition",
-  "next_gate": "REQ252 originalOSimagecapability actualSYSTEM accepted;productioninitializer/releasefault/crash/fullproductopen",
+  "ready_task_output_id": "continuous-hardening-r1237-20261216204906",
+  "ready_task_output_plan_revision": 1237,
+  "ready_task_output_at_utc": "2026-12-16T20:49:06+00:00",
+  "current_focus": "MB4 protected release file and trusted installer/runtime composition",
+  "next_gate": "REQ253 data codec source/fixtures accepted;protectedSystempersistence/auth/initializer/faultcrash/fullproductopen",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3009,6 +3009,18 @@
       "covers": [
         "REQ-252"
       ]
+    },
+    {
+      "name": "TASK253 accept canonical installation release binding data",
+      "timestamp_utc": "2026-12-16T20:57:04+00:00",
+      "event_sequence": 4421,
+      "delivered": "Inactive352codec/old184reuse/6originalIDs/imagehash-size/reserved-publicchecksum/CMake/three docs;new48context",
+      "verified": "source-only strictpinnedC++20W4WXstatic/format/new48/old45archive44unchanged/142SDK96pkg98/history/noIO-SIDcast/current1237. fixture-only16CTest0/independent352Pythonhashlibvector/7positive763decode57rehashedsemantic24encode refusals/unaligned-outputunchanged/15IDaliases5volumes/sizebounds/opaquevalid;oldobject-image1314SKIPs explicit. Original29583exit0/build73.034s/alllogsclosed. No Systemfile/DPAPI/persistence/cryptoAPI fault/authclaim.",
+      "next": "Inspectexact11tracked native-build-doc-ledger/secrets/indexbytecheck,localcommitnopush. Then TASK254 MB4 protectedrelease file persistence usingexistingSystemDPAPI/originalrelativeexclusivecreate andexisting-only read/actualfileSD+ID/coupledverifiedreceipt beforetrustexpectedimage. Createonlywithliveadmittedimage/trustedinitializer,retainparents-untilknownchildclose;no runtimecreate/repair. SourcegroundStorageInstallation/StorageRuntime/live-state APIs andMSI ordering first,chooseminimalreuse;actualSystemwrongcontext/corrupt-truncate-collision/concurrency/reopen evidence andfailures preserved. Thennewfixeddisabledoriginalservice/trustedpackagedMSI/freshstate/newV1runtime entry,release-writeflushfault/rollback/crashreplay/IPCjournal/fullWindowsLinuxclients/master. Old215hostwronglegacyentry remainsfrozen/unactivated;alloldUNKNOWN/7228972296/rawbuilds preserved,noreboot/nopush.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-253"
+      ]
     }
   ],
   "blocks": [
@@ -4770,10 +4782,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T20:13:09+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-253",
+      "description": "Technical MB4/235252 release-trust persistence prerequisite: inactive canonical352byte ReleaseBindingData codec couples unchanged184byte InstallationReceiptData tooriginalbinding-fileID/image-directoryID/image-fileID/SHA256/image bytecount. Exactdomain/version/reserved/length/little-endian/6distinctsame-volumeIDs and1..16MiB image bound;outputs unchangedonfailure/unalignedbyteinput/no serializedSIDcast. Reuseoldcodec andpublicSHA damage detection,notauth/provenance/rollback/freshness. IndependentPythonhashlibvector,alltruncations/singlebytecorruptions/rehashedsemanticID-volume-size-domain-reserved negatives/opaquevalidfields;48source16CTest. No filepersistence/DPAPI/newservice/packageauthentication orruntimeadmissionclaimed;nextprotectedSystemfile mustbindactualcoupledreceipt/originalfileSD+ID beforetrustimageRoot.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T20:48:58+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1233,
-  "event_sequence": 4408,
+  "plan_revision": 1237,
+  "event_sequence": 4423,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8401,6 +8420,16 @@
           "REQ-252"
         ],
         "plan_revision": 1233
+      },
+      {
+        "timestamp_utc": "2026-12-16T20:49:05+00:00",
+        "event_sequence": 4411,
+        "role": "planner",
+        "evidence": "Planned TASK-253 REQ-253 technicalMB4 releasebinding prerequisite requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. Read184codec/StorageInstallation/Runtime/252imageRoot/old215entry/240MSI necessarycontext. Sevenfiles352layout old184reuse/new48snapshot45old44unchanged;release_binding_test.cpp independentPythonhashlib vector/alltruncations-byteflips/rehashedsemanticIDsvolume-size-domain-reserved/opaquevalid/unaligned/outputs and16CTest. No file/actualSYSTEM/SCM/auth/newsigningpolicy. Currentplancomplete beforeREADY;F2522lesson no laterdesignappendwithoutrefresh.",
+        "covers": [
+          "REQ-253"
+        ],
+        "plan_revision": 1237
       }
     ],
     "implementer": [
@@ -11166,6 +11195,16 @@
           "REQ-252"
         ],
         "plan_revision": 1233
+      },
+      {
+        "timestamp_utc": "2026-12-16T20:57:02+00:00",
+        "event_sequence": 4418,
+        "role": "implementer",
+        "evidence": "Implemented TASK-253 REQ-253 release_binding.hpp/.cpp/_test.cpp/CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1237-20261216204906 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1237-20261216204933. Fixed352 layout/unchanged184codec reuse/CryptHashCertificate2/6distinctsamevolumeIDs/existing16MiBbound/exactlength-domain-reserved/LE/outputunchanged/unalignedsafe/no serializedSIDcast. IndependentPython vector/separatepublicchecksum semantics;no filesDPAPI-SCM-auth-hostactivation. Old45archived44unchanged/new48/currentplan1237 unchanged;rawbuildvectors retained.",
+        "covers": [
+          "REQ-253"
+        ],
+        "plan_revision": 1237
       }
     ],
     "validator": [
@@ -13720,6 +13759,16 @@
           "REQ-252"
         ],
         "plan_revision": 1233
+      },
+      {
+        "timestamp_utc": "2026-12-16T20:57:02+00:00",
+        "event_sequence": 4419,
+        "role": "validator",
+        "evidence": "Validated TASK-253 REQ-253 source-only strictpinnedMSVC14.36.32532SDK10.0.22621C++20W4WXstaticbuild/clangformat/new48exact/old45archive44unchanged/source142SDK96pkg98/history/current1237/sourceguardsnoapplicationIO orSIDcast. fixture-only16CTest0/independentPythonhashlib-struct352vector byteexact/7positives/763decoderrefusals including352truncations352singlebytecorruptions57valid-rehashedsemantic cases/24encoderrefusals/outputunchanged/unaligned/all15sixIDaliases5volumeconflicts/sizebounds/opaquezeros. Forgedvalidopaquehash withrecomputedchecksum intentionallyparses/publicnotauth. Oldobject-image1314SKIPs explicit. Original29583exit0/logsclosed/build73.034s/ctest2.008s-coordinator;no remoteSystemfile test/cryptoAPI failureinjection orpersistence claimed.",
+        "covers": [
+          "REQ-253"
+        ],
+        "plan_revision": 1237
       }
     ],
     "reviewer": [
@@ -16244,6 +16293,26 @@
           "REQ-252"
         ],
         "plan_revision": 1233
+      },
+      {
+        "timestamp_utc": "2026-12-16T20:57:03+00:00",
+        "event_sequence": 4420,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-253 REQ-253 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: smallseparatecoupleddatarecord reusingfrozen184codec/establishednativeSHA256 ratherthanoldformatrewrite/genericmanifest-signatureframework/selfhashorclientconfigaspermission. Exactoffsets352/inner184/rawvector/6IDs/16MiB/atomicoutput and57valid-rehashedsemantic tests provefieldvalidation beyondchecksumfailure. Zeroopaque values allowedperoldcontract;SIDprefixnotidentity;publicdigest notauth/rollbackclearance. Native48/old45archive44unchanged/14296pkg98/oldUNKNOWN/hostunlinked/current1237 intact. Scopehasno actualfile/DPAPI/System/SCM/persistence/newservice/releaseauthority;those remainnext.",
+        "covers": [
+          "REQ-253"
+        ],
+        "plan_revision": 1237
+      },
+      {
+        "timestamp_utc": "2026-12-16T20:58:14+00:00",
+        "event_sequence": 4423,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-253 REQ-253 finaldocumentationclarification underunchanged1237 Implementation Quality Contract same-agent review/scope/boundary review. Obvious better alternative:call29583 originalexecsessionID ratherthan implysampledOSPID. Native48sourcebytes/build16CTest/independentvector counts unchanged;docs-onlywording andreview-final-clarified.json explicitidentitytype checked,not rerunnative. Existingpublicchecksum/authboundary/source44unchangedold45/14296pkg98/UNKNOWN/caps remain. Localobservedexit0/logsclosed,OSPIDnotsampled,allscopefacts bounded.",
+        "covers": [
+          "REQ-253"
+        ],
+        "plan_revision": 1237
       }
     ],
     "closer": []
@@ -16251,22 +16320,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4398,
+  "exploration_output_event_sequence": 4412,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4399,
+  "ready_task_output_event_sequence": 4413,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1166-20261216132312",
-      "timestamp_utc": "2026-12-16T13:23:12+00:00",
-      "plan_revision": 1166,
-      "event_sequence": 4150,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-236"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1170-20261216133835",
       "timestamp_utc": "2026-12-16T13:38:35+00:00",
@@ -16475,15 +16533,26 @@
         "TASK-252"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1237-20261216204906",
+      "timestamp_utc": "2026-12-16T20:49:06+00:00",
+      "plan_revision": 1237,
+      "event_sequence": 4413,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-253"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-252",
-  "current_task_entered_at_utc": "2026-12-16T20:36:23+00:00",
-  "current_task_event_sequence": 4400,
-  "current_task_ready_output_id": "continuous-hardening-r1233-20261216203621",
+  "current_task_id": "TASK-253",
+  "current_task_entered_at_utc": "2026-12-16T20:49:08+00:00",
+  "current_task_event_sequence": 4414,
+  "current_task_ready_output_id": "continuous-hardening-r1237-20261216204906",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T20:38:50+00:00",
-  "current_task_closure_event_sequence": 4408,
+  "current_task_closed_at_utc": "2026-12-16T20:57:05+00:00",
+  "current_task_closure_event_sequence": 4422,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19034,35 +19103,36 @@
       "event_sequence": 4408,
       "entry_event_sequence": 4400,
       "ready_task_output_id": "continuous-hardening-r1233-20261216203621"
+    },
+    {
+      "task_id": "TASK-253",
+      "status": "verified",
+      "reason": "checkpoint TASK253 accept canonical installation release binding data: Inactive352codec/old184reuse/6originalIDs/imagehash-size/reserved-publicchecksum/CMake/three docs;new48context",
+      "next": "Inspectexact11tracked native-build-doc-ledger/secrets/indexbytecheck,localcommitnopush. Then TASK254 MB4 protectedrelease file persistence usingexistingSystemDPAPI/originalrelativeexclusivecreate andexisting-only read/actualfileSD+ID/coupledverifiedreceipt beforetrustexpectedimage. Createonlywithliveadmittedimage/trustedinitializer,retainparents-untilknownchildclose;no runtimecreate/repair. SourcegroundStorageInstallation/StorageRuntime/live-state APIs andMSI ordering first,chooseminimalreuse;actualSystemwrongcontext/corrupt-truncate-collision/concurrency/reopen evidence andfailures preserved. Thennewfixeddisabledoriginalservice/trustedpackagedMSI/freshstate/newV1runtime entry,release-writeflushfault/rollback/crashreplay/IPCjournal/fullWindowsLinuxclients/master. Old215hostwronglegacyentry remainsfrozen/unactivated;alloldUNKNOWN/7228972296/rawbuilds preserved,noreboot/nopush.",
+      "timestamp_utc": "2026-12-16T20:57:05+00:00",
+      "event_sequence": 4422,
+      "entry_event_sequence": 4414,
+      "ready_task_output_id": "continuous-hardening-r1237-20261216204906"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1233-20261216203706",
-  "pre_edit_plan_revision": 1233,
-  "pre_edit_at_utc": "2026-12-16T20:37:06+00:00",
-  "pre_edit_event_sequence": 4403,
-  "pre_edit_task_id": "TASK-252",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1237-20261216204933",
+  "pre_edit_plan_revision": 1237,
+  "pre_edit_at_utc": "2026-12-16T20:49:33+00:00",
+  "pre_edit_event_sequence": 4417,
+  "pre_edit_task_id": "TASK-253",
   "pre_edit_files": [
-    "clients/desktop/windows_service/installation_image_root.hpp",
-    "clients/desktop/windows_service/installation_image_root.cpp",
-    "clients/desktop/windows_service/installation_image_root_test.cpp",
+    "clients/desktop/windows_service/release_binding.hpp",
+    "clients/desktop/windows_service/release_binding.cpp",
+    "clients/desktop/windows_service/release_binding_test.cpp",
     "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
-    "docs/development.md",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task252_image_root.py",
-    ".idea-to-code/continuous-hardening/artifacts/task252-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task252-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task252-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task252-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task252-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task252-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task252-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task252-image-cases.cpp"
+    "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1233-20261216203621",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1233-20261216203621",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1237-20261216204906",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1237-20261216204906",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -27919,6 +27989,26 @@
       "plan_revision": 1233,
       "event_sequence": 4403,
       "at_utc": "2026-12-16T20:37:06+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1237-20261216204933",
+      "task_id": "TASK-253",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/release_binding.hpp",
+        "clients/desktop/windows_service/release_binding.cpp",
+        "clients/desktop/windows_service/release_binding_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1237-20261216204906",
+      "exploration_output_id": "continuous-hardening-explore-r1237-20261216204906",
+      "visible_output_id": "continuous-hardening-visible-r1237-20261216204930",
+      "plan_revision": 1237,
+      "event_sequence": 4417,
+      "at_utc": "2026-12-16T20:49:33+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -36341,6 +36431,25 @@
       "exploration_output_id": "continuous-hardening-explore-r1233-20261216203621",
       "event_sequence": 4402,
       "acquired_at_utc": "2026-12-16T20:37:05+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1237-20261216204932",
+      "owner": "agent",
+      "task_id": "TASK-253",
+      "files": [
+        "clients/desktop/windows_service/release_binding.hpp",
+        "clients/desktop/windows_service/release_binding.cpp",
+        "clients/desktop/windows_service/release_binding_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1237,
+      "ready_task_output_id": "continuous-hardening-r1237-20261216204906",
+      "exploration_output_id": "continuous-hardening-explore-r1237-20261216204906",
+      "event_sequence": 4416,
+      "acquired_at_utc": "2026-12-16T20:49:32+00:00"
     }
   ],
   "delegation_records": [
@@ -38179,6 +38288,16 @@
       "plan_revision": 1228,
       "event_sequence": 4387,
       "recorded_at_utc": "2026-12-16T20:13:08+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1233-20261216204858",
+      "classification": "new-related-scope",
+      "summary": "TASK253 MB4 canonical installation release binding prerequisite",
+      "rationale": "Read252root/old215host/receipt codec/StorageInstallation/Runtime andMSI240. Existing184receipt bindsstate nonce-SID-threeIDs butno approvedimage. Runtime cannotderiveindependentlytrusted expectedrelease solelyfromclientconfig orselfhash. Needdistinctcoupledrelease record beforeprotectedpersistence/initializer;oldschemasfrozen.",
+      "action": "Sevennative/build/docs files;new352bytefixedcodec embedsunchanged184receipt andoriginalrelease/imageIDs/imageSHA/size withpublicdamagechecksum. No file/DPAPI/SCM/auth/hostactivation claim. New48context16CTest/independentPythonhashlibvector/rehashedsemanticnegatives/old45archive44unchanged/docsreviewlocalcommit.",
+      "plan_revision": 1233,
+      "event_sequence": 4409,
+      "recorded_at_utc": "2026-12-16T20:48:58+00:00"
     }
   ],
   "scope_override_records": [
@@ -39094,7 +39213,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1233-20261216203703",
+  "visible_output_id": "continuous-hardening-visible-r1237-20261216204930",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -43183,6 +43302,20 @@
       "at_utc": "2026-12-16T20:37:03+00:00",
       "assistant_body_sha256": "8af7f8cf67f0d6b3dd7bda6df971b0100e3eafb83f84a486dd4dbaf468f11e11",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1237-20261216204930",
+      "task_id": "TASK-253",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1237-20261216204906",
+      "exploration_output_id": "continuous-hardening-explore-r1237-20261216204906",
+      "plan_revision": 1237,
+      "event_sequence": 4415,
+      "at_utc": "2026-12-16T20:49:30+00:00",
+      "assistant_body_sha256": "589f532302d9657a11559879e274c29b76dc78c907689cc1689212ee62266a17",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -43490,9 +43623,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T20:36:18+00:00",
-  "master_backlog_plan_revision": 1233,
-  "master_backlog_event_sequence": 4396,
+  "master_backlog_synced_at_utc": "2026-12-16T20:49:03+00:00",
+  "master_backlog_plan_revision": 1237,
+  "master_backlog_event_sequence": 4410,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -46420,6 +46553,39 @@
         "REQ-252"
       ],
       "plan_revision": 1233
+    },
+    {
+      "timestamp_utc": "2026-12-16T20:48:59+00:00",
+      "id": "D-253-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Source-grounded releasebinding route: separateversionedrecord,keepold184codec/storage untouched. Layout352:domain16,oldreceipt184 at16,ownrelease-fileID24 at200,image-dirID24 at224,image-fileID24 at248,digest32 at272,imagebytesLE4 at304,reservedzero12 at308,publicSHA256(over320)32 at320. All6IDs distinctsamevolume perbothfixedProgramFilesroots. Digest/nonce/IDcontentsopaque beyondcontextshape;zeroopaquevalues notinventedlybanned. PublicSHA detectsdamage/notforgery;laterexistingSystemDPAPI/actualSD/originalcontext andtrustedpackagedCA create-only path required,notcodec-basedinitialization. Runtime mustfirstreadprotectedboundrelease thenadmitexactimage/hash/IDs beforewholeowner publication. Old215hostwrongservice-name remainsuntouched. No new signing framework/productionkey choice orauthclaim inthisscope.",
+      "covers": [
+        "REQ-253"
+      ],
+      "plan_revision": 1234
+    },
+    {
+      "timestamp_utc": "2026-12-16T20:57:04+00:00",
+      "id": "I-253",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: release-image callertrust gap mustbeexplicitlycoupledtostate before runtime hashchecks; parsedpublicchecksum/receipt alone cannotbootstrapauth. Rehashedsemantic negatives testrealfieldguards,whileacceptingvalidforgedopaquehash demonstratesdata-vs-authboundary. Reuseold184codec avoidsdivergingSID/context rules;neverbanopaquezero merelytopasstests. F2522workflow lessonapplied:allplanning before1237READY,no laterdesignappend. No installedskillchanges.",
+      "covers": [
+        "REQ-253"
+      ],
+      "plan_revision": 1237
+    },
+    {
+      "timestamp_utc": "2026-12-16T20:58:13+00:00",
+      "id": "I-253-2",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Evidence terminology: local29583 identifies the original exec session whose completion exit0 was collected,not an independently sampled OS coordinator PID. Nativebuild/test command logs and observedexit remain genuine. Clarifiedpublicdocumentation beforecommit;no PID reacquisition ornewtest/sourcechange. RemoteNode process IDs in251/252 are separateoriginalchild.pid observations withclosecallbacks. Keep these identitytypes distinct.",
+      "covers": [
+        "REQ-253"
+      ],
+      "plan_revision": 1237
     }
   ],
   "pending_plan_update_sections": [],
@@ -46957,8 +47123,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "dca11c2790cb6ff10adc089a35c997bd8912218a0495a3e6fcc97c9811df3ac7",
-  "ready_task_output_plan_fingerprint": "dca11c2790cb6ff10adc089a35c997bd8912218a0495a3e6fcc97c9811df3ac7",
+  "exploration_output_plan_fingerprint": "03d61b6a7d4c16a66d639303a1b48bd9f32a55bb3c572e28b4dc687977c5feb2",
+  "ready_task_output_plan_fingerprint": "03d61b6a7d4c16a66d639303a1b48bd9f32a55bb3c572e28b4dc687977c5feb2",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",

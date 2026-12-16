@@ -1340,3 +1340,78 @@ UNKNOWN namespace. Initializer authority, native release/write/flush faults,
 rollback/crash/replay, IPC/journal and full clients remain unimplemented here.
 
 TASK252 workflow chronology correction (F-252-2): D2523 design clarification advanced plan1232 to1233, but the task gate was not refreshed before subsequent QA/docs edits. Closeout correctly rejected the stale role record. Original gates, tests, sources and logs remain timestamped as executed; no retrospective gate approval is claimed. Current Planner/READY/display/lease/pre-edit are now refreshed at revision1233. Same-agent source/receipt review reconfirms the unchanged native45 and original actual11096 evidence; this correction adds documentation only and does not rerun or rebind the native cohort. See the ledger for both the gap and corrected closeout.
+
+## TASK253 canonical installation release binding
+
+The accepted252 image capability still needs an independently trusted expected
+release digest. Existing184-byte installation receipts bind the nonce, service
+SID and original data-root/state/receipt IDs; they do not identify a release
+image. TASK253 adds an inactive separate352-byte ReleaseBindingData codec for
+that missing coupling, preserving the old codec/storage/host bytes. This is a
+technical MB4 prerequisite, not a new client feature, persistence or authority.
+
+| Offset | Bytes | Content |
+| --- | --- | --- |
+| 0 | 16 | MPOWNERRELEASE domain, version1 and fixed zero |
+| 16 | 184 | Unchanged canonical installation receipt, including its existing checksum |
+| 200 | 24 | Original release-binding file volume/file ID |
+| 224 | 24 | Original image-directory volume/file ID |
+| 248 | 24 | Original image-file volume/file ID |
+| 272 | 32 | Expected release SHA256 |
+| 304 | 4 | Little-endian image byte count |
+| 308 | 12 | Reserved zero bytes |
+| 320 | 32 | Public SHA256 of the preceding320 bytes |
+
+The six IDs (including three embedded installation IDs) must be distinct and
+on the same volume, matching both fixed ProgramFiles locations. Image size
+uses the existing249 bound,1..16MiB. Nonce/digest/ID contents remain opaque;
+zero opaque fields are not inventedly banned. The embedded SID is canonical
+format data, not an OS lookup or proof of an installed/enabled service.
+
+Encode/decode reuse the unchanged184 codec and established native
+CryptHashCertificate2 SHA256 API. They enforce exact352 bytes/domain/version/
+reserved values, little-endian fields and semantic bounds. No serialized byte
+buffer is cast into a native SID/structure. Complete unaligned byte input is
+supported, and failed calls leave output unchanged. There is no allocation,
+application-file I/O, DPAPI, SCM, permission change, process or network API.
+
+Public checksums detect damage, not forgery, freshness, rollback, release
+provenance or installation permission. A test deliberately changes a valid
+opaque image digest and recomputes the checksum; decoding succeeds, as a data
+codec must. Actual file SD/original identity, protected SYSTEM persistence,
+coupled verified state/receipt and trusted initializer/package context remain
+mandatory before using this data as expected-image input. Runtime must then
+admit the actual image/hash/IDs before publishing whole-owner admission.
+
+Validation is source-only/fixture-only. The independent Python hashlib/struct
+vector supplies all352 expected bytes and both inner/outer digests; the native
+encoder matches it exactly. Seven positives cover vector/old184 byte equality,
+unaligned input, size endpoints, opaque zeros and the public-checksum limitation.
+763 decoder refusals include every352 truncation and every352 single-byte
+corruption. Of these,57 have valid recomputed inner/outer checksums to exercise
+real domain/reserved/SID/alias/volume/size field rejection;24 encode refusals
+also preserve output. Six-object alias tests cover all15 pairs, with five
+volume conflicts. Native hash-API failure injection remains unexecuted.
+
+Pinned MSVC14.36.32532/SDK10.0.22621.0 C++20 /W4 /WX/static CRT build and all16
+CTests pass. The two older object/image reparse1314 skips stay explicit. All45
+old native inputs are archived byte-exact; CMake alone changes among them,
+other44 remain exact, and three new files form context48. Source142/SDK96/
+package98/history remain exact. Host/initializer linkage and root CMake/
+Python/Web build ownership remain unchanged.
+
+Original local exec session29583 reports exit0 (not an OS PID observation), with build/test results and
+closed logs. Independent vector, exact48 snapshot, command logs and review
+remain in build/task253-plan; generated/raw evidence is not Git content. No
+remote/SYSTEM/file/SCM/persistence test was started for this task. No reboot,
+push or old UNKNOWN/WFP72289/72296 change occurred. Current plan/gates remain
+revision1237 throughout implementation and closeout.
+
+Next implement the protected release file using the existing SYSTEM DPAPI and
+original-handle one-write/flush/readback/existing-only pattern. Actual release
+file SD/ID and coupled receipt must precede trust in its image digest; create
+requires a live verified image and trusted initializer, runtime never creates
+or repairs. Then complete trusted MSI/new disabled original service/fresh state,
+new runtime entry, native faults/rollback/crash/replay/IPC/journal/full clients.
+The old215 host still expects legacy MaskProxyOwner and is not a new-service
+binary; old schemas and UNKNOWN contexts stay protected.

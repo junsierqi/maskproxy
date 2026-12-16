@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 trusted release and installer-owned service/state composition
-- Next gate: REQ252 originalOSimagecapability actualSYSTEM accepted;productioninitializer/releasefault/crash/fullproductopen
+- Current focus: MB4 protected release file and trusted installer/runtime composition
+- Next gate: REQ253 data codec source/fixtures accepted;protectedSystempersistence/auth/initializer/faultcrash/fullproductopen
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned current TASK-252 REQ-252 revision1233 implementation plan and requirements acceptance matrix/Implementation Quality Contract. D2523 clarifies same16file scope/848v5 original-nativecreationstatus/4QAcloses and noDELETEcreator/onceThreadRestore,notnewproductsemantics. Source-grounded originalStorageRoot/250gate/241command/251owner; installation_image_root_test.cpp/15CTest andqa_task252_image_root.py --self-test/actual4root+8image/14deny/SCMJob117pins6maps/caps. F2522 recordsmissedgate refresh honestly;currentrefresh doesnotbackdateapproval orrerunnative. Existing45/142/96/98/raws acceptedfacts subjecttosame-agentfinalrecheck. | REQ-252 |
-| Implementer | Implemented TASK-252 REQ-252 originalOSimage wrapper/QA in original r1232 scope; reconciled current docs under READY_TASK_OUTPUT_ID continuous-hardening-r1233-20261216203621 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1233-20261216203706. F2522 explicitly preserves chronology: D2523 advancedplan1233 withoutgate refresh beforecontinuedQA/docs;no retrospectiveapproval. CurrentPlanner/READY/visible/lease/pre-edit nowgenuine beforedocumentationcorrection. Native45/source142SDK96pkg98/QAinputs unchangedfrom actual11096/testevidence. installation_image_root.hpp/.cpp/_test.cpp/CMake/three docs/nineQA asplanned; fixedreadonlyoriginalchain/SD/hash/name/close/848v5freshfixture. Allfailurelogs/builds retained. | REQ-252 |
-| Validator | Validated TASK-252 REQ-252 source-only frozen45/old42archive41unchanged/142SDK96pkg98/old251QA/strictpinnedC++20W4WXstaticbuild/formatlint/callorder/actualgeneratedimports/caps. fixture-only15CTest0/1.86s/37format2native/oldobject-image1314SKIPs explicit;13QA tests. ActualSYSTEM4root errors2-0-13-1346/12HANDLEcloses11SDfrees/exactcommand-originalIDs/threadrestore;fresh dir-file4QAcloses2removals+absence2. Old8imagecases14deny5pass. Original11096exit0/logclosed/raw4121bytes3writes4frames/hashdownloadsame/wholeSCM3outerJobschildJob before117pins6maps. actual_review.py252actualreceiptmutationsreject;firstC4456/pre-absencepassingQA sources retained/alloriginalresultsobserved. No package-release/initializer/fault/crash/fullclient proof. | REQ-252 |
-| Reviewer | Reviewed TASK-252 REQ-252 F2522 staleplan-gate gap preserved/current1233refresh genuine/notbackdated; unchanged45actualevidence rechecked under currentgate. Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: reuseprivateStorageRoot+250owner ratherthanconfigurablepath/provider/duplicatedancestry. Commandformat lexicalonly;admittedcommand originalnormalizedDOSname-bound,notcontinuousmappingguarantee. Productexisting-only;actualSYSTEM firstexclusivefixedMaskProxyCreate/collisionrefusesbeforeexistingread/noDELETEcreator/separateoriginalIDdelete. Reviewaddedfile-dirabsence2 beforecounts/pins becauseoutsideoldanchor;passingpreremotebuildretained/rebuilt. Threadrestore/diagnosticguard/child-parentUNKNOWN/45-142-96-98/caps/oldUNKNOWN preserved. Actual4root+8image/252negative receipts/wholeSCMJob117pins6maps supportboundedcapabilityonly;release/package/newservice/initializer/faultcrash/IPC/fullclients pending. | REQ-252 |
+| Planner | Planned TASK-253 REQ-253 technicalMB4 releasebinding prerequisite requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. Read184codec/StorageInstallation/Runtime/252imageRoot/old215entry/240MSI necessarycontext. Sevenfiles352layout old184reuse/new48snapshot45old44unchanged;release_binding_test.cpp independentPythonhashlib vector/alltruncations-byteflips/rehashedsemanticIDsvolume-size-domain-reserved/opaquevalid/unaligned/outputs and16CTest. No file/actualSYSTEM/SCM/auth/newsigningpolicy. Currentplancomplete beforeREADY;F2522lesson no laterdesignappendwithoutrefresh. | REQ-253 |
+| Implementer | Implemented TASK-253 REQ-253 release_binding.hpp/.cpp/_test.cpp/CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1237-20261216204906 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1237-20261216204933. Fixed352 layout/unchanged184codec reuse/CryptHashCertificate2/6distinctsamevolumeIDs/existing16MiBbound/exactlength-domain-reserved/LE/outputunchanged/unalignedsafe/no serializedSIDcast. IndependentPython vector/separatepublicchecksum semantics;no filesDPAPI-SCM-auth-hostactivation. Old45archived44unchanged/new48/currentplan1237 unchanged;rawbuildvectors retained. | REQ-253 |
+| Validator | Validated TASK-253 REQ-253 source-only strictpinnedMSVC14.36.32532SDK10.0.22621C++20W4WXstaticbuild/clangformat/new48exact/old45archive44unchanged/source142SDK96pkg98/history/current1237/sourceguardsnoapplicationIO orSIDcast. fixture-only16CTest0/independentPythonhashlib-struct352vector byteexact/7positives/763decoderrefusals including352truncations352singlebytecorruptions57valid-rehashedsemantic cases/24encoderrefusals/outputunchanged/unaligned/all15sixIDaliases5volumeconflicts/sizebounds/opaquezeros. Forgedvalidopaquehash withrecomputedchecksum intentionallyparses/publicnotauth. Oldobject-image1314SKIPs explicit. Original29583exit0/logsclosed/build73.034s/ctest2.008s-coordinator;no remoteSystemfile test/cryptoAPI failureinjection orpersistence claimed. | REQ-253 |
+| Reviewer | Reviewed TASK-253 REQ-253 finaldocumentationclarification underunchanged1237 Implementation Quality Contract same-agent review/scope/boundary review. Obvious better alternative:call29583 originalexecsessionID ratherthan implysampledOSPID. Native48sourcebytes/build16CTest/independentvector counts unchanged;docs-onlywording andreview-final-clarified.json explicitidentitytype checked,not rerunnative. Existingpublicchecksum/authboundary/source44unchangedold45/14296pkg98/UNKNOWN/caps remain. Localobservedexit0/logsclosed,OSPIDnotsampled,allscopefacts bounded. | REQ-253 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23510,4 +23510,96 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK252 accept original OS image ancestor capability: InactiveprivateStorageRoot-fixedimage/nameboundcommand/onceclose+CMake/three docs,new45/fresh848v5SYSTEMQA; verified: source-only strictpinnedC++20W4WXstatic/formatlint/old42snapshot41unchanged/new45/142SDK96pkg98/oldQA/caps. fixture-only15CTest0/1.86s/37format2native/oldreparse1314SKIPs explicit;13QA/actualSYSTEM4root+8image14deny5/12compositeHANDLEcloses11SDfrees/fixedfresh dir-file4QAcloses2removals+absence2/threadrestore. Original11096exit0/logclosed/raw4121bytes3writes4frames/hashdownloadsame/wholeSCM3outerJobschildJob before117pins6maps;252actualreceiptmutationsreject. FirstC4456/pre-absencepassingQA archived/alloriginalresultsobserved;F2522workflowgap preserved/current1233gate-docsreconciliation notbackdated. No release/package/initializer/faultcrash/fullclientclaim.; gate: pass
 - Covers: REQ-252
+
+### 2026-12-16T20:48:58+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1233-20261216204858: new-related-scope TASK253 MB4 canonical installation release binding prerequisite
+
+### 2026-12-16T20:48:58+00:00 - requirement-add
+
+- Detail: REQ-253: Technical MB4/235252 release-trust persistence prerequisite: inactive canonical352byte ReleaseBindingData codec couples unchanged184byte InstallationReceiptData tooriginalbinding-fileID/image-directoryID/image-fileID/SHA256/image bytecount. Exactdomain/version/reserved/length/little-endian/6distinctsame-volumeIDs and1..16MiB image bound;outputs unchangedonfailure/unalignedbyteinput/no serializedSIDcast. Reuseoldcodec andpublicSHA damage detection,notauth/provenance/rollback/freshness. IndependentPythonhashlibvector,alltruncations/singlebytecorruptions/rehashedsemanticID-volume-size-domain-reserved negatives/opaquevalidfields;48source16CTest. No filepersistence/DPAPI/newservice/packageauthentication orruntimeadmissionclaimed;nextprotectedSystemfile mustbindactualcoupledreceipt/originalfileSD+ID beforetrustimageRoot.
+- Covers: REQ-253
+
+### 2026-12-16T20:48:59+00:00 - record-D
+
+- Detail: D-253-1: Source-grounded releasebinding route: separateversionedrecord,keepold184codec/storage untouched. Layout352:domain16,oldreceipt184 at16,ownrelease-fileID24 at200,image-dirID24 at224,image-fileID24 at248,digest32 at272,imagebytesLE4 at304,reservedzero12 at308,publicSHA256(over320)32 at320. All6IDs distinctsamevolume perbothfixedProgramFilesroots. Digest/nonce/IDcontentsopaque beyondcontextshape;zeroopaquevalues notinventedlybanned. PublicSHA detectsdamage/notforgery;laterexistingSystemDPAPI/actualSD/originalcontext andtrustedpackagedCA create-only path required,notcodec-basedinitialization. Runtime mustfirstreadprotectedboundrelease thenadmitexactimage/hash/IDs beforewholeowner publication. Old215hostwrongservice-name remainsuntouched. No new signing framework/productionkey choice orauthclaim inthisscope.
+- Covers: REQ-253
+
+### 2026-12-16T20:49:04+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T20:49:05+00:00 - role-planner
+
+- Detail: Planned TASK-253 REQ-253 technicalMB4 releasebinding prerequisite requirements acceptance matrix/Controlled no-fork/Implementation Quality Contract. Read184codec/StorageInstallation/Runtime/252imageRoot/old215entry/240MSI necessarycontext. Sevenfiles352layout old184reuse/new48snapshot45old44unchanged;release_binding_test.cpp independentPythonhashlib vector/alltruncations-byteflips/rehashedsemanticIDsvolume-size-domain-reserved/opaquevalid/unaligned/outputs and16CTest. No file/actualSYSTEM/SCM/auth/newsigningpolicy. Currentplancomplete beforeREADY;F2522lesson no laterdesignappendwithoutrefresh.
+- Covers: REQ-253
+
+### 2026-12-16T20:49:07+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1237-20261216204906
+
+### 2026-12-16T20:49:08+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-253; ready_output=continuous-hardening-r1237-20261216204906
+
+### 2026-12-16T20:49:30+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1237-20261216204930 for TASK-253
+
+### 2026-12-16T20:49:32+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1237-20261216204932: agent owns TASK-253
+
+### 2026-12-16T20:49:33+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1237-20261216204933 for TASK-253
+
+### 2026-12-16T20:57:02+00:00 - role-implementer
+
+- Detail: Implemented TASK-253 REQ-253 release_binding.hpp/.cpp/_test.cpp/CMake/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1237-20261216204906 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1237-20261216204933. Fixed352 layout/unchanged184codec reuse/CryptHashCertificate2/6distinctsamevolumeIDs/existing16MiBbound/exactlength-domain-reserved/LE/outputunchanged/unalignedsafe/no serializedSIDcast. IndependentPython vector/separatepublicchecksum semantics;no filesDPAPI-SCM-auth-hostactivation. Old45archived44unchanged/new48/currentplan1237 unchanged;rawbuildvectors retained.
+- Covers: REQ-253
+
+### 2026-12-16T20:57:02+00:00 - role-validator
+
+- Detail: Validated TASK-253 REQ-253 source-only strictpinnedMSVC14.36.32532SDK10.0.22621C++20W4WXstaticbuild/clangformat/new48exact/old45archive44unchanged/source142SDK96pkg98/history/current1237/sourceguardsnoapplicationIO orSIDcast. fixture-only16CTest0/independentPythonhashlib-struct352vector byteexact/7positives/763decoderrefusals including352truncations352singlebytecorruptions57valid-rehashedsemantic cases/24encoderrefusals/outputunchanged/unaligned/all15sixIDaliases5volumeconflicts/sizebounds/opaquezeros. Forgedvalidopaquehash withrecomputedchecksum intentionallyparses/publicnotauth. Oldobject-image1314SKIPs explicit. Original29583exit0/logsclosed/build73.034s/ctest2.008s-coordinator;no remoteSystemfile test/cryptoAPI failureinjection orpersistence claimed.
+- Covers: REQ-253
+
+### 2026-12-16T20:57:03+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-253 REQ-253 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: smallseparatecoupleddatarecord reusingfrozen184codec/establishednativeSHA256 ratherthanoldformatrewrite/genericmanifest-signatureframework/selfhashorclientconfigaspermission. Exactoffsets352/inner184/rawvector/6IDs/16MiB/atomicoutput and57valid-rehashedsemantic tests provefieldvalidation beyondchecksumfailure. Zeroopaque values allowedperoldcontract;SIDprefixnotidentity;publicdigest notauth/rollbackclearance. Native48/old45archive44unchanged/14296pkg98/oldUNKNOWN/hostunlinked/current1237 intact. Scopehasno actualfile/DPAPI/System/SCM/persistence/newservice/releaseauthority;those remainnext.
+- Covers: REQ-253
+
+### 2026-12-16T20:57:04+00:00 - record-I
+
+- Detail: I-253: Learning: release-image callertrust gap mustbeexplicitlycoupledtostate before runtime hashchecks; parsedpublicchecksum/receipt alone cannotbootstrapauth. Rehashedsemantic negatives testrealfieldguards,whileacceptingvalidforgedopaquehash demonstratesdata-vs-authboundary. Reuseold184codec avoidsdivergingSID/context rules;neverbanopaquezero merelytopasstests. F2522workflow lessonapplied:allplanning before1237READY,no laterdesignappend. No installedskillchanges.
+- Covers: REQ-253
+
+## TASK253 accept canonical installation release binding data (gate: pass)
+
+- Timestamp: 2026-12-16T20:57:04+00:00
+- Delivered: Inactive352codec/old184reuse/6originalIDs/imagehash-size/reserved-publicchecksum/CMake/three docs;new48context
+- Verified: source-only strictpinnedC++20W4WXstatic/format/new48/old45archive44unchanged/142SDK96pkg98/history/noIO-SIDcast/current1237. fixture-only16CTest0/independent352Pythonhashlibvector/7positive763decode57rehashedsemantic24encode refusals/unaligned-outputunchanged/15IDaliases5volumes/sizebounds/opaquevalid;oldobject-image1314SKIPs explicit. Original29583exit0/build73.034s/alllogsclosed. No Systemfile/DPAPI/persistence/cryptoAPI fault/authclaim.
+- Next: Inspectexact11tracked native-build-doc-ledger/secrets/indexbytecheck,localcommitnopush. Then TASK254 MB4 protectedrelease file persistence usingexistingSystemDPAPI/originalrelativeexclusivecreate andexisting-only read/actualfileSD+ID/coupledverifiedreceipt beforetrustexpectedimage. Createonlywithliveadmittedimage/trustedinitializer,retainparents-untilknownchildclose;no runtimecreate/repair. SourcegroundStorageInstallation/StorageRuntime/live-state APIs andMSI ordering first,chooseminimalreuse;actualSystemwrongcontext/corrupt-truncate-collision/concurrency/reopen evidence andfailures preserved. Thennewfixeddisabledoriginalservice/trustedpackagedMSI/freshstate/newV1runtime entry,release-writeflushfault/rollback/crashreplay/IPCjournal/fullWindowsLinuxclients/master. Old215hostwronglegacyentry remainsfrozen/unactivated;alloldUNKNOWN/7228972296/rawbuilds preserved,noreboot/nopush.
+- Covers: REQ-253
+
+### Verification - TASK253 accept canonical installation release binding data (gate: pass)
+
+- Timestamp: 2026-12-16T20:57:04+00:00
+- Verified: source-only strictpinnedC++20W4WXstatic/format/new48/old45archive44unchanged/142SDK96pkg98/history/noIO-SIDcast/current1237. fixture-only16CTest0/independent352Pythonhashlibvector/7positive763decode57rehashedsemantic24encode refusals/unaligned-outputunchanged/15IDaliases5volumes/sizebounds/opaquevalid;oldobject-image1314SKIPs explicit. Original29583exit0/build73.034s/alllogsclosed. No Systemfile/DPAPI/persistence/cryptoAPI fault/authclaim.
+- Covers: REQ-253
+
+### 2026-12-16T20:57:05+00:00 - checkpoint
+
+- Detail: TASK253 accept canonical installation release binding data: Inactive352codec/old184reuse/6originalIDs/imagehash-size/reserved-publicchecksum/CMake/three docs;new48context; verified: source-only strictpinnedC++20W4WXstatic/format/new48/old45archive44unchanged/142SDK96pkg98/history/noIO-SIDcast/current1237. fixture-only16CTest0/independent352Pythonhashlibvector/7positive763decode57rehashedsemantic24encode refusals/unaligned-outputunchanged/15IDaliases5volumes/sizebounds/opaquevalid;oldobject-image1314SKIPs explicit. Original29583exit0/build73.034s/alllogsclosed. No Systemfile/DPAPI/persistence/cryptoAPI fault/authclaim.; gate: pass
+- Covers: REQ-253
+
+### 2026-12-16T20:58:13+00:00 - record-I
+
+- Detail: I-253-2: Evidence terminology: local29583 identifies the original exec session whose completion exit0 was collected,not an independently sampled OS coordinator PID. Nativebuild/test command logs and observedexit remain genuine. Clarifiedpublicdocumentation beforecommit;no PID reacquisition ornewtest/sourcechange. RemoteNode process IDs in251/252 are separateoriginalchild.pid observations withclosecallbacks. Keep these identitytypes distinct.
+- Covers: REQ-253
+
+### 2026-12-16T20:58:14+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-253 REQ-253 finaldocumentationclarification underunchanged1237 Implementation Quality Contract same-agent review/scope/boundary review. Obvious better alternative:call29583 originalexecsessionID ratherthan implysampledOSPID. Native48sourcebytes/build16CTest/independentvector counts unchanged;docs-onlywording andreview-final-clarified.json explicitidentitytype checked,not rerunnative. Existingpublicchecksum/authboundary/source44unchangedold45/14296pkg98/UNKNOWN/caps remain. Localobservedexit0/logsclosed,OSPIDnotsampled,allscopefacts bounded.
+- Covers: REQ-253
 
