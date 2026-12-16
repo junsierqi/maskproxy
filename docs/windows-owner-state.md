@@ -1,5 +1,7 @@
 # Windows 持久所有者：状态存储接线决定
 
+TASK224 adds inactive [original OS ancestor admission](windows-owner-state.md): fixedProgramFiles candidate,conservative native SD policy/originalNtHANDLE chain/explicit retirement,40SD+34lexical and actual local tests. No product root/state creation or SYSTEM bootstrap/recovery acceptance;old UNKNOWN preserved.
+
 TASK-223 / REQ-223 / MB-4，source-only / manual-inspection。
 这是对[持久所有者架构](windows-persistent-owner.md)第二切片的代码接线决定，
 不是已经实现或验收的状态库。服务宿主仍未调用存储，也未开放网络/恢复功能。
@@ -129,3 +131,117 @@ DPAPI key 丢失、配置恢复或环境不符时拒绝解密，不生成替代 
 
 本任务只完成代码/API对照和同一代理设计审核。没有启动新测试、安装服务、创建
 生产目录或验证 DPAPI/持久恢复；以上是后续必须实现的任务，不能作为已通过证据。
+
+## TASK224：原始系统祖先句柄准入组件
+
+TASK-224 / REQ-224 / MB-4，source-only / fixture-only。
+[storage_root](../clients/desktop/windows_service/storage_root.cpp) 新增未接线的原生父目录
+能力组件。它不创建产品目录/状态、不改变权限、不安装服务，也不认领或删除既有
+系统目录。固定服务宿主仍未链接该库；SYSTEM bootstrap、安装收据、状态、DPAPI、
+IPC 和恢复尚未实现。后续创建私有状态子目录须保持与批准镜像/运行时文件职责分开。
+
+### 根位置的依据与选择
+
+在主 Windows 机的只读观察 `inspection-1877d41af1` 中，原协调器28648退出0、日志
+关闭。SHGetKnownFolderPath 使用 DONT_VERIFY 获取两个候选，做本地固定盘/词法检查
+后仅查询 `C:\`、`C:\Program Files` 和 `C:\ProgramData` 的属性/SDDL；没有创建目录、
+服务、Job 或写入状态。两项 CoTaskMemFree正常返回、原安全资源 registry为空，六份
+旧 Windows92项/Linux41项保护图一致。原始 reader SHA256：
+`32f316bea29c3c3f77dbe1f4cfb2f09533ddcea024f3a517ee00e3dd877469e3`。
+
+该样本中卷根的 Authenticated Users 有创建子目录权限；Program Files 的普通主体
+有效 ACE 只有读取/遍历等权限；ProgramData 的 Users 另有0x116，包含添加文件/目录、
+写 EA/属性。当前保守策略拒绝后者，不以目录名字或 Windows 默认值当安全证明，
+不修改 OS ACL，也不添加 ProgramData/用户 profile/任意目录回退。
+**选定后续新私有状态子目录的父候选为固定 FOLDERID_ProgramFiles**，仍须逐机准入；
+这三份主机路径快照只是只读观察和后续描述符夹具，不是实际 SYSTEM 原句柄链验收。
+
+### 组件实际边界
+
+- 仅使用固定 OS known-folder，DONT_VERIFY、无 CREATE/default-path 重试；其输出先有
+  强持有槽，按合约成功或失败均在明确关闭阶段 CoTaskMemFree。拒绝线程 token，
+  避免客户端模拟身份进入文件操作。调用方仍须独立完成 SYSTEM/服务身份认证；
+  bootstrap_parent 只是请求最后父目录 ADD_SUBDIRECTORY 权限，不是安装授权。
+- 在目标文件系统操作前检查支持的盘符绝对路径、组件和本地固定盘类型；拒绝 UNC、
+  设备路径、相对路径、点/双点、空组件、保留名、尾随点/空格、控制字符和超长。
+  当前明确支持上限为1023 UTF16 code units、16个目录槽（含卷根）、每组件255。
+- 从盘根开始，每个单组件相对前一个原始 NtCreateFile HANDLE，以 FILE_OPEN、
+  OPEN_REPARSE_POINT、同步方式打开；不使用有文档选项冲突的 DIRECTORY_FILE组合，
+  随后以219实际元数据确认普通目录。无 delete sharing；每层通过真实 GetSecurityInfo
+  和下述策略后才访问子项，末尾另查原句柄 ID 一致且链中各对象不同。
+- GetDriveType 的 fixed 类型不单独证明起点是物理卷根。新增只读
+  inspect_storage_volume_root，要求同一个原始起点 HANDLE 的规范化卷内最终名称为
+  `\`，防止从逻辑盘映射的子目录起步而漏查物理祖先。使用
+  [GetFinalPathNameByHandleW](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getfinalpathnamebyhandlew)
+  的 VOLUME_NAME_NONE，固定4字符缓冲；普通子目录、过长/失败结果均拒绝，不重开路径。
+  没有创建 SUBST/驱动器映射或执行完整映射攻击测试，不能称其攻击场景已实测。
+- 原始 HANDLE、SD 输出、查询 token 和 known-folder 输出在调用前均有固定持有位置。
+  只接收明确 FILE_OPENED/双成功状态/有效句柄；异常原生输出保持 UNKNOWN，不猜测关闭。
+  对象不可复制，无析构器隐式清理；调用方必须保有整个对象，调用显式 close 并检查
+  结果。按子 SD/句柄到父目录逆序消费一次释放，未知时停下并保留父句柄；重复关闭
+  已完成对象不再调用原生释放，失败/已关闭对象不能再次 open。
+
+### 祖先描述符策略
+
+只接受完整稳定的可信原生 SD/SID 分配。祖先须为有效 self-relative SD、非 defaulted
+的 SYSTEM / Administrators / 确切 TrustedInstaller owner，以及存在、非 NULL、非
+defaulted 的有效 DACL。TrustedInstaller 由固定 `NT SERVICE\TrustedInstaller` 原生
+查名取得，核对 SID 类型、实际长度和结构；不能以任意 service SID 前缀代替身份。
+
+只支持1–32项普通 allow ACE，核对完整 SID 边界和标志；deny/object/未知 ACE/未知标志
+均拒绝，不因为它可能更严格就跳过。inherit-only 项在完整验证后不计作当前对象权限；
+inherited 项仍按实际有效权限核对。MapGenericMask 使用文件/目录 mapping。
+除三个可信特权主体外，只允许 read/list/traverse/read-EA/read-attributes、READ_CONTROL、
+synchronize 和 ADD_SUBDIRECTORY（总掩码0x1200AD）。拒绝 add-file、write-EA/attributes、
+delete/delete-child、write-DACL/owner、generic write/all等额外有效权限。
+
+允许在祖先创建新子目录不授予对已有子项的所有权；后续新产品子目录必须排他创建并
+采用218的显式受保护策略，不能继承开放权限或接管先占名称。祖先 DACL 本身不强制
+protected，因为整条父链逐层检查；新产品根的218精确 protected 约束不放宽。
+这些是原句柄上的有界观察，不是权限 CAS，也不防其他 SYSTEM/管理员/TrustedInstaller。
+不支持的路径/ACL 子集明确拒绝，不能为通过测试自动调整系统权限或提高上限。
+
+### 实际验证与失败保留
+
+本机 MSVC19.36.32548 / SDK10.0.26100.0，C++20 /W4 /WX /utf-8 /permissive-、静态CRT。
+最终格式化、格式检查、构建、CTest原协调器均退出0；Release CTest 5/5。
+新增40个真实 Win32 描述符/SID 场景、34个纯词法场景，包括原始主机三份 SDDL 夹具：
+卷根和 Program Files 通过，ProgramData拒绝。普通 allow/generic/inherited/inherit-only、
+错误 owner/SID、缺失/NULL/defaulted DACL、非 self-relative、未知标志、真实 object ACE、
+32/33项边界等均核对；40个测试原生分配全部取得 LocalFree 成功观察。
+
+实际本机 known-folder 为 `C:\Program Files`，保有卷根和目标两层原始 NtCreateFile
+句柄，真实元数据/安全策略及独立128位 ID 比较通过。起点卷根通过最终名称检查，
+普通目标目录和无效句柄不能冒充卷根。两句柄、两 SD 和 known-folder 分配明确释放，
+二次打开/关闭没有原生重试。当前本机构建测试上下文申请 bootstrap 父目录额外写权限
+返回5/STATUS_ACCESS_DENIED，所有已取得原始父引用退役；不是 SYSTEM bootstrap通过。
+
+原生 ImpersonateSelf 后，组件在 known-folder/路径访问之前拒绝；原查询 token句柄
+关闭，再消费一次 RevertToSelf，独立观察 ERROR_NO_TOKEN。没有启用权限。
+原8个生命周期、28个 SD、12个对象、16个创建场景回归通过；继承的 reparse创建仍
+SKIP1314，未用备用机或调整权限补算。没有为文档范围重跑无关项目测试。
+
+首次失败是夹具把无 GUID 的 OA 当作真实 object ACE。
+[转换 API 文档](https://learn.microsoft.com/en-us/windows/win32/api/sddl/nf-sddl-convertstringsecuritydescriptortosecuritydescriptorw)
+明确它会规范化为普通 allow；测试现在直接核对返回 ACE 类型，并以带 GUID 的原生
+object ACE验证拒绝，产品限制未改。第二次失败揭示新代码错误要求查名成功后的 cbSid
+等于32；实际 cbSid仍为传入容量68，SID实际32字节、SidTypeWellKnownGroup。
+[LookupAccountNameW](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-lookupaccountnamew)
+未保证成功时 cbSid变成实际长度。已改核对 GetLengthSid/类型/结构，固定身份要求不变。
+两次均在目标祖先打开之前失败，原引用和分配已退役。首次/第二次失败、首次通过及
+审核中间版本的源码、镜像、日志和诊断保存在 build/task224-plan/，未覆盖。
+
+新增 Root模块及测试扩展后原生输入为16项，库额外链接 shell32/ole32/uuid；根 CMake、
+Python 单包/冻结 SDK 和原宿主不变。旧215/222上下文继续按原冻结约束拒绝不匹配的
+当前输入；新 SYSTEM 验收必须登记独立上下文，不能复用或修改旧回执补算通过。
+
+```powershell
+cmake -S clients/desktop/windows_service -B build/windows-owner-task224 -G "Visual Studio 17 2022" -A x64
+cmake --build build/windows-owner-task224 --config Release -- /nr:false /m:1
+ctest --test-dir build/windows-owner-task224 -C Release --output-on-failure -V
+```
+
+同一代理实施、验证、审核，无独立安全认证。未注入异常原生返回/释放组合，也未
+验证主测试机 SYSTEM 原始祖先链、产品 bootstrap 或跨服务崩溃恢复。下一项须在新
+独立原生上下文用真实 SYSTEM/服务身份接入此父能力和新受保护状态初始化；旧217
+UNKNOWN、72289/72296和原日志均继续保留。完整产品及第1/2阶段仍未完成。

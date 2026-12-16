@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual original ancestor/root admission and new protectedinstallationstate implementation next
-- Next gate: Production root/ancestor/originalidentity admission before statebootstrap;then actual boundedstate/DPAPI/persist/reopen/recovery before activation
+- Current focus: MB4 actual SYSTEM rootparent/bootstrap and new protected installation state next
+- Next gate: ActualSYSTEM originalroot/bootstrap and independentdurableinstallationidentity/state before existing-only recovery/IPC/hostactivation
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-223 REQ-223 requirements/acceptance matrix/seven-doc Controlled Exploration/qualitycontract. Clarified before editing that nativeowner sole storewriter and no Pythonwritehandle is code/protocol policy,not OS isolation from anotherSYSTEM worker;actual restrictedtoken work remains future. NativeheldHANDLE store versus pathSQLite,root/bootstrap/runtime identity,DPAPI+strictcontent corruptionchecks notauth/rollback;source/manual review only,no newcipher/runtimeclaims. Same-agent executor. | REQ-223 |
-| Implementer | Implemented TASK-223 REQ-223 seven-doc integration decision under READY_TASK_OUTPUT_ID continuous-hardening-r1108-20261216062836 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1108-20261216062910. New windows-owner-state plus six discovery links;native originalHANDLE solewriter versus legacy pathSQLite/sidecars,installerbootstrap vs runtimeexisting-only and independentprotected installationrecord;actualSD/ancestors/identity gates. OS DPAPIcurrentuser/System/serviceSID distinction,innerdomain/digest/strictcontext checks notauthorrollback,no secondcipher/genericVFS now. Write/flush/readback/commit/unknown/replay and concrete implementation/failure acceptance sequence. Clarified Pythonwritehandle restriction is code/protocol,not OS isolation fromanotherSystem. All historicaldocbytes/code/QA unchanged;no tests or hosteffects. Ordinary gatedpatches afterpreedit;nativeinterception host-required. Sameagent execution. | REQ-223 |
-| Validator | Validated TASK-223 REQ-223 source-only:actualprivate_store SQLite URI mode=rw/FULLsync/sidecars and private_storage profile-bound ACL/currentuserDPAPI/retainednativeoutput,oldUDPdynamicengine-key/schema32capacity versus native221exclusiveHANDLE/creation inspected. Official DPAPIcurrentuser/machinewide/UIforbidden/entropy/corrupt-success and FlushFileBuffers/systemvs hardwarecache contracts cited.274localdoclinks/diff and olddocbytes preserved,all13nativeinputs plus220/222rawQA/audits frozen exact,MB1-3historicalrecords and217partial remain. manual-inspection:same-agent selectednativeownership vs SQLiteVFS/extraAEAD/legacyrewrite,strictroot/identity/corrupt/stalebackup/partialwrite/diskfault/unknownwriter and implementationsequence reviewed. No tests rerun or native/remote/service/root changes;these are plans,not evidence of workingstorage/DPAPI/recovery. | REQ-223 |
-| Reviewer | Reviewed TASK-223 REQ-223 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:small originalHANDLE-native store and matureOSDPAPI/contentvalidation versus forcing legacy pathSQLite/customVFS or adding secondcipher/key/nonce state. Selecteddirectowner alignment;no speculative dataformat/capacity frozen beforeimplementationevidence. CurrentuserDPAPIunderSystem is not separate serviceSID cryptoidentity,publicSHA256digest detects corruption not auth/rollback,APIbool insufficient perofficialdoc. Stronger OS worker isolation is unimplemented;no inheritance/writecapability is codepolicy,not otherSystem resistance. Installerknownfolder is candidateonly/ancestors mustactuallypass,exclusiveinitialization neverfallback runtime-existing missing/corruptstate,newprotectedinstallationrecord mustcombineactualroot/SD/identity proof rather than selfassertIDs. Flush/readback no hardwarepowerloss theorem;actualrestart/fault/committedbeforeeffects/oldwriterretirement remainimplementationgates. Seven-doc scope preserves oldschemas/UNKNOWN/72289/72296/failureevidence and broadproductrequirements. Designonly doesnot closephase1/2,MB4,productioninstaller/state/DPAPI/IPC/recovery. | REQ-223 |
+| Planner | Planned TASK-224 REQ-224 requirements/acceptance matrix and code-grounded Controlled Exploration B/elevenfileImplementation Quality Contract. Actualreadonly primary1877d41af1 original28648exit0/logclosed/6oldmaps supportsfixedProgramFiles/cautiousrootpolicy,not Systemchainproof. Nativefixedknownfolder DONTVERIFY/lexical/OSresolvedTI/originalexistingNtchain/219meta/actualSD,boundedretainedoutputs/explicitclose;nativeSD/path/localroot tests andsource checks planned. No rootcreation/hostactivation/oldstate edits. Same-agent executor. | REQ-224 |
+| Implementer | Implemented TASK-224 REQ-224 eleven native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1112-20261216064518 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1112-20261216064717. Inactive storage_root cohesive lexical/ancestorSD/originalNtchain capability,fixedProgramFiles DONTVERIFY nofallback,OSboundTrustedInstaller,existing-only/noFollow/nodeletesharing/219metadata/actualSD beforechild. Bounded16slots/1023path/255component/32ACE and explicit oneconsumed reverseclose/nativeoutputs retained;no destructor cleanup. Sourceaudit added same-HANDLE normalizedvolume-relative root verification so logicalsubdir roots cannot omit physicalancestors;actualnonrootdir negative,not aliasattack reproduction. Nativefixture/root/token-negative andseven docs/isolatedCMake;no productroot/statecreation/SCM/WFP/network/oldsource/SDK effects. Ordinary gatedpatches afterpreedit;hostinterception host-required. Same-agent execution. | REQ-224 |
+| Validator | Validated TASK-224 REQ-224 source-only:MSVC19.36.32548 SDK10.0.26100 C++20W4WX utf8/permissive-/staticCRT,final formatter/check/build/CTest originalexits0/0/0/0;COFF25import-prefixed read/close APIs plus bare NtCreateFile/RtlNtStatusToDosError/SHGetKnownFolderPath and actualPE imports reviewed,hostPE lacks root APIs,282doclinks/alloldcode/frozen142 SDK96 frozen98/history/215image/220and222QA audits exact. fixture-only:ReleaseCTest5/5 0.21s,new40nativeSD/SID+34lexical,40nativefixtureallocations freed. Actuallocal Croot/ProgramFiles2originalNtHANDLEs/2SDs/CoTaskMemFree return retired;independent128ID/same-HANDLEvolume-root/nonroot-dir/invalidH/reopenrefusal pass. Bootstrap-parent request actual5/C0000022,knownparentrefs retired,notSYSTEMpositive. ActualImpersonateSelf rejects beforefolder/path,originalquerytokenclosed1/RevertToSelf once/independentNO_TOKEN. Existing8lifecycle/28SD/12objects/16create pass/reparseSKIP1314 retained. readonlyprimary1877d41af1 original28648exit0/logclosed/2CoTaskFree returns/emptysecurityregistry/6oldmaps,source rawhash and3SDDLfixtures verified,not actualSYSTEMrootchain. Two initialfailures/source/images/logs/nativeSIDdiagnosis preserved and actualnewfixture roots absent. | REQ-224 |
+| Reviewer | Reviewed TASK-224 REQ-224 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:narrowfixedOSancestor capability withactualoriginalhandles/conservativeeffectiveACL versus ProgramDataname/default/ACLrepair/genericrootframework oruserfallback. PrimaryProgramDataBU0x116 includeswriteEA/attrs/addfile;rejectratherthan loosensafety;fixedProgramFilescandidate stillrequiresperhost admission,private state separatefromimmutableimages. TI fixednativefullyqualifiedlookup/type/actualSID32,not arbitraryserviceprefix;cbSidcapacity68 mistakenproductassertion corrected toactualGetLengthSid withoutweakeningidentity. OA-noGUID nativeconversionnormalizesordinaryACE,fixture nowindependentlyassertstype andgenuineGUIDobjectACErefusal. FullSIDbounds/ordinaryACEflags/inherit-onlyaftervalidation/effectiveMapGenericMask/read+create-subdir only;newchildmustexclusiveprotected,ancestorrights notchildownership. Rootphysicalvolume checkadded fromsourceaudit toavoidlogicaldriveancestor omission;actualrootpositive/nonrootnegative,fullaliasattack nottested/no drive mappingcreated. SameoriginalSD/HANDLEs/noDeleteSharing/perchildadmission/explicitreverseconsumeonce;unknownfree/close blocksparents/no retry. No destructorrelease andcaller mustretainobject/singleowner;not rootfileauthority orCAS/otherSystem resistance. Actuallocalnegativebootstrap andthreadtokencleanup examined;SYSTEMrootbootstrap/installationreceipt/state/DPAPI/IPC/crash remainfuture. Old217UNKNOWN/72289/72296/reparseSKIP andcomplete productrequirements preserved;no fullphase orproductionsecurity claim. | REQ-224 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -21024,4 +21024,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK223 production owner-state integration design: Seven-doc code-grounded nativeHANDLE-owned state/root-bootstrap vs runtime/installationidentity/DPAPI-content/durabilityfailure decision and concrete implementationacceptance sequence;no codeactivation; verified: source-only:actualPython/nativecode/API contracts,274links/frozen13nativeinputs/220and222evidence/oldbytes. manual-inspection:same-agent alternatives/privilegedboundary/crypto-content-notauthority/unknown-replay and nextsteps. No new tests/native/root/serviceeffects;implementation/DPAPI/recovery unverified.; gate: pass
 - Covers: REQ-223
+
+### 2026-12-16T06:45:10+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1108-20261216064510: new-related-scope TASK224 original system ancestor handle admission
+
+### 2026-12-16T06:45:11+00:00 - requirement-add
+
+- Detail: REQ-224: MB-4 inactive original ancestor/ProgramFiles candidate admission before installer bootstrap. OS SHGetKnownFolderPath DONT_VERIFY only,lexical fixeddrive/names/bounds beforetarget access,NtCreateFile singlecomponent existing-only/no-follow originaldirectory handles retained/no delete sharing;realmetadata/SD at each step. Ancestor owner onlySYSTEM/Admins/fixed OS-resolvedTrustedInstaller;ordinary outsideprincipals no effective rights beyondread/traverse/sync and create-subdirectory,ignoreinherit-only grants only afterfullACEvalidation;rejectwriteattributes/EA/addfile/delete/ACL/owner/unsupportedACE. Explicit originaloutput lifetime/close,not ownership ofexistingOSfolder. Newfixedprivateproductstate parent candidateProgramFiles,ProgramData/fallback/ACLrepair notallowed by currentpolicy. NativeSD/lexical/actuallocalchain fixtures andreadonlyprimary facts;not installer/storage/recovery acceptance.
+- Covers: REQ-224
+
+### 2026-12-16T06:45:15+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T06:45:16+00:00 - role-planner
+
+- Detail: Planned TASK-224 REQ-224 requirements/acceptance matrix and code-grounded Controlled Exploration B/elevenfileImplementation Quality Contract. Actualreadonly primary1877d41af1 original28648exit0/logclosed/6oldmaps supportsfixedProgramFiles/cautiousrootpolicy,not Systemchainproof. Nativefixedknownfolder DONTVERIFY/lexical/OSresolvedTI/originalexistingNtchain/219meta/actualSD,boundedretainedoutputs/explicitclose;nativeSD/path/localroot tests andsource checks planned. No rootcreation/hostactivation/oldstate edits. Same-agent executor.
+- Covers: REQ-224
+
+### 2026-12-16T06:45:18+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1112-20261216064518
+
+### 2026-12-16T06:45:19+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-224; ready_output=continuous-hardening-r1112-20261216064518
+
+### 2026-12-16T06:47:15+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1112-20261216064715 for TASK-224
+
+### 2026-12-16T06:47:16+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1112-20261216064716: agent owns TASK-224
+
+### 2026-12-16T06:47:17+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1112-20261216064717 for TASK-224
+
+### 2026-12-16T07:19:46+00:00 - role-implementer
+
+- Detail: Implemented TASK-224 REQ-224 eleven native/docs paths under READY_TASK_OUTPUT_ID continuous-hardening-r1112-20261216064518 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1112-20261216064717. Inactive storage_root cohesive lexical/ancestorSD/originalNtchain capability,fixedProgramFiles DONTVERIFY nofallback,OSboundTrustedInstaller,existing-only/noFollow/nodeletesharing/219metadata/actualSD beforechild. Bounded16slots/1023path/255component/32ACE and explicit oneconsumed reverseclose/nativeoutputs retained;no destructor cleanup. Sourceaudit added same-HANDLE normalizedvolume-relative root verification so logicalsubdir roots cannot omit physicalancestors;actualnonrootdir negative,not aliasattack reproduction. Nativefixture/root/token-negative andseven docs/isolatedCMake;no productroot/statecreation/SCM/WFP/network/oldsource/SDK effects. Ordinary gatedpatches afterpreedit;hostinterception host-required. Same-agent execution.
+- Covers: REQ-224
+
+### 2026-12-16T07:19:46+00:00 - role-validator
+
+- Detail: Validated TASK-224 REQ-224 source-only:MSVC19.36.32548 SDK10.0.26100 C++20W4WX utf8/permissive-/staticCRT,final formatter/check/build/CTest originalexits0/0/0/0;COFF25import-prefixed read/close APIs plus bare NtCreateFile/RtlNtStatusToDosError/SHGetKnownFolderPath and actualPE imports reviewed,hostPE lacks root APIs,282doclinks/alloldcode/frozen142 SDK96 frozen98/history/215image/220and222QA audits exact. fixture-only:ReleaseCTest5/5 0.21s,new40nativeSD/SID+34lexical,40nativefixtureallocations freed. Actuallocal Croot/ProgramFiles2originalNtHANDLEs/2SDs/CoTaskMemFree return retired;independent128ID/same-HANDLEvolume-root/nonroot-dir/invalidH/reopenrefusal pass. Bootstrap-parent request actual5/C0000022,knownparentrefs retired,notSYSTEMpositive. ActualImpersonateSelf rejects beforefolder/path,originalquerytokenclosed1/RevertToSelf once/independentNO_TOKEN. Existing8lifecycle/28SD/12objects/16create pass/reparseSKIP1314 retained. readonlyprimary1877d41af1 original28648exit0/logclosed/2CoTaskFree returns/emptysecurityregistry/6oldmaps,source rawhash and3SDDLfixtures verified,not actualSYSTEMrootchain. Two initialfailures/source/images/logs/nativeSIDdiagnosis preserved and actualnewfixture roots absent.
+- Covers: REQ-224
+
+### 2026-12-16T07:19:47+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-224 REQ-224 Implementation Quality Contract in same-agent review,no independent clearance. Considered obvious better alternative:narrowfixedOSancestor capability withactualoriginalhandles/conservativeeffectiveACL versus ProgramDataname/default/ACLrepair/genericrootframework oruserfallback. PrimaryProgramDataBU0x116 includeswriteEA/attrs/addfile;rejectratherthan loosensafety;fixedProgramFilescandidate stillrequiresperhost admission,private state separatefromimmutableimages. TI fixednativefullyqualifiedlookup/type/actualSID32,not arbitraryserviceprefix;cbSidcapacity68 mistakenproductassertion corrected toactualGetLengthSid withoutweakeningidentity. OA-noGUID nativeconversionnormalizesordinaryACE,fixture nowindependentlyassertstype andgenuineGUIDobjectACErefusal. FullSIDbounds/ordinaryACEflags/inherit-onlyaftervalidation/effectiveMapGenericMask/read+create-subdir only;newchildmustexclusiveprotected,ancestorrights notchildownership. Rootphysicalvolume checkadded fromsourceaudit toavoidlogicaldriveancestor omission;actualrootpositive/nonrootnegative,fullaliasattack nottested/no drive mappingcreated. SameoriginalSD/HANDLEs/noDeleteSharing/perchildadmission/explicitreverseconsumeonce;unknownfree/close blocksparents/no retry. No destructorrelease andcaller mustretainobject/singleowner;not rootfileauthority orCAS/otherSystem resistance. Actuallocalnegativebootstrap andthreadtokencleanup examined;SYSTEMrootbootstrap/installationreceipt/state/DPAPI/IPC/crash remainfuture. Old217UNKNOWN/72289/72296/reparseSKIP andcomplete productrequirements preserved;no fullphase orproductionsecurity claim.
+- Covers: REQ-224
+
+### 2026-12-16T07:19:48+00:00 - record-F
+
+- Detail: F-224-1: First strictbuild0/CTest4of5 fails objectACEfixture:SDDL OA withoutGUID normalized ordinaryA bynativeconverter,so truepolicy result correctly described actualACE. Originalallroots/nativeallocations retired;source/header/CMake/exe/lib/logs archived beforechange. MicrosoftAPI explicitlydocuments normalization;test nowasserts actualACEtype0 and separatelytype5 withGUID+refusal. Productunchanged for thisfix. Second strictbuild0/CTest4of5 fails newlyimplementedTIlookup size!=32 beforetargetaccess0directories. Actualnative diagnostic Lookup success cbSid68,GetLengthSid32,use5/NT SERVICE/TI SID,LocalFree observed. cbSid not actualsizeonsuccess percontract;productfixed actualSIDlength/type/structure,identitynotrelaxed. Secondsource/image/logs archived beforefix;allrefsretired. Final40SD/34lexical/5of5 andexplicitcleanup pass.
+- Covers: REQ-224
+
+### 2026-12-16T07:19:48+00:00 - record-I
+
+- Detail: I-224: Learning:validate actual native representation rather than textualfixture intent or inputcapacity outputs. Corrected OA normalization fixture and cbSid68 capacity/actualSID32 defect basedon nativeobservations andprimarycontracts,not loweredidentity orACLassertions. Sourceaudit additionally identified need to verify openedstartobject istruevolumeroot;GetDriveType classifiesmedia,not missingphysicalancestor proof. Added same-HANDLE normalizedvolume-relative root check andactualnonroot-directory negative,no hostaliasmutation/exploitclaim. ExistingSDK declarations canproducebare external SHGetKnownFolderPath/RtlNtStatusToDosError/NtCreateFile ratherthan __imp symbols;inspect actualCOFF+PE,do not confuse spellingwithmissingAPI. ReviewfirstexpectedSHimport-prefix failed thenmatcher corrected/oldlogbyteidentical-preserved;product unchanged. ActualSystemrootbootstrap stillfuture;no skillrule changes/install.
+- Covers: REQ-224
+
+## TASK224 inactive original system ancestor admission (gate: pass)
+
+- Timestamp: 2026-12-16T07:19:49+00:00
+- Delivered: FixedProgramFiles originalNtancestor capability/conservativeSD+lexical/physicalroot checks/retainedoutputs-explicitclose,40SD+34lexical/actuallocalroot andthreadtokennegative plusdocs;hostunlinked
+- Verified: source-only:strictMSVC/C++20/format/build/COFF+PE/frozen/282links. fixture-only:finaloriginalexits0/0/0/0,5of5 0.21s/40SD+34lexical/40frees/2originaldirs+SD+CoTaskFree andphysicalroot/nonroot/negativebootstrap5/tokenquery1/revertNO_TOKEN;old8+28+12+16/reparseSKIP1314. Primaryreadonly28648exit0/logclosed/6oldmaps notSystemchainproof. Failures/diagnosis/source/images retained. No state/installer/recoveryacceptance.
+- Next: Inspect exact15file stage/index/secrets and localcommitTASK224,no rawQA/privatecontexts/logs staged orpush. Then continueMB4 withnew registered actualSYSTEM rootparent/installerbootstrap and independent protectedinstallationstate schema/DPAPI/writeflush/readback/reopen/restart/fault proof,oneboundedtaskatatime. FixedProgramFilesparent requiresactualSystem/contextacceptance;no ProgramData/fallback/ACLrepair/old217adoption. PreserveUNKNOWN/72289/72296/allrawfailures/skips;no reboot.
+- Covers: REQ-224
+
+### Verification - TASK224 inactive original system ancestor admission (gate: pass)
+
+- Timestamp: 2026-12-16T07:19:49+00:00
+- Verified: source-only:strictMSVC/C++20/format/build/COFF+PE/frozen/282links. fixture-only:finaloriginalexits0/0/0/0,5of5 0.21s/40SD+34lexical/40frees/2originaldirs+SD+CoTaskFree andphysicalroot/nonroot/negativebootstrap5/tokenquery1/revertNO_TOKEN;old8+28+12+16/reparseSKIP1314. Primaryreadonly28648exit0/logclosed/6oldmaps notSystemchainproof. Failures/diagnosis/source/images retained. No state/installer/recoveryacceptance.
+- Covers: REQ-224
+
+### 2026-12-16T07:19:50+00:00 - checkpoint
+
+- Detail: TASK224 inactive original system ancestor admission: FixedProgramFiles originalNtancestor capability/conservativeSD+lexical/physicalroot checks/retainedoutputs-explicitclose,40SD+34lexical/actuallocalroot andthreadtokennegative plusdocs;hostunlinked; verified: source-only:strictMSVC/C++20/format/build/COFF+PE/frozen/282links. fixture-only:finaloriginalexits0/0/0/0,5of5 0.21s/40SD+34lexical/40frees/2originaldirs+SD+CoTaskFree andphysicalroot/nonroot/negativebootstrap5/tokenquery1/revertNO_TOKEN;old8+28+12+16/reparseSKIP1314. Primaryreadonly28648exit0/logclosed/6oldmaps notSystemchainproof. Failures/diagnosis/source/images retained. No state/installer/recoveryacceptance.; gate: pass
+- Covers: REQ-224
 
