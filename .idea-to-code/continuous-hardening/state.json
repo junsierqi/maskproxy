@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T09:07:32+00:00",
+  "updated_at_utc": "2026-12-17T09:25:34+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1333-20261217085936",
-  "exploration_output_plan_revision": 1333,
-  "exploration_output_at_utc": "2026-12-17T08:59:36+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1336-20261217091113",
+  "exploration_output_plan_revision": 1336,
+  "exploration_output_at_utc": "2026-12-17T09:11:13+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1333-20261217085936",
-  "ready_task_output_plan_revision": 1333,
-  "ready_task_output_at_utc": "2026-12-17T08:59:36+00:00",
-  "current_focus": "Independent decoder and actual guarded SYSTEM InstalledRuntime fixture acceptance",
-  "next_gate": "REQ263 staged only; actual SYSTEM composition and lifetime pending278",
+  "ready_task_output_id": "continuous-hardening-r1336-20261217091113",
+  "ready_task_output_plan_revision": 1336,
+  "ready_task_output_at_utc": "2026-12-17T09:11:13+00:00",
+  "current_focus": "Fresh fixture oracle correction; obtain new approved isolated Windows context for actual acceptance",
+  "next_gate": "REQ263 actual failed and unaccepted; Windows fixedroot contexts protected UNKNOWN",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3333,6 +3333,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK278 actual installed runtime attempt partial with preserved failure",
+      "timestamp_utc": "2026-12-17T09:25:33+00:00",
+      "event_sequence": 4820,
+      "delivered": "Fresh compact fullproof nativeQA/strict decoder/coordinator/local checks/two docs; immutable executed failed SYSTEM cohort and bounded diagnosis",
+      "verified": "source-only new54+28/frozen277/projections11/build0/0/encoder15/models8methods365negatives/caps/Ruff pass. fixture-only actuald466a6bad653 FAILED: ready2680/B64 exact; actualrelease_reads2 vs incorrectexpected1 at case2/4; actor13/native checked timeout1460stage60; originalcoordinators0/0/0/1/1allclosed/local1closed;21events4497match. Complete original independentJob-SCM-cleanup/postguard unverified,54pins0explicit closes and fixednames/cohort remainUNKNOWN. No full component acceptance.",
+      "next": "Commit/push honest partial TASK278 preserving all executed native/coordinator/codec/context/raw/failure and UNKNOWN. Separately scope fresh fixture-only read-count oracle correction to2 (payload+EOF) and pinned local build/model regression, no product assertion changes or executed278 rewrites. Request a fresh explicitly approved isolated Windows context for next actual fixedpath run; backup278 and primary256 fixedrootUNKNOWN cannot be cleaned/adopted/reused. Continue independent authorized local development and review while awaiting context, preserve original lifetime rules.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-263"
+      ]
     }
   ],
   "blocks": [
@@ -5180,8 +5192,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1333,
-  "event_sequence": 4807,
+  "plan_revision": 1336,
+  "event_sequence": 4821,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9108,6 +9120,16 @@
           "REQ-263"
         ],
         "plan_revision": 1333
+      },
+      {
+        "timestamp_utc": "2026-12-17T09:11:11+00:00",
+        "event_sequence": 4810,
+        "role": "planner",
+        "evidence": "Planned TASK-278 REQ-263 requirements/acceptance matrix/design/implementation plan after277build-only checkpoint1f57490. Read277full2680/hex actor and2748192line cap/coordinator/strict decoder; source-only framing contradiction found beforetarget. Fresh278native12/actual28 current54/product unchanged/builder/canonicalBase64 codec/guarded coordinator/twodocs. Full3576char proof and exactfile readback, five cases/rawSDstrict semantics/models beforeactual, fixeddataabsence/nativewholegraph54pins82guards/caps and honestboundedUNKNOWN retained. Preserve frozen277 andalloldfailure/history, no productpolicy/caller/recovery invention.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1336
       }
     ],
     "implementer": [
@@ -12133,6 +12155,16 @@
           "REQ-263"
         ],
         "plan_revision": 1333
+      },
+      {
+        "timestamp_utc": "2026-12-17T09:25:31+00:00",
+        "event_sequence": 4817,
+        "role": "implementer",
+        "evidence": "Implemented TASK-278 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1336-20261217091113 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1336-20261217091212. Fresh twelve nativeQA/builder/coordinator/direct2680v16 Base64 codec/two docs; product54/current28/frozen277 untouched. Strict fullproof canonical encoding/file equality/SD coverage/SID/case/lifetime models, native15vector extraction and original274 lifecycle/newfixeddata guard/stdincredentials/exactapprovedcontext. One actual d466a6bad653 failed; executed allinputs immutable, diagnosis exact read-count expectation error and retained UNKNOWN. No product patch or post-execution fixture rewrite/extra run.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1336
       }
     ],
     "validator": [
@@ -14947,6 +14979,16 @@
           "REQ-263"
         ],
         "plan_revision": 1333
+      },
+      {
+        "timestamp_utc": "2026-12-17T09:25:32+00:00",
+        "event_sequence": 4818,
+        "role": "validator",
+        "evidence": "Validated TASK-278 REQ-263 source-only python build/task278-plan/model_codec.py eightmethods365negatives/modelraw7881maxline7373/eventunder4096; check_encoder fifteen extracted nativecases against Python0/closed; pinned fresh native build0/0/actor172544storage258048/exact54+28/277preserved/projections11/Ruff/import/headerguard/caps. fixture-only actuald466a6bad653 coordinator0/0/0/1/1allchannelsclosed/localNodePython1closed, calling0/raw7625EOFclosed. Original ready2680 equalsBase64 stdout, only case2/4 word21 reads2 differs planned1; source lines352/357 payload+EOF confirms fixture oracle wrong. Actor13/threeframes/native1460stage60/no complete original independentJob-SCM-cleanup/54pins0explicit closes.21events4497SHA matches originalresult acceptedfalse/native_safefalse/jobs_retiredfalse; failurepost stops namedservicepresent before aftermaps. Bounded diagnosis, preserve executed files/cohort/fixednames/UNKNOWN; actual component NOT accepted, no retry/adoption/cleanup/rerun. No product/fullclient/CI success claim.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1336
       }
     ],
     "reviewer": [
@@ -17751,6 +17793,16 @@
           "REQ-263"
         ],
         "plan_revision": 1333
+      },
+      {
+        "timestamp_utc": "2026-12-17T09:25:32+00:00",
+        "event_sequence": 4819,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-278 REQ-263 Implementation Quality Contract in same-agent review: actual SYSTEM fails, do not approve component. Native/decoder/model shared wrong oracle, actual product correctly reads payload and EOF; source inspection missed explicit increments. Obvious better alternative is fresh fixture expectation correction backed by both actual tuple and source, preserving EOF/product assertions, instead of product weakening or changing frozen executed inputs. Canonical fullBase64/caps/file equality/SDparser/current54+28/frozen277/15encoder+365models reviewed only for finite source evidence; they do not outweigh actual failed coordinator and missing complete original Job-SCM-cleanup/postguard. Retain54pins0close/cohort/service/fixedroots and allolderUNKNOWN. Approve only honest partial rollback checkpoint/push, with fresh approved Windows context needed before next real fixedpath run; local fresh repair may continue independently. No invented physicaldevice/package/currentimage/initializer/recovery/fullMB4 authority.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1336
       }
     ],
     "closer": []
@@ -17758,22 +17810,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4797,
+  "exploration_output_event_sequence": 4811,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4798,
+  "ready_task_output_event_sequence": 4812,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1271-20261217045742",
-      "timestamp_utc": "2026-12-17T04:57:42+00:00",
-      "plan_revision": 1271,
-      "event_sequence": 4554,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-261"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1274-20261217051058",
       "timestamp_utc": "2026-12-17T05:10:58+00:00",
@@ -17982,15 +18023,26 @@
         "TASK-277"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1336-20261217091113",
+      "timestamp_utc": "2026-12-17T09:11:13+00:00",
+      "plan_revision": 1336,
+      "event_sequence": 4812,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-278"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-277",
-  "current_task_entered_at_utc": "2026-12-17T08:59:38+00:00",
-  "current_task_event_sequence": 4799,
-  "current_task_ready_output_id": "continuous-hardening-r1333-20261217085936",
+  "current_task_id": "TASK-278",
+  "current_task_entered_at_utc": "2026-12-17T09:11:15+00:00",
+  "current_task_event_sequence": 4813,
+  "current_task_ready_output_id": "continuous-hardening-r1336-20261217091113",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T09:07:32+00:00",
-  "current_task_closure_event_sequence": 4807,
+  "current_task_closed_at_utc": "2026-12-17T09:25:34+00:00",
+  "current_task_closure_event_sequence": 4821,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -20801,34 +20853,46 @@
       "event_sequence": 4807,
       "entry_event_sequence": 4799,
       "ready_task_output_id": "continuous-hardening-r1333-20261217085936"
+    },
+    {
+      "task_id": "TASK-278",
+      "status": "partial",
+      "reason": "checkpoint TASK278 actual installed runtime attempt partial with preserved failure: Fresh compact fullproof nativeQA/strict decoder/coordinator/local checks/two docs; immutable executed failed SYSTEM cohort and bounded diagnosis",
+      "next": "Commit/push honest partial TASK278 preserving all executed native/coordinator/codec/context/raw/failure and UNKNOWN. Separately scope fresh fixture-only read-count oracle correction to2 (payload+EOF) and pinned local build/model regression, no product assertion changes or executed278 rewrites. Request a fresh explicitly approved isolated Windows context for next actual fixedpath run; backup278 and primary256 fixedrootUNKNOWN cannot be cleaned/adopted/reused. Continue independent authorized local development and review while awaiting context, preserve original lifetime rules.",
+      "timestamp_utc": "2026-12-17T09:25:34+00:00",
+      "event_sequence": 4821,
+      "entry_event_sequence": 4813,
+      "ready_task_output_id": "continuous-hardening-r1336-20261217091113"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1333-20261217090010",
-  "pre_edit_plan_revision": 1333,
-  "pre_edit_at_utc": "2026-12-17T09:00:10+00:00",
-  "pre_edit_event_sequence": 4802,
-  "pre_edit_task_id": "TASK-277",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1336-20261217091212",
+  "pre_edit_plan_revision": 1336,
+  "pre_edit_at_utc": "2026-12-17T09:12:12+00:00",
+  "pre_edit_event_sequence": 4816,
+  "pre_edit_task_id": "TASK-278",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task277-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task277-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task277-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task277-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task277-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task277-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task277-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task277-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task277-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task277-release-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task277-installed-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task277-installed-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task277_installed_runtime.py",
+    ".idea-to-code/continuous-hardening/artifacts/task278-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task278-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task278-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task278-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task278-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task278-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task278-image-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task278-image-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task278-release-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task278-release-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task278-installed-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task278-installed-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task278_installed_runtime.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task278_system_installed_runtime.py",
+    ".idea-to-code/continuous-hardening/artifacts/task278_release_codec.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1333-20261217085936",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1333-20261217085936",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1336-20261217091113",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1336-20261217091113",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -30321,6 +30385,36 @@
       "plan_revision": 1333,
       "event_sequence": 4802,
       "at_utc": "2026-12-17T09:00:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1336-20261217091212",
+      "task_id": "TASK-278",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task278-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task278-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task278-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task278-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-installed-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-installed-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task278_installed_runtime.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task278_system_installed_runtime.py",
+        ".idea-to-code/continuous-hardening/artifacts/task278_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1336-20261217091113",
+      "exploration_output_id": "continuous-hardening-explore-r1336-20261217091113",
+      "visible_output_id": "continuous-hardening-visible-r1336-20261217091209",
+      "plan_revision": 1336,
+      "event_sequence": 4816,
+      "at_utc": "2026-12-17T09:12:12+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -39350,6 +39444,35 @@
       "exploration_output_id": "continuous-hardening-explore-r1333-20261217085936",
       "event_sequence": 4801,
       "acquired_at_utc": "2026-12-17T09:00:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1336-20261217091210",
+      "owner": "agent",
+      "task_id": "TASK-278",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task278-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task278-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task278-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task278-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-installed-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task278-installed-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task278_installed_runtime.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task278_system_installed_runtime.py",
+        ".idea-to-code/continuous-hardening/artifacts/task278_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1336,
+      "ready_task_output_id": "continuous-hardening-r1336-20261217091113",
+      "exploration_output_id": "continuous-hardening-explore-r1336-20261217091113",
+      "event_sequence": 4815,
+      "acquired_at_utc": "2026-12-17T09:12:10+00:00"
     }
   ],
   "delegation_records": [
@@ -41448,6 +41571,16 @@
       "plan_revision": 1328,
       "event_sequence": 4786,
       "recorded_at_utc": "2026-12-17T08:54:22+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1333-20261217091105",
+      "classification": "new-related-scope",
+      "summary": "TASK278 compact framed proof and actual SYSTEM composition acceptance",
+      "rationale": "277 compiled staged2680v15 fixture has no target execution. Actual decoder source reveals8192 perline bound that full two-proof hex would exceed. Do not relax it or modify frozen277. Fresh278 Base64 frame retains full bytes in existing four-frame protocol; current54/product28 immutable, exact same composition cases. Build/model/readback actual acceptance authorized.",
+      "action": "REQ263 actual isolated SYSTEM InstalledRuntime acceptance after277 build-only staging. Decoder integration preflight found two2680 proofs in one hex storage frame exceed existing8192 line cap, despite total16384 actor cap. Preserve frozen277 inputs/images/unexecuted status; derive fresh278 twelve nativeQA inputs and pinned builder, only namespace/magic/version16 and canonical Base64 stdout representation change. Five existing-only cases/raw SD/fixedroot producer/lifetime logic stays exact from277; current54/product28 unchanged. Keep all framing/per-image/upload/free-space/time bounds, no cap expansion. Independent direct2680v16 decoder validates full Base64 and byte-exact downloaded ready/done, unchanged1000positive/image/release/normalchild prefix, 5x24case facts, 4originalIDs,16phaseaccurate counters,4SDlengths and two4x128rawSD phases with strict9004/SYSTEM/group/twoFAACE/exact serviceSID/bounds/coverage/no padding or altered SD. Missingfixedroot/wrongdigest/fullbinding/exclusive-state refusal with firstreader intact/newreader afterclose; no fake release-stage collision. Test source models/negative semantic and framing/file mutations before target. Derive coordinator from accepted274 original lifecycle, new278 builder/actual-header guard/exact54+28+277frozen comparisons; do not call obsolete frozen51 guard. Enforce exact service/fixedimage/fixeddata/PFQA absence before native execution and aftercleanup, preserve approved backup root/runtime34/current7/82guards/54pins/twoouterJobs and original SCM/process/thread/normalchild/wholeJobs, calling0 fsyncclose-before-go and raw-output fsyncclose-before-decode. Use supplied credentials only via memory/stdin, known hostkey policy, no private output staged. Execute one fresh owned backup cohort with finite original coordinator monitoring and independent original result/event/file readback or bounded retained UNKNOWN on failure; no savedPID adoption/retry/unknown cleanup. Scope is finite actual existing-only component, not authenticated package/currentexecutingimage initializer, image-replacement mismatch/closeinjection/originalwritercrash recovery/fullMB4/client/VPN/CI. Preserve all277/275 failures/archive51/olderUNKNOWN and commit/push only truthful scoped result.",
+      "plan_revision": 1333,
+      "event_sequence": 4808,
+      "recorded_at_utc": "2026-12-17T09:11:05+00:00"
     }
   ],
   "scope_override_records": [
@@ -42363,7 +42496,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1333-20261217090008",
+  "visible_output_id": "continuous-hardening-visible-r1336-20261217091209",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -46858,6 +46991,20 @@
       "at_utc": "2026-12-17T09:00:08+00:00",
       "assistant_body_sha256": "879281d1b8675a1a88d27a10e5072a2bcac9daeaae7a8878fe1263af34a08842",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1336-20261217091209",
+      "task_id": "TASK-278",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1336-20261217091113",
+      "exploration_output_id": "continuous-hardening-explore-r1336-20261217091113",
+      "plan_revision": 1336,
+      "event_sequence": 4814,
+      "at_utc": "2026-12-17T09:12:09+00:00",
+      "assistant_body_sha256": "0028e98e9462d67dc2fc78d6dc0964a0b21a1e81142f3864a4f3ef2138d297b7",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -47165,9 +47312,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T08:59:35+00:00",
-  "master_backlog_plan_revision": 1333,
-  "master_backlog_event_sequence": 4796,
+  "master_backlog_synced_at_utc": "2026-12-17T09:11:10+00:00",
+  "master_backlog_plan_revision": 1336,
+  "master_backlog_event_sequence": 4809,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -50920,6 +51067,28 @@
         "REQ-263"
       ],
       "plan_revision": 1333
+    },
+    {
+      "timestamp_utc": "2026-12-17T09:11:06+00:00",
+      "id": "D-278-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ263 actual isolated SYSTEM InstalledRuntime acceptance after277 build-only staging. Decoder integration preflight found two2680 proofs in one hex storage frame exceed existing8192 line cap, despite total16384 actor cap. Preserve frozen277 inputs/images/unexecuted status; derive fresh278 twelve nativeQA inputs and pinned builder, only namespace/magic/version16 and canonical Base64 stdout representation change. Five existing-only cases/raw SD/fixedroot producer/lifetime logic stays exact from277; current54/product28 unchanged. Keep all framing/per-image/upload/free-space/time bounds, no cap expansion. Independent direct2680v16 decoder validates full Base64 and byte-exact downloaded ready/done, unchanged1000positive/image/release/normalchild prefix, 5x24case facts, 4originalIDs,16phaseaccurate counters,4SDlengths and two4x128rawSD phases with strict9004/SYSTEM/group/twoFAACE/exact serviceSID/bounds/coverage/no padding or altered SD. Missingfixedroot/wrongdigest/fullbinding/exclusive-state refusal with firstreader intact/newreader afterclose; no fake release-stage collision. Test source models/negative semantic and framing/file mutations before target. Derive coordinator from accepted274 original lifecycle, new278 builder/actual-header guard/exact54+28+277frozen comparisons; do not call obsolete frozen51 guard. Enforce exact service/fixedimage/fixeddata/PFQA absence before native execution and aftercleanup, preserve approved backup root/runtime34/current7/82guards/54pins/twoouterJobs and original SCM/process/thread/normalchild/wholeJobs, calling0 fsyncclose-before-go and raw-output fsyncclose-before-decode. Use supplied credentials only via memory/stdin, known hostkey policy, no private output staged. Execute one fresh owned backup cohort with finite original coordinator monitoring and independent original result/event/file readback or bounded retained UNKNOWN on failure; no savedPID adoption/retry/unknown cleanup. Scope is finite actual existing-only component, not authenticated package/currentexecutingimage initializer, image-replacement mismatch/closeinjection/originalwritercrash recovery/fullMB4/client/VPN/CI. Preserve all277/275 failures/archive51/olderUNKNOWN and commit/push only truthful scoped result. Alternatives: enlarge8192 line bound merely to fit fixture violates cap preservation; omit tail bytes from stdout loses full native-actor/file comparison; canonicalBase64 full2680 uses3576 chars each, storage frame under8192 with fixed keys/14denials. Choose fresh protocolv16 Base64 with native standard-alphabet encoding and strict independent roundtrip decoder. All277 frozen snapshot/body remains historical unused; source-only framing issue found before any target execution.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1333
+    },
+    {
+      "timestamp_utc": "2026-12-17T09:25:30+00:00",
+      "id": "I-278-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Actual result contradicts both native and independent decoder/model oracle release_reads1: product has two explicit ReadFile increments (payload+EOF), actual cases2/4 report2. Existing RealPath/MockPolicy requires real evidence; same-agent source inspection missed these increments, models mirrored incorrect assumption. This is execution/oracle error, not a product defect or new policy. Preserve all models/actual failure and fix only fresh fixture oracle, never remove EOF/assertions. Complete original Job/SCM/cleanup proof and post guard absent, so retain backup278 fixed roots/cohort asUNKNOWN and obtain fresh approved Windows context. Source-only encoder harness text-mode failure separately diagnosed/fixed in binary harness; no skill change authorized or needed.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1336
     }
   ],
   "pending_plan_update_sections": [],
@@ -51457,8 +51626,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "085864c83ad2efa24cb9635f54a77c8acd257a0cf503e3ed1da9f0d63dc8ccfe",
-  "ready_task_output_plan_fingerprint": "085864c83ad2efa24cb9635f54a77c8acd257a0cf503e3ed1da9f0d63dc8ccfe",
+  "exploration_output_plan_fingerprint": "bbdde96f2e24cf7b4dde0080c0ff8d9e1a7d276a8ebffef204fa50af51f66047",
+  "ready_task_output_plan_fingerprint": "bbdde96f2e24cf7b4dde0080c0ff8d9e1a7d276a8ebffef204fa50af51f66047",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

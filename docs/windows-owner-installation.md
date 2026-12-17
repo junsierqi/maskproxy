@@ -3022,3 +3022,66 @@ original cleanup receipts. abc/QA service context is not production package/curr
 executing-image authentication. Image replacement mismatch/composed close-fault/
 crash-writer recovery/initializer/fullMB4/client/VPN/CI remain unverified. All
 old UNKNOWN and original275 failure evidence remain preserved.
+
+
+## TASK278 actual installed-runtime attempt remains partial
+
+Fresh native278 derives frozen277 without rewriting it. Canonical standard Base64
+encodes each full2680-byte version16 proof in3576 characters, preserving8192 per
+line, four frames,16384 actor and131072 outer limits. Product54/current28 inputs
+remain exact. Pinned q5ef6a7g configure/build0/0 passed; actor172544/storage258048
+remain below262144. Eleven namespace projections, fifteen extracted native encoder
+vectors versus Python, eight source-model methods/365 semantic or framing negatives,
+Ruff/format/header guard/exact inputs passed. Model raw7881/maxline7373 and event
+under4096 preserve limits; payload541015 remains below1MiB. First extracted-encoder
+harness failed because Windows CRT text stdin interpreted CTRL-Z as EOF; binary
+harness correction retains the exact native encoder function. Old snapshot and
+bounded separate reproducer13 are preserved, not relabeled a product actor failure.
+These models did not establish correctness of their hard-coded read-count oracle.
+
+One actual backup SYSTEM cohort d466a6bad653 ran, no rerun. Original preflight,
+stage,ready/run/failure-post SSH coordinators exit0/0/0/1/1; all channels closed.
+Original local Node-owned Python coordinator exit1/closed; no PID adoption.
+First idle Node reset explicitly executed no code before initialization/one launch.
+Original calling0 was fsync/closed before go and raw actor7625 bytes EOF/closed
+before inspecting result. Three frames exist, not four successful frames.
+
+Downloaded original2680 ready file exactly matches native Base64 stdout. Two
+fixture-oracle errors explain the ready rejection: successful cases2 and4 each
+record release_reads2, while native actor/independent decoder expected1. All other
+five24-word case entries match their planned tuples. Actual product
+StorageRelease::read_record increments read_calls for payload and the separate EOF
+read (storage_release.cpp lines352/357). Two reads are correct existing behavior;
+there is no product defect or reason to weaken its checks. Raw ready contains
+successful live-binding reads and known reader closes, but that partial observation
+does not establish the complete fixture, native cleanup or REQ263 acceptance.
+
+Actor rejected ready before checked/restricted-access/cleanup. Native producer
+subsequently recorded failed prefix magic4d503278/version16/phase3/error1460/stage60
+(bounded checked-marker timeout). Actor exit13 emits failed created/captured/joined/
+process_retired flags, service_absentfalse/delete_calls0; no complete original
+independent whole-Job receipt follows. Original outer failure close records exit13,
+job_drainedtrue/closedtrue but independent_emptyfalse/job_empty_before_closefalse.
+Those flags cannot substitute for the missing original Job-accounting/SCM/cleanup
+proof. Normal child evidence in ready is separate from that unresolved graph.
+
+Original result acceptedfalse/native_safefalse/jobs_retiredfalse;54 pins have zero
+explicit close receipts and are retained UNKNOWN.21 original events/4497 bytes SHA256
+9ab699c89e3f9d7763536237b7074f80110295d01c5f472d9185b66372cf54c4
+match the independent file. failure-post stops at named service present before
+post hash maps; no completed after-protected-state check is claimed. Retain the
+entire t278-store-d466a6bad653/control cohort, service MaskProxyStorageProbe278,
+fixed MaskProxy image, fixed MaskProxyOwner data and PFQA278-d466a6bad653 names and
+their protections as UNKNOWN. Presence is directly observed for the named service;
+other names remain protected possibilities, not a fabricated complete inventory.
+No saved PID/Job adoption, unknown cleanup, close retry or second actual run occurs.
+
+Original executed native/coordinator/runner/codec/context/ready/failed/output and
+failure result stay byte-exact and private. actual-failure-diagnosis.json records
+the exact two mismatches, original exits, source explanation and bounded UNKNOWN.
+No successful task278 SYSTEM audit is written. Next separately correct only fresh
+fixture expectations to two reads, retain EOF/product assertions and rerun local
+build/models. A further real fixed-path run requires a fresh explicitly approved
+isolated Windows context: backup278 and primary256 fixed-root UNKNOWN cannot be
+cleaned or silently adopted to make room. Caller/initializer/recovery/fullMB4/
+VPN/packaging/CI remain unverified. Full cleanup is not inferred from process exit.

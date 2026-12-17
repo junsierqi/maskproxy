@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Independent decoder and actual guarded SYSTEM InstalledRuntime fixture acceptance
-- Next gate: REQ263 staged only; actual SYSTEM composition and lifetime pending278
+- Current focus: Fresh fixture oracle correction; obtain new approved isolated Windows context for actual acceptance
+- Next gate: REQ263 actual failed and unaccepted; Windows fixedroot contexts protected UNKNOWN
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Replanned TASK-277 REQ-263 implementation plan/design and requirements acceptance matrix clarification D2772 before build. Actual source StorageIdentity existing state share0 precedes Release. Second composition must fail32 with Runtime directorySD1/no crypto/Release untouched and first record intact; do not invent release-stage race or relax product. Same twelveQA/builder/two docs/current54 unchanged, source/build only; no target execution. Initial incorrect release-stage planning retained. | REQ-263 |
-| Implementer | Implemented TASK-277 REQ-263 build-only fixture under Initial READY_TASK_OUTPUT_ID continuous-hardening-r1331-20261217085430/PRE_EDIT_OK_ID continuous-hardening-preedit-r1331-20261217085507; corrected READY_TASK_OUTPUT_ID continuous-hardening-r1333-20261217085936/PRE_EDIT_OK_ID continuous-hardening-preedit-r1333-20261217090010. Twelve private nativeQA/builder/twodocs. Immutable255 positive base/current54+actual28product including unmodified Release; new owned fixedroot producer/five planned readers/ID+rawSD/knownclose-before-oncecleanup and2680v15 ABI. D2772 second reader fails atstate notRelease. Actualheader backupguard uses exact270/unchanged272 assess_wire, explicit current54/archive51 instead of obsolete current51 fallback. No target execution/product edits; firsttwo native builds retained. | REQ-263 |
-| Validator | Validated TASK-277 REQ-263 source-only command python build/task277-plan/review.py: exact54/28compiled source snapshot/archive51/original255ten/six renamed projections/ABI2680tail1680/header15negatives/Ruff-no-cache/format/imports/caps. fixture-only command python .idea-to-code/continuous-hardening/artifacts/qa_task277_installed_runtime.py --build finaldq87ye2d pinned configure0/build0/original logsclosed, actor171520/storage258048 eachunder262144, actualheader repeated guardpass/bad271 rejects. Firstu_hcbp1f link2019 and second_82hl5cg C2039 bothoriginalconfigure0/build1/logsclosed/snapshots preserved; no test/nativefixture/remote execution in this task. All five runtime cases/SD/lifetime expectations remain unverified pending278, no SYSTEM/fullproduct claim. | REQ-263 |
-| Reviewer | Reviewed TASK-277 REQ-263 Implementation Quality Contract in same-agent review. User intent: actual product composition acceptance preparation, no feature/authority invention. Obvious better alternative is immutable positive base plus one owned module/current28 product, instead of principal/path bypass, extra fault branch or adding public rawhandles for QA. D2772 actual earliest exclusive state gate/casefacts reviewed. Native outputs preowned, UNKNOWN retains, original IDs/two-phase rawSD/control9004 and close-before-delete order/source ABI/caps/provenance reviewed. Separate metadata access respects Release API. Finalbuild and15headernegatives/six sourceprojections reviewed with both failures preserved; no runtime results fabricated. Approve only build-stage partial checkpoint; actual278decoder/coordinator/SYSTEM/wholegraph/fixedrootabsence still required. QAabc image/service seed not package/currentimage authority; initializer/recovery/fullMB4 still open. | REQ-263 |
+| Planner | Planned TASK-278 REQ-263 requirements/acceptance matrix/design/implementation plan after277build-only checkpoint1f57490. Read277full2680/hex actor and2748192line cap/coordinator/strict decoder; source-only framing contradiction found beforetarget. Fresh278native12/actual28 current54/product unchanged/builder/canonicalBase64 codec/guarded coordinator/twodocs. Full3576char proof and exactfile readback, five cases/rawSDstrict semantics/models beforeactual, fixeddataabsence/nativewholegraph54pins82guards/caps and honestboundedUNKNOWN retained. Preserve frozen277 andalloldfailure/history, no productpolicy/caller/recovery invention. | REQ-263 |
+| Implementer | Implemented TASK-278 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1336-20261217091113 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1336-20261217091212. Fresh twelve nativeQA/builder/coordinator/direct2680v16 Base64 codec/two docs; product54/current28/frozen277 untouched. Strict fullproof canonical encoding/file equality/SD coverage/SID/case/lifetime models, native15vector extraction and original274 lifecycle/newfixeddata guard/stdincredentials/exactapprovedcontext. One actual d466a6bad653 failed; executed allinputs immutable, diagnosis exact read-count expectation error and retained UNKNOWN. No product patch or post-execution fixture rewrite/extra run. | REQ-263 |
+| Validator | Validated TASK-278 REQ-263 source-only python build/task278-plan/model_codec.py eightmethods365negatives/modelraw7881maxline7373/eventunder4096; check_encoder fifteen extracted nativecases against Python0/closed; pinned fresh native build0/0/actor172544storage258048/exact54+28/277preserved/projections11/Ruff/import/headerguard/caps. fixture-only actuald466a6bad653 coordinator0/0/0/1/1allchannelsclosed/localNodePython1closed, calling0/raw7625EOFclosed. Original ready2680 equalsBase64 stdout, only case2/4 word21 reads2 differs planned1; source lines352/357 payload+EOF confirms fixture oracle wrong. Actor13/threeframes/native1460stage60/no complete original independentJob-SCM-cleanup/54pins0explicit closes.21events4497SHA matches originalresult acceptedfalse/native_safefalse/jobs_retiredfalse; failurepost stops namedservicepresent before aftermaps. Bounded diagnosis, preserve executed files/cohort/fixednames/UNKNOWN; actual component NOT accepted, no retry/adoption/cleanup/rerun. No product/fullclient/CI success claim. | REQ-263 |
+| Reviewer | Reviewed TASK-278 REQ-263 Implementation Quality Contract in same-agent review: actual SYSTEM fails, do not approve component. Native/decoder/model shared wrong oracle, actual product correctly reads payload and EOF; source inspection missed explicit increments. Obvious better alternative is fresh fixture expectation correction backed by both actual tuple and source, preserving EOF/product assertions, instead of product weakening or changing frozen executed inputs. Canonical fullBase64/caps/file equality/SDparser/current54+28/frozen277/15encoder+365models reviewed only for finite source evidence; they do not outweigh actual failed coordinator and missing complete original Job-SCM-cleanup/postguard. Retain54pins0close/cohort/service/fixedroots and allolderUNKNOWN. Approve only honest partial rollback checkpoint/push, with fresh approved Windows context needed before next real fixedpath run; local fresh repair may continue independently. No invented physicaldevice/package/currentimage/initializer/recovery/fullMB4 authority. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -25838,5 +25838,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T09:07:32+00:00 - checkpoint
 
 - Detail: TASK277 stage installed runtime SYSTEM fixture: Twelve private QA native inputs/build-only coordinator/two docs; unchanged product54 and actual28 compiled inputs; verified: source-only exact54/28/archive51/255ten/six projections/ABI2680v15/header15negative/Ruff/format/import/caps review. fixture-only finaldq87ye2d pinned configure/build0/0/logsclosed/actor171520/storage258048; two failed builds preserved. native_executed false; all five runtime cases/rawSD/lifetime are pending278, no SYSTEM/fullproduct acceptance.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-17T09:11:05+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1333-20261217091105: new-related-scope TASK278 compact framed proof and actual SYSTEM composition acceptance
+
+### 2026-12-17T09:11:06+00:00 - record-D
+
+- Detail: D-278-1: REQ263 actual isolated SYSTEM InstalledRuntime acceptance after277 build-only staging. Decoder integration preflight found two2680 proofs in one hex storage frame exceed existing8192 line cap, despite total16384 actor cap. Preserve frozen277 inputs/images/unexecuted status; derive fresh278 twelve nativeQA inputs and pinned builder, only namespace/magic/version16 and canonical Base64 stdout representation change. Five existing-only cases/raw SD/fixedroot producer/lifetime logic stays exact from277; current54/product28 unchanged. Keep all framing/per-image/upload/free-space/time bounds, no cap expansion. Independent direct2680v16 decoder validates full Base64 and byte-exact downloaded ready/done, unchanged1000positive/image/release/normalchild prefix, 5x24case facts, 4originalIDs,16phaseaccurate counters,4SDlengths and two4x128rawSD phases with strict9004/SYSTEM/group/twoFAACE/exact serviceSID/bounds/coverage/no padding or altered SD. Missingfixedroot/wrongdigest/fullbinding/exclusive-state refusal with firstreader intact/newreader afterclose; no fake release-stage collision. Test source models/negative semantic and framing/file mutations before target. Derive coordinator from accepted274 original lifecycle, new278 builder/actual-header guard/exact54+28+277frozen comparisons; do not call obsolete frozen51 guard. Enforce exact service/fixedimage/fixeddata/PFQA absence before native execution and aftercleanup, preserve approved backup root/runtime34/current7/82guards/54pins/twoouterJobs and original SCM/process/thread/normalchild/wholeJobs, calling0 fsyncclose-before-go and raw-output fsyncclose-before-decode. Use supplied credentials only via memory/stdin, known hostkey policy, no private output staged. Execute one fresh owned backup cohort with finite original coordinator monitoring and independent original result/event/file readback or bounded retained UNKNOWN on failure; no savedPID adoption/retry/unknown cleanup. Scope is finite actual existing-only component, not authenticated package/currentexecutingimage initializer, image-replacement mismatch/closeinjection/originalwritercrash recovery/fullMB4/client/VPN/CI. Preserve all277/275 failures/archive51/olderUNKNOWN and commit/push only truthful scoped result. Alternatives: enlarge8192 line bound merely to fit fixture violates cap preservation; omit tail bytes from stdout loses full native-actor/file comparison; canonicalBase64 full2680 uses3576 chars each, storage frame under8192 with fixed keys/14denials. Choose fresh protocolv16 Base64 with native standard-alphabet encoding and strict independent roundtrip decoder. All277 frozen snapshot/body remains historical unused; source-only framing issue found before any target execution.
+- Covers: REQ-263
+
+### 2026-12-17T09:11:10+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T09:11:12+00:00 - role-planner
+
+- Detail: Planned TASK-278 REQ-263 requirements/acceptance matrix/design/implementation plan after277build-only checkpoint1f57490. Read277full2680/hex actor and2748192line cap/coordinator/strict decoder; source-only framing contradiction found beforetarget. Fresh278native12/actual28 current54/product unchanged/builder/canonicalBase64 codec/guarded coordinator/twodocs. Full3576char proof and exactfile readback, five cases/rawSDstrict semantics/models beforeactual, fixeddataabsence/nativewholegraph54pins82guards/caps and honestboundedUNKNOWN retained. Preserve frozen277 andalloldfailure/history, no productpolicy/caller/recovery invention.
+- Covers: REQ-263
+
+### 2026-12-17T09:11:13+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1336-20261217091113
+
+### 2026-12-17T09:11:15+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-278; ready_output=continuous-hardening-r1336-20261217091113
+
+### 2026-12-17T09:12:09+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1336-20261217091209 for TASK-278
+
+### 2026-12-17T09:12:11+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1336-20261217091210: agent owns TASK-278
+
+### 2026-12-17T09:12:12+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1336-20261217091212 for TASK-278
+
+### 2026-12-17T09:25:30+00:00 - record-I
+
+- Detail: I-278-1: Actual result contradicts both native and independent decoder/model oracle release_reads1: product has two explicit ReadFile increments (payload+EOF), actual cases2/4 report2. Existing RealPath/MockPolicy requires real evidence; same-agent source inspection missed these increments, models mirrored incorrect assumption. This is execution/oracle error, not a product defect or new policy. Preserve all models/actual failure and fix only fresh fixture oracle, never remove EOF/assertions. Complete original Job/SCM/cleanup proof and post guard absent, so retain backup278 fixed roots/cohort asUNKNOWN and obtain fresh approved Windows context. Source-only encoder harness text-mode failure separately diagnosed/fixed in binary harness; no skill change authorized or needed.
+- Covers: REQ-263
+
+### 2026-12-17T09:25:31+00:00 - role-implementer
+
+- Detail: Implemented TASK-278 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1336-20261217091113 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1336-20261217091212. Fresh twelve nativeQA/builder/coordinator/direct2680v16 Base64 codec/two docs; product54/current28/frozen277 untouched. Strict fullproof canonical encoding/file equality/SD coverage/SID/case/lifetime models, native15vector extraction and original274 lifecycle/newfixeddata guard/stdincredentials/exactapprovedcontext. One actual d466a6bad653 failed; executed allinputs immutable, diagnosis exact read-count expectation error and retained UNKNOWN. No product patch or post-execution fixture rewrite/extra run.
+- Covers: REQ-263
+
+### 2026-12-17T09:25:32+00:00 - role-validator
+
+- Detail: Validated TASK-278 REQ-263 source-only python build/task278-plan/model_codec.py eightmethods365negatives/modelraw7881maxline7373/eventunder4096; check_encoder fifteen extracted nativecases against Python0/closed; pinned fresh native build0/0/actor172544storage258048/exact54+28/277preserved/projections11/Ruff/import/headerguard/caps. fixture-only actuald466a6bad653 coordinator0/0/0/1/1allchannelsclosed/localNodePython1closed, calling0/raw7625EOFclosed. Original ready2680 equalsBase64 stdout, only case2/4 word21 reads2 differs planned1; source lines352/357 payload+EOF confirms fixture oracle wrong. Actor13/threeframes/native1460stage60/no complete original independentJob-SCM-cleanup/54pins0explicit closes.21events4497SHA matches originalresult acceptedfalse/native_safefalse/jobs_retiredfalse; failurepost stops namedservicepresent before aftermaps. Bounded diagnosis, preserve executed files/cohort/fixednames/UNKNOWN; actual component NOT accepted, no retry/adoption/cleanup/rerun. No product/fullclient/CI success claim.
+- Covers: REQ-263
+
+### 2026-12-17T09:25:32+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-278 REQ-263 Implementation Quality Contract in same-agent review: actual SYSTEM fails, do not approve component. Native/decoder/model shared wrong oracle, actual product correctly reads payload and EOF; source inspection missed explicit increments. Obvious better alternative is fresh fixture expectation correction backed by both actual tuple and source, preserving EOF/product assertions, instead of product weakening or changing frozen executed inputs. Canonical fullBase64/caps/file equality/SDparser/current54+28/frozen277/15encoder+365models reviewed only for finite source evidence; they do not outweigh actual failed coordinator and missing complete original Job-SCM-cleanup/postguard. Retain54pins0close/cohort/service/fixedroots and allolderUNKNOWN. Approve only honest partial rollback checkpoint/push, with fresh approved Windows context needed before next real fixedpath run; local fresh repair may continue independently. No invented physicaldevice/package/currentimage/initializer/recovery/fullMB4 authority.
+- Covers: REQ-263
+
+## TASK278 actual installed runtime attempt partial with preserved failure (gate: partial)
+
+- Timestamp: 2026-12-17T09:25:33+00:00
+- Delivered: Fresh compact fullproof nativeQA/strict decoder/coordinator/local checks/two docs; immutable executed failed SYSTEM cohort and bounded diagnosis
+- Verified: source-only new54+28/frozen277/projections11/build0/0/encoder15/models8methods365negatives/caps/Ruff pass. fixture-only actuald466a6bad653 FAILED: ready2680/B64 exact; actualrelease_reads2 vs incorrectexpected1 at case2/4; actor13/native checked timeout1460stage60; originalcoordinators0/0/0/1/1allclosed/local1closed;21events4497match. Complete original independentJob-SCM-cleanup/postguard unverified,54pins0explicit closes and fixednames/cohort remainUNKNOWN. No full component acceptance.
+- Next: Commit/push honest partial TASK278 preserving all executed native/coordinator/codec/context/raw/failure and UNKNOWN. Separately scope fresh fixture-only read-count oracle correction to2 (payload+EOF) and pinned local build/model regression, no product assertion changes or executed278 rewrites. Request a fresh explicitly approved isolated Windows context for next actual fixedpath run; backup278 and primary256 fixedrootUNKNOWN cannot be cleaned/adopted/reused. Continue independent authorized local development and review while awaiting context, preserve original lifetime rules.
+- Covers: REQ-263
+
+### Verification - TASK278 actual installed runtime attempt partial with preserved failure (gate: partial)
+
+- Timestamp: 2026-12-17T09:25:33+00:00
+- Verified: source-only new54+28/frozen277/projections11/build0/0/encoder15/models8methods365negatives/caps/Ruff pass. fixture-only actuald466a6bad653 FAILED: ready2680/B64 exact; actualrelease_reads2 vs incorrectexpected1 at case2/4; actor13/native checked timeout1460stage60; originalcoordinators0/0/0/1/1allclosed/local1closed;21events4497match. Complete original independentJob-SCM-cleanup/postguard unverified,54pins0explicit closes and fixednames/cohort remainUNKNOWN. No full component acceptance.
+- Covers: REQ-263
+
+### 2026-12-17T09:25:34+00:00 - checkpoint
+
+- Detail: TASK278 actual installed runtime attempt partial with preserved failure: Fresh compact fullproof nativeQA/strict decoder/coordinator/local checks/two docs; immutable executed failed SYSTEM cohort and bounded diagnosis; verified: source-only new54+28/frozen277/projections11/build0/0/encoder15/models8methods365negatives/caps/Ruff pass. fixture-only actuald466a6bad653 FAILED: ready2680/B64 exact; actualrelease_reads2 vs incorrectexpected1 at case2/4; actor13/native checked timeout1460stage60; originalcoordinators0/0/0/1/1allclosed/local1closed;21events4497match. Complete original independentJob-SCM-cleanup/postguard unverified,54pins0explicit closes and fixednames/cohort remainUNKNOWN. No full component acceptance.; gate: partial
 - Covers: REQ-263
 
