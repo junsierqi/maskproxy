@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T05:17:00+00:00",
+  "updated_at_utc": "2026-12-17T05:37:16+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1274-20261217051058",
-  "exploration_output_plan_revision": 1274,
-  "exploration_output_at_utc": "2026-12-17T05:10:58+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1278-20261217052332",
+  "exploration_output_plan_revision": 1278,
+  "exploration_output_at_utc": "2026-12-17T05:23:32+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1274-20261217051058",
-  "ready_task_output_plan_revision": 1274,
-  "ready_task_output_at_utc": "2026-12-17T05:10:58+00:00",
-  "current_focus": "Actual restricted release-leaf component accepted; scoped concurrency exploration next",
-  "next_gate": "REQ257 finite restricted-System leaf component accepted; remaining MB4 gates open",
+  "ready_task_output_id": "continuous-hardening-r1278-20261217052332",
+  "ready_task_output_plan_revision": 1278,
+  "ready_task_output_at_utc": "2026-12-17T05:23:32+00:00",
+  "current_focus": "Synchronized release source built; actual264 contention and wholegraph next",
+  "next_gate": "REQ258 partial until fresh actual two-owner release contention and wholegraph",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3153,6 +3153,18 @@
       "covers": [
         "REQ-257"
       ]
+    },
+    {
+      "name": "TASK263 synchronized release admission source/build; actual race pending",
+      "timestamp_utc": "2026-12-17T05:37:15+00:00",
+      "event_sequence": 4590,
+      "delivered": "Twelve private native QA inputs/separatebuilder/two docs, two independent original-thread release owners/stable parent and72word ownership tail",
+      "verified": "source-only final1z49h8fd strict config0/build0 actor170496/storage249856 under262144; exact12inputs/product26/native51/builder/image/import/historical255261262/Desktop source. Static1288v10/288tail/88row/offset1000, stableparent/privatechildren/ready-start-attempt-release/5s/once outputs/originalwaits8closes/unknown gates and actor profiles/equality reviewed. Ruff/clang-format19.1.5 pass. First compiled cap319488 failure and PE evidence preserved; all originals observed/limitedownpeers0. No actual System race, REQ258 partial/allUNKNOWN protected.",
+      "next": "Commit and authorized push source/build checkpoint, then TASK264 actual synchronized existing-release admission on fresh backup t263-store UUID with exact task263-race-build.json images and accepted current34runtime/seven-module original lifecycle. Build explicit1288/v10 decoder from unchanged1000positive prefix and72word tail, either winner order but exact0/32/native statuses/counts, same tail before/after. Observe actual two threads/six events/child-before-parent/nativeSCM/independentchild/wholeJobs before54pins82guards/exactabsence under original actor/cap limits. No twentycase/leaf rerun claim, oldwire projection, oldPID adoption/runtime install or UNKNOWN cleanup; continue actual create/fault/recovery/initializer/fullclient/master tasks.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-258"
+      ]
     }
   ],
   "blocks": [
@@ -4949,10 +4961,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-17T04:57:35+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-258",
+      "description": "MB4/REQ256 deferred actual concurrent release admission, source/build prerequisite only. Use a fresh dedicated native QA fixture based on immutable255 positive/image/independent-child baseline, not enlarging near-cap261 or changing product51/SDK. Two independent StorageRelease owners on two original native threads borrow one stable admitted Runtime and original directory/SID, with no parent mutation/close until both child closes and threads retire. Inspected Runtime.record/Identity.receipt_data getters use local data and cursor-free object metadata; each Release has its own mutable buffers/native slots. Six private unnamed noninheritable events: two ready, one start, two attempted, one release. Original coordinator starts both only after ready2, then holds any successful file owner until both open attempts are observed; exactly one open0 and one sharing32/c0000043 in either order. Winner verifies actual DPAPI/canonical full ReleaseBindingData equals the original written expected record; loser performs zero data/crypto. Each records exact outcome/error/native status/thread-process queries/SD/read/crypto/handle/close/no-write counts. Actual64-bit original thread HANDLE waits/exits and eight native handle closes (two threads/six events) precede parent Runtime close; use one aggregate5000ms deadline, no forced thread termination or savedPID/thread adoption. Every original API output has preowned once-consumed slots; uncertain child/close retains events/Runtime/directory and blocks ordinary proof/cleanup. A separate72DWORD/288-byte tail follows the unchanged1000-byte positive baseline at1288/version10: two22DWORD child rows,12 runtime facts and16 coordinator facts. New service263/t263-store/protectedQA263 namespace and audited backup actorSID only. Keep inherited positive/image/14denial/independent-child checks. Historical262 twentycase/leaf evidence stays frozen, not falsely claimed rerun by this focused fixture. Same262144/image, pinned compiler/SDK/staticCRT/W4WX/C++20/QA-onlyO1; original actor limits remain for later execution. Source/build only now; actual synchronized contention/strict decoder/originalSCMchildJobspinsguards next264. Concurrent create, arbitrary scheduler fairness, mutation/fault/crash/initializer/fullclient/CI remain open. No remote activation, runtime install or oldUNKNOWN reuse.",
+      "type": "functional",
+      "created_at_utc": "2026-12-17T05:23:24+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1274,
-  "event_sequence": 4577,
+  "plan_revision": 1278,
+  "event_sequence": 4591,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8699,6 +8718,16 @@
           "REQ-257"
         ],
         "plan_revision": 1274
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:23:31+00:00",
+        "event_sequence": 4580,
+        "role": "planner",
+        "evidence": "Planned TASK-263 REQ-258 source/build prerequisite for actual synchronized existing-release admission, explicitly required subsequent race work. Read Runtime/getter metadata/lifetime and Release exclusive access/private state,255 existing-reader stats and262 image cap. Requirements/acceptance matrix/controlled exploration choose separate child owners with one stable parent, six original unnamed events/two original threads/all attempts before release/5s/no forced threads, exact72word tail and small255 baseline. Twelve native+builder+two docs; actual264/concurrentcreate/fullproduct remain unverified, same-agent/no independent supervisor. Preserve every old context/UNKNOWN/cap/product source.",
+        "covers": [
+          "REQ-258"
+        ],
+        "plan_revision": 1278
       }
     ],
     "implementer": [
@@ -11574,6 +11603,16 @@
           "REQ-257"
         ],
         "plan_revision": 1274
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:37:13+00:00",
+        "event_sequence": 4587,
+        "role": "implementer",
+        "evidence": "Implemented TASK-263 REQ-258 twelve private native inputs/separatebuilder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1278-20261217052332 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1278-20261217052416. Focused immutable255 positive baseline/new263backup namespace and two independent Release owners sharing one stable Runtime. Six original unnamed events/two originalthreads/ready-start-attempt-release/aggregate5s deadline; all attempts precede release, winner full actual expected binding/loser32 noIO, original waits/exits and8native closes before parent. Preowned outputs/once close/cancel/unknown retention/proof-SCM guard. Explicit72word288tail/1288v10 and strict native actor profiles/equality. No product51/SDK/old255261262 edit or remote activation.",
+        "covers": [
+          "REQ-258"
+        ],
+        "plan_revision": 1278
       }
     ],
     "validator": [
@@ -14238,6 +14277,16 @@
           "REQ-257"
         ],
         "plan_revision": 1274
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:37:14+00:00",
+        "event_sequence": 4588,
+        "role": "validator",
+        "evidence": "Validated TASK-263 REQ-258 source-only final task263-native-1z49h8fd config0/build0, pinnedMSVC14.36.32532/SDK22621/staticCRT/C++20/W4WX/fiveQA-onlyO1. Actor170496/storage249856 below262144, exact12inputs/product26copies/native51/executedbuilder/image/import hashes. C/C++ staticassert1288/tail288/worker88/offset1000; four inherited child/image modules normalized identifier/format exact, native actor retains old checks plus new row/runtime/coordinator and same-tail checks. Actual source has separate mutable children/stable parent, no forced threads/write/ACL changes, exact caller expected binding and original parent/thread/handle lifetime guards. Ruff/format19.1.5 pass. First compile0/cap319488 failure retained, no success receipt; linker data19800hex to8600hex proves layout effect. All originalbuild coordinators observed, limitedown-namespace peer snapshot0. fixture-only actual System contention/SCM/wholegraph notrun, next264 mandatory; historical262 cases are not claimed rerun.",
+        "covers": [
+          "REQ-258"
+        ],
+        "plan_revision": 1278
       }
     ],
     "reviewer": [
@@ -16892,6 +16941,16 @@
           "REQ-257"
         ],
         "plan_revision": 1274
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:37:15+00:00",
+        "event_sequence": 4589,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-263 REQ-258 Implementation Quality Contract in same-agent review. User-intent fit: smallest concrete source prerequisite for already deferred real admission races, no new product feature. Obvious better alternative: independent Release owners borrow one stable Runtime and use small255 baseline rather than shared mutable child buffers, two-runtime earlier collisions or near-cap261 growth. Source getters inspected for unchanged parent/local metadata operations; no close until original threads exit and both child closes known. Event synchronization/original handle lifetime matches Microsoft wait/memory-ordering contracts; no guessed retirement, forcing/adoption or thread/event close while waiting. Exact one0/one32 profiles keep API/outcome/close evidence distinct; both attempts before release proves contention window, not CPU same-cycle/fairness/stress. Preowned heap State reduces static bytes without weakening checks; first failed cap evidence retained. Full native264 proof stillrequired; create races/mutation/fault/crash/initializer/runtime/IPC/fullclient/CI and all oldUNKNOWN remain open.",
+        "covers": [
+          "REQ-258"
+        ],
+        "plan_revision": 1278
       }
     ],
     "closer": []
@@ -16899,22 +16958,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4567,
+  "exploration_output_event_sequence": 4581,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4568,
+  "ready_task_output_event_sequence": 4582,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1209-20261216180103",
-      "timestamp_utc": "2026-12-16T18:01:03+00:00",
-      "plan_revision": 1209,
-      "event_sequence": 4312,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-247"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1212-20261216181201",
       "timestamp_utc": "2026-12-16T18:12:01+00:00",
@@ -17123,15 +17171,26 @@
         "TASK-262"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1278-20261217052332",
+      "timestamp_utc": "2026-12-17T05:23:32+00:00",
+      "plan_revision": 1278,
+      "event_sequence": 4582,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-263"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-262",
-  "current_task_entered_at_utc": "2026-12-17T05:10:59+00:00",
-  "current_task_event_sequence": 4569,
-  "current_task_ready_output_id": "continuous-hardening-r1274-20261217051058",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-17T05:17:00+00:00",
-  "current_task_closure_event_sequence": 4577,
+  "current_task_id": "TASK-263",
+  "current_task_entered_at_utc": "2026-12-17T05:23:34+00:00",
+  "current_task_event_sequence": 4583,
+  "current_task_ready_output_id": "continuous-hardening-r1278-20261217052332",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-17T05:37:16+00:00",
+  "current_task_closure_event_sequence": 4591,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19792,23 +19851,44 @@
       "event_sequence": 4577,
       "entry_event_sequence": 4569,
       "ready_task_output_id": "continuous-hardening-r1274-20261217051058"
+    },
+    {
+      "task_id": "TASK-263",
+      "status": "partial",
+      "reason": "checkpoint TASK263 synchronized release admission source/build; actual race pending: Twelve private native QA inputs/separatebuilder/two docs, two independent original-thread release owners/stable parent and72word ownership tail",
+      "next": "Commit and authorized push source/build checkpoint, then TASK264 actual synchronized existing-release admission on fresh backup t263-store UUID with exact task263-race-build.json images and accepted current34runtime/seven-module original lifecycle. Build explicit1288/v10 decoder from unchanged1000positive prefix and72word tail, either winner order but exact0/32/native statuses/counts, same tail before/after. Observe actual two threads/six events/child-before-parent/nativeSCM/independentchild/wholeJobs before54pins82guards/exactabsence under original actor/cap limits. No twentycase/leaf rerun claim, oldwire projection, oldPID adoption/runtime install or UNKNOWN cleanup; continue actual create/fault/recovery/initializer/fullclient/master tasks.",
+      "timestamp_utc": "2026-12-17T05:37:16+00:00",
+      "event_sequence": 4591,
+      "entry_event_sequence": 4583,
+      "ready_task_output_id": "continuous-hardening-r1278-20261217052332"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1274-20261217051144",
-  "pre_edit_plan_revision": 1274,
-  "pre_edit_at_utc": "2026-12-17T05:11:44+00:00",
-  "pre_edit_event_sequence": 4572,
-  "pre_edit_task_id": "TASK-262",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1278-20261217052416",
+  "pre_edit_plan_revision": 1278,
+  "pre_edit_at_utc": "2026-12-17T05:24:16+00:00",
+  "pre_edit_event_sequence": 4586,
+  "pre_edit_task_id": "TASK-263",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task262_system_isolation.py",
-    ".idea-to-code/continuous-hardening/artifacts/task262_release_codec.py",
+    ".idea-to-code/continuous-hardening/artifacts/task263-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task263-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task263-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task263-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task263-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task263-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task263-image-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task263-image-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task263-release-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task263-release-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task263-release-race.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task263-release-race.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task263_release_race.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1274-20261217051058",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1274-20261217051058",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1278-20261217052332",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1278-20261217052332",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -28927,6 +29007,34 @@
       "plan_revision": 1274,
       "event_sequence": 4572,
       "at_utc": "2026-12-17T05:11:44+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1278-20261217052416",
+      "task_id": "TASK-263",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task263-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task263-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task263-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task263-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-release-race.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-release-race.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task263_release_race.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1278-20261217052332",
+      "exploration_output_id": "continuous-hardening-explore-r1278-20261217052332",
+      "visible_output_id": "continuous-hardening-visible-r1278-20261217052414",
+      "plan_revision": 1278,
+      "event_sequence": 4586,
+      "at_utc": "2026-12-17T05:24:16+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -37598,6 +37706,33 @@
       "exploration_output_id": "continuous-hardening-explore-r1274-20261217051058",
       "event_sequence": 4571,
       "acquired_at_utc": "2026-12-17T05:11:43+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1278-20261217052415",
+      "owner": "agent",
+      "task_id": "TASK-263",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task263-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task263-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task263-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task263-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-release-race.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task263-release-race.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task263_release_race.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1278,
+      "ready_task_output_id": "continuous-hardening-r1278-20261217052332",
+      "exploration_output_id": "continuous-hardening-explore-r1278-20261217052332",
+      "event_sequence": 4585,
+      "acquired_at_utc": "2026-12-17T05:24:15+00:00"
     }
   ],
   "delegation_records": [
@@ -39536,6 +39671,16 @@
       "plan_revision": 1271,
       "event_sequence": 4564,
       "recorded_at_utc": "2026-12-17T05:10:50+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1274-20261217052324",
+      "classification": "new-related-scope",
+      "summary": "TASK263 independent concurrent existing-release owner source/build",
+      "rationale": "REQ256 explicitly defers actual simultaneous races. Read Runtime.record/close and identity/receipt const getters, Release create/open/verify/close/sharing0 and accepted255/262 actual receipts. Two runtimes would collide earlier on state/receipt; share only one unchanged live Runtime, with independent Release mutable owners and original threads. Baseline255 positive fixture provides size headroom; frozen262 remains historical regression evidence.",
+      "action": "MB4/REQ256 deferred actual concurrent release admission, source/build prerequisite only. Use a fresh dedicated native QA fixture based on immutable255 positive/image/independent-child baseline, not enlarging near-cap261 or changing product51/SDK. Two independent StorageRelease owners on two original native threads borrow one stable admitted Runtime and original directory/SID, with no parent mutation/close until both child closes and threads retire. Inspected Runtime.record/Identity.receipt_data getters use local data and cursor-free object metadata; each Release has its own mutable buffers/native slots. Six private unnamed noninheritable events: two ready, one start, two attempted, one release. Original coordinator starts both only after ready2, then holds any successful file owner until both open attempts are observed; exactly one open0 and one sharing32/c0000043 in either order. Winner verifies actual DPAPI/canonical full ReleaseBindingData equals the original written expected record; loser performs zero data/crypto. Each records exact outcome/error/native status/thread-process queries/SD/read/crypto/handle/close/no-write counts. Actual64-bit original thread HANDLE waits/exits and eight native handle closes (two threads/six events) precede parent Runtime close; use one aggregate5000ms deadline, no forced thread termination or savedPID/thread adoption. Every original API output has preowned once-consumed slots; uncertain child/close retains events/Runtime/directory and blocks ordinary proof/cleanup. A separate72DWORD/288-byte tail follows the unchanged1000-byte positive baseline at1288/version10: two22DWORD child rows,12 runtime facts and16 coordinator facts. New service263/t263-store/protectedQA263 namespace and audited backup actorSID only. Keep inherited positive/image/14denial/independent-child checks. Historical262 twentycase/leaf evidence stays frozen, not falsely claimed rerun by this focused fixture. Same262144/image, pinned compiler/SDK/staticCRT/W4WX/C++20/QA-onlyO1; original actor limits remain for later execution. Source/build only now; actual synchronized contention/strict decoder/originalSCMchildJobspinsguards next264. Concurrent create, arbitrary scheduler fairness, mutation/fault/crash/initializer/fullclient/CI remain open. No remote activation, runtime install or oldUNKNOWN reuse.",
+      "plan_revision": 1274,
+      "event_sequence": 4578,
+      "recorded_at_utc": "2026-12-17T05:23:24+00:00"
     }
   ],
   "scope_override_records": [
@@ -40451,7 +40596,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1274-20261217051141",
+  "visible_output_id": "continuous-hardening-visible-r1278-20261217052414",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -44722,6 +44867,20 @@
       "at_utc": "2026-12-17T05:11:41+00:00",
       "assistant_body_sha256": "559ce8e4ea0f34bd38f1dd7f3c338ca54c83bbda0d5df8c7fb65816fdee283ac",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1278-20261217052414",
+      "task_id": "TASK-263",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1278-20261217052332",
+      "exploration_output_id": "continuous-hardening-explore-r1278-20261217052332",
+      "plan_revision": 1278,
+      "event_sequence": 4584,
+      "at_utc": "2026-12-17T05:24:14+00:00",
+      "assistant_body_sha256": "bd310ca07ca53edb80692c8b3384285fc77c88a4a46d6b8ba7adcc1ac4d6aac2",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -45029,9 +45188,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T05:10:55+00:00",
-  "master_backlog_plan_revision": 1274,
-  "master_backlog_event_sequence": 4565,
+  "master_backlog_synced_at_utc": "2026-12-17T05:23:29+00:00",
+  "master_backlog_plan_revision": 1278,
+  "master_backlog_event_sequence": 4579,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -48399,6 +48558,28 @@
         "REQ-257"
       ],
       "plan_revision": 1274
+    },
+    {
+      "timestamp_utc": "2026-12-17T05:23:25+00:00",
+      "id": "D-263-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "MB4/REQ256 deferred actual concurrent release admission, source/build prerequisite only. Use a fresh dedicated native QA fixture based on immutable255 positive/image/independent-child baseline, not enlarging near-cap261 or changing product51/SDK. Two independent StorageRelease owners on two original native threads borrow one stable admitted Runtime and original directory/SID, with no parent mutation/close until both child closes and threads retire. Inspected Runtime.record/Identity.receipt_data getters use local data and cursor-free object metadata; each Release has its own mutable buffers/native slots. Six private unnamed noninheritable events: two ready, one start, two attempted, one release. Original coordinator starts both only after ready2, then holds any successful file owner until both open attempts are observed; exactly one open0 and one sharing32/c0000043 in either order. Winner verifies actual DPAPI/canonical full ReleaseBindingData equals the original written expected record; loser performs zero data/crypto. Each records exact outcome/error/native status/thread-process queries/SD/read/crypto/handle/close/no-write counts. Actual64-bit original thread HANDLE waits/exits and eight native handle closes (two threads/six events) precede parent Runtime close; use one aggregate5000ms deadline, no forced thread termination or savedPID/thread adoption. Every original API output has preowned once-consumed slots; uncertain child/close retains events/Runtime/directory and blocks ordinary proof/cleanup. A separate72DWORD/288-byte tail follows the unchanged1000-byte positive baseline at1288/version10: two22DWORD child rows,12 runtime facts and16 coordinator facts. New service263/t263-store/protectedQA263 namespace and audited backup actorSID only. Keep inherited positive/image/14denial/independent-child checks. Historical262 twentycase/leaf evidence stays frozen, not falsely claimed rerun by this focused fixture. Same262144/image, pinned compiler/SDK/staticCRT/W4WX/C++20/QA-onlyO1; original actor limits remain for later execution. Source/build only now; actual synchronized contention/strict decoder/originalSCMchildJobspinsguards next264. Concurrent create, arbitrary scheduler fairness, mutation/fault/crash/initializer/fullclient/CI remain open. No remote activation, runtime install or oldUNKNOWN reuse. Real contention means both original threads publish their one attempt before either file owner is released; it does not claim same-cycle instructions or a fairness guarantee. Expected read winner row includes threadqueries2/process1/fileacquire1/reads2/crypto1/free1/SD2/free2/handles2; loser thread1/process1/file1/read0/crypto0/SD1/free1/handles1. Both primarySystem/no-write/knownclosed. Shared Runtime close exact descriptor3/free3/zero token closes/state and receipt crypto/free/handle1 each, matching immutable255 independent-reader actual/source pattern. No branch may accept another error just to complete a race.",
+      "covers": [
+        "REQ-258"
+      ],
+      "plan_revision": 1275
+    },
+    {
+      "timestamp_utc": "2026-12-17T05:37:12+00:00",
+      "id": "I-263-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: avoid growing near-cap261; a focused255 positive baseline keeps accepted262 historical cases separate. Directly embedding initialized large Runtime/Release owners inflates PE .data: first strict compile0 but cap319488 fails, original cohort lroet_c6 retained. Preallocate the complete retained State before first native API, following existing QA owner pattern; final1z49h8fd249856 passes cap. Pinned linker shows .data raw19800hex to8600hex; no oracle/buffer/warning/cap relaxation. Actor also compares exact race tail across ready/done. First formatter completion was collected after other checks/build had begun; preserve chronology, all originals now observed, final formatter completed before finalbuild and exact finalsource/copy/hash checks pass. Use one call/dependency at a time when a tool yields; no installed skill change justified.",
+      "covers": [
+        "REQ-258"
+      ],
+      "plan_revision": 1278
     }
   ],
   "pending_plan_update_sections": [],
@@ -48936,8 +49117,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "64cd99ee3db05a1b5e5d5dcbceb4a2d2d99428c99c8472ed83ae141b4cb065a4",
-  "ready_task_output_plan_fingerprint": "64cd99ee3db05a1b5e5d5dcbceb4a2d2d99428c99c8472ed83ae141b4cb065a4",
+  "exploration_output_plan_fingerprint": "8beb264acca6d4ff018dc5c51915f550f64266bda931c39e94ce34cca34c93b0",
+  "ready_task_output_plan_fingerprint": "8beb264acca6d4ff018dc5c51915f550f64266bda931c39e94ce34cca34c93b0",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

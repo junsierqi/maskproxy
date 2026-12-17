@@ -2049,3 +2049,73 @@ Ordinary-user identity, simultaneous admission/create races, write/flush/close
 faults, rollback/crash/initializer/runtime/IPC/packaging/fullclients and remote CI
 remain open. Trusted QA seed/OS metadata limits persist. Old256 failure and all
 primary/64fd/older UNKNOWN scopes remain protected without adoption or cleanup.
+
+## TASK263 synchronized release admission fixture source and build
+
+REQ258 continues the actual race work deferred by REQ256. Two independent
+StorageRelease owners on two original native threads borrow one admitted Runtime
+and original directory/SID. Runtime remains unchanged and alive throughout both
+children: inspected const getters use local copies/cursor-free object metadata;
+each Release has its own buffers, token/SD/file/output slots and close state.
+Two independent runtimes would risk testing an earlier state/receipt collision,
+and sharing one mutable Release would be invalid. This scope tests existing-only
+release admission; concurrent create is still separate.
+
+Six private unnamed noninheritable events provide ready0/ready1/start/attempt0/
+attempt1/release phases. Main starts after both ready events and releases file
+owners only after both open attempts are observed. Exactly one open0 and one
+sharing32/native0xc0000043 is required, in either row order. Winner verifies DPAPI
+and the complete canonical record against the freshly written expected binding;
+loser must perform zero data reads/crypto. Both close known original children.
+Each22-word row records actual outcome, error/status, token/SD/read/crypto/handle
+counts, no-write flags and close result. The12-word parent and16-word coordinator
+records include observed original thread waits/exits, two thread/six event closes,
+parent liveness and child-before-parent closure. New72DWORD/288-byte tail follows
+the old1000-byte positive baseline, giving1288/version10. Actor validates every
+field and exact unchanged race tail across ready/done.
+
+One aggregate5000ms deadline governs waits and the final elapsed check. It cannot
+preempt an arbitrarily stalled synchronous OS call; later actual outer-coordinator
+bounds and honest UNKNOWN handling remain mandatory. No forced thread termination,
+saved identifier adoption or native close retry exists. Abort signals retain their
+actual result/error and never imply successful retirement. Worker mutable data is
+read only after known original thread exit. All eight native handles close before
+the Runtime; uncertain children/close retain the whole owner and block ordinary
+proof/cleanup/SCM status. This also respects the
+[wait-handle lifetime contract](https://learn.microsoft.com/windows/win32/api/synchapi/nf-synchapi-waitforsingleobject).
+Windows synchronization functions provide the required
+[memory ordering](https://learn.microsoft.com/en-gb/windows/win32/sync/synchronization-and-multiprocessor-issues).
+
+The dedicated fixture reuses immutable255 positive/image/independent-child source
+to retain size headroom. Its positive cases and14 actor denials remain; historical
+262 twentycase/leaf evidence is unchanged and is not claimed rerun by this fixture.
+Only new service263/t263-store/protectedQA263 and the audited backup actor SID are
+compiled. Product51,13 product translation units/26 compiled inputs and SDK remain
+byte-exact. Five QA units alone retain O1; static CRT/C++20/W4WX and original pinned
+MSVC14.36.32532/SDK22621/per-image262144 caps are unchanged.
+
+Final build1z49h8fd succeeds with actor170496/storage249856. Its exclusive
+task263-race-build.json, executed builder,12 native inputs, copied26 product inputs,
+image/import hashes and static1288/288/88-byte layout assertions match exactly.
+Ruff/clang-format19.1.5 and same-agent source/ownership review pass. Four inherited
+child/image modules match declared identifier/format changes; actor comparison
+retains every original check plus the new tail logic. Old255/261/262 and Desktop
+baseline remain unchanged. No matching own-namespace compiler/build peer appears
+in the bounded read-only snapshot; this is not PID ownership/cleanup authority.
+
+First build lroet_c6 compiles0 but fails the original cap at319488 storage bytes;
+its source/binaries/logs remain and no success receipt is created. Complete large
+Runtime/Release owners with nonzero initializers inflated static initialized data.
+Moving their whole preowned State allocation before the first native API follows
+the existing retained-owner pattern. Pinned linker header evidence shows .data raw
+size dropping from0x19800 to0x8600. No check, buffer, warning or cap is relaxed.
+The formatter completion in that first local build sequence was collected after
+other checks started; all originals are now observed and final exact build bytes
+were separately verified. Final formatting completed before its build started.
+
+This checkpoint accepts source/build only. No new native race fixture has run;
+REQ258 remains partial. TASK264 must independently decode actual1288/version10
+rows, verify both physical attempt phases and original service/process/thread/
+child/Job/pin/guard retirement in a fresh cohort. Controlled two-thread contention
+does not establish same-cycle execution, fairness, create races or stress capacity.
+All old failures/UNKNOWN, trusted-seed limits and fault/full-client gates persist.
