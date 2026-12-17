@@ -2267,3 +2267,79 @@ capability. Assess clean isolation on existing resources before asking for new
 hardware; do not reset/reboot/delete or overwrite protected old contexts.
 
 Evidence: private audit SHA256 92ca752b800b8bd57bde402f5be46f531f1560e4b6c6b6dafd5151630b09a8da; coordinator a0a90aa0023e7024d234545def516c8178f36e4bbb08f756c97b12f4b8bb5141; RUN e9c6a7de37f0bd337b60e4edca0f4bfa86de5d9daa021cb9033b2a1b0b9b0af4. Safe suite counts {"test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}.
+
+
+## TASK282 current installed Linux core-death recovery parity accepted
+
+REQ266 closes only the current dev23/SDK96 installed exact-owned core-death and
+negative recovery parity gap. Historical73 SDK41 stays historical;281 normal
+acceptance is distinct. Two new private QA files reuse unchanged73 fault and55
+independent audit assertions, updating only provenance41→96/207→262/dev2→dev23,
+selected actions/stage/manifest and explicit approved runtime-parent path for the
+new /data stage. No product, source256, SDK96, package98, selected142, native54,
+core/helper, accounting limit, cleanup rule or old evidence changed.
+
+Source-only15 methods/139 negatives, full old fault/audit AST projections, original
+281 role/closure/cap/origin regressions, Ruff and format pass. Initial local wrapper
+mistook the frozen281 CRLF boundary for LF; it stopped before remote execution.
+Fresh282 explicitly matches CRLF without changing281 or weakening native assertions;
+initial lint findings also corrected before actual execution. These source models
+are labeled projections of old observed receipts, never current native acceptance.
+Readonly exact root-controlled665 tool qualification is separate from product6aad;
+original qualification/capacity/SETUP RPCs0/closed precede native effects. Capacity
+keeps the256MiB floor on actual owned /data scratch, not unrelated historical /opt
+stage storage; no cache/global environment/package/service update or cleanup ran.
+Local package MD5 correspondence is not authentication/vulnerability clearance,
+and root-controlled Linux pathname execution is not immutable-FD execution.
+
+Actual cohort09c9ed19efbf completes both original file crash-recovery and service
+resolved-crash targets: each75seconds/38sent/38received under150ms, followed by
+original identity-checked core termination. Each original normal suite has only
+the expected exit1-versus130 assertion; injected exit1 is never accepted as normal.
+Both installed client provenance receipts have postchecktrue, acceptedfalse/result1;
+five installed recovery receipts have current96 SDK/262 members/dev23 exact
+Python/prefix/catalog/origin postchecks. Two wrong-context refusals preserve pending
+state; dirty-file recovery refuses, then source-fixture restoration of its exact
+owned state permits explicit file recovery. Service uncertain-writer recovery
+refuses with session_dns_retirement_uncertain and retains pending1, not restoration.
+File restoration remains source-fixture behavior, not a product OS reset feature.
+
+Retained original55 read-only audit independently checks source bytes,38 unique
+raw timestamps per case, SQL account/events/escrow, original parent/namespace
+emptiness and pin retirement, raw equal21525-byte mount snapshots, inner/outside
+host preservation, resolver owner/PID namespace/bus retirement, source-stage
+process absence, clear canonical journal and unchanged core/helper hashes. File
+private pending count0 and service1 are the exact expected conservative outcomes;
+the service private view retires with its original owned parent, no global or old
+pending record is cleared. All original coordinators including local process0/
+closed, remote RUN0/channelclosed; stderr empty. Required original logs, raw
+packet/DNS/host/identity/namespace/SQLite/parent results were read back with hashes.
+Running-time identity files are provenance, not final retirement receipts; original
+owner/namespace scans and native cleanup supply retirement, without saved-PID adoption.
+
+Separate local raw recomputation matches accounts/events file6012upload/6028download,
+service6023/6039, exactly38*156 plus respective observed DNS bytes. Unconfirmed,
+reserved and active lease count/amount are zero; database integrity checks pass.
+Raw timestamp maximum RTT is1.756546ms/file and1.900339ms/service. Final installed
+and source snapshots remain exact. This is finite same-agent reviewed evidence,
+not arbitrary-network continuity, independent reviewer or production security proof.
+All prior280 failure,281 acceptance and Windows UNKNOWN remain untouched.
+
+The user asked why work stopped and reported a platform content-unavailable notice.
+Ending the prior turn after a side question was an execution mistake, not a user
+pause or completed requirement. Work resumed without new authorization. The
+reported platform notice does not establish a product/test failure or policy
+violation; internal cause remains unverified. Official guidance was checked, no
+Daybreak approval claimed or safeguards bypassed. At that question's arrival,
+local preflight had passed and no remote test had started; this single actual
+cohort was launched only after its original preflight exit0 was collected.
+
+Current96 Linux normal and scoped fault parity now have separate receipts.
+Full Windows trusted caller/installer/IPC/network recovery, physical switch/
+reboot, native distribution and fullMB4 remain open; MB5..9 remain pending.
+Continue one scoped item at a time after commit/push. Existing Windows fullOS
+clean isolation depends on available host/template/storage information; primary
+has running HyperV/empty inventory but limited disk space, no default requirement
+for another physical server and no oldUNKNOWN cleanup/reset/reboot authorization.
+
+Private evidence fingerprints: {"audit_sha256": "0077c90e8c90e2690c6490e556c4170e02d2f8826045f4a66d69dc161082f587", "coordinator_sha256": "baea046bca903aaf1e2f11d70676dba235353d387453aa14a4805d0dc4dae208", "independent_original_audit_sha256": "451189de9859234e7c5ed922c645c84b365fb60d41f123aff2eb90a94998d39f", "independent_review_sha256": "7b6ee1b42359077f54b6248876433e4abdcb0f8341ba6b13faaa98a5cae17e30", "run_seconds": 209.40833900001599, "run_sha256": "56ea4defd3c8e5419948cdffb2c25cb1b795880df745db1201ece5a242c55792", "safe_suites": {"test_desktop_crash": 13, "test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}}.

@@ -1278390,6 +1278390,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278442,30 +1278443,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger:280 tooling preflight refused without creating stage; source/app role mismatch diagnosed read-only.
+- Trigger: Current installed96 normal passed281; historical core-death acceptance73 covers41, not96. User asks resume continuous development after side-question stop.
 - Constraints:
-  - Preserve frozen280/productPython6aad/SDK96/98/142/54/oldUNKNOWN; no globalenv/package/runtime update or guard relaxation.
+  - Preserve product/frozen73/55/281/current256/96/98/142/54/oldUNKNOWN, no new policy or weakened assertions.
 - Planned Scope:
-  - Required Now: Two freshQA/three docs; readonly typed role qualification then unchanged isolated current96 normal matrix/readback.
-  - Deferred: Windows clean isolation, physicalA-B-A/crash/reboot/installer/recovery/fullMB4.
-  - What READY Will Cover: Explicit role-specific QA tooling context and finite Linux normal acceptance only.
+  - Required Now: Two fresh QA/three docs; current installed96 unchanged two fault targets/five recovery workers and independent raw audit.
+  - Deferred: Windows clean fullOS context, physical switch/reboot/installer/fullMB4 and MB5..9.
+  - What READY Will Cover: Exact current-version Linux core-death/recovery parity only.
 - Options Considered:
-  - Remove toolhash or use PATH: loses explicit context.
-  - Replace frozen product interpreter/globalenv: unnecessary unrelated changes.
-  - Verify root-owned current665 toolrole separately from immutable-reference installed6aad role, qualify before stage.
+  - Treat normal281 or historical41 as current recovery proof: unsupported.
+  - Invent repair or change service pending to restored: violates actual evidence and existing conservative policy.
+  - Reuse unchanged fault/audit assertions with explicit current96 origins and qualified tooling.
 - Decision:
-  - Chosen option: Exact typed current-tool qualification before SETUP, repeated checks and separate product pin.
-  - Decision reason: Corrects evidenced QA role confusion with no product/system change or weaker runtime gate.
-  - Rejected options: Hash bypass, silent oldinstall/PATH fallback, product mutation or extra hardware request.
-  - Unverified items: Toolqualification/fullnormal actual outcomes pending; local pkgMD5 is not authentication/securityclearance.
+  - Chosen option: Run current96 two fault targets with original strict failure/recovery/packet/ledger/origin/ownership audits.
+  - Decision reason: Closes a real current-version acceptance gap without product or runtime changes.
+  - Rejected options: Old-version substitution, speculative repair, source SDK fallback, relaxed cleanup or service restoration claim.
+  - Unverified items: Actual current fault results pending, no reboot/Windows/fullMB4 proof.
   - Decision adequacy:
-    - Alternatives checked:280 originalfailure/no-stage/read-only canonical hash/permissions/package metadata and unchanged installed6aad.
-    - Why selected path is better under current constraints: Existing trusted-host resources suffice for explicit separate roles without installation or privilege changes.
-    - Not-proven-optimal boundary: Root-controlled pathname execution not immutableFD, trustedhost/stdlib remain assumptions; no fullsecurity claim.
+    - Alternatives checked: Historical73 actual strict diagnostic, current281 receipt, generic installed workers/current source and original55 independent audit inspected.
+    - Why selected path is better under current constraints: Existing approved Linux context can execute required same-version negative recovery behavior independently of Windows blocked roots.
+    - Not-proven-optimal boundary: Same-agent review, trusted root/mutable pathname and source-fixture restoration explicit; finite sequence not universal network proof.
 - Verification Plan:
-  - source-only: Role schema wrongvalue/type/source/AST regressions and original37 closure/cap/origin negatives, exact256/96/98/142/54/frozen280/Ruff.
-  - fixture-only: Readonly qualifying RPC before SETUP, then original two-case75s38packet150ms/native graph/ledger/host/installed-origin and independent readback, all original coordinators observed.
-- Required User Input: none; existing authorized Linux server and host-role metadata suffice. Windows isolation assessed separately, no blanket server request.
+  - source-only: Frozen73/55/281/input256/96/98/142/54, exact transformed AST, role/provenance/negative models and Ruff/format.
+  - fixture-only: Original two core-death matrices/five installed recoveries/raw packet-SQL/parent-host-namespace/installed-origin checks, original coordinators closed or boundedUNKNOWN.
+- Required User Input: none for Linux acceptance, existing authorized context; Windows isolation remains separate.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279396,6 +1279397,8 @@ REQ-263 TASK279 local oracle repair: exactly two reads from actual278/source; pr
 | REQ-265 | MB4 current installed96 Linux fullnormal parity | Unchanged file/service native assertions and installed origin bytes | No old41/component15 as full success | QA only | Approved96/cc3-c671 contexts | Original graph/cleanup/UNKNOWN | Existing75s38packet150ms/256 caps | No SDK/runtime fallback | Independent ledger/original receipts | No credentials | Exact256/96/98/142/54 | Two normal cases only | source-only;fixture-only |
 
 REQ-265 TASK281 extension: qualify current tool665 before fresh stage, retain independent product6aad/context and all original normal assertions; no tool bypass or system mutation.
+
+| REQ-266 | MB4 current installed96 Linux fault parity | Exact core death after38/38 then5 installed recovery receipts | No normal acceptance from exit1, no service pending clear or old41/source fallback | Existing strict73/55 and current281 context | No product state/schema change | Existing original parent/namespace/core proofs | Fixed256/byte/time caps | No user flow change | File source-fixture restore only; service uncertainty pending | stdin credentials/private artifacts | Source AST/negative models/rawSQL and originals | Windows/reboot/fullMB4 not covered | source-only;fixture-only |
 ## Design
 
 
@@ -1279745,6 +1279748,8 @@ Fresh local-only correction of REQ263 fixture read-count oracle after actual278 
 MB4 current dev23 SDK96 installed Linux full normal parity, not a new feature or confirmed product defect. Windows REQ263 actual acceptance remains blocked by protected UNKNOWN/freshcontext request; TASK279 local repair closed/pushedba3e5e3. Read full72/73 normal-fault evidence, current209 installed96 Linux15 component modes, generic InstalledClient/fullparent/routed code and read-only99 survey; historical fullnormal covers SDK41, current96 has no fullnormal receipt. Reuse unchanged strict file and service normal targets with separately approved cc3/d51 and c671/2bf runtimes; no SDK/product/runtime/accounting edits or fallback. Existing root-owned dev23 installed prefix/regular Python hash6aad and SDK96/package98 frozen wheel/catalog verified before/after; source manager/profile generation/observers remain explicit fixtures. New exclusive root0700 stage on existing /data scratch, no mount/cache/service changes. Derive immutable206-entry accepted72 source manifest with current96 SDK and current reviewed helpers; remove exactly five Windows-only standalone test/fixture inputs unused by Linux three-suite/native closure, add55 SDK inputs, yielding256 without increasing existing256/1MiB-file/16MiB-app/64MiB-total limits. All15 backend/six dependency inputs and pinned node4b987 remain byteexact; all96 SDK/package98/source142/currentnative54/oldcontexts preserved. Fresh source models validate exact input inventory, exclusion closure/no dropped Linux assertions, version/count/currentinstalled origin/caps and mutable drift refusal before target. Actual99 runs only filehealthy/servicehealthy in fresh owned parent/net/mount/PID isolation, preserved original75s38packet150ms/real DNS/IPv6 rejection/reauth1CID2KIDs/exact independent escrow/normal core0-before-close/route-resolver/parent-outside preservation and native graph retirement. Source InstalledClient compares whole96 SDK/dependency members and loaded module origins, no source SDK execution. Keep original coordinator/children/guardian/service/peers/cleanup/protected checks observed with <=30s polls/<=60s updates; timeout or missing proof retains owned UNKNOWN without savedPID adoption or cleanup retry. Save independent original results/packets/ledger/namespace/installed proof readback. No Windows replay, physical A-B-A, new boot/crash/recovery, initializer/fullMB4/MB5/CI acceptance. Sequential cases stop on failure, preserve all failures/unchanged assertions. Review/checkpoint/commit/push truthful finite outcome.
 
 Continue REQ265 current installed96 Linux normal parity after280 stopped before stage creation. Derive fresh281 QA only; preserve executed280. Qualify QA tooling explicitly: current root-owned canonical /usr/bin/python3.12 SHA665275d9/8014048 bytes/version3.12.3, protected canonical manager prefix and ancestors, local python3.12-minimal3.12.3-1ubuntu0.19 metadata/sums correspondence; record that localMD5 is not authentication or vulnerability clearance. A readonly qualification RPC must return an exact typed role record before SETUP; repeat checks before SETUP/RUN. Product installed Python remains separate regular6aadb2fd/8025024, SDK96/versiondev23/members262/catalog unchanged. No guard removal, PATH/old-install fallback, package/runtime/system update or global change. Reuse exact source256/all96/selected142/package98/native54 and unchanged80 native assertions, approved file/service cores and isolated /data stages. Models cover role confusion/wrong digest/version/UID/metadata/types, previous37 source/origin/cap negatives and full original native AST. Run fresh two normal cases with original75s38packet150ms/DNS/IPv6/reauth/accounting/core0/whole original graph/host/installed-origin and independent raw readback; finite original monitoring and preserved failures mandatory. Windows hosts remain available for nonconflicting work; no extra server requirement or oldUNKNOWN cleanup consent inferred. No product edits/fullMB4/crash/Windows acceptance.
+
+MB4 current dev23 SDK96 installed Linux exact-owned core-death/recovery parity, not new product behavior or a presumed defect. Historical73 accepted dev2/SDK41 fault targets only;281 current96 normal passed but current crash/recovery origin receipts absent. Fresh twoQA/three docs, no product/source256/SDK96/package98/selected142/native54/runtime/accounting changes. Reuse pinned281 role-qualified root665 tooling separate installed6aad and exact current96/262/catalog gates, exclusive root0700/data stage. Derive old73 exact file crash-recovery and service resolved-crash assertions with only current SDK41-to96/member207-to262/dev2-to23 provenance constants; original core pidfd identity injection after75s38packet150ms, single expected normal-exit1-versus130 failure, five installed recovery workers, wrong-context and dirty-file refusal, exact owned source-fixture restoration then file recovery, service uncertainty stays pending. All original55 independent raw packet/SQL/escrow/namespace/host/resolver/canonical-pending audit assertions retained; only stage/manifest/selected actions and explicit approved runtime parent path adapted to /data stage. Source/model equivalence/provenance/type/cap negative checks before actual, original RPC/parent/core/namespace/peer/cleanup/protected checks continuously observed or bounded UNKNOWN. Read back raw outcomes/packets/DNS/DB/parent/host/source receipts, final installed verification. Stop on failure, preserve historical73/280/281/WindowsUNKNOWN; no savedPID adoption/cleanup retry/globalservice/reset/new hardware assumption. Result is only finite installed96 crash/recovery parity; file restoration remains fixture, service refused/pending not restored, no physical reboot/Windows/fullMB4/MB5 acceptance. Complete scoped review/checkpoint/commit/push then next unresolved item; do not stop after answering a side question.
 ## Implementation Plan
 
 
@@ -1339766,3 +1339771,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Typed role/closure/cap/origin/AST models, source256/SDK96/98/142/54/280 frozen/Ruff.
 - fixture-only: Original qualifying RPC then two installed96 fullnormal targets/native graphs/packets/ledger/cleanup/host and original coordinators observed.
+
+### TASK-282: Verify current installed Linux core-death recovery parity
+Covers: REQ-266
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task282_linux_installed_fault.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task282_linux_installed_fault_models.py
+- docs/device-client.md
+- docs/development.md
+- docs/desktop-package-dev23.md
+Execution Details:
+- MB4 current dev23 SDK96 installed Linux exact-owned core-death/recovery parity, not new product behavior or a presumed defect. Historical73 accepted dev2/SDK41 fault targets only;281 current96 normal passed but current crash/recovery origin receipts absent. Fresh twoQA/three docs, no product/source256/SDK96/package98/selected142/native54/runtime/accounting changes. Reuse pinned281 role-qualified root665 tooling separate installed6aad and exact current96/262/catalog gates, exclusive root0700/data stage. Derive old73 exact file crash-recovery and service resolved-crash assertions with only current SDK41-to96/member207-to262/dev2-to23 provenance constants; original core pidfd identity injection after75s38packet150ms, single expected normal-exit1-versus130 failure, five installed recovery workers, wrong-context and dirty-file refusal, exact owned source-fixture restoration then file recovery, service uncertainty stays pending. All original55 independent raw packet/SQL/escrow/namespace/host/resolver/canonical-pending audit assertions retained; only stage/manifest/selected actions and explicit approved runtime parent path adapted to /data stage. Source/model equivalence/provenance/type/cap negative checks before actual, original RPC/parent/core/namespace/peer/cleanup/protected checks continuously observed or bounded UNKNOWN. Read back raw outcomes/packets/DNS/DB/parent/host/source receipts, final installed verification. Stop on failure, preserve historical73/280/281/WindowsUNKNOWN; no savedPID adoption/cleanup retry/globalservice/reset/new hardware assumption. Result is only finite installed96 crash/recovery parity; file restoration remains fixture, service refused/pending not restored, no physical reboot/Windows/fullMB4/MB5 acceptance. Complete scoped review/checkpoint/commit/push then next unresolved item; do not stop after answering a side question.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify actual historical73/strict55 audit and current281/96 installed normal source; reuse original core identity/negative recovery/state/finance assertions.
+- Assumption Handling: Verify current96 full origin/member/context checks, fixture-only file restoration, pending service not restored; root/pathname trusted and model-only not actual evidence.
+- Scope Boundary: Verify TASK-282 REQ-266 twoQA/three docs only; frozen73/55/281/current256/96/98/142/54/cores/WindowsUNKNOWN unchanged.
+- Real Path / Mock Policy: Test actual approved installed96 SDK client plus five installed recover-only workers; source observers/profile setup/file restoration explicitly fixture, no source SDK product fallback.
+- Regression Surface: Test exact old fault/audit AST changes limited provenance/stage/action/runtime-parent parameters; negative role/proof/outcome/closure/caps then actual original two targets/independent raw readback.
+- Security/Safety Notes: Verify original coordinator/children/core/namespace/peer/cleanup/host results bounded; no savedPID adoption/retry, stdincredentials/knownhostkeys/exclusive root700 stage, preserve old failures.
+- Shortcut Risk Check: Verify no assertion removal, count/cap/latency relaxation, product patch without evidence, normal receipt accepted from fault or service uncertainty erased; no newserver consent assumption.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract/exact current96 origin/fault/audit/raw packet-SQL and all original lifecycle receipts. Obvious better alternative to speculative changes is unchanged actual acceptance; continue next unresolved scope after commit.
+Done Criteria:
+- Exact source/model gates and two current96 original fault targets/five recoveries/raw independent lifecycle-accounting-host-origin audit pass or bounded failure recorded; scoped docs/review/commit/push, no fullMB4 claim.
+Planned Verification:
+- source-only: Exact frozen73/55/281/256/96/98/142/54/transformed AST/negative models/Ruff.
+- fixture-only: Original two fault targets/five installed recoveries/packet-SQL/host-parent-namespace/origin checks and bounded coordinators.

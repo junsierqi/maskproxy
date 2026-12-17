@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 existing-resource Windows clean isolation and remaining current installed recovery parity
-- Next gate: REQ265 current installed Linux normal parity accepted only
+- Current focus: MB4 trusted Windows owner integration/clean fullOS context and remaining device integration
+- Next gate: REQ266 current installed96 Linux scoped fault parity accepted
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-281 REQ-265 requirements/acceptance matrix/design/implementation plan after280partial515b9bc. Exact source failure diagnosedno-stage, readonly tool665/rootpkg metadata versus product6aad roles. Fresh2QA/3docs, typed readonly qualification beforeSETUP/repeated explicit version-canonicalpath-hash-owner checks; no product/globalenv/guard bypass. Current256/96/98/142/54/280 unchanged, original37 and newrole negatives/AST, actual unchanged2normalcases and independent original graph/packet-SQL/origin-host readbacks required. Existing3hosts usable, no extra server/reset/oldUNKNOWN adoption inferred. | REQ-265 |
-| Implementer | Implemented TASK-281 REQ-265 under READY_TASK_OUTPUT_ID continuous-hardening-r1346-20261217102808 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1346-20261217103212. Two fresh private QA/three docs only. Explicit root-controlled canonical tool665 exact3.12.3/8014048 separate from installed6aad/8025024, typed readonly qualification before SETUP and repeated checks before effects. Existing256/96/98/142/54/original native assertions/caps and approved cores unchanged. Actual original qualification/setup/run0closed/local0closed two normal targets complete; raw readback and private audit preserved. Old280 and WindowsUNKNOWN untouched. No product/globalenv changes/crash/fullMB4 claim. | REQ-265 |
-| Validator | Validated command/path TASK-281 REQ-265 source-only qa_task281_linux_installed_models.py10methods70negatives/exact256-all96/98/142/54/frozen280/original nativeAST/Ruffformat. fixture-only: original ee2c2e694cc5 qualification/setup/run0closed RUN218.641sec/local0closed, two installed96 healthy/resolved-healthy real normal paths38/38 each75sec150ms; actualDNS/IPv6reject/reauth/normalcore0/route-resolver/graph-parent-namespace-host preservation and96/262/catalog/origin postchecks pass. Independent raw sequences maxRTT2.091931/1.57885ms, SQLite integrity/events/account file6012/6028/service6023/6039 equal38*156+DNS, uncertainty/reserved/activecount-and-amount0; required raw files readback hashes and absent DBsidecars. Safe suites {"test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}. Running identity records not retirement receipts; original owners and namespace scan/pins establish close. Frozen product/old failures unchanged; source fixture/profile prep explicit, no Windows/crash/reboot/physical/fullMB4 acceptance. | REQ-265 |
-| Reviewer | Reviewed TASK-281 REQ-265 Implementation Quality Contract in same-agent review. Exact typed role/canonical root/version/size/hash/package correspondence separate app pin preserves security boundary; localMD5 not authentication/securityclearance, Linux mutablepath/rootTCB explicit. Obvious better alternative to guard removal/globalupgrade/productreplacement is verified separate tooling reference; implemented and observed qualification before exclusive stage. Original nativeAST unchanged and independent raw SQL/packets/host/origin/parent/coordinator evidence agrees two normal passes, no circular summary-only acceptance. Executed280/current96/98/142/54 and WindowsUNKNOWN preserved, no unnecessary product abstraction or newhardware assumption. Scheduling prelaunch completion collection late recorded with repeated remote exact prechecks, not concealed. Approve scoped REQ265 Linux normal acceptance/commit/push, carry crash/recovery/reboot/physical switch/Windows/fullMB4 and existing-resource isolation assessment. | REQ-265 |
+| Planner | Planned TASK-282 REQ-266 requirements/acceptance matrix/design/implementation quality contract after scoped281 normal7aa9a17 and Windows isolation5ca9422. Historical73 SDK41 not current96 fault proof; original exact55 audit/73 coredeath/currentsource workers inspected. Two freshQA/three docs, no product changes/current256-96-98-142-54 frozen. Exact provenance-only AST transformations and stage/core-parent adaptation; approved281 tool665/app6aad typedpreflight, two actual file-service fault targets/five installed recoveries/raw audit and original graph ownership observed. Preserve filefixture/servicepending boundary, all oldUNKNOWN, no newserver or cleanup assumption. User continuous work applies after sidequestion; no permission needed. | REQ-266 |
+| Implementer | Implemented TASK-282 REQ-266 under READY_TASK_OUTPUT_ID continuous-hardening-r1350-20261217121232 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1350-20261217121307. Two fresh privateQA/three docs. Reuse frozen73/55 fault/rawaudit and281 qualified role/context/source256; only current96/262/dev23 origins and owned/data/stage/manifest/actions/explicitruntimeparent adaptations. Typed fault outcomes reject normal acceptance from exit1 and wrong recovery outcomes. No product/runtime/accounting/cap/cleanup changes. Original09c9ed19efbf two fault targets/five installed recoveries/raw readback/finalsource and package proof complete, servicepending preserved. Previous turn interruption and reported UI banner distinguished from codefailure; no safeguard bypass or false completion. | REQ-266 |
+| Validator | Validated command/path TASK-282 REQ-266 source-only qa_task282_linux_installed_fault_models.py15methods139negatives/fullold73fault55auditAST/281roleclosurecaps/current256-96-98-142-54/frozen73-55-281/Ruffformat. fixture-only: original09c9ed19efbf qualification/capacity/setup/run0closed/local0closed stderrempty, two installed current96 coredeath clients38/38 each75sec150ms before exact pidfd injection, sole expected exit1vs130 failure; five installed recoveries with wrongcontext/dirtyfile refusal/sourcefixture restoration-finalfile recovery/serviceuncertainty pending1. Original55 independent audit raw SQL/38uniquetimestamps/zeroescrow/parentnamespace-empty/pins/host/rawmount21525/resolverPID-bus retirement/canonicalpending0/sourcebytes/runtime hashes pass; local independent copies integrity/accounts-events6012-6028/6023-6039/activecountamount0/maxRTT1.756546-1.900339ms and exact96/262 originpostchecks agree. Safe suites {"test_desktop_crash": 13, "test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}. File restoration fixture, service notrestored, no Windows/reboot/physical/fullMB4; no test left running. | REQ-266 |
+| Reviewer | Reviewed TASK-282 REQ-266 Implementation Quality Contract in same-agent review. Existing historical41 fault result cannot establish current96; current-version origin/five workers observed with unchanged exact original fault and raw audit AST. Obvious better alternative to speculative product patches or relaxing limits is actual same-version strict acceptance; implemented. Independent raw packet-SQL recomputation and original parent/core/namespace/peer/resolver/canonical/host/source/installed checks agree; running identity metadata not retirement authority. Exact665 tool versus6aad product and256MiB/data floor justified actual stage, no unrelatedglobal writes or auth/vuln guarantee. Preserve73/55/280/281/product256-96-98-142-54/WindowsUNKNOWN. Source-model failed boundary and side-question stop/UI notice honestly recorded; no complete service restore/fullMB4 claim. Approve scoped fault parity/commit/push and continue next existing MB4, pending existing-Windows clean context facts only. | REQ-266 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26167,4 +26167,91 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: I-282-2: Supplemental readonly all fixed-volume query on both Windows hosts: original channels0closed/local0closed, no changes. Primary fixed volumes C1470914560 bytes free and E8687284224 bytes free; backup C13642674176 bytes free. No clean guest/media/storage allocation is thereby approved or full service validation established. HyperV running/empty inventory makes existing primary a candidate, not ready full Windows context. Additional physical server not required by evidence; no unowned file cleanup/disk use/reset/reboot is inferred. Retain private bounded build/windows-storage-readonly-survey/result.json and original receipts. Continue other independent MB4 work while current Windows fixedroot acceptance awaits an isolated full Windows context.
 - Covers: REQ-263
+
+### 2026-12-17T12:12:24+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1346-20261217121224: new-related-scope TASK282 current installed Linux exact-owned core fault parity
+
+### 2026-12-17T12:12:24+00:00 - requirement-add
+
+- Detail: REQ-266: MB4 current dev23 SDK96 installed Linux exact-owned core-death/recovery parity, not new product behavior or a presumed defect. Historical73 accepted dev2/SDK41 fault targets only;281 current96 normal passed but current crash/recovery origin receipts absent. Fresh twoQA/three docs, no product/source256/SDK96/package98/selected142/native54/runtime/accounting changes. Reuse pinned281 role-qualified root665 tooling separate installed6aad and exact current96/262/catalog gates, exclusive root0700/data stage. Derive old73 exact file crash-recovery and service resolved-crash assertions with only current SDK41-to96/member207-to262/dev2-to23 provenance constants; original core pidfd identity injection after75s38packet150ms, single expected normal-exit1-versus130 failure, five installed recovery workers, wrong-context and dirty-file refusal, exact owned source-fixture restoration then file recovery, service uncertainty stays pending. All original55 independent raw packet/SQL/escrow/namespace/host/resolver/canonical-pending audit assertions retained; only stage/manifest/selected actions and explicit approved runtime parent path adapted to /data stage. Source/model equivalence/provenance/type/cap negative checks before actual, original RPC/parent/core/namespace/peer/cleanup/protected checks continuously observed or bounded UNKNOWN. Read back raw outcomes/packets/DNS/DB/parent/host/source receipts, final installed verification. Stop on failure, preserve historical73/280/281/WindowsUNKNOWN; no savedPID adoption/cleanup retry/globalservice/reset/new hardware assumption. Result is only finite installed96 crash/recovery parity; file restoration remains fixture, service refused/pending not restored, no physical reboot/Windows/fullMB4/MB5 acceptance. Complete scoped review/checkpoint/commit/push then next unresolved item; do not stop after answering a side question.
+- Covers: REQ-266
+
+### 2026-12-17T12:12:25+00:00 - record-D
+
+- Detail: D-282-1: MB4 current dev23 SDK96 installed Linux exact-owned core-death/recovery parity, not new product behavior or a presumed defect. Historical73 accepted dev2/SDK41 fault targets only;281 current96 normal passed but current crash/recovery origin receipts absent. Fresh twoQA/three docs, no product/source256/SDK96/package98/selected142/native54/runtime/accounting changes. Reuse pinned281 role-qualified root665 tooling separate installed6aad and exact current96/262/catalog gates, exclusive root0700/data stage. Derive old73 exact file crash-recovery and service resolved-crash assertions with only current SDK41-to96/member207-to262/dev2-to23 provenance constants; original core pidfd identity injection after75s38packet150ms, single expected normal-exit1-versus130 failure, five installed recovery workers, wrong-context and dirty-file refusal, exact owned source-fixture restoration then file recovery, service uncertainty stays pending. All original55 independent raw packet/SQL/escrow/namespace/host/resolver/canonical-pending audit assertions retained; only stage/manifest/selected actions and explicit approved runtime parent path adapted to /data stage. Source/model equivalence/provenance/type/cap negative checks before actual, original RPC/parent/core/namespace/peer/cleanup/protected checks continuously observed or bounded UNKNOWN. Read back raw outcomes/packets/DNS/DB/parent/host/source receipts, final installed verification. Stop on failure, preserve historical73/280/281/WindowsUNKNOWN; no savedPID adoption/cleanup retry/globalservice/reset/new hardware assumption. Result is only finite installed96 crash/recovery parity; file restoration remains fixture, service refused/pending not restored, no physical reboot/Windows/fullMB4/MB5 acceptance. Complete scoped review/checkpoint/commit/push then next unresolved item; do not stop after answering a side question. Alternatives: call normal281 complete crash proof; downgrade to historical41; create speculative recovery repair without actual defect. Choose current installed96 unchanged strict fault matrix/negative recovery and independent original raw audit. Fixture restored file state is not product OS restoration. No skill change authorized; execution interruption after side answer was an agent mistake, not user pause.
+- Covers: REQ-266
+
+### 2026-12-17T12:12:29+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T12:12:31+00:00 - role-planner
+
+- Detail: Planned TASK-282 REQ-266 requirements/acceptance matrix/design/implementation quality contract after scoped281 normal7aa9a17 and Windows isolation5ca9422. Historical73 SDK41 not current96 fault proof; original exact55 audit/73 coredeath/currentsource workers inspected. Two freshQA/three docs, no product changes/current256-96-98-142-54 frozen. Exact provenance-only AST transformations and stage/core-parent adaptation; approved281 tool665/app6aad typedpreflight, two actual file-service fault targets/five installed recoveries/raw audit and original graph ownership observed. Preserve filefixture/servicepending boundary, all oldUNKNOWN, no newserver or cleanup assumption. User continuous work applies after sidequestion; no permission needed.
+- Covers: REQ-266
+
+### 2026-12-17T12:12:33+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1350-20261217121232
+
+### 2026-12-17T12:12:34+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-282; ready_output=continuous-hardening-r1350-20261217121232
+
+### 2026-12-17T12:13:04+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1350-20261217121304 for TASK-282
+
+### 2026-12-17T12:13:05+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1350-20261217121305: agent owns TASK-282
+
+### 2026-12-17T12:13:07+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1350-20261217121307 for TASK-282
+
+### 2026-12-17T14:19:58+00:00 - record-I
+
+- Detail: I-282-3: User reiterated continuous development and asked whether completed/why stopped. Prior side-question final prematurely ended active work; not userpause or fullcompletion. Resumed282 without new approval. User also reported platform Thiscontentcantbeshown/Daybreak banner; internalcause unknown, official help20001326 says extra safeguards may delay/withhold output and banner alone not violation. Actual local tool results15models139negatives/prelaunch0closed, remote notstarted at question time. Continue authorized work without bypass; single actual282 launched after collected preflight0, no hidden failed remote or Daybreak approval claimed. Node inactivity reset reported code notexecuted, reinitialized then launchonce. New optional resource-info question asks existing Windows hypervisor/template location while Linux runs, no newserver demand or oldUNKNOWN cleanup.
+- Covers: REQ-266
+
+### 2026-12-17T14:19:58+00:00 - record-I
+
+- Detail: I-282-4: Initial source models14pass/1error caught LF-vs-CRLF wrapper boundary before any actual; fresh282 matches frozen281 CRLF explicitly, oldinputs unchanged, source15methods139negatives/Ruff/format then pass. Same256MiB available-capacity floor now applies actual owned/data stage filesystem, not historical unrelated/opt scratch; remote qualification/capacity/setup0closed. Current96 fault assertions and independent55 audit AST retain all statements with provenance/stage/action/runtimeparent substitutions only. Actual09c9ed19efbf two normal-exit expected fault diagnostics/five installed recoveries pass; serviceuncertainty pending1 notrestored, file restorefixture explicit. Raw audit/local recomputation/wholeoriginal graph agree, all product256/96/98/142/54/runtime/oldUNKNOWN unchanged.
+- Covers: REQ-266
+
+### 2026-12-17T14:19:59+00:00 - role-implementer
+
+- Detail: Implemented TASK-282 REQ-266 under READY_TASK_OUTPUT_ID continuous-hardening-r1350-20261217121232 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1350-20261217121307. Two fresh privateQA/three docs. Reuse frozen73/55 fault/rawaudit and281 qualified role/context/source256; only current96/262/dev23 origins and owned/data/stage/manifest/actions/explicitruntimeparent adaptations. Typed fault outcomes reject normal acceptance from exit1 and wrong recovery outcomes. No product/runtime/accounting/cap/cleanup changes. Original09c9ed19efbf two fault targets/five installed recoveries/raw readback/finalsource and package proof complete, servicepending preserved. Previous turn interruption and reported UI banner distinguished from codefailure; no safeguard bypass or false completion.
+- Covers: REQ-266
+
+### 2026-12-17T14:20:00+00:00 - role-validator
+
+- Detail: Validated command/path TASK-282 REQ-266 source-only qa_task282_linux_installed_fault_models.py15methods139negatives/fullold73fault55auditAST/281roleclosurecaps/current256-96-98-142-54/frozen73-55-281/Ruffformat. fixture-only: original09c9ed19efbf qualification/capacity/setup/run0closed/local0closed stderrempty, two installed current96 coredeath clients38/38 each75sec150ms before exact pidfd injection, sole expected exit1vs130 failure; five installed recoveries with wrongcontext/dirtyfile refusal/sourcefixture restoration-finalfile recovery/serviceuncertainty pending1. Original55 independent audit raw SQL/38uniquetimestamps/zeroescrow/parentnamespace-empty/pins/host/rawmount21525/resolverPID-bus retirement/canonicalpending0/sourcebytes/runtime hashes pass; local independent copies integrity/accounts-events6012-6028/6023-6039/activecountamount0/maxRTT1.756546-1.900339ms and exact96/262 originpostchecks agree. Safe suites {"test_desktop_crash": 13, "test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}. File restoration fixture, service notrestored, no Windows/reboot/physical/fullMB4; no test left running.
+- Covers: REQ-266
+
+### 2026-12-17T14:20:01+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-282 REQ-266 Implementation Quality Contract in same-agent review. Existing historical41 fault result cannot establish current96; current-version origin/five workers observed with unchanged exact original fault and raw audit AST. Obvious better alternative to speculative product patches or relaxing limits is actual same-version strict acceptance; implemented. Independent raw packet-SQL recomputation and original parent/core/namespace/peer/resolver/canonical/host/source/installed checks agree; running identity metadata not retirement authority. Exact665 tool versus6aad product and256MiB/data floor justified actual stage, no unrelatedglobal writes or auth/vuln guarantee. Preserve73/55/280/281/product256-96-98-142-54/WindowsUNKNOWN. Source-model failed boundary and side-question stop/UI notice honestly recorded; no complete service restore/fullMB4 claim. Approve scoped fault parity/commit/push and continue next existing MB4, pending existing-Windows clean context facts only.
+- Covers: REQ-266
+
+## TASK282 current installed Linux core-death recovery parity accepted (gate: pass)
+
+- Timestamp: 2026-12-17T14:20:02+00:00
+- Delivered: Fresh current96 two fault targets/five installed recovery receipts with original raw audit and scoped docs; no product changes
+- Verified: source-only: 15methods139negatives/old73fault55auditAST/281roleclosurecaps/frozen256-96-98-142-54/Ruff. fixture-only: originalqualification-capacity-setup-run-local0closed/two38of38beforecoredeath/soleexpectedexit1vs130/fiveinstalledrecoveries/rawSQLevents6012-6028and6023-6039/zeroescrow/parentnamespace-host-canonical-origin preserved. File restorefixture, servicepending1 notrestored; no Windows/reboot/physical/fullMB4.
+- Next: Commit/push scoped TASK282 then continue earliest unresolved MB4 rather than end on side question. Windows REQ263 next actual awaits clean fullOS context; requested existing hypervisor/clean template location while Linux ran, not morephysicalservers or delete/reset/reboot consent. Inspect current trusted caller/initializer/recovery design and ledger for independent authorized next component or acceptance without inventing defects or reusing UNKNOWN. Preserve historical failures and all current frozen contexts. MB5..9 pending until confirmed MB4 completes.
+- Covers: REQ-266
+
+### Verification - TASK282 current installed Linux core-death recovery parity accepted (gate: pass)
+
+- Timestamp: 2026-12-17T14:20:02+00:00
+- Verified: source-only: 15methods139negatives/old73fault55auditAST/281roleclosurecaps/frozen256-96-98-142-54/Ruff. fixture-only: originalqualification-capacity-setup-run-local0closed/two38of38beforecoredeath/soleexpectedexit1vs130/fiveinstalledrecoveries/rawSQLevents6012-6028and6023-6039/zeroescrow/parentnamespace-host-canonical-origin preserved. File restorefixture, servicepending1 notrestored; no Windows/reboot/physical/fullMB4.
+- Covers: REQ-266
+
+### 2026-12-17T14:20:02+00:00 - checkpoint
+
+- Detail: TASK282 current installed Linux core-death recovery parity accepted: Fresh current96 two fault targets/five installed recovery receipts with original raw audit and scoped docs; no product changes; verified: source-only: 15methods139negatives/old73fault55auditAST/281roleclosurecaps/frozen256-96-98-142-54/Ruff. fixture-only: originalqualification-capacity-setup-run-local0closed/two38of38beforecoredeath/soleexpectedexit1vs130/fiveinstalledrecoveries/rawSQLevents6012-6028and6023-6039/zeroescrow/parentnamespace-host-canonical-origin preserved. File restorefixture, servicepending1 notrestored; no Windows/reboot/physical/fullMB4.; gate: pass
+- Covers: REQ-266
 

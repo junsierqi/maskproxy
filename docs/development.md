@@ -2980,3 +2980,6 @@ TASK280 current installed96 Linux fullnormal attempt is partial at tooling prefl
 
 
 TASK281 current installed dev23 SDK96 Linux normal parity passes both approved file/service DNS targets:38/38 packets each, original core0/graph retirement/network restoration, independent raw SQL/sequence and installed96/262 origins. Readonly role qualification separates tool665 from product6aad; source10methods70negatives/original AST/frozen98/142/54 pass. TASK280 failure preserved; crash/reboot/physical switch/Windows/fullMB4 remain pending. See [scoped normal acceptance](device-client.md#task281-current-installed-linux-normal-parity-accepted).
+
+
+TASK282 current installed96 Linux exact-owned core-death/recovery parity passes two original fault targets and five installed recoveries. Both38/38 before original core termination; injected exit1 stays non-normal, wrong-context/dirty-file refusal, fixture-only file restoration then explicit recovery, service uncertainty pending1. Original55 raw SQL/sequence/host/namespace/parent/canonical checks and final96/262 origin verification pass; source15methods139negatives/frozen73-55-281/current256-96-98-142-54/Ruff pass. No product/runtime/limit changes or Windows/reboot/fullMB4 acceptance. See [fault scope and actual evidence](device-client.md#task282-current-installed-linux-core-death-recovery-parity-accepted).
