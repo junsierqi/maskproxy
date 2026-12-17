@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Paused at user-requested session boundary; TASK256 SDrestore diagnostic gap and new UNKNOWN remain
-- Next gate: REQ256 partial; actual SD restoration and whole native graph acceptance failed, no complete product claim
+- Current focus: User-requested pause with accurate backup history and TASK256 partial failure evidence
+- Next gate: REQ256 partial, SDrestore/native wholegraph failed; backuphistory correction is source-only
 
 ## Local Records
 
@@ -15,7 +15,7 @@
 | Planner | Planned requirements and acceptance matrix TASK-256 REQ-256 fourteen QA/docs paths/frozen51/26inputs/history255, Controlled Exploration and Implementation Quality Contract. Inspected storage_release.cpp read_record/verify/prepare_context and task255-release-cases.cpp. Twenty actual native damaged/truncated/header/cipher/strictSD/wrongroot/validDPAPIwrongnonce/wrongimage/finalpositive cases, encrypted input archive131072/4096chunks/flush-before-attempt, known close and own-ID byte restore; actualSD ownpost comparison. New1704wire20x8DWORD+16aggregates, originalcaps/QA-onlyO1/complete original graph. No product repair/old adoption/fullrecovery; restricted-token/race/fault/crash explicit257+. | REQ-256 |
 | Implementer | Implemented TASK-256 REQ-256 artifacts/task256-release-cases.cpp and ten companion QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1250-20261216221755 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1250-20261216221828. Added preowned twentycase native file mutation/existingread/expectedwrongcontext/image/strictSD and exactencrypted input archive;1704wire/version7/independent source-generated decoder/archive recipes. Frozen51 unchanged; missing explicit header corrected after preserving first failed build. Actual native cohort failed in SDrestore path; sources/context kept immutable, no retries/cleanup/adoption or complete delivery claim. | REQ-256 |
 | Validator | Validated TASK-256 REQ-256 source-only frozen51/compiled26/142SDK96pkg98/history255/pinnedC++20W4WXstatic/QA-onlyO1/sourceorder and fixedcaps251904-byte tool. fixture-only13models/437additional receipt-archive negatives pass; native System15input records/14complete, case14product5 zeroReadCrypto/knownclose/unchanged then SDrestore-path13. Native proof1704phase3stage38; secondSet0/fourthSDqueryattempt not enough to distinguish error/rawSD/profile branch. Cases15-19/independentchild/fullcleanup unverified. ActualOS23184exit1/logclosed, before-actor forced-drainedJobs/SCMabsentfalse/Delete0/zero117pins; new256UNKNOWN. ReadonlyOS10848exit0/logclosed/failedproofdownload/readydoneabsent. Fullraw7289 includes20waiting+7269collectorsuffix exacthash; corrected local analysis preserved. Before-finally4guardmaps match. Firstbuild13676exit1/second32315exit0/model38360exit0/preflight20547exit0 observed; initial connector exit collected late and reporting gap disclosed. No passing REQ256/full persistence. | REQ-256 |
-| Reviewer | Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: preserve bounded native failure and add distinct SD-stage results/full native descriptors in controlled future repair rather than speculate flags, weaken raw/profile assertion, retry executed context or mutate product51. Partial native evidence supports cases0-13/case14productrefusal, not verified SDrestore or wholeacceptance. Current source cannot disambiguate query4 from finaldescriptorchecks; no product defect established. New fixedimage namespace/service/117protections UNKNOWN preserved, primary repeat forbidden; backup needs independently approvedcontext. All original coordinator results/logs known or bounded diagnosis, source/build/context retained. User-requested pause after local partialcheckpoint, not full development done. | REQ-256 |
+| Reviewer | Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review of session handoff correction. Inspected qa_task78_backup_context.py hostname30.10 and TASK78/79 plus development.md TASK153 native backup history. Obvious better alternative:audit existing approved provenance/current drift rather than falsely assume unusedhost or repeat bootstrap. D2563 supersedes D2562 broad claim; actual255/256 evidence/native51/UNKNOWN/pause unchanged. Three docphrases corrected, no backup access/sourcefixture edits. Partial checkpoint remains unaccepted REQ256. | REQ-256 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23886,5 +23886,34 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T01:54:55+00:00 - checkpoint
 
 - Detail: TASK256 partial native release damage diagnosis: Frozen51 QA adversarial fixture/1704wire/encrypted input archive/three docs and bounded failure diagnosis; user-requested session pause boundary; verified: source-only exact51/26compiled/142SDK96pkg98/history255/strictpinnedbuild/QA-onlyO1/251904bytes/originalcaps/current1250. fixture-only13models437negative checks pass; actual15inputs/14complete/case14product5-knownclose-unchanged then unclassified SDrestore-path13;20case acceptance NOT complete. OriginalOS23184exit1/logclosed/readonly10848exit0/logclosed/failed1704/readydoneabsent. Before-actor Jobs forced-drained; SCMabsentfalse/Delete0/zero117pins/new256UNKNOWN. Fullraw7289=20waiting+7269suffix exacthash;4oldguardmaps match; native source/build/logs immutable. Firstcompile failure and monitoring/order/analysis errors preserved honestly.; gate: partial
+- Covers: REQ-256
+
+### 2026-12-17T01:57:13+00:00 - record-D
+
+- Detail: D-256-3: Handoff history correction after7afad45: broad claim that backup10.20.30.10 is unused/unapproved is false. Read qa_task78_backup_context.py exact authorizedhost30.10/test and ledgerTASK78/79 accepted source/runtime components; docs development TASK153 accepted native transaction fixture onbackupWindows30. IDEA-BACKUP-WINDOWS-CONTEXT completed refers bounded historical work. TASK255/256 didnot usebackup, and current51/System fixture approval onits currentboot isnot established here. Resume by auditing existing backup artifacts/provenance and current state; do not discardoldcontexts/repeatinitialbootstrap or transplantprimarycontext. Historical D2562 broadunused wording superseded. No backupnetwork/host access or native execution occurred for this correction.
+- Covers: REQ-256
+
+### 2026-12-17T01:57:13+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review of session handoff correction. Inspected qa_task78_backup_context.py hostname30.10 and TASK78/79 plus development.md TASK153 native backup history. Obvious better alternative:audit existing approved provenance/current drift rather than falsely assume unusedhost or repeat bootstrap. D2563 supersedes D2562 broad claim; actual255/256 evidence/native51/UNKNOWN/pause unchanged. Three docphrases corrected, no backup access/sourcefixture edits. Partial checkpoint remains unaccepted REQ256.
+- Covers: REQ-256
+
+## TASK256 partial diagnosis handoff history correction (gate: partial)
+
+- Timestamp: 2026-12-17T01:57:14+00:00
+- Delivered: Corrected backup context history in three docs and D2563; original partial failure checkpoint7afad45 retained
+- Verified: source-only actual qa_task78_backup_context.py authorized10.20.30.10/test, historicalTASK78/79 and TASK153 backupnative evidence inspected. Current51/System context not established byoldhistory. Original25615inputs14complete/SDrestore13/newUNKNOWN/zero117pins and all logs preserved; no new test/native/remote execution.
+- Next: Pause at userrequest after localhistory-correction checkpoint. Resume activeledger and build/task256-plan/failure-review; diagnose SDstage/fullnative descriptor evidence gap without weaker assertions. Primary fixedProgramFilesMaskProxy andMaskProxyStorageProbe256/newroots/117UNKNOWN mustnotbeadopted/deleted/rebound. Before any newbackup native test audit existingTASK78/79/153 and laterbackup provenance/currentboot, do not assumeunusedhost/repeatbootstrap or transplantprimarycontext. Preserve wholeworkdir/.idea-to-code/build andlocal;no push. Full product/master remains incomplete.
+- Covers: REQ-256
+
+### Verification - TASK256 partial diagnosis handoff history correction (gate: partial)
+
+- Timestamp: 2026-12-17T01:57:14+00:00
+- Verified: source-only actual qa_task78_backup_context.py authorized10.20.30.10/test, historicalTASK78/79 and TASK153 backupnative evidence inspected. Current51/System context not established byoldhistory. Original25615inputs14complete/SDrestore13/newUNKNOWN/zero117pins and all logs preserved; no new test/native/remote execution.
+- Covers: REQ-256
+
+### 2026-12-17T01:57:15+00:00 - checkpoint
+
+- Detail: TASK256 partial diagnosis handoff history correction: Corrected backup context history in three docs and D2563; original partial failure checkpoint7afad45 retained; verified: source-only actual qa_task78_backup_context.py authorized10.20.30.10/test, historicalTASK78/79 and TASK153 backupnative evidence inspected. Current51/System context not established byoldhistory. Original25615inputs14complete/SDrestore13/newUNKNOWN/zero117pins and all logs preserved; no new test/native/remote execution.; gate: partial
 - Covers: REQ-256
 

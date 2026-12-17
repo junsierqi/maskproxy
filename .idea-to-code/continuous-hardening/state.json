@@ -3,7 +3,7 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T01:54:55+00:00",
+  "updated_at_utc": "2026-12-17T01:57:15+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
@@ -15,8 +15,8 @@
   "ready_task_output_id": "continuous-hardening-r1250-20261216221755",
   "ready_task_output_plan_revision": 1250,
   "ready_task_output_at_utc": "2026-12-16T22:17:55+00:00",
-  "current_focus": "Paused at user-requested session boundary; TASK256 SDrestore diagnostic gap and new UNKNOWN remain",
-  "next_gate": "REQ256 partial; actual SD restoration and whole native graph acceptance failed, no complete product claim",
+  "current_focus": "User-requested pause with accurate backup history and TASK256 partial failure evidence",
+  "next_gate": "REQ256 partial, SDrestore/native wholegraph failed; backuphistory correction is source-only",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3057,6 +3057,18 @@
       "covers": [
         "REQ-256"
       ]
+    },
+    {
+      "name": "TASK256 partial diagnosis handoff history correction",
+      "timestamp_utc": "2026-12-17T01:57:14+00:00",
+      "event_sequence": 4468,
+      "delivered": "Corrected backup context history in three docs and D2563; original partial failure checkpoint7afad45 retained",
+      "verified": "source-only actual qa_task78_backup_context.py authorized10.20.30.10/test, historicalTASK78/79 and TASK153 backupnative evidence inspected. Current51/System context not established byoldhistory. Original25615inputs14complete/SDrestore13/newUNKNOWN/zero117pins and all logs preserved; no new test/native/remote execution.",
+      "next": "Pause at userrequest after localhistory-correction checkpoint. Resume activeledger and build/task256-plan/failure-review; diagnose SDstage/fullnative descriptor evidence gap without weaker assertions. Primary fixedProgramFilesMaskProxy andMaskProxyStorageProbe256/newroots/117UNKNOWN mustnotbeadopted/deleted/rebound. Before any newbackup native test audit existingTASK78/79/153 and laterbackup provenance/currentboot, do not assumeunusedhost/repeatbootstrap or transplantprimarycontext. Preserve wholeworkdir/.idea-to-code/build andlocal;no push. Full product/master remains incomplete.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-256"
+      ]
     }
   ],
   "blocks": [
@@ -4849,7 +4861,7 @@
     }
   ],
   "plan_revision": 1250,
-  "event_sequence": 4466,
+  "event_sequence": 4468,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -16486,6 +16498,16 @@
         "event_sequence": 4464,
         "role": "reviewer",
         "evidence": "Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: preserve bounded native failure and add distinct SD-stage results/full native descriptors in controlled future repair rather than speculate flags, weaken raw/profile assertion, retry executed context or mutate product51. Partial native evidence supports cases0-13/case14productrefusal, not verified SDrestore or wholeacceptance. Current source cannot disambiguate query4 from finaldescriptorchecks; no product defect established. New fixedimage namespace/service/117protections UNKNOWN preserved, primary repeat forbidden; backup needs independently approvedcontext. All original coordinator results/logs known or bounded diagnosis, source/build/context retained. User-requested pause after local partialcheckpoint, not full development done.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1250
+      },
+      {
+        "timestamp_utc": "2026-12-17T01:57:13+00:00",
+        "event_sequence": 4467,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review of session handoff correction. Inspected qa_task78_backup_context.py hostname30.10 and TASK78/79 plus development.md TASK153 native backup history. Obvious better alternative:audit existing approved provenance/current drift rather than falsely assume unusedhost or repeat bootstrap. D2563 supersedes D2562 broad claim; actual255/256 evidence/native51/UNKNOWN/pause unchanged. Three docphrases corrected, no backup access/sourcefixture edits. Partial checkpoint remains unaccepted REQ256.",
         "covers": [
           "REQ-256"
         ],
@@ -47156,6 +47178,17 @@
       "kind": "I",
       "kind_label": "iteration",
       "text": "Learning: an actual SD conflict fixture needs each raw original/post/current/restored descriptor and separate API/validation/equality observations persisted before assertions. Encrypted-input evidence alone cannot explain descriptor mutation. Keep full log versus collector suffix distinct (waiting prefix20); no native byte loss. Missing include is QA bug; restore-path13 is bounded unclassified failure, not product defect. Record late result collection and user-visible reporting lapse, do not claim uninterrupted work. No skill changes installed. Preserve native-executed cohorts and use independent approved environment before future tests; no automatic UNKNOWN cleanup.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1250
+    },
+    {
+      "timestamp_utc": "2026-12-17T01:57:13+00:00",
+      "id": "D-256-3",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Handoff history correction after7afad45: broad claim that backup10.20.30.10 is unused/unapproved is false. Read qa_task78_backup_context.py exact authorizedhost30.10/test and ledgerTASK78/79 accepted source/runtime components; docs development TASK153 accepted native transaction fixture onbackupWindows30. IDEA-BACKUP-WINDOWS-CONTEXT completed refers bounded historical work. TASK255/256 didnot usebackup, and current51/System fixture approval onits currentboot isnot established here. Resume by auditing existing backup artifacts/provenance and current state; do not discardoldcontexts/repeatinitialbootstrap or transplantprimarycontext. Historical D2562 broadunused wording superseded. No backupnetwork/host access or native execution occurred for this correction.",
       "covers": [
         "REQ-256"
       ],

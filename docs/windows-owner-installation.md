@@ -1664,9 +1664,11 @@ must persist each original/own-post/restored SD and distinct native results
 before assertions, without relaxing security or restoring external changes.
 Do not edit/rebind/retry this native-executed256 cohort. Primary fixed image
 namespace is now UNKNOWN and cannot support another fresh exclusive fixture.
-The user-provided backup Windows10.20.30.10 is unused; independently establish
-its host key, approved runtime/toolchain/context and isolation before native
-use, never transplant the primary approved context. Source diagnosis/planning
+The backup Windows10.20.30.10 was not used in TASK255/256. Historical TASK78/79
+and TASK153 already record source/runtime/native evidence for that same host.
+Audit those existing artifacts and current host/runtime/toolchain provenance
+before new native use; do not assume an unused host, repeat bootstrap blindly
+or transplant the primary approved context. Source diagnosis/planning
 can continue while that is unresolved. Restricted-token release access, races,
 write/flush/close faults, rollback/crash, trusted initializer/runtime integration,
 full Windows/Linux and later platforms plus master remaining MBs remain open.
