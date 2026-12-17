@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T09:35:02+00:00",
+  "updated_at_utc": "2026-12-17T10:23:55+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1339-20261217092820",
-  "exploration_output_plan_revision": 1339,
-  "exploration_output_at_utc": "2026-12-17T09:28:20+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1343-20261217094645",
+  "exploration_output_plan_revision": 1343,
+  "exploration_output_at_utc": "2026-12-17T09:46:45+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1339-20261217092820",
-  "ready_task_output_plan_revision": 1339,
-  "ready_task_output_at_utc": "2026-12-17T09:28:20+00:00",
-  "current_focus": "Await new approved isolated Windows context for corrected actual composition acceptance",
-  "next_gate": "Local fixture repair passes; REQ263 actual remains blocked and all UNKNOWN protected",
+  "ready_task_output_id": "continuous-hardening-r1343-20261217094645",
+  "ready_task_output_plan_revision": 1343,
+  "ready_task_output_at_utc": "2026-12-17T09:46:45+00:00",
+  "current_focus": "Role-specific Linux QA tooling verification, then fresh installed96 fullnormal acceptance",
+  "next_gate": "REQ265 preflight partial, no native case started; Windows clean isolation remains separate",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3357,6 +3357,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK280 current installed Linux normal tooling preflight partial",
+      "timestamp_utc": "2026-12-17T10:23:55+00:00",
+      "event_sequence": 4848,
+      "delivered": "Two privateQA/three docs/current96 fullnormal fixture with exact256 source closure; immutable failed preflight and readonly role diagnosis",
+      "verified": "source-only: 8methods/37negatives/exact256-current96/98/142/54/originalassertAST/caps/Ruff. Actual SETUP1/channelclosed/local1closed before stage/source/nativecases; readonly0closed stageabsent/app6aad vs tool665/rootpkgmetadata-localMD5/ancestors, no auth/vulnclearance. No current fullnormal/packet/ledger/nativegraph/hostpostcheck. BothWindows readonly0closed usable nonconflicting, oldfixedroots UNKNOWN preserved.",
+      "next": "Commit/push honest TASK280 partial. Next scope explicitly verifies and separates current root-controlled QA tooling Python665/package metadata from approved installed-client Python6aad, pins a new tooling reference without changing product/OpenVPN/SDK/oldcontexts or removing guards, and then creates a fresh isolated Linux96 fullnormal attempt preserving every original assertion. User reaffirms existing3servers usable; do not request more physical Windowsservers as default. Assess existing-host clean isolation for fixedpathWindows, retain all stopped-service/fixedroot UNKNOWN; no reset/reboot/cleanup consent inferred.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-265"
+      ]
     }
   ],
   "blocks": [
@@ -5202,10 +5214,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-17T08:46:03+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-265",
+      "description": "MB4 current dev23 SDK96 installed Linux full normal parity, not a new feature or confirmed product defect. Windows REQ263 actual acceptance remains blocked by protected UNKNOWN/freshcontext request; TASK279 local repair closed/pushedba3e5e3. Read full72/73 normal-fault evidence, current209 installed96 Linux15 component modes, generic InstalledClient/fullparent/routed code and read-only99 survey; historical fullnormal covers SDK41, current96 has no fullnormal receipt. Reuse unchanged strict file and service normal targets with separately approved cc3/d51 and c671/2bf runtimes; no SDK/product/runtime/accounting edits or fallback. Existing root-owned dev23 installed prefix/regular Python hash6aad and SDK96/package98 frozen wheel/catalog verified before/after; source manager/profile generation/observers remain explicit fixtures. New exclusive root0700 stage on existing /data scratch, no mount/cache/service changes. Derive immutable206-entry accepted72 source manifest with current96 SDK and current reviewed helpers; remove exactly five Windows-only standalone test/fixture inputs unused by Linux three-suite/native closure, add55 SDK inputs, yielding256 without increasing existing256/1MiB-file/16MiB-app/64MiB-total limits. All15 backend/six dependency inputs and pinned node4b987 remain byteexact; all96 SDK/package98/source142/currentnative54/oldcontexts preserved. Fresh source models validate exact input inventory, exclusion closure/no dropped Linux assertions, version/count/currentinstalled origin/caps and mutable drift refusal before target. Actual99 runs only filehealthy/servicehealthy in fresh owned parent/net/mount/PID isolation, preserved original75s38packet150ms/real DNS/IPv6 rejection/reauth1CID2KIDs/exact independent escrow/normal core0-before-close/route-resolver/parent-outside preservation and native graph retirement. Source InstalledClient compares whole96 SDK/dependency members and loaded module origins, no source SDK execution. Keep original coordinator/children/guardian/service/peers/cleanup/protected checks observed with <=30s polls/<=60s updates; timeout or missing proof retains owned UNKNOWN without savedPID adoption or cleanup retry. Save independent original results/packets/ledger/namespace/installed proof readback. No Windows replay, physical A-B-A, new boot/crash/recovery, initializer/fullMB4/MB5/CI acceptance. Sequential cases stop on failure, preserve all failures/unchanged assertions. Review/checkpoint/commit/push truthful finite outcome.",
+      "type": "functional",
+      "created_at_utc": "2026-12-17T09:46:37+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1339,
-  "event_sequence": 4835,
+  "plan_revision": 1343,
+  "event_sequence": 4849,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9152,6 +9171,16 @@
           "REQ-263"
         ],
         "plan_revision": 1339
+      },
+      {
+        "timestamp_utc": "2026-12-17T09:46:44+00:00",
+        "event_sequence": 4838,
+        "role": "planner",
+        "evidence": "Planned TASK-280 REQ-265 requirements/acceptance matrix/design/implementation plan for current96 installed Linux fullnormal gap in confirmedMB4 after279partial Windowscontext block. Read72/73 actual historical41 and209current96component15, current InstalledClient/parent/routed/helpers and readonlysurvey99 originalchannel/local0closed. TwoQA/three docs, no product changes; strict256closure includesall96 andexcludesfiveunused Windows-only fixtures, approved installed96/cores/node and unchanged native75s38packet150ms/DNS/IPv6/reauth/ledger/normalexit and originalgraph/host cleanup. Models and independent actual readbacks required; old142/96/98/54 and allUNKNOWN preserved. Windows pending context independent, no new feature/defect or fullMB4 acceptance invented.",
+        "covers": [
+          "REQ-265"
+        ],
+        "plan_revision": 1343
       }
     ],
     "implementer": [
@@ -12197,6 +12226,16 @@
           "REQ-263"
         ],
         "plan_revision": 1339
+      },
+      {
+        "timestamp_utc": "2026-12-17T10:23:33+00:00",
+        "event_sequence": 4845,
+        "role": "implementer",
+        "evidence": "Implemented TASK-280 REQ-265 under READY_TASK_OUTPUT_ID continuous-hardening-r1343-20261217094645 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1343-20261217094725. Two privateQA/three docs for current96 installed Linux fullnormal parity, exact256 closure/all96/excluded5unusedWindows fixtures/immutable backend-deps-manager-nodes/142/98/54. Original nativeassertions unchanged; current96/262/catalog/origins explicit, bounded original RPC/readback and stdincredentials/knownhostkeys. Actual attempt refused tooling hash before stage/source/native; executed files preserved, role separation diagnosis/doc only afterward. No product/runtime/network changes or full normal acceptance.",
+        "covers": [
+          "REQ-265"
+        ],
+        "plan_revision": 1343
       }
     ],
     "validator": [
@@ -15031,6 +15070,16 @@
           "REQ-263"
         ],
         "plan_revision": 1339
+      },
+      {
+        "timestamp_utc": "2026-12-17T10:23:34+00:00",
+        "event_sequence": 4846,
+        "role": "validator",
+        "evidence": "Validated TASK-280 REQ-265 source-only qa_task280_linux_installed_models.py8methods37negatives/exact256/96/98/142/54/AST original72 nativeassertions/importclosure/caps/Ruffformat. One original attempt348b9d8aaa7c SETUP1/channelclosed/local1closed rejects wrongtoolhash before stage creation; source upload/safe suites/VPN/nativeparent notstarted. Separate original readonlydiagnosis0closed confirms stageabsent, installedPython6aadregular unchanged/toolaliascanonical665rootowned; pkgmetadata md5 correspondence/version/rootancestors checked0closed, not auth/securityclearance. BothWindows readonlyRPC0closed usable/nonconflicting, old stoppedsvc/fixedroots retainedUNKNOWN. No packet/ledger/nativecleanup/hostpostcheck/fullVPN/CI result claimed; all executed sources/failure artifacts retained.",
+        "covers": [
+          "REQ-265"
+        ],
+        "plan_revision": 1343
       }
     ],
     "reviewer": [
@@ -17855,6 +17904,16 @@
           "REQ-263"
         ],
         "plan_revision": 1339
+      },
+      {
+        "timestamp_utc": "2026-12-17T10:23:35+00:00",
+        "event_sequence": 4847,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-280 REQ-265 Implementation Quality Contract in same-agent review. Existing version acceptance gap legitimate, no reopened resolved DNS defect/newproductfeature. Exact source256 includes96 SDK without cap increase or native assertion loss. Actual preflight correctly prevents unverified tooling execution; precheck wrongly equated installed and tooling roles. Obvious better alternative is fresh explicit role-specific tooling verification rather than guard removal, oldfingerprint fallback or product changes. Source/model evidence cannot establish unexecuted fullnormal. Approve only partial rollback checkpoint/push; preserve failure/noStage/old142-98-54/WindowsUNKNOWN, continue separate tooling context and existing-server isolation survey, no more-server or cleanup consent assumption.",
+        "covers": [
+          "REQ-265"
+        ],
+        "plan_revision": 1343
       }
     ],
     "closer": []
@@ -17862,22 +17921,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4825,
+  "exploration_output_event_sequence": 4839,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4826,
+  "ready_task_output_event_sequence": 4840,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1278-20261217052332",
-      "timestamp_utc": "2026-12-17T05:23:32+00:00",
-      "plan_revision": 1278,
-      "event_sequence": 4582,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-263"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1281-20261217054051",
       "timestamp_utc": "2026-12-17T05:40:51+00:00",
@@ -18086,15 +18134,26 @@
         "TASK-279"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1343-20261217094645",
+      "timestamp_utc": "2026-12-17T09:46:45+00:00",
+      "plan_revision": 1343,
+      "event_sequence": 4840,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-280"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-279",
-  "current_task_entered_at_utc": "2026-12-17T09:28:22+00:00",
-  "current_task_event_sequence": 4827,
-  "current_task_ready_output_id": "continuous-hardening-r1339-20261217092820",
+  "current_task_id": "TASK-280",
+  "current_task_entered_at_utc": "2026-12-17T09:46:47+00:00",
+  "current_task_event_sequence": 4841,
+  "current_task_ready_output_id": "continuous-hardening-r1343-20261217094645",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T09:35:02+00:00",
-  "current_task_closure_event_sequence": 4835,
+  "current_task_closed_at_utc": "2026-12-17T10:23:55+00:00",
+  "current_task_closure_event_sequence": 4849,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -20925,35 +20984,34 @@
       "event_sequence": 4835,
       "entry_event_sequence": 4827,
       "ready_task_output_id": "continuous-hardening-r1339-20261217092820"
+    },
+    {
+      "task_id": "TASK-280",
+      "status": "partial",
+      "reason": "checkpoint TASK280 current installed Linux normal tooling preflight partial: Two privateQA/three docs/current96 fullnormal fixture with exact256 source closure; immutable failed preflight and readonly role diagnosis",
+      "next": "Commit/push honest TASK280 partial. Next scope explicitly verifies and separates current root-controlled QA tooling Python665/package metadata from approved installed-client Python6aad, pins a new tooling reference without changing product/OpenVPN/SDK/oldcontexts or removing guards, and then creates a fresh isolated Linux96 fullnormal attempt preserving every original assertion. User reaffirms existing3servers usable; do not request more physical Windowsservers as default. Assess existing-host clean isolation for fixedpathWindows, retain all stopped-service/fixedroot UNKNOWN; no reset/reboot/cleanup consent inferred.",
+      "timestamp_utc": "2026-12-17T10:23:55+00:00",
+      "event_sequence": 4849,
+      "entry_event_sequence": 4841,
+      "ready_task_output_id": "continuous-hardening-r1343-20261217094645"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1339-20261217092856",
-  "pre_edit_plan_revision": 1339,
-  "pre_edit_at_utc": "2026-12-17T09:28:56+00:00",
-  "pre_edit_event_sequence": 4830,
-  "pre_edit_task_id": "TASK-279",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1343-20261217094725",
+  "pre_edit_plan_revision": 1343,
+  "pre_edit_at_utc": "2026-12-17T09:47:25+00:00",
+  "pre_edit_event_sequence": 4844,
+  "pre_edit_task_id": "TASK-280",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task279-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task279-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task279-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task279-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task279-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task279-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task279-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task279-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task279-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task279-release-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task279-installed-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task279-installed-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task279_installed_runtime.py",
-    ".idea-to-code/continuous-hardening/artifacts/task279_release_codec.py",
-    "docs/windows-owner-installation.md",
-    "docs/development.md"
+    ".idea-to-code/continuous-hardening/artifacts/qa_task280_linux_installed.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task280_linux_installed_models.py",
+    "docs/device-client.md",
+    "docs/development.md",
+    "docs/desktop-package-dev23.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1339-20261217092820",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1339-20261217092820",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1343-20261217094645",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1343-20261217094645",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -30505,6 +30563,24 @@
       "plan_revision": 1339,
       "event_sequence": 4830,
       "at_utc": "2026-12-17T09:28:56+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1343-20261217094725",
+      "task_id": "TASK-280",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task280_linux_installed.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task280_linux_installed_models.py",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/desktop-package-dev23.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1343-20261217094645",
+      "exploration_output_id": "continuous-hardening-explore-r1343-20261217094645",
+      "visible_output_id": "continuous-hardening-visible-r1343-20261217094722",
+      "plan_revision": 1343,
+      "event_sequence": 4844,
+      "at_utc": "2026-12-17T09:47:25+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -39591,6 +39667,23 @@
       "exploration_output_id": "continuous-hardening-explore-r1339-20261217092820",
       "event_sequence": 4829,
       "acquired_at_utc": "2026-12-17T09:28:55+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1343-20261217094723",
+      "owner": "agent",
+      "task_id": "TASK-280",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task280_linux_installed.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task280_linux_installed_models.py",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/desktop-package-dev23.md"
+      ],
+      "plan_revision": 1343,
+      "ready_task_output_id": "continuous-hardening-r1343-20261217094645",
+      "exploration_output_id": "continuous-hardening-explore-r1343-20261217094645",
+      "event_sequence": 4843,
+      "acquired_at_utc": "2026-12-17T09:47:23+00:00"
     }
   ],
   "delegation_records": [
@@ -41709,6 +41802,16 @@
       "plan_revision": 1336,
       "event_sequence": 4822,
       "recorded_at_utc": "2026-12-17T09:28:12+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1339-20261217094636",
+      "classification": "new-related-scope",
+      "summary": "TASK280 current installed96 Linux full normal parity",
+      "rationale": "Remaining confirmedMB4; Windows fixedroot blocked but independent Linux99 context available. Historical72/73 fullLinux was SDK41,209 current96 only15component modes. Read source and ledger before selecting this existing version acceptance obligation; no stale DNS defect or new feature invented. Read-only survey original channel/local0closed finds exact approved installedPython/core/helpers/node and private prefix, no target changes yet.",
+      "action": "MB4 current dev23 SDK96 installed Linux full normal parity, not a new feature or confirmed product defect. Windows REQ263 actual acceptance remains blocked by protected UNKNOWN/freshcontext request; TASK279 local repair closed/pushedba3e5e3. Read full72/73 normal-fault evidence, current209 installed96 Linux15 component modes, generic InstalledClient/fullparent/routed code and read-only99 survey; historical fullnormal covers SDK41, current96 has no fullnormal receipt. Reuse unchanged strict file and service normal targets with separately approved cc3/d51 and c671/2bf runtimes; no SDK/product/runtime/accounting edits or fallback. Existing root-owned dev23 installed prefix/regular Python hash6aad and SDK96/package98 frozen wheel/catalog verified before/after; source manager/profile generation/observers remain explicit fixtures. New exclusive root0700 stage on existing /data scratch, no mount/cache/service changes. Derive immutable206-entry accepted72 source manifest with current96 SDK and current reviewed helpers; remove exactly five Windows-only standalone test/fixture inputs unused by Linux three-suite/native closure, add55 SDK inputs, yielding256 without increasing existing256/1MiB-file/16MiB-app/64MiB-total limits. All15 backend/six dependency inputs and pinned node4b987 remain byteexact; all96 SDK/package98/source142/currentnative54/oldcontexts preserved. Fresh source models validate exact input inventory, exclusion closure/no dropped Linux assertions, version/count/currentinstalled origin/caps and mutable drift refusal before target. Actual99 runs only filehealthy/servicehealthy in fresh owned parent/net/mount/PID isolation, preserved original75s38packet150ms/real DNS/IPv6 rejection/reauth1CID2KIDs/exact independent escrow/normal core0-before-close/route-resolver/parent-outside preservation and native graph retirement. Source InstalledClient compares whole96 SDK/dependency members and loaded module origins, no source SDK execution. Keep original coordinator/children/guardian/service/peers/cleanup/protected checks observed with <=30s polls/<=60s updates; timeout or missing proof retains owned UNKNOWN without savedPID adoption or cleanup retry. Save independent original results/packets/ledger/namespace/installed proof readback. No Windows replay, physical A-B-A, new boot/crash/recovery, initializer/fullMB4/MB5/CI acceptance. Sequential cases stop on failure, preserve all failures/unchanged assertions. Review/checkpoint/commit/push truthful finite outcome.",
+      "plan_revision": 1339,
+      "event_sequence": 4836,
+      "recorded_at_utc": "2026-12-17T09:46:36+00:00"
     }
   ],
   "scope_override_records": [
@@ -42624,7 +42727,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1339-20261217092854",
+  "visible_output_id": "continuous-hardening-visible-r1343-20261217094722",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -47147,6 +47250,20 @@
       "at_utc": "2026-12-17T09:28:54+00:00",
       "assistant_body_sha256": "939032f117b0baa7f5d96f53677055e9e09e5c0d9118fd718639ebd6244a2be3",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1343-20261217094722",
+      "task_id": "TASK-280",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1343-20261217094645",
+      "exploration_output_id": "continuous-hardening-explore-r1343-20261217094645",
+      "plan_revision": 1343,
+      "event_sequence": 4842,
+      "at_utc": "2026-12-17T09:47:22+00:00",
+      "assistant_body_sha256": "820a6b04f68b19e5452e767b313fcd4c9ba8cc1b896b05f94219c0eefbafdd1e",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -47454,9 +47571,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T09:28:17+00:00",
-  "master_backlog_plan_revision": 1339,
-  "master_backlog_event_sequence": 4823,
+  "master_backlog_synced_at_utc": "2026-12-17T09:46:42+00:00",
+  "master_backlog_plan_revision": 1343,
+  "master_backlog_event_sequence": 4837,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -51253,6 +51370,39 @@
         "REQ-263"
       ],
       "plan_revision": 1339
+    },
+    {
+      "timestamp_utc": "2026-12-17T09:46:37+00:00",
+      "id": "D-280-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "MB4 current dev23 SDK96 installed Linux full normal parity, not a new feature or confirmed product defect. Windows REQ263 actual acceptance remains blocked by protected UNKNOWN/freshcontext request; TASK279 local repair closed/pushedba3e5e3. Read full72/73 normal-fault evidence, current209 installed96 Linux15 component modes, generic InstalledClient/fullparent/routed code and read-only99 survey; historical fullnormal covers SDK41, current96 has no fullnormal receipt. Reuse unchanged strict file and service normal targets with separately approved cc3/d51 and c671/2bf runtimes; no SDK/product/runtime/accounting edits or fallback. Existing root-owned dev23 installed prefix/regular Python hash6aad and SDK96/package98 frozen wheel/catalog verified before/after; source manager/profile generation/observers remain explicit fixtures. New exclusive root0700 stage on existing /data scratch, no mount/cache/service changes. Derive immutable206-entry accepted72 source manifest with current96 SDK and current reviewed helpers; remove exactly five Windows-only standalone test/fixture inputs unused by Linux three-suite/native closure, add55 SDK inputs, yielding256 without increasing existing256/1MiB-file/16MiB-app/64MiB-total limits. All15 backend/six dependency inputs and pinned node4b987 remain byteexact; all96 SDK/package98/source142/currentnative54/oldcontexts preserved. Fresh source models validate exact input inventory, exclusion closure/no dropped Linux assertions, version/count/currentinstalled origin/caps and mutable drift refusal before target. Actual99 runs only filehealthy/servicehealthy in fresh owned parent/net/mount/PID isolation, preserved original75s38packet150ms/real DNS/IPv6 rejection/reauth1CID2KIDs/exact independent escrow/normal core0-before-close/route-resolver/parent-outside preservation and native graph retirement. Source InstalledClient compares whole96 SDK/dependency members and loaded module origins, no source SDK execution. Keep original coordinator/children/guardian/service/peers/cleanup/protected checks observed with <=30s polls/<=60s updates; timeout or missing proof retains owned UNKNOWN without savedPID adoption or cleanup retry. Save independent original results/packets/ledger/namespace/installed proof readback. No Windows replay, physical A-B-A, new boot/crash/recovery, initializer/fullMB4/MB5/CI acceptance. Sequential cases stop on failure, preserve all failures/unchanged assertions. Review/checkpoint/commit/push truthful finite outcome. Alternatives: treat15installed components as fullVPN or reuse historicalSDK41 outcome would fabricate current acceptance; redo a resolved Linux DNS defect violates source evidence. Choose unchanged fullnormal acceptance on installed96. Exactly five removed inputs are clients/desktop/test_windows_adapter.py,test_windows_dns_observer.py,test_windows_network_journal.py,test_windows_network_state.py,windows_adapter_fixture.py; no SDK files or required Linux helper/test omitted. Explicit limited fixture closure is not a whole-repository/rootCI source snapshot.",
+      "covers": [
+        "REQ-265"
+      ],
+      "plan_revision": 1340
+    },
+    {
+      "timestamp_utc": "2026-12-17T10:23:32+00:00",
+      "id": "I-280-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Current source/model gates pass but actual SETUP correctly blocks tool fingerprint. Readonly diagnosis confirms no stage/source/native cases; approved installedPython6aad differs from current manageralias/usr/binPython665, bothrootowned. Initial new QA reused app fingerprint for tooling without evidence; fix role separation in fresh scope, not product/runtime/hashguard relaxation. Local pkgMD5 corresponds3.12.3-1ubuntu0.19, not authentication/vulnerability proof. Historicalorigin-negative intentionallypostFalse; fixed localprecheck torequire exactnegative+14positive modes. Source insertion CRLF assertion caughtbeforeedit, old72 bytes preserved. No new productdefect/policy/skill change inferred.",
+      "covers": [
+        "REQ-265"
+      ],
+      "plan_revision": 1343
+    },
+    {
+      "timestamp_utc": "2026-12-17T10:23:33+00:00",
+      "id": "I-280-2",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "User reaffirmed existing primary/backup Windows and Linux roles and questioned why unusable/more servers needed. Clarified existing hosts usable for login/isolated nonconflicting work, no blanket need extra physical Windowsserver. Readonly bothmetadataRPC0closed confirms stopped oldservices/fixedpathpresence, not complete originalJob retirement; oldUNKNOWN preserved. Cmdlet/hypervisor availability does not prove cleanVM readiness. No cleanup/reset/reboot/newhardware consent inferred; credentials remain memory/stdin/private only. Continue Linux verifiedtooling and assess cleanisolation on existing resources.",
+      "covers": [
+        "REQ-265"
+      ],
+      "plan_revision": 1343
     }
   ],
   "pending_plan_update_sections": [],
@@ -51790,8 +51940,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "4b02a1835ea66330909b00d7d793ff41c92b3191d82b37c352facc30dc52fc1a",
-  "ready_task_output_plan_fingerprint": "4b02a1835ea66330909b00d7d793ff41c92b3191d82b37c352facc30dc52fc1a",
+  "exploration_output_plan_fingerprint": "ba178a99ac64a4d30d7aec5798fe94a7e24a3643b767ab2965f1083b19bfae03",
+  "ready_task_output_plan_fingerprint": "ba178a99ac64a4d30d7aec5798fe94a7e24a3643b767ab2965f1083b19bfae03",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

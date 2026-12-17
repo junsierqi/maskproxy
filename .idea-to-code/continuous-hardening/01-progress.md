@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Await new approved isolated Windows context for corrected actual composition acceptance
-- Next gate: Local fixture repair passes; REQ263 actual remains blocked and all UNKNOWN protected
+- Current focus: Role-specific Linux QA tooling verification, then fresh installed96 fullnormal acceptance
+- Next gate: REQ265 preflight partial, no native case started; Windows clean isolation remains separate
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-279 REQ-263 requirements/acceptance matrix/design/implementation plan after actual278 partial checkpoint67fbf0b. Source and actual case2/4 read count2 confirm faulty fixture oracle1, no product defect. Fresh12QA/builder/codec/twodocs/current54+28 unchanged, exactly two expectation words plus namespace/version. Direct historical-source regression and old1/0/3 negatives, pinned fresh local build, optional extracted actor SD predicate compare, no actual target/coordinator. Preserve executed278/frozen277/UNKNOWN/EOF/caps; new approved Windows context requested asynchronously, actual complete acceptance still blocked. | REQ-263 |
-| Implementer | Implemented TASK-279 REQ-263 local-only fresh fixture oracle repair under READY_TASK_OUTPUT_ID continuous-hardening-r1339-20261217092820 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1339-20261217092856. Twelve nativeQA/builder/codec/twodocs: exact namespace/version17 and case2/4 word21 expected1-to2 only, all other assertions/EOF/caps/product54+28 unchanged. Builder preserves executed278 native/source/coordinator/codec/context and frozen277/archive51. Historical actual ready/source regression and old-count rejection added; no remote coordinator/actual279 run or UNKNOWN cleanup. | REQ-263 |
-| Validator | Validated TASK-279 REQ-263 source-only python build/task279-plan/review.py and model_codec.py:9methods/372semantic-framing negatives, direct actual278 fivecase equality/two increments/payload+EOF/old0-1-3 refusal, historical rawSD4 reparse with OS SID and failedthreeframe stillrefused. Exact12native namespace-two-word and codec projections/current54+28/executed278/frozen277/archive51/Ruff/format/import/caps pass. fixture-only pinned pkn_e_b7 configure/build0/0/closedlogs actor172544storage258048; extracted original old/new C predicates6cases all0/outputclosed prove actualreadyold0new1 and incorrectboth1old1new0; SDpadding/wrongstatecrypto reject. First generated harness C11 omission configure0/build1 source/logpreserved, corrected harness C11 as realfixture. No SCM/actual279/System/fullclient/CI acceptance; old54pin0close/UNKNOWN unchanged and newcontext pending. | REQ-263 |
-| Reviewer | Reviewed TASK-279 REQ-263 Implementation Quality Contract in same-agent review. User intent fit: correct own evidenced QA oracle error, no product/requirement fabrication. Obvious better alternative is exact two-word fresh fixture correction backed by actual278 and two source increments rather than EOF removal/statistics changes/oldexecuted overwrite or blocked-context rerun. Native/codec projections preserve all other assertions and caps; historical partial reparse/9models372negatives/extracted C6cases and independent original logs reviewed with source/runtime distinction. No complete actual279 or retirement/postguard claimed. Approve only local repair partial checkpoint/push; actualREQ263/fullMB4 still blocked on new approved isolated Windows context, with every oldUNKNOWN retained. | REQ-263 |
+| Planner | Planned TASK-280 REQ-265 requirements/acceptance matrix/design/implementation plan for current96 installed Linux fullnormal gap in confirmedMB4 after279partial Windowscontext block. Read72/73 actual historical41 and209current96component15, current InstalledClient/parent/routed/helpers and readonlysurvey99 originalchannel/local0closed. TwoQA/three docs, no product changes; strict256closure includesall96 andexcludesfiveunused Windows-only fixtures, approved installed96/cores/node and unchanged native75s38packet150ms/DNS/IPv6/reauth/ledger/normalexit and originalgraph/host cleanup. Models and independent actual readbacks required; old142/96/98/54 and allUNKNOWN preserved. Windows pending context independent, no new feature/defect or fullMB4 acceptance invented. | REQ-265 |
+| Implementer | Implemented TASK-280 REQ-265 under READY_TASK_OUTPUT_ID continuous-hardening-r1343-20261217094645 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1343-20261217094725. Two privateQA/three docs for current96 installed Linux fullnormal parity, exact256 closure/all96/excluded5unusedWindows fixtures/immutable backend-deps-manager-nodes/142/98/54. Original nativeassertions unchanged; current96/262/catalog/origins explicit, bounded original RPC/readback and stdincredentials/knownhostkeys. Actual attempt refused tooling hash before stage/source/native; executed files preserved, role separation diagnosis/doc only afterward. No product/runtime/network changes or full normal acceptance. | REQ-265 |
+| Validator | Validated TASK-280 REQ-265 source-only qa_task280_linux_installed_models.py8methods37negatives/exact256/96/98/142/54/AST original72 nativeassertions/importclosure/caps/Ruffformat. One original attempt348b9d8aaa7c SETUP1/channelclosed/local1closed rejects wrongtoolhash before stage creation; source upload/safe suites/VPN/nativeparent notstarted. Separate original readonlydiagnosis0closed confirms stageabsent, installedPython6aadregular unchanged/toolaliascanonical665rootowned; pkgmetadata md5 correspondence/version/rootancestors checked0closed, not auth/securityclearance. BothWindows readonlyRPC0closed usable/nonconflicting, old stoppedsvc/fixedroots retainedUNKNOWN. No packet/ledger/nativecleanup/hostpostcheck/fullVPN/CI result claimed; all executed sources/failure artifacts retained. | REQ-265 |
+| Reviewer | Reviewed TASK-280 REQ-265 Implementation Quality Contract in same-agent review. Existing version acceptance gap legitimate, no reopened resolved DNS defect/newproductfeature. Exact source256 includes96 SDK without cap increase or native assertion loss. Actual preflight correctly prevents unverified tooling execution; precheck wrongly equated installed and tooling roles. Obvious better alternative is fresh explicit role-specific tooling verification rather than guard removal, oldfingerprint fallback or product changes. Source/model evidence cannot establish unexecuted fullnormal. Approve only partial rollback checkpoint/push; preserve failure/noStage/old142-98-54/WindowsUNKNOWN, continue separate tooling context and existing-server isolation survey, no more-server or cleanup consent assumption. | REQ-265 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -25993,4 +25993,91 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK279 local source-backed read-count oracle repair: Fresh nativeQA/builder/codec/two docs correcting exactly two expected read counts; product and old executed inputs unchanged; verified: source-only9models/372negatives/direct historical actual-source oracle/strict rawSD4/failedthreeframe refusal/exact12native and codec projections/current54+28/278/277/archive51/Ruff/import/format/caps. fixture-only pinned localbuild0/0/closedlogs/actor172544storage258048/extracted old-new native predicates6cases all0/closed; first C11 harness omission failure preserved. No actual279/SCM/newSYSTEM/fullproduct acceptance; old54pins0close/cohort/fixedroots UNKNOWN retained.; gate: partial
 - Covers: REQ-263
+
+### 2026-12-17T09:46:36+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1339-20261217094636: new-related-scope TASK280 current installed96 Linux full normal parity
+
+### 2026-12-17T09:46:37+00:00 - requirement-add
+
+- Detail: REQ-265: MB4 current dev23 SDK96 installed Linux full normal parity, not a new feature or confirmed product defect. Windows REQ263 actual acceptance remains blocked by protected UNKNOWN/freshcontext request; TASK279 local repair closed/pushedba3e5e3. Read full72/73 normal-fault evidence, current209 installed96 Linux15 component modes, generic InstalledClient/fullparent/routed code and read-only99 survey; historical fullnormal covers SDK41, current96 has no fullnormal receipt. Reuse unchanged strict file and service normal targets with separately approved cc3/d51 and c671/2bf runtimes; no SDK/product/runtime/accounting edits or fallback. Existing root-owned dev23 installed prefix/regular Python hash6aad and SDK96/package98 frozen wheel/catalog verified before/after; source manager/profile generation/observers remain explicit fixtures. New exclusive root0700 stage on existing /data scratch, no mount/cache/service changes. Derive immutable206-entry accepted72 source manifest with current96 SDK and current reviewed helpers; remove exactly five Windows-only standalone test/fixture inputs unused by Linux three-suite/native closure, add55 SDK inputs, yielding256 without increasing existing256/1MiB-file/16MiB-app/64MiB-total limits. All15 backend/six dependency inputs and pinned node4b987 remain byteexact; all96 SDK/package98/source142/currentnative54/oldcontexts preserved. Fresh source models validate exact input inventory, exclusion closure/no dropped Linux assertions, version/count/currentinstalled origin/caps and mutable drift refusal before target. Actual99 runs only filehealthy/servicehealthy in fresh owned parent/net/mount/PID isolation, preserved original75s38packet150ms/real DNS/IPv6 rejection/reauth1CID2KIDs/exact independent escrow/normal core0-before-close/route-resolver/parent-outside preservation and native graph retirement. Source InstalledClient compares whole96 SDK/dependency members and loaded module origins, no source SDK execution. Keep original coordinator/children/guardian/service/peers/cleanup/protected checks observed with <=30s polls/<=60s updates; timeout or missing proof retains owned UNKNOWN without savedPID adoption or cleanup retry. Save independent original results/packets/ledger/namespace/installed proof readback. No Windows replay, physical A-B-A, new boot/crash/recovery, initializer/fullMB4/MB5/CI acceptance. Sequential cases stop on failure, preserve all failures/unchanged assertions. Review/checkpoint/commit/push truthful finite outcome.
+- Covers: REQ-265
+
+### 2026-12-17T09:46:37+00:00 - record-D
+
+- Detail: D-280-1: MB4 current dev23 SDK96 installed Linux full normal parity, not a new feature or confirmed product defect. Windows REQ263 actual acceptance remains blocked by protected UNKNOWN/freshcontext request; TASK279 local repair closed/pushedba3e5e3. Read full72/73 normal-fault evidence, current209 installed96 Linux15 component modes, generic InstalledClient/fullparent/routed code and read-only99 survey; historical fullnormal covers SDK41, current96 has no fullnormal receipt. Reuse unchanged strict file and service normal targets with separately approved cc3/d51 and c671/2bf runtimes; no SDK/product/runtime/accounting edits or fallback. Existing root-owned dev23 installed prefix/regular Python hash6aad and SDK96/package98 frozen wheel/catalog verified before/after; source manager/profile generation/observers remain explicit fixtures. New exclusive root0700 stage on existing /data scratch, no mount/cache/service changes. Derive immutable206-entry accepted72 source manifest with current96 SDK and current reviewed helpers; remove exactly five Windows-only standalone test/fixture inputs unused by Linux three-suite/native closure, add55 SDK inputs, yielding256 without increasing existing256/1MiB-file/16MiB-app/64MiB-total limits. All15 backend/six dependency inputs and pinned node4b987 remain byteexact; all96 SDK/package98/source142/currentnative54/oldcontexts preserved. Fresh source models validate exact input inventory, exclusion closure/no dropped Linux assertions, version/count/currentinstalled origin/caps and mutable drift refusal before target. Actual99 runs only filehealthy/servicehealthy in fresh owned parent/net/mount/PID isolation, preserved original75s38packet150ms/real DNS/IPv6 rejection/reauth1CID2KIDs/exact independent escrow/normal core0-before-close/route-resolver/parent-outside preservation and native graph retirement. Source InstalledClient compares whole96 SDK/dependency members and loaded module origins, no source SDK execution. Keep original coordinator/children/guardian/service/peers/cleanup/protected checks observed with <=30s polls/<=60s updates; timeout or missing proof retains owned UNKNOWN without savedPID adoption or cleanup retry. Save independent original results/packets/ledger/namespace/installed proof readback. No Windows replay, physical A-B-A, new boot/crash/recovery, initializer/fullMB4/MB5/CI acceptance. Sequential cases stop on failure, preserve all failures/unchanged assertions. Review/checkpoint/commit/push truthful finite outcome. Alternatives: treat15installed components as fullVPN or reuse historicalSDK41 outcome would fabricate current acceptance; redo a resolved Linux DNS defect violates source evidence. Choose unchanged fullnormal acceptance on installed96. Exactly five removed inputs are clients/desktop/test_windows_adapter.py,test_windows_dns_observer.py,test_windows_network_journal.py,test_windows_network_state.py,windows_adapter_fixture.py; no SDK files or required Linux helper/test omitted. Explicit limited fixture closure is not a whole-repository/rootCI source snapshot.
+- Covers: REQ-265
+
+### 2026-12-17T09:46:42+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T09:46:44+00:00 - role-planner
+
+- Detail: Planned TASK-280 REQ-265 requirements/acceptance matrix/design/implementation plan for current96 installed Linux fullnormal gap in confirmedMB4 after279partial Windowscontext block. Read72/73 actual historical41 and209current96component15, current InstalledClient/parent/routed/helpers and readonlysurvey99 originalchannel/local0closed. TwoQA/three docs, no product changes; strict256closure includesall96 andexcludesfiveunused Windows-only fixtures, approved installed96/cores/node and unchanged native75s38packet150ms/DNS/IPv6/reauth/ledger/normalexit and originalgraph/host cleanup. Models and independent actual readbacks required; old142/96/98/54 and allUNKNOWN preserved. Windows pending context independent, no new feature/defect or fullMB4 acceptance invented.
+- Covers: REQ-265
+
+### 2026-12-17T09:46:45+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1343-20261217094645
+
+### 2026-12-17T09:46:47+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-280; ready_output=continuous-hardening-r1343-20261217094645
+
+### 2026-12-17T09:47:22+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1343-20261217094722 for TASK-280
+
+### 2026-12-17T09:47:23+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1343-20261217094723: agent owns TASK-280
+
+### 2026-12-17T09:47:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1343-20261217094725 for TASK-280
+
+### 2026-12-17T10:23:32+00:00 - record-I
+
+- Detail: I-280-1: Current source/model gates pass but actual SETUP correctly blocks tool fingerprint. Readonly diagnosis confirms no stage/source/native cases; approved installedPython6aad differs from current manageralias/usr/binPython665, bothrootowned. Initial new QA reused app fingerprint for tooling without evidence; fix role separation in fresh scope, not product/runtime/hashguard relaxation. Local pkgMD5 corresponds3.12.3-1ubuntu0.19, not authentication/vulnerability proof. Historicalorigin-negative intentionallypostFalse; fixed localprecheck torequire exactnegative+14positive modes. Source insertion CRLF assertion caughtbeforeedit, old72 bytes preserved. No new productdefect/policy/skill change inferred.
+- Covers: REQ-265
+
+### 2026-12-17T10:23:33+00:00 - record-I
+
+- Detail: I-280-2: User reaffirmed existing primary/backup Windows and Linux roles and questioned why unusable/more servers needed. Clarified existing hosts usable for login/isolated nonconflicting work, no blanket need extra physical Windowsserver. Readonly bothmetadataRPC0closed confirms stopped oldservices/fixedpathpresence, not complete originalJob retirement; oldUNKNOWN preserved. Cmdlet/hypervisor availability does not prove cleanVM readiness. No cleanup/reset/reboot/newhardware consent inferred; credentials remain memory/stdin/private only. Continue Linux verifiedtooling and assess cleanisolation on existing resources.
+- Covers: REQ-265
+
+### 2026-12-17T10:23:34+00:00 - role-implementer
+
+- Detail: Implemented TASK-280 REQ-265 under READY_TASK_OUTPUT_ID continuous-hardening-r1343-20261217094645 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1343-20261217094725. Two privateQA/three docs for current96 installed Linux fullnormal parity, exact256 closure/all96/excluded5unusedWindows fixtures/immutable backend-deps-manager-nodes/142/98/54. Original nativeassertions unchanged; current96/262/catalog/origins explicit, bounded original RPC/readback and stdincredentials/knownhostkeys. Actual attempt refused tooling hash before stage/source/native; executed files preserved, role separation diagnosis/doc only afterward. No product/runtime/network changes or full normal acceptance.
+- Covers: REQ-265
+
+### 2026-12-17T10:23:34+00:00 - role-validator
+
+- Detail: Validated TASK-280 REQ-265 source-only qa_task280_linux_installed_models.py8methods37negatives/exact256/96/98/142/54/AST original72 nativeassertions/importclosure/caps/Ruffformat. One original attempt348b9d8aaa7c SETUP1/channelclosed/local1closed rejects wrongtoolhash before stage creation; source upload/safe suites/VPN/nativeparent notstarted. Separate original readonlydiagnosis0closed confirms stageabsent, installedPython6aadregular unchanged/toolaliascanonical665rootowned; pkgmetadata md5 correspondence/version/rootancestors checked0closed, not auth/securityclearance. BothWindows readonlyRPC0closed usable/nonconflicting, old stoppedsvc/fixedroots retainedUNKNOWN. No packet/ledger/nativecleanup/hostpostcheck/fullVPN/CI result claimed; all executed sources/failure artifacts retained.
+- Covers: REQ-265
+
+### 2026-12-17T10:23:35+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-280 REQ-265 Implementation Quality Contract in same-agent review. Existing version acceptance gap legitimate, no reopened resolved DNS defect/newproductfeature. Exact source256 includes96 SDK without cap increase or native assertion loss. Actual preflight correctly prevents unverified tooling execution; precheck wrongly equated installed and tooling roles. Obvious better alternative is fresh explicit role-specific tooling verification rather than guard removal, oldfingerprint fallback or product changes. Source/model evidence cannot establish unexecuted fullnormal. Approve only partial rollback checkpoint/push; preserve failure/noStage/old142-98-54/WindowsUNKNOWN, continue separate tooling context and existing-server isolation survey, no more-server or cleanup consent assumption.
+- Covers: REQ-265
+
+## TASK280 current installed Linux normal tooling preflight partial (gate: partial)
+
+- Timestamp: 2026-12-17T10:23:55+00:00
+- Delivered: Two privateQA/three docs/current96 fullnormal fixture with exact256 source closure; immutable failed preflight and readonly role diagnosis
+- Verified: source-only: 8methods/37negatives/exact256-current96/98/142/54/originalassertAST/caps/Ruff. Actual SETUP1/channelclosed/local1closed before stage/source/nativecases; readonly0closed stageabsent/app6aad vs tool665/rootpkgmetadata-localMD5/ancestors, no auth/vulnclearance. No current fullnormal/packet/ledger/nativegraph/hostpostcheck. BothWindows readonly0closed usable nonconflicting, oldfixedroots UNKNOWN preserved.
+- Next: Commit/push honest TASK280 partial. Next scope explicitly verifies and separates current root-controlled QA tooling Python665/package metadata from approved installed-client Python6aad, pins a new tooling reference without changing product/OpenVPN/SDK/oldcontexts or removing guards, and then creates a fresh isolated Linux96 fullnormal attempt preserving every original assertion. User reaffirms existing3servers usable; do not request more physical Windowsservers as default. Assess existing-host clean isolation for fixedpathWindows, retain all stopped-service/fixedroot UNKNOWN; no reset/reboot/cleanup consent inferred.
+- Covers: REQ-265
+
+### Verification - TASK280 current installed Linux normal tooling preflight partial (gate: partial)
+
+- Timestamp: 2026-12-17T10:23:55+00:00
+- Verified: source-only: 8methods/37negatives/exact256-current96/98/142/54/originalassertAST/caps/Ruff. Actual SETUP1/channelclosed/local1closed before stage/source/nativecases; readonly0closed stageabsent/app6aad vs tool665/rootpkgmetadata-localMD5/ancestors, no auth/vulnclearance. No current fullnormal/packet/ledger/nativegraph/hostpostcheck. BothWindows readonly0closed usable nonconflicting, oldfixedroots UNKNOWN preserved.
+- Covers: REQ-265
+
+### 2026-12-17T10:23:55+00:00 - checkpoint
+
+- Detail: TASK280 current installed Linux normal tooling preflight partial: Two privateQA/three docs/current96 fullnormal fixture with exact256 source closure; immutable failed preflight and readonly role diagnosis; verified: source-only: 8methods/37negatives/exact256-current96/98/142/54/originalassertAST/caps/Ruff. Actual SETUP1/channelclosed/local1closed before stage/source/nativecases; readonly0closed stageabsent/app6aad vs tool665/rootpkgmetadata-localMD5/ancestors, no auth/vulnclearance. No current fullnormal/packet/ledger/nativegraph/hostpostcheck. BothWindows readonly0closed usable nonconflicting, oldfixedroots UNKNOWN preserved.; gate: partial
+- Covers: REQ-265
 

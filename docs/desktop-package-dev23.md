@@ -187,3 +187,6 @@ Same-agent review,no separate supervisor/subagent or independent review. Actual
 installed UDP parent/global policy/parent-death ordering/routes/DNS/ownership
 recovery/retention/device switch/fullVPN and MB5 remain open. Version/hash/signature
 or installed component success is not live vulnerability or production clearance.
+
+
+TASK280 prepared current96 full installed Linux normal parity, preserving frozen98/142 inputs and both approved cores. One attempt stopped before stage creation because tooling alias resolves to665 rather than installed-client6aad. No current fullnormal case ran; original209 component acceptance stays historical and unchanged.8source methods37negatives/256-source closure/original assertions pass, read-only diagnosis confirms stageabsent. Distinct tooling approval/reference is next; no dependency/runtime upgrade, fullVPN/MB4 or new security clearance follows. See [exact preflight scope](device-client.md#task280-current-installed-linux-normal-preflight-remains-partial).

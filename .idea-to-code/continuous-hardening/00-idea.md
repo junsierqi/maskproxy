@@ -1278388,6 +1278388,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278440,30 +1278441,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Actual278 ready and source show two reads, old fixture oracle expects one; actual failed and contexts remainUNKNOWN.
+- Trigger: Windows actual context blocked; independent MB4 Linux fullnormal last acceptedSDK41, installed96 only component matrix.
 - Constraints:
-  - Preserve executed278/frozen277/product54+28/archive51/allUNKNOWN, EOF/security/limits. Local only, new context required for real run.
+  - No product/SDK/runtime/accounting changes or weakened original fullnormal assertions. Preserve Windows/oldcontexts/142/96/98/54.
+  - New exclusive /data stage, existing approved installed96 reference/core/helper/node; strict256 and byte limits unchanged.
 - Planned Scope:
-  - Required Now: Fresh279 native12/builder/codec/two docs; correct two expected words using historical actual and source; pinned local build/negative/native predicate regression.
-  - Deferred: Remote coordinator/new approved Windows context and complete actualSYSTEM/initializer/recovery/fullMB4.
-  - What READY Will Cover: Sixteen QA/document paths and local-only regression, no remote changes.
+  - Required Now: Two private QA files/three docs, source models/isolated installed96 file-service fullnormal matrix and independent readback.
+  - Deferred: Windows newcontext, physical cross-device A-B-A, crash/newboot/recovery/installer/fullMB4 and laterMBs.
+  - What READY Will Cover: Limited Linux acceptance fixture and finite actual two-case normal evidence, no SDK implementation change.
 - Options Considered:
-  - Change product statistics/skip EOF to fit old oracle: invalidates integrity behavior.
-  - Edit executed278 or reuse UNKNOWN fixedroots: destroys evidence/ownership boundary.
-  - Fresh279 two-word oracle correction anchored to actual historical ready and source increments.
+  - Reuse historical41 fullnormal or current96 component success as full evidence: wrong version/scope.
+  - Reopen resolved DNS implementation defect: contradicted by55/72/73 later acceptance.
+  - Reuse unchanged strict fullnormal targets with approved current96 installation and explicit limited source closure.
 - Decision:
-  - Chosen option: Fresh279 two expected read counts become2; all other behavior/assertions/caps stay exact.
-  - Decision reason: Fixes a confirmed QA error using actual source and native evidence, without inventing a product defect.
-  - Rejected options: Product weakening, old artifact rewrite, unsafe rerun or extra fault variants.
-  - Unverified items: All actual279 results and complete original retirement/cleanup/recovery remain pending a new context.
+  - Chosen option: Current96 isolated file/service normal parity, preserve original native assertions and independently verify install/graphs/ledgers.
+  - Decision reason: Closes existing version acceptance gap while Windows waits; no invented product work or mock success.
+  - Rejected options: Old-version relabeling, assertion/cap expansion or unrelated implementation.
+  - Unverified items: Current96 fullnormal actual outcome; read-only survey and component15 do not prove it.
   - Decision adequacy:
-    - Alternatives checked: Inspect actual278 cases2/4 word21=2 and StorageRelease::read_record payload/EOF increments, frozen actor and codec CASES.
-    - Why selected path is better under current constraints: Two explicit fixture words plus regressions preserve product and original failed evidence.
-    - Not-proven-optimal boundary: Historical partial ready reparse is source regression, not a new successful SYSTEM run or complete cleanup.
+    - Alternatives checked: Read72/73/209 docs/evidence, InstalledClient generic96 verification, parent/routed code and read-only99 survey.
+    - Why selected path is better under current constraints: Reuses mature accepted owned parent/strict packet-DNS-accounting oracles rather than new network executor.
+    - Not-proven-optimal boundary: Source manager/profile/observers are labeled fixtures; normal-only two cases do not cover crash/reboot/allplatforms.
 - Verification Plan:
-  - source-only: Exact54+28/278/277/archive51/projections, direct actual/source oracle regression, strict negative/canonicalBase64/SD/file models and format/import/caps.
-  - fixture-only: Pinned fresh local native build and optional extracted actual old/new native predicate regression only; no target execution.
-- Required User Input: New approved isolated Windows context is needed only for later real acceptance; asynchronous request pending, local repair authorized.
+  - source-only: Exact256 source/current96/98/142/54/old72/dependencies/node/closure/excluded5/AST original assertions/version-origin-negative models/caps/Ruff.
+  - fixture-only: Existing safe Linux suites then actual installed96 two-case75s38packet150ms/DNS/IPv6/reauth/ledger/normalexit0/whole original graph/parent-outside/installed origins and independent raw evidence.
+- Required User Input: none for authorized isolated Linux99; Windows freshcontext question stays pending independently.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279390,6 +1279392,8 @@ REQ-263 TASK277 acceptance extension: stage/build unmodified actual existing-onl
 REQ-263 TASK278 acceptance extension: actual full2680v16 canonicalBase64 proofs/fivecases/raw strict SD/current54+28/original lifetime and cleanup; preserve8192line and all earlier caps, no production authority/recovery claim. Frozen277 unused hex build remains historical.
 
 REQ-263 TASK279 local oracle repair: exactly two reads from actual278/source; preserve executed inputs/UNKNOWN and all product/EOF/caps, new actual environment still required.
+
+| REQ-265 | MB4 current installed96 Linux fullnormal parity | Unchanged file/service native assertions and installed origin bytes | No old41/component15 as full success | QA only | Approved96/cc3-c671 contexts | Original graph/cleanup/UNKNOWN | Existing75s38packet150ms/256 caps | No SDK/runtime fallback | Independent ledger/original receipts | No credentials | Exact256/96/98/142/54 | Two normal cases only | source-only;fixture-only |
 ## Design
 
 
@@ -1279735,6 +1279739,8 @@ Source inspection before build shows StorageIdentity::open_existing also uses sh
 REQ263 actual isolated SYSTEM InstalledRuntime acceptance after277 build-only staging. Decoder integration preflight found two2680 proofs in one hex storage frame exceed existing8192 line cap, despite total16384 actor cap. Preserve frozen277 inputs/images/unexecuted status; derive fresh278 twelve nativeQA inputs and pinned builder, only namespace/magic/version16 and canonical Base64 stdout representation change. Five existing-only cases/raw SD/fixedroot producer/lifetime logic stays exact from277; current54/product28 unchanged. Keep all framing/per-image/upload/free-space/time bounds, no cap expansion. Independent direct2680v16 decoder validates full Base64 and byte-exact downloaded ready/done, unchanged1000positive/image/release/normalchild prefix, 5x24case facts, 4originalIDs,16phaseaccurate counters,4SDlengths and two4x128rawSD phases with strict9004/SYSTEM/group/twoFAACE/exact serviceSID/bounds/coverage/no padding or altered SD. Missingfixedroot/wrongdigest/fullbinding/exclusive-state refusal with firstreader intact/newreader afterclose; no fake release-stage collision. Test source models/negative semantic and framing/file mutations before target. Derive coordinator from accepted274 original lifecycle, new278 builder/actual-header guard/exact54+28+277frozen comparisons; do not call obsolete frozen51 guard. Enforce exact service/fixedimage/fixeddata/PFQA absence before native execution and aftercleanup, preserve approved backup root/runtime34/current7/82guards/54pins/twoouterJobs and original SCM/process/thread/normalchild/wholeJobs, calling0 fsyncclose-before-go and raw-output fsyncclose-before-decode. Use supplied credentials only via memory/stdin, known hostkey policy, no private output staged. Execute one fresh owned backup cohort with finite original coordinator monitoring and independent original result/event/file readback or bounded retained UNKNOWN on failure; no savedPID adoption/retry/unknown cleanup. Scope is finite actual existing-only component, not authenticated package/currentexecutingimage initializer, image-replacement mismatch/closeinjection/originalwritercrash recovery/fullMB4/client/VPN/CI. Preserve all277/275 failures/archive51/olderUNKNOWN and commit/push only truthful scoped result.
 
 Fresh local-only correction of REQ263 fixture read-count oracle after actual278 failed/committed67fbf0b. Native StorageRelease reads payload plus separate EOF; immutable actual278 ready cases2/4 each report2, while old native actor and codec expected1. Derive fresh279 twelve QA native files/builder/codec, namespace/magic/version17 and ONLY those two expected read-count words change; no product54/28/EOF/security-limit/assertion change. Preserve executed278 inputs/coordinator/codec/build/context/raw/failure and fixedrootUNKNOWN, frozen277/archive51/history byteexact. Keep full2680/canonicalBase64/8192line/16384actor/131072outer/image262144/upload1MiB limits and all other exact case/SD/cleanup expectations. Add regression comparing oracle directly to actual historical ready and source two increments, reject old count1/0/3, reparse historical partial ready SD with expected old native SID without manufacturing done/cleanup/fullacceptance. If a generated local native actor-predicate regression is used, extract exact old/new functions and compare oldfalse/newtrue against historical ready; no SCM/filesystem target calls. Pinned fresh native build and local source-model/canonical-frame/SD/file negatives/exact projections/format/imports review only. Old backup270 context macro guard is a local build reference, not permission or readiness to execute on blocked backup278; no remote coordinator or actual run in279. Fresh approved isolated Windows context remains required for next actual acceptance; asynchronous request pending while local work continues. Do not clean/adopt/retry any UNKNOWN or add speculative faults; actual fullSYSTEM caller/initializer/recovery/fullMB4 remains unverified. Focused truthful partial source checkpoint/commit/push.
+
+MB4 current dev23 SDK96 installed Linux full normal parity, not a new feature or confirmed product defect. Windows REQ263 actual acceptance remains blocked by protected UNKNOWN/freshcontext request; TASK279 local repair closed/pushedba3e5e3. Read full72/73 normal-fault evidence, current209 installed96 Linux15 component modes, generic InstalledClient/fullparent/routed code and read-only99 survey; historical fullnormal covers SDK41, current96 has no fullnormal receipt. Reuse unchanged strict file and service normal targets with separately approved cc3/d51 and c671/2bf runtimes; no SDK/product/runtime/accounting edits or fallback. Existing root-owned dev23 installed prefix/regular Python hash6aad and SDK96/package98 frozen wheel/catalog verified before/after; source manager/profile generation/observers remain explicit fixtures. New exclusive root0700 stage on existing /data scratch, no mount/cache/service changes. Derive immutable206-entry accepted72 source manifest with current96 SDK and current reviewed helpers; remove exactly five Windows-only standalone test/fixture inputs unused by Linux three-suite/native closure, add55 SDK inputs, yielding256 without increasing existing256/1MiB-file/16MiB-app/64MiB-total limits. All15 backend/six dependency inputs and pinned node4b987 remain byteexact; all96 SDK/package98/source142/currentnative54/oldcontexts preserved. Fresh source models validate exact input inventory, exclusion closure/no dropped Linux assertions, version/count/currentinstalled origin/caps and mutable drift refusal before target. Actual99 runs only filehealthy/servicehealthy in fresh owned parent/net/mount/PID isolation, preserved original75s38packet150ms/real DNS/IPv6 rejection/reauth1CID2KIDs/exact independent escrow/normal core0-before-close/route-resolver/parent-outside preservation and native graph retirement. Source InstalledClient compares whole96 SDK/dependency members and loaded module origins, no source SDK execution. Keep original coordinator/children/guardian/service/peers/cleanup/protected checks observed with <=30s polls/<=60s updates; timeout or missing proof retains owned UNKNOWN without savedPID adoption or cleanup retry. Save independent original results/packets/ledger/namespace/installed proof readback. No Windows replay, physical A-B-A, new boot/crash/recovery, initializer/fullMB4/MB5/CI acceptance. Sequential cases stop on failure, preserve all failures/unchanged assertions. Review/checkpoint/commit/push truthful finite outcome.
 ## Implementation Plan
 
 
@@ -1339704,3 +1339710,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact54+28/278/277/51archive/namespace-two-word projections/source-actual oracle/models/caps/format.
 - fixture-only: Pinned local native build and optional exact extracted old/new predicate regression, no remote execution.
+
+### TASK-280: Verify current installed Linux normal parity
+Covers: REQ-265
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task280_linux_installed.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task280_linux_installed_models.py
+- docs/device-client.md
+- docs/development.md
+- docs/desktop-package-dev23.md
+Execution Details:
+- MB4 current dev23 SDK96 installed Linux full normal parity, not a new feature or confirmed product defect. Windows REQ263 actual acceptance remains blocked by protected UNKNOWN/freshcontext request; TASK279 local repair closed/pushedba3e5e3. Read full72/73 normal-fault evidence, current209 installed96 Linux15 component modes, generic InstalledClient/fullparent/routed code and read-only99 survey; historical fullnormal covers SDK41, current96 has no fullnormal receipt. Reuse unchanged strict file and service normal targets with separately approved cc3/d51 and c671/2bf runtimes; no SDK/product/runtime/accounting edits or fallback. Existing root-owned dev23 installed prefix/regular Python hash6aad and SDK96/package98 frozen wheel/catalog verified before/after; source manager/profile generation/observers remain explicit fixtures. New exclusive root0700 stage on existing /data scratch, no mount/cache/service changes. Derive immutable206-entry accepted72 source manifest with current96 SDK and current reviewed helpers; remove exactly five Windows-only standalone test/fixture inputs unused by Linux three-suite/native closure, add55 SDK inputs, yielding256 without increasing existing256/1MiB-file/16MiB-app/64MiB-total limits. All15 backend/six dependency inputs and pinned node4b987 remain byteexact; all96 SDK/package98/source142/currentnative54/oldcontexts preserved. Fresh source models validate exact input inventory, exclusion closure/no dropped Linux assertions, version/count/currentinstalled origin/caps and mutable drift refusal before target. Actual99 runs only filehealthy/servicehealthy in fresh owned parent/net/mount/PID isolation, preserved original75s38packet150ms/real DNS/IPv6 rejection/reauth1CID2KIDs/exact independent escrow/normal core0-before-close/route-resolver/parent-outside preservation and native graph retirement. Source InstalledClient compares whole96 SDK/dependency members and loaded module origins, no source SDK execution. Keep original coordinator/children/guardian/service/peers/cleanup/protected checks observed with <=30s polls/<=60s updates; timeout or missing proof retains owned UNKNOWN without savedPID adoption or cleanup retry. Save independent original results/packets/ledger/namespace/installed proof readback. No Windows replay, physical A-B-A, new boot/crash/recovery, initializer/fullMB4/MB5/CI acceptance. Sequential cases stop on failure, preserve all failures/unchanged assertions. Review/checkpoint/commit/push truthful finite outcome.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected72/73 strictfullnormal and209 installed96component evidence, current InstalledClient/parent/routed source and readonly99 approved runtime survey; do not reopen superseded DNS work.
+- Assumption Handling: Verify historical41 and component96 differ from full current96, normal evidence not crash/boot/physicalA-B-A/security; manager/profile/observers source fixtures while actual SDK origins sealed.
+- Scope Boundary: Verify TASK-280 REQ-265 two privateQA/three docs only; exact256 limited closure including96 SDK, five unused Windows-only fixture inputs excluded explicitly, product96/package98/source142/native54 unchanged.
+- Real Path / Mock Policy: Test actual installed96 CLI in approved Linux root context/no sourcefallback and unchanged fullnormal file/service target. Source models/read-only survey are not full native results; no mock runtime/accounting acceptance.
+- Regression Surface: Test local source/inventory/version-origin/cap/model negatives, remote three safe suites then original75s38packet150ms/DNS/IPv6/reauth/independent ledger/normalcore0 and complete originalparent/peer cleanup, installed proof pre/post hashes.
+- Security/Safety Notes: Verify new exclusive0700/data stage, knownhostkey/stdincredentials/approved cores/node, oldroots unchanged/no mount/cache cleanup or hostservice changes, finite originalcoordinator/children/Jobs-equivalent/peers/protection monitoring and UNKNOWN retention.
+- Shortcut Risk Check: Verify no cap increase or dropped native assertions/Linux helper/SDK file, wholegraph missingresult not pass, no source or oldinstalled fallback and no Windows UNKNOWN adoption; only finite sameversion normal acceptance.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract/exactsource closure/dependencies/installedorigins/original unchanged assertions/raw packet-ledger-nativegraph readback and failures. Obvious better alternative is current installednormal verification rather than speculative Linux patch or relabeling old components.
+Done Criteria:
+- Exact bounded source/model checks and two unchanged current-installed normal cases/independent origin-packet-ledger-wholegraph-protection readbacks pass or bounded failure retained. No production edits/fullMB4 claim; truthful docs/review/checkpoint/commit/push.
+Planned Verification:
+- source-only: Current exact96/98/142/54/256closure/old72/compiled-dependency-node bytes, models/originalassertAST/Ruff/caps.
+- fixture-only: Safe remote suites and installed96 strict file/service75s38packet150ms normal native path, exact accounting/original graph and installed/host postchecks with originalcoordinator observed.

@@ -2145,3 +2145,68 @@ TASK171 / REQ171 新增未激活WindowsUdpTransport组件及24个明确替身测
 
 
 TASK172 / REQ172 新不可变dev20 SDK80/82输入及选定99源完成Windows15/Linux12安装组件验收；独立原生队列实际执行新Python UDP组件，两原始socket、九往返与Linux独立序号/源端口一致，错误输入/载荷/跨线程拒绝及Job先于93个读句柄退役通过。原有WFP6空/7持久案例和强制未知状态语义保持，旧92/41保护一致。仅组件，不是完整VPN/核心接入；失败队列及代码祖先角色修正、资源和全部边界见[dev20安装与UDP组件验收](desktop-package-dev20.md)。
+
+
+## TASK280 current installed Linux normal preflight remains partial
+
+Current SDK96/dev23 has installed component acceptance, while historical full
+normal72/73 used SDK41. This scope prepared current-version file/service normal
+parity without reopening resolved DNS implementation defects or changing product
+code. Exactly256 source inputs include all96 SDK files: accepted72 baseline206
+plus55 newer SDK inputs, minus five unused standalone Windows test/fixture files.
+The three Linux safe suites/native closure and every original native assertion
+remain. Original256/1MiB-file/16MiB-app/64MiB-total limits are unchanged. Backend15,
+dependencies6, manager/node inputs, selected142/package98/native54 remain exact.
+Source256 manifest a0bb09a8983f55c50f2d462042dd43cf1b774528673936ba0e19e31c08a4bf24;
+archive49895100ef34154f664bbd6e96cbef72a4bd21bba1854fb875f121ba7039ae7f.
+Eight source methods/37 negatives and AST equivalence of original72 native
+assertions pass. Existing96/262/version/catalog and SDK-origin constraints are
+explicit; source models do not establish an actual normal result.
+
+One attempted cohort348b9d8aaa7c stopped in SETUP, exit1/channelclosed/local
+coordinator1/closed. The preamble rejects tooling Python fingerprint before
+creating a stage, uploading source, safe suites or VPN/native parent execution.
+Separate original read-only SFTP diagnosis0/closed confirms the proposed /data
+stage absent. No native/namespace/packet/accounting/full-host preservation result
+exists; no full-normal audit was written, and no rerun/cleanup was performed.
+The failure is a QA tooling-context fingerprint mismatch, not a product DNS,
+network or installed96 defect. Preserve exact executed source/context/logs.
+
+Installed96's regular private Python remains8025024 bytes/SHA256
+6aadb2fdb67d93edade833a074619e6be6b060d25ef47b0cebb6f0aa952bd410.
+The manager environment's existing alias resolves to root-owned /usr/bin/python3.12,
+8014048 bytes/SHA256
+665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a.
+They are distinct current roles; the new preamble incorrectly reused the
+installed-client fingerprint for the tooling alias. No cause for historical
+system-file change is inferred. Read-only local package metadata reports
+python3.12-minimal 3.12.3-1ubuntu0.19 amd64/install-ok; its local file MD5 matches.
+That is correspondence with trusted-host metadata, not package authentication
+or vulnerability clearance. Explicit root-controlled ancestors are not group/
+other writable. Product Python, approved OpenVPN cores/companions and all old
+package/runtime contexts remain unchanged. Linux pathname execution is not an
+immutable FD execution guarantee.
+
+Next scope must explicitly distinguish and verify QA-tooling and product
+interpreters, establish a fresh tooling reference rather than skip the mismatch,
+and then plan a new isolated attempt with all original75s/38packet/150ms/DNS/
+IPv6/reauth/escrow/normalcore0/graph/host/installed-origin assertions intact.
+No production SDK upgrade, PATH/old-install fallback or global environment change
+is authorized by this failed preflight. First local source precheck also caught
+that historical origin-negative intentionally has postcheckfalse; it now requires
+that exact negative mode plus fourteen positive postchecks, never blanket success.
+A newline-sensitive template insertion assertion stopped before editing; CRLF
+was handled explicitly without changing accepted old72 bytes. Ruff/format/source
+checks pass; same-agent review only.
+
+The user reaffirmed primary Windows, backup Windows and Linux server roles and
+asked whether they are usable/need more Windows servers. Both Windows logins and
+original read-only metadata channels0/closed pass. Primary has stopped historical
+256/217 services and fixed MaskProxy image directory; backup has stopped278 and
+both fixed image/data directories. Stopped/PID0 metadata is not original whole-Job
+retirement proof. Both remain useful for nonconflicting work; this does not require
+blanket replacement servers or authorize deleting old UNKNOWN. Clean isolation for
+the specific fixed-path test must be assessed on existing resources first. Presence
+of a VM cmdlet or hypervisor flag alone does not establish an available clean VM.
+Raw host/SID/context inventories remain private; no host service, VM, directory or
+old protection was modified. All older Windows UNKNOWN remains preserved.
