@@ -2375,3 +2375,71 @@ receipt/SD decoder and complete original native/SCM/child/outerJob retirement be
 pins/guards require TASK268. Flush/close faults, crash/rollback/recovery, initializer,
 runtime/IPC/fullclients/CI and every historical UNKNOWN remain open. No service or
 remote resource was started by TASK267.
+
+
+## TASK268 actual controlled completed-write failure
+
+Fresh f12aec4951f8 uses the exact final2675y03_rrd images and current266 runtime/
+process context, new t267-store/service267/protectedQA267 only. This is explicitly
+the QA-instrumented completed-write error case, not a natural OS failure or an
+unmodified binary. First actual run passes. Winner row0 creates0 and the real
+WriteFile succeeds once with606 actual bytes, yet its substituted return is FALSE/
+error29. StorageRelease returns29/write_unknown6, no record, no reads, no flush;
+second commit and verify both return1247 with no additional I/O. Exact injection
+facts are(1,1,606,1,1,606,0,0,29,0,1247,1247). Cipher582, crypto1/free1, SD4/free4,
+handles2 and original close succeed; business error29/outcome6 remain. Loser row1
+refuses183/nativec0000035 with no data/crypto I/O. This directly demonstrates that
+a reported failure cannot imply no bytes were written. No physical durability or
+successful record is inferred from the native write count.
+
+Written state/receipt/image parent snapshots remain(3,3,1,1,0,0) twice. Both original
+ready and first attempts precede release; two original thread waits/exits0 and two
+thread/six event closes precede trial removal. Original trialID, two same strict
+SDs/control9004/target serviceSID/SHA and own-post bytes match before once disposition,
+known metadata/delete closes and exact absence. Archive448 has two112 headers and
+two112 descriptors/four writes; native SD queries/frees are2/2. Hash is
+448c7c0e5af15cca335e82631fa504697bf5de1c94938178783847d1b2ac0156.
+The ordinary positive writer then runs with hook disabled, including real flush/
+readback. Positive image/14actor denials/independent child prefix also passes;
+historical264 reader race and262 twentycase/leaf evidence is not claimed rerun.
+
+Direct1424/v12 ready/done files match raw6425-byte/four-frame actor output and the
+entire424-byte tail.131 original events/48934 bytes/result match independent hashes;
+event SHA256 b0d98551d53021e5d6f743131a9c32d76eb6e320190122db54c098a0736634ca.
+Native SCM/service50/thread/process/independentchild retirement and both original
+outerJobs0/0 precede54 explicit pin-close pairs. Raw48-byte Job records each have
+total2/active0/terminated0 matching one tracked extra member; native service exit50
+is the intentionally unsupported fixture outcome, not production readiness. All
+five original preflight/stage/ready/run/post coordinators exit0/channelclosed; local
+Node-owned coordinator exits0/closed/empty stderr.82 protected hashes remain identical
+in all four maps, exact service/fixed-root absence passes. Payload535831/freeC minimum
+13670162432 preserve original1MiB/256MiB limits; actor15s/16384 and outer40s unchanged.
+
+Seven source-only model methods/548 fixed-word negatives pass, including either
+winner order, independent trial ciphertext and permitted post-deletion ID reuse.
+651 actual downloaded-receipt mutations are refused: every fixed native/returned
+fact, exact proof files/fulltail, SD header/ID/digest, matching rehashed malformed
+SD semantics, wrong SID, malformed frames/files and exact booleans. Semantic wire
+mutations carry matching readback files, preventing file mismatch alone from being
+credited as semantic validation. Frozen15/native51/product26/current7/runtime34/
+old266 exact, Ruff-no-cache/format and source/wholegraph review pass. Same-agent
+review only; source SHA256 fda25ae0f2497e35ef86852c03f50743c647686b977eeeeb97521a316a93aa2a,
+runner ceb2b419636545a1eea4592ea54067c21efe5f97a551b1e055a4be340b658370,
+codec362a988bf65e0b76dcd05952b42ea7353fef4ecd616fc3a2bdaa6993593bda4a.
+Raw authority remains the exclusive task268-system-write-fault-audit.json/cohort;
+independent review is build/task268-plan/review.json. Build267's native_executed:false
+remains its historical build-time statement, not a reason to rewrite that receipt.
+
+Prelaunch first rejected stale builder265 reference, then inherited input count12;
+both were corrected before remote execution to exact267 builder/15 inputs. Original
+failure outputs remain; no target was rerun. Node kernel idle reset explicitly did
+not execute the first import; reimport completed before the original coordinator
+was launched. TASK267 finish console printed stale TASK265 text; Git0b6f37e's subject,
+six-file staged review/ledger and original push0 establish the actual267 checkpoint.
+Do not use that stale sentence as acceptance or rewrite historical artifacts.
+
+REQ260's finite completed-write injection component is accepted. Flush/close faults,
+uncertain native retirement/crash/rollback/recovery, production initializer/runtime/
+IPC/fullclients/CI, QA-seed/OS-metadata trust limits and every old primary/64fd/older
+UNKNOWN remain open. No saved-PID adoption, SD restoration/repair, privileged CAS,
+global ID nonreuse, ordinary-user fallback or production activation is inferred.
