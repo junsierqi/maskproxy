@@ -1673,3 +1673,62 @@ can continue while that is unresolved. Restricted-token release access, races,
 write/flush/close faults, rollback/crash, trusted initializer/runtime integration,
 full Windows/Linux and later platforms plus master remaining MBs remain open.
 Old72289/72296 and217/227/243/246/247 UNKNOWN are preserved alongside256.
+
+## TASK257: local SD restoration diagnosis, SYSTEM acceptance still open
+
+A fresh ordinary-user owned-file fixture executes the same GetSecurityInfo and
+SetSecurityInfo DACL roundtrip as TASK256. Four complete original/narrow/current/
+restored descriptors and separate API, validity, length, control, revision and
+comparison records are written to exclusive files and fsynced before assertions.
+The original file HANDLE is used throughout; no service, shared directory,
+network state, product source or old UNKNOWN resource is changed.
+
+The first actual local run task257-sd-2pzjirt2 exits0. Both descriptors are160
+bytes; the original control is0x9004 and restored control0x9404, differing at
+byte3 only. The intermediate narrowed descriptor also has control0x9404.
+The own-post comparison passes; all native token/file handles and seven native
+allocations have explicit known close/free receipts. The owned test file stays
+under its private ignored build cohort for inspection. This is a local native
+fixture observation, not a claim that raw equality or the product strict policy
+passed. TASK256 remains partial: its missing raw descriptors cannot be supplied
+retroactively, and its exact SYSTEM failure cause is still unestablished.
+
+Microsoft documents that security-descriptor operations update control bits and
+that SetSecurityInfo applies automatic inheritance rules; see
+[descriptor operations](https://learn.microsoft.com/en-us/windows/win32/secauthz/security-descriptor-operations)
+and [automatic propagation](https://learn.microsoft.com/en-us/windows/win32/secauthz/automatic-propagation-of-inheritable-aces).
+Those documents support investigation, not permission to weaken the exact
+product predicate or to overwrite external ACL changes. A subsequent controlled
+fixture must either prove supported restoration with exact original bytes and
+strict policy, or avoid restoration by isolating the permission-negative case
+after all positive readers and retaining exact own-post cleanup evidence. Neither
+route may treat changed control bits as an accepted original descriptor.
+
+Backup Windows10.20.30.10 was inspected read-only after the user restored
+in-memory authentication. The original SSH command exits0; current build26300,
+boot2026-12-16T02:24:10.3691140Z, no existing mpqa-20261210 runtime directory,
+MaskProxy service or fixed image folder was observed. Its historical TASK78/79/
+153 approval does not establish this current environment. Raw bounded output
+and host-key digest are retained under build/task257-plan. The first collector
+incorrectly rejected nonempty PowerShell stderr despite exit0 and did not save
+those first raw bytes; a fresh read-only observation saved both streams before
+validation. No native SYSTEM fixture has been started on this host in TASK257.
+
+The source-only history review covers1207 Git blobs and32 contextual findings:
+parser markers, rejected userinfo URLs, test literals and labels; it is a limited
+pattern scan plus context review, not an exhaustive secret guarantee. Existing
+master through f2d45e8 was pushed to the user-authorized GitHub repository.
+A classification script initially omitted two negative-test paths and asserted;
+the shell still proceeded with that authorized push after the earlier manual
+context review. The error and corrected classification are retained, and future
+pushes use checked sequential calls. Private QA, raw evidence, build output,
+credentials and the unrelated zero-byte local file are excluded from Git.
+
+Final formatted-source run task257-sd-_46yxmj7 exits0 with the same byte3/0x0400
+observation. All three fresh local cohorts retain51 events, four raw descriptors
+and9 explicit known native closures each. Independent Python decoding checks the
+relative header, owner/group SIDs, ACL bounds and exact full-access ACEs: original
+and restored owner/group/DACL entries match, but raw bytes/control do not. Source
+SHA256 is60b44c5bccfaa153b3dfc56f468cb80b4ce62a4a0329105b406781b5e9883701;
+Ruff checks/format pass. All51 product inputs and executed256 QA hashes match.
+The two earlier source revisions and their executed copies remain historical.

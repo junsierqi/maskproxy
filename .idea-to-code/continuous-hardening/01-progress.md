@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: User-requested pause with accurate backup history and TASK256 partial failure evidence
-- Next gate: REQ256 partial, SDrestore/native wholegraph failed; backuphistory correction is source-only
+- Current focus: Local SD diagnosis complete; REQ256 remains partial; terminal-negative design next
+- Next gate: Fresh terminal negative design/current backup provenance and wholegraph acceptance remain pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned requirements and acceptance matrix TASK-256 REQ-256 fourteen QA/docs paths/frozen51/26inputs/history255, Controlled Exploration and Implementation Quality Contract. Inspected storage_release.cpp read_record/verify/prepare_context and task255-release-cases.cpp. Twenty actual native damaged/truncated/header/cipher/strictSD/wrongroot/validDPAPIwrongnonce/wrongimage/finalpositive cases, encrypted input archive131072/4096chunks/flush-before-attempt, known close and own-ID byte restore; actualSD ownpost comparison. New1704wire20x8DWORD+16aggregates, originalcaps/QA-onlyO1/complete original graph. No product repair/old adoption/fullrecovery; restricted-token/race/fault/crash explicit257+. | REQ-256 |
-| Implementer | Implemented TASK-256 REQ-256 artifacts/task256-release-cases.cpp and ten companion QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1250-20261216221755 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1250-20261216221828. Added preowned twentycase native file mutation/existingread/expectedwrongcontext/image/strictSD and exactencrypted input archive;1704wire/version7/independent source-generated decoder/archive recipes. Frozen51 unchanged; missing explicit header corrected after preserving first failed build. Actual native cohort failed in SDrestore path; sources/context kept immutable, no retries/cleanup/adoption or complete delivery claim. | REQ-256 |
-| Validator | Validated TASK-256 REQ-256 source-only frozen51/compiled26/142SDK96pkg98/history255/pinnedC++20W4WXstatic/QA-onlyO1/sourceorder and fixedcaps251904-byte tool. fixture-only13models/437additional receipt-archive negatives pass; native System15input records/14complete, case14product5 zeroReadCrypto/knownclose/unchanged then SDrestore-path13. Native proof1704phase3stage38; secondSet0/fourthSDqueryattempt not enough to distinguish error/rawSD/profile branch. Cases15-19/independentchild/fullcleanup unverified. ActualOS23184exit1/logclosed, before-actor forced-drainedJobs/SCMabsentfalse/Delete0/zero117pins; new256UNKNOWN. ReadonlyOS10848exit0/logclosed/failedproofdownload/readydoneabsent. Fullraw7289 includes20waiting+7269collectorsuffix exacthash; corrected local analysis preserved. Before-finally4guardmaps match. Firstbuild13676exit1/second32315exit0/model38360exit0/preflight20547exit0 observed; initial connector exit collected late and reporting gap disclosed. No passing REQ256/full persistence. | REQ-256 |
-| Reviewer | Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review of session handoff correction. Inspected qa_task78_backup_context.py hostname30.10 and TASK78/79 plus development.md TASK153 native backup history. Obvious better alternative:audit existing approved provenance/current drift rather than falsely assume unusedhost or repeat bootstrap. D2563 supersedes D2562 broad claim; actual255/256 evidence/native51/UNKNOWN/pause unchanged. Three docphrases corrected, no backup access/sourcefixture edits. Partial checkpoint remains unaccepted REQ256. | REQ-256 |
+| Planner | Planned requirements and acceptance matrix for TASK-257 REQ-256 three-file local SD telemetry diagnostic after inspecting task256-release-cases.cpp and product storage_security.cpp. Same-agent execution/review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract preserve frozen51/executed256. Native original-HANDLE query/set and full raw descriptors persist before assertions, explicit close/free observations. Source-only and ordinary-user fixture-only evidence; no System/service/old UNKNOWN mutation or full256 acceptance. | REQ-256 |
+| Implementer | Implemented TASK-257 REQ-256 one private task-evidence-only native Python probe and docs/windows-owner-installation.md/development.md under original PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217030203 and READY continuous-hardening-r1254-20261217030053; final review gate refreshed after ledger-only blank repair to READY_TASK_OUTPUT_ID continuous-hardening-r1254-20261217030929 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217031017. No additional source edit or native execution occurred after refresh. Original token/file HANDLE and registered nativeSD outputs, exclusive fsynced perstage raw/API/equality/close records. Finalsource60b44c5bccfaa153b3dfc56f468cb80b4ce62a4a0329105b406781b5e9883701; oldexecuted copies and256 retained. No product change. | REQ-256 |
+| Validator | Validated TASK-257 REQ-256 fixture-only actual3fresh local ordinaryuser cohorts; finaltask257-sd-_46yxmj7 originalcoordinator0. Each51events/4completeSD/9knownnativeclosures/zerochildren, original160bytes0x9004 to restored160bytes0x9404 differsbyte3 only. Independent decoder checks boundedrelativeheader/SIDs/ACL/ACE equality and rawSHA; ownpostunchanged. No strictproduct/System pass. source-only frozen51/executed256 exact, AST/Ruff/check-format and gitdiffcheck pass; freshbackupreadonlySSH0/current26300/noruntime-noservice-nofixedimage, originalchannel/clientclose. Review in build/task257-plan/review.json. Credentials memoryonly; earlier collectorrawgap remains explicit. | REQ-256 |
+| Reviewer | Reviewed TASK-257 REQ-256 Implementation Quality Contract same-agent review: user-intent fit is bounded honest diagnosis, not feature invention. Source scope is one privateprobe/twodocs; no product51 or oldUNKNOWN mutation. Realpath is nativeordinaryuser only; independent rawdecode and known9closures each3cohorts support statedobservation. Counterexample: semanticACL equality doesnotprove rawcontrol/profile or oldSystemcause. Obvious better alternative: terminal isolatedpermissionnegative afterpositiveandindependentread ratherthan relax strictpredicate/use discouraged SetKernelObjectSecurity onfiles. Actual supporteddesign and freshSystemwholegraph stillunverified. Retained failures/oldlogs/rawgaps, no falsecompleteclaim. Backupcurrent runtime stillrequiresnewprovenance. | REQ-256 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23915,5 +23915,115 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T01:57:15+00:00 - checkpoint
 
 - Detail: TASK256 partial diagnosis handoff history correction: Corrected backup context history in three docs and D2563; original partial failure checkpoint7afad45 retained; verified: source-only actual qa_task78_backup_context.py authorized10.20.30.10/test, historicalTASK78/79 and TASK153 backupnative evidence inspected. Current51/System context not established byoldhistory. Original25615inputs14complete/SDrestore13/newUNKNOWN/zero117pins and all logs preserved; no new test/native/remote execution.; gate: partial
+- Covers: REQ-256
+
+### 2026-12-17T02:52:12+00:00 - user-input
+
+- Detail: continue: User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.; action: Audit worktree and history before initial push; diagnose TASK256 SD telemetry without changing frozen product or unknown cohorts; audit historical backup provenance before current native execution. Preserve local and raw evidence.
+
+### 2026-12-17T02:57:51+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1250-20261217025751: new-related-scope TASK257 bounded local native SD restore observability for partial REQ256
+
+### 2026-12-17T02:57:52+00:00 - record-D
+
+- Detail: D-257-1: Controlled repair of REQ256 observability only: a fresh local ordinary-user owned-file fixture records original/narrow/current/restored native security descriptors, each API result, validity/length/control/revision and exact byte equality separately before assertions. Exclusive durable event files retain raw descriptors and first failures; original file HANDLE and native allocations close explicitly with receipts. No SYSTEM inference, service/host network writes, product51 changes, old256 edits/adoption/cleanup or security assertion relaxation. The local fixture diagnoses native DACL roundtrip behavior only; actual SYSTEM twentycase REQ256 acceptance and full client remain open. Backup historical/current provenance audit is read-only. User resumes and authorizes reviewed GitHub pushes. Existing master through f2d45e8 pushed successfully; history1207blobs scanned, contextual findings are parser markers/negative URLs/test literals/labels. Initial classification script omitted two known negative-test paths and asserted; shell still proceeded to authorized push after earlier manual context review. Preserve error and correct review record, use subprocess check before dependent push in future. Credential values stay memory-only; SSH key login backup refused, user restored password authentication. No product defect established.
+- Covers: REQ-256
+
+### 2026-12-17T02:57:56+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T03:00:26+00:00 - role-planner
+
+- Detail: Planned requirements and acceptance matrix for TASK-257 REQ-256 three-file local SD telemetry diagnostic after inspecting task256-release-cases.cpp and product storage_security.cpp. Same-agent execution/review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract preserve frozen51/executed256. Native original-HANDLE query/set and full raw descriptors persist before assertions, explicit close/free observations. Source-only and ordinary-user fixture-only evidence; no System/service/old UNKNOWN mutation or full256 acceptance.
+- Covers: REQ-256
+
+### 2026-12-17T03:00:51+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T03:00:53+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1254-20261217030053
+
+### 2026-12-17T03:00:54+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-257; ready_output=continuous-hardening-r1254-20261217030053
+
+### 2026-12-17T03:02:00+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1254-20261217030200 for TASK-257
+
+### 2026-12-17T03:02:01+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1254-20261217030201: agent owns TASK-257
+
+### 2026-12-17T03:02:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1254-20261217030203 for TASK-257
+
+### 2026-12-17T03:08:47+00:00 - record-I
+
+- Detail: I-257-1: Learning: new current-user actualGet/Set SD roundtrip differs raw byte3/control0x0400; this supports a candidate OS behavior, not old System256 root cause. Each raw API/result/stage must precede assertions. Fresh terminal ACL negative after positive/independentread may avoid restoring changed native control entirely; evaluate next, do not weaken strictproduct predicate. Collector initially rejected exit0 CLIXML and lost first raw outputs; fresh readonly captures beforevalidation. Skill plan update duplicated56369 leading blanklines; restored only new blank insertion againstGitHEAD, preserving all old nonblank plan text; no skill change. Gate wording/import/helper failures and local Ruff failures retained in build. No invented product defect or complete256 acceptance.
+- Covers: REQ-256
+
+### 2026-12-17T03:09:29+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1254-20261217030929
+
+### 2026-12-17T03:09:31+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-257; ready_output=continuous-hardening-r1254-20261217030929
+
+### 2026-12-17T03:10:15+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1254-20261217031015 for TASK-257
+
+### 2026-12-17T03:10:16+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1254-20261217031016: agent owns TASK-257
+
+### 2026-12-17T03:10:18+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1254-20261217031017 for TASK-257
+
+### 2026-12-17T03:10:35+00:00 - record-I
+
+- Detail: I-257-2: Learning: new current-user actualGet/Set SD roundtrip differs raw byte3/control0x0400; this supports a candidate OS behavior, not old System256 root cause. Each raw API/result/stage must precede assertions. Fresh terminal ACL negative after positive/independentread may avoid restoring changed native control entirely; evaluate next, do not weaken strictproduct predicate. Collector initially rejected exit0 CLIXML and lost first raw outputs; fresh readonly captures beforevalidation. Skill plan update duplicated56369 leading blanklines; restored only new blank insertion againstGitHEAD, preserving all old nonblank plan text; no skill change. Gate wording/import/helper failures and local Ruff failures retained in build. No invented product defect or complete256 acceptance.
+- Covers: REQ-256
+
+### 2026-12-17T03:11:03+00:00 - role-implementer
+
+- Detail: Implemented TASK-257 REQ-256 one private task-evidence-only native Python probe and docs/windows-owner-installation.md/development.md under original PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217030203 and READY continuous-hardening-r1254-20261217030053; final review gate refreshed after ledger-only blank repair to READY_TASK_OUTPUT_ID continuous-hardening-r1254-20261217030929 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217031017. No additional source edit or native execution occurred after refresh. Original token/file HANDLE and registered nativeSD outputs, exclusive fsynced perstage raw/API/equality/close records. Finalsource60b44c5bccfaa153b3dfc56f468cb80b4ce62a4a0329105b406781b5e9883701; oldexecuted copies and256 retained. No product change.
+- Covers: REQ-256
+
+### 2026-12-17T03:11:03+00:00 - role-validator
+
+- Detail: Validated TASK-257 REQ-256 fixture-only actual3fresh local ordinaryuser cohorts; finaltask257-sd-_46yxmj7 originalcoordinator0. Each51events/4completeSD/9knownnativeclosures/zerochildren, original160bytes0x9004 to restored160bytes0x9404 differsbyte3 only. Independent decoder checks boundedrelativeheader/SIDs/ACL/ACE equality and rawSHA; ownpostunchanged. No strictproduct/System pass. source-only frozen51/executed256 exact, AST/Ruff/check-format and gitdiffcheck pass; freshbackupreadonlySSH0/current26300/noruntime-noservice-nofixedimage, originalchannel/clientclose. Review in build/task257-plan/review.json. Credentials memoryonly; earlier collectorrawgap remains explicit.
+- Covers: REQ-256
+
+### 2026-12-17T03:11:04+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-257 REQ-256 Implementation Quality Contract same-agent review: user-intent fit is bounded honest diagnosis, not feature invention. Source scope is one privateprobe/twodocs; no product51 or oldUNKNOWN mutation. Realpath is nativeordinaryuser only; independent rawdecode and known9closures each3cohorts support statedobservation. Counterexample: semanticACL equality doesnotprove rawcontrol/profile or oldSystemcause. Obvious better alternative: terminal isolatedpermissionnegative afterpositiveandindependentread ratherthan relax strictpredicate/use discouraged SetKernelObjectSecurity onfiles. Actual supporteddesign and freshSystemwholegraph stillunverified. Retained failures/oldlogs/rawgaps, no falsecompleteclaim. Backupcurrent runtime stillrequiresnewprovenance.
+- Covers: REQ-256
+
+## TASK257 native SD observability diagnosis complete; parent256 partial (gate: partial)
+
+- Timestamp: 2026-12-17T03:11:05+00:00
+- Delivered: Local native SD telemetry fixture and two docs, independent byte-level review and current backup readonly inventory; no product source changes
+- Verified: fixture-only3fresh actual ordinaryusercohorts originalexit0, each51events4rawSD9knownclosures, finalsource60b44c5b original160/0x9004 vsrestored160/0x9404/byte3; independentrawSHA/header/SID/ACLdecode. source-only51frozen/executed256/Ruff/format/AST/diffcheck pass. Backupreadonlyexit0 current26300/noexpectedruntime-service-fixedimage. System256 and fullproduct remain unverified.
+- Next: Review terminal permissionnegative ordering after allpositive/independentread; keep rawSD/API/input evidence and ownoriginalID/poststate cleanup, never relax product predicate or adopt256UNKNOWN. Before actual newSystemcohort audit currentbackup runtime/toolchain/provenance; historical78/79/153 not currentapproval. Stage exact6tracked docs-ledger only after secret/byte checks, localcommit and authorizedpush; privateprobe/raw/build/local excluded. Continue MB4 then remainingMB5-MB9.
+- Covers: REQ-256
+
+### Verification - TASK257 native SD observability diagnosis complete; parent256 partial (gate: partial)
+
+- Timestamp: 2026-12-17T03:11:05+00:00
+- Verified: fixture-only3fresh actual ordinaryusercohorts originalexit0, each51events4rawSD9knownclosures, finalsource60b44c5b original160/0x9004 vsrestored160/0x9404/byte3; independentrawSHA/header/SID/ACLdecode. source-only51frozen/executed256/Ruff/format/AST/diffcheck pass. Backupreadonlyexit0 current26300/noexpectedruntime-service-fixedimage. System256 and fullproduct remain unverified.
+- Covers: REQ-256
+
+### 2026-12-17T03:11:05+00:00 - checkpoint
+
+- Detail: TASK257 native SD observability diagnosis complete; parent256 partial: Local native SD telemetry fixture and two docs, independent byte-level review and current backup readonly inventory; no product source changes; verified: fixture-only3fresh actual ordinaryusercohorts originalexit0, each51events4rawSD9knownclosures, finalsource60b44c5b original160/0x9004 vsrestored160/0x9404/byte3; independentrawSHA/header/SID/ACLdecode. source-only51frozen/executed256/Ruff/format/AST/diffcheck pass. Backupreadonlyexit0 current26300/noexpectedruntime-service-fixedimage. System256 and fullproduct remain unverified.; gate: partial
 - Covers: REQ-256
 
