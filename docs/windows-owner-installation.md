@@ -2795,3 +2795,88 @@ terminated0 and complete native/SCM/outerJobs before54pins82guards/owned-ID-SD c
 exactabsence under original caps. Natural OS failures/crash/rollback/recovery/
 initializer/runtime/fullclients/CI and every oldUNKNOWN remain unverified; no
 known-misbound271 target test or frozen receipt rewrite is authorized by this repair.
+
+
+## TASK274 actual original-child close-error retirement
+
+REQ262's finite controlled close-error/retirement component passes on fresh
+c2d0c3e0ab3a's first actual run. Exact273rf2mjoe7/frozen270 approved process context
+and repeated273 actual-header guard are used, newt273-store/service273/PFQA273 only.
+No misbound271 target run occurs;272 remains the historical local blocked result.
+This is explicit QA no-delegation CloseHandle instrumentation, not natural OS
+failure/unmodified executable/crash recovery or complete production acceptance.
+
+The actual fault child first verifies full Runtime/Release/image binding. Hook
+observes original file ID/valid-before-after but delegates zero native closes and
+reports FALSE31 once. Release first/second close bothfalse; native_unknown remains1,
+closed0/close_error31 while business read_verified5/error0 survives. Record becomes
+unavailable, commit/verify1247 cause no additional hook call. SDfree2/cryptofree1/
+closedhandles0 and admitted Runtime/nativecloses0/original directory retained match
+the exact24word diagnostic. Independent control token/pipe close, while heap
+Release/Runtime/directory remain referenced until natural child exit.
+
+Raw close-child.bin192 matches the distinct magic4d504346/v5 prefix and all24 proof
+facts. Its prefix records SDmatches9/free6/crypto3/free1/knownnativecloses4/
+directoryclose0/read1/tokenclose1 and original PID/state/receipt ciphertext. SHA256
+0b17992dd43f8c6bc80db0c604ec7ec8a55f02af070c31eb9c0ccac3dcb41a58 binds its bytes to
+the original decoded event. No nonce plaintext is public. Native compiled parent
+checks private nonce/canonical binding before capture; external decoder cannot
+reconstruct that baseline nonce or treat hashes as authentication. All-zero nonce
+has no codec ban, and models deliberately accept opaque32 values without inventing
+a semantic nonce oracle.32 later opaque-byte changes remain structurally allowed
+but break original event-bound diagnostic/nonce hashes; these are provenance checks,
+not semantic decoder refusals or native wrong-nonce experiments.
+
+Original fault child process/thread exit0; original Job accounting/membership
+queries2/2 observe total2/active0/terminated0/final members0 with one transient extra
+member observed. Original process/thread/parent references/attributes/Job close
+known. Explicit inherited_handles_closed is1 for the pipe, not a fabricated
+directory native close. The complete original process/wholeJob retirement proves
+the retained kernel references are gone; it does not turn the UNKNOWN diagnosis
+into a native-close-success receipt. Normal96-byte child/positive image/14actor
+denial prefix also passes. Historical race264/leaf262/write268/flush270 are not
+claimed rerun by this focused fixture.
+
+Direct1280/version14 ready/done match raw5849/four actor frames. Child+diagnosis216
+bytes match; cleanup reflects actual phases: ready oneSD/0frees/224archivebytes/
+2writes/openarchive, done twoSD/2frees/448bytes/4writes/once disposition/known metadata
+and delete closes/exact absence/closedarchive. Both112headers/two112descriptors
+match original parent-held releaseID, strict target serviceSID/control9004/SHA and
+unchanged ownpost bytes across stages10/20. close-sd.bin SHA256
+40abb5c675953ccea0594dd5da455af39c9f69c763ee19301e11dfd3cd928e8e.
+No restoration, repair, privileged CAS or global opaque-ID/PID nonreuse is inferred.
+
+131 original events/49313 bytes/result match independent hash
+2601bb6e430659dcaac97ef47b4a684ae42d14f0c52132119e33a0bf904c6f99.
+Native SCM/service50/thread/process/normalchild/faultchild/wholeJobs and both
+original outerJobs0/0 retire before54 explicit pin-close pairs. Outer raw48-byte
+Job records each total2/active0/terminated0 match one tracked extra member. Service
+exit50 is intentional unsupported fixture behavior, not production readiness.
+All five SSH preflight/stage/ready/run/post coordinators exit0/channelclosed; local
+Node-owned coordinator0/closed/empty stderr.82 guard hashes match all four maps,
+exact service/fixed/protected-root absence passes. Payload533538/freeC minimum
+13646667776 preserve original1MiB/256MiB and framing131072/actor15s16384/process5s/
+outer40s bounds. Startup seed/OS metadata/native-stall limits remain unchanged.
+
+Seven source-only model methods/480 fixed-word negatives pass.655 actual downloaded
+receipt semantic negatives refuse, including fixed native/UNKNOWN facts with
+matching proof files,24 consistent two-phase+raw-diagnostic mutations, actual
+per-phase SD byte/write counters,192diagnostic header/facts/length, SD-ID/header/
+digest/expectedSID/matching rehashed malformed SD semantics, JSON/frame/file limits
+and exact booleans. The32 opaque-nonce provenance checks are counted separately.
+Frozen15/native51/product26/current7/runtime34/old270/273 context guard, Ruff-no-cache/
+format and source/wholegraph review pass, same-agent only. Source SHA256
+8c6c9a8371cd09f95e618954cb6197abaf7d171fd158f21f86764e0c9ef7314f;
+runner933bb21416fa1972987a7b1310d5f5a7b365b2d5128c277a420477d8c443f216;
+codec9edda2a8dfc284005f99e7f5d1202a7806ca94b0b5b7ebea81328ede0938d13f.
+Exclusive task274-system-close-fault-audit.json/cohort and
+build/task274-plan/review.json preserve original source/raw evidence. First Node
+idle-reset import call explicitly executed no code; reimport preceded the single
+original launch. No actual failed target cohort or rerun occurred.
+
+This component separates native-close UNKNOWN from independently observed process/
+wholeJob retirement and owned cleanup. It is not automatic persistent-state recovery.
+Every old primary/64fd/older UNKNOWN and271/272 failures remain unchanged. Next
+inspect existing initializer/runtime/ownership/recovery requirements and actual
+callers before choosing the next scoped implementation; do not invent more fault
+cases or mark full MB4/packaging/VPN/security/CI complete from this finite result.

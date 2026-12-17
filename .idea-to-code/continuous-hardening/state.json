@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T07:57:42+00:00",
+  "updated_at_utc": "2026-12-17T08:11:56+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1317-20261217075316",
-  "exploration_output_plan_revision": 1317,
-  "exploration_output_at_utc": "2026-12-17T07:53:16+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1320-20261217075948",
+  "exploration_output_plan_revision": 1320,
+  "exploration_output_at_utc": "2026-12-17T07:59:48+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1317-20261217075317",
-  "ready_task_output_plan_revision": 1317,
-  "ready_task_output_at_utc": "2026-12-17T07:53:17+00:00",
-  "current_focus": "Corrected273 context built; actual274 original-child close retirement next",
-  "next_gate": "REQ262 partial until fresh actual closeerror/diagnostic/wholegraph acceptance",
+  "ready_task_output_id": "continuous-hardening-r1320-20261217075948",
+  "ready_task_output_plan_revision": 1320,
+  "ready_task_output_at_utc": "2026-12-17T07:59:48+00:00",
+  "current_focus": "Finite close-error retirement accepted; inspect remaining initializer-runtime-recovery product integration",
+  "next_gate": "REQ262 finite component accepted; MB4 initializer/recovery/fullclient and later MBs open",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3285,6 +3285,18 @@
       "covers": [
         "REQ-262"
       ]
+    },
+    {
+      "name": "TASK274 actual original-child close-error retirement accepted",
+      "timestamp_utc": "2026-12-17T08:11:56+00:00",
+      "event_sequence": 4756,
+      "delivered": "Two private QA sources/two docs, actual UNKNOWN diagnostic/no-retry/liveparents with separate originalprocess-wholeJob retirement and ownedID-SD cleanup",
+      "verified": "fixture-only c2d0c3e0ab3a hook1/nativeclose0/FALSE31/unknown1closed0closeerror31/business5error0/no record/1247guards/retainedparents; raw192/24facts and originalfaultchildprocess-thread0/Jobtotal2active0terminated0/extra1 retire independently. Normal96/prefix, originalreleaseID/two9004SD/ready224-open to done448-closed/once cleanup pass.1280v14/raw5849/131events49313/nativeSCMservice50/normal-faultchild/wholeJobs/twoouterJobs before54pins/fiveRPC0closed/local0/82guards/exactabsence/caps. source-only7models/655semantic negatives/32separateopaque-provenance/Ruff/frozen15/native51/current7/runtime34/old270/273contextguard. Firstactualpass/old271272 andallUNKNOWN preserved; nativeclose diagnosis never relabeled success.",
+      "next": "Commit and authorized push this finite REQ262 checkpoint. Next read the active remaining initializer/runtime/ownership/recovery requirements and actual native callers/interfaces/host entry, distinguish unimplemented product integration from untested scenarios, and choose the smallest code-grounded scoped implementation/acceptance. Meaningful controlled write/flush/close cases are now individually accepted; do not invent more fault variants or treat these as automatic persistent recovery/fullMB4/packaging/VPN/security/CI. Preserve oldUNKNOWN/native51/current contexts unless a new planned product scope explicitly changes sources; one task/build/test/review/commit/push at a time. Continue authorized full backlog without asking for next.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-262"
+      ]
     }
   ],
   "blocks": [
@@ -5118,8 +5130,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1317,
-  "event_sequence": 4743,
+  "plan_revision": 1320,
+  "event_sequence": 4757,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8996,6 +9008,16 @@
           "REQ-262"
         ],
         "plan_revision": 1317
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:59:47+00:00",
+        "event_sequence": 4746,
+        "role": "planner",
+        "evidence": "Planned REQ-262 requirements/acceptance matrix and TASK-274 implementation plan after273 final source/build. Read exact finalclosehook/heapchild/192parentnonce/context check/rawcapture/perphaseSD-ID/actor1280/finalretirementreceipt/current270 original lifecycle and storage_receipt nonce policy. Fourfiles/direct1280v14/192diagnosis/112SD/phaseaccuratecleanup, UNKNOWN notclose success, originalprocess/wholeJob terminated0 before54pins82guards. Opaque nonce externally unknown, no invented nonzero/auth/semantic nonce oracle; nativeparentchecksprivatefullbinding. Actual unverified/model no substitute; same-agent/allUNKNOWN/otherrecovery/fullproduct/CI preserved.",
+        "covers": [
+          "REQ-262"
+        ],
+        "plan_revision": 1320
       }
     ],
     "implementer": [
@@ -11981,6 +12003,16 @@
           "REQ-262"
         ],
         "plan_revision": 1317
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:11:53+00:00",
+        "event_sequence": 4753,
+        "role": "implementer",
+        "evidence": "Implemented TASK-274 REQ-262 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1320-20261217075948 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1320-20261217080041. Exact273rf2mjoe7/current270guard/direct1280v14+192UNKNOWN+112SD parser,1000normalprefix/216same childdiagnosis/perphasecleanup1216. Separate opaque nonce hashes/nativeparentcheck boundary, no nonzero/externalprivateoracle. Original54pins82guards/caps/calling0/rawclose and boundedfailure behavior retained; current273contextguardchecked beforeconnection. No native51/SDK/frozen273/old270/UNKNOWN edits or productionactivation.",
+        "covers": [
+          "REQ-262"
+        ],
+        "plan_revision": 1320
       }
     ],
     "validator": [
@@ -14755,6 +14787,16 @@
           "REQ-262"
         ],
         "plan_revision": 1317
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:11:54+00:00",
+        "event_sequence": 4754,
+        "role": "validator",
+        "evidence": "Validated TASK-274 REQ-262 fixture-only firstfreshc2d0c3e0ab3a: hook1/nativeclose0/FALSE31/IDvalidbeforeafter, closefalse twice/nativeunknown1/closed0/closeerror31/business5error0/no record/two1247guards/SDfree2cryptofree1closedhandles0/liveRuntime-directory retained. Raw192prefix/24facts/source nativeparent noncebinding exact; original faultprocess/thread0/Jobqueries2total2active0terminated0/members0/extra1/fullretirement separate nativeclose-successfalse. Normal96/positiveimage/14denials pass. OriginalreleaseID/two9004strictSD/SHA/targetSID/samebytes/ready224twoWrites0frees/open anddone448fourWrites2frees/disposition/closes/absence/closedarchive.1280readypdone216same/raw5849/fourframes/131events49313/result exact. NativeSCMservice50/normalchild/faultchild/wholeJobs and twoouterJobs0total2active0terminated0 before54pins;fiveRPC0closed/localNode0closed/82guards/exactabsence/payload533538/minfree13646667776/caps. source-only7models/480words/655actual semantic-with-matchingfiles-SD-diagnosis negatives plus32separate opaque nonce provenance mismatches/Ruff/format/frozen15/native51/product26/current7/runtime34/old270/273guard pass. AlloldUNKNOWN preserved, no naturalfault/unmodifiedbinary/recovery/fullproduct/CI claim.",
+        "covers": [
+          "REQ-262"
+        ],
+        "plan_revision": 1320
       }
     ],
     "reviewer": [
@@ -17519,6 +17561,16 @@
           "REQ-262"
         ],
         "plan_revision": 1317
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:11:55+00:00",
+        "event_sequence": 4755,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-274 REQ-262 Implementation Quality Contract in same-agent review. User-intent fit: actual existing close-failure lifetime acceptance, no new productdefect/feature or fabricated nativeclose success. Exact raw192/1280/SD bytes and sourceprovenance support UNKNOWN/no-retry/liveparents then independently observed original process/wholeJob total2active0terminated0. Original parent-heldID/two strictsameownpostSD/once disposition/knowncloses/absence beforeSCM/outerJobs54pins82guards reviewed.655semantic mutations include24consistent bothphase+rawdiagnosis changes and SDcounter/rehash semantics;32opaque nonce changes are only originalevent-bound provenance, not nonceauth/oracle/native tests. Obvious better alternative: immutable corrected273/current270 lifecycle/directreader instead of more native variants or oldmisbound271 execution. Firstactualpass, contextguard actualheader beforetarget, all271272/older failures remain. QAseed/OSmetadata/nativeparent nonce trust/finitewait and remaining crash/recovery/initializer/runtime/fullclients/CI remain open; no fullMB4/production acceptance.",
+        "covers": [
+          "REQ-262"
+        ],
+        "plan_revision": 1320
       }
     ],
     "closer": []
@@ -17526,22 +17578,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4733,
+  "exploration_output_event_sequence": 4747,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4734,
+  "ready_task_output_event_sequence": 4748,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1254-20261217030929",
-      "timestamp_utc": "2026-12-17T03:09:29+00:00",
-      "plan_revision": 1254,
-      "event_sequence": 4480,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-257"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1257-20261217032203",
       "timestamp_utc": "2026-12-17T03:22:03+00:00",
@@ -17750,15 +17791,26 @@
         "TASK-273"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1320-20261217075948",
+      "timestamp_utc": "2026-12-17T07:59:48+00:00",
+      "plan_revision": 1320,
+      "event_sequence": 4748,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-274"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-273",
-  "current_task_entered_at_utc": "2026-12-17T07:53:18+00:00",
-  "current_task_event_sequence": 4735,
-  "current_task_ready_output_id": "continuous-hardening-r1317-20261217075317",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T07:57:42+00:00",
-  "current_task_closure_event_sequence": 4743,
+  "current_task_id": "TASK-274",
+  "current_task_entered_at_utc": "2026-12-17T07:59:50+00:00",
+  "current_task_event_sequence": 4749,
+  "current_task_ready_output_id": "continuous-hardening-r1320-20261217075948",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-17T08:11:56+00:00",
+  "current_task_closure_event_sequence": 4757,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -20529,37 +20581,33 @@
       "event_sequence": 4743,
       "entry_event_sequence": 4735,
       "ready_task_output_id": "continuous-hardening-r1317-20261217075317"
+    },
+    {
+      "task_id": "TASK-274",
+      "status": "verified",
+      "reason": "checkpoint TASK274 actual original-child close-error retirement accepted: Two private QA sources/two docs, actual UNKNOWN diagnostic/no-retry/liveparents with separate originalprocess-wholeJob retirement and ownedID-SD cleanup",
+      "next": "Commit and authorized push this finite REQ262 checkpoint. Next read the active remaining initializer/runtime/ownership/recovery requirements and actual native callers/interfaces/host entry, distinguish unimplemented product integration from untested scenarios, and choose the smallest code-grounded scoped implementation/acceptance. Meaningful controlled write/flush/close cases are now individually accepted; do not invent more fault variants or treat these as automatic persistent recovery/fullMB4/packaging/VPN/security/CI. Preserve oldUNKNOWN/native51/current contexts unless a new planned product scope explicitly changes sources; one task/build/test/review/commit/push at a time. Continue authorized full backlog without asking for next.",
+      "timestamp_utc": "2026-12-17T08:11:56+00:00",
+      "event_sequence": 4757,
+      "entry_event_sequence": 4749,
+      "ready_task_output_id": "continuous-hardening-r1320-20261217075948"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1317-20261217075411",
-  "pre_edit_plan_revision": 1317,
-  "pre_edit_at_utc": "2026-12-17T07:54:11+00:00",
-  "pre_edit_event_sequence": 4738,
-  "pre_edit_task_id": "TASK-273",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1320-20261217080041",
+  "pre_edit_plan_revision": 1320,
+  "pre_edit_at_utc": "2026-12-17T08:00:41+00:00",
+  "pre_edit_event_sequence": 4752,
+  "pre_edit_task_id": "TASK-274",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task273-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task273-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task273-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task273-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-release-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-close-fault.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-close-fault.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-instrumented-release.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-release-sd.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task273-release-sd.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task273_close_fault.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task274_system_close_fault.py",
+    ".idea-to-code/continuous-hardening/artifacts/task274_release_codec.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1317-20261217075317",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1317-20261217075316",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1320-20261217075948",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1320-20261217075948",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -29942,6 +29990,23 @@
       "plan_revision": 1317,
       "event_sequence": 4738,
       "at_utc": "2026-12-17T07:54:11+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1320-20261217080041",
+      "task_id": "TASK-274",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task274_system_close_fault.py",
+        ".idea-to-code/continuous-hardening/artifacts/task274_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1320-20261217075948",
+      "exploration_output_id": "continuous-hardening-explore-r1320-20261217075948",
+      "visible_output_id": "continuous-hardening-visible-r1320-20261217080039",
+      "plan_revision": 1320,
+      "event_sequence": 4752,
+      "at_utc": "2026-12-17T08:00:41+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -38866,6 +38931,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1317-20261217075316",
       "event_sequence": 4737,
       "acquired_at_utc": "2026-12-17T07:54:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1320-20261217080040",
+      "owner": "agent",
+      "task_id": "TASK-274",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task274_system_close_fault.py",
+        ".idea-to-code/continuous-hardening/artifacts/task274_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1320,
+      "ready_task_output_id": "continuous-hardening-r1320-20261217075948",
+      "exploration_output_id": "continuous-hardening-explore-r1320-20261217075948",
+      "event_sequence": 4751,
+      "acquired_at_utc": "2026-12-17T08:00:40+00:00"
     }
   ],
   "delegation_records": [
@@ -40924,6 +41005,16 @@
       "plan_revision": 1314,
       "event_sequence": 4730,
       "recorded_at_utc": "2026-12-17T07:53:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1317-20261217075940",
+      "classification": "new-related-scope",
+      "summary": "TASK274 actual original-child close-error retirement",
+      "rationale": "273 corrected host-context source/build accepted;272 actual blocked without remote execution; actual UNKNOWN close diagnostic/retainedparents/natural child wholeJob/SD-ID/wholegraph still missing. Read exact final hook/heap ChildState/parent native pipe nonce check and raw192 capture/actor perphase1280/finalreceipt plus current270 lifecycle and storage_receipt valid_fields nonce policy. A direct schema reader and opaque-nonce boundary avoid fabricated external binding guarantees.",
+      "action": "Actual finite REQ262 original-child close-error/retirement using exact final273_rf2mjoe7/task273-close-retirement-build.json/current270 approved process/runtime context. Newservice273/t273-store/PFQA273 UUID only. Frozen15/native51/product26/current7/Python34/old269270/final273 and allUNKNOWN unchanged; four QA/docs files only. Direct1280v14 reader keeps1000normal positive/image/14actor-denial/96byte-child prefix and distinct fault280tail: ChildTelemetry120 at1000,diagnostic96 at1120,cleanup64 at1216. Require original fault process/threadexit0/wholeJob accounting active0terminated0/member0/nativeoriginal closes/receipt192/inherited explicitclose1, observed accounting totals/querycounts and exact24diagnostic words. No numericPID uniqueness after retirement is invented. Read private close-child.bin exactly192 and match first16DWORD magic4d504346/v5/originalfaultpid/System-SID-noThread/SD9free6/crypto3free1/knownnativecloses4/directoryclose0/read1/statecipher/tokenclose1/receiptcipher, plus diagnostic24 words exactlysameproof. UnknownRelease stays closedfalse/nativeunknowntrue/31/outcome5/businesserror0/no record/secondclosefalse/two1247guards/SDfree2/cryptofree1/closedhandles0; nativehookcalls1/delegated0/originalIDvalidbeforeafter/liveRuntimeanddirectory retained. Original process/wholeJob retirement is separate from a successful native close and never clears the diagnostic flags. Private nonce32 is opaque in external proof; full nonce/canonical Runtime binding equality is enforced by the compiled original native parent before it archives bytes. Inspect actual storage_receipt codec: no all-zero nonce prohibition exists, so do not invent nonzero/independently-known nonce or semantic nonce-flip rejection. External reader returns only diagnostic SHA/nonce SHA for byte provenance, not authentication or externally reconstructed binding. Model both opaque nonce values as allowed; independent readback must match original decoded event/file hash, so later archive corruption is rejected. Raw nonce never logged/published. Decode close-sd.bin<=65536 exactlytwo112header/rawSD expectedtargetSID/originalreleaseID976/SHA/strict Systemowner/group twoACL entries/sameownpostbytes/stages10,20. Derive firstrecordbytes/writes for ready cleanup(1capture0free/openarchive) and fullarchive for done(2capture2free/same/disposition/closes/absence/closedarchive). Child+diagnosis216same ready/done, cleanupactualphase differs; no old creator projection or fabricated done facts. Original native normalchild/faultchild/SCM/service50/thread/process/wholeJobs retire before54pinpairs82guards/exactabsence. Keep1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s/inner originalwaits and no forced/nativeclose retry/PIDadoption. Calling0 beforego/rawactorclose beforeparse/privatebinarycapture closedbyoriginalparent beforeacceptance. Failure preserves bounded diagnostic/UNKNOWN/no unknown cleanup. Explicit QA no-delegation close instrumentation only, not naturalOSfailure/unmodifiedbinary/crashrecovery/initializer/runtime/IPC/fullclients/security/CI. Earlier blocked272 and write268/flush270/race264/leaf262 results stay historical, not falsely rerun. Complete finite acceptance or preserve failures; continue remaining recovery/initializer/master work afterwards.",
+      "plan_revision": 1317,
+      "event_sequence": 4744,
+      "recorded_at_utc": "2026-12-17T07:59:40+00:00"
     }
   ],
   "scope_override_records": [
@@ -41839,7 +41930,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1317-20261217075409",
+  "visible_output_id": "continuous-hardening-visible-r1320-20261217080039",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -46264,6 +46355,20 @@
       "at_utc": "2026-12-17T07:54:09+00:00",
       "assistant_body_sha256": "5ebe7260c2a9df0bfcb879cbb8192552936f3118d55b264898bc6f5daa3164c2",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1320-20261217080039",
+      "task_id": "TASK-274",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1320-20261217075948",
+      "exploration_output_id": "continuous-hardening-explore-r1320-20261217075948",
+      "plan_revision": 1320,
+      "event_sequence": 4750,
+      "at_utc": "2026-12-17T08:00:39+00:00",
+      "assistant_body_sha256": "d70e9af846b363b363e982c972110eb7193fd0032db97b65c3b333c53cefc6bc",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -46571,9 +46676,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T07:53:14+00:00",
-  "master_backlog_plan_revision": 1317,
-  "master_backlog_event_sequence": 4731,
+  "master_backlog_synced_at_utc": "2026-12-17T07:59:45+00:00",
+  "master_backlog_plan_revision": 1320,
+  "master_backlog_event_sequence": 4745,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -50227,6 +50332,28 @@
         "REQ-262"
       ],
       "plan_revision": 1317
+    },
+    {
+      "timestamp_utc": "2026-12-17T07:59:41+00:00",
+      "id": "D-274-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Actual finite REQ262 original-child close-error/retirement using exact final273_rf2mjoe7/task273-close-retirement-build.json/current270 approved process/runtime context. Newservice273/t273-store/PFQA273 UUID only. Frozen15/native51/product26/current7/Python34/old269270/final273 and allUNKNOWN unchanged; four QA/docs files only. Direct1280v14 reader keeps1000normal positive/image/14actor-denial/96byte-child prefix and distinct fault280tail: ChildTelemetry120 at1000,diagnostic96 at1120,cleanup64 at1216. Require original fault process/threadexit0/wholeJob accounting active0terminated0/member0/nativeoriginal closes/receipt192/inherited explicitclose1, observed accounting totals/querycounts and exact24diagnostic words. No numericPID uniqueness after retirement is invented. Read private close-child.bin exactly192 and match first16DWORD magic4d504346/v5/originalfaultpid/System-SID-noThread/SD9free6/crypto3free1/knownnativecloses4/directoryclose0/read1/statecipher/tokenclose1/receiptcipher, plus diagnostic24 words exactlysameproof. UnknownRelease stays closedfalse/nativeunknowntrue/31/outcome5/businesserror0/no record/secondclosefalse/two1247guards/SDfree2/cryptofree1/closedhandles0; nativehookcalls1/delegated0/originalIDvalidbeforeafter/liveRuntimeanddirectory retained. Original process/wholeJob retirement is separate from a successful native close and never clears the diagnostic flags. Private nonce32 is opaque in external proof; full nonce/canonical Runtime binding equality is enforced by the compiled original native parent before it archives bytes. Inspect actual storage_receipt codec: no all-zero nonce prohibition exists, so do not invent nonzero/independently-known nonce or semantic nonce-flip rejection. External reader returns only diagnostic SHA/nonce SHA for byte provenance, not authentication or externally reconstructed binding. Model both opaque nonce values as allowed; independent readback must match original decoded event/file hash, so later archive corruption is rejected. Raw nonce never logged/published. Decode close-sd.bin<=65536 exactlytwo112header/rawSD expectedtargetSID/originalreleaseID976/SHA/strict Systemowner/group twoACL entries/sameownpostbytes/stages10,20. Derive firstrecordbytes/writes for ready cleanup(1capture0free/openarchive) and fullarchive for done(2capture2free/same/disposition/closes/absence/closedarchive). Child+diagnosis216same ready/done, cleanupactualphase differs; no old creator projection or fabricated done facts. Original native normalchild/faultchild/SCM/service50/thread/process/wholeJobs retire before54pinpairs82guards/exactabsence. Keep1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s/inner originalwaits and no forced/nativeclose retry/PIDadoption. Calling0 beforego/rawactorclose beforeparse/privatebinarycapture closedbyoriginalparent beforeacceptance. Failure preserves bounded diagnostic/UNKNOWN/no unknown cleanup. Explicit QA no-delegation close instrumentation only, not naturalOSfailure/unmodifiedbinary/crashrecovery/initializer/runtime/IPC/fullclients/security/CI. Earlier blocked272 and write268/flush270/race264/leaf262 results stay historical, not falsely rerun. Complete finite acceptance or preserve failures; continue remaining recovery/initializer/master work afterwards. Before target launch, repeat unchanged272 checker against actual273 header/frozen270 context and require recorded273context_guard hashes/result. Reject knownbad271 separately. Native parent already compares private message.nonce==nonce and canonical Runtime binding before writing raw192; external decoder does not know that private baseline nonce from1280 summary and must disclose it. Hashes establish byte provenance only, not authentication. Deliberate source-only opaque nonce change is allowed at schema layer, not claimed accepted by native parent. Use final retirement receipt, never middle t0y or firstfailed fhorltoj.",
+      "covers": [
+        "REQ-262"
+      ],
+      "plan_revision": 1317
+    },
+    {
+      "timestamp_utc": "2026-12-17T08:11:53+00:00",
+      "id": "I-274-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: actual UNKNOWN close flags remain unknown/closedfalse even though original process/wholeJob retirement makes owned cleanup safe. NativefaultJob total2/trackedextra1/query2/active0terminated0 confirms cumulative singleton assumptions would be false. Phase SD counters224/open versus448/closed must differ, child+diagnosis216same. External192nonce is opaque; nativeparent privateequality remains trustinput, no invented zero-ban/authentication.655semantic negatives separate from32opaque-byte archive provenance changes (schema accepts, originaleventhash mismatches). Corrected273actualheader guard repeats beforetarget; bad271/blocked272 stay historical. First Nodeidle reset executed no launch; originalsinglecoordinator0. No new skill rule or speculative faultcase required.",
+      "covers": [
+        "REQ-262"
+      ],
+      "plan_revision": 1320
     }
   ],
   "pending_plan_update_sections": [],
@@ -50764,8 +50891,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "c14691b3a4f78ff4fb4f7fe3fc29d924ad4cbf69a821ec425844fd4c45b0ebed",
-  "ready_task_output_plan_fingerprint": "c14691b3a4f78ff4fb4f7fe3fc29d924ad4cbf69a821ec425844fd4c45b0ebed",
+  "exploration_output_plan_fingerprint": "1901042ddd31f0db4dbce5e3c33e4ef8d06bfcfa10a67d07cf2ba3055f01ab2b",
+  "ready_task_output_plan_fingerprint": "1901042ddd31f0db4dbce5e3c33e4ef8d06bfcfa10a67d07cf2ba3055f01ab2b",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
