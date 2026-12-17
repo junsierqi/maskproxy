@@ -3,7 +3,7 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T03:11:05+00:00",
+  "updated_at_utc": "2026-12-17T03:17:12+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
@@ -15,8 +15,8 @@
   "ready_task_output_id": "continuous-hardening-r1254-20261217030929",
   "ready_task_output_plan_revision": 1254,
   "ready_task_output_at_utc": "2026-12-17T03:09:29+00:00",
-  "current_focus": "Local SD diagnosis complete; REQ256 remains partial; terminal-negative design next",
-  "next_gate": "Fresh terminal negative design/current backup provenance and wholegraph acceptance remain pending",
+  "current_focus": "Corrected backup history; existing runtime needs current exact approval",
+  "next_gate": "Terminal-negative design and currentbackup hash-ACL-marker approval remain pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3081,6 +3081,18 @@
       "covers": [
         "REQ-256"
       ]
+    },
+    {
+      "name": "TASK257 corrected actual backup inventory scope",
+      "timestamp_utc": "2026-12-17T03:17:11+00:00",
+      "event_sequence": 4497,
+      "delivered": "Two-doc correction and exact artifact-derived backup inventory; original1012883 and first wrongpath result preserved",
+      "verified": "source-only task78operation/result/79PRIOR maps exacthistoricalroot; fixture-only freshSSHreadonly0/knownchannelclientclose/safeancestorchain/8existingentries. Final257source/frozen51/old256 unchanged; no nativeSystem/bootstrap/hostwrite.",
+      "next": "Continue terminal ACL negative design after positive/independentread; first verify currentbackup actualhistoricalpython/archive/source hashes, ACL and marker without rebootstrap or primarycontext transplant. Keep256UNKNOWN and allfailureevidence; REQ256/fullclient/master remainpartial. Commit/push correctedscope afterexactfilesecrets/indexreview.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-256"
+      ]
     }
   ],
   "blocks": [
@@ -4873,7 +4885,7 @@
     }
   ],
   "plan_revision": 1254,
-  "event_sequence": 4489,
+  "event_sequence": 4498,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -11375,6 +11387,16 @@
           "REQ-256"
         ],
         "plan_revision": 1254
+      },
+      {
+        "timestamp_utc": "2026-12-17T03:15:37+00:00",
+        "event_sequence": 4494,
+        "role": "implementer",
+        "evidence": "Implemented TASK-257 REQ-256 two-doc correction under READY_TASK_OUTPUT_ID continuous-hardening-r1254-20261217030929 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217031419. Exact historical78root derived from operation/result; private read-only coordinator inventory persisted, no product or257probe change. Corrects overgeneralized absence while preserving original1012883 and rawwrongpath evidence.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1254
       }
     ],
     "validator": [
@@ -13979,6 +14001,16 @@
           "REQ-256"
         ],
         "plan_revision": 1254
+      },
+      {
+        "timestamp_utc": "2026-12-17T03:15:37+00:00",
+        "event_sequence": 4495,
+        "role": "validator",
+        "evidence": "Validated TASK-257 REQ-256 source-only actual78operation/result/79PRIOR and two-doc diff. fixture-only freshbackupSSHreadonlyexit0 host26300/boot20261216, originalchannel/clientclosed, ancestor directories nonreparse beforedescent, actual historicalroot8entries includingpython/src/t79stage/ownership/archives. CurrentruntimehashACLmarker approval notestablished. Final257probe/source51/old256 unchanged; no newnativeSystem or bootstrap. Raw inventory SHA256 2cf7e26efbcc91b2c8790129f4fa64d868e6d4f0a970f5eecb4d4afe01497acf.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1254
       }
     ],
     "reviewer": [
@@ -16573,6 +16605,16 @@
           "REQ-256"
         ],
         "plan_revision": 1254
+      },
+      {
+        "timestamp_utc": "2026-12-17T03:17:10+00:00",
+        "event_sequence": 4496,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-257 REQ-256 Implementation Quality Contract same-agent review: correctuserintent and narrowedcounterexample, absenceofprimarypath cannotprovebackupabsence. Exact artifact-derived backup root exists. Obvious better alternative: inspect the owning historical artifact before remote probes; this is smaller and safer than blind bootstrap. Twodocs/ledger only, oldhistory/source/UNKNOWN retained; no runtimeapproval/full256 claim. Validation isfreshreadonlyinventory only, currenthashACLmarker/native stillunverified. No securitylimit or assertion weakened.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1254
       }
     ],
     "closer": []
@@ -16807,12 +16849,12 @@
     }
   ],
   "current_task_id": "TASK-257",
-  "current_task_entered_at_utc": "2026-12-17T03:09:31+00:00",
-  "current_task_event_sequence": 4481,
+  "current_task_entered_at_utc": "2026-12-17T03:13:59+00:00",
+  "current_task_event_sequence": 4490,
   "current_task_ready_output_id": "continuous-hardening-r1254-20261217030929",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T03:11:05+00:00",
-  "current_task_closure_event_sequence": 4489,
+  "current_task_closed_at_utc": "2026-12-17T03:17:12+00:00",
+  "current_task_closure_event_sequence": 4498,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19413,13 +19455,23 @@
       "event_sequence": 4489,
       "entry_event_sequence": 4481,
       "ready_task_output_id": "continuous-hardening-r1254-20261217030929"
+    },
+    {
+      "task_id": "TASK-257",
+      "status": "partial",
+      "reason": "checkpoint TASK257 corrected actual backup inventory scope: Two-doc correction and exact artifact-derived backup inventory; original1012883 and first wrongpath result preserved",
+      "next": "Continue terminal ACL negative design after positive/independentread; first verify currentbackup actualhistoricalpython/archive/source hashes, ACL and marker without rebootstrap or primarycontext transplant. Keep256UNKNOWN and allfailureevidence; REQ256/fullclient/master remainpartial. Commit/push correctedscope afterexactfilesecrets/indexreview.",
+      "timestamp_utc": "2026-12-17T03:17:12+00:00",
+      "event_sequence": 4498,
+      "entry_event_sequence": 4490,
+      "ready_task_output_id": "continuous-hardening-r1254-20261217030929"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1254-20261217031017",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1254-20261217031419",
   "pre_edit_plan_revision": 1254,
-  "pre_edit_at_utc": "2026-12-17T03:10:17+00:00",
-  "pre_edit_event_sequence": 4484,
+  "pre_edit_at_utc": "2026-12-17T03:14:19+00:00",
+  "pre_edit_event_sequence": 4493,
   "pre_edit_task_id": "TASK-257",
   "pre_edit_files": [
     ".idea-to-code/continuous-hardening/artifacts/qa_task257_sd_restore.py",
@@ -28411,6 +28463,22 @@
       "plan_revision": 1254,
       "event_sequence": 4484,
       "at_utc": "2026-12-17T03:10:17+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1254-20261217031419",
+      "task_id": "TASK-257",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task257_sd_restore.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1254-20261217030929",
+      "exploration_output_id": "continuous-hardening-explore-r1254-20261217030929",
+      "visible_output_id": "continuous-hardening-visible-r1254-20261217031417",
+      "plan_revision": 1254,
+      "event_sequence": 4493,
+      "at_utc": "2026-12-17T03:14:19+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -36953,6 +37021,21 @@
       "exploration_output_id": "continuous-hardening-explore-r1254-20261217030929",
       "event_sequence": 4483,
       "acquired_at_utc": "2026-12-17T03:10:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1254-20261217031418",
+      "owner": "agent",
+      "task_id": "TASK-257",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task257_sd_restore.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1254,
+      "ready_task_output_id": "continuous-hardening-r1254-20261217030929",
+      "exploration_output_id": "continuous-hardening-explore-r1254-20261217030929",
+      "event_sequence": 4492,
+      "acquired_at_utc": "2026-12-17T03:14:18+00:00"
     }
   ],
   "delegation_records": [
@@ -39756,7 +39839,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1254-20261217031015",
+  "visible_output_id": "continuous-hardening-visible-r1254-20261217031417",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -43929,6 +44012,20 @@
       "at_utc": "2026-12-17T03:10:15+00:00",
       "assistant_body_sha256": "6d887cb3c9194a142955024c0811c6e635af567dd85828615da512b4ae27585d",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1254-20261217031417",
+      "task_id": "TASK-257",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1254-20261217030929",
+      "exploration_output_id": "continuous-hardening-explore-r1254-20261217030929",
+      "plan_revision": 1254,
+      "event_sequence": 4491,
+      "at_utc": "2026-12-17T03:14:17+00:00",
+      "assistant_body_sha256": "6d887cb3c9194a142955024c0811c6e635af567dd85828615da512b4ae27585d",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -47382,6 +47479,17 @@
       "kind": "I",
       "kind_label": "iteration",
       "text": "Learning: new current-user actualGet/Set SD roundtrip differs raw byte3/control0x0400; this supports a candidate OS behavior, not old System256 root cause. Each raw API/result/stage must precede assertions. Fresh terminal ACL negative after positive/independentread may avoid restoring changed native control entirely; evaluate next, do not weaken strictproduct predicate. Collector initially rejected exit0 CLIXML and lost first raw outputs; fresh readonly captures beforevalidation. Skill plan update duplicated56369 leading blanklines; restored only new blank insertion againstGitHEAD, preserving all old nonblank plan text; no skill change. Gate wording/import/helper failures and local Ruff failures retained in build. No invented product defect or complete256 acceptance.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1254
+    },
+    {
+      "timestamp_utc": "2026-12-17T03:15:36+00:00",
+      "id": "D-257-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Correct257 backup preflight scope: the probed mpqa-20261210 directory isprimary, not actualhistoricalbackup. Inspected task78-819d02313d operation/result and79 PRIOR; backuproot is C:/Users/test/mpqa-20261213-7bcb07594b63. Fresh SSHreadonly0 originalchannelclosed confirms safeancestorchain and8entries includingpython/src/t79/ownership/archives. Existing runtime ispresent; onlycurrenthash/ACL/marker/native approval remains pending. No bootstrap needed from absenceofwrongpath. Preserve1012883/originalwrongpathraw andnewcorrectrootraw. Initial codegrounded audit was too late; no product, guard or host mutation.",
       "covers": [
         "REQ-256"
       ],

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Local SD diagnosis complete; REQ256 remains partial; terminal-negative design next
-- Next gate: Fresh terminal negative design/current backup provenance and wholegraph acceptance remain pending
+- Current focus: Corrected backup history; existing runtime needs current exact approval
+- Next gate: Terminal-negative design and currentbackup hash-ACL-marker approval remain pending
 
 ## Local Records
 
@@ -13,9 +13,9 @@
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
 | Planner | Planned requirements and acceptance matrix for TASK-257 REQ-256 three-file local SD telemetry diagnostic after inspecting task256-release-cases.cpp and product storage_security.cpp. Same-agent execution/review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract preserve frozen51/executed256. Native original-HANDLE query/set and full raw descriptors persist before assertions, explicit close/free observations. Source-only and ordinary-user fixture-only evidence; no System/service/old UNKNOWN mutation or full256 acceptance. | REQ-256 |
-| Implementer | Implemented TASK-257 REQ-256 one private task-evidence-only native Python probe and docs/windows-owner-installation.md/development.md under original PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217030203 and READY continuous-hardening-r1254-20261217030053; final review gate refreshed after ledger-only blank repair to READY_TASK_OUTPUT_ID continuous-hardening-r1254-20261217030929 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217031017. No additional source edit or native execution occurred after refresh. Original token/file HANDLE and registered nativeSD outputs, exclusive fsynced perstage raw/API/equality/close records. Finalsource60b44c5bccfaa153b3dfc56f468cb80b4ce62a4a0329105b406781b5e9883701; oldexecuted copies and256 retained. No product change. | REQ-256 |
-| Validator | Validated TASK-257 REQ-256 fixture-only actual3fresh local ordinaryuser cohorts; finaltask257-sd-_46yxmj7 originalcoordinator0. Each51events/4completeSD/9knownnativeclosures/zerochildren, original160bytes0x9004 to restored160bytes0x9404 differsbyte3 only. Independent decoder checks boundedrelativeheader/SIDs/ACL/ACE equality and rawSHA; ownpostunchanged. No strictproduct/System pass. source-only frozen51/executed256 exact, AST/Ruff/check-format and gitdiffcheck pass; freshbackupreadonlySSH0/current26300/noruntime-noservice-nofixedimage, originalchannel/clientclose. Review in build/task257-plan/review.json. Credentials memoryonly; earlier collectorrawgap remains explicit. | REQ-256 |
-| Reviewer | Reviewed TASK-257 REQ-256 Implementation Quality Contract same-agent review: user-intent fit is bounded honest diagnosis, not feature invention. Source scope is one privateprobe/twodocs; no product51 or oldUNKNOWN mutation. Realpath is nativeordinaryuser only; independent rawdecode and known9closures each3cohorts support statedobservation. Counterexample: semanticACL equality doesnotprove rawcontrol/profile or oldSystemcause. Obvious better alternative: terminal isolatedpermissionnegative afterpositiveandindependentread ratherthan relax strictpredicate/use discouraged SetKernelObjectSecurity onfiles. Actual supporteddesign and freshSystemwholegraph stillunverified. Retained failures/oldlogs/rawgaps, no falsecompleteclaim. Backupcurrent runtime stillrequiresnewprovenance. | REQ-256 |
+| Implementer | Implemented TASK-257 REQ-256 two-doc correction under READY_TASK_OUTPUT_ID continuous-hardening-r1254-20261217030929 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217031419. Exact historical78root derived from operation/result; private read-only coordinator inventory persisted, no product or257probe change. Corrects overgeneralized absence while preserving original1012883 and rawwrongpath evidence. | REQ-256 |
+| Validator | Validated TASK-257 REQ-256 source-only actual78operation/result/79PRIOR and two-doc diff. fixture-only freshbackupSSHreadonlyexit0 host26300/boot20261216, originalchannel/clientclosed, ancestor directories nonreparse beforedescent, actual historicalroot8entries includingpython/src/t79stage/ownership/archives. CurrentruntimehashACLmarker approval notestablished. Final257probe/source51/old256 unchanged; no newnativeSystem or bootstrap. Raw inventory SHA256 2cf7e26efbcc91b2c8790129f4fa64d868e6d4f0a970f5eecb4d4afe01497acf. | REQ-256 |
+| Reviewer | Reviewed TASK-257 REQ-256 Implementation Quality Contract same-agent review: correctuserintent and narrowedcounterexample, absenceofprimarypath cannotprovebackupabsence. Exact artifact-derived backup root exists. Obvious better alternative: inspect the owning historical artifact before remote probes; this is smaller and safer than blind bootstrap. Twodocs/ledger only, oldhistory/source/UNKNOWN retained; no runtimeapproval/full256 claim. Validation isfreshreadonlyinventory only, currenthashACLmarker/native stillunverified. No securitylimit or assertion weakened. | REQ-256 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -24025,5 +24025,60 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T03:11:05+00:00 - checkpoint
 
 - Detail: TASK257 native SD observability diagnosis complete; parent256 partial: Local native SD telemetry fixture and two docs, independent byte-level review and current backup readonly inventory; no product source changes; verified: fixture-only3fresh actual ordinaryusercohorts originalexit0, each51events4rawSD9knownclosures, finalsource60b44c5b original160/0x9004 vsrestored160/0x9404/byte3; independentrawSHA/header/SID/ACLdecode. source-only51frozen/executed256/Ruff/format/AST/diffcheck pass. Backupreadonlyexit0 current26300/noexpectedruntime-service-fixedimage. System256 and fullproduct remain unverified.; gate: partial
+- Covers: REQ-256
+
+### 2026-12-17T03:13:59+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-257; ready_output=continuous-hardening-r1254-20261217030929
+
+### 2026-12-17T03:14:17+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1254-20261217031417 for TASK-257
+
+### 2026-12-17T03:14:18+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1254-20261217031418: agent owns TASK-257
+
+### 2026-12-17T03:14:19+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1254-20261217031419 for TASK-257
+
+### 2026-12-17T03:15:36+00:00 - record-D
+
+- Detail: D-257-2: Correct257 backup preflight scope: the probed mpqa-20261210 directory isprimary, not actualhistoricalbackup. Inspected task78-819d02313d operation/result and79 PRIOR; backuproot is C:/Users/test/mpqa-20261213-7bcb07594b63. Fresh SSHreadonly0 originalchannelclosed confirms safeancestorchain and8entries includingpython/src/t79/ownership/archives. Existing runtime ispresent; onlycurrenthash/ACL/marker/native approval remains pending. No bootstrap needed from absenceofwrongpath. Preserve1012883/originalwrongpathraw andnewcorrectrootraw. Initial codegrounded audit was too late; no product, guard or host mutation.
+- Covers: REQ-256
+
+### 2026-12-17T03:15:37+00:00 - role-implementer
+
+- Detail: Implemented TASK-257 REQ-256 two-doc correction under READY_TASK_OUTPUT_ID continuous-hardening-r1254-20261217030929 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217031419. Exact historical78root derived from operation/result; private read-only coordinator inventory persisted, no product or257probe change. Corrects overgeneralized absence while preserving original1012883 and rawwrongpath evidence.
+- Covers: REQ-256
+
+### 2026-12-17T03:15:37+00:00 - role-validator
+
+- Detail: Validated TASK-257 REQ-256 source-only actual78operation/result/79PRIOR and two-doc diff. fixture-only freshbackupSSHreadonlyexit0 host26300/boot20261216, originalchannel/clientclosed, ancestor directories nonreparse beforedescent, actual historicalroot8entries includingpython/src/t79stage/ownership/archives. CurrentruntimehashACLmarker approval notestablished. Final257probe/source51/old256 unchanged; no newnativeSystem or bootstrap. Raw inventory SHA256 2cf7e26efbcc91b2c8790129f4fa64d868e6d4f0a970f5eecb4d4afe01497acf.
+- Covers: REQ-256
+
+### 2026-12-17T03:17:10+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-257 REQ-256 Implementation Quality Contract same-agent review: correctuserintent and narrowedcounterexample, absenceofprimarypath cannotprovebackupabsence. Exact artifact-derived backup root exists. Obvious better alternative: inspect the owning historical artifact before remote probes; this is smaller and safer than blind bootstrap. Twodocs/ledger only, oldhistory/source/UNKNOWN retained; no runtimeapproval/full256 claim. Validation isfreshreadonlyinventory only, currenthashACLmarker/native stillunverified. No securitylimit or assertion weakened.
+- Covers: REQ-256
+
+## TASK257 corrected actual backup inventory scope (gate: partial)
+
+- Timestamp: 2026-12-17T03:17:11+00:00
+- Delivered: Two-doc correction and exact artifact-derived backup inventory; original1012883 and first wrongpath result preserved
+- Verified: source-only task78operation/result/79PRIOR maps exacthistoricalroot; fixture-only freshSSHreadonly0/knownchannelclientclose/safeancestorchain/8existingentries. Final257source/frozen51/old256 unchanged; no nativeSystem/bootstrap/hostwrite.
+- Next: Continue terminal ACL negative design after positive/independentread; first verify currentbackup actualhistoricalpython/archive/source hashes, ACL and marker without rebootstrap or primarycontext transplant. Keep256UNKNOWN and allfailureevidence; REQ256/fullclient/master remainpartial. Commit/push correctedscope afterexactfilesecrets/indexreview.
+- Covers: REQ-256
+
+### Verification - TASK257 corrected actual backup inventory scope (gate: partial)
+
+- Timestamp: 2026-12-17T03:17:11+00:00
+- Verified: source-only task78operation/result/79PRIOR maps exacthistoricalroot; fixture-only freshSSHreadonly0/knownchannelclientclose/safeancestorchain/8existingentries. Final257source/frozen51/old256 unchanged; no nativeSystem/bootstrap/hostwrite.
+- Covers: REQ-256
+
+### 2026-12-17T03:17:12+00:00 - checkpoint
+
+- Detail: TASK257 corrected actual backup inventory scope: Two-doc correction and exact artifact-derived backup inventory; original1012883 and first wrongpath result preserved; verified: source-only task78operation/result/79PRIOR maps exacthistoricalroot; fixture-only freshSSHreadonly0/knownchannelclientclose/safeancestorchain/8existingentries. Final257source/frozen51/old256 unchanged; no nativeSystem/bootstrap/hostwrite.; gate: partial
 - Covers: REQ-256
 

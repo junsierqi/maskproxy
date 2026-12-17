@@ -1706,9 +1706,15 @@ route may treat changed control bits as an accepted original descriptor.
 
 Backup Windows10.20.30.10 was inspected read-only after the user restored
 in-memory authentication. The original SSH command exits0; current build26300,
-boot2026-12-16T02:24:10.3691140Z, no existing mpqa-20261210 runtime directory,
-MaskProxy service or fixed image folder was observed. Its historical TASK78/79/
-153 approval does not establish this current environment. Raw bounded output
+boot2026-12-16T02:24:10.3691140Z, no mpqa-20261210 directory, MaskProxy
+service or fixed image folder was observed. That directory name belongs to the
+primary context, so its absence says nothing about the historical backup runtime.
+The corrected read-only audit follows actual TASK78 operation/result evidence to
+C:/Users/test/mpqa-20261213-7bcb07594b63: the original SSH command exits0 and
+finds the historical python/src/core-stage directories, ownership.json and both
+archives. Ancestors are checked as directories without reparse before descent.
+This inventory is not current runtime hash/ACL/marker approval or native execution;
+those remain to verify against actual78/79/153 evidence. No bootstrap was repeated. Raw bounded output
 and host-key digest are retained under build/task257-plan. The first collector
 incorrectly rejected nonempty PowerShell stderr despite exit0 and did not save
 those first raw bytes; a fresh read-only observation saved both streams before
@@ -1732,3 +1738,10 @@ and restored owner/group/DACL entries match, but raw bytes/control do not. Sourc
 SHA256 is60b44c5bccfaa153b3dfc56f468cb80b4ce62a4a0329105b406781b5e9883701;
 Ruff checks/format pass. All51 product inputs and executed256 QA hashes match.
 The two earlier source revisions and their executed copies remain historical.
+
+The initial257 prose overgeneralized the primary-directory absence as absence
+of an expected backup runtime. This correction preserves the original raw result
+and commit1012883, records the exact historical-root inventory separately in
+build/task257-plan/backup-history-readonly.json and makes no deletion/adoption
+or runtime execution. The historical78 source path was inspected too late; future
+preflight parameters must be derived from the owning artifact before remote reads.
