@@ -1998,3 +1998,54 @@ fixture has executed and REQ257 remains partial. TASK262 must independently deco
 the actual version9 tail, pair positive/refusal results and observe original whole
 SCM/process/child/Job/pin/guard retirement on a fresh cohort. All old failures and
 UNKNOWN scopes, trusted-seed limits and remaining fault/full-client gates persist.
+
+## TASK262 actual restricted-SYSTEM release-leaf isolation
+
+Fresh backup cohort f032da52e238 accepts the scoped REQ257 restricted-SYSTEM
+leaf component using exact final261 jxiccspy images and current Python34/seven
+modules. Four primary-SYSTEM Nt-relative opens of release succeed, each verifies
+the original file ID and closes. The same four access masks under the inspected
+restricting-World SYSTEM impersonation token return exact0xc0000022/error5/null
+HANDLE. All six token/thread flags, four token closes and four positive IDs match
+the native28-word tail in both1848-byte version9 proofs. Token remains SYSTEM;
+ordinary account-user identity is not established. No leaf contents, ACL or
+disposition are changed by the access probes.
+
+The original20 cases,14 actor denials and independent reader pass unchanged.
+Target OS SID/SHA ABI and exact absence precede durable calling0/go. Original
+actor exits0 after native service50/thread/process/SCM retirement and deletion,
+without force. Both original outer Jobs independently report raw48-byte total2,
+matching one tracked member plus leader, active0/terminated0, before original
+handle/port/member/stream/allocation close. All54 pin-close pairs follow complete
+retirement, native archive decoding and exact service/fixed/protected root absence.
+All five original coordinators exit0/channel closed and original local coordinator
+exits0/streams closed. No background acceptance test remains unobserved.
+
+Independent review verifies8121 actor bytes/four frames,26070 input bytes/20
+recipes and856 SD bytes/six records; original9004 and exact terminal/predelete9404
+descriptor bytes retain target SID and original-ID deletion checks. There is no
+SD restoration. The131-event/48688-byte log/result/archive readbacks match their
+original hashes. All82 historical hashes match four guard maps. Payload546590
+stays below1MiB, minimum freeC13674135552 above256MiB; original15s/16384-byte
+actor,5s process,40s outer and131072-byte framing limits remain unchanged.
+
+Ten codec model tests include698 fixed-word and109 SD model negatives. Independent
+mutation of downloaded actual receipts rejects822 counterexamples, including every
+new tail word in both phases. Ruff/format, exact final12 inputs/product51/current7,
+old260 source/codec and Desktop baseline checks pass. Review is same-agent.
+
+Original metadata remains frozen: the coordinator retains the inherited
+req256_accepted key for its twentycase portion and writes
+task262-system-release-audit.json. The separate review explicitly derives REQ257
+component acceptance from the new native tail and original graph evidence; neither
+legacy label is treated as that proof. A local readback adapter initially expected
+an isolation-named audit and failed; correcting the reader uses the exact existing
+file and measured48688-byte event length. No target rerun or raw rewrite follows.
+An inherited prelaunch comparison sentence also names258/259; actual manifest,
+image hashes and decoded evidence bind final261/current260, as independently checked.
+
+This finite restricted-SYSTEM component is accepted on its first actual run.
+Ordinary-user identity, simultaneous admission/create races, write/flush/close
+faults, rollback/crash/initializer/runtime/IPC/packaging/fullclients and remote CI
+remain open. Trusted QA seed/OS metadata limits persist. Old256 failure and all
+primary/64fd/older UNKNOWN scopes remain protected without adoption or cleanup.
