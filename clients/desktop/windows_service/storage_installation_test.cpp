@@ -22,6 +22,37 @@ void little(BYTE* p, ULONGLONG v, unsigned count) {
   for (unsigned i = 0; i < count; ++i)
     p[i] = static_cast<BYTE>(v >> (8 * i));
 }
+InstallationReceiptData different_root(const InstallationReceiptData& expected) {
+  for (BYTE mask = 1; mask <= 3; ++mask) {
+    auto candidate = expected;
+    candidate.root.file[0] ^= mask;
+    if (candidate.root != expected.state && candidate.root != expected.receipt)
+      return candidate;
+  }
+  // Three distinct alternatives cannot all collide with two excluded IDs.
+  throw std::runtime_error("Distinct fixture root candidate bound");
+}
+void check_root_candidates(const InstallationReceiptData& expected) {
+  for (const BYTE collisions : {BYTE{0}, BYTE{1}, BYTE{2}}) {
+    auto input = expected;
+    input.root.file.fill(0);
+    input.state.file.fill(0);
+    input.receipt.file.fill(0);
+    input.root.file[0] = 4;
+    input.state.file[0] = collisions ? 5 : 8;
+    input.receipt.file[0] = collisions == 2 ? 6 : 9;
+    const auto candidate = different_root(input);
+    auto restored = candidate;
+    restored.root = input.root;
+    check(restored == input && candidate.root != input.root && candidate.root != input.state &&
+              candidate.root != input.receipt && candidate.root.file[0] == (4 ^ (collisions + 1)),
+          "Bounded fixture root with zero, one and two actual-ID collisions");
+    InstallationReceiptBytes encoded{};
+    check(encode_installation_receipt(candidate, encoded) == 0,
+          "Distinct synthetic fixture remains canonically encodable");
+  }
+  std::cout << "Deterministic root-candidate collision cases=3\n";
+}
 struct Fixture {
   struct Handle {
     HANDLE value = nullptr;
@@ -386,13 +417,14 @@ struct Fixture {
     }
     InstallationReceiptBytes plain{};
     check(encode_installation_receipt(expected, plain) == 0, "Fixture canonical receipt");
+    check_root_candidates(expected);
     for (unsigned variant = 0; variant < 4; ++variant) {
       auto data = expected;
       auto payload = plain;
       if (variant == 0)
         data.nonce[0] ^= 1;
       if (variant == 1)
-        data.root.file[0] ^= 1;
+        data = different_root(expected);
       if (variant == 2)
         data.service_sid[31] ^= 1;
       if (variant < 3)

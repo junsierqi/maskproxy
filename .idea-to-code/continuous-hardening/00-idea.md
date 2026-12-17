@@ -1278384,6 +1278384,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278436,30 +1278437,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Individual actual storage/image/release/fault components accepted; documented existing-only installed runtime still lacks one owned composition/caller.
+- Trigger: Actual native fixture failed because XOR1 root ID equals the state ID.
 - Constraints:
-  - Runtime opens existing objects only; no host/MSI/IPC activation, credential/authority invention, old51/QA/UNKNOWN rewrite or local fixed-root probe before principal admission.
+  - Preserve original failed fixture/corpus/logs, codec assertions and all product inputs.
 - Planned Scope:
-  - Required Now: Native private InstalledRuntime composition/actual principal gate/complete live data-image binding/ordered UNKNOWN-aware retirement and local negative native regressions.
-  - Deferred: Actual SYSTEM positive/wholegraph, trusted initializer/service-current-image linkage, crash/recovery/packaging/VPN/IPC/fullclients/CI and later MBs.
-  - What READY Will Cover: Three native source/test files/standalone CMake/four docs, source integration/local evidence only.
+  - Required Now: Test-only bounded distinct-ID candidate and deterministic collision regression, full18CTest.
+  - Deferred: Actual SYSTEM composition and caller/initializer/recovery/full clients.
+  - What READY Will Cover: One existing native test and two docs.
 - Options Considered:
-  - Pure record comparison helper: validates image equality but leaves root/data owner lifetime and UNKNOWN ordering in every caller.
-  - One noncopy private existing-only composition using existing roots/readers and necessary actual principal checks.
-  - Link current service/MSI immediately: package/current running image/initializer/operational recovery authority remains missing.
+  - Random ID or rerun unchanged: hides nondeterministic failure.
+  - Three deterministic nonzero masks excluding both forbidden IDs.
+  - Relax distinct-ID codec: violates existing receipt invariant.
 - Decision:
-  - Chosen option: One private InstalledRuntime owner, complete native context before fixed existing roots, full live binding and ordered retirement, no mutable child exposure.
-  - Decision reason: Closes a documented code integration gap while preserving current authority and inactive host boundaries.
-  - Rejected options: More speculative QA fault variants, pure predicate as complete lifetime composition, runtime initialization fallback or enabling unfinished service/installer.
-  - Unverified items: SYSTEM positive and binding/conflict/fault/recovery behavior in composed path; local negatives/build do not establish those or production authentication.
+  - Chosen option: Three deterministic masks and explicit one/two/no collision examples.
+  - Decision reason: Small bounded fixture correction keeps valid-but-wrong rejection meaningful.
+  - Rejected options: Random retry and weaker product assertions.
+  - Unverified items: Full suite after repair and actual SYSTEM composition.
   - Decision adequacy:
-    - Alternatives checked: Verify full StorageRoot/acquire_owner_directory/StorageRuntime/StorageRelease/ImageRoot/ReleaseBinding/host/InstallerSession and current standalone native tests/CMake,235 selected composition.
-    - Why selected path is better under current constraints: Small explicit class owns existing dependencies, keeps bounded buffers and once-only release instead of new transaction/auth framework.
-    - Not-proven-optimal boundary: Trusted caller still binds fixed service/package/current image and release digest; admission is an observation, not continuous monitoring or rollback recovery.
+    - Alternatives checked: Inspect original source, codec distinct-ID rule and actual original IDs ...a0f4/...a0f5/...a0f6.
+    - Why selected path is better under current constraints: At most two candidate exclusions among three distinct alternatives, no native resource/retry changes.
+    - Not-proven-optimal boundary: Test data construction only; no production authorization or recovery result.
 - Verification Plan:
-  - source-only: Frozen51 archive/Git before CMake edit; new54/old50/product26/package sources unchanged, no create/repair/delete/start/privilege API, complete binding and dependency order, format/diff/secrets.
-  - fixture-only: Actual local fresh/SID/principal/impersonation/reentry/no-filesystem counters/native token closes, all18 standalone CTests; preserve any actual failure/skip and original coordinator result.
-- Required User Input: none; existing MB4 implementation/isolated local tests/commit/push authorized, no production activation or new product-policy choice.
+  - source-only: Exact native54 except one test, old51 archive/source snapshot and failed corpus preserved; format/diff/secrets review.
+  - fixture-only: Deterministic collision examples plus actual encrypted reader refusals and all18 pinned native CTests with observed coordinator/skips/cleanup.
+- Required User Input: none; existing continuous development/checkpoint/push authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279378,6 +1279379,8 @@ REQ256 technical acceptance clarification (D-260-1): the original failed SD-rest
 | REQ-262 | MB4 original-child close-error lifetime | ExplicitUNKNOWN/no-retry/liveparents then original process-wholeJob retirement | Close-and-retry/diagnosis as close receipt | QA-only instrumented TU | Frozen51/255269270 | Preserve unknown/crash | Originalcaps | No production activation | OriginalID/twoSD/retirement before cleanup | Private nonce pipe only |192diagnosis/1280proof/native-return facts | ActualSYSTEM next272 | source-only;fixture-only |
 
 | REQ-263 | MB4 owned installed runtime composition | Actual principal before fixedexisting roots, full live data-image binding, ordered UNKNOWN-aware release | Runtimecreate/parsedrecord authority/unmatched image/early parentclose | Inactive nativeclass, trustedcaller authority still needed | ExistingRoot/Runtime/Release/ImageRoot | Refusal terminal/once close/no record on unknown | Fixed token256-16384/root16/data bounds | No service/MSI/IPC activation | Native parent lifetime/record admission not recovery | No secrets | Native54/51archive/localtests | ActualSYSTEMpositive pending | source-only;fixture-only |
+
+| REQ-264 | Native fixture collision repair | Valid distinct candidate despite both XOR collisions | Do not weaken codec | Test only | Existing encrypted reader | Bounded three candidates | No new authority | Existing owners | Preserve275 failure | No secrets | All18CTest | SYSTEM pending | source-only;fixture-only |
 ## Design
 
 
@@ -1279713,6 +1279716,8 @@ REQ262 controlled source repair after272 locally blocked final271 wrong-host con
 Actual finite REQ262 original-child close-error/retirement using exact final273_rf2mjoe7/task273-close-retirement-build.json/current270 approved process/runtime context. Newservice273/t273-store/PFQA273 UUID only. Frozen15/native51/product26/current7/Python34/old269270/final273 and allUNKNOWN unchanged; four QA/docs files only. Direct1280v14 reader keeps1000normal positive/image/14actor-denial/96byte-child prefix and distinct fault280tail: ChildTelemetry120 at1000,diagnostic96 at1120,cleanup64 at1216. Require original fault process/threadexit0/wholeJob accounting active0terminated0/member0/nativeoriginal closes/receipt192/inherited explicitclose1, observed accounting totals/querycounts and exact24diagnostic words. No numericPID uniqueness after retirement is invented. Read private close-child.bin exactly192 and match first16DWORD magic4d504346/v5/originalfaultpid/System-SID-noThread/SD9free6/crypto3free1/knownnativecloses4/directoryclose0/read1/statecipher/tokenclose1/receiptcipher, plus diagnostic24 words exactlysameproof. UnknownRelease stays closedfalse/nativeunknowntrue/31/outcome5/businesserror0/no record/secondclosefalse/two1247guards/SDfree2/cryptofree1/closedhandles0; nativehookcalls1/delegated0/originalIDvalidbeforeafter/liveRuntimeanddirectory retained. Original process/wholeJob retirement is separate from a successful native close and never clears the diagnostic flags. Private nonce32 is opaque in external proof; full nonce/canonical Runtime binding equality is enforced by the compiled original native parent before it archives bytes. Inspect actual storage_receipt codec: no all-zero nonce prohibition exists, so do not invent nonzero/independently-known nonce or semantic nonce-flip rejection. External reader returns only diagnostic SHA/nonce SHA for byte provenance, not authentication or externally reconstructed binding. Model both opaque nonce values as allowed; independent readback must match original decoded event/file hash, so later archive corruption is rejected. Raw nonce never logged/published. Decode close-sd.bin<=65536 exactlytwo112header/rawSD expectedtargetSID/originalreleaseID976/SHA/strict Systemowner/group twoACL entries/sameownpostbytes/stages10,20. Derive firstrecordbytes/writes for ready cleanup(1capture0free/openarchive) and fullarchive for done(2capture2free/same/disposition/closes/absence/closedarchive). Child+diagnosis216same ready/done, cleanupactualphase differs; no old creator projection or fabricated done facts. Original native normalchild/faultchild/SCM/service50/thread/process/wholeJobs retire before54pinpairs82guards/exactabsence. Keep1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s/inner originalwaits and no forced/nativeclose retry/PIDadoption. Calling0 beforego/rawactorclose beforeparse/privatebinarycapture closedbyoriginalparent beforeacceptance. Failure preserves bounded diagnostic/UNKNOWN/no unknown cleanup. Explicit QA no-delegation close instrumentation only, not naturalOSfailure/unmodifiedbinary/crashrecovery/initializer/runtime/IPC/fullclients/security/CI. Earlier blocked272 and write268/flush270/race264/leaf262 results stay historical, not falsely rerun. Complete finite acceptance or preserve failures; continue remaining recovery/initializer/master work afterwards.
 
 MB4 existing REQ235 runtime-composition obligation after actual individual storage/image/release and finite fault components. Add inactive InstalledRuntime private-owned existing-only composition, not a confirmed defect fix or new public initializer. Three native files/CMake and four docs only; host/service/installer/IPC/Python SDK remain unlinked/unchanged. open_existing accepts only complete stable trusted native fixed-service SID and independently authenticated release digest supplied by trusted native caller; no client path/name/SD or create/initialize option. Necessary actual no-thread-impersonation/primarySYSTEM/single enabled non-deny matching serviceSID checks precede filesystem calls. Fixed bounded TokenUser256/TokenGroups16384 buffers with aligned headers, returned-size/count/SID-pointer bounds; no privilege adjustment/reversion, original output HANDLE slots preowned before calls. Caller still authenticates fixed service/package/current executing image; parameters/format/System membership alone do not establish that authority. Own InstallationImageRoot/trusted digest; StorageRoot inspect mode; fixed open_storage_owner_directory(FILE_OPEN only), StorageRuntime state/receipt actualSD-before-data and StorageRelease open/verify. Full binding requires live coupled receipt plus actual admitted image directory/file/digest/bytes, using private noncopy/nonmove owners. No mutable child or raw directory exposure. record rechecks live child records/context, absent after refusal/close/UNKNOWN; it is an admission observation, not continuous ACL/device-map monitoring, rollback freshness, writer recovery or network permission. Explicit close order release thenruntime thenowneddirectory then data ancestors thenimage/itsancestors then original process/thread querytokens. Unknown child/output/close blocks later dependencies and keeps entire owner; no destructor cleanup/retry/auto repair/delete/adoption. Business fresh/refused/admitted outcome/error is distinct from native_unknown/closed/close_error and survives closefailure. Knownclose idempotent; every open attempt terminal, including refusal. Own directory result uncertainty preserved, never invalidhandles closed as known. Meaningful local native tests cover fresh publication/once close/reopen; complete invalidSID variants; actual ordinary or missing-enabled-service principal refusal before any OS root/image/data operation; actual self impersonation refusal/originaltoken onceclose/ownthread restore; no-record/reentry/error preservation/counters/nativeparents. Fake serviceSID absence is independently checked before local validSID call so no local fixed productroot access on a SYSTEM runner. These are local negative/context evidence only; actual SYSTEM positive/binding mismatch/unknown-concurrency-recovery remain subsequent scoped validation, no mocks as acceptance. Run all eighteen standalone CTests including the new installed_runtime and preserve historical reparse skip1314 if observed. Before CMake change, freeze all current native51 bytes/manifest including original CMake and Git provenance under task275-plan/frozen51; never rewrite old accepted51/QA/context receipts. Current native context becomes54 withthree newfiles and one explicit CMake registration change; prior50 bytes unchanged. Existing product26 CPP/HPP remain byteexact. Old QA functions that require current native51/CMake cannot simply be reused after this change; next native acceptance needs explicit54 inputs/28compile-set and archivedold51 comparisons, no working-tree/installed fallback. Use fresh standalone pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/format19.1.5 build with finite original coordinator/test monitoring and exact new native54 hashes. RootCMake remains backend aggregate, no packaging move/tooldependency/network/productionactivation. Preserve source142/SDK96/package98/history/oldUNKNOWN and all local failures; same-agent review/partial product status, checkpoint/push once scoped tests pass.
+
+Repair the observed storage_installation fixture-only root-ID mutation collision. Select among three nonzero XOR masks while excluding original root/state/receipt IDs; prove the first/second collision and collision-free cases with deterministic identities, and retain native encrypted valid-but-wrong reader rejection. Preserve codec assertions, product sources and all original TASK275 failure evidence. Build pinned fresh native54 snapshot and observe all18 CTests; actual SYSTEM InstalledRuntime admission remains pending.
 ## Implementation Plan
 
 
@@ -1339544,3 +1339549,27 @@ Done Criteria:
 Planned Verification:
 - source-only: Native51archive/new54/binding/no write/native ownership/format/diff/secrets/unchanged package sources.
 - fixture-only: Pinned C++20 W4WX standalone build and all18 CTests with observed native context/refusals/closes/ownthread restoration/explicit skips and original coordinator.
+
+### TASK-276: Repair native fixture identity collision
+Covers: REQ-264
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/storage_installation_test.cpp
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Repair the observed storage_installation fixture-only root-ID mutation collision. Select among three nonzero XOR masks while excluding original root/state/receipt IDs; prove the first/second collision and collision-free cases with deterministic identities, and retain native encrypted valid-but-wrong reader rejection. Preserve codec assertions, product sources and all original TASK275 failure evidence. Build pinned fresh native54 snapshot and observe all18 CTests; actual SYSTEM InstalledRuntime admission remains pending.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected storage_installation_test.cpp valid-but-wrong mutation and storage_receipt.cpp valid_fields distinct IDs; original fsutil IDs prove actual collision.
+- Assumption Handling: Verify file IDs opaque, XOR1 may collide, three nonzero masks exclude two other IDs deterministically; no ID ordering assumed.
+- Scope Boundary: Verify TASK-276 REQ-264 one test/two docs only; product and CMake/installed_runtime sources/native53 unchanged, old275 failure/corpus retained.
+- Real Path / Mock Policy: Test actual native DPAPI encrypted reader rejection plus deterministic pure fixture examples; no mock SYSTEM or fullproduct acceptance.
+- Regression Surface: Test pinned fresh native54 build and ctest --test-dir freshTask276Build -C Release --output-on-failure -V all18 tests; preserve reparse skip1314 if observed.
+- Security/Safety Notes: Verify no codec relaxation/cleanup retry/privilege or new fixed-root access; bounded original test owners/cleanup evidence preserved.
+- Shortcut Risk Check: Verify candidate encodes successfully before testing encrypted mismatch; no dropping assertion or repeating unchanged test to hide failure.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract, deterministic cases/actual native results/current54 hashes/old53 and historical failure. Obvious better alternative is bounded fixture correction instead of changing product codec.
+Done Criteria:
+- Deterministic fixture candidates and all18 native CTests pass with explicit skips/owned cleanup, preserve original failure; focused commit/push. SYSTEM composition still pending.
+Planned Verification:
+- source-only: New54 hash snapshot/unchanged53/history/format/diff/secrets.
+- fixture-only: Actual native receipt corruption/context rejection, deterministic candidate cases and full18CTest.

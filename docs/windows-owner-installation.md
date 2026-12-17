@@ -2927,3 +2927,35 @@ CPP/HPP remain exact. Source-record.json binds all54 to the executed snapshot.
 Old acceptance requiring current51 must use its archived inputs, never silently
 accept the changed CMake/current54. Python packaging and root CMake are unchanged.
 Same-agent review only; old UNKNOWN states and failures remain historical.
+
+
+## TASK276 native fixture identity collision repaired
+
+The test-only root mutation now considers three distinct nonzero XOR masks,
+excluding the actual state and receipt IDs. At most two alternatives can collide;
+all differ from the original root and preserve volume/other context. Deterministic
+examples force zero, one and two candidate collisions; each remaining context
+encodes canonically. Native DPAPI sealing and valid-but-wrong reader rejection
+remain unchanged. Product codec, admission limits and lifetime assertions are not
+relaxed. Only storage_installation_test.cpp changes among native54 inputs;
+other53, including all product sources and CMake, remain byte-exact from275.
+
+Fresh pinned MSVC14.36.32532/SDK10.0.22621.0 C++20 static-CRT/W4WX build
+`build/windows-owner-task276-lxd7inra` passed. Original configure/build/CTest
+coordinator exits0/0/0 and all output logs closed. All18 CTests passed. Native
+receipt test: deterministic collision cases3, refusals27, valid semantic refusals6,
+actualSD28, receipt crypto14/frees12/handles closed26, directories closed4,
+state crypto9/frees9, fixture handles closed37, native memory freed32,
+fixture crypto freed6 and owned objects absent13; encrypted corpus18 retained.
+New installed-runtime eight local negatives also pass, with context closes2,
+independent control close1 and original thread restored. Storage-object and image
+reparse subcases were explicitly skipped1314 without privilege adjustment.
+
+The original275 failure source snapshot/log/corpus and directory remain preserved;
+its exit1 did not establish normal fixture cleanup. This repair does not rewrite
+that failure, old51 archive or old UNKNOWN records. New54 exact source snapshot,
+toolchain and original results are in task276-plan/build-result.json and the
+isolated stage. Format/source/diff review is same-agent. REQ264's fixture repair
+passes; this completes the full local-suite check following partial275, but actual
+SYSTEM InstalledRuntime binding/mismatch/lifetime, initializer/caller authentication,
+recovery, packaging, VPN and fullMB4 acceptance remain pending.

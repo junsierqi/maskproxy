@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Repair observed native fixture ID collision; complete native suite before SYSTEM acceptance
-- Next gate: REQ263 partial: local17/18; SYSTEM composition pending
+- Current focus: Actual SYSTEM existing-only InstalledRuntime composition acceptance
+- Next gate: REQ264 fixture repair accepted; REQ263 actual SYSTEM and remaining MB4 pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned REQ-263 requirements/acceptance matrix and TASK-275 implementation plan for existing235 runtime-owned integration after274finite close evidence. Read complete root/existingdir/runtime/release/image/binding/host/installer and17CTest/CMake. Three newnative/CMake/fourdocs, actual context before filesystem/full live binding/private owners/ordered onceclose with business-native split; no host/MSI/IPC/initializer or authinvention. Freezeall51beforeCMake, new54/unchanged50/product26/package context explicit. Actual local negative/context tests/all18CTest under fixed toolchain, no SYSTEMpositive/fullproduct claim; originalcoordinator/skip/failures observed. Same-agent/no delegatedreview, allUNKNOWN preserved. | REQ-263 |
-| Implementer | Implemented TASK-275 REQ-263 inactive owned existing-only composition under READY_TASK_OUTPUT_ID continuous-hardening-r1324-20261217082744 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1324-20261217083022. Three new native files/CMake/fourdocs; original51 archive, current54 exact executed snapshot/other50/product26 unchanged. Principal-before-filesystem, private roots/readers/full live image-binding, bounded token groups, explicit once close/UNKNOWN parents/business-native split. No service/MSI/IPC/initializer activation. Documented actual inherited fixture failure and pending SYSTEM path. | REQ-263 |
-| Validator | Implemented TASK-275 REQ-263 inactive owned existing-only composition under READY_TASK_OUTPUT_ID continuous-hardening-r1324-20261217082744 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1324-20261217083022. Three new native files/CMake/fourdocs; original51 archive, current54 exact executed snapshot/other50/product26 unchanged. Validated command ctest --test-dir build/windows-owner-task275-y3lytrxl/build -C Release --output-on-failure -V; fixture-only configure/build exits0/0, original CTest8/output logs closed/all18 observed:17pass/new eight cases pass/no-filesystem/context closes2/control close1/ownthread restored/groupqueries0. Historical image reparse skip1314. Existing storage_installation process1 retained root/corpus, fsutil read-only IDs prove XOR collides state ID. No cleanup receipt inferred; preserve sources/logs/corpus. source-only exact54/old50/product26/archive51 and source review; actual SYSTEM positive/composed mismatch/native-unknown/recovery unverified. No blanket tests-pass claim. | REQ-263 |
-| Reviewer | Implemented TASK-275 REQ-263 inactive owned existing-only composition under READY_TASK_OUTPUT_ID continuous-hardening-r1324-20261217082744 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1324-20261217083022. Three new native files/CMake/fourdocs; original51 archive, current54 exact executed snapshot/other50/product26 unchanged. Implementation Quality Contract same-agent review: class closes documented owned-lifetime/binding gap with existing components, caller authentication retained. Obvious better alternative is a single small private composition instead of repeated unowned assembly or premature host activation. No create/repair/delete/privilege/fallback/destructor retry, full record comparison and dependency order reviewed. New negatives actual native, inherited test failure correctly retained and diagnosed from actual IDs. Local suite incomplete and SYSTEM path unverified: approve only partial rollback checkpoint, not REQ263/full MB4 acceptance. Next separately repair malformed fixture candidate then rerun all18 before SYSTEM validation. | REQ-263 |
+| Planner | Planned TASK-276 REQ-264 requirements and acceptance matrix/design/implementation plan after scoped partial275 checkpoint/push. Inspected actual failure/source/codec and original IDs root...f4/state...f5/receipt...f6. Test-only bounded candidate excluding original and two other IDs; deterministic no/one/two-collision examples and actual native encrypted mismatch tests; full18CTest pinned fresh54 snapshot/53 unchanged and original failure retained. No codec or product change, actual SYSTEM composition remains pending. | REQ-264 |
+| Implementer | Implemented TASK-276 REQ-264 under READY_TASK_OUTPUT_ID continuous-hardening-r1328-20261217084627 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1328-20261217084652. Test-only different_root bounded masks1..3 excludes actual state/receipt while preserving context; three deterministic no/one/two collision cases encode valid context. Native encrypted wrong-context test still asserts encode success then reader refusal. Two docs updated, product codec/assertions/other53/CMake unchanged, original275 failure retained. | REQ-264 |
+| Validator | Validated TASK-276 REQ-264 fixture-only command ctest --test-dir build/windows-owner-task276-lxd7inra/build -C Release --output-on-failure -V after pinned fresh configure/build0/0. OriginalCTest0/all18pass/logsclosed; collision3/native receipt27refusals6semantic/SD28/receiptcrypto14frees12handles26/dirclose4/statecrypto9frees9/fixturehandles37memory32cryptofree6/ownedabsence13/corpus18; installed_runtime8contextcloses2/controlclose1/threadrestored. Two native reparse subcases explicitlyskip1314. source-only54snapshot/other53 unchanged/all51archive hashes/old275 exit8 and failed fixture/corpus retained/format/diff review. No SYSTEMpositive/recovery/fullproduct/CI acceptance. | REQ-264 |
+| Reviewer | Reviewed TASK-276 REQ-264 Implementation Quality Contract in same-agent review. User intent fit: fixes actual observed fixture collision, no invented product defect. At most two forbidden IDs among three distinct nonzero masks, root always differs and volume/context remain unchanged; deterministic3 and actual encrypted wrong-context negatives reviewed. Obvious better alternative is this bounded test helper instead of weakening codec or random unchanged reruns. All18 original CTests pass/explicit two1314skips/owned cleanup outputs and retained corpus reviewed. Other53/product/CMake/archive51/history/275failure preserved. REQ264 finite fixture repair accepted; full local suite now passes following partial275, but actualSYSTEM/composition/initializer/recovery/fullclients remain unverified. | REQ-264 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -25646,4 +25646,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK275 inactive installed runtime partial checkpoint: Inactive native owned composition/new native negative tests/fourdocs; host and package unchanged; verified: fixture-only pinned configure/build0/0; all18 original CTests observed17pass/one inherited malformed fixture-ID collision fail; new8cases pass/two contextcloses/controlclose1/threadrestored/no root acquisition; image reparse1314skip. source-only native54 snapshot/original51archive/unchanged50/product26 and same-agent review. Retained failed fixture/corpus/log; actual SYSTEMpositive unverified.; gate: partial
 - Covers: REQ-263
+
+### 2026-12-17T08:46:02+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1324-20261217084602: new-related-scope TASK276 repair evidenced native fixture ID collision
+
+### 2026-12-17T08:46:03+00:00 - requirement-add
+
+- Detail: REQ-264: Repair the observed storage_installation fixture-only root-ID mutation collision. Select among three nonzero XOR masks while excluding original root/state/receipt IDs; prove the first/second collision and collision-free cases with deterministic identities, and retain native encrypted valid-but-wrong reader rejection. Preserve codec assertions, product sources and all original TASK275 failure evidence. Build pinned fresh native54 snapshot and observe all18 CTests; actual SYSTEM InstalledRuntime admission remains pending.
+- Covers: REQ-264
+
+### 2026-12-17T08:46:04+00:00 - record-D
+
+- Detail: D-276-1: Repair the observed storage_installation fixture-only root-ID mutation collision. Select among three nonzero XOR masks while excluding original root/state/receipt IDs; prove the first/second collision and collision-free cases with deterministic identities, and retain native encrypted valid-but-wrong reader rejection. Preserve codec assertions, product sources and all original TASK275 failure evidence. Build pinned fresh native54 snapshot and observe all18 CTests; actual SYSTEM InstalledRuntime admission remains pending. Three distinct nonzero first-byte masks cannot all equal the two forbidden state/receipt IDs; each differs from original root. Keep volume/other fields unchanged. Alternatives random/retry native test hide collision, or weaken distinct-ID codec invalidates contract; deterministic bounded candidate is smallest correction.
+- Covers: REQ-264
+
+### 2026-12-17T08:46:08+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T08:46:25+00:00 - role-planner
+
+- Detail: Planned TASK-276 REQ-264 requirements and acceptance matrix/design/implementation plan after scoped partial275 checkpoint/push. Inspected actual failure/source/codec and original IDs root...f4/state...f5/receipt...f6. Test-only bounded candidate excluding original and two other IDs; deterministic no/one/two-collision examples and actual native encrypted mismatch tests; full18CTest pinned fresh54 snapshot/53 unchanged and original failure retained. No codec or product change, actual SYSTEM composition remains pending.
+- Covers: REQ-264
+
+### 2026-12-17T08:46:27+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1328-20261217084627
+
+### 2026-12-17T08:46:29+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-276; ready_output=continuous-hardening-r1328-20261217084627
+
+### 2026-12-17T08:46:49+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1328-20261217084649 for TASK-276
+
+### 2026-12-17T08:46:51+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1328-20261217084650: agent owns TASK-276
+
+### 2026-12-17T08:46:52+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1328-20261217084652 for TASK-276
+
+### 2026-12-17T08:50:39+00:00 - record-I
+
+- Detail: I-276-1: Actual malformed fixture failure was an assumption about opaque ID arithmetic, not a codec defect. Three nonzero alternatives versus two exclusions provides deterministic bound; zero/one/two collision cases and unchanged native encrypted rejection now pass. Keep original275 failure/corpus, do not rerun unchanged to hide it. No new skill rule needed.
+- Covers: REQ-264
+
+### 2026-12-17T08:50:40+00:00 - role-implementer
+
+- Detail: Implemented TASK-276 REQ-264 under READY_TASK_OUTPUT_ID continuous-hardening-r1328-20261217084627 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1328-20261217084652. Test-only different_root bounded masks1..3 excludes actual state/receipt while preserving context; three deterministic no/one/two collision cases encode valid context. Native encrypted wrong-context test still asserts encode success then reader refusal. Two docs updated, product codec/assertions/other53/CMake unchanged, original275 failure retained.
+- Covers: REQ-264
+
+### 2026-12-17T08:50:40+00:00 - role-validator
+
+- Detail: Validated TASK-276 REQ-264 fixture-only command ctest --test-dir build/windows-owner-task276-lxd7inra/build -C Release --output-on-failure -V after pinned fresh configure/build0/0. OriginalCTest0/all18pass/logsclosed; collision3/native receipt27refusals6semantic/SD28/receiptcrypto14frees12handles26/dirclose4/statecrypto9frees9/fixturehandles37memory32cryptofree6/ownedabsence13/corpus18; installed_runtime8contextcloses2/controlclose1/threadrestored. Two native reparse subcases explicitlyskip1314. source-only54snapshot/other53 unchanged/all51archive hashes/old275 exit8 and failed fixture/corpus retained/format/diff review. No SYSTEMpositive/recovery/fullproduct/CI acceptance.
+- Covers: REQ-264
+
+### 2026-12-17T08:50:41+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-276 REQ-264 Implementation Quality Contract in same-agent review. User intent fit: fixes actual observed fixture collision, no invented product defect. At most two forbidden IDs among three distinct nonzero masks, root always differs and volume/context remain unchanged; deterministic3 and actual encrypted wrong-context negatives reviewed. Obvious better alternative is this bounded test helper instead of weakening codec or random unchanged reruns. All18 original CTests pass/explicit two1314skips/owned cleanup outputs and retained corpus reviewed. Other53/product/CMake/archive51/history/275failure preserved. REQ264 finite fixture repair accepted; full local suite now passes following partial275, but actualSYSTEM/composition/initializer/recovery/fullclients remain unverified.
+- Covers: REQ-264
+
+## TASK276 repair native fixture identity collision (gate: pass)
+
+- Timestamp: 2026-12-17T08:50:42+00:00
+- Delivered: Test-only bounded distinct root-ID candidates/three deterministic collision cases/two docs
+- Verified: fixture-only fresh pinned native54 configure/build/CTest0/0/0, all18pass; candidate3/receipt27refusals6semantic/13owned objects absent/corpus18/newruntime8cases/contextcloses2/controlclose1/threadrestored; two1314reparse subcases explicitly skipped. source-only exact54/other53/product unchanged/archive51/old275failure and corpus retained/format/diff/same-agent review. ActualSYSTEMcomposition pending.
+- Next: Commit/push TASK276. Continue REQ263 actual SYSTEM InstalledRuntime binding/lifetime acceptance using new54 native inputs, archived51/history and current28 product compile inputs; stage a minimal isolated fixed-root fixture with absence/ownership/wholegraph safeguards before target execution. Trusted caller/initializer/recovery/fullMB4/laterMBs remain open; no speculative extra fault variants.
+- Covers: REQ-264
+
+### Verification - TASK276 repair native fixture identity collision (gate: pass)
+
+- Timestamp: 2026-12-17T08:50:42+00:00
+- Verified: fixture-only fresh pinned native54 configure/build/CTest0/0/0, all18pass; candidate3/receipt27refusals6semantic/13owned objects absent/corpus18/newruntime8cases/contextcloses2/controlclose1/threadrestored; two1314reparse subcases explicitly skipped. source-only exact54/other53/product unchanged/archive51/old275failure and corpus retained/format/diff/same-agent review. ActualSYSTEMcomposition pending.
+- Covers: REQ-264
+
+### 2026-12-17T08:50:42+00:00 - checkpoint
+
+- Detail: TASK276 repair native fixture identity collision: Test-only bounded distinct root-ID candidates/three deterministic collision cases/two docs; verified: fixture-only fresh pinned native54 configure/build/CTest0/0/0, all18pass; candidate3/receipt27refusals6semantic/13owned objects absent/corpus18/newruntime8cases/contextcloses2/controlclose1/threadrestored; two1314reparse subcases explicitly skipped. source-only exact54/other53/product unchanged/archive51/old275failure and corpus retained/format/diff/same-agent review. ActualSYSTEMcomposition pending.; gate: pass
+- Covers: REQ-264
 

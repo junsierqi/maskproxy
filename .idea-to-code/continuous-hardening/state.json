@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T08:44:08+00:00",
+  "updated_at_utc": "2026-12-17T08:50:42+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1324-20261217082744",
-  "exploration_output_plan_revision": 1324,
-  "exploration_output_at_utc": "2026-12-17T08:27:44+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1328-20261217084626",
+  "exploration_output_plan_revision": 1328,
+  "exploration_output_at_utc": "2026-12-17T08:46:26+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1324-20261217082744",
-  "ready_task_output_plan_revision": 1324,
-  "ready_task_output_at_utc": "2026-12-17T08:27:44+00:00",
-  "current_focus": "Repair observed native fixture ID collision; complete native suite before SYSTEM acceptance",
-  "next_gate": "REQ263 partial: local17/18; SYSTEM composition pending",
+  "ready_task_output_id": "continuous-hardening-r1328-20261217084627",
+  "ready_task_output_plan_revision": 1328,
+  "ready_task_output_at_utc": "2026-12-17T08:46:27+00:00",
+  "current_focus": "Actual SYSTEM existing-only InstalledRuntime composition acceptance",
+  "next_gate": "REQ264 fixture repair accepted; REQ263 actual SYSTEM and remaining MB4 pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3309,6 +3309,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK276 repair native fixture identity collision",
+      "timestamp_utc": "2026-12-17T08:50:42+00:00",
+      "event_sequence": 4784,
+      "delivered": "Test-only bounded distinct root-ID candidates/three deterministic collision cases/two docs",
+      "verified": "fixture-only fresh pinned native54 configure/build/CTest0/0/0, all18pass; candidate3/receipt27refusals6semantic/13owned objects absent/corpus18/newruntime8cases/contextcloses2/controlclose1/threadrestored; two1314reparse subcases explicitly skipped. source-only exact54/other53/product unchanged/archive51/old275failure and corpus retained/format/diff/same-agent review. ActualSYSTEMcomposition pending.",
+      "next": "Commit/push TASK276. Continue REQ263 actual SYSTEM InstalledRuntime binding/lifetime acceptance using new54 native inputs, archived51/history and current28 product compile inputs; stage a minimal isolated fixed-root fixture with absence/ownership/wholegraph safeguards before target execution. Trusted caller/initializer/recovery/fullMB4/laterMBs remain open; no speculative extra fault variants.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-264"
+      ]
     }
   ],
   "blocks": [
@@ -5147,10 +5159,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-17T08:27:36+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-264",
+      "description": "Repair the observed storage_installation fixture-only root-ID mutation collision. Select among three nonzero XOR masks while excluding original root/state/receipt IDs; prove the first/second collision and collision-free cases with deterministic identities, and retain native encrypted valid-but-wrong reader rejection. Preserve codec assertions, product sources and all original TASK275 failure evidence. Build pinned fresh native54 snapshot and observe all18 CTests; actual SYSTEM InstalledRuntime admission remains pending.",
+      "type": "functional",
+      "created_at_utc": "2026-12-17T08:46:03+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1324,
-  "event_sequence": 4771,
+  "plan_revision": 1328,
+  "event_sequence": 4785,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9047,6 +9066,16 @@
           "REQ-263"
         ],
         "plan_revision": 1324
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:46:25+00:00",
+        "event_sequence": 4774,
+        "role": "planner",
+        "evidence": "Planned TASK-276 REQ-264 requirements and acceptance matrix/design/implementation plan after scoped partial275 checkpoint/push. Inspected actual failure/source/codec and original IDs root...f4/state...f5/receipt...f6. Test-only bounded candidate excluding original and two other IDs; deterministic no/one/two-collision examples and actual native encrypted mismatch tests; full18CTest pinned fresh54 snapshot/53 unchanged and original failure retained. No codec or product change, actual SYSTEM composition remains pending.",
+        "covers": [
+          "REQ-264"
+        ],
+        "plan_revision": 1328
       }
     ],
     "implementer": [
@@ -12052,6 +12081,16 @@
           "REQ-263"
         ],
         "plan_revision": 1324
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:50:39+00:00",
+        "event_sequence": 4781,
+        "role": "implementer",
+        "evidence": "Implemented TASK-276 REQ-264 under READY_TASK_OUTPUT_ID continuous-hardening-r1328-20261217084627 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1328-20261217084652. Test-only different_root bounded masks1..3 excludes actual state/receipt while preserving context; three deterministic no/one/two collision cases encode valid context. Native encrypted wrong-context test still asserts encode success then reader refusal. Two docs updated, product codec/assertions/other53/CMake unchanged, original275 failure retained.",
+        "covers": [
+          "REQ-264"
+        ],
+        "plan_revision": 1328
       }
     ],
     "validator": [
@@ -14846,6 +14885,16 @@
           "REQ-263"
         ],
         "plan_revision": 1324
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:50:40+00:00",
+        "event_sequence": 4782,
+        "role": "validator",
+        "evidence": "Validated TASK-276 REQ-264 fixture-only command ctest --test-dir build/windows-owner-task276-lxd7inra/build -C Release --output-on-failure -V after pinned fresh configure/build0/0. OriginalCTest0/all18pass/logsclosed; collision3/native receipt27refusals6semantic/SD28/receiptcrypto14frees12handles26/dirclose4/statecrypto9frees9/fixturehandles37memory32cryptofree6/ownedabsence13/corpus18; installed_runtime8contextcloses2/controlclose1/threadrestored. Two native reparse subcases explicitlyskip1314. source-only54snapshot/other53 unchanged/all51archive hashes/old275 exit8 and failed fixture/corpus retained/format/diff review. No SYSTEMpositive/recovery/fullproduct/CI acceptance.",
+        "covers": [
+          "REQ-264"
+        ],
+        "plan_revision": 1328
       }
     ],
     "reviewer": [
@@ -17630,6 +17679,16 @@
           "REQ-263"
         ],
         "plan_revision": 1324
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:50:41+00:00",
+        "event_sequence": 4783,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-276 REQ-264 Implementation Quality Contract in same-agent review. User intent fit: fixes actual observed fixture collision, no invented product defect. At most two forbidden IDs among three distinct nonzero masks, root always differs and volume/context remain unchanged; deterministic3 and actual encrypted wrong-context negatives reviewed. Obvious better alternative is this bounded test helper instead of weakening codec or random unchanged reruns. All18 original CTests pass/explicit two1314skips/owned cleanup outputs and retained corpus reviewed. Other53/product/CMake/archive51/history/275failure preserved. REQ264 finite fixture repair accepted; full local suite now passes following partial275, but actualSYSTEM/composition/initializer/recovery/fullclients remain unverified.",
+        "covers": [
+          "REQ-264"
+        ],
+        "plan_revision": 1328
       }
     ],
     "closer": []
@@ -17637,22 +17696,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4761,
+  "exploration_output_event_sequence": 4775,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4762,
+  "ready_task_output_event_sequence": 4776,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1261-20261217034522",
-      "timestamp_utc": "2026-12-17T03:45:22+00:00",
-      "plan_revision": 1261,
-      "event_sequence": 4518,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-259"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1264-20261217040358",
       "timestamp_utc": "2026-12-17T04:03:58+00:00",
@@ -17861,15 +17909,26 @@
         "TASK-275"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1328-20261217084627",
+      "timestamp_utc": "2026-12-17T08:46:27+00:00",
+      "plan_revision": 1328,
+      "event_sequence": 4776,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-276"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-275",
-  "current_task_entered_at_utc": "2026-12-17T08:27:46+00:00",
-  "current_task_event_sequence": 4763,
-  "current_task_ready_output_id": "continuous-hardening-r1324-20261217082744",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T08:44:08+00:00",
-  "current_task_closure_event_sequence": 4771,
+  "current_task_id": "TASK-276",
+  "current_task_entered_at_utc": "2026-12-17T08:46:28+00:00",
+  "current_task_event_sequence": 4777,
+  "current_task_ready_output_id": "continuous-hardening-r1328-20261217084627",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-17T08:50:42+00:00",
+  "current_task_closure_event_sequence": 4785,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -20660,27 +20719,32 @@
       "event_sequence": 4771,
       "entry_event_sequence": 4763,
       "ready_task_output_id": "continuous-hardening-r1324-20261217082744"
+    },
+    {
+      "task_id": "TASK-276",
+      "status": "verified",
+      "reason": "checkpoint TASK276 repair native fixture identity collision: Test-only bounded distinct root-ID candidates/three deterministic collision cases/two docs",
+      "next": "Commit/push TASK276. Continue REQ263 actual SYSTEM InstalledRuntime binding/lifetime acceptance using new54 native inputs, archived51/history and current28 product compile inputs; stage a minimal isolated fixed-root fixture with absence/ownership/wholegraph safeguards before target execution. Trusted caller/initializer/recovery/fullMB4/laterMBs remain open; no speculative extra fault variants.",
+      "timestamp_utc": "2026-12-17T08:50:42+00:00",
+      "event_sequence": 4785,
+      "entry_event_sequence": 4777,
+      "ready_task_output_id": "continuous-hardening-r1328-20261217084627"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1324-20261217083022",
-  "pre_edit_plan_revision": 1324,
-  "pre_edit_at_utc": "2026-12-17T08:30:22+00:00",
-  "pre_edit_event_sequence": 4766,
-  "pre_edit_task_id": "TASK-275",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1328-20261217084652",
+  "pre_edit_plan_revision": 1328,
+  "pre_edit_at_utc": "2026-12-17T08:46:52+00:00",
+  "pre_edit_event_sequence": 4780,
+  "pre_edit_task_id": "TASK-276",
   "pre_edit_files": [
-    "clients/desktop/windows_service/installed_runtime.hpp",
-    "clients/desktop/windows_service/installed_runtime.cpp",
-    "clients/desktop/windows_service/installed_runtime_test.cpp",
-    "clients/desktop/windows_service/CMakeLists.txt",
+    "clients/desktop/windows_service/storage_installation_test.cpp",
     "docs/windows-owner-installation.md",
-    "docs/development.md",
-    "docs/security.md",
-    "docs/repository-layout.md"
+    "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1324-20261217082744",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1324-20261217082744",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1328-20261217084627",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1328-20261217084626",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -30101,6 +30165,22 @@
       "plan_revision": 1324,
       "event_sequence": 4766,
       "at_utc": "2026-12-17T08:30:22+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1328-20261217084652",
+      "task_id": "TASK-276",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/storage_installation_test.cpp",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1328-20261217084627",
+      "exploration_output_id": "continuous-hardening-explore-r1328-20261217084626",
+      "visible_output_id": "continuous-hardening-visible-r1328-20261217084649",
+      "plan_revision": 1328,
+      "event_sequence": 4780,
+      "at_utc": "2026-12-17T08:46:52+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -39061,6 +39141,21 @@
       "exploration_output_id": "continuous-hardening-explore-r1324-20261217082744",
       "event_sequence": 4765,
       "acquired_at_utc": "2026-12-17T08:30:20+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1328-20261217084650",
+      "owner": "agent",
+      "task_id": "TASK-276",
+      "files": [
+        "clients/desktop/windows_service/storage_installation_test.cpp",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1328,
+      "ready_task_output_id": "continuous-hardening-r1328-20261217084627",
+      "exploration_output_id": "continuous-hardening-explore-r1328-20261217084626",
+      "event_sequence": 4779,
+      "acquired_at_utc": "2026-12-17T08:46:50+00:00"
     }
   ],
   "delegation_records": [
@@ -41139,6 +41234,16 @@
       "plan_revision": 1320,
       "event_sequence": 4758,
       "recorded_at_utc": "2026-12-17T08:27:36+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1324-20261217084602",
+      "classification": "new-related-scope",
+      "summary": "TASK276 repair evidenced native fixture ID collision",
+      "rationale": "TASK275 original CTest17/18; read-only original retained IDs prove root XOR1 equals state ID, codec correctly refuses malformed candidate. Partial275 committed/pushed0b779a2. Test-only correction, no product semantics or assertion change.",
+      "action": "Repair the observed storage_installation fixture-only root-ID mutation collision. Select among three nonzero XOR masks while excluding original root/state/receipt IDs; prove the first/second collision and collision-free cases with deterministic identities, and retain native encrypted valid-but-wrong reader rejection. Preserve codec assertions, product sources and all original TASK275 failure evidence. Build pinned fresh native54 snapshot and observe all18 CTests; actual SYSTEM InstalledRuntime admission remains pending.",
+      "plan_revision": 1324,
+      "event_sequence": 4772,
+      "recorded_at_utc": "2026-12-17T08:46:02+00:00"
     }
   ],
   "scope_override_records": [
@@ -42054,7 +42159,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1324-20261217083019",
+  "visible_output_id": "continuous-hardening-visible-r1328-20261217084649",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -46507,6 +46612,20 @@
       "at_utc": "2026-12-17T08:30:19+00:00",
       "assistant_body_sha256": "2b1d7018dc9fd765110535c4b0f21707f876d2e4fe697aebaa93f5f47031e799",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1328-20261217084649",
+      "task_id": "TASK-276",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1328-20261217084627",
+      "exploration_output_id": "continuous-hardening-explore-r1328-20261217084626",
+      "plan_revision": 1328,
+      "event_sequence": 4778,
+      "at_utc": "2026-12-17T08:46:49+00:00",
+      "assistant_body_sha256": "6ce1ca47decebe01e3e9c5ccda89f01f0ef44cc4b8e14878f9653560f1e037f0",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -46814,9 +46933,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T08:27:41+00:00",
-  "master_backlog_plan_revision": 1324,
-  "master_backlog_event_sequence": 4759,
+  "master_backlog_synced_at_utc": "2026-12-17T08:46:08+00:00",
+  "master_backlog_plan_revision": 1328,
+  "master_backlog_event_sequence": 4773,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -50514,6 +50633,28 @@
         "REQ-263"
       ],
       "plan_revision": 1324
+    },
+    {
+      "timestamp_utc": "2026-12-17T08:46:04+00:00",
+      "id": "D-276-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Repair the observed storage_installation fixture-only root-ID mutation collision. Select among three nonzero XOR masks while excluding original root/state/receipt IDs; prove the first/second collision and collision-free cases with deterministic identities, and retain native encrypted valid-but-wrong reader rejection. Preserve codec assertions, product sources and all original TASK275 failure evidence. Build pinned fresh native54 snapshot and observe all18 CTests; actual SYSTEM InstalledRuntime admission remains pending. Three distinct nonzero first-byte masks cannot all equal the two forbidden state/receipt IDs; each differs from original root. Keep volume/other fields unchanged. Alternatives random/retry native test hide collision, or weaken distinct-ID codec invalidates contract; deterministic bounded candidate is smallest correction.",
+      "covers": [
+        "REQ-264"
+      ],
+      "plan_revision": 1325
+    },
+    {
+      "timestamp_utc": "2026-12-17T08:50:39+00:00",
+      "id": "I-276-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Actual malformed fixture failure was an assumption about opaque ID arithmetic, not a codec defect. Three nonzero alternatives versus two exclusions provides deterministic bound; zero/one/two collision cases and unchanged native encrypted rejection now pass. Keep original275 failure/corpus, do not rerun unchanged to hide it. No new skill rule needed.",
+      "covers": [
+        "REQ-264"
+      ],
+      "plan_revision": 1328
     }
   ],
   "pending_plan_update_sections": [],
@@ -51051,8 +51192,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "59c39bdca3b5417fd5c8007582650581f77f22f1bb6f81f13cb5c7c3e87ff89c",
-  "ready_task_output_plan_fingerprint": "59c39bdca3b5417fd5c8007582650581f77f22f1bb6f81f13cb5c7c3e87ff89c",
+  "exploration_output_plan_fingerprint": "8cad17a356f8f6ddbd3b36ee00634db63466e61487b8a5280f7f7e31d8633110",
+  "ready_task_output_plan_fingerprint": "8cad17a356f8f6ddbd3b36ee00634db63466e61487b8a5280f7f7e31d8633110",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
