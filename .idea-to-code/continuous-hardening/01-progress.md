@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Role-specific Linux QA tooling verification, then fresh installed96 fullnormal acceptance
-- Next gate: REQ265 preflight partial, no native case started; Windows clean isolation remains separate
+- Current focus: MB4 existing-resource Windows clean isolation and remaining current installed recovery parity
+- Next gate: REQ265 current installed Linux normal parity accepted only
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-280 REQ-265 requirements/acceptance matrix/design/implementation plan for current96 installed Linux fullnormal gap in confirmedMB4 after279partial Windowscontext block. Read72/73 actual historical41 and209current96component15, current InstalledClient/parent/routed/helpers and readonlysurvey99 originalchannel/local0closed. TwoQA/three docs, no product changes; strict256closure includesall96 andexcludesfiveunused Windows-only fixtures, approved installed96/cores/node and unchanged native75s38packet150ms/DNS/IPv6/reauth/ledger/normalexit and originalgraph/host cleanup. Models and independent actual readbacks required; old142/96/98/54 and allUNKNOWN preserved. Windows pending context independent, no new feature/defect or fullMB4 acceptance invented. | REQ-265 |
-| Implementer | Implemented TASK-280 REQ-265 under READY_TASK_OUTPUT_ID continuous-hardening-r1343-20261217094645 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1343-20261217094725. Two privateQA/three docs for current96 installed Linux fullnormal parity, exact256 closure/all96/excluded5unusedWindows fixtures/immutable backend-deps-manager-nodes/142/98/54. Original nativeassertions unchanged; current96/262/catalog/origins explicit, bounded original RPC/readback and stdincredentials/knownhostkeys. Actual attempt refused tooling hash before stage/source/native; executed files preserved, role separation diagnosis/doc only afterward. No product/runtime/network changes or full normal acceptance. | REQ-265 |
-| Validator | Validated TASK-280 REQ-265 source-only qa_task280_linux_installed_models.py8methods37negatives/exact256/96/98/142/54/AST original72 nativeassertions/importclosure/caps/Ruffformat. One original attempt348b9d8aaa7c SETUP1/channelclosed/local1closed rejects wrongtoolhash before stage creation; source upload/safe suites/VPN/nativeparent notstarted. Separate original readonlydiagnosis0closed confirms stageabsent, installedPython6aadregular unchanged/toolaliascanonical665rootowned; pkgmetadata md5 correspondence/version/rootancestors checked0closed, not auth/securityclearance. BothWindows readonlyRPC0closed usable/nonconflicting, old stoppedsvc/fixedroots retainedUNKNOWN. No packet/ledger/nativecleanup/hostpostcheck/fullVPN/CI result claimed; all executed sources/failure artifacts retained. | REQ-265 |
-| Reviewer | Reviewed TASK-280 REQ-265 Implementation Quality Contract in same-agent review. Existing version acceptance gap legitimate, no reopened resolved DNS defect/newproductfeature. Exact source256 includes96 SDK without cap increase or native assertion loss. Actual preflight correctly prevents unverified tooling execution; precheck wrongly equated installed and tooling roles. Obvious better alternative is fresh explicit role-specific tooling verification rather than guard removal, oldfingerprint fallback or product changes. Source/model evidence cannot establish unexecuted fullnormal. Approve only partial rollback checkpoint/push; preserve failure/noStage/old142-98-54/WindowsUNKNOWN, continue separate tooling context and existing-server isolation survey, no more-server or cleanup consent assumption. | REQ-265 |
+| Planner | Planned TASK-281 REQ-265 requirements/acceptance matrix/design/implementation plan after280partial515b9bc. Exact source failure diagnosedno-stage, readonly tool665/rootpkg metadata versus product6aad roles. Fresh2QA/3docs, typed readonly qualification beforeSETUP/repeated explicit version-canonicalpath-hash-owner checks; no product/globalenv/guard bypass. Current256/96/98/142/54/280 unchanged, original37 and newrole negatives/AST, actual unchanged2normalcases and independent original graph/packet-SQL/origin-host readbacks required. Existing3hosts usable, no extra server/reset/oldUNKNOWN adoption inferred. | REQ-265 |
+| Implementer | Implemented TASK-281 REQ-265 under READY_TASK_OUTPUT_ID continuous-hardening-r1346-20261217102808 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1346-20261217103212. Two fresh private QA/three docs only. Explicit root-controlled canonical tool665 exact3.12.3/8014048 separate from installed6aad/8025024, typed readonly qualification before SETUP and repeated checks before effects. Existing256/96/98/142/54/original native assertions/caps and approved cores unchanged. Actual original qualification/setup/run0closed/local0closed two normal targets complete; raw readback and private audit preserved. Old280 and WindowsUNKNOWN untouched. No product/globalenv changes/crash/fullMB4 claim. | REQ-265 |
+| Validator | Validated command/path TASK-281 REQ-265 source-only qa_task281_linux_installed_models.py10methods70negatives/exact256-all96/98/142/54/frozen280/original nativeAST/Ruffformat. fixture-only: original ee2c2e694cc5 qualification/setup/run0closed RUN218.641sec/local0closed, two installed96 healthy/resolved-healthy real normal paths38/38 each75sec150ms; actualDNS/IPv6reject/reauth/normalcore0/route-resolver/graph-parent-namespace-host preservation and96/262/catalog/origin postchecks pass. Independent raw sequences maxRTT2.091931/1.57885ms, SQLite integrity/events/account file6012/6028/service6023/6039 equal38*156+DNS, uncertainty/reserved/activecount-and-amount0; required raw files readback hashes and absent DBsidecars. Safe suites {"test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}. Running identity records not retirement receipts; original owners and namespace scan/pins establish close. Frozen product/old failures unchanged; source fixture/profile prep explicit, no Windows/crash/reboot/physical/fullMB4 acceptance. | REQ-265 |
+| Reviewer | Reviewed TASK-281 REQ-265 Implementation Quality Contract in same-agent review. Exact typed role/canonical root/version/size/hash/package correspondence separate app pin preserves security boundary; localMD5 not authentication/securityclearance, Linux mutablepath/rootTCB explicit. Obvious better alternative to guard removal/globalupgrade/productreplacement is verified separate tooling reference; implemented and observed qualification before exclusive stage. Original nativeAST unchanged and independent raw SQL/packets/host/origin/parent/coordinator evidence agrees two normal passes, no circular summary-only acceptance. Executed280/current96/98/142/54 and WindowsUNKNOWN preserved, no unnecessary product abstraction or newhardware assumption. Scheduling prelaunch completion collection late recorded with repeated remote exact prechecks, not concealed. Approve scoped REQ265 Linux normal acceptance/commit/push, carry crash/recovery/reboot/physical switch/Windows/fullMB4 and existing-resource isolation assessment. | REQ-265 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26079,5 +26079,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T10:23:55+00:00 - checkpoint
 
 - Detail: TASK280 current installed Linux normal tooling preflight partial: Two privateQA/three docs/current96 fullnormal fixture with exact256 source closure; immutable failed preflight and readonly role diagnosis; verified: source-only: 8methods/37negatives/exact256-current96/98/142/54/originalassertAST/caps/Ruff. Actual SETUP1/channelclosed/local1closed before stage/source/nativecases; readonly0closed stageabsent/app6aad vs tool665/rootpkgmetadata-localMD5/ancestors, no auth/vulnclearance. No current fullnormal/packet/ledger/nativegraph/hostpostcheck. BothWindows readonly0closed usable nonconflicting, oldfixedroots UNKNOWN preserved.; gate: partial
+- Covers: REQ-265
+
+### 2026-12-17T10:28:00+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1343-20261217102800: new-related-scope TASK281 qualify distinct tooling role and Linux normal parity
+
+### 2026-12-17T10:28:01+00:00 - record-D
+
+- Detail: D-281-1: Continue REQ265 current installed96 Linux normal parity after280 stopped before stage creation. Derive fresh281 QA only; preserve executed280. Qualify QA tooling explicitly: current root-owned canonical /usr/bin/python3.12 SHA665275d9/8014048 bytes/version3.12.3, protected canonical manager prefix and ancestors, local python3.12-minimal3.12.3-1ubuntu0.19 metadata/sums correspondence; record that localMD5 is not authentication or vulnerability clearance. A readonly qualification RPC must return an exact typed role record before SETUP; repeat checks before SETUP/RUN. Product installed Python remains separate regular6aadb2fd/8025024, SDK96/versiondev23/members262/catalog unchanged. No guard removal, PATH/old-install fallback, package/runtime/system update or global change. Reuse exact source256/all96/selected142/package98/native54 and unchanged80 native assertions, approved file/service cores and isolated /data stages. Models cover role confusion/wrong digest/version/UID/metadata/types, previous37 source/origin/cap negatives and full original native AST. Run fresh two normal cases with original75s38packet150ms/DNS/IPv6/reauth/accounting/core0/whole original graph/host/installed-origin and independent raw readback; finite original monitoring and preserved failures mandatory. Windows hosts remain available for nonconflicting work; no extra server requirement or oldUNKNOWN cleanup consent inferred. No product edits/fullMB4/crash/Windows acceptance. Alternatives: erase hashcheck or substitute unknown PATH interpreter hides context; replace productPython or globalmanagerenv alters unrelated/frozen inputs; add new Windowshardware does not fix Linux role mismatch. Choose explicit current verified tool context, independently pinned app context, readonly qualification before new owned stage. Root-controlled pathname execution remains mutable, not immutable-FD or host-compromise protection.
+- Covers: REQ-265
+
+### 2026-12-17T10:28:05+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T10:28:07+00:00 - role-planner
+
+- Detail: Planned TASK-281 REQ-265 requirements/acceptance matrix/design/implementation plan after280partial515b9bc. Exact source failure diagnosedno-stage, readonly tool665/rootpkg metadata versus product6aad roles. Fresh2QA/3docs, typed readonly qualification beforeSETUP/repeated explicit version-canonicalpath-hash-owner checks; no product/globalenv/guard bypass. Current256/96/98/142/54/280 unchanged, original37 and newrole negatives/AST, actual unchanged2normalcases and independent original graph/packet-SQL/origin-host readbacks required. Existing3hosts usable, no extra server/reset/oldUNKNOWN adoption inferred.
+- Covers: REQ-265
+
+### 2026-12-17T10:28:08+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1346-20261217102808
+
+### 2026-12-17T10:28:10+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-281; ready_output=continuous-hardening-r1346-20261217102808
+
+### 2026-12-17T10:32:09+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1346-20261217103209 for TASK-281
+
+### 2026-12-17T10:32:10+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1346-20261217103210: agent owns TASK-281
+
+### 2026-12-17T10:32:12+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1346-20261217103212 for TASK-281
+
+### 2026-12-17T10:40:12+00:00 - record-I
+
+- Detail: I-281-1: Explicit readonly typed QA-tooling qualification665 distinct from installed app6aad resolves280 role confusion without hashguard or native assertion relaxation; actual two normal targets/current96 pass. Source10methods70negatives include role types and frozen280, exact AST. Fresh actual stage uses retained historical t280 prefix with unique ee2c2e694cc5 exclusive path; no old280 reuse. Process identity files phase running are provenance, final retirement proved original parent/namespace scan and cleanup receipts, not PID adoption. Prelaunch helper exit0 was collected after remote coordinator launch (scheduling mistake); coordinator independently repeated exact snapshot and typed qualification beforeeffects, no prerequisite failed or inputs changed. Future dependent launch should collect helper completion first. No product defect or skill change inferred.
+- Covers: REQ-265
+
+### 2026-12-17T10:40:12+00:00 - role-implementer
+
+- Detail: Implemented TASK-281 REQ-265 under READY_TASK_OUTPUT_ID continuous-hardening-r1346-20261217102808 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1346-20261217103212. Two fresh private QA/three docs only. Explicit root-controlled canonical tool665 exact3.12.3/8014048 separate from installed6aad/8025024, typed readonly qualification before SETUP and repeated checks before effects. Existing256/96/98/142/54/original native assertions/caps and approved cores unchanged. Actual original qualification/setup/run0closed/local0closed two normal targets complete; raw readback and private audit preserved. Old280 and WindowsUNKNOWN untouched. No product/globalenv changes/crash/fullMB4 claim.
+- Covers: REQ-265
+
+### 2026-12-17T10:40:13+00:00 - role-validator
+
+- Detail: Validated command/path TASK-281 REQ-265 source-only qa_task281_linux_installed_models.py10methods70negatives/exact256-all96/98/142/54/frozen280/original nativeAST/Ruffformat. fixture-only: original ee2c2e694cc5 qualification/setup/run0closed RUN218.641sec/local0closed, two installed96 healthy/resolved-healthy real normal paths38/38 each75sec150ms; actualDNS/IPv6reject/reauth/normalcore0/route-resolver/graph-parent-namespace-host preservation and96/262/catalog/origin postchecks pass. Independent raw sequences maxRTT2.091931/1.57885ms, SQLite integrity/events/account file6012/6028/service6023/6039 equal38*156+DNS, uncertainty/reserved/activecount-and-amount0; required raw files readback hashes and absent DBsidecars. Safe suites {"test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}. Running identity records not retirement receipts; original owners and namespace scan/pins establish close. Frozen product/old failures unchanged; source fixture/profile prep explicit, no Windows/crash/reboot/physical/fullMB4 acceptance.
+- Covers: REQ-265
+
+### 2026-12-17T10:40:14+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-281 REQ-265 Implementation Quality Contract in same-agent review. Exact typed role/canonical root/version/size/hash/package correspondence separate app pin preserves security boundary; localMD5 not authentication/securityclearance, Linux mutablepath/rootTCB explicit. Obvious better alternative to guard removal/globalupgrade/productreplacement is verified separate tooling reference; implemented and observed qualification before exclusive stage. Original nativeAST unchanged and independent raw SQL/packets/host/origin/parent/coordinator evidence agrees two normal passes, no circular summary-only acceptance. Executed280/current96/98/142/54 and WindowsUNKNOWN preserved, no unnecessary product abstraction or newhardware assumption. Scheduling prelaunch completion collection late recorded with repeated remote exact prechecks, not concealed. Approve scoped REQ265 Linux normal acceptance/commit/push, carry crash/recovery/reboot/physical switch/Windows/fullMB4 and existing-resource isolation assessment.
+- Covers: REQ-265
+
+## TASK281 current installed Linux normal parity accepted (gate: pass)
+
+- Timestamp: 2026-12-17T10:40:15+00:00
+- Delivered: Fresh role-qualified QA and current installed96 Linux two normal target evidence; three docs truthfully scoped
+- Verified: source-only: 10methods70negatives/exact256-all96/98/142/54/frozen280/nativeAST/Ruff. fixture-only: originalqualification/setup/run/local0closed, each38/38/75s/150ms actualDNS/IPv6reject/reauth/core0/parent-namespace-graph-host-origin checks; independent rawSQL/events6012-6028/6023-6039/zeroescrow/maxRTT2.091931-1.57885ms and installed96/262 postchecks. No Windows/crash/reboot/physical/fullMB4.
+- Next: Commit/push scoped TASK281. Continue earliest unresolved MB4: assess clean isolation for current fixed-path Windows installed-runtime SYSTEM fixture on existing approved resources; both Windows hosts usable nonconflicting but old fixedroot UNKNOWN retained, no default extra server or delete/reset/reboot consent. Existing noNIC WinPE routeguest is not complete Windows service/install context. Also current96 Linux crash/recovery installed parity remains separate unverified; inspect ledger/evidence before planning, no productdefect invented.
+- Covers: REQ-265
+
+### Verification - TASK281 current installed Linux normal parity accepted (gate: pass)
+
+- Timestamp: 2026-12-17T10:40:15+00:00
+- Verified: source-only: 10methods70negatives/exact256-all96/98/142/54/frozen280/nativeAST/Ruff. fixture-only: originalqualification/setup/run/local0closed, each38/38/75s/150ms actualDNS/IPv6reject/reauth/core0/parent-namespace-graph-host-origin checks; independent rawSQL/events6012-6028/6023-6039/zeroescrow/maxRTT2.091931-1.57885ms and installed96/262 postchecks. No Windows/crash/reboot/physical/fullMB4.
+- Covers: REQ-265
+
+### 2026-12-17T10:40:15+00:00 - checkpoint
+
+- Detail: TASK281 current installed Linux normal parity accepted: Fresh role-qualified QA and current installed96 Linux two normal target evidence; three docs truthfully scoped; verified: source-only: 10methods70negatives/exact256-all96/98/142/54/frozen280/nativeAST/Ruff. fixture-only: originalqualification/setup/run/local0closed, each38/38/75s/150ms actualDNS/IPv6reject/reauth/core0/parent-namespace-graph-host-origin checks; independent rawSQL/events6012-6028/6023-6039/zeroescrow/maxRTT2.091931-1.57885ms and installed96/262 postchecks. No Windows/crash/reboot/physical/fullMB4.; gate: pass
 - Covers: REQ-265
 

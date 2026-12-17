@@ -2210,3 +2210,60 @@ the specific fixed-path test must be assessed on existing resources first. Prese
 of a VM cmdlet or hypervisor flag alone does not establish an available clean VM.
 Raw host/SID/context inventories remain private; no host service, VM, directory or
 old protection was modified. All older Windows UNKNOWN remains preserved.
+
+
+## TASK281 current installed Linux normal parity accepted
+
+REQ265 now has current dev23/SDK96 full installed Linux **normal-path** evidence,
+separate from historical72/73 dev2/SDK41 and209's component-only acceptance.
+Fresh QA281 fixes the evidenced tool/app role confusion without editing executed
+280, product SDK, package, approved cores, system environment or runtime policy.
+Readonly qualification precedes stage creation and repeats before SETUP/RUN:
+root-owned canonical /usr/bin/python3.12, exact3.12.3/x86_64/64bit,8014048 bytes/
+665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a,
+canonical manager prefix and root-controlled ancestors; independent installed
+regular product Python remains8025024 bytes/6aadb2fd. Local package metadata/
+MD5 correspondence is not authentication or vulnerability clearance. Linux
+pathname execution and trusted root/stdlib are not immutable-FD execution.
+Exact typed qualification rejects role/value/key/type confusion;10 source-model
+methods/70 negatives, original source256/all96 closure/caps/native statement AST,
+frozen98/142/54/280 and Ruff/format pass. These models alone prove no VPN behavior.
+
+Actual cohort ee2c2e694cc5: original qualification/SETUP/RUN all0/channelclosed;
+RUN218.641seconds; original local coordinator0/closed/stderr empty. Fresh exclusive
+stage retains historical t280 prefix in its public context; unique token/path was
+absent before exclusive creation, no old280 stage or executed input was reused.
+Archive SHA25626940444907bca8a356a2a3dacfa2a413c046759a86f404b3e989d9e111d0431;
+source256 digest remains a0bb09a8983f55c50f2d462042dd43cf1b774528673936ba0e19e31c08a4bf24.
+Both original healthy/file-DNS and resolved-healthy/service-DNS parents pass,
+each75seconds/38sent/38received, no lost/late/duplicate/invalid packets at150ms.
+Independent raw sequence timestamps give maximum RTT2.091931/1.578850ms.
+Native DNS actually resolves/applies, preexisting IPv6 bypass is rejected,
+one clientID/multiple keyIDs reauthenticate, original core exits0 before forced
+close, route/resolver and source profile checks pass. Exact independent SQLite
+account/event totals are file6012upload/6028download, service6023/6039, equal to
+38*156 plus respective raw DNS84/100 and95/111 bytes. Unconfirmed/reserved bytes,
+active lease count and amount are zero; both copied databases integrity-checkOK.
+
+Both original parent owners closed, namespace emptiness/pin-release order and
+inner/outer host/parent preservation checks pass. Retained process identity files
+record running-time identities, not final close receipts; retirement evidence is
+the original owner/namespace scan/parent result and native cleanup, never saved-PID
+adoption. Required private native packet/DNS/host/process/namespace/SQLite files
+were independently read back with hashes; original DB sidecars were absent.
+Both new installed-origin proofs accepted/postchecktrue/result130,96 SDK/262
+members/dev23 and exact SDK/catalog/Python/prefix; final package verification and
+all source142/98/native54 snapshots still match. Raw sources/receipts remain
+ignored/private, referenced by hashes, not bundled into Git or exposed credentials.
+Same-agent review rechecks raw SQL/packets and original native assertions; no
+independent reviewer or arbitrary-network zero-loss guarantee is claimed.
+
+TASK280's stopped-before-stage failure stays historical. This closes only current
+Linux normal parity: current96 crash/recovery/reboot, physical A→B→A and complete
+device/VPN/MB4 acceptance remain open. Windows old UNKNOWN stays protected; no
+additional Windows server is currently established as necessary. Existing WinPE
+noNIC/noDataDisk route fixtures do not establish full installed Windows service
+capability. Assess clean isolation on existing resources before asking for new
+hardware; do not reset/reboot/delete or overwrite protected old contexts.
+
+Evidence: private audit SHA256 92ca752b800b8bd57bde402f5be46f531f1560e4b6c6b6dafd5151630b09a8da; coordinator a0a90aa0023e7024d234545def516c8178f36e4bbb08f756c97b12f4b8bb5141; RUN e9c6a7de37f0bd337b60e4edca0f4bfa86de5d9daa021cb9033b2a1b0b9b0af4. Safe suite counts {"test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}.
