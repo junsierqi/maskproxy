@@ -1278373,6 +1278373,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278424,29 +1278425,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 ## Controlled Exploration
 
 - Exploration Needed: yes
-- Exploration Mode: no-fork
-- Trigger:265 creator source/build accepted; real creator/commit/owned SD-ID cleanup/wholegraph missing.
+- Exploration Mode: option-comparison
+- Trigger: Actual creator accepted266; existing write/flush/close fault obligation remains.
 - Constraints:
-  - Immutable265/264/product51/SDK and all UNKNOWN, exact new namespace and original caps; no native edits or production activation.
+  - Frozen51/SDK/265266/all UNKNOWN, original caps, no host disk exhaustion or borrowed-handle sabotage.
 - Planned Scope:
-  - Required Now: Actual original two-creator outcomes/direct1376v11 and112SD independent decode, original native/pin/guard closure.
-  - Deferred: Write-flush-close faults/rollback/crash/initializer/runtime/IPC/fullclients/CI and remaining MBs.
-  - What READY Will Cover: Two private QA sources/two docs, finite actual creator component only.
+  - Required Now: Source/build of explicit one-shot completed-write error QA wrapper, exact native/returned facts and write_unknown/no-retry/known-close/owned-ID cleanup.
+  - Deferred: Actual SYSTEM/direct1424 reader next268; flush/close faults/crash/rollback/initializer/runtime/fullclients/CI and remaining MBs.
+  - What READY Will Cover: Fifteen private native inputs, private builder and two docs only.
 - Options Considered:
-  - Reuse current264 original process/runtime and exact265 binaries, explicit1000-positive prefix plus376tail/SD parser; no altered binary or projected read-race wire.
+  - QA-only translation-unit wrapper delegates original WriteFile once and reports controlled failure after actual full success.
+  - Natural disk-full or host-volume faults would add unrelated host risk and unreliable cleanup.
+  - Production injection interface would add unused product complexity to test an existing branch.
 - Decision:
-  - Chosen option: Fresh t265-store UUID, direct strict1376v11 profiles/snapshots/cleanup/trialID plus two complete target-SID/ID/SHA/rawSD records, wholegraph before54pins.
-  - Decision reason: Actual create/write/deletion behavior is independently reviewed while existing mature resource ownership and product inputs remain unchanged.
-  - Rejected options: Sequential collision as concurrency, oldwire projection/archive fabrication, ID nonreuse/CAS claims, unknown cleanup or larger bounds.
-  - Unverified items: Every new actual target outcome; arbitrary stalls/fairness/stress/fault/security/initializer/fullclient remain open.
+  - Chosen option: Small QA-only wrapper, native-success/count and forced-return facts separate, existing creator/positive baseline and original resource cleanup.
+  - Decision reason: Exercises real commit state/error handling and actual bytes without changing product inputs or claiming a natural failure.
+  - Rejected options: Host exhaustion, product test framework, hidden API substitution, fabricated counts, failure-as-no-write, close-handle sabotage.
+  - Unverified items: Actual native outcome and wholegraph next; all other failure/recovery and product activation remain open.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected final265create/private row/parent/event/SD-ID/once deletion/actor and build receipt, current264 actual proof/resource/source context.
-    - Why selected path is better under current constraints: No native/runtime/toolchain change; a small explicit evidence reader tests the exact built path without added product framework.
-    - Not-proven-optimal boundary: QA seed/OS SID metadata trust and finite two-thread component do not establish production initialization, rollback freshness or a privileged CAS.
+    - Alternatives checked: Verify inspected storage_release.cpp commit/read_record/record/close and265 worker/barrier/originalID/SD/archive/actor/build surfaces.
+    - Why selected path is better under current constraints: Local bounded source/build can establish exact instrumentation provenance before any remote effect.
+    - Not-proven-optimal boundary: Instrumented branch evidence is not an unmodified binary fault, disk durability, privileged CAS or full recovery guarantee.
 - Verification Plan:
-  - source-only: Frozen12/native51/product26/current7/runtime34/history, profiles/order/SDheader/relative structure/digests/bounds/ID/equality models, no secrets/diff/caps/original ordering.
-  - fixture-only: Actual0/183/commit/canonical binding, originalID+strict same rawSD/disposition/absence and complete nativeSCMchildJobs54pins82guards/exactabsence, or bounded preservedUNKNOWN.
-- Required User Input: none; approved isolated host/GitHub push context remains.
+  - source-only: Exact15 QA inputs/product26/native51/old265266, wrapper-only name substitution, hook original arguments/full-count condition/one-shot/disabled positive, actor1424 profiles and guarded ownership.
+  - fixture-only: Pinned strict native build under original image cap; no remote execution in TASK267.
+- Required User Input: none; isolated QA/source changes and GitHub push already authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279357,6 +1279360,8 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 | REQ-217 | MB-4 real service token admission | Frozen host50/5/87 under real SCM,exclusive own service,verified live handles and full retirement | PendingPID/STOPPED/delete-success alone as proof,old adoption | Fixed fixture only,no production isolation claim | Immutable215/216 and installed96 tooling | Existing service/duplicate/create/start/read/close/cleanup failure retain | Original deadlines/caps/no retries | Calling0 intent before actor go | Retire native threads/process/services/Jobs before pins | Typed native errors,no secrets | Real native fixture and strict source/model evidence | fixture-only;source-only |
 
 REQ256 technical acceptance clarification (D-260-1): the original failed SD-restoration experiment remains historical. The effective twentycase acceptance uses the D258 terminal missing-SID case after all positive/independent reads, exact unchanged own-post descriptor and original-ID deletion. No restoration success, omitted case, product-policy relaxation or old-cohort completion may be inferred.
+
+| REQ-260 | MB4 completed-write error injection | Actual full delegated write then reported29/write_unknown/no-record/no-retry/known-close | Hidden substitution/failure means no bytes | Explicit QA-only instrumented TU | Frozen51/265266 | Real failure rejects oracle | Original caps | No production activation | OriginalID/SD/wholegraph | No secrets | Native and returned facts separate | ActualSYSTEM next268 | source-only;fixture-only |
 ## Design
 
 
@@ -1279674,6 +1279679,8 @@ Actual REQ258 synchronized existing-release admission using exact immutable263 f
 MB4 deferred actual concurrent release create, source/build prerequisite only. New focused255-positive baseline/newservice265/t265-store/protectedQA265 with backup principal, product51/SDK/accepted263264 untouched. Two separate StorageRelease writer owners/original native threads borrow unchanged live written state/receipt and admitted image parents; inspected const getters/local metadata are read-only and parents cannot close during children. Reuse six original unnamed ready/start/attempt/release events and one5000ms wait/finalcheck deadline: both first create attempts precede owner release, exactly one create0 and one collision183/nativec0000035 in either order. Winner commit performs actual System DPAPI/one write/flush/readback/full typed parent-image-ownID record match; loser zeroIO/crypto. Separate22word rows require winner written_verified/crypto2free2/SD4free4/handles2 and loser refused/SD3free3/handle1, all noThread/primarySystem/knownclose. Original thread waits/exits0/two thread-six event closes precede any QA file removal; parents stay live for the subsequent unchanged positive baseline. Two parent snapshots6words each require outcomes3/3,image-present/context-match1/1,close/free sums0/0. Before baseline release creation, QA opens only its fresh trial leaf relative to the original parent, matches observed original winnerID, captures exact own-post SD, opens an independent delete HANDLE, matches sameID/strictSD and byte-exact own-post SD again before one disposition. Close originals once, observe exact2/nativec0000034/null absence; no ACL repair/restore/hostileSystem CAS or global ID nonreuse claim. Every SD/API/object/control result and safe self-relative raw bytes/SHA are flushed before policy assertions to separate creation-sd.bin <=65536; two112byte headers14DWORD+ID24+SHA32, ordered10metadata/20predelete, each rawSD<=8192/writes<=4096. Native outputs preowned, no dereference on uncertain API pointer, two LocalFree calls and archive close explicit; unknown retains parent/namespace and blocks ordinary proof/SCM. Append376-byte tail to1000 positive prefix for1376/version11: writer rows44DWORD, parent12, coordinator16, cleanup16 and original trialID24. No trialID uniqueness against a later recreated baseline is assumed. Strict pinned MSVC/SDK/C++20/staticCRT/W4WX/fiveQA-onlyO1/original262144image cap and complete owner preallocation remain. Source/build only; actual writer race/SD archive/strict independent reader/wholegraph next266. Accepted264 reader race and26220case/leaf stay historical, not falsely rerun. No remote activation/runtime/network/product change; write/flush/close faults/rollback/crash/initializer/fullclients/CI remain open.
 
 Actual REQ259 exclusive creator race with immutable265 finalr8a3orjc images/task265-create-build.json and accepted current264 process/runtime context. New t265-store UUID/service265/protectedQA265 only; frozen12/native51/compiled26/current7/Python34 before target, absence/SID/SHA preflight and durable calling0/go. Direct1376/v11 decoder preserves1000 positive/image/14denial/independent-child prefix. Two22word creator rows in either order require exactly one0/commit0/written_verified/full record/crypto2free2/SD4free4/handles2/write-flush and one183/nativec0000035/refused/no-record/noIO/SD3free3/handle1. Winner cipher independently bounded1..16384/written24+cipher, not assumed equal later baseline. Parent12 exact snapshots(3,3,1,1,0,0) twice; original coord16 ready2/start1/attempt2/release1/threadwait-exit0/eight closes/liveness before owned trial removal. Decode cleanup16 and trialID24, exact same tail ready/done and exact1376 binary file readbacks. Independently decode creation-sd.bin <=65536: exactly two112byte14DWORD+ID24+SHA32 headers magic4d504353/v1/stages10,20; status/object0/known-pointer-valid-relative-control/revision/profile/reserved0, rawSD<=8192, SHA/actual target serviceSID, exact SYSTEM owner/group/allow ACL and unchanged ownpost bytes. Both recorded IDs equal native trialID; derive events/byte/writes from actual framing and compare cleanup counters. No global trialID inequality against recreated baseline, no restore/CAS/rollback claim. Source-only models cannot replace actual native creator/commit/SD/deletion/absence; failure readback preserves bounded failed.bin/archive/unknown, never retries or adopts original IDs/PIDs. Historical264reader and26220case/leaf remain unchanged and not rerun. Maintain11files/54pins/82guards/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait-finalcheck, no arbitrary OS stall/fairness/stress guarantee. Full original SCM/service/thread/process/independentchild/outerJobs/native resources retire before54pin pairs/exactabsence/guards. No native/SDK/product/runtime install/network/production initializer/fullclient/security/CI claim; write/flush/close faults/rollback/crash/initializer/remaining MBs stay open.
+
+Existing REQ254/256 write-failure obligation, source/build prerequisite. Exact frozen265 creator/positive/child/image baseline becomes new service267/t267-store/PFQA267. No product51 or SDK edit. QA-only instrumented translation unit includes the byte-exact storage_release.cpp through a wrapper; only WriteFile and FlushFileBuffers names are substituted after native headers, no private-member access or source rewriting. Other twelve product translation units compile unchanged. Explicitly not an unmodified executable or natural OS failure. One exclusive creator winner enables a one-shot hook immediately before commit; real WriteFile is delegated once with original arguments. Only after real success/full count the hook reports FALSE/ERROR_WRITE_FAULT29, retaining real success/count/error and returned result separately. A real failure stays its real failure and rejects this controlled-case oracle; no counterfeit success or invented byte count. Flush wrapper records any trial call but must observe zero. Disable hook immediately after commit and reject any duplicate hook/write. Expected commit29/write_unknown6/no record/read0/crypto1free1/SD4free4/handles2/known close; collision183/nativec0000035 remains noIO. Explicit second commit and verify must return ERROR_ALREADY_INITIALIZED without another write or flush. Preserve business outcome/error through known close. Capture original file identity before close, not an absent accepted record. Append twelve DWORD injection facts to376 creator tail ->424tail/1424v12: enabled_once,write_calls,requested,delegated,actual_success,actual_written,actual_error,returned_success,returned_error,flush_calls,commit_retry_error,verify_retry_error. Require one real successful full write/request24+cipher and returnedFALSE29, zero flush, two1247 retries. No physical durability inferred without flush; failure does not imply zero bytes. Reuse original two threads/six events/5000ms finite wait-finalcheck and unchanged live parents; original known thread/native closes precede originalID/strict ownpostSD two112header archive observations/once deletion/absence. Native hook data only read after original worker retirement, no concurrent mutation by loser. Baseline positive path runs hook-disabled and real flush/readback. Same tail ready/done includes injection facts. Fifteen native QA inputs/one builder/two docs only. Strict pinned MSVC14.36/SDK22621/staticCRT/W4WX/C++20/original262144cap, QA-onlyO1, product26 byteexact and old265266 unchanged. Source/build only now, actual SYSTEM/direct1424 reader/wholegraph next. Flush/close injection/crash/rollback/initializer/runtime/fullclient/CI and all UNKNOWN remain open.
 ## Implementation Plan
 
 
@@ -1339219,3 +1339226,42 @@ Done Criteria:
 Planned Verification:
 - source-only: Frozen inputs/direct codec profiles/SD-ID-SHA-order-bounds negatives/namespace/caps/diff/secrets.
 - fixture-only: Actual native0/183/commit/ownedSD-ID deletion/SCMchildJobs/pins/guards without substitution.
+
+### TASK-267: Stage controlled completed-write failure fixture
+Covers: REQ-260
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task267-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task267-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task267-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task267-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task267-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task267-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task267-image-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task267-image-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task267-release-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task267-release-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task267-release-create.hpp
+- .idea-to-code/continuous-hardening/artifacts/task267-release-create.cpp
+- .idea-to-code/continuous-hardening/artifacts/task267-write-fault.hpp
+- .idea-to-code/continuous-hardening/artifacts/task267-write-fault.cpp
+- .idea-to-code/continuous-hardening/artifacts/task267-instrumented-release.cpp
+- .idea-to-code/continuous-hardening/artifacts/qa_task267_write_fault.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Existing REQ254/256 write-failure obligation, source/build prerequisite. Exact frozen265 creator/positive/child/image baseline becomes new service267/t267-store/PFQA267. No product51 or SDK edit. QA-only instrumented translation unit includes the byte-exact storage_release.cpp through a wrapper; only WriteFile and FlushFileBuffers names are substituted after native headers, no private-member access or source rewriting. Other twelve product translation units compile unchanged. Explicitly not an unmodified executable or natural OS failure. One exclusive creator winner enables a one-shot hook immediately before commit; real WriteFile is delegated once with original arguments. Only after real success/full count the hook reports FALSE/ERROR_WRITE_FAULT29, retaining real success/count/error and returned result separately. A real failure stays its real failure and rejects this controlled-case oracle; no counterfeit success or invented byte count. Flush wrapper records any trial call but must observe zero. Disable hook immediately after commit and reject any duplicate hook/write. Expected commit29/write_unknown6/no record/read0/crypto1free1/SD4free4/handles2/known close; collision183/nativec0000035 remains noIO. Explicit second commit and verify must return ERROR_ALREADY_INITIALIZED without another write or flush. Preserve business outcome/error through known close. Capture original file identity before close, not an absent accepted record. Append twelve DWORD injection facts to376 creator tail ->424tail/1424v12: enabled_once,write_calls,requested,delegated,actual_success,actual_written,actual_error,returned_success,returned_error,flush_calls,commit_retry_error,verify_retry_error. Require one real successful full write/request24+cipher and returnedFALSE29, zero flush, two1247 retries. No physical durability inferred without flush; failure does not imply zero bytes. Reuse original two threads/six events/5000ms finite wait-finalcheck and unchanged live parents; original known thread/native closes precede originalID/strict ownpostSD two112header archive observations/once deletion/absence. Native hook data only read after original worker retirement, no concurrent mutation by loser. Baseline positive path runs hook-disabled and real flush/readback. Same tail ready/done includes injection facts. Fifteen native QA inputs/one builder/two docs only. Strict pinned MSVC14.36/SDK22621/staticCRT/W4WX/C++20/original262144cap, QA-onlyO1, product26 byteexact and old265266 unchanged. Source/build only now, actual SYSTEM/direct1424 reader/wholegraph next. Flush/close injection/crash/rollback/initializer/runtime/fullclient/CI and all UNKNOWN remain open.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected storage_release.cpp commit/read_record/record/close and final265 creator/barrier/SD/ID/actor plus266 actual wholegraph.
+- Assumption Handling: Verify failure does not imply no bytes, actual successful full WriteFile required before forced29, instrumented scope explicit; no natural OS fault/durability/full recovery inferred.
+- Scope Boundary: Verify TASK-267 REQ-260 private fifteen native QA files/builder/two docs only; no product51/SDK/old265266/UNKNOWN/remote mutation.
+- Real Path / Mock Policy: Test strict build only now; real WriteFile delegation compiled into QA-only wrapper, actual SYSTEM is unverified until next task. No invented native return/count.
+- Regression Surface: Verify inspected task267-storage-wire.h1424v12/creator22word profiles/twelve injection words and task267-service-actor.c equality, original positive14denials/image/independentchild and cleanup112SD headers.
+- Security/Safety Notes: Verify no borrowed handle sabotage/disk exhaustion; original known thread/file/SD closures before originalID/ownpostSD deletion, native uncertainty blocks proof/SCM/pins.
+- Shortcut Risk Check: Verify no native source rewrite/private access/error oracle relaxation/hidden instrumentation/old artifact mutation or incomplete actual acceptance claim.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract and actual build/input provenance. Obvious better alternative is a tiny test-only TU wrapper; leave correct production behavior unchanged.
+Done Criteria:
+- Strict source/build/provenance/actor/ownership review passes or failures preserved; no actual SYSTEM acceptance claim; focused checkpoint/push.
+Planned Verification:
+- source-only: Exact inputs/wrapper/hook/native-return counters/originalID/SD/wholegraph boundaries, format/import/diff/secrets.
+- fixture-only: Pinned strict build and original262144 image cap, no remote execution.

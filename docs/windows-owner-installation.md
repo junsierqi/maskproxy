@@ -2307,3 +2307,71 @@ This finite creator component does not close write/flush/close fault, rollback/
 crash/initializer/runtime/IPC/packaging/fullclient or remote CI gates. QA seed/OS
 metadata trust and every old failure/primary/64fd/older UNKNOWN remain explicit,
 without retry, adoption or opportunistic cleanup.
+
+
+## TASK267 controlled completed-write failure source and build
+
+REQ260 is a finite subcase of the existing REQ254/256 write/flush/close failure
+obligation. It does not assert a newly discovered product defect. TASK266's actual
+creator evidence remains accepted and immutable. Fifteen new private native QA
+inputs and qa_task267_write_fault.py reuse that baseline in a distinct service267,
+t267-store and protectedQA267 namespace. No product51/SDK source changes occur.
+
+The executable is explicitly **QA instrumented**. task267-instrumented-release.cpp
+includes the byte-exact storage_release.cpp after native declarations, substituting
+only WriteFile and FlushFileBuffers names. Other twelve product translation units
+compile normally. There is no production injection interface, private-member
+access, native source rewriting, natural disk-full experiment or borrowed-handle
+sabotage. It cannot establish an unmodified executable's natural OS-failure behavior.
+
+Only the successful exclusive creator arms the one-shot hook immediately before
+commit. It delegates the original synchronous WriteFile arguments exactly once.
+Only real success with the full actual byte count triggers a reported FALSE/error29;
+real failures and short writes retain their native results and fail this case's
+oracle. Separate counters preserve requested/delegated/native success/count/error
+and reported success/error. Duplicate calls cannot perform another native write.
+The flush wrapper delegates normally but must observe zero calls during this trial.
+Two subsequent commit/verify attempts must return1247 without I/O. The hook is
+disabled before the original normal positive baseline, which still writes, flushes
+and reads back its full record.
+
+Expected trial business state is commit29/write_unknown6, no accepted record,
+zero reads, one crypto allocation/free, four SD queries/frees, two known handle
+closes, and unchanged error/outcome after close. The collision owner retains its
+183/c0000035/noIO profile. Native reference closure is distinct from data outcome:
+actual full bytes can have been written despite a reported failure; without a flush
+this case proves no physical durability. The original trial file ID is captured
+before close, independently of an unavailable accepted record.
+
+Version12/1424-byte proof keeps the1000-byte positive/image/independent-child prefix
+and appends424 bytes: original creator376 plus twelve DWORD injection facts at1376.
+Fields are enabled_once,write_calls,requested,delegated,actual_success,actual_written,
+actual_error,returned_success,returned_error,flush_calls,commit_retry_error,
+verify_retry_error. Expected values are(1,1,total,1,1,total,0,0,29,0,1247,1247), with
+total24+cipher and cipher1..16384. Ready/done compare the entire new tail. Hook data
+is private to the winner until its original thread wait; no loser hook access.
+Original two-thread/six-event retirement/live parents/5000ms wait-finalcheck, two
+112-byte-header originalID/strict same own-post-SD observations, once disposition,
+known closes and exact absence are retained. No SD restore, privileged CAS or
+post-deletion global ID uniqueness is inferred.
+
+First build5y03_rrd passes pinned MSVC14.36.32532/SDK10.0.22621.0/C++20/static CRT/
+W4WX with QA-only O1 and the original262144-byte cap: actor171008 SHA256
+3799045d57b2426e013cabd5b3e84d7a9abff3bb9f8fb109b1c4f0078312c9f3;
+storage254976 SHA256
+1737cf6ec7dbae487f8acd929d4872a336226e5e1dd11f9c427292d7f458cee2.
+Exclusive task267-write-fault-build.json and build/task267-plan/review.json retain
+all15 input hashes, compiled26 exact bytes, frozen51, old265/266, compiler/linker,
+import/format/Ruff/source/ownership review. Builder SHA256 is
+15cb8e634fbf2b17e947c298aae82831eefdfba5fb98de36115af78f22bfb38f.
+Same-agent review only. Planner evidence initially lacked literal REQ/TASK and
+requirements terms and was rejected before READY; corrected evidence passed.
+Review's initial LF-versus-CRLF comparison failed; only its comparison projection
+was corrected, retaining exact frozen input bytes. A malformed shell quoting attempt
+made no edit and is not a test result. No skill rule change is proposed.
+
+This is source/build acceptance only. Actual SYSTEM injected outcome, direct1424
+receipt/SD decoder and complete original native/SCM/child/outerJob retirement before
+pins/guards require TASK268. Flush/close faults, crash/rollback/recovery, initializer,
+runtime/IPC/fullclients/CI and every historical UNKNOWN remain open. No service or
+remote resource was started by TASK267.
