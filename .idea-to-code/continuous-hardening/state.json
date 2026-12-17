@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T07:20:11+00:00",
+  "updated_at_utc": "2026-12-17T07:41:03+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1305-20261217071511",
-  "exploration_output_plan_revision": 1305,
-  "exploration_output_at_utc": "2026-12-17T07:15:11+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1309-20261217072449",
+  "exploration_output_plan_revision": 1309,
+  "exploration_output_at_utc": "2026-12-17T07:24:49+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1305-20261217071511",
-  "ready_task_output_plan_revision": 1305,
-  "ready_task_output_at_utc": "2026-12-17T07:15:11+00:00",
-  "current_focus": "Completed-flush injected failure accepted; close-failure original-child retirement exploration next",
-  "next_gate": "REQ261 finite component accepted; close/uncertainrecovery/full MB4 open",
+  "ready_task_output_id": "continuous-hardening-r1309-20261217072449",
+  "ready_task_output_plan_revision": 1309,
+  "ready_task_output_at_utc": "2026-12-17T07:24:49+00:00",
+  "current_focus": "Close-failure source built; actual272 original-child retirement and diagnostics next",
+  "next_gate": "REQ262 partial until actual SYSTEM close-error/original-child wholegraph acceptance",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3249,6 +3249,18 @@
       "covers": [
         "REQ-261"
       ]
+    },
+    {
+      "name": "TASK271 original-child close-failure source/build; actual pending",
+      "timestamp_utc": "2026-12-17T07:41:02+00:00",
+      "event_sequence": 4708,
+      "delivered": "Fifteen private QA inputs/builder/two docs, explicitUNKNOWN close diagnosis/heap parents/original process-wholeJob retirement and originalID-SD cleanup source",
+      "verified": "source-only exact15/product26/native51/old269270/builder/images/imports/format/Ruff/1280v14/280tail/192vs96/112SD/no delegatedclose/no retry/retainedparents/originalJob terminated0/perphasecleanup reviewed. fixture-only final_uvjk1lv config0/build0 actor171008/storage251392 under262144, originalcoordinatorsobserved/limitedownpeers0. Firstgeneration9/missingheadercompile/middleprezeroguard/importassertion failures preserved, finalexclusive receipt. No remote execution/actualREQ262 acceptance/allUNKNOWN protected.",
+      "next": "Commit and authorized push source/build checkpoint. Next TASK272 exact final task271-close-retirement-build.json/current270 approved process/runtime context/newt271-store UUID. Independent direct1280v14/280tail decoder: normal1000prefix/96receipt retained, distinct192close-child.bin diagnostic fullnativeprefix/nonce binding privacy/24facts vs proofsummary, originalfaultChildTelemetry120/jobterminated0/process-thread-job knownretired, phaseaccuratecleanup16 and two112SDclose-sd.bin targetSID/originalreleaseID976/SHA/strict ownpostbytes/once deletion/closes/absence. Ready/done child+diagnosis216same, cleanupchangesactualphase; alloriginal nativeSCMnormalchild/faultchild/outerJobs before54pins82guards/exactabsence/caps. Do not log private nonce or project UNKNOWN diagnosis as close-success. Failures retainboundedUNKNOWN/no retry/adoption. Then recovery/crash/initializer/runtime/fullclients/remaining MB requirements; no production activation/fullacceptance.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-262"
+      ]
     }
   ],
   "blocks": [
@@ -5073,10 +5085,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-17T07:08:47+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-262",
+      "description": "Existing REQ254/256 close-failure obligation after finite write268/flush270 acceptance. Source/build prerequisite only, newservice271/t271-store/PFQA271, frozen255 positive/image/normal96byte independent-reader baseline plus distinct close-fault child. Product51/SDK/old269270 unchanged. QA-only TU includes byte-exact storage_release.cpp, maps only CloseHandle after native headers; all other product TUs unchanged. Hook armed only in new fixed close-fault child after successful original Release verification/full Runtime binding and independently admitted image then known image close. It borrows the first original file HANDLE, verifies observed ID against Release precloseID and GetHandleInformation, records no native CloseHandle delegation, reports FALSE31. It never closes, duplicates, reopens by path, retains authority from a number, or retries a consumed handle. Ordinary service/normalchild hook disabled. Expected Release.close false/native_unknowntrue/closedfalse/close_error31 but business read_verified5/error0 preserved; record becomes unavailable. Second close false and commit/verify1247 without another hook call. Freed ReleaseSD2/crypto1,closedhandles0; original file remains known valid under QA hook, Runtime still admitted/nativecloses0 and original inherited directory retained. Complete ChildState allocated before APIs and never deleted/unwound to destructor cleanup; retain Release/Runtime/directory through natural child exit. Control token and diagnostic pipe knownclose permitted, no borrowed parent closure. Separate fixed --close-fault-reader role and192byte diagnostic: original96nonce/context prefix plus24DWORD facts. This is explicitly UNKNOWN native-close diagnosis, never successful close receipt. Facts: armed1,hookcalls1,nativeclosecalls0,returned0,error31,IDmatch1,validbefore1,validafter1,firstclose0,secondclose0,nativeunknown1,closed0,closeerror31,outcome5,error0,record0,commit1247,verify1247,SDfrees2,cryptofrees1,closedhandles0,runtimeadmitted1,runtimecloses0,directoryretained1. Prefix SDmatches9/frees6/crypto3/frees1/nativeknowncloses4/directoryclose0/read1/tokenclose1; nonce and ciphertext independently match parent. No nonce plaintext in public logs. Parent uses original atomic Job-list/handle-list CreateProcess/suspended identity/token/SID/path/birth checks, natural exit0/original thread0 and complete original Job accounting+membership empty, then closes originals and parses bounded diagnostic with EOF. No savedPID or terminate/adoption. Fault Job retains active-process1 but omits kill-on-close to avoid forced child closure if parent fails; normal baseline retains old policy. Fault inherited_handles_closed is1 for explicit pipe only, not2 or process-retirement-as-nativeclose. Original process/wholeJob retirement is separate evidence that retained native references are gone. Unknown graph/diagnostic blocks ordinary proof/cleanup/SCM and external pin release; any host/process crash is still UNKNOWN, not recovered acceptance. Append280bytes to1000positive prefix ->1280/v14: fault ChildTelemetry120 at1000, diagnostic24words96 at1120, cleanup16words64 at1216. Full tail ready/done exact except cleanup closure phase fields which follow actual pre/post lifecycle; exact per-phase values required, no fabricated done facts in ready. Parent owns original baseline releaseID/held metadata. Capture stage10 original SD/ID after writerclose and before both child roles, stage20 from independent deleteHANDLE after fault original process/Job retirement; strict targetSID/SHA/raw ownpostbytes equal before once disposition/closes/absence. Reuse explicit112header semantic capture to close-sd.bin<=65536/safe raw-before-assert/twoSDfrees/archiveclose, original baseline releaseID at976. No restoration/privileged CAS/globalID nonreuse. Fifteen private native inputs/builder/two docs only. Pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1/original262144 cap and actor15s16384/outer40s unchanged. Source/build only now; actual SYSTEM/direct1280+192diagnostic+112SD/wholegraph next272. No naturalOSclosefailure/unmodifiedbinary/fullrecovery/initializer/runtime/fullclients/CI claim, alloldUNKNOWN preserved.",
+      "type": "functional",
+      "created_at_utc": "2026-12-17T07:24:41+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1305,
-  "event_sequence": 4695,
+  "plan_revision": 1309,
+  "event_sequence": 4709,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8913,6 +8932,16 @@
           "REQ-261"
         ],
         "plan_revision": 1305
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:24:48+00:00",
+        "event_sequence": 4698,
+        "role": "planner",
+        "evidence": "Planned REQ-262 requirements/acceptance matrix and TASK-271 implementation plan after270 finite flush acceptance. Read full storage_release close/record,255 native child96/full original process Job/pipe and release metadata cleanup,265 raw112SD capture. FifteenQA/builder/two docs, explicit no-delegation fileCloseHandle31/UNKNOWN/no retry/business5error0/live heap parents;192diagnosis separate normal96, originalprocess/wholeJob before parentID/twoSD cleanup,1280v14/tail280/per-phase facts. FaultJob active1/no killonclose, normalbaseline unchanged. Source/build only actual272 unverified; same-agent/no delegation/allUNKNOWN/otherrecovery/fullproduct/CI preserved.",
+        "covers": [
+          "REQ-262"
+        ],
+        "plan_revision": 1309
       }
     ],
     "implementer": [
@@ -11868,6 +11897,16 @@
           "REQ-261"
         ],
         "plan_revision": 1305
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:41:00+00:00",
+        "event_sequence": 4705,
+        "role": "implementer",
+        "evidence": "Implemented TASK-271 REQ-262 fifteen private QA inputs/builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1309-20261217072449 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1309-20261217072554. Explicit exactproductTU CloseHandle-only no-delegation31 hook; original fileID/validbeforeafter and no close/retry. Heap child keeps unknownRelease/Runtime/directory through naturalexit, separate192diagnostic/normal96nonce context, business5error0/nativeunknown31/no record/1247 guards. Parent original atomicprocess/Job/fullretirement/terminated0 before private192capture/wipe and originalreleaseID/two112SD ownpost stages/once cleanup.1280v14/tail280/phasehonestcleanup, faultJobnoKill/normalbaseline unchanged/unknownproofSCM guards. No native51/SDK/history/UNKNOWN/remote mutation.",
+        "covers": [
+          "REQ-262"
+        ],
+        "plan_revision": 1309
       }
     ],
     "validator": [
@@ -14612,6 +14651,16 @@
           "REQ-261"
         ],
         "plan_revision": 1305
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:41:01+00:00",
+        "event_sequence": 4706,
+        "role": "validator",
+        "evidence": "Validated TASK-271 REQ-262 source-only exact15/product26/native51/old269270/builder/images/imports/format19.1.5/Ruff/layout1280v14/280tail/192vs96/112SD and full hook-child-originalJob-parentSD ownership review. fixture-only final_uvjk1lv config0/build0 pinnedMSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1 actor171008/storage251392 under262144. Parent/actor terminated0 guard and noKill faultJob/normalpolicy, heap retention/no childRuntime-close/borrowed-dirclose, raw192captured only afterknownJob/nonce validation and wiped, ready1SD0free versusdone2SD2free/oncecloses verified source. Originalbuild coordinators observed/limitedowncommandlinepeers0. Initialgeneration9/firstfhorltojcompile1/middle t0ybuild0/import-harness failure remain immutable, final newreceipt. Actual SYSTEM272/REQ262 acceptance unverified; alloldUNKNOWN/naturalfault/unmodifiedbinary/crash/fullproduct/CI limits explicit.",
+        "covers": [
+          "REQ-262"
+        ],
+        "plan_revision": 1309
       }
     ],
     "reviewer": [
@@ -17346,6 +17395,16 @@
           "REQ-261"
         ],
         "plan_revision": 1305
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:41:01+00:00",
+        "event_sequence": 4707,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-271 REQ-262 Implementation Quality Contract in same-agent review. User-intent fit: existing close-failure obligation, no new product defect/feature. Obvious better alternative is dedicated original-child containment using existingJob/process machinery instead of uncertain parent reuse, consumed-close sabotage or production injection API. Hook proves no nativeclose delegated but product correctlymustmarkunknown; no record/retry/businessoverwrite. Original heapRelease/Runtime/directory remain inchild, normal96 versus192UNKNOWN diagnosis and actualprocess/wholeJob/terminated0 proof separate; no process-exit-as-descendant-proof. Original parentmetadata/two rawstrict112SD sameID/ownpostbytes before once deletion/knowncloses/absence, phaseaccuratecleanup/nativeunknown barriers retained. Exactproduct26/15inputs/build/newfinalreceipt/source ownership reviewed. CRTimport correction does not authorizeexplicitTerminateProcess or relax naturalretirement; actual272 mandatory, no remote execution. AlloldUNKNOWN andcrash/recovery/initializer/runtime/fullclients/CI remain open.",
+        "covers": [
+          "REQ-262"
+        ],
+        "plan_revision": 1309
       }
     ],
     "closer": []
@@ -17353,22 +17412,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4685,
+  "exploration_output_event_sequence": 4699,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4686,
+  "ready_task_output_event_sequence": 4700,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1241-20261216211003",
-      "timestamp_utc": "2026-12-16T21:10:03+00:00",
-      "plan_revision": 1241,
-      "event_sequence": 4428,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-254"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1246-20261216215806",
       "timestamp_utc": "2026-12-16T21:58:06+00:00",
@@ -17577,15 +17625,26 @@
         "TASK-270"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1309-20261217072449",
+      "timestamp_utc": "2026-12-17T07:24:49+00:00",
+      "plan_revision": 1309,
+      "event_sequence": 4700,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-271"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-270",
-  "current_task_entered_at_utc": "2026-12-17T07:15:13+00:00",
-  "current_task_event_sequence": 4687,
-  "current_task_ready_output_id": "continuous-hardening-r1305-20261217071511",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-17T07:20:11+00:00",
-  "current_task_closure_event_sequence": 4695,
+  "current_task_id": "TASK-271",
+  "current_task_entered_at_utc": "2026-12-17T07:24:51+00:00",
+  "current_task_event_sequence": 4701,
+  "current_task_ready_output_id": "continuous-hardening-r1309-20261217072449",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-17T07:41:03+00:00",
+  "current_task_closure_event_sequence": 4709,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -20326,23 +20385,47 @@
       "event_sequence": 4695,
       "entry_event_sequence": 4687,
       "ready_task_output_id": "continuous-hardening-r1305-20261217071511"
+    },
+    {
+      "task_id": "TASK-271",
+      "status": "partial",
+      "reason": "checkpoint TASK271 original-child close-failure source/build; actual pending: Fifteen private QA inputs/builder/two docs, explicitUNKNOWN close diagnosis/heap parents/original process-wholeJob retirement and originalID-SD cleanup source",
+      "next": "Commit and authorized push source/build checkpoint. Next TASK272 exact final task271-close-retirement-build.json/current270 approved process/runtime context/newt271-store UUID. Independent direct1280v14/280tail decoder: normal1000prefix/96receipt retained, distinct192close-child.bin diagnostic fullnativeprefix/nonce binding privacy/24facts vs proofsummary, originalfaultChildTelemetry120/jobterminated0/process-thread-job knownretired, phaseaccuratecleanup16 and two112SDclose-sd.bin targetSID/originalreleaseID976/SHA/strict ownpostbytes/once deletion/closes/absence. Ready/done child+diagnosis216same, cleanupchangesactualphase; alloriginal nativeSCMnormalchild/faultchild/outerJobs before54pins82guards/exactabsence/caps. Do not log private nonce or project UNKNOWN diagnosis as close-success. Failures retainboundedUNKNOWN/no retry/adoption. Then recovery/crash/initializer/runtime/fullclients/remaining MB requirements; no production activation/fullacceptance.",
+      "timestamp_utc": "2026-12-17T07:41:03+00:00",
+      "event_sequence": 4709,
+      "entry_event_sequence": 4701,
+      "ready_task_output_id": "continuous-hardening-r1309-20261217072449"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1305-20261217071557",
-  "pre_edit_plan_revision": 1305,
-  "pre_edit_at_utc": "2026-12-17T07:15:57+00:00",
-  "pre_edit_event_sequence": 4690,
-  "pre_edit_task_id": "TASK-270",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1309-20261217072554",
+  "pre_edit_plan_revision": 1309,
+  "pre_edit_at_utc": "2026-12-17T07:25:54+00:00",
+  "pre_edit_event_sequence": 4704,
+  "pre_edit_task_id": "TASK-271",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task270_system_flush_fault.py",
-    ".idea-to-code/continuous-hardening/artifacts/task270_release_codec.py",
+    ".idea-to-code/continuous-hardening/artifacts/task271-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task271-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task271-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task271-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-image-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-image-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-release-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-release-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-close-fault.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-close-fault.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-instrumented-release.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-release-sd.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task271-release-sd.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task271_close_fault.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1305-20261217071511",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1305-20261217071511",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1309-20261217072449",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1309-20261217072449",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -29647,6 +29730,37 @@
       "plan_revision": 1305,
       "event_sequence": 4690,
       "at_utc": "2026-12-17T07:15:57+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1309-20261217072554",
+      "task_id": "TASK-271",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task271-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task271-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task271-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task271-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-close-fault.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-close-fault.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-instrumented-release.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-release-sd.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-release-sd.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task271_close_fault.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1309-20261217072449",
+      "exploration_output_id": "continuous-hardening-explore-r1309-20261217072449",
+      "visible_output_id": "continuous-hardening-visible-r1309-20261217072552",
+      "plan_revision": 1309,
+      "event_sequence": 4704,
+      "at_utc": "2026-12-17T07:25:54+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -38496,6 +38610,36 @@
       "exploration_output_id": "continuous-hardening-explore-r1305-20261217071511",
       "event_sequence": 4689,
       "acquired_at_utc": "2026-12-17T07:15:55+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1309-20261217072553",
+      "owner": "agent",
+      "task_id": "TASK-271",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task271-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task271-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task271-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task271-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-close-fault.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-close-fault.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-instrumented-release.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-release-sd.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task271-release-sd.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task271_close_fault.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1309,
+      "ready_task_output_id": "continuous-hardening-r1309-20261217072449",
+      "exploration_output_id": "continuous-hardening-explore-r1309-20261217072449",
+      "event_sequence": 4703,
+      "acquired_at_utc": "2026-12-17T07:25:53+00:00"
     }
   ],
   "delegation_records": [
@@ -40514,6 +40658,16 @@
       "plan_revision": 1300,
       "event_sequence": 4677,
       "recorded_at_utc": "2026-12-17T07:14:20+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1305-20261217072441",
+      "classification": "new-related-scope",
+      "summary": "TASK271 original-child close-failure source/build",
+      "rationale": "Read full StorageRelease.close/record/guards,255 child Runtime/Release/image/token/HANDLE/job-list process creation/known exit+Job accounting/96byte pipe proof and baseline held release metadata/removal,265 raw112SD capture and actual270 result. A failed native close cannot be relabeled successful; isolate retained owners in an original child and prove complete original retirement before parent-owned cleanup. No confirmed production defect is asserted.",
+      "action": "Existing REQ254/256 close-failure obligation after finite write268/flush270 acceptance. Source/build prerequisite only, newservice271/t271-store/PFQA271, frozen255 positive/image/normal96byte independent-reader baseline plus distinct close-fault child. Product51/SDK/old269270 unchanged. QA-only TU includes byte-exact storage_release.cpp, maps only CloseHandle after native headers; all other product TUs unchanged. Hook armed only in new fixed close-fault child after successful original Release verification/full Runtime binding and independently admitted image then known image close. It borrows the first original file HANDLE, verifies observed ID against Release precloseID and GetHandleInformation, records no native CloseHandle delegation, reports FALSE31. It never closes, duplicates, reopens by path, retains authority from a number, or retries a consumed handle. Ordinary service/normalchild hook disabled. Expected Release.close false/native_unknowntrue/closedfalse/close_error31 but business read_verified5/error0 preserved; record becomes unavailable. Second close false and commit/verify1247 without another hook call. Freed ReleaseSD2/crypto1,closedhandles0; original file remains known valid under QA hook, Runtime still admitted/nativecloses0 and original inherited directory retained. Complete ChildState allocated before APIs and never deleted/unwound to destructor cleanup; retain Release/Runtime/directory through natural child exit. Control token and diagnostic pipe knownclose permitted, no borrowed parent closure. Separate fixed --close-fault-reader role and192byte diagnostic: original96nonce/context prefix plus24DWORD facts. This is explicitly UNKNOWN native-close diagnosis, never successful close receipt. Facts: armed1,hookcalls1,nativeclosecalls0,returned0,error31,IDmatch1,validbefore1,validafter1,firstclose0,secondclose0,nativeunknown1,closed0,closeerror31,outcome5,error0,record0,commit1247,verify1247,SDfrees2,cryptofrees1,closedhandles0,runtimeadmitted1,runtimecloses0,directoryretained1. Prefix SDmatches9/frees6/crypto3/frees1/nativeknowncloses4/directoryclose0/read1/tokenclose1; nonce and ciphertext independently match parent. No nonce plaintext in public logs. Parent uses original atomic Job-list/handle-list CreateProcess/suspended identity/token/SID/path/birth checks, natural exit0/original thread0 and complete original Job accounting+membership empty, then closes originals and parses bounded diagnostic with EOF. No savedPID or terminate/adoption. Fault Job retains active-process1 but omits kill-on-close to avoid forced child closure if parent fails; normal baseline retains old policy. Fault inherited_handles_closed is1 for explicit pipe only, not2 or process-retirement-as-nativeclose. Original process/wholeJob retirement is separate evidence that retained native references are gone. Unknown graph/diagnostic blocks ordinary proof/cleanup/SCM and external pin release; any host/process crash is still UNKNOWN, not recovered acceptance. Append280bytes to1000positive prefix ->1280/v14: fault ChildTelemetry120 at1000, diagnostic24words96 at1120, cleanup16words64 at1216. Full tail ready/done exact except cleanup closure phase fields which follow actual pre/post lifecycle; exact per-phase values required, no fabricated done facts in ready. Parent owns original baseline releaseID/held metadata. Capture stage10 original SD/ID after writerclose and before both child roles, stage20 from independent deleteHANDLE after fault original process/Job retirement; strict targetSID/SHA/raw ownpostbytes equal before once disposition/closes/absence. Reuse explicit112header semantic capture to close-sd.bin<=65536/safe raw-before-assert/twoSDfrees/archiveclose, original baseline releaseID at976. No restoration/privileged CAS/globalID nonreuse. Fifteen private native inputs/builder/two docs only. Pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1/original262144 cap and actor15s16384/outer40s unchanged. Source/build only now; actual SYSTEM/direct1280+192diagnostic+112SD/wholegraph next272. No naturalOSclosefailure/unmodifiedbinary/fullrecovery/initializer/runtime/fullclients/CI claim, alloldUNKNOWN preserved.",
+      "plan_revision": 1305,
+      "event_sequence": 4696,
+      "recorded_at_utc": "2026-12-17T07:24:41+00:00"
     }
   ],
   "scope_override_records": [
@@ -41429,7 +41583,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1305-20261217071554",
+  "visible_output_id": "continuous-hardening-visible-r1309-20261217072552",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -45812,6 +45966,20 @@
       "at_utc": "2026-12-17T07:15:54+00:00",
       "assistant_body_sha256": "b1b1160e75cf7bddaa947eadcb9cd594244946de2411881e7a941f1c93bc09d8",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1309-20261217072552",
+      "task_id": "TASK-271",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1309-20261217072449",
+      "exploration_output_id": "continuous-hardening-explore-r1309-20261217072449",
+      "plan_revision": 1309,
+      "event_sequence": 4702,
+      "at_utc": "2026-12-17T07:25:52+00:00",
+      "assistant_body_sha256": "6881961a40862469dcf3b0ef35b04f06ee15eb6d9925774e19c0b10ee5c7fd54",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -46119,9 +46287,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T07:15:08+00:00",
-  "master_backlog_plan_revision": 1305,
-  "master_backlog_event_sequence": 4683,
+  "master_backlog_synced_at_utc": "2026-12-17T07:24:47+00:00",
+  "master_backlog_plan_revision": 1309,
+  "master_backlog_event_sequence": 4697,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -49687,6 +49855,39 @@
         "REQ-261"
       ],
       "plan_revision": 1305
+    },
+    {
+      "timestamp_utc": "2026-12-17T07:24:42+00:00",
+      "id": "D-271-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Existing REQ254/256 close-failure obligation after finite write268/flush270 acceptance. Source/build prerequisite only, newservice271/t271-store/PFQA271, frozen255 positive/image/normal96byte independent-reader baseline plus distinct close-fault child. Product51/SDK/old269270 unchanged. QA-only TU includes byte-exact storage_release.cpp, maps only CloseHandle after native headers; all other product TUs unchanged. Hook armed only in new fixed close-fault child after successful original Release verification/full Runtime binding and independently admitted image then known image close. It borrows the first original file HANDLE, verifies observed ID against Release precloseID and GetHandleInformation, records no native CloseHandle delegation, reports FALSE31. It never closes, duplicates, reopens by path, retains authority from a number, or retries a consumed handle. Ordinary service/normalchild hook disabled. Expected Release.close false/native_unknowntrue/closedfalse/close_error31 but business read_verified5/error0 preserved; record becomes unavailable. Second close false and commit/verify1247 without another hook call. Freed ReleaseSD2/crypto1,closedhandles0; original file remains known valid under QA hook, Runtime still admitted/nativecloses0 and original inherited directory retained. Complete ChildState allocated before APIs and never deleted/unwound to destructor cleanup; retain Release/Runtime/directory through natural child exit. Control token and diagnostic pipe knownclose permitted, no borrowed parent closure. Separate fixed --close-fault-reader role and192byte diagnostic: original96nonce/context prefix plus24DWORD facts. This is explicitly UNKNOWN native-close diagnosis, never successful close receipt. Facts: armed1,hookcalls1,nativeclosecalls0,returned0,error31,IDmatch1,validbefore1,validafter1,firstclose0,secondclose0,nativeunknown1,closed0,closeerror31,outcome5,error0,record0,commit1247,verify1247,SDfrees2,cryptofrees1,closedhandles0,runtimeadmitted1,runtimecloses0,directoryretained1. Prefix SDmatches9/frees6/crypto3/frees1/nativeknowncloses4/directoryclose0/read1/tokenclose1; nonce and ciphertext independently match parent. No nonce plaintext in public logs. Parent uses original atomic Job-list/handle-list CreateProcess/suspended identity/token/SID/path/birth checks, natural exit0/original thread0 and complete original Job accounting+membership empty, then closes originals and parses bounded diagnostic with EOF. No savedPID or terminate/adoption. Fault Job retains active-process1 but omits kill-on-close to avoid forced child closure if parent fails; normal baseline retains old policy. Fault inherited_handles_closed is1 for explicit pipe only, not2 or process-retirement-as-nativeclose. Original process/wholeJob retirement is separate evidence that retained native references are gone. Unknown graph/diagnostic blocks ordinary proof/cleanup/SCM and external pin release; any host/process crash is still UNKNOWN, not recovered acceptance. Append280bytes to1000positive prefix ->1280/v14: fault ChildTelemetry120 at1000, diagnostic24words96 at1120, cleanup16words64 at1216. Full tail ready/done exact except cleanup closure phase fields which follow actual pre/post lifecycle; exact per-phase values required, no fabricated done facts in ready. Parent owns original baseline releaseID/held metadata. Capture stage10 original SD/ID after writerclose and before both child roles, stage20 from independent deleteHANDLE after fault original process/Job retirement; strict targetSID/SHA/raw ownpostbytes equal before once disposition/closes/absence. Reuse explicit112header semantic capture to close-sd.bin<=65536/safe raw-before-assert/twoSDfrees/archiveclose, original baseline releaseID at976. No restoration/privileged CAS/globalID nonreuse. Fifteen private native inputs/builder/two docs only. Pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1/original262144 cap and actor15s16384/outer40s unchanged. Source/build only now; actual SYSTEM/direct1280+192diagnostic+112SD/wholegraph next272. No naturalOSclosefailure/unmodifiedbinary/fullrecovery/initializer/runtime/fullclients/CI claim, alloldUNKNOWN preserved. Microsoft CloseHandle nonzero/zero and process termination kernel-handle release contracts inspected. Process completion alone does not retire descendants, so original wholeJob accounting and membership remain mandatory. On missing graph/diagnosis, no accepted proof or pin release; no guaranteed recovery from host/process crash. Normal accepted255 child96/proof1000 remains independently checked, not overwritten as fault diagnosis.",
+      "covers": [
+        "REQ-262"
+      ],
+      "plan_revision": 1306
+    },
+    {
+      "timestamp_utc": "2026-12-17T07:40:58+00:00",
+      "id": "D-271-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Within existing TASK271 file/REQ scope, parent archives the validated original192 pipe bytes to exclusive private close-child.bin only after full originalprocess/Job retirement, then wipes its raw buffer; later272 can independently decode rawdiagnosis rather than trust only summary words. Require faultJob accounting_terminated0 in parent and actor to exclude forced-member emptiness. Earlier t0ydj69v pre-zero-guard build remains exact task271-close-fault-build.json/native_executedfalse; new final_uvjk1lv uses exclusive task271-close-retirement-build.json and exact new builder snapshot. No old receipt rewrite/actualmiddle run/product change. No force/PID adoption/UNKNOWN clearance; crash remains unverified.",
+      "covers": [
+        "REQ-262"
+      ],
+      "plan_revision": 1309
+    },
+    {
+      "timestamp_utc": "2026-12-17T07:40:59+00:00",
+      "id": "I-271-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: UNKNOWN close diagnosis must be distinct from normalclose receipt; preserve business5/error0/nativeunknown/31 and original child parents, then prove original wholeJob retirement separately. Ready SD fields remain1capture0frees/openarchive, done2capture2frees/once deletion/closedarchive; no fabricated same fulltail. Initial selector3/write signature failures retained with9unexecuted source copies; missing explicit storage_object/wincrypt declarations caused firstfhorltoj compile1. Middle pass preserved before zero-termination guard, final exclusive receipt. Import-only TerminateProcess assertion was ungrounded: prior269 imports and pinnedCRTgs_report/throw_bad_alloc references establish runtime provenance, not explicit QA forcing. Source ban/naturalexit0/terminated0 obligations remain, no skill rule changes.",
+      "covers": [
+        "REQ-262"
+      ],
+      "plan_revision": 1309
     }
   ],
   "pending_plan_update_sections": [],
@@ -50224,8 +50425,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "c338659017bee6c8e0a85afcc996dea7cf58e748f11d982375528da254a183ee",
-  "ready_task_output_plan_fingerprint": "c338659017bee6c8e0a85afcc996dea7cf58e748f11d982375528da254a183ee",
+  "exploration_output_plan_fingerprint": "d65109aacaae366113bf2f072e7fdad34275feaa2c4de7c23b4548533de11a3c",
+  "ready_task_output_plan_fingerprint": "d65109aacaae366113bf2f072e7fdad34275feaa2c4de7c23b4548533de11a3c",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

@@ -2578,3 +2578,102 @@ TASK270 checkpoint command initially rejected compressed validation labels
 fixture-only56/source-only7 before writing checkpoint records. Existing role
 evidence remains; corrected label spacing is retried only for checkpoint/Git
 steps, without duplicate role records or any target test rerun.
+
+
+## TASK271 original-child close-failure lifetime source and build
+
+REQ262 covers the existing REQ254/256 close-error obligation after finite write268/
+flush270 components. It asserts no new product defect. Fifteen private QA inputs and
+qa_task271_close_fault.py derive from frozen255's positive/image/normal independent
+reader baseline, newservice271/t271-store/protectedQA271 only. Product51/compiled26/
+SDK/old269270 remain exact. QA-only task271-instrumented-release.cpp includes the
+unchanged storage_release.cpp after native declarations, mapping only CloseHandle.
+Other twelve product translation units compile normally. This is not a natural
+OS close failure or an unmodified executable.
+
+New fixed --close-fault-reader first admits Runtime/Release/full parent binding and
+independently verifies/closes the admitted image. Only then it arms the hook with
+the original Release file ID. The first original file HANDLE is observed as that
+file/known valid, but no native CloseHandle is delegated; return is FALSE/error31.
+The hook borrows that view without closing, duplicating, reopening by path or
+treating a numeric handle/ID as new authority. Release.close must returnfalse with
+native_unknowntrue/closedfalse/close_error31 while business read_verified5/error0
+survives. Record becomes unavailable, second closefalse and commit/verify1247 cause
+no extra hook/native-close call. Release frees its two SDs/one crypto output before
+the failed file close; closed_handles remains0. Runtime stays admitted with no
+native closes/frees, and the original inherited directory remains valid/retained.
+Complete ChildState allocation precedes APIs and is never deleted; original Release,
+Runtime and directory stay in that heap owner through natural child exit. Only the
+independent control token and diagnostic pipe explicitly close in this branch.
+
+The192-byte diagnostic is separate from the normal96-byte successful-close receipt.
+Its96-byte prefix uses different magic4d504346/version5; SDmatches9/frees6/crypto3/
+frees1/nativeknowncloses4/directoryclose0/read1/tokenclose1, original PID/private
+nonce/state and receipt ciphertext match. Additional24 DWORD facts are exactly
+(1,1,0,0,31,1,1,1,0,0,1,0,31,5,0,0,1247,1247,2,1,0,1,0,1): armed,hookcalls,
+nativeclosecalls,returned,error,IDmatch,validbefore,validafter,firstclose,secondclose,
+nativeunknown,closed,closeerror,outcome,error,record,commitretry,verifyretry,SDfrees,
+cryptofrees,closedhandles,runtimeadmitted,runtimecloses,directoryretained. These
+are UNKNOWN native-close diagnostic facts, never a successful native-close receipt.
+The parent stores exact pipe bytes only after validated original process/wholeJob
+retirement, writes bounded exclusive private close-child.bin192 via its existing
+flush/close helper, then wipes its raw copy. Private test nonce is not public output.
+
+The parent uses original atomic Job-list/handle-list CreateProcess/suspended token/
+SID/path/birth checks, original process/thread waits+exit0, complete original Job
+accounting and membership empty before closure. Fault Job keeps active-process1
+and omits kill-on-close; normal Job policy remains historical. Fault accounting
+terminated must be0 in parent and actor, so emptiness cannot conceal forced member
+termination. Fault inherited_handles_closed is1 for the explicit pipe only; original
+process/Job retirement separately establishes kernel reference retirement. A failed
+or missing graph/diagnostic blocks ordinary proof/cleanup/SCM and pin release.
+Host/process crashes remain UNKNOWN; no saved-PID adoption/force/retry follows.
+
+Proof1280/version14 preserves1000 positive bytes and adds280: original fault-child
+telemetry120 at1000, diagnostic96 at1120, cleanup64 at1216. Child+diagnostic216 bytes
+match ready/done. Cleanup facts follow actual phases: ready has one captured SD/
+no frees/no disposition/open archive; done has two captures/frees/same bytes/once
+disposition/known closes/absence/closed archive. Ready does not fabricate done facts.
+Parent-held original release metadata captures SD/ID stage10 after writer close,
+before either child; independent deleteHANDLE stage20 is after fault graph retirement.
+Both use strict targetSID/SHA/self-relative raw descriptor and unchanged ownpost
+bytes/original releaseID before once disposition/closes/absence. close-sd.bin has
+two112-byte headers/rawSDs<=8192/archive<=65536/chunks<=4096; safe raw/API facts flush
+before assertions. Two LocalFree calls and archive close are explicit/once. No SD
+restore/repair, privileged CAS, global opaque-ID nonreuse or recovery is inferred.
+
+Microsoft [CloseHandle](https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-closehandle)
+documents its result/handle contract; [process termination](https://learn.microsoft.com/en-us/windows/win32/procthread/terminating-a-process)
+closes that process's kernel references but does not terminate descendants. Hence
+original wholeJob emptiness is required in addition to process completion.
+
+Final _uvjk1lv config0/build0 passes fixed MSVC14.36.32532/SDK22621/C++20/staticCRT/
+W4WX/QA-onlyO1 and original262144 cap: actor171008 SHA256
+8170bfb33b5051a428a2a69166b407bffd29ca821244e12510aab3dda6b8aa3a;
+storage251392 SHA256
+9dd6b7eb2d2573372ba9961a15c3d56873124adb40bfa25880726a586f66a1d2.
+Final exclusive task271-close-retirement-build.json and build/task271-plan/review.json
+bind15 inputs/product26/native51/builder/images/imports. Builder SHA256
+1c2ec727029ede6800ff74255e884ba60d7c16ef06427cdba995ba968ebeab8a.
+Ruff-no-cache/clang-format19.1.5/source/layout/ownership review passes, same-agent only.
+Original coordinators were observed; limited command-line-matching native build peer
+inspection found0, not a claim about all unrelated host processes.
+
+Failures remain: initial broad generator selector matched3 write/read calls, second
+missed the actual function signature; nine unexecuted first-generation files remain
+in build/task271-plan/base-first-generation. First fhorltoj configure0/compile1 lacked
+object-observation and CryptHashCertificate2 declaration headers; explicit includes
+fix declarations without casts or warning suppression. Middle t0ydj69v config0/build0
+remains immutable task271-close-fault-build.json, before the terminated0 guard; no
+actual middle test ran. Final uses a new exclusive receipt, never overwriting it.
+Review initially forbade any TerminateProcess import; both earlier269 images also
+import it, and pinned MSVC CRT gs_report.c160/throw_bad_alloc.cpp22/28 call it. That
+import-only assertion was ungrounded; actual fixture source still forbids explicit
+process/thread termination, and actual retirement/terminated0 evidence is mandatory.
+No skill rule change is proposed.
+
+Source/build only, no remote service/test begun. TASK272 must execute exact final
+receipt/current270 approved context with direct1280/192/112SD independent decoder,
+full original native/SCM/child/outerJobs retirement before54pins82guards/exactabsence
+under original15s/16384/40s/caps. Natural OS errors/crash/rollback/recovery/initializer/
+runtime/IPC/fullclients/CI and every old primary/64fd/older UNKNOWN remain open.
