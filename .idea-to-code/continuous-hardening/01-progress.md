@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Actual twentycase component accepted; restricted-token release-leaf isolation next
-- Next gate: Revised REQ256 twentycase accepted; remaining MB4 persistence/runtime/fault/client gates open
+- Current focus: Restricted release-leaf source built; actual native262 wholegraph next
+- Next gate: REQ257 partial until actual System leaf token outcomes and original wholegraph
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned requirements and acceptance matrix for TASK-260 REQ-256 actual System component. Same-agent execution/review, no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract read258 service owner/proof/child/terminal codec and259 exact current execution. Four files, new fixed-prefix UUID only,11 staged inputs/54 pins and original256 actor15s/16384 caps. Clarify failed restoration stays failed; terminal own-post method preserves every outcome/security boundary. Target showsid/crypto ABI before calling0/go, raw closure/strict decode/original SCM+child+Jobs before pin release;82 guards and new absence. Actual target is unverified until execution; no production/CI/fullclient claim. | REQ-256 |
-| Implementer | Implemented TASK-260 REQ-256 two private QA sources and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1267-20261217043924 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1267-20261217044307. Explicit current259 context/new t258-store UUID,11 staged inputs/54 pins; immutable258 binaries/product51/SDK unchanged. Target OS showsid in original Job, SHA ABI and absence before native actor. Durable calling0 before go, fsynced/closed raw actor before business decode, exact v8/input/SD and original SCM/service/child/outer Jobs before54 pin closes. No old-cohort reuse, SD restoration, policy/cap relaxation or saved-PID adoption. | REQ-256 |
-| Validator | Validated TASK-260 REQ-256 fixture-only fresh e4c71a5ee5f4 actual System all20 cases and independent native child,14 restricted denials, exact service50 natural exit/original SCM/thread/process deletion. Actor0 and OSshowsid0 original Jobs raw48 total2/active0/terminated0 match one tracked member each; all native handles/ports/members/streams/allocations retired before54 pin-close pairs. Actual raw7673/fourframes/v8proof1736/input26070/SD856 independently downloaded and decoded. SDoriginal9004/narrow-current-predelete9404 exact; native ready5events8writesopen/done6events10writesclosed. Calling0 intent durable beforego;131events48507bytes, five original RPCs0/channelclosed/localNode0/stdio closed,82 guards stable/fixed-new-root-service absence, payload538263/minfree13675737088. source-only ten models/642 fixedword and109SD model negatives/766 actual downloaded receipt negatives/Ruff/format/frozen51/product26/current7/old259 pass. Retain all oldUNKNOWN; no fullproduct/installed96/immutable seed/remoteCI claim. | REQ-256 |
-| Reviewer | Reviewed TASK-260 REQ-256 Implementation Quality Contract in same-agent review. User-intent fit: closes the evidenced twentycase acceptance gap without adding product features. Strict raw version8/physical input order/exact target SID/relative SD/native original IDs and complete original ownership receipts support scoped result. Counterexamples cover all fixed counters, SD header/digest/internal structure, owner flags, duplicate frames/keys, missing/trailing archives and mismatched SID; missing evidence cannot become zero/success. Obvious better alternative: immutable258 binaries plus accepted259 lifecycle and a small explicit codec avoid another native/runtime implementation. No wire projection into old restoration expectations. The restored actor flag is thread reversion only. Original256 failure and primary/64fd UNKNOWN remain protected. Restricted-token release-leaf, simultaneous races/fault/crash/initializer/runtime/IPC/packaging/fullclients and CI stay open; QA seed trust and finite bounds remain explicit. | REQ-256 |
+| Planner | Planned TASK-261 REQ-257 requirements/acceptance matrix and controlled source/build prerequisite. Inspected actual Nt-relative release and actor/image/260 patterns plus Microsoft restricting SID semantics. Same-agent, no independent supervisor. Exact12native+builder+2docs; source/build only, actual262 and ordinary-user identity stay unverified. All20 cases/frozen51/caps/unknown retained, explicit1848v9 tail and held-parent primary/restricted controls with originalID/no I/O/token ownership/reversion guards. | REQ-257 |
+| Implementer | Implemented TASK-261 REQ-257 twelve private native inputs/one builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1271-20261217045742 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1271-20261217045817. New QA-only original-parent leaf access function has four positive originalID/close controls and four restrictive-World System impersonation native refusals, verified actual token user/restriction/privileges/type/level and preowned outputs. Once reversion/no-thread before token/control/SCM status calls; unknown retains originals. New112-byte tail/version9/1848 and actor checks; product51/compiled26/old20cases14denials unchanged. No remote/native execution. | REQ-257 |
+| Validator | Validated TASK-261 REQ-257 source-only strict final task261-native-jxiccspy original build0/config0, pinnedMSVC14.36.32532/SDK22621/staticCRT/C++20/W4WX/fiveQA-onlyO1. Actor171008/storage261632 under262144; executed builder/current12inputs/product26 copies/image/import hashes exact. Old51/258/260/history/currentDesktop baseline unchanged. C/C++ staticassert1848/tail112/offset1736 and same IDs304; six inherited modules normalized namespace/format comparison and exact actor old checks retained. Review positiveoriginalID/close, statusc0000022/error5/null, exact restrictingWorld/current impersonation/privilege checks and once reversion/control-I/O/SCM guard. Ruff/format19.1.5 pass. FirstC4324fail and middlepre-guardbuild0 receipts preserved. All original coordinators observed; limited own-namespace peer snapshot0 is not process-ownership proof. fixture-only actual System/token/access/wholegraph is not executed and remains262; no ordinary-user/fullproduct/CI claim. | REQ-257 |
+| Reviewer | Reviewed TASK-261 REQ-257 Implementation Quality Contract in same-agent review. User-intent fit: next explicitly deferred release-leaf acceptance prerequisite, no new product feature or permission change. Obvious better alternative: paired opens using original System parent and verified restricting token avoids ambiguous ancestor denial, privileged handle IPC or temporary ACL changes. Four same-mask primary controls bind original leafID; restrictive token remains System user, World is a restricting SID only. Native exact errors/no-output and known token/thread closes remain separate from business outcome; unexpected outputs/closes retain slots and block cleanup. Added final SCM guard after reviewing uncertain thread path, rebuilt exact final bytes, preserved both older cohorts/receipts. No assertion/cap/warning relaxation. Source/build cannot prove real OS token/leaf semantics; actual262/fullgraph, ordinary account-user identity, races/fault/crash/initializer/fullclient and remoteCI remain open. All oldUNKNOWN unchanged. | REQ-257 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -24390,4 +24390,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK260 fresh System terminal twentycase component accepted: Two private strict QA sources and two docs; actual immutable258 System twentycase plus current original wholegraph/54 pins and82 protected hashes; verified: fixture-only e4c71a5ee5f4 all20 cases/independent child/14denials/SCM service50 natural retirement/actor0 and showsid0 original Jobs total2 active0 terminated0/54pin-close pairs. Original five coordinators0/closed/local0; raw7673/input26070/SD856/v8 proofs1736/131events48507bytes independently verified. ExactSD9004 to9404 ownpost/predelete and originalIDs;82guards/exactabsence. source-only ten models/766actual receipt negatives/Ruff/format/frozen51/current7 exact. Old256 stillfailed/allUNKNOWN preserved. Finite component only.; gate: pass
 - Covers: REQ-256
+
+### 2026-12-17T04:57:34+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1267-20261217045734: new-related-scope TASK261 release-leaf restricted-token source/build prerequisite
+
+### 2026-12-17T04:57:35+00:00 - requirement-add
+
+- Detail: REQ-257: MB4 restricted-token release-leaf isolation prerequisite explicitly deferred by REQ256: build a new inactive dedicated QA fixture, retaining all20 accepted260 outcomes and frozen51/product26. Use the original System-held store directory HANDLE to Nt-open fixed release leaf for READ_DATA, WRITE_DATA, WRITE_DAC and DELETE, each plus READ_ATTRIBUTES/SYNCHRONIZE. Four primary-System positive opens must verify original release ID and explicitly close; then restrict that same System token with exactly World as restricting SID and DISABLE_MAX_PRIVILEGE, duplicate to impersonation and verify actual current thread token userSYSTEM/restrictingSID/privileges. Four identical held-parent leaf opens require exact STATUS_ACCESS_DENIED/error5/null output, with separate preowned slots/IO_STATUS_BLOCKs and known no-handle receipts. No ReadFile/WriteFile/delete/ACL change is performed by these opens. This proves a restricted-System-token leaf gate, not ordinary account-user identity or a production service policy. Exact no-thread before/after and one RevertToSelf before control I/O/known token closes; any uncertain thread/output/close blocks proof/cleanup and preserves parent scope. New service261/t261-store-/protectedQA261 identifiers only. Extend unchanged1736-byte proof with28DWORD/112-byte isolation tail to1848/version9; actor checks all old fields plus four native outcomes/IDs/token/retirement counters. Strict pinned build/static CRT/W4WX/C++20/QA-onlyO1 and262144/image cap remain; product sources/compiler/SDK unchanged. This task accepts source/build only; actual System/current runtime/outer Jobs/pins and independent raw decoding remain next262. No remote activation or oldcohort rebind.
+- Covers: REQ-257
+
+### 2026-12-17T04:57:35+00:00 - record-D
+
+- Detail: D-261-1: MB4 restricted-token release-leaf isolation prerequisite explicitly deferred by REQ256: build a new inactive dedicated QA fixture, retaining all20 accepted260 outcomes and frozen51/product26. Use the original System-held store directory HANDLE to Nt-open fixed release leaf for READ_DATA, WRITE_DATA, WRITE_DAC and DELETE, each plus READ_ATTRIBUTES/SYNCHRONIZE. Four primary-System positive opens must verify original release ID and explicitly close; then restrict that same System token with exactly World as restricting SID and DISABLE_MAX_PRIVILEGE, duplicate to impersonation and verify actual current thread token userSYSTEM/restrictingSID/privileges. Four identical held-parent leaf opens require exact STATUS_ACCESS_DENIED/error5/null output, with separate preowned slots/IO_STATUS_BLOCKs and known no-handle receipts. No ReadFile/WriteFile/delete/ACL change is performed by these opens. This proves a restricted-System-token leaf gate, not ordinary account-user identity or a production service policy. Exact no-thread before/after and one RevertToSelf before control I/O/known token closes; any uncertain thread/output/close blocks proof/cleanup and preserves parent scope. New service261/t261-store-/protectedQA261 identifiers only. Extend unchanged1736-byte proof with28DWORD/112-byte isolation tail to1848/version9; actor checks all old fields plus four native outcomes/IDs/token/retirement counters. Strict pinned build/static CRT/W4WX/C++20/QA-onlyO1 and262144/image cap remain; product sources/compiler/SDK unchanged. This task accepts source/build only; actual System/current runtime/outer Jobs/pins and independent raw decoding remain next262. No remote activation or oldcohort rebind. Primary sources: https://learn.microsoft.com/en-us/windows/win32/SecAuthZ/restricted-tokens and https://learn.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-createrestrictedtoken and https://learn.microsoft.com/en-us/windows/win32/api/winnt/ne-winnt-token_information_class. No WRITE_RESTRICTED/SANDBOX_INERT flags. Restricting World is absent from strict leaf grants; System remains normal user and is explicitly disclosed. This avoids transferring a privileged directory handle into the ordinary actor or changing live ACLs. Existing14 actor denials remain historical directory/image coverage and are not renamed release-leaf evidence.
+- Covers: REQ-257
+
+### 2026-12-17T04:57:40+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T04:57:41+00:00 - role-planner
+
+- Detail: Planned TASK-261 REQ-257 requirements/acceptance matrix and controlled source/build prerequisite. Inspected actual Nt-relative release and actor/image/260 patterns plus Microsoft restricting SID semantics. Same-agent, no independent supervisor. Exact12native+builder+2docs; source/build only, actual262 and ordinary-user identity stay unverified. All20 cases/frozen51/caps/unknown retained, explicit1848v9 tail and held-parent primary/restricted controls with originalID/no I/O/token ownership/reversion guards.
+- Covers: REQ-257
+
+### 2026-12-17T04:57:43+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1271-20261217045742
+
+### 2026-12-17T04:57:44+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-261; ready_output=continuous-hardening-r1271-20261217045742
+
+### 2026-12-17T04:58:14+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1271-20261217045814 for TASK-261
+
+### 2026-12-17T04:58:16+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1271-20261217045815: agent owns TASK-261
+
+### 2026-12-17T04:58:17+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1271-20261217045817 for TASK-261
+
+### 2026-12-17T05:09:06+00:00 - record-I
+
+- Detail: I-261-1: Learning: full-path refusal can stop at ancestors; use original held-parent primary controls and explicit restricting-World System token with disclosed identity boundary. C4324 caught padded alignas State under W4WX; a natural typed union fixes alignment without suppression. Review found final SCM status could otherwise run after uncertain new isolation thread; add explicit guard before acceptance, preserve middle successful build/receipt and use separate exclusive final task261-isolation-build.json, not rewriting old receipt. New source executes no remote tests. Normalized inherited-source comparison needs explicit LF and assume-filename to preserve main-include sorting; exact build-byte review stays separate. No skill-rule change justified.
+- Covers: REQ-257
+
+### 2026-12-17T05:09:07+00:00 - role-implementer
+
+- Detail: Implemented TASK-261 REQ-257 twelve private native inputs/one builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1271-20261217045742 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1271-20261217045817. New QA-only original-parent leaf access function has four positive originalID/close controls and four restrictive-World System impersonation native refusals, verified actual token user/restriction/privileges/type/level and preowned outputs. Once reversion/no-thread before token/control/SCM status calls; unknown retains originals. New112-byte tail/version9/1848 and actor checks; product51/compiled26/old20cases14denials unchanged. No remote/native execution.
+- Covers: REQ-257
+
+### 2026-12-17T05:09:08+00:00 - role-validator
+
+- Detail: Validated TASK-261 REQ-257 source-only strict final task261-native-jxiccspy original build0/config0, pinnedMSVC14.36.32532/SDK22621/staticCRT/C++20/W4WX/fiveQA-onlyO1. Actor171008/storage261632 under262144; executed builder/current12inputs/product26 copies/image/import hashes exact. Old51/258/260/history/currentDesktop baseline unchanged. C/C++ staticassert1848/tail112/offset1736 and same IDs304; six inherited modules normalized namespace/format comparison and exact actor old checks retained. Review positiveoriginalID/close, statusc0000022/error5/null, exact restrictingWorld/current impersonation/privilege checks and once reversion/control-I/O/SCM guard. Ruff/format19.1.5 pass. FirstC4324fail and middlepre-guardbuild0 receipts preserved. All original coordinators observed; limited own-namespace peer snapshot0 is not process-ownership proof. fixture-only actual System/token/access/wholegraph is not executed and remains262; no ordinary-user/fullproduct/CI claim.
+- Covers: REQ-257
+
+### 2026-12-17T05:09:08+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-261 REQ-257 Implementation Quality Contract in same-agent review. User-intent fit: next explicitly deferred release-leaf acceptance prerequisite, no new product feature or permission change. Obvious better alternative: paired opens using original System parent and verified restricting token avoids ambiguous ancestor denial, privileged handle IPC or temporary ACL changes. Four same-mask primary controls bind original leafID; restrictive token remains System user, World is a restricting SID only. Native exact errors/no-output and known token/thread closes remain separate from business outcome; unexpected outputs/closes retain slots and block cleanup. Added final SCM guard after reviewing uncertain thread path, rebuilt exact final bytes, preserved both older cohorts/receipts. No assertion/cap/warning relaxation. Source/build cannot prove real OS token/leaf semantics; actual262/fullgraph, ordinary account-user identity, races/fault/crash/initializer/fullclient and remoteCI remain open. All oldUNKNOWN unchanged.
+- Covers: REQ-257
+
+## TASK261 release-leaf isolation source and strict build; actual acceptance pending (gate: partial)
+
+- Timestamp: 2026-12-17T05:09:09+00:00
+- Delivered: Twelve private native QA inputs and separate exclusive builder plus two docs, paired original-parent primary/restricted leaf gate and explicit112-byte evidence tail
+- Verified: source-only finaljxiccspy pinned strict build actor171008/storage261632 under262144, exact12inputs/compiled26/native51/old258260/Desktop source and executedbuilder/image/import provenance. Newproof1848/v9/tail112/offset1736 staticassert, inheritedsix modules/all20cases14denials and actoroldchecks retained. Exact token/output/positiveID/once-close/revert/control/SCM guards reviewed. Ruff/clang-format19.1.5 pass. Firstfailed and middlepre-guardbuild retained; originalbuildcoordinators observed/limitedownpeers0. Actual System notrun;REQ257 partial/allUNKNOWN preserved.
+- Next: Commit and authorized push this source/build checkpoint, then TASK262 fresh actual System restricted release-leaf acceptance. Reuse exact final task261-isolation-build.json and current260 original process/runtime context in new t261-store UUID; explicit1848/v9 strict independent decoder with28 tail words, all20cases/input/SD/originalSCM+child+Jobs before54pins82guards. Preserve all executed/failure/UNKNOWN scopes, no originalPID adoption, oldwire projection, runtime install or policy/cap relaxation. Continue MB4 and remaining master backlog sequentially.
+- Covers: REQ-257
+
+### Verification - TASK261 release-leaf isolation source and strict build; actual acceptance pending (gate: partial)
+
+- Timestamp: 2026-12-17T05:09:09+00:00
+- Verified: source-only finaljxiccspy pinned strict build actor171008/storage261632 under262144, exact12inputs/compiled26/native51/old258260/Desktop source and executedbuilder/image/import provenance. Newproof1848/v9/tail112/offset1736 staticassert, inheritedsix modules/all20cases14denials and actoroldchecks retained. Exact token/output/positiveID/once-close/revert/control/SCM guards reviewed. Ruff/clang-format19.1.5 pass. Firstfailed and middlepre-guardbuild retained; originalbuildcoordinators observed/limitedownpeers0. Actual System notrun;REQ257 partial/allUNKNOWN preserved.
+- Covers: REQ-257
+
+### 2026-12-17T05:09:09+00:00 - checkpoint
+
+- Detail: TASK261 release-leaf isolation source and strict build; actual acceptance pending: Twelve private native QA inputs and separate exclusive builder plus two docs, paired original-parent primary/restricted leaf gate and explicit112-byte evidence tail; verified: source-only finaljxiccspy pinned strict build actor171008/storage261632 under262144, exact12inputs/compiled26/native51/old258260/Desktop source and executedbuilder/image/import provenance. Newproof1848/v9/tail112/offset1736 staticassert, inheritedsix modules/all20cases14denials and actoroldchecks retained. Exact token/output/positiveID/once-close/revert/control/SCM guards reviewed. Ruff/clang-format19.1.5 pass. Firstfailed and middlepre-guardbuild retained; originalbuildcoordinators observed/limitedownpeers0. Actual System notrun;REQ257 partial/allUNKNOWN preserved.; gate: partial
+- Covers: REQ-257
 

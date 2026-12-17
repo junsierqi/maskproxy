@@ -1944,3 +1944,57 @@ simultaneous races, write/flush/close faults, rollback/crash/initializer/runtime
 integration, packaging and full clients remain open. The trusted QA seed is not
 an immutable startup guarantee; remote CI remains unverified. Primary256 and
 backup64fd/older UNKNOWN scopes remain protected without PID adoption or cleanup.
+
+## TASK261 restricted release-leaf fixture source and build
+
+REQ257 continues the release-leaf isolation obligation explicitly deferred by
+REQ256. Existing14 actor attempts cover ancestor and image access; a full-path
+release denial could stop at an ancestor. The new private native fixture instead
+uses the original SYSTEM-held store directory HANDLE and the fixed relative
+release leaf. Four primary-SYSTEM opens request READ_DATA, WRITE_DATA, WRITE_DAC
+and DELETE respectively, each with READ_ATTRIBUTES/SYNCHRONIZE. Each verifies the
+original release file ID and closes without reading, writing, deleting or changing
+permissions. The same four requests are then issued under a restricted SYSTEM
+impersonation token, requiring exact NTSTATUS0xc0000022/error5/null output.
+
+CreateRestrictedToken uses DISABLE_MAX_PRIVILEGE and exactly World as the
+restricting SID. Actual token queries check SYSTEM user, one World restricting
+SID, no enabled privilege except permitted change-notify, primary/impersonation
+type and exact impersonation level. The current thread token is checked again.
+This is restricted-SYSTEM-token evidence, not ordinary account-user identity.
+The [Microsoft restricted-token contract](https://learn.microsoft.com/en-us/windows/win32/SecAuthZ/restricted-tokens)
+requires both enabled-SID and restricting-SID access checks. The strict leaf ACL
+grants SYSTEM/service SID; it has no World grant. No WRITE_RESTRICTED,
+SANDBOX_INERT, new IPC, parent-handle transfer or temporary ACL change is used.
+
+All outputs are preowned; unknown NT outputs and failed consumed closes retain
+their original slots. One reversion and observed no-thread state precede token
+closure/control-file I/O. An uncertain thread also blocks the final SCM status
+call. Four positive IDs/closes, four exact refusals/no-output facts, six identity/
+thread flags and four token closes occupy a28-DWORD/112-byte tail. The old1736-byte
+layout retains its offsets; full proof is1848/version9 with service261/new
+t261-store/protectedQA261 namespace. All20 cases and14 actor denials remain.
+
+Final strict build jxiccspy uses pinned MSVC14.36.32532/SDK22621/static CRT/W4WX,
+five QA-only O1 units and unchanged product13 translation units/26 inputs/51 files.
+Actor171008 and storage261632 bytes remain below262144. The final exclusive build
+receipt is task261-isolation-build.json; executed builder/input/image bytes match
+exactly. Six inherited native modules differ only by declared QA identifiers and
+formatting; actor comparison removes only the new tail check and expected version
+change. Original frozen inputs remain byte-exact. Ruff and clang-format19.1.5 pass.
+
+Three build cohorts are retained. wk46pjt6 fails C4324 under W4WX due to explicit
+member alignment/padding; a typed union fixes alignment without warning suppression.
+8w3zsloa succeeds before the final SCM-thread guard; its original build receipt
+task261-storage-build.json remains unchanged. jxiccspy is the final guard build.
+All original build coordinators reach observed exits; a bounded read-only
+command-line snapshot finds no matching cmake/MSBuild/cl/link peer in these three
+namespaces. It does not establish PID ownership or authorize process cleanup.
+The first normalized-source reader also omitted newline/main-include filename
+context; corrected formatting comparisons remain separate from exact build bytes.
+
+This checkpoint accepts source/build only, in same-agent review. No new native
+fixture has executed and REQ257 remains partial. TASK262 must independently decode
+the actual version9 tail, pair positive/refusal results and observe original whole
+SCM/process/child/Job/pin/guard retirement on a fresh cohort. All old failures and
+UNKNOWN scopes, trusted-seed limits and remaining fault/full-client gates persist.

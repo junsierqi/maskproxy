@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T04:54:14+00:00",
+  "updated_at_utc": "2026-12-17T05:09:09+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1267-20261217043924",
-  "exploration_output_plan_revision": 1267,
-  "exploration_output_at_utc": "2026-12-17T04:39:24+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1271-20261217045742",
+  "exploration_output_plan_revision": 1271,
+  "exploration_output_at_utc": "2026-12-17T04:57:42+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1267-20261217043924",
-  "ready_task_output_plan_revision": 1267,
-  "ready_task_output_at_utc": "2026-12-17T04:39:24+00:00",
-  "current_focus": "Actual twentycase component accepted; restricted-token release-leaf isolation next",
-  "next_gate": "Revised REQ256 twentycase accepted; remaining MB4 persistence/runtime/fault/client gates open",
+  "ready_task_output_id": "continuous-hardening-r1271-20261217045742",
+  "ready_task_output_plan_revision": 1271,
+  "ready_task_output_at_utc": "2026-12-17T04:57:42+00:00",
+  "current_focus": "Restricted release-leaf source built; actual native262 wholegraph next",
+  "next_gate": "REQ257 partial until actual System leaf token outcomes and original wholegraph",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3129,6 +3129,18 @@
       "covers": [
         "REQ-256"
       ]
+    },
+    {
+      "name": "TASK261 release-leaf isolation source and strict build; actual acceptance pending",
+      "timestamp_utc": "2026-12-17T05:09:09+00:00",
+      "event_sequence": 4562,
+      "delivered": "Twelve private native QA inputs and separate exclusive builder plus two docs, paired original-parent primary/restricted leaf gate and explicit112-byte evidence tail",
+      "verified": "source-only finaljxiccspy pinned strict build actor171008/storage261632 under262144, exact12inputs/compiled26/native51/old258260/Desktop source and executedbuilder/image/import provenance. Newproof1848/v9/tail112/offset1736 staticassert, inheritedsix modules/all20cases14denials and actoroldchecks retained. Exact token/output/positiveID/once-close/revert/control/SCM guards reviewed. Ruff/clang-format19.1.5 pass. Firstfailed and middlepre-guardbuild retained; originalbuildcoordinators observed/limitedownpeers0. Actual System notrun;REQ257 partial/allUNKNOWN preserved.",
+      "next": "Commit and authorized push this source/build checkpoint, then TASK262 fresh actual System restricted release-leaf acceptance. Reuse exact final task261-isolation-build.json and current260 original process/runtime context in new t261-store UUID; explicit1848/v9 strict independent decoder with28 tail words, all20cases/input/SD/originalSCM+child+Jobs before54pins82guards. Preserve all executed/failure/UNKNOWN scopes, no originalPID adoption, oldwire projection, runtime install or policy/cap relaxation. Continue MB4 and remaining master backlog sequentially.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-257"
+      ]
     }
   ],
   "blocks": [
@@ -4918,10 +4930,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T22:17:37+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-257",
+      "description": "MB4 restricted-token release-leaf isolation prerequisite explicitly deferred by REQ256: build a new inactive dedicated QA fixture, retaining all20 accepted260 outcomes and frozen51/product26. Use the original System-held store directory HANDLE to Nt-open fixed release leaf for READ_DATA, WRITE_DATA, WRITE_DAC and DELETE, each plus READ_ATTRIBUTES/SYNCHRONIZE. Four primary-System positive opens must verify original release ID and explicitly close; then restrict that same System token with exactly World as restricting SID and DISABLE_MAX_PRIVILEGE, duplicate to impersonation and verify actual current thread token userSYSTEM/restrictingSID/privileges. Four identical held-parent leaf opens require exact STATUS_ACCESS_DENIED/error5/null output, with separate preowned slots/IO_STATUS_BLOCKs and known no-handle receipts. No ReadFile/WriteFile/delete/ACL change is performed by these opens. This proves a restricted-System-token leaf gate, not ordinary account-user identity or a production service policy. Exact no-thread before/after and one RevertToSelf before control I/O/known token closes; any uncertain thread/output/close blocks proof/cleanup and preserves parent scope. New service261/t261-store-/protectedQA261 identifiers only. Extend unchanged1736-byte proof with28DWORD/112-byte isolation tail to1848/version9; actor checks all old fields plus four native outcomes/IDs/token/retirement counters. Strict pinned build/static CRT/W4WX/C++20/QA-onlyO1 and262144/image cap remain; product sources/compiler/SDK unchanged. This task accepts source/build only; actual System/current runtime/outer Jobs/pins and independent raw decoding remain next262. No remote activation or oldcohort rebind.",
+      "type": "functional",
+      "created_at_utc": "2026-12-17T04:57:35+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1267,
-  "event_sequence": 4549,
+  "plan_revision": 1271,
+  "event_sequence": 4563,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8648,6 +8667,16 @@
           "REQ-256"
         ],
         "plan_revision": 1267
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:57:41+00:00",
+        "event_sequence": 4552,
+        "role": "planner",
+        "evidence": "Planned TASK-261 REQ-257 requirements/acceptance matrix and controlled source/build prerequisite. Inspected actual Nt-relative release and actor/image/260 patterns plus Microsoft restricting SID semantics. Same-agent, no independent supervisor. Exact12native+builder+2docs; source/build only, actual262 and ordinary-user identity stay unverified. All20 cases/frozen51/caps/unknown retained, explicit1848v9 tail and held-parent primary/restricted controls with originalID/no I/O/token ownership/reversion guards.",
+        "covers": [
+          "REQ-257"
+        ],
+        "plan_revision": 1271
       }
     ],
     "implementer": [
@@ -11503,6 +11532,16 @@
           "REQ-256"
         ],
         "plan_revision": 1267
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:09:07+00:00",
+        "event_sequence": 4559,
+        "role": "implementer",
+        "evidence": "Implemented TASK-261 REQ-257 twelve private native inputs/one builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1271-20261217045742 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1271-20261217045817. New QA-only original-parent leaf access function has four positive originalID/close controls and four restrictive-World System impersonation native refusals, verified actual token user/restriction/privileges/type/level and preowned outputs. Once reversion/no-thread before token/control/SCM status calls; unknown retains originals. New112-byte tail/version9/1848 and actor checks; product51/compiled26/old20cases14denials unchanged. No remote/native execution.",
+        "covers": [
+          "REQ-257"
+        ],
+        "plan_revision": 1271
       }
     ],
     "validator": [
@@ -14147,6 +14186,16 @@
           "REQ-256"
         ],
         "plan_revision": 1267
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:09:07+00:00",
+        "event_sequence": 4560,
+        "role": "validator",
+        "evidence": "Validated TASK-261 REQ-257 source-only strict final task261-native-jxiccspy original build0/config0, pinnedMSVC14.36.32532/SDK22621/staticCRT/C++20/W4WX/fiveQA-onlyO1. Actor171008/storage261632 under262144; executed builder/current12inputs/product26 copies/image/import hashes exact. Old51/258/260/history/currentDesktop baseline unchanged. C/C++ staticassert1848/tail112/offset1736 and same IDs304; six inherited modules normalized namespace/format comparison and exact actor old checks retained. Review positiveoriginalID/close, statusc0000022/error5/null, exact restrictingWorld/current impersonation/privilege checks and once reversion/control-I/O/SCM guard. Ruff/format19.1.5 pass. FirstC4324fail and middlepre-guardbuild0 receipts preserved. All original coordinators observed; limited own-namespace peer snapshot0 is not process-ownership proof. fixture-only actual System/token/access/wholegraph is not executed and remains262; no ordinary-user/fullproduct/CI claim.",
+        "covers": [
+          "REQ-257"
+        ],
+        "plan_revision": 1271
       }
     ],
     "reviewer": [
@@ -16781,6 +16830,16 @@
           "REQ-256"
         ],
         "plan_revision": 1267
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:09:08+00:00",
+        "event_sequence": 4561,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-261 REQ-257 Implementation Quality Contract in same-agent review. User-intent fit: next explicitly deferred release-leaf acceptance prerequisite, no new product feature or permission change. Obvious better alternative: paired opens using original System parent and verified restricting token avoids ambiguous ancestor denial, privileged handle IPC or temporary ACL changes. Four same-mask primary controls bind original leafID; restrictive token remains System user, World is a restricting SID only. Native exact errors/no-output and known token/thread closes remain separate from business outcome; unexpected outputs/closes retain slots and block cleanup. Added final SCM guard after reviewing uncertain thread path, rebuilt exact final bytes, preserved both older cohorts/receipts. No assertion/cap/warning relaxation. Source/build cannot prove real OS token/leaf semantics; actual262/fullgraph, ordinary account-user identity, races/fault/crash/initializer/fullclient and remoteCI remain open. All oldUNKNOWN unchanged.",
+        "covers": [
+          "REQ-257"
+        ],
+        "plan_revision": 1271
       }
     ],
     "closer": []
@@ -16788,22 +16847,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4539,
+  "exploration_output_event_sequence": 4553,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4540,
+  "ready_task_output_event_sequence": 4554,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1203-20261216174029",
-      "timestamp_utc": "2026-12-16T17:40:29+00:00",
-      "plan_revision": 1203,
-      "event_sequence": 4284,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-245"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1206-20261216174829",
       "timestamp_utc": "2026-12-16T17:48:29+00:00",
@@ -17012,15 +17060,26 @@
         "TASK-260"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1271-20261217045742",
+      "timestamp_utc": "2026-12-17T04:57:42+00:00",
+      "plan_revision": 1271,
+      "event_sequence": 4554,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-261"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-260",
-  "current_task_entered_at_utc": "2026-12-17T04:39:26+00:00",
-  "current_task_event_sequence": 4541,
-  "current_task_ready_output_id": "continuous-hardening-r1267-20261217043924",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-17T04:54:14+00:00",
-  "current_task_closure_event_sequence": 4549,
+  "current_task_id": "TASK-261",
+  "current_task_entered_at_utc": "2026-12-17T04:57:44+00:00",
+  "current_task_event_sequence": 4555,
+  "current_task_ready_output_id": "continuous-hardening-r1271-20261217045742",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-17T05:09:09+00:00",
+  "current_task_closure_event_sequence": 4563,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19661,23 +19720,44 @@
       "event_sequence": 4549,
       "entry_event_sequence": 4541,
       "ready_task_output_id": "continuous-hardening-r1267-20261217043924"
+    },
+    {
+      "task_id": "TASK-261",
+      "status": "partial",
+      "reason": "checkpoint TASK261 release-leaf isolation source and strict build; actual acceptance pending: Twelve private native QA inputs and separate exclusive builder plus two docs, paired original-parent primary/restricted leaf gate and explicit112-byte evidence tail",
+      "next": "Commit and authorized push this source/build checkpoint, then TASK262 fresh actual System restricted release-leaf acceptance. Reuse exact final task261-isolation-build.json and current260 original process/runtime context in new t261-store UUID; explicit1848/v9 strict independent decoder with28 tail words, all20cases/input/SD/originalSCM+child+Jobs before54pins82guards. Preserve all executed/failure/UNKNOWN scopes, no originalPID adoption, oldwire projection, runtime install or policy/cap relaxation. Continue MB4 and remaining master backlog sequentially.",
+      "timestamp_utc": "2026-12-17T05:09:09+00:00",
+      "event_sequence": 4563,
+      "entry_event_sequence": 4555,
+      "ready_task_output_id": "continuous-hardening-r1271-20261217045742"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1267-20261217044307",
-  "pre_edit_plan_revision": 1267,
-  "pre_edit_at_utc": "2026-12-17T04:43:07+00:00",
-  "pre_edit_event_sequence": 4544,
-  "pre_edit_task_id": "TASK-260",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1271-20261217045817",
+  "pre_edit_plan_revision": 1271,
+  "pre_edit_at_utc": "2026-12-17T04:58:17+00:00",
+  "pre_edit_event_sequence": 4558,
+  "pre_edit_task_id": "TASK-261",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task260_system_release.py",
-    ".idea-to-code/continuous-hardening/artifacts/task260_release_codec.py",
+    ".idea-to-code/continuous-hardening/artifacts/task261-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task261-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task261-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task261-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task261-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task261-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task261-image-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task261-image-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task261-release-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task261-release-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task261-release-isolation.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task261-release-isolation.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task261_release_isolation.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1267-20261217043924",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1267-20261217043924",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1271-20261217045742",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1271-20261217045742",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -28751,6 +28831,34 @@
       "plan_revision": 1267,
       "event_sequence": 4544,
       "at_utc": "2026-12-17T04:43:07+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1271-20261217045817",
+      "task_id": "TASK-261",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task261-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task261-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task261-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task261-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-release-isolation.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-release-isolation.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task261_release_isolation.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1271-20261217045742",
+      "exploration_output_id": "continuous-hardening-explore-r1271-20261217045742",
+      "visible_output_id": "continuous-hardening-visible-r1271-20261217045814",
+      "plan_revision": 1271,
+      "event_sequence": 4558,
+      "at_utc": "2026-12-17T04:58:17+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -37379,6 +37487,33 @@
       "exploration_output_id": "continuous-hardening-explore-r1267-20261217043924",
       "event_sequence": 4543,
       "acquired_at_utc": "2026-12-17T04:43:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1271-20261217045815",
+      "owner": "agent",
+      "task_id": "TASK-261",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task261-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task261-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task261-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task261-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-release-isolation.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task261-release-isolation.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task261_release_isolation.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1271,
+      "ready_task_output_id": "continuous-hardening-r1271-20261217045742",
+      "exploration_output_id": "continuous-hardening-explore-r1271-20261217045742",
+      "event_sequence": 4557,
+      "acquired_at_utc": "2026-12-17T04:58:15+00:00"
     }
   ],
   "delegation_records": [
@@ -39297,6 +39432,16 @@
       "plan_revision": 1264,
       "event_sequence": 4536,
       "recorded_at_utc": "2026-12-17T04:39:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1267-20261217045734",
+      "classification": "new-related-scope",
+      "summary": "TASK261 release-leaf restricted-token source/build prerequisite",
+      "rationale": "REQ256 explicitly leaves restricted release-leaf isolation subsequent. Read actual release Nt-relative path/access/sharing, actor12 path denials/two held-image denials, image token lifetime and260 actual receipts. Full-path denial could be an ancestor result; selected held-parent System positive/restricted counterpart has no new IPC or privileges. Microsoft restricted tokens/CreateRestrictedToken/TokenRestrictedSids confirms two independent access checks.",
+      "action": "MB4 restricted-token release-leaf isolation prerequisite explicitly deferred by REQ256: build a new inactive dedicated QA fixture, retaining all20 accepted260 outcomes and frozen51/product26. Use the original System-held store directory HANDLE to Nt-open fixed release leaf for READ_DATA, WRITE_DATA, WRITE_DAC and DELETE, each plus READ_ATTRIBUTES/SYNCHRONIZE. Four primary-System positive opens must verify original release ID and explicitly close; then restrict that same System token with exactly World as restricting SID and DISABLE_MAX_PRIVILEGE, duplicate to impersonation and verify actual current thread token userSYSTEM/restrictingSID/privileges. Four identical held-parent leaf opens require exact STATUS_ACCESS_DENIED/error5/null output, with separate preowned slots/IO_STATUS_BLOCKs and known no-handle receipts. No ReadFile/WriteFile/delete/ACL change is performed by these opens. This proves a restricted-System-token leaf gate, not ordinary account-user identity or a production service policy. Exact no-thread before/after and one RevertToSelf before control I/O/known token closes; any uncertain thread/output/close blocks proof/cleanup and preserves parent scope. New service261/t261-store-/protectedQA261 identifiers only. Extend unchanged1736-byte proof with28DWORD/112-byte isolation tail to1848/version9; actor checks all old fields plus four native outcomes/IDs/token/retirement counters. Strict pinned build/static CRT/W4WX/C++20/QA-onlyO1 and262144/image cap remain; product sources/compiler/SDK unchanged. This task accepts source/build only; actual System/current runtime/outer Jobs/pins and independent raw decoding remain next262. No remote activation or oldcohort rebind.",
+      "plan_revision": 1267,
+      "event_sequence": 4550,
+      "recorded_at_utc": "2026-12-17T04:57:34+00:00"
     }
   ],
   "scope_override_records": [
@@ -40212,7 +40357,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1267-20261217044300",
+  "visible_output_id": "continuous-hardening-visible-r1271-20261217045814",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -44455,6 +44600,20 @@
       "at_utc": "2026-12-17T04:43:00+00:00",
       "assistant_body_sha256": "bab87d2e72095cd6eb97d9e6e8600349d41dcfdfc2540cb41e2e85ee5b98d8d2",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1271-20261217045814",
+      "task_id": "TASK-261",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1271-20261217045742",
+      "exploration_output_id": "continuous-hardening-explore-r1271-20261217045742",
+      "plan_revision": 1271,
+      "event_sequence": 4556,
+      "at_utc": "2026-12-17T04:58:14+00:00",
+      "assistant_body_sha256": "db1819ba0dfc16fad3199c6b14d8e3bf1458e1300bed1f22d778d9fed1ea83ce",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -44762,9 +44921,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T04:39:21+00:00",
-  "master_backlog_plan_revision": 1267,
-  "master_backlog_event_sequence": 4537,
+  "master_backlog_synced_at_utc": "2026-12-17T04:57:40+00:00",
+  "master_backlog_plan_revision": 1271,
+  "master_backlog_event_sequence": 4551,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -48088,6 +48247,28 @@
         "REQ-256"
       ],
       "plan_revision": 1267
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:57:35+00:00",
+      "id": "D-261-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "MB4 restricted-token release-leaf isolation prerequisite explicitly deferred by REQ256: build a new inactive dedicated QA fixture, retaining all20 accepted260 outcomes and frozen51/product26. Use the original System-held store directory HANDLE to Nt-open fixed release leaf for READ_DATA, WRITE_DATA, WRITE_DAC and DELETE, each plus READ_ATTRIBUTES/SYNCHRONIZE. Four primary-System positive opens must verify original release ID and explicitly close; then restrict that same System token with exactly World as restricting SID and DISABLE_MAX_PRIVILEGE, duplicate to impersonation and verify actual current thread token userSYSTEM/restrictingSID/privileges. Four identical held-parent leaf opens require exact STATUS_ACCESS_DENIED/error5/null output, with separate preowned slots/IO_STATUS_BLOCKs and known no-handle receipts. No ReadFile/WriteFile/delete/ACL change is performed by these opens. This proves a restricted-System-token leaf gate, not ordinary account-user identity or a production service policy. Exact no-thread before/after and one RevertToSelf before control I/O/known token closes; any uncertain thread/output/close blocks proof/cleanup and preserves parent scope. New service261/t261-store-/protectedQA261 identifiers only. Extend unchanged1736-byte proof with28DWORD/112-byte isolation tail to1848/version9; actor checks all old fields plus four native outcomes/IDs/token/retirement counters. Strict pinned build/static CRT/W4WX/C++20/QA-onlyO1 and262144/image cap remain; product sources/compiler/SDK unchanged. This task accepts source/build only; actual System/current runtime/outer Jobs/pins and independent raw decoding remain next262. No remote activation or oldcohort rebind. Primary sources: https://learn.microsoft.com/en-us/windows/win32/SecAuthZ/restricted-tokens and https://learn.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-createrestrictedtoken and https://learn.microsoft.com/en-us/windows/win32/api/winnt/ne-winnt-token_information_class. No WRITE_RESTRICTED/SANDBOX_INERT flags. Restricting World is absent from strict leaf grants; System remains normal user and is explicitly disclosed. This avoids transferring a privileged directory handle into the ordinary actor or changing live ACLs. Existing14 actor denials remain historical directory/image coverage and are not renamed release-leaf evidence.",
+      "covers": [
+        "REQ-257"
+      ],
+      "plan_revision": 1268
+    },
+    {
+      "timestamp_utc": "2026-12-17T05:09:06+00:00",
+      "id": "I-261-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: full-path refusal can stop at ancestors; use original held-parent primary controls and explicit restricting-World System token with disclosed identity boundary. C4324 caught padded alignas State under W4WX; a natural typed union fixes alignment without suppression. Review found final SCM status could otherwise run after uncertain new isolation thread; add explicit guard before acceptance, preserve middle successful build/receipt and use separate exclusive final task261-isolation-build.json, not rewriting old receipt. New source executes no remote tests. Normalized inherited-source comparison needs explicit LF and assume-filename to preserve main-include sorting; exact build-byte review stays separate. No skill-rule change justified.",
+      "covers": [
+        "REQ-257"
+      ],
+      "plan_revision": 1271
     }
   ],
   "pending_plan_update_sections": [],
@@ -48625,8 +48806,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "b815fdd591c7760cfd5a45344c7eb67d5b43e221bb3c88ff97629659b4fa5244",
-  "ready_task_output_plan_fingerprint": "b815fdd591c7760cfd5a45344c7eb67d5b43e221bb3c88ff97629659b4fa5244",
+  "exploration_output_plan_fingerprint": "dee55659347fb385ad6c6be4d700b8776492bb20708e1918d174ff2e5616331b",
+  "ready_task_output_plan_fingerprint": "dee55659347fb385ad6c6be4d700b8776492bb20708e1918d174ff2e5616331b",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
