@@ -1811,3 +1811,81 @@ current native identity, child/Job/SCM retirement, guards and raw receipts must 
 observed in a fresh authorized cohort. No new SYSTEM/service/network/runtime
 installation or full client acceptance occurs in this source/build checkpoint.
 Evidence: build/task258-plan/review.json and the immutable private build records.
+
+## TASK259: current backup ordinary Jobs and runtime retention
+
+Actual task259-preflight-530c17b9805a passes the current-backup process component.
+The existing explicit TASK78 Python3.13.17 runtime is reused after current token/
+profile, private-directory,34-file hash and marker/archive checks; no bootstrap or
+PATH fallback occurs. Seven current process-support modules are staged, including
+private_storage's actual key_process signal-guard dependency. This is a current
+source subset, not an installed96 SDK or a new immutable seed-launch guarantee.
+The trusted QA seed uses the explicit verified historical Python path; its pins
+protect its owned children and do not retroactively establish immutable seed load.
+
+Three original NativeWindowsProcess Jobs execute exact Python --version (0),
+actor with no argument (87), and storage --invalid (87). Both malformed native
+commands return before their service entry; no System/SCM/network/VPN fixture is
+activated. Each has actual EOF and unchanged runtime/source pins through closure.
+Independent QueryInformationJobObject calls on each still-owned Job HANDLE return
+success1/error0/exact48 bytes, total2/active0/terminated0. Each total matches the
+original leader plus one member tracked through its original completion port;
+its cause is unassigned. The SDK closes those original wait-only member handles,
+process/Job/port/stream/auxiliary resources before any pin is closed. This is not
+saved-PID adoption. Do not replace member reconciliation with an assumed total1.
+
+The SDK job_empty_before_close field means natural leader exit0 plus emptiness;
+it remains true for the version case and false for both expected87 cases. It is
+not rewritten to make a test pass. Separate raw kernel accounting proves actual
+emptiness before close for all three; the existing SDK close then proves final
+retirement. The exact source7 origins and all53 file/ancestor pins are observed.
+Every one of53 pin closes has a directly preceding snapshot of all three retired
+original graphs and a successful close receipt. The original run/other four RPC
+coordinators all exit0 with channels closed; the original local coordinator also
+exits0 with stdout/stderr closed. Independent raw review verifies118 sequential
+events/62502 bytes and exact result readback. The82 selected historical hashes
+(34 runtime,3 marker/archives,45 old source inputs) match in all four guard phases.
+Minimum observed freeC13673619456 bytes exceeds the original256MiB admission.
+Staged input payload509235 bytes is below1MiB; this is an input byte bound, not a
+physical disk allocation claim. Child phases retain5s each/30s aggregate checks;
+cleanup is observed separately under the40s outer run-channel bound. No arbitrary
+kernel/filesystem-stall or full performance/security guarantee is established.
+
+All first failures remain in their own immutable sources/contexts/raw receipts:
+
+- bdc5a2101feb: shell command-length rejection before PowerShell, original exit1;
+  later read-only stage absence and runtime/marker/archive equality verified.
+- 64fd457cab2e: custom ReadToEnd bootstrap times out20s; original channel has no
+  exit result. Read-only diagnosis observes no stage and one matching PowerShell
+  peer. This remains UNKNOWN; no saved PID was adopted, killed or declared retired.
+  Its fixed script can stage only its own private namespace and received no native
+  execution command. Preserve its possible late-writer scope and all evidence.
+- 2542d6c60595: accepted historical ReadLine framing, but missing param binding;
+  original exit1 before any stage creation. The actual ParamBlock is now checked.
+- 6c05cb4a1608: preflight/stage/ready0, then omitted dynamic key_process import;
+  original Python1 before token-owner acquisition/pinning/native Job creation.
+  Replanning changes exact origins6 to7 and pins52 to53; no limit is widened.
+- aaf8ad5e9149: actual version0 and actor87 close, then the QA oracle wrongly
+  requires the natural-zero flag for87. Exact9-event/2467-byte log is retained;
+  no explicit53 pin-close receipts are invented after the observed seed exit1.
+- 9325d27cd2d6: independent raw Job query reveals total2, contradicting a QA total1
+  assumption. The native failure-close is known; zero explicit pin closes remain.
+  Automatic raw readback and failure-post0 retain unchanged82 selected hashes.
+
+The transport repair reuses the byte-exact accepted78 bounded ReadLine bootstrap
+with InputFormatText/OutputFormatText and its original131072-byte frame cap.
+Small metadata/code frames admit new directories; exclusive SFTP x+ uploads are
+then hash/readback/Flush(true) checked. All commands, output4096/32768/8192 caps,
+original handles and namespace boundaries stay explicit. Missing API evidence
+never becomes a success. The product SDK and native51 sources are unchanged.
+
+One local text-rendering snapshot used CRLF while the actual remote runner input
+was LF. Neither file is rewritten. A separate read-only SFTP download actual-runner.py
+matches the original input SHA and manifest exactly; the local rendering remains
+identified as a rendering. Native/frame/module inputs and frozen bytes are exact.
+Ruff/format and independent raw/source review pass. Review is same-agent, with no
+claim of independent personnel or full product acceptance. GitHub connector CI
+status could not be read because that connector is not connected; local evidence
+does not establish remote CI results. Actual SYSTEM twentycase/SCM/wholegraph,
+installer/runtime integration, recovery and full client remain pending. Older
+UNKNOWN scopes, including the new64fd bootstrap, must not be adopted or cleared.

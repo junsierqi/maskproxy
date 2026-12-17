@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Terminal-negative fixture source built; fresh current-backup native graph next
-- Next gate: REQ256 remains partial until fresh actual SYSTEM twentycase and wholegraph acceptance
+- Current focus: Current backup ordinary execution accepted; fresh System twentycase wholegraph next
+- Next gate: REQ256 partial until new actual System twentycase and wholegraph evidence
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned requirements and acceptance matrix for TASK-258 REQ-256 terminal permission-negative QA source and strict local build. Same-agent execution/review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract use inspected256 release/probe/actor/wire and actual257 native raw evidence. Eleven private inputs/two docs, no product51 edits. All twenty expected rows retained, child before damage, case14 last, exact own-post predelete comparison, separate bounded SD archive and version8 wire. Actual SYSTEM/current runtime pins/wholegraph are deferred, never substituted by build/model success. | REQ-256 |
-| Implementer | Implemented TASK-258 REQ-256 eleven private QA inputs and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1257-20261217032203 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1257-20261217032238. Terminal case14 after baseline/independent child and other cases; no descriptor restoration. Original-ID/own-post predelete checks, explicit open owners until delete preparation, separate bounded SD archive version2/88-byte headers and proof version8/1736. Product51 unchanged. Two immutable build cohorts retained; no native execution. | REQ-256 |
-| Validator | Validated TASK-258 REQ-256 source-only strict pinned MSVC143-14.36.32532/SDK22621 C++20 W4WX static build task258-native-d9rvg5zo: actor171008/tool253952 under original262144 cap, product26/51 exact, four QA-only O1 and thirteen unchanged product units. Exact input/image hashes and old successful build retained. Inherited child/image/data variants/DPAPI and all expected errors match except QA namespace. Ordering and deletion-owner checks reviewed. fixture-only five independent codec model methods/109 negative mutations pass including recomputed digest with malformed descriptor/wrong exact SID. Ruff/format and native clang-format pass. Current decoder-only changes leave executed build/frozen/require/sha AST exact. Existing backup34/marker/archives exact readonly; no current runtime execution, System/SCM/wholegraph/fullclient acceptance claimed. | REQ-256 |
-| Reviewer | Reviewed TASK-258 REQ-256 Implementation Quality Contract in same-agent review. User-intent fit is rigorous acceptance repair, no new product feature. Thirteen scoped QA/docs paths, no product51/old256/257/UNKNOWN mutation. Obvious better alternative: terminal isolated permission-negative after all successful/independent reads is simpler than a restoration framework or weakening strict controls. Counterexamples retain every old error, exact service SID, malformed archive, original-ID and unchanged own-post comparisons. Model/build strength is explicitly source/codec only. Actual Windows SYSTEM results, original current runtime pins/Jobs/SCM/guards and full client remain unverified. No arbitrary-error pass, cap increase, fake closure or retrospective256 success. | REQ-256 |
+| Planner | Replanned requirements and acceptance matrix for TASK-259 REQ-256 after actual dependency refusal6c05. Same-agent execution/review. Controlled Exploration and Implementation Quality Contract now include inspected private_storage._security_resource and key_process.defer_worker_interrupt: seven current modules, ten staged inputs and53 pins; all time/output/disk/security limits unchanged. Trusted seed boundary explicit. Exact78 framing and SFTP/guard phases already observed0; no native Jobs yet. Preserve failed cohorts/64fd UNKNOWN; new READY required before script edits. No new product requirement, permission fallback or weakened origins. | REQ-256 |
+| Implementer | Implemented TASK-259 REQ-256 one private coordinator and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1264-20261217040358 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1264-20261217040448. Actual78 bounded framing, exclusive new staging/SFTP readback, seven current source modules, explicit historical Python34, original53 runtime/source/ancestor pins and three ordinary native Jobs. Independent raw48-byte kernel accounting and original completion-port member reconciliation before close; natural-zero flag preserved, no product source changes. All failed sources/contexts and64fd UNKNOWN retained. | REQ-256 |
+| Validator | Validated TASK-259 REQ-256 fixture-only actual task259-preflight-530c17b9805a on backup30.10: Python3.13.17/version0, actor87, storage87 with EOF and original Job/member/handle/port/stream retirement. Each raw QueryInformationJobObject1/error0/48bytes reports total2/active0/terminated0 matching original leader plus tracked1 member. Natural-zero flag true only for0. Before each53 pin closes, all3 original graphs are retired;118 events62502bytes/result exact independent readback. Five original RPCs0/closed and original local Node0/stdio closed;82 selected guards match4 phases. Payload509235 below1MiB/minfree13673619456 above256MiB; child-phase5s/30s and outer40s boundaries disclosed. source-only current7/frozen51/desktopbaseline/258 images/Ruff/format exact. Exact remote LF runner SHA verified separately from retained local CRLF rendering. No System/SCM/full256 or immutable seed claim; six failures and64fd UNKNOWN preserved. | REQ-256 |
+| Reviewer | Reviewed TASK-259 REQ-256 Implementation Quality Contract in same-agent review. Scope and user-intent fit: necessary current execution prerequisite, no invented product feature or changed SDK. Actual kernel bytes plus original owner graph receipts support all53 closes; codec/source facts are not substituted for actual Jobs. Counterexamples: nonzero87 is not natural-zero, extra members cannot be ignored, closed local SSH channel is not remote retirement, rendered text is not frozen input. Obvious better alternative: use existing78 framing and current minimal seven-module dependency closure rather than a new launcher or bootstrap. Keep seed trust, child-phase versus cleanup timing, payload versus physical allocation, unverified CI/System/installer/fullclient and64fd UNKNOWN explicit. No policy/cap relaxation, saved-PID adoption, false old success or silent failure cleanup. | REQ-256 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -24157,5 +24157,160 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T03:39:40+00:00 - checkpoint
 
 - Detail: TASK258 terminal permission-negative source and build; parent256 partial: New QA terminal-negative source, version8 proof and full native SD archive reader, two docs; frozen product unchanged; verified: source-only strict pinned build actor171008/tool253952, source51/compiled26/history exact, inherited cases and expected errors unchanged, QA-only O1/format/Ruff/diff checks. fixture-only five codec model methods/109 negative checks pass. Both original build cohorts preserved; current decoder-only edits retain executed build AST. Backup readonly34/marker/archives exact. No new native System/cohort/runtime execution; REQ256 not accepted.; gate: partial
+- Covers: REQ-256
+
+### 2026-12-17T03:43:24+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1257-20261217034324: new-related-scope TASK259 current-backup ordinary process and runtime-pin preflight
+
+### 2026-12-17T03:43:25+00:00 - record-D
+
+- Detail: D-259-1: Current-backup execution preflight for partial REQ256: use the existing explicit TASK78 Python3.13.17/34-file runtime at its historical root after exact marker/archive/hash/ACL/token-profile checks, not a bootstrap or PATH fallback. Create one fresh private t259-preflight directory with exact258 actor/tool and six current SDK process-support modules plus a fixed runner, bounded staging<=1MiB and freeC>=256MiB. The trusted QA seed is launched by an explicit verified Python path, not claimed as an immutable loader/bootstrap guarantee. Before its children, retain original runtime/source/binary/ancestor pins and verify loaded origins. Run three actual original NativeWindowsProcess Jobs: exact Python --version exit0, actor with missing argument exit87, storage --invalid exit87. Neither native command reaches a service entry or System fixture. Bound each5s/output4096 and total30s; persist raw results before assertions. Require original leader exit/EOF, whole Job empty/closed and native handle retirement before every pin.close, with explicit receipts and final marker/runtime/old-source preservation. No new service/System/network/VPN execution, old PID adoption, old context mutation, installed96 claim or full256 acceptance. Fresh System wholegraph follows only after this current execution component is verified. Same-agent scope. A seed Python startup is trusted within the explicit QA host boundary; file pins in that coordinator prove retention for its owned children, not retroactive immutable loading of the seed. All three commands are fixed, no arbitrary relay/command or credential arguments. Authentication stays stdin/in memory; known-host rejection required. On any unknown original resource closure preserve the cohort and state, never adopt a saved PID or silently retry.
+- Covers: REQ-256
+
+### 2026-12-17T03:43:29+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T03:45:19+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T03:45:20+00:00 - role-planner
+
+- Detail: Planned requirements and acceptance matrix for TASK-259 REQ-256 current backup execution preflight. Same-agent execution and review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract use actual current process/pin/private-path/pipe code, exact historical78 runtime34 and258 images. Fixed three ordinary Jobs, bounds5s/output4096/total30s/disk1MiB/free256MiB, original whole Job retirement before every pin close. Trusted seed startup boundary and no System/SCM/full256 acceptance are explicit. Reworded numeric inequalities to avoid placeholder parser, without changing limits.
+- Covers: REQ-256
+
+### 2026-12-17T03:45:22+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1261-20261217034522
+
+### 2026-12-17T03:45:24+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-259; ready_output=continuous-hardening-r1261-20261217034522
+
+### 2026-12-17T03:46:15+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1261-20261217034615 for TASK-259
+
+### 2026-12-17T03:46:16+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1261-20261217034616: agent owns TASK-259
+
+### 2026-12-17T03:46:18+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1261-20261217034617 for TASK-259
+
+### 2026-12-17T03:52:59+00:00 - record-F
+
+- Detail: F-259-1: First actual ordinary preflight task259-preflight-bdc5a2101feb failed before PowerShell execution: original stage channel exit1/closed, stdout0, stderr The command line is too long. Original local Node child exit1/signalNone/stdio close observed. No native actor/runtime Job started; PS stage code did not execute. Source-only checked CreateProcess32768 but SSH invokes a narrower shell command boundary; preserve raw/coordinator/source/context. Controlled repair uses fixed short bootstrap and trusted static script plus base64-only data via stdin, same file/time/output limits and no credentials in arguments. Before fresh attempt check exact failed stage absence and old selected hashes; never rebind failed cohort.
+- Covers: REQ-256
+
+### 2026-12-17T03:57:25+00:00 - record-F
+
+- Detail: F-259-2: Second ordinary preflight task259-preflight-64fd457cab2e: stage input timeout20s, original channel closed with exitNone/no output. Original local Node child exit1/signalNone/stdio close observed and saved. Fresh read-only coordinator exits0: exact stage absent, one WMI peer matches the original short ReadToEnd bootstrap. No process/Job adoption or kill; preserve peer/cohort as UNKNOWN, no retirement inferred. No Python/native Job command was issued. Earlier custom bootstrap missed the actual78 framed ReadLine/InputFormatText method; inspect ps_rpc now. Controlled repair reuses its original131072 frame bound with small metadata/code and exclusive SFTP uploads into a separately admitted new stage, no limit increase or old rebind. Known old script can only stage its fixed private64fd path, not invoke service/System; preserve late-writer scope explicitly.
+- Covers: REQ-256
+
+### 2026-12-17T04:00:07+00:00 - record-D
+
+- Detail: D-259-2: Controlled TASK259 repair after bounded second failure: exact historical78 bootstrap byte comparison passes, using ReadLine with InputFormatText/OutputFormatText and original131072 frame cap. Large file bodies move to exclusive SFTP x+ creation only after new private directory admission, followed by exact hash/readback and Flush(true) verification; raw staging remains below1MiB. Short command stays below8191. Old64fd bootstrap peer remains UNKNOWN (readonly snapshot one peer/no stage), cannot be adopted/killed/cleared; its fixed script can only create its distinct private stage, no native/System command was sent. All new work uses a new UUID namespace. Keep old source/raw/node close and readonly receipts. Three native commands/pin ordering/current source and all output/time limits remain unchanged; no product or security-limit relaxation.
+- Covers: REQ-256
+
+### 2026-12-17T04:01:17+00:00 - record-F
+
+- Detail: F-259-3: Third fresh preflight task259-preflight-2542d6c60595: original framed stage exits1/channelclosed, input-ready/input-received prove accepted78 framing works. Script failed at first d.context read because param(d) was absent; the source insertion matched pre-Ruff quote style and did not apply. Failure occurs before private stage creation/native launch. Original Node exit1/stdio close observed; raw source/frame/stderr retained. Add explicit param binding and local ParamBlock check, then a read-only current-context phase before any new stage. No assertion/limit relaxation, no old cohort retry;64fd peer remains UNKNOWN.
+- Covers: REQ-256
+
+### 2026-12-17T04:03:51+00:00 - record-F
+
+- Detail: F-259-4: Fresh task259-preflight-6c05cb4a1608: actual framed preflight/stage/ready coordinators all exit0/closed, exact guards and exclusive uploads accepted; Python run exits1/closed before native Job creation. WindowsSecurity enters private_storage._security_resource, whose dynamic import key_process.defer_worker_interrupt was omitted. Failure occurs before token owner acquisition, source/runtime pin list or NativeWindowsProcess construction. Original Node exit1/stdio close observed; raw ready/run logs/source preserved. This is a QA dependency-closure error, not product/security failure. Inspect full _security_resource/WindowsSecurity/key_process imports; seven current modules required, no cryptography/provider worker used. Replan exact origins7/staged10/pins53 without relaxing output/time/disk limits. Preserve64fd peer UNKNOWN and all failed stages.
+- Covers: REQ-256
+
+### 2026-12-17T04:03:55+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T04:03:57+00:00 - role-planner
+
+- Detail: Replanned requirements and acceptance matrix for TASK-259 REQ-256 after actual dependency refusal6c05. Same-agent execution/review. Controlled Exploration and Implementation Quality Contract now include inspected private_storage._security_resource and key_process.defer_worker_interrupt: seven current modules, ten staged inputs and53 pins; all time/output/disk/security limits unchanged. Trusted seed boundary explicit. Exact78 framing and SFTP/guard phases already observed0; no native Jobs yet. Preserve failed cohorts/64fd UNKNOWN; new READY required before script edits. No new product requirement, permission fallback or weakened origins.
+- Covers: REQ-256
+
+### 2026-12-17T04:03:58+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1264-20261217040358
+
+### 2026-12-17T04:04:00+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-259; ready_output=continuous-hardening-r1264-20261217040358
+
+### 2026-12-17T04:04:45+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1264-20261217040445 for TASK-259
+
+### 2026-12-17T04:04:47+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1264-20261217040447: agent owns TASK-259
+
+### 2026-12-17T04:04:48+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1264-20261217040448 for TASK-259
+
+### 2026-12-17T04:11:07+00:00 - record-F
+
+- Detail: F-259-5: Fresh task259-preflight-aaf8ad5e9149: framed preflight/stage/ready all0; current seven-module Python3.13.17 holds53 pins. Actual version Job0/EOF closes, actual actor argument Job87/EOF also closes with closed/exit_confirmed/job_drained true and no native resources, but job_empty_before_close=false. QA then asserts and leaves zero explicit pin-close receipts; original seed run exit1/closed and local Node exit1/stdio close observed. Downloaded exact9-event/2467-byte log and result via read-only SFTP, SHA matches stdout. Source _drain_job only sets natural flag for exit0; using it for expected87 was a validation-oracle error, not product failure. No storage Job or System was started. Preserve allfailed evidence, no old rebind.
+- Covers: REQ-256
+
+### 2026-12-17T04:11:08+00:00 - record-D
+
+- Detail: D-259-3: Controlled oracle repair: keep product helper and expected87 unchanged. Before each original Job.close call, perform an independent QueryInformationJobObject basic-accounting read through its still-owned Job HANDLE, archive actual return/error/length/raw48bytes and require total1/active0/terminated0. Combine this observed pre-close empty state with original closed/drained/native-handle receipts before any pin.close. Preserve the helper natural-zero flag as observed (false for87), never rewrite it or infer emptiness solely from it. Same wholegraph requirement, stronger raw kernel evidence, same output/time/disk/security limits. No requirement change, SDK modification or skip.
+- Covers: REQ-256
+
+### 2026-12-17T04:16:32+00:00 - record-F
+
+- Detail: F-259-6: Fresh task259-preflight-9325d27cd2d6: actual version exits0/EOF; independent original Job QueryInformationJobObject returns1/length48/error0/active0/terminated0 but total2. Hardcoded QA total1 assertion fails. Original native failure-close returns closed/drained/natural-zero true and all native resources retired; zero explicit53 pin closes preserved, seed/local coordinator1 and all channels closed. Automatic raw event/result download and failure-post0 prove82 selected guards unchanged. Extra member cause unassigned. Read _track_pending/_pump_job/_drain_job and historical228/229 transient member evidence: original completion-port tracker accounts actual children, so QA must reconcile raw total to original leader plus observed tracked members, not assume one process.
+- Covers: REQ-256
+
+### 2026-12-17T04:16:33+00:00 - record-D
+
+- Detail: D-259-4: Correct the validation oracle without weakening whole-Job acceptance: pump the original owned completion port, archive raw48-byte independent Job accounting and actual observed_children count, require total equals the original leader plus tracked child notifications, active0 and terminated0. Wait only within the existing per-case5s deadline; persist first/final samples, no extra timeout or ignored peers. Keep SDK original member HANDLE retirement and native close checks; do not alter product limits or natural-zero flag. Original SDK retains its64 member-handle bound. All failed cohorts and64fd bootstrap UNKNOWN remain protected; fresh namespace only.
+- Covers: REQ-256
+
+### 2026-12-17T04:24:58+00:00 - record-I
+
+- Detail: I-259-1: Learning: use the actually inspected78 framed transport before remote work; command-line32768 and custom ReadToEnd assumptions caused two failures and64fd UNKNOWN. Inspect dynamic imports reached by constructors, not only top-level imports: private_storage requires key_process signal guard. Keep negative exits87 distinct from the SDK natural-zero flag; independent raw Job accounting must reconcile actual tracked members rather than assume total1. Seven fresh cohorts preserve every outcome; only530c17b9805a completes current scoped execution. Local write_text rendered runner CRLF; separate exact remote LF download verifies actual input SHA without rewriting either frozen file. No skill change or product-policy modification.
+- Covers: REQ-256
+
+### 2026-12-17T04:24:59+00:00 - role-implementer
+
+- Detail: Implemented TASK-259 REQ-256 one private coordinator and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1264-20261217040358 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1264-20261217040448. Actual78 bounded framing, exclusive new staging/SFTP readback, seven current source modules, explicit historical Python34, original53 runtime/source/ancestor pins and three ordinary native Jobs. Independent raw48-byte kernel accounting and original completion-port member reconciliation before close; natural-zero flag preserved, no product source changes. All failed sources/contexts and64fd UNKNOWN retained.
+- Covers: REQ-256
+
+### 2026-12-17T04:25:00+00:00 - role-validator
+
+- Detail: Validated TASK-259 REQ-256 fixture-only actual task259-preflight-530c17b9805a on backup30.10: Python3.13.17/version0, actor87, storage87 with EOF and original Job/member/handle/port/stream retirement. Each raw QueryInformationJobObject1/error0/48bytes reports total2/active0/terminated0 matching original leader plus tracked1 member. Natural-zero flag true only for0. Before each53 pin closes, all3 original graphs are retired;118 events62502bytes/result exact independent readback. Five original RPCs0/closed and original local Node0/stdio closed;82 selected guards match4 phases. Payload509235 below1MiB/minfree13673619456 above256MiB; child-phase5s/30s and outer40s boundaries disclosed. source-only current7/frozen51/desktopbaseline/258 images/Ruff/format exact. Exact remote LF runner SHA verified separately from retained local CRLF rendering. No System/SCM/full256 or immutable seed claim; six failures and64fd UNKNOWN preserved.
+- Covers: REQ-256
+
+### 2026-12-17T04:25:01+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-259 REQ-256 Implementation Quality Contract in same-agent review. Scope and user-intent fit: necessary current execution prerequisite, no invented product feature or changed SDK. Actual kernel bytes plus original owner graph receipts support all53 closes; codec/source facts are not substituted for actual Jobs. Counterexamples: nonzero87 is not natural-zero, extra members cannot be ignored, closed local SSH channel is not remote retirement, rendered text is not frozen input. Obvious better alternative: use existing78 framing and current minimal seven-module dependency closure rather than a new launcher or bootstrap. Keep seed trust, child-phase versus cleanup timing, payload versus physical allocation, unverified CI/System/installer/fullclient and64fd UNKNOWN explicit. No policy/cap relaxation, saved-PID adoption, false old success or silent failure cleanup.
+- Covers: REQ-256
+
+## TASK259 current backup ordinary original Jobs accepted; parent256 partial (gate: partial)
+
+- Timestamp: 2026-12-17T04:25:01+00:00
+- Delivered: Explicit current backup process-support context and actual three ordinary Jobs with independent kernel membership accounting and53 original pin-close receipts; two docs
+- Verified: fixture-only actual530c17b9805a original RPCs0/closed/localNode0/stdio closed; Jobs0/87/87 EOF, raw48 total2/active0/terminated0 matches tracked1 child each, all native resources retired before53 pin closes. Independent118events62502bytes/exact remote runner/result/SHA,82 guards unchanged, payload509235/minfree13673619456. source-only seven current modules/frozen51/old258/Desktop baseline/Ruff/format/diff checks pass. No System/full256 acceptance; all six failures and64fd UNKNOWN retained.
+- Next: Develop fresh actual System twentycase coordinator using immutable258 actor/tool and current accepted backup process/pin context. Read exact258 native service protocol and source/wire/SD/input readers before READY. Fixed new t258-store UUID namespace, trusted root/SID/image admission, original actor/SCM/System child/whole Jobs and exact archives/guards before all pins close. Never reuse failed/accepted old cohorts or adopt64fd/older UNKNOWN. Stage reviewed docs-ledger commit and authorized GitHub push now, then continue MB4 and remaining master requirements.
+- Covers: REQ-256
+
+### Verification - TASK259 current backup ordinary original Jobs accepted; parent256 partial (gate: partial)
+
+- Timestamp: 2026-12-17T04:25:01+00:00
+- Verified: fixture-only actual530c17b9805a original RPCs0/closed/localNode0/stdio closed; Jobs0/87/87 EOF, raw48 total2/active0/terminated0 matches tracked1 child each, all native resources retired before53 pin closes. Independent118events62502bytes/exact remote runner/result/SHA,82 guards unchanged, payload509235/minfree13673619456. source-only seven current modules/frozen51/old258/Desktop baseline/Ruff/format/diff checks pass. No System/full256 acceptance; all six failures and64fd UNKNOWN retained.
+- Covers: REQ-256
+
+### 2026-12-17T04:25:02+00:00 - checkpoint
+
+- Detail: TASK259 current backup ordinary original Jobs accepted; parent256 partial: Explicit current backup process-support context and actual three ordinary Jobs with independent kernel membership accounting and53 original pin-close receipts; two docs; verified: fixture-only actual530c17b9805a original RPCs0/closed/localNode0/stdio closed; Jobs0/87/87 EOF, raw48 total2/active0/terminated0 matches tracked1 child each, all native resources retired before53 pin closes. Independent118events62502bytes/exact remote runner/result/SHA,82 guards unchanged, payload509235/minfree13673619456. source-only seven current modules/frozen51/old258/Desktop baseline/Ruff/format/diff checks pass. No System/full256 acceptance; all six failures and64fd UNKNOWN retained.; gate: partial
 - Covers: REQ-256
 

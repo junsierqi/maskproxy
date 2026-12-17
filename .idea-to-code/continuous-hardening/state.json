@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T03:39:40+00:00",
+  "updated_at_utc": "2026-12-17T04:25:02+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1257-20261217032203",
-  "exploration_output_plan_revision": 1257,
-  "exploration_output_at_utc": "2026-12-17T03:22:03+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1264-20261217040358",
+  "exploration_output_plan_revision": 1264,
+  "exploration_output_at_utc": "2026-12-17T04:03:58+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1257-20261217032203",
-  "ready_task_output_plan_revision": 1257,
-  "ready_task_output_at_utc": "2026-12-17T03:22:03+00:00",
-  "current_focus": "Terminal-negative fixture source built; fresh current-backup native graph next",
-  "next_gate": "REQ256 remains partial until fresh actual SYSTEM twentycase and wholegraph acceptance",
+  "ready_task_output_id": "continuous-hardening-r1264-20261217040358",
+  "ready_task_output_plan_revision": 1264,
+  "ready_task_output_at_utc": "2026-12-17T04:03:58+00:00",
+  "current_focus": "Current backup ordinary execution accepted; fresh System twentycase wholegraph next",
+  "next_gate": "REQ256 partial until new actual System twentycase and wholegraph evidence",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3105,6 +3105,18 @@
       "covers": [
         "REQ-256"
       ]
+    },
+    {
+      "name": "TASK259 current backup ordinary original Jobs accepted; parent256 partial",
+      "timestamp_utc": "2026-12-17T04:25:01+00:00",
+      "event_sequence": 4534,
+      "delivered": "Explicit current backup process-support context and actual three ordinary Jobs with independent kernel membership accounting and53 original pin-close receipts; two docs",
+      "verified": "fixture-only actual530c17b9805a original RPCs0/closed/localNode0/stdio closed; Jobs0/87/87 EOF, raw48 total2/active0/terminated0 matches tracked1 child each, all native resources retired before53 pin closes. Independent118events62502bytes/exact remote runner/result/SHA,82 guards unchanged, payload509235/minfree13673619456. source-only seven current modules/frozen51/old258/Desktop baseline/Ruff/format/diff checks pass. No System/full256 acceptance; all six failures and64fd UNKNOWN retained.",
+      "next": "Develop fresh actual System twentycase coordinator using immutable258 actor/tool and current accepted backup process/pin context. Read exact258 native service protocol and source/wire/SD/input readers before READY. Fixed new t258-store UUID namespace, trusted root/SID/image admission, original actor/SCM/System child/whole Jobs and exact archives/guards before all pins close. Never reuse failed/accepted old cohorts or adopt64fd/older UNKNOWN. Stage reviewed docs-ledger commit and authorized GitHub push now, then continue MB4 and remaining master requirements.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-256"
+      ]
     }
   ],
   "blocks": [
@@ -4896,8 +4908,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1257,
-  "event_sequence": 4512,
+  "plan_revision": 1264,
+  "event_sequence": 4535,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8594,6 +8606,26 @@
           "REQ-256"
         ],
         "plan_revision": 1257
+      },
+      {
+        "timestamp_utc": "2026-12-17T03:45:20+00:00",
+        "event_sequence": 4516,
+        "role": "planner",
+        "evidence": "Planned requirements and acceptance matrix for TASK-259 REQ-256 current backup execution preflight. Same-agent execution and review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract use actual current process/pin/private-path/pipe code, exact historical78 runtime34 and258 images. Fixed three ordinary Jobs, bounds5s/output4096/total30s/disk1MiB/free256MiB, original whole Job retirement before every pin close. Trusted seed startup boundary and no System/SCM/full256 acceptance are explicit. Reworded numeric inequalities to avoid placeholder parser, without changing limits.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1261
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:03:57+00:00",
+        "event_sequence": 4524,
+        "role": "planner",
+        "evidence": "Replanned requirements and acceptance matrix for TASK-259 REQ-256 after actual dependency refusal6c05. Same-agent execution/review. Controlled Exploration and Implementation Quality Contract now include inspected private_storage._security_resource and key_process.defer_worker_interrupt: seven current modules, ten staged inputs and53 pins; all time/output/disk/security limits unchanged. Trusted seed boundary explicit. Exact78 framing and SFTP/guard phases already observed0; no native Jobs yet. Preserve failed cohorts/64fd UNKNOWN; new READY required before script edits. No new product requirement, permission fallback or weakened origins.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1264
       }
     ],
     "implementer": [
@@ -11429,6 +11461,16 @@
           "REQ-256"
         ],
         "plan_revision": 1257
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:24:59+00:00",
+        "event_sequence": 4531,
+        "role": "implementer",
+        "evidence": "Implemented TASK-259 REQ-256 one private coordinator and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1264-20261217040358 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1264-20261217040448. Actual78 bounded framing, exclusive new staging/SFTP readback, seven current source modules, explicit historical Python34, original53 runtime/source/ancestor pins and three ordinary native Jobs. Independent raw48-byte kernel accounting and original completion-port member reconciliation before close; natural-zero flag preserved, no product source changes. All failed sources/contexts and64fd UNKNOWN retained.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1264
       }
     ],
     "validator": [
@@ -14053,6 +14095,16 @@
           "REQ-256"
         ],
         "plan_revision": 1257
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:25:00+00:00",
+        "event_sequence": 4532,
+        "role": "validator",
+        "evidence": "Validated TASK-259 REQ-256 fixture-only actual task259-preflight-530c17b9805a on backup30.10: Python3.13.17/version0, actor87, storage87 with EOF and original Job/member/handle/port/stream retirement. Each raw QueryInformationJobObject1/error0/48bytes reports total2/active0/terminated0 matching original leader plus tracked1 member. Natural-zero flag true only for0. Before each53 pin closes, all3 original graphs are retired;118 events62502bytes/result exact independent readback. Five original RPCs0/closed and original local Node0/stdio closed;82 selected guards match4 phases. Payload509235 below1MiB/minfree13673619456 above256MiB; child-phase5s/30s and outer40s boundaries disclosed. source-only current7/frozen51/desktopbaseline/258 images/Ruff/format exact. Exact remote LF runner SHA verified separately from retained local CRLF rendering. No System/SCM/full256 or immutable seed claim; six failures and64fd UNKNOWN preserved.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1264
       }
     ],
     "reviewer": [
@@ -16667,6 +16719,16 @@
           "REQ-256"
         ],
         "plan_revision": 1257
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:25:00+00:00",
+        "event_sequence": 4533,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-259 REQ-256 Implementation Quality Contract in same-agent review. Scope and user-intent fit: necessary current execution prerequisite, no invented product feature or changed SDK. Actual kernel bytes plus original owner graph receipts support all53 closes; codec/source facts are not substituted for actual Jobs. Counterexamples: nonzero87 is not natural-zero, extra members cannot be ignored, closed local SSH channel is not remote retirement, rendered text is not frozen input. Obvious better alternative: use existing78 framing and current minimal seven-module dependency closure rather than a new launcher or bootstrap. Keep seed trust, child-phase versus cleanup timing, payload versus physical allocation, unverified CI/System/installer/fullclient and64fd UNKNOWN explicit. No policy/cap relaxation, saved-PID adoption, false old success or silent failure cleanup.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1264
       }
     ],
     "closer": []
@@ -16674,33 +16736,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4502,
+  "exploration_output_event_sequence": 4525,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4503,
+  "ready_task_output_event_sequence": 4526,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1193-20261216160948",
-      "timestamp_utc": "2026-12-16T16:09:48+00:00",
-      "plan_revision": 1193,
-      "event_sequence": 4242,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-242"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r1196-20261216163701",
-      "timestamp_utc": "2026-12-16T16:37:01+00:00",
-      "plan_revision": 1196,
-      "event_sequence": 4256,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-243"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1200-20261216171207",
       "timestamp_utc": "2026-12-16T17:12:07+00:00",
@@ -16898,15 +16938,37 @@
         "TASK-258"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1261-20261217034522",
+      "timestamp_utc": "2026-12-17T03:45:22+00:00",
+      "plan_revision": 1261,
+      "event_sequence": 4518,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-259"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1264-20261217040358",
+      "timestamp_utc": "2026-12-17T04:03:58+00:00",
+      "plan_revision": 1264,
+      "event_sequence": 4526,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-259"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-258",
-  "current_task_entered_at_utc": "2026-12-17T03:22:04+00:00",
-  "current_task_event_sequence": 4504,
-  "current_task_ready_output_id": "continuous-hardening-r1257-20261217032203",
+  "current_task_id": "TASK-259",
+  "current_task_entered_at_utc": "2026-12-17T04:04:00+00:00",
+  "current_task_event_sequence": 4527,
+  "current_task_ready_output_id": "continuous-hardening-r1264-20261217040358",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T03:39:40+00:00",
-  "current_task_closure_event_sequence": 4512,
+  "current_task_closed_at_utc": "2026-12-17T04:25:02+00:00",
+  "current_task_closure_event_sequence": 4535,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19527,32 +19589,32 @@
       "event_sequence": 4512,
       "entry_event_sequence": 4504,
       "ready_task_output_id": "continuous-hardening-r1257-20261217032203"
+    },
+    {
+      "task_id": "TASK-259",
+      "status": "partial",
+      "reason": "checkpoint TASK259 current backup ordinary original Jobs accepted; parent256 partial: Explicit current backup process-support context and actual three ordinary Jobs with independent kernel membership accounting and53 original pin-close receipts; two docs",
+      "next": "Develop fresh actual System twentycase coordinator using immutable258 actor/tool and current accepted backup process/pin context. Read exact258 native service protocol and source/wire/SD/input readers before READY. Fixed new t258-store UUID namespace, trusted root/SID/image admission, original actor/SCM/System child/whole Jobs and exact archives/guards before all pins close. Never reuse failed/accepted old cohorts or adopt64fd/older UNKNOWN. Stage reviewed docs-ledger commit and authorized GitHub push now, then continue MB4 and remaining master requirements.",
+      "timestamp_utc": "2026-12-17T04:25:02+00:00",
+      "event_sequence": 4535,
+      "entry_event_sequence": 4527,
+      "ready_task_output_id": "continuous-hardening-r1264-20261217040358"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1257-20261217032238",
-  "pre_edit_plan_revision": 1257,
-  "pre_edit_at_utc": "2026-12-17T03:22:38+00:00",
-  "pre_edit_event_sequence": 4507,
-  "pre_edit_task_id": "TASK-258",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1264-20261217040448",
+  "pre_edit_plan_revision": 1264,
+  "pre_edit_at_utc": "2026-12-17T04:04:48+00:00",
+  "pre_edit_event_sequence": 4530,
+  "pre_edit_task_id": "TASK-259",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task258_terminal_acl.py",
-    ".idea-to-code/continuous-hardening/artifacts/task258-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task258-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task258-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task258-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task258-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task258-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task258-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task258-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task258-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task258-release-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task259_backup_process.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1257-20261217032203",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1257-20261217032203",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1264-20261217040358",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1264-20261217040358",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -28577,6 +28639,38 @@
       "plan_revision": 1257,
       "event_sequence": 4507,
       "at_utc": "2026-12-17T03:22:38+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1261-20261217034617",
+      "task_id": "TASK-259",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task259_backup_process.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1261-20261217034522",
+      "exploration_output_id": "continuous-hardening-explore-r1261-20261217034522",
+      "visible_output_id": "continuous-hardening-visible-r1261-20261217034615",
+      "plan_revision": 1261,
+      "event_sequence": 4522,
+      "at_utc": "2026-12-17T03:46:17+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1264-20261217040448",
+      "task_id": "TASK-259",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task259_backup_process.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1264-20261217040358",
+      "exploration_output_id": "continuous-hardening-explore-r1264-20261217040358",
+      "visible_output_id": "continuous-hardening-visible-r1264-20261217040445",
+      "plan_revision": 1264,
+      "event_sequence": 4530,
+      "at_utc": "2026-12-17T04:04:48+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -37159,6 +37253,36 @@
       "exploration_output_id": "continuous-hardening-explore-r1257-20261217032203",
       "event_sequence": 4506,
       "acquired_at_utc": "2026-12-17T03:22:36+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1261-20261217034616",
+      "owner": "agent",
+      "task_id": "TASK-259",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task259_backup_process.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1261,
+      "ready_task_output_id": "continuous-hardening-r1261-20261217034522",
+      "exploration_output_id": "continuous-hardening-explore-r1261-20261217034522",
+      "event_sequence": 4521,
+      "acquired_at_utc": "2026-12-17T03:46:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1264-20261217040447",
+      "owner": "agent",
+      "task_id": "TASK-259",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task259_backup_process.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1264,
+      "ready_task_output_id": "continuous-hardening-r1264-20261217040358",
+      "exploration_output_id": "continuous-hardening-explore-r1264-20261217040358",
+      "event_sequence": 4529,
+      "acquired_at_utc": "2026-12-17T04:04:47+00:00"
     }
   ],
   "delegation_records": [
@@ -39057,6 +39181,16 @@
       "plan_revision": 1254,
       "event_sequence": 4499,
       "recorded_at_utc": "2026-12-17T03:21:55+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1257-20261217034324",
+      "classification": "new-related-scope",
+      "summary": "TASK259 current-backup ordinary process and runtime-pin preflight",
+      "rationale": "258 source/images are built but no current-backup process graph is verified. Read current PinnedPath, private_directory/WindowsSecurity, NativeWindowsProcess/normal_job_closed and NativeReadPipe; six SDK modules suffice without cryptography or a full installed package. Actual78 runtime34/marker/archive hashes match; old primary paths and approvals cannot be transplanted.",
+      "action": "Current-backup execution preflight for partial REQ256: use the existing explicit TASK78 Python3.13.17/34-file runtime at its historical root after exact marker/archive/hash/ACL/token-profile checks, not a bootstrap or PATH fallback. Create one fresh private t259-preflight directory with exact258 actor/tool and six current SDK process-support modules plus a fixed runner, bounded staging<=1MiB and freeC>=256MiB. The trusted QA seed is launched by an explicit verified Python path, not claimed as an immutable loader/bootstrap guarantee. Before its children, retain original runtime/source/binary/ancestor pins and verify loaded origins. Run three actual original NativeWindowsProcess Jobs: exact Python --version exit0, actor with missing argument exit87, storage --invalid exit87. Neither native command reaches a service entry or System fixture. Bound each5s/output4096 and total30s; persist raw results before assertions. Require original leader exit/EOF, whole Job empty/closed and native handle retirement before every pin.close, with explicit receipts and final marker/runtime/old-source preservation. No new service/System/network/VPN execution, old PID adoption, old context mutation, installed96 claim or full256 acceptance. Fresh System wholegraph follows only after this current execution component is verified.",
+      "plan_revision": 1257,
+      "event_sequence": 4513,
+      "recorded_at_utc": "2026-12-17T03:43:24+00:00"
     }
   ],
   "scope_override_records": [
@@ -39972,7 +40106,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1257-20261217032235",
+  "visible_output_id": "continuous-hardening-visible-r1264-20261217040445",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -44173,6 +44307,34 @@
       "at_utc": "2026-12-17T03:22:35+00:00",
       "assistant_body_sha256": "7269331d9da76f28828c4d96c748bfa8974bde3cb037a0a9c3b5293fbfb795da",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1261-20261217034615",
+      "task_id": "TASK-259",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1261-20261217034522",
+      "exploration_output_id": "continuous-hardening-explore-r1261-20261217034522",
+      "plan_revision": 1261,
+      "event_sequence": 4520,
+      "at_utc": "2026-12-17T03:46:15+00:00",
+      "assistant_body_sha256": "6982529787c049e3c08255866835278a523ea3c5b2db6f8104ef84af72bcfb48",
+      "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1264-20261217040445",
+      "task_id": "TASK-259",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1264-20261217040358",
+      "exploration_output_id": "continuous-hardening-explore-r1264-20261217040358",
+      "plan_revision": 1264,
+      "event_sequence": 4528,
+      "at_utc": "2026-12-17T04:04:45+00:00",
+      "assistant_body_sha256": "6ff70790801ae6bdf5c6261efba83d40d3f42f5b295dac89efcc4218cbdb2309",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -44480,9 +44642,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T03:22:00+00:00",
-  "master_backlog_plan_revision": 1257,
-  "master_backlog_event_sequence": 4500,
+  "master_backlog_synced_at_utc": "2026-12-17T04:03:55+00:00",
+  "master_backlog_plan_revision": 1264,
+  "master_backlog_event_sequence": 4523,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -47663,6 +47825,127 @@
         "REQ-256"
       ],
       "plan_revision": 1257
+    },
+    {
+      "timestamp_utc": "2026-12-17T03:43:24+00:00",
+      "id": "D-259-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Current-backup execution preflight for partial REQ256: use the existing explicit TASK78 Python3.13.17/34-file runtime at its historical root after exact marker/archive/hash/ACL/token-profile checks, not a bootstrap or PATH fallback. Create one fresh private t259-preflight directory with exact258 actor/tool and six current SDK process-support modules plus a fixed runner, bounded staging<=1MiB and freeC>=256MiB. The trusted QA seed is launched by an explicit verified Python path, not claimed as an immutable loader/bootstrap guarantee. Before its children, retain original runtime/source/binary/ancestor pins and verify loaded origins. Run three actual original NativeWindowsProcess Jobs: exact Python --version exit0, actor with missing argument exit87, storage --invalid exit87. Neither native command reaches a service entry or System fixture. Bound each5s/output4096 and total30s; persist raw results before assertions. Require original leader exit/EOF, whole Job empty/closed and native handle retirement before every pin.close, with explicit receipts and final marker/runtime/old-source preservation. No new service/System/network/VPN execution, old PID adoption, old context mutation, installed96 claim or full256 acceptance. Fresh System wholegraph follows only after this current execution component is verified. Same-agent scope. A seed Python startup is trusted within the explicit QA host boundary; file pins in that coordinator prove retention for its owned children, not retroactive immutable loading of the seed. All three commands are fixed, no arbitrary relay/command or credential arguments. Authentication stays stdin/in memory; known-host rejection required. On any unknown original resource closure preserve the cohort and state, never adopt a saved PID or silently retry.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1257
+    },
+    {
+      "timestamp_utc": "2026-12-17T03:52:59+00:00",
+      "id": "F-259-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "First actual ordinary preflight task259-preflight-bdc5a2101feb failed before PowerShell execution: original stage channel exit1/closed, stdout0, stderr The command line is too long. Original local Node child exit1/signalNone/stdio close observed. No native actor/runtime Job started; PS stage code did not execute. Source-only checked CreateProcess32768 but SSH invokes a narrower shell command boundary; preserve raw/coordinator/source/context. Controlled repair uses fixed short bootstrap and trusted static script plus base64-only data via stdin, same file/time/output limits and no credentials in arguments. Before fresh attempt check exact failed stage absence and old selected hashes; never rebind failed cohort.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1261
+    },
+    {
+      "timestamp_utc": "2026-12-17T03:57:25+00:00",
+      "id": "F-259-2",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Second ordinary preflight task259-preflight-64fd457cab2e: stage input timeout20s, original channel closed with exitNone/no output. Original local Node child exit1/signalNone/stdio close observed and saved. Fresh read-only coordinator exits0: exact stage absent, one WMI peer matches the original short ReadToEnd bootstrap. No process/Job adoption or kill; preserve peer/cohort as UNKNOWN, no retirement inferred. No Python/native Job command was issued. Earlier custom bootstrap missed the actual78 framed ReadLine/InputFormatText method; inspect ps_rpc now. Controlled repair reuses its original131072 frame bound with small metadata/code and exclusive SFTP uploads into a separately admitted new stage, no limit increase or old rebind. Known old script can only stage its fixed private64fd path, not invoke service/System; preserve late-writer scope explicitly.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1261
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:00:07+00:00",
+      "id": "D-259-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Controlled TASK259 repair after bounded second failure: exact historical78 bootstrap byte comparison passes, using ReadLine with InputFormatText/OutputFormatText and original131072 frame cap. Large file bodies move to exclusive SFTP x+ creation only after new private directory admission, followed by exact hash/readback and Flush(true) verification; raw staging remains below1MiB. Short command stays below8191. Old64fd bootstrap peer remains UNKNOWN (readonly snapshot one peer/no stage), cannot be adopted/killed/cleared; its fixed script can only create its distinct private stage, no native/System command was sent. All new work uses a new UUID namespace. Keep old source/raw/node close and readonly receipts. Three native commands/pin ordering/current source and all output/time limits remain unchanged; no product or security-limit relaxation.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1261
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:01:17+00:00",
+      "id": "F-259-3",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Third fresh preflight task259-preflight-2542d6c60595: original framed stage exits1/channelclosed, input-ready/input-received prove accepted78 framing works. Script failed at first d.context read because param(d) was absent; the source insertion matched pre-Ruff quote style and did not apply. Failure occurs before private stage creation/native launch. Original Node exit1/stdio close observed; raw source/frame/stderr retained. Add explicit param binding and local ParamBlock check, then a read-only current-context phase before any new stage. No assertion/limit relaxation, no old cohort retry;64fd peer remains UNKNOWN.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1261
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:03:51+00:00",
+      "id": "F-259-4",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Fresh task259-preflight-6c05cb4a1608: actual framed preflight/stage/ready coordinators all exit0/closed, exact guards and exclusive uploads accepted; Python run exits1/closed before native Job creation. WindowsSecurity enters private_storage._security_resource, whose dynamic import key_process.defer_worker_interrupt was omitted. Failure occurs before token owner acquisition, source/runtime pin list or NativeWindowsProcess construction. Original Node exit1/stdio close observed; raw ready/run logs/source preserved. This is a QA dependency-closure error, not product/security failure. Inspect full _security_resource/WindowsSecurity/key_process imports; seven current modules required, no cryptography/provider worker used. Replan exact origins7/staged10/pins53 without relaxing output/time/disk limits. Preserve64fd peer UNKNOWN and all failed stages.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1261
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:11:07+00:00",
+      "id": "F-259-5",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Fresh task259-preflight-aaf8ad5e9149: framed preflight/stage/ready all0; current seven-module Python3.13.17 holds53 pins. Actual version Job0/EOF closes, actual actor argument Job87/EOF also closes with closed/exit_confirmed/job_drained true and no native resources, but job_empty_before_close=false. QA then asserts and leaves zero explicit pin-close receipts; original seed run exit1/closed and local Node exit1/stdio close observed. Downloaded exact9-event/2467-byte log and result via read-only SFTP, SHA matches stdout. Source _drain_job only sets natural flag for exit0; using it for expected87 was a validation-oracle error, not product failure. No storage Job or System was started. Preserve allfailed evidence, no old rebind.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1264
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:11:08+00:00",
+      "id": "D-259-3",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Controlled oracle repair: keep product helper and expected87 unchanged. Before each original Job.close call, perform an independent QueryInformationJobObject basic-accounting read through its still-owned Job HANDLE, archive actual return/error/length/raw48bytes and require total1/active0/terminated0. Combine this observed pre-close empty state with original closed/drained/native-handle receipts before any pin.close. Preserve the helper natural-zero flag as observed (false for87), never rewrite it or infer emptiness solely from it. Same wholegraph requirement, stronger raw kernel evidence, same output/time/disk/security limits. No requirement change, SDK modification or skip.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1264
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:16:32+00:00",
+      "id": "F-259-6",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Fresh task259-preflight-9325d27cd2d6: actual version exits0/EOF; independent original Job QueryInformationJobObject returns1/length48/error0/active0/terminated0 but total2. Hardcoded QA total1 assertion fails. Original native failure-close returns closed/drained/natural-zero true and all native resources retired; zero explicit53 pin closes preserved, seed/local coordinator1 and all channels closed. Automatic raw event/result download and failure-post0 prove82 selected guards unchanged. Extra member cause unassigned. Read _track_pending/_pump_job/_drain_job and historical228/229 transient member evidence: original completion-port tracker accounts actual children, so QA must reconcile raw total to original leader plus observed tracked members, not assume one process.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1264
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:16:33+00:00",
+      "id": "D-259-4",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Correct the validation oracle without weakening whole-Job acceptance: pump the original owned completion port, archive raw48-byte independent Job accounting and actual observed_children count, require total equals the original leader plus tracked child notifications, active0 and terminated0. Wait only within the existing per-case5s deadline; persist first/final samples, no extra timeout or ignored peers. Keep SDK original member HANDLE retirement and native close checks; do not alter product limits or natural-zero flag. Original SDK retains its64 member-handle bound. All failed cohorts and64fd bootstrap UNKNOWN remain protected; fresh namespace only.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1264
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:24:58+00:00",
+      "id": "I-259-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: use the actually inspected78 framed transport before remote work; command-line32768 and custom ReadToEnd assumptions caused two failures and64fd UNKNOWN. Inspect dynamic imports reached by constructors, not only top-level imports: private_storage requires key_process signal guard. Keep negative exits87 distinct from the SDK natural-zero flag; independent raw Job accounting must reconcile actual tracked members rather than assume total1. Seven fresh cohorts preserve every outcome; only530c17b9805a completes current scoped execution. Local write_text rendered runner CRLF; separate exact remote LF download verifies actual input SHA without rewriting either frozen file. No skill change or product-policy modification.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1264
     }
   ],
   "pending_plan_update_sections": [],
@@ -48200,8 +48483,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "e23423c57ebfd735e076bcebe8f55009a3816d84b29d3f8a0b2266d9587a08c5",
-  "ready_task_output_plan_fingerprint": "e23423c57ebfd735e076bcebe8f55009a3816d84b29d3f8a0b2266d9587a08c5",
+  "exploration_output_plan_fingerprint": "b6e546769e3dec30c53da630a417971bd9674873f77636e8f8caa6d9312cb6dc",
+  "ready_task_output_plan_fingerprint": "b6e546769e3dec30c53da630a417971bd9674873f77636e8f8caa6d9312cb6dc",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

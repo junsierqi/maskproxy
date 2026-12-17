@@ -1278364,6 +1278364,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278416,28 +1278418,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: Actual257 local SD roundtrip changes control; old256 is partial and cannot be retried.
+- Trigger: New258 images need a verified current-backup runtime/process graph before a SYSTEM fixture.
 - Constraints:
-  - Preserve product51, executed256/257 and every UNKNOWN; no security assertion relaxation or unsupported filesystem setter.
+  - Preserve product51, SDK142/96, old258/256 sources and all UNKNOWN; no new System/service/network operations or bootstrap.
 - Planned Scope:
-  - Required Now: New native QA terminal permission-negative source, complete per-stage SD archive, strict local pinned build and source/receipt checks.
-  - Deferred: Fresh actual SYSTEM wholegraph run, restricted-token release access, races/faults/crash/initializer/full client and new runtime installations.
-  - What READY Will Cover: Eleven private QA inputs and two docs; no product changes or native SYSTEM claim.
+  - Required Now: Explicit existing34-file runtime and current seven-module process support, fresh private bounded staging and three ordinary original Jobs with pin-after-child retirement evidence.
+  - Deferred: Actual System twentycase/SCM/wholegraph, installer/runtime production integration, faults/recovery and full client.
+  - What READY Will Cover: One private QA coordinator/runner source and two docs; bounded actual process component only.
 - Options Considered:
-  - Terminal permission negative after all positive and independent reads avoids descriptor restoration; selected over relaxing policy or using an unsuitable setter.
+  - Reuse current native process/pin/pipe components with explicit historical runtime34 after current checks; selected over a new launcher, rebootstrap or old installed-client fallback.
 - Decision:
-  - Chosen option: Keep every previous damage/context/image expectation; schedule case14 last and leave its exact narrow descriptor until original-ID/own-post deletion. Durable separate SD archive with query/set facts and a new explicit wire version.
-  - Decision reason: Smaller than a descriptor-restoration mechanism; removes a test-only mutation cycle without relaxing the observed product contract.
-  - Rejected options: Raw equality replaced by semantic equality, ignoring control bits, SetKernelObjectSecurity on files, old-cohort retry or primary context transplant.
-  - Unverified items: All new actual SYSTEM/native lifetimes, current backup runtime execution/pins and wholegraph acceptance; build success does not prove them.
+  - Chosen option: Fixed Python version and two malformed native argument Jobs; exact current source origins, original handles/whole-Job retirement and every pin close recorded.
+  - Decision reason: Establishes the missing current execution prerequisite without activating System writes or changing product policy.
+  - Rejected options: PATH/old-client fallback, treating hash inventory as execution proof, saved-PID adoption or bootstrap replacement.
+  - Unverified items: Seed immutable startup is not claimed; actual System/SCM, runtime race/faults and full product remain open.
   - Decision adequacy:
-    - Alternatives checked: Read actual256 release write/read/damage/remove, probe create_objects/read child/ready/remove, actor proof_matches and wire. Inspect independent child token/Job ownership and current backup34/marker/archive hash evidence.
-    - Why selected path is better under current constraints: Negative occurs last; no later product read needs the changed descriptor, and exact original-ID/current-own-post evidence constrains QA deletion.
-    - Not-proven-optimal boundary: QA redesign only; malicious privileged races are not an atomic security CAS. Runtime/installer/recovery semantics remain open.
+    - Alternatives checked: Read private_storage._security_resource dynamic key_process.defer_worker_interrupt dependency and its standard-library imports, plus NativeWindowsProcess constructor/atomic JOB_LIST/poll/close and normal_job_closed, NativeReadPipe read4096 contract, PinnedPath native file/ancestor retention and WindowsSecurity token/profile path checks. Inspect exact78 runtime/marker/archive and258 images.
+    - Why selected path is better under current constraints: Seven standard-library-only source modules and fixed ordinary commands reuse accepted product components and avoid a separate process framework.
+    - Not-proven-optimal boundary: A trusted QA seed at the explicit existing Python path is not a new immutable launcher guarantee or complete installation acceptance.
 - Verification Plan:
-  - source-only: Product51/executed256/257 exact, strict pinned C++20/W4/WX/static build and original262144 image cap; QA-only O1; new wire/SD/input bounds and ordering; diff/secrets/index review.
-  - fixture-only: Independent decoder/model checks of new wire/case order/archive bounds only; no native SYSTEM substitution.
-- Required User Input: none; existing isolated-test and GitHub push authorization.
+  - source-only: Exact258 images/current seven SDK source/frozen51 and old artifact hashes; bounds, fixed commands, no credential persistence, scoped diff and secrets/index review.
+  - fixture-only: Actual current backup Python version and two native malformed-argument Jobs; original EOF/exit/Job/native closure before all pin closes, raw receipts and old marker/runtime/source preservation. Models alone cannot satisfy this claim.
+- Required User Input: none; isolated host and authentication plus commit/push already authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279645,7 +1279647,13 @@ MB4 real System release adversarial acceptance for unchanged51 after255 actual w
 Controlled repair of REQ256 observability only: a fresh local ordinary-user owned-file fixture records original/narrow/current/restored native security descriptors, each API result, validity/length/control/revision and exact byte equality separately before assertions. Exclusive durable event files retain raw descriptors and first failures; original file HANDLE and native allocations close explicitly with receipts. No SYSTEM inference, service/host network writes, product51 changes, old256 edits/adoption/cleanup or security assertion relaxation. The local fixture diagnoses native DACL roundtrip behavior only; actual SYSTEM twentycase REQ256 acceptance and full client remain open. Backup historical/current provenance audit is read-only.
 
 REQ256 controlled QA redesign: new frozen-product51 native fixture completes baseline and independent child reads before damage cases; schedules the missing-service-SID case last. No SD restoration. Retain every prior damaged/context/image expected refusal and original input archive; the terminal file is deleted only via original identity, unchanged own-post descriptor and preowned deletion HANDLE. New separate bounded65536-byte SD archive records full native descriptors and distinct query/set/error/control/profile results before assertions. Ready keeps original descriptor owners/archive open; final original deletion preparation repeats own-post comparison then explicitly closes five native descriptors and the archive. New wire version8/1736 bytes adds eight SD facts; old version7 readers reject it. Strict unchanged product compilation and source/decoder checks only in this task; fresh SYSTEM execution is subsequent scope. Current backup historical runtime34, owner marker and both archives match; preserve original78/79/153 and all primary UNKNOWN. No product policy, source51, runtime installation, service or network mutation in this local source/build checkpoint.
+
+Current-backup execution preflight for partial REQ256: use the existing explicit TASK78 Python3.13.17/34-file runtime at its historical root after exact marker/archive/hash/ACL/token-profile checks, not a bootstrap or PATH fallback. Create one fresh private t259-preflight directory with exact258 actor/tool and six current SDK process-support modules plus a fixed runner, bounded staging<=1MiB and freeC>=256MiB. The trusted QA seed is launched by an explicit verified Python path, not claimed as an immutable loader/bootstrap guarantee. Before its children, retain original runtime/source/binary/ancestor pins and verify loaded origins. Run three actual original NativeWindowsProcess Jobs: exact Python --version exit0, actor with missing argument exit87, storage --invalid exit87. Neither native command reaches a service entry or System fixture. Bound each5s/output4096 and total30s; persist raw results before assertions. Require original leader exit/EOF, whole Job empty/closed and native handle retirement before every pin.close, with explicit receipts and final marker/runtime/old-source preservation. No new service/System/network/VPN execution, old PID adoption, old context mutation, installed96 claim or full256 acceptance. Fresh System wholegraph follows only after this current execution component is verified.
+
+TASK259 controlled dependency repair: current WindowsSecurity calls _security_resource, which imports key_process.defer_worker_interrupt before token acquisition. Include exactly seven current SDK modules, ten staged source/binary files and53 original file/ancestor pins. This is dependency completeness, not relaxed origins: only the declared current module is added, no old-source/PATH/provider/cryptography fallback. Runtime34, staging1MiB/free256MiB, per-case5s/output4096/total30s remain. Actual78 bounded ReadLine bootstrap/131072 metadata frame plus exclusive SFTP uploads now verified in failed6c05; retain failed sources/logs and64fd UNKNOWN. New execution gets a new cohort.
 ## Implementation Plan
+
+
 
 
 
@@ -1338955,3 +1338963,27 @@ Done Criteria:
 Planned Verification:
 - source-only: Strict pinned build/product51/source order/bounds/caps/history and diff/secrets/index.
 - fixture-only: Independent wire/archive receipt checks; no new native System execution.
+
+### TASK-259: Verify current backup runtime and ordinary original Jobs
+Covers: REQ-256
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task259_backup_process.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Current-backup execution preflight for partial REQ256: use the existing explicit TASK78 Python3.13.17/34-file runtime at its historical root after exact marker/archive/hash/ACL/token-profile checks, not a bootstrap or PATH fallback. Create one fresh private t259-preflight directory with exact258 actor/tool and seven current SDK process-support modules plus a fixed runner, bounded staging at most1MiB and freeC at least256MiB. The trusted QA seed is launched by an explicit verified Python path, not claimed as an immutable loader/bootstrap guarantee. Before its children, retain original runtime/source/binary/ancestor pins and verify loaded origins. Run three actual original NativeWindowsProcess Jobs: exact Python --version exit0, actor with missing argument exit87, storage --invalid exit87. Neither native command reaches a service entry or System fixture. Bound each5s/output4096 and total30s; persist raw results before assertions. Require original leader exit/EOF, whole Job empty/closed and native handle retirement before every one of53 pin.close calls, with explicit receipts and final marker/runtime/old-source preservation. No new service/System/network/VPN execution, old PID adoption, old context mutation, installed96 claim or full256 acceptance. Fresh System wholegraph follows only after this current execution component is verified.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected maskproxy_device/vpn_process_windows.py atomic JOB_LIST and close, vpn_runtime_windows.py PinnedPath, windows_read_pipe.py NativeReadPipe and private_storage.py WindowsSecurity/private_directory; use actual78/258 evidence.
+- Assumption Handling: Verify explicit trusted seed boundary and current native token/profile checks. Actual source-loaded support is seven modules, not an installed96 package or System/VPN acceptance.
+- Scope Boundary: Verify TASK-259 REQ-256 three QA/docs files only; reject product51/SDK source changes, old stage mutation, System/service/network activation or arbitrary commands.
+- Real Path / Mock Policy: Test actual current-backup version/actor-argument/storage-argument Jobs with known original handles and EOF. Models or hash inventory cannot replace native execution.
+- Regression Surface: Verify exact258 image inputs/hashes, old78/79/153 marker/archive/runtime preservation, seven current loaded origins, output/time/disk bounds and original whole Job/pin close sequence.
+- Security/Safety Notes: Verify known-host rejection, stdin-only credentials, token-based private path admission and new exclusive stage. Retain every source/runtime/ancestor pin until all original Jobs are known closed; unknown state stops reuse.
+- Shortcut Risk Check: Verify no PATH/old-client fallback, no saved-PID kill/adoption, no artificial success on87 without expected command/source, no pin release before whole-Job proof or weakened limits.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract and real receipts; obvious better alternative is the minimal current native support subset rather than a new launcher. Preserve seed trust and System/full acceptance limits.
+Done Criteria:
+- Actual three ordinary original Jobs, explicit version/source/runtime and known resource/pin retirement or bounded recorded failure; old state preserved, docs plus reviewed local commit/push. Actual System/full256 remains pending.
+Planned Verification:
+- source-only: Current source/image/history hashes and bounded fixed-command/security/diff/index review.
+- fixture-only: Actual backup ordinary native Jobs and complete original resource/pin receipts, no System assertion.
