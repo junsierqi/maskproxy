@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Current backup ordinary execution accepted; fresh System twentycase wholegraph next
-- Next gate: REQ256 partial until new actual System twentycase and wholegraph evidence
+- Current focus: Actual twentycase component accepted; restricted-token release-leaf isolation next
+- Next gate: Revised REQ256 twentycase accepted; remaining MB4 persistence/runtime/fault/client gates open
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Replanned requirements and acceptance matrix for TASK-259 REQ-256 after actual dependency refusal6c05. Same-agent execution/review. Controlled Exploration and Implementation Quality Contract now include inspected private_storage._security_resource and key_process.defer_worker_interrupt: seven current modules, ten staged inputs and53 pins; all time/output/disk/security limits unchanged. Trusted seed boundary explicit. Exact78 framing and SFTP/guard phases already observed0; no native Jobs yet. Preserve failed cohorts/64fd UNKNOWN; new READY required before script edits. No new product requirement, permission fallback or weakened origins. | REQ-256 |
-| Implementer | Implemented TASK-259 REQ-256 one private coordinator and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1264-20261217040358 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1264-20261217040448. Actual78 bounded framing, exclusive new staging/SFTP readback, seven current source modules, explicit historical Python34, original53 runtime/source/ancestor pins and three ordinary native Jobs. Independent raw48-byte kernel accounting and original completion-port member reconciliation before close; natural-zero flag preserved, no product source changes. All failed sources/contexts and64fd UNKNOWN retained. | REQ-256 |
-| Validator | Validated TASK-259 REQ-256 fixture-only actual task259-preflight-530c17b9805a on backup30.10: Python3.13.17/version0, actor87, storage87 with EOF and original Job/member/handle/port/stream retirement. Each raw QueryInformationJobObject1/error0/48bytes reports total2/active0/terminated0 matching original leader plus tracked1 member. Natural-zero flag true only for0. Before each53 pin closes, all3 original graphs are retired;118 events62502bytes/result exact independent readback. Five original RPCs0/closed and original local Node0/stdio closed;82 selected guards match4 phases. Payload509235 below1MiB/minfree13673619456 above256MiB; child-phase5s/30s and outer40s boundaries disclosed. source-only current7/frozen51/desktopbaseline/258 images/Ruff/format exact. Exact remote LF runner SHA verified separately from retained local CRLF rendering. No System/SCM/full256 or immutable seed claim; six failures and64fd UNKNOWN preserved. | REQ-256 |
-| Reviewer | Reviewed TASK-259 REQ-256 Implementation Quality Contract in same-agent review. Scope and user-intent fit: necessary current execution prerequisite, no invented product feature or changed SDK. Actual kernel bytes plus original owner graph receipts support all53 closes; codec/source facts are not substituted for actual Jobs. Counterexamples: nonzero87 is not natural-zero, extra members cannot be ignored, closed local SSH channel is not remote retirement, rendered text is not frozen input. Obvious better alternative: use existing78 framing and current minimal seven-module dependency closure rather than a new launcher or bootstrap. Keep seed trust, child-phase versus cleanup timing, payload versus physical allocation, unverified CI/System/installer/fullclient and64fd UNKNOWN explicit. No policy/cap relaxation, saved-PID adoption, false old success or silent failure cleanup. | REQ-256 |
+| Planner | Planned requirements and acceptance matrix for TASK-260 REQ-256 actual System component. Same-agent execution/review, no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract read258 service owner/proof/child/terminal codec and259 exact current execution. Four files, new fixed-prefix UUID only,11 staged inputs/54 pins and original256 actor15s/16384 caps. Clarify failed restoration stays failed; terminal own-post method preserves every outcome/security boundary. Target showsid/crypto ABI before calling0/go, raw closure/strict decode/original SCM+child+Jobs before pin release;82 guards and new absence. Actual target is unverified until execution; no production/CI/fullclient claim. | REQ-256 |
+| Implementer | Implemented TASK-260 REQ-256 two private QA sources and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1267-20261217043924 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1267-20261217044307. Explicit current259 context/new t258-store UUID,11 staged inputs/54 pins; immutable258 binaries/product51/SDK unchanged. Target OS showsid in original Job, SHA ABI and absence before native actor. Durable calling0 before go, fsynced/closed raw actor before business decode, exact v8/input/SD and original SCM/service/child/outer Jobs before54 pin closes. No old-cohort reuse, SD restoration, policy/cap relaxation or saved-PID adoption. | REQ-256 |
+| Validator | Validated TASK-260 REQ-256 fixture-only fresh e4c71a5ee5f4 actual System all20 cases and independent native child,14 restricted denials, exact service50 natural exit/original SCM/thread/process deletion. Actor0 and OSshowsid0 original Jobs raw48 total2/active0/terminated0 match one tracked member each; all native handles/ports/members/streams/allocations retired before54 pin-close pairs. Actual raw7673/fourframes/v8proof1736/input26070/SD856 independently downloaded and decoded. SDoriginal9004/narrow-current-predelete9404 exact; native ready5events8writesopen/done6events10writesclosed. Calling0 intent durable beforego;131events48507bytes, five original RPCs0/channelclosed/localNode0/stdio closed,82 guards stable/fixed-new-root-service absence, payload538263/minfree13675737088. source-only ten models/642 fixedword and109SD model negatives/766 actual downloaded receipt negatives/Ruff/format/frozen51/product26/current7/old259 pass. Retain all oldUNKNOWN; no fullproduct/installed96/immutable seed/remoteCI claim. | REQ-256 |
+| Reviewer | Reviewed TASK-260 REQ-256 Implementation Quality Contract in same-agent review. User-intent fit: closes the evidenced twentycase acceptance gap without adding product features. Strict raw version8/physical input order/exact target SID/relative SD/native original IDs and complete original ownership receipts support scoped result. Counterexamples cover all fixed counters, SD header/digest/internal structure, owner flags, duplicate frames/keys, missing/trailing archives and mismatched SID; missing evidence cannot become zero/success. Obvious better alternative: immutable258 binaries plus accepted259 lifecycle and a small explicit codec avoid another native/runtime implementation. No wire projection into old restoration expectations. The restored actor flag is thread reversion only. Original256 failure and primary/64fd UNKNOWN remain protected. Restricted-token release-leaf, simultaneous races/fault/crash/initializer/runtime/IPC/packaging/fullclients and CI stay open; QA seed trust and finite bounds remain explicit. | REQ-256 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -24312,5 +24312,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T04:25:02+00:00 - checkpoint
 
 - Detail: TASK259 current backup ordinary original Jobs accepted; parent256 partial: Explicit current backup process-support context and actual three ordinary Jobs with independent kernel membership accounting and53 original pin-close receipts; two docs; verified: fixture-only actual530c17b9805a original RPCs0/closed/localNode0/stdio closed; Jobs0/87/87 EOF, raw48 total2/active0/terminated0 matches tracked1 child each, all native resources retired before53 pin closes. Independent118events62502bytes/exact remote runner/result/SHA,82 guards unchanged, payload509235/minfree13673619456. source-only seven current modules/frozen51/old258/Desktop baseline/Ruff/format/diff checks pass. No System/full256 acceptance; all six failures and64fd UNKNOWN retained.; gate: partial
+- Covers: REQ-256
+
+### 2026-12-17T04:39:16+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1264-20261217043916: new-related-scope TASK260 fresh System release twentycase and wholegraph acceptance
+
+### 2026-12-17T04:39:17+00:00 - record-D
+
+- Detail: D-260-1: Actual REQ256 twentycase release acceptance using immutable258 actor/storage images and accepted259 current-backup Python34/seven-module process/pin context. New compiled-prefix t258-store UUID only; initial named service258, fixed ProgramFiles/MaskProxy image root and new protected QA258 root must be absent before activation. Keep inherited positive/independent child, all damaged/context/image cases and terminal missing-SID refusal; no SD restoration. The historical256 restore experiment stays failed. Current acceptance method follows D258/D260: exact terminal own-post descriptor plus original-ID deletion replaces the test-only restoration cycle, without changing the product or omitting any outcome/security boundary. Trusted OS sc.exe showsid runs in its own original Job to supply expected service SID data, not ownership authority or an immutable OS-tool claim; target CryptHashCertificate2 empty/abc preflight must pass before System activation. Eleven declared staged inputs/seven current SDK modules/54 source-runtime-ancestor pins, original payload1MiB/free256MiB and framing131072 remain. Actor output15s/16384 and process5s retain original256 caps; raw log fsynced/closed before parsing. Durable calling0 intent precedes go; original actor autonomously owns its single fresh SCM service/System process and independent child Job. Independently decode exact1736-byte version8 ready/done, all20 ordered encrypted input records with recipe/SHA, version2 SD archive with exact current service SID and own-post equality, all native denial/cleanup flags and original IDs. Original service/process/thread/child Jobs and actor/sc outer Jobs must retire; raw original Job counts reconcile tracked members, active0, then all54 pins close with receipts. Read-only postflight requires selected82 old hashes unchanged and exact new service/fixed/protected image absence; unknown ownership/close remains protected with no PID adoption or retry. No product51/SDK mutation, runtime installation, network/VPN forwarding, old256/259 cohort reuse or production installer/full-client/security claim. Technical acceptance clarification: REQ256 original description records the now-failed test-only SD restoration method; current requirements/acceptance matrix use the explicitly documented terminal-negative replacement from D258. It must never be reported as successful old restoration or retrospective256 acceptance. User product/security goal is unchanged. Local ordinary crypt32 empty/null/abc ABI probe succeeds1/error0/32-byte independent SHA; it is not target/System evidence. Microsoft primary Sc documentation lists showsid; actual local inactive-name showsid0 is public SID metadata only. Current backup must run its own query before activation. Preserve64fd bootstrap UNKNOWN and all older protected scopes.
+- Covers: REQ-256
+
+### 2026-12-17T04:39:21+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T04:39:22+00:00 - role-planner
+
+- Detail: Planned requirements and acceptance matrix for TASK-260 REQ-256 actual System component. Same-agent execution/review, no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract read258 service owner/proof/child/terminal codec and259 exact current execution. Four files, new fixed-prefix UUID only,11 staged inputs/54 pins and original256 actor15s/16384 caps. Clarify failed restoration stays failed; terminal own-post method preserves every outcome/security boundary. Target showsid/crypto ABI before calling0/go, raw closure/strict decode/original SCM+child+Jobs before pin release;82 guards and new absence. Actual target is unverified until execution; no production/CI/fullclient claim.
+- Covers: REQ-256
+
+### 2026-12-17T04:39:24+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1267-20261217043924
+
+### 2026-12-17T04:39:26+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-260; ready_output=continuous-hardening-r1267-20261217043924
+
+### 2026-12-17T04:43:00+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1267-20261217044300 for TASK-260
+
+### 2026-12-17T04:43:02+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1267-20261217044302: agent owns TASK-260
+
+### 2026-12-17T04:43:07+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1267-20261217044307 for TASK-260
+
+### 2026-12-17T04:54:11+00:00 - record-I
+
+- Detail: I-260-1: Learning: compose the accepted current259 execution context with immutable258 native images and an explicit version8 codec rather than another native/runtime implementation. Target SHA ABI and OS SID metadata are supporting preflight; only original actual System receipts satisfy acceptance. Preserve old256 failed restoration; new own-post terminal descriptor is exact and observed9404, not a semantic relaxation or restoration success. Historical model wire returns hex text; first incorrect bytes adaptation failed before remote execution and was fixed with fromhex. Diagnostic metadata readers initially assumed nonexistent frozen map/product26 dict; final preflight uses actual native51 map/product26 list. All local failures preserved. Fresh actual cohort first run succeeds. No useful new skill-rule change established.
+- Covers: REQ-256
+
+### 2026-12-17T04:54:12+00:00 - role-implementer
+
+- Detail: Implemented TASK-260 REQ-256 two private QA sources and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1267-20261217043924 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1267-20261217044307. Explicit current259 context/new t258-store UUID,11 staged inputs/54 pins; immutable258 binaries/product51/SDK unchanged. Target OS showsid in original Job, SHA ABI and absence before native actor. Durable calling0 before go, fsynced/closed raw actor before business decode, exact v8/input/SD and original SCM/service/child/outer Jobs before54 pin closes. No old-cohort reuse, SD restoration, policy/cap relaxation or saved-PID adoption.
+- Covers: REQ-256
+
+### 2026-12-17T04:54:12+00:00 - role-validator
+
+- Detail: Validated TASK-260 REQ-256 fixture-only fresh e4c71a5ee5f4 actual System all20 cases and independent native child,14 restricted denials, exact service50 natural exit/original SCM/thread/process deletion. Actor0 and OSshowsid0 original Jobs raw48 total2/active0/terminated0 match one tracked member each; all native handles/ports/members/streams/allocations retired before54 pin-close pairs. Actual raw7673/fourframes/v8proof1736/input26070/SD856 independently downloaded and decoded. SDoriginal9004/narrow-current-predelete9404 exact; native ready5events8writesopen/done6events10writesclosed. Calling0 intent durable beforego;131events48507bytes, five original RPCs0/channelclosed/localNode0/stdio closed,82 guards stable/fixed-new-root-service absence, payload538263/minfree13675737088. source-only ten models/642 fixedword and109SD model negatives/766 actual downloaded receipt negatives/Ruff/format/frozen51/product26/current7/old259 pass. Retain all oldUNKNOWN; no fullproduct/installed96/immutable seed/remoteCI claim.
+- Covers: REQ-256
+
+### 2026-12-17T04:54:13+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-260 REQ-256 Implementation Quality Contract in same-agent review. User-intent fit: closes the evidenced twentycase acceptance gap without adding product features. Strict raw version8/physical input order/exact target SID/relative SD/native original IDs and complete original ownership receipts support scoped result. Counterexamples cover all fixed counters, SD header/digest/internal structure, owner flags, duplicate frames/keys, missing/trailing archives and mismatched SID; missing evidence cannot become zero/success. Obvious better alternative: immutable258 binaries plus accepted259 lifecycle and a small explicit codec avoid another native/runtime implementation. No wire projection into old restoration expectations. The restored actor flag is thread reversion only. Original256 failure and primary/64fd UNKNOWN remain protected. Restricted-token release-leaf, simultaneous races/fault/crash/initializer/runtime/IPC/packaging/fullclients and CI stay open; QA seed trust and finite bounds remain explicit.
+- Covers: REQ-256
+
+## TASK260 fresh System terminal twentycase component accepted (gate: pass)
+
+- Timestamp: 2026-12-17T04:54:14+00:00
+- Delivered: Two private strict QA sources and two docs; actual immutable258 System twentycase plus current original wholegraph/54 pins and82 protected hashes
+- Verified: fixture-only e4c71a5ee5f4 all20 cases/independent child/14denials/SCM service50 natural retirement/actor0 and showsid0 original Jobs total2 active0 terminated0/54pin-close pairs. Original five coordinators0/closed/local0; raw7673/input26070/SD856/v8 proofs1736/131events48507bytes independently verified. ExactSD9004 to9404 ownpost/predelete and originalIDs;82guards/exactabsence. source-only ten models/766actual receipt negatives/Ruff/format/frozen51/current7 exact. Old256 stillfailed/allUNKNOWN preserved. Finite component only.
+- Next: Inspect and scope the already documented subsequent restricted-token release-leaf isolation acceptance within MB4. Read actual restricted actor access/token/held-parent logic and product release path/rights; implement the smallest meaningful real negative extension, preserve all20 cases and original resource/cap/ownership rules. Complete reviewed local checkpoint and authorized GitHub push before switching; continue sequentially through remaining MB4 and master backlog.
+- Covers: REQ-256
+
+### Verification - TASK260 fresh System terminal twentycase component accepted (gate: pass)
+
+- Timestamp: 2026-12-17T04:54:14+00:00
+- Verified: fixture-only e4c71a5ee5f4 all20 cases/independent child/14denials/SCM service50 natural retirement/actor0 and showsid0 original Jobs total2 active0 terminated0/54pin-close pairs. Original five coordinators0/closed/local0; raw7673/input26070/SD856/v8 proofs1736/131events48507bytes independently verified. ExactSD9004 to9404 ownpost/predelete and originalIDs;82guards/exactabsence. source-only ten models/766actual receipt negatives/Ruff/format/frozen51/current7 exact. Old256 stillfailed/allUNKNOWN preserved. Finite component only.
+- Covers: REQ-256
+
+### 2026-12-17T04:54:14+00:00 - checkpoint
+
+- Detail: TASK260 fresh System terminal twentycase component accepted: Two private strict QA sources and two docs; actual immutable258 System twentycase plus current original wholegraph/54 pins and82 protected hashes; verified: fixture-only e4c71a5ee5f4 all20 cases/independent child/14denials/SCM service50 natural retirement/actor0 and showsid0 original Jobs total2 active0 terminated0/54pin-close pairs. Original five coordinators0/closed/local0; raw7673/input26070/SD856/v8 proofs1736/131events48507bytes independently verified. ExactSD9004 to9404 ownpost/predelete and originalIDs;82guards/exactabsence. source-only ten models/766actual receipt negatives/Ruff/format/frozen51/current7 exact. Old256 stillfailed/allUNKNOWN preserved. Finite component only.; gate: pass
 - Covers: REQ-256
 

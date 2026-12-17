@@ -1889,3 +1889,58 @@ status could not be read because that connector is not connected; local evidence
 does not establish remote CI results. Actual SYSTEM twentycase/SCM/wholegraph,
 installer/runtime integration, recovery and full client remain pending. Older
 UNKNOWN scopes, including the new64fd bootstrap, must not be adopted or cleared.
+
+## TASK260 actual SYSTEM terminal release cases and wholegraph
+
+The fresh backup cohort e4c71a5ee5f4 accepts the revised REQ256 twentycase
+component using the immutable TASK258 actor/storage images and the TASK259
+current Python34/seven-module execution context. All20 original outcomes remain;
+positive and independent-child reads precede the terminal missing-service-SID
+refusal. Product51, compiled26 and the current SDK are unchanged. The failed
+TASK256 restoration experiment remains failed, with its original UNKNOWN scope.
+This acceptance follows D-260-1; it does not retrospectively accept that run.
+
+Before activation, the target verifies the new service258 name, fixed image root
+and UUID-specific protected root are absent. OS sc.exe showsid supplies SID data
+in its own original Job; this is metadata, not process ownership or immutable OS
+tool approval. Target CryptHashCertificate2 null-empty, buffer-empty and abc
+results match independent SHA256. A calling0 intent is flushed and closed before
+the actor receives go. The native actor retains its original SCM/process/thread
+identity checks and owns its independent reader/Job. The actor exits0 only after
+the intentional service exit50, natural retirement and original service deletion.
+The storage frame's restored boolean concerns thread-token RevertToSelf, not SD
+restoration. No production service, runtime installation or network is activated.
+
+Independent local decoding verifies7673 raw actor bytes/four frames, exact1736-byte
+version8 ready/done proofs, all20 ordered encrypted input records/26070 bytes and
+six version2 SD records/856 bytes. Original SD control is0x9004; narrow/current/
+predelete controls are0x9404 and their raw descriptors are byte-identical.
+The original descriptor has the exact target service SID plus SYSTEM; the final
+descriptor grants SYSTEM alone. Native deletion still verifies original file ID.
+The native archive counters report ready5events/8writes/open and done6/10/closed;
+all input recipes, hashes, denied access/error/crypto/close counters are retained.
+
+Both original outer Jobs have raw48-byte QueryInformationJobObject evidence:
+return1/error0, total2 matching leader plus one tracked member, active0/terminated0.
+Original handle/port/member/stream/allocation retirement precedes every54 explicit
+pin-close pairs. The131-event/48507-byte log, result and archives are downloaded
+and independently checked. All five original coordinators exit0/channel closed;
+the original local coordinator exits0/streams closed. Four guard maps retain all82
+historical hashes; exact service/fixed/protected image absence is checked again.
+Payload538263 stays below1MiB and minimum freeC13675737088 exceeds256MiB. Original
+15s/16384-byte actor output,5s process and40s outer coordinator bounds are retained.
+
+Source-only checks include10 model tests,642 fixed-word model negatives,109 SD
+model negatives and766 mutations of actual downloaded receipts, plus Ruff/format
+and frozen-input review. An initial model adapter treated historical hex text as
+bytes and failed before target execution; its correction changes only synthetic
+fixture conversion. Two local diagnostic readers initially assumed wrong build
+metadata shapes; the final preflight checks the actual native51 map/product26 list.
+These local failures are retained. The fresh actual cohort passes on its first run.
+Review is same-agent. Private source, contexts and raw artifacts remain ignored.
+
+This is finite component evidence. Restricted-token release-leaf isolation,
+simultaneous races, write/flush/close faults, rollback/crash/initializer/runtime/IPC
+integration, packaging and full clients remain open. The trusted QA seed is not
+an immutable startup guarantee; remote CI remains unverified. Primary256 and
+backup64fd/older UNKNOWN scopes remain protected without PID adoption or cleanup.

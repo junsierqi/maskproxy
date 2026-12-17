@@ -1278366,6 +1278366,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278418,28 +1278419,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: New258 images need a verified current-backup runtime/process graph before a SYSTEM fixture.
+- Trigger: Terminal258 native fixture is built and259 current process graph accepted; actual System twentycase/wholegraph remains missing.
 - Constraints:
-  - Preserve product51, SDK142/96, old258/256 sources and all UNKNOWN; no new System/service/network operations or bootstrap.
+  - Immutable258/product51/SDK/259 and all old UNKNOWN; one exclusive new namespace, no policy/limit relaxation or production activation.
 - Planned Scope:
-  - Required Now: Explicit existing34-file runtime and current seven-module process support, fresh private bounded staging and three ordinary original Jobs with pin-after-child retirement evidence.
-  - Deferred: Actual System twentycase/SCM/wholegraph, installer/runtime production integration, faults/recovery and full client.
-  - What READY Will Cover: One private QA coordinator/runner source and two docs; bounded actual process component only.
+  - Required Now: Fresh actual System twentycase and original wholegraph; strict version8/input/SD decoders, durable pre-go intent and raw receipts before54 pin closes.
+  - Deferred: Restricted-token release-leaf access, simultaneous races, write/flush/close faults, rollback/crash/initializer/runtime/IPC/full client and master remaining MBs.
+  - What READY Will Cover: Two private Python evidence sources and two docs, scoped isolated native acceptance only.
 - Options Considered:
-  - Reuse current native process/pin/pipe components with explicit historical runtime34 after current checks; selected over a new launcher, rebootstrap or old installed-client fallback.
+  - Compose immutable258 with verified259 framing/process/pins; selected over new native code, reusing256, restoring SD or installing another runtime.
 - Decision:
-  - Chosen option: Fixed Python version and two malformed native argument Jobs; exact current source origins, original handles/whole-Job retirement and every pin close recorded.
-  - Decision reason: Establishes the missing current execution prerequisite without activating System writes or changing product policy.
-  - Rejected options: PATH/old-client fallback, treating hash inventory as execution proof, saved-PID adoption or bootstrap replacement.
-  - Unverified items: Seed immutable startup is not claimed; actual System/SCM, runtime race/faults and full product remain open.
+  - Chosen option: New t258-store UUID and native SCM owner; pre-go calling0 intent, trusted OS showsid data and target SHA ABI preflight, exact raw proof/archive/ownership decode, then original retirement before pin closure.
+  - Decision reason: Exercises the real fixed native implementation and preserves every security/refusal boundary while avoiding a test-only descriptor restoration cycle.
+  - Rejected options: Faking old restoration, parsing before raw closure, semantic-only SD equality, missing counters as zero, old service/PID adoption or wider output/time limits.
+  - Unverified items: Every new actual System outcome until observed; malicious privileged CAS, production initializer/recovery, full client and remote CI remain open.
   - Decision adequacy:
-    - Alternatives checked: Read private_storage._security_resource dynamic key_process.defer_worker_interrupt dependency and its standard-library imports, plus NativeWindowsProcess constructor/atomic JOB_LIST/poll/close and normal_job_closed, NativeReadPipe read4096 contract, PinnedPath native file/ancestor retention and WindowsSecurity token/profile path checks. Inspect exact78 runtime/marker/archive and258 images.
-    - Why selected path is better under current constraints: Seven standard-library-only source modules and fixed ordinary commands reuse accepted product components and avoid a separate process framework.
-    - Not-proven-optimal boundary: A trusted QA seed at the explicit existing Python path is not a new immutable launcher guarantee or complete installation acceptance.
+    - Alternatives checked: Read actual258 service_path/storage_protocol/run_case/SCM owner and strict proof_matches, release read/damage/remove/SD archive, independent child and259 original resource lifecycle. Microsoft Sc showsid and actual local SHA ABI are supporting context, not target proof.
+    - Why selected path is better under current constraints: Keeps51 product inputs and258 images frozen, uses current seven-module owner support and a small explicit codec; no loader/framework or permission fallback.
+    - Not-proven-optimal boundary: Trusted QA seed and OS base remain explicit, not immutable bootstrap or production service authority; finite component tests do not establish arbitrary fault/security behavior.
 - Verification Plan:
-  - source-only: Exact258 images/current seven SDK source/frozen51 and old artifact hashes; bounds, fixed commands, no credential persistence, scoped diff and secrets/index review.
-  - fixture-only: Actual current backup Python version and two native malformed-argument Jobs; original EOF/exit/Job/native closure before all pin closes, raw receipts and old marker/runtime/source preservation. Models alone cannot satisfy this claim.
-- Required User Input: none; isolated host and authentication plus commit/push already authorized.
+  - source-only: Exact258/259/current support/product51, codec offsets/version/counts and synthetic negatives, fixed command/path/no-secret/cap/source ordering and diff/index review.
+  - fixture-only: Actual current backup System twentycase, independent child, encrypted input/SD/raw actor receipts, exact native ownership/whole Job/SCM and54 pin closures plus82 historical guards/new exact absence.
+- Required User Input: none; existing explicit isolated-host and GitHub push authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279348,6 +1279349,8 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 | REQ-216 | MB-4 fresh boot context | New exact context and readonly retained-policy/fullSD/original-resource evidence | Old boot reset or metadata granted cleanup | No product/service/network change | Existing96 and current SDK source preserved | Missing/malformed/mutated receipts and old identity refuse | Original bounded child/Job before pins | Legacy contexts byte-exact | Unknown retains evidence | Static diagnostic only | Credentials stdin/memory,no local | source-only;fixture-only |
 
 | REQ-217 | MB-4 real service token admission | Frozen host50/5/87 under real SCM,exclusive own service,verified live handles and full retirement | PendingPID/STOPPED/delete-success alone as proof,old adoption | Fixed fixture only,no production isolation claim | Immutable215/216 and installed96 tooling | Existing service/duplicate/create/start/read/close/cleanup failure retain | Original deadlines/caps/no retries | Calling0 intent before actor go | Retire native threads/process/services/Jobs before pins | Typed native errors,no secrets | Real native fixture and strict source/model evidence | fixture-only;source-only |
+
+REQ256 technical acceptance clarification (D-260-1): the original failed SD-restoration experiment remains historical. The effective twentycase acceptance uses the D258 terminal missing-SID case after all positive/independent reads, exact unchanged own-post descriptor and original-ID deletion. No restoration success, omitted case, product-policy relaxation or old-cohort completion may be inferred.
 ## Design
 
 
@@ -1279651,6 +1279654,8 @@ REQ256 controlled QA redesign: new frozen-product51 native fixture completes bas
 Current-backup execution preflight for partial REQ256: use the existing explicit TASK78 Python3.13.17/34-file runtime at its historical root after exact marker/archive/hash/ACL/token-profile checks, not a bootstrap or PATH fallback. Create one fresh private t259-preflight directory with exact258 actor/tool and six current SDK process-support modules plus a fixed runner, bounded staging<=1MiB and freeC>=256MiB. The trusted QA seed is launched by an explicit verified Python path, not claimed as an immutable loader/bootstrap guarantee. Before its children, retain original runtime/source/binary/ancestor pins and verify loaded origins. Run three actual original NativeWindowsProcess Jobs: exact Python --version exit0, actor with missing argument exit87, storage --invalid exit87. Neither native command reaches a service entry or System fixture. Bound each5s/output4096 and total30s; persist raw results before assertions. Require original leader exit/EOF, whole Job empty/closed and native handle retirement before every pin.close, with explicit receipts and final marker/runtime/old-source preservation. No new service/System/network/VPN execution, old PID adoption, old context mutation, installed96 claim or full256 acceptance. Fresh System wholegraph follows only after this current execution component is verified.
 
 TASK259 controlled dependency repair: current WindowsSecurity calls _security_resource, which imports key_process.defer_worker_interrupt before token acquisition. Include exactly seven current SDK modules, ten staged source/binary files and53 original file/ancestor pins. This is dependency completeness, not relaxed origins: only the declared current module is added, no old-source/PATH/provider/cryptography fallback. Runtime34, staging1MiB/free256MiB, per-case5s/output4096/total30s remain. Actual78 bounded ReadLine bootstrap/131072 metadata frame plus exclusive SFTP uploads now verified in failed6c05; retain failed sources/logs and64fd UNKNOWN. New execution gets a new cohort.
+
+Actual REQ256 twentycase release acceptance using immutable258 actor/storage images and accepted259 current-backup Python34/seven-module process/pin context. New compiled-prefix t258-store UUID only; initial named service258, fixed ProgramFiles/MaskProxy image root and new protected QA258 root must be absent before activation. Keep inherited positive/independent child, all damaged/context/image cases and terminal missing-SID refusal; no SD restoration. The historical256 restore experiment stays failed. Current acceptance method follows D258/D260: exact terminal own-post descriptor plus original-ID deletion replaces the test-only restoration cycle, without changing the product or omitting any outcome/security boundary. Trusted OS sc.exe showsid runs in its own original Job to supply expected service SID data, not ownership authority or an immutable OS-tool claim; target CryptHashCertificate2 empty/abc preflight must pass before System activation. Eleven declared staged inputs/seven current SDK modules/54 source-runtime-ancestor pins, original payload1MiB/free256MiB and framing131072 remain. Actor output15s/16384 and process5s retain original256 caps; raw log fsynced/closed before parsing. Durable calling0 intent precedes go; original actor autonomously owns its single fresh SCM service/System process and independent child Job. Independently decode exact1736-byte version8 ready/done, all20 ordered encrypted input records with recipe/SHA, version2 SD archive with exact current service SID and own-post equality, all native denial/cleanup flags and original IDs. Original service/process/thread/child Jobs and actor/sc outer Jobs must retire; raw original Job counts reconcile tracked members, active0, then all54 pins close with receipts. Read-only postflight requires selected82 old hashes unchanged and exact new service/fixed/protected image absence; unknown ownership/close remains protected with no PID adoption or retry. No product51/SDK mutation, runtime installation, network/VPN forwarding, old256/259 cohort reuse or production installer/full-client/security claim.
 ## Implementation Plan
 
 
@@ -1338987,3 +1338992,28 @@ Done Criteria:
 Planned Verification:
 - source-only: Current source/image/history hashes and bounded fixed-command/security/diff/index review.
 - fixture-only: Actual backup ordinary native Jobs and complete original resource/pin receipts, no System assertion.
+
+### TASK-260: Verify actual System terminal release cases and original wholegraph
+Covers: REQ-256
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task260_system_release.py
+- .idea-to-code/continuous-hardening/artifacts/task260_release_codec.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Actual REQ256 twentycase release acceptance using immutable258 actor/storage images and accepted259 current-backup Python34/seven-module process/pin context. New compiled-prefix t258-store UUID only; initial named service258, fixed ProgramFiles/MaskProxy image root and new protected QA258 root must be absent before activation. Keep inherited positive/independent child, all damaged/context/image cases and terminal missing-SID refusal; no SD restoration. The historical256 restore experiment stays failed. Current acceptance method follows D258/D260: exact terminal own-post descriptor plus original-ID deletion replaces the test-only restoration cycle, without changing the product or omitting any outcome/security boundary. Trusted OS sc.exe showsid runs in its own original Job to supply expected service SID data, not ownership authority or an immutable OS-tool claim; target CryptHashCertificate2 empty/abc preflight must pass before System activation. Eleven declared staged inputs/seven current SDK modules/54 source-runtime-ancestor pins, original payload1MiB/free256MiB and framing131072 remain. Actor output15s/16384 and process5s retain original256 caps; raw log fsynced/closed before parsing. Durable calling0 intent precedes go; original actor autonomously owns its single fresh SCM service/System process and independent child Job. Independently decode exact1736-byte version8 ready/done, all20 ordered encrypted input records with recipe/SHA, version2 SD archive with exact current service SID and own-post equality, all native denial/cleanup flags and original IDs. Original service/process/thread/child Jobs and actor/sc outer Jobs must retire; raw original Job counts reconcile tracked members, active0, then all54 pins close with receipts. Read-only postflight requires selected82 old hashes unchanged and exact new service/fixed/protected image absence; unknown ownership/close remains protected with no PID adoption or retry. No product51/SDK mutation, runtime installation, network/VPN forwarding, old256/259 cohort reuse or production installer/full-client/security claim.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected artifacts/task258-service-actor.c storage_protocol/run_case/proof_matches, task258-release-cases.cpp and259 process/pin/framing; source-only codec extends unchanged256 prefix and258 archive contract.
+- Assumption Handling: Verify terminal own-post replacement explicitly supersedes only the failed QA restoration method; do not claim old256 success. OS showsid supplies data, not authority; target ABI/current native proof remain mandatory.
+- Scope Boundary: Verify TASK-260 REQ-256 four QA/docs files, no product51/SDK/258/259 or old UNKNOWN edits; fixed new service/image/stage only and no runtime install/network activation.
+- Real Path / Mock Policy: Test actual System native file/DPAPI/refusal/child/SCM behavior and original resource handles. Synthetic codecs must be labeled model-only and cannot satisfy target acceptance.
+- Regression Surface: Verify every old positive/error/counter/ID/denial check remains, exact1736 v8/20 input order/v2 SD frames, original caps, current seven-module origins and54 pins/82 selected guards.
+- Security/Safety Notes: Verify durable calling0 before go, original SCM owner and exact identity deletion, raw fsync/close before parse and full actor/service/child/Job closure before all pins; unknown state retains namespace and cannot authorize cleanup.
+- Shortcut Risk Check: Verify no larger15s/16384 actor bounds, no guessed zero/refund/retirement, no skipped case, fake restored descriptor, stale context/PID adoption or old-cohort retry. Reconcile raw kernel counts to tracked original members.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract, real raw/archive/source provenance and original wholegraph. Obvious better alternative is immutable258 plus accepted259 context rather than another runtime/native implementation. Report all remaining product/fault/CI limits.
+Done Criteria:
+- Actual all20 revised cases/archive/SID/SD/input/raw evidence and original actor/service/child/Job/pin/guard/absence checks pass, or honest bounded partial with preserved unknown state; focused reviewed commit/push. No original256 restoration or full product acceptance claim.
+Planned Verification:
+- source-only: Frozen inputs/codec negative models/fixed scopes/caps/no secrets/diff/index.
+- fixture-only: Fresh System twentycase and original full ownership/retirement/54 pins/82 guards/exact absence, never substituted by models.

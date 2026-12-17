@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T04:25:02+00:00",
+  "updated_at_utc": "2026-12-17T04:54:14+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1264-20261217040358",
-  "exploration_output_plan_revision": 1264,
-  "exploration_output_at_utc": "2026-12-17T04:03:58+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1267-20261217043924",
+  "exploration_output_plan_revision": 1267,
+  "exploration_output_at_utc": "2026-12-17T04:39:24+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1264-20261217040358",
-  "ready_task_output_plan_revision": 1264,
-  "ready_task_output_at_utc": "2026-12-17T04:03:58+00:00",
-  "current_focus": "Current backup ordinary execution accepted; fresh System twentycase wholegraph next",
-  "next_gate": "REQ256 partial until new actual System twentycase and wholegraph evidence",
+  "ready_task_output_id": "continuous-hardening-r1267-20261217043924",
+  "ready_task_output_plan_revision": 1267,
+  "ready_task_output_at_utc": "2026-12-17T04:39:24+00:00",
+  "current_focus": "Actual twentycase component accepted; restricted-token release-leaf isolation next",
+  "next_gate": "Revised REQ256 twentycase accepted; remaining MB4 persistence/runtime/fault/client gates open",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3117,6 +3117,18 @@
       "covers": [
         "REQ-256"
       ]
+    },
+    {
+      "name": "TASK260 fresh System terminal twentycase component accepted",
+      "timestamp_utc": "2026-12-17T04:54:14+00:00",
+      "event_sequence": 4548,
+      "delivered": "Two private strict QA sources and two docs; actual immutable258 System twentycase plus current original wholegraph/54 pins and82 protected hashes",
+      "verified": "fixture-only e4c71a5ee5f4 all20 cases/independent child/14denials/SCM service50 natural retirement/actor0 and showsid0 original Jobs total2 active0 terminated0/54pin-close pairs. Original five coordinators0/closed/local0; raw7673/input26070/SD856/v8 proofs1736/131events48507bytes independently verified. ExactSD9004 to9404 ownpost/predelete and originalIDs;82guards/exactabsence. source-only ten models/766actual receipt negatives/Ruff/format/frozen51/current7 exact. Old256 stillfailed/allUNKNOWN preserved. Finite component only.",
+      "next": "Inspect and scope the already documented subsequent restricted-token release-leaf isolation acceptance within MB4. Read actual restricted actor access/token/held-parent logic and product release path/rights; implement the smallest meaningful real negative extension, preserve all20 cases and original resource/cap/ownership rules. Complete reviewed local checkpoint and authorized GitHub push before switching; continue sequentially through remaining MB4 and master backlog.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-256"
+      ]
     }
   ],
   "blocks": [
@@ -4908,8 +4920,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1264,
-  "event_sequence": 4535,
+  "plan_revision": 1267,
+  "event_sequence": 4549,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8626,6 +8638,16 @@
           "REQ-256"
         ],
         "plan_revision": 1264
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:39:22+00:00",
+        "event_sequence": 4538,
+        "role": "planner",
+        "evidence": "Planned requirements and acceptance matrix for TASK-260 REQ-256 actual System component. Same-agent execution/review, no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract read258 service owner/proof/child/terminal codec and259 exact current execution. Four files, new fixed-prefix UUID only,11 staged inputs/54 pins and original256 actor15s/16384 caps. Clarify failed restoration stays failed; terminal own-post method preserves every outcome/security boundary. Target showsid/crypto ABI before calling0/go, raw closure/strict decode/original SCM+child+Jobs before pin release;82 guards and new absence. Actual target is unverified until execution; no production/CI/fullclient claim.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1267
       }
     ],
     "implementer": [
@@ -11471,6 +11493,16 @@
           "REQ-256"
         ],
         "plan_revision": 1264
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:54:12+00:00",
+        "event_sequence": 4545,
+        "role": "implementer",
+        "evidence": "Implemented TASK-260 REQ-256 two private QA sources and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1267-20261217043924 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1267-20261217044307. Explicit current259 context/new t258-store UUID,11 staged inputs/54 pins; immutable258 binaries/product51/SDK unchanged. Target OS showsid in original Job, SHA ABI and absence before native actor. Durable calling0 before go, fsynced/closed raw actor before business decode, exact v8/input/SD and original SCM/service/child/outer Jobs before54 pin closes. No old-cohort reuse, SD restoration, policy/cap relaxation or saved-PID adoption.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1267
       }
     ],
     "validator": [
@@ -14105,6 +14137,16 @@
           "REQ-256"
         ],
         "plan_revision": 1264
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:54:12+00:00",
+        "event_sequence": 4546,
+        "role": "validator",
+        "evidence": "Validated TASK-260 REQ-256 fixture-only fresh e4c71a5ee5f4 actual System all20 cases and independent native child,14 restricted denials, exact service50 natural exit/original SCM/thread/process deletion. Actor0 and OSshowsid0 original Jobs raw48 total2/active0/terminated0 match one tracked member each; all native handles/ports/members/streams/allocations retired before54 pin-close pairs. Actual raw7673/fourframes/v8proof1736/input26070/SD856 independently downloaded and decoded. SDoriginal9004/narrow-current-predelete9404 exact; native ready5events8writesopen/done6events10writesclosed. Calling0 intent durable beforego;131events48507bytes, five original RPCs0/channelclosed/localNode0/stdio closed,82 guards stable/fixed-new-root-service absence, payload538263/minfree13675737088. source-only ten models/642 fixedword and109SD model negatives/766 actual downloaded receipt negatives/Ruff/format/frozen51/product26/current7/old259 pass. Retain all oldUNKNOWN; no fullproduct/installed96/immutable seed/remoteCI claim.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1267
       }
     ],
     "reviewer": [
@@ -16729,6 +16771,16 @@
           "REQ-256"
         ],
         "plan_revision": 1264
+      },
+      {
+        "timestamp_utc": "2026-12-17T04:54:13+00:00",
+        "event_sequence": 4547,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-260 REQ-256 Implementation Quality Contract in same-agent review. User-intent fit: closes the evidenced twentycase acceptance gap without adding product features. Strict raw version8/physical input order/exact target SID/relative SD/native original IDs and complete original ownership receipts support scoped result. Counterexamples cover all fixed counters, SD header/digest/internal structure, owner flags, duplicate frames/keys, missing/trailing archives and mismatched SID; missing evidence cannot become zero/success. Obvious better alternative: immutable258 binaries plus accepted259 lifecycle and a small explicit codec avoid another native/runtime implementation. No wire projection into old restoration expectations. The restored actor flag is thread reversion only. Original256 failure and primary/64fd UNKNOWN remain protected. Restricted-token release-leaf, simultaneous races/fault/crash/initializer/runtime/IPC/packaging/fullclients and CI stay open; QA seed trust and finite bounds remain explicit.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1267
       }
     ],
     "closer": []
@@ -16736,22 +16788,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4525,
+  "exploration_output_event_sequence": 4539,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4526,
+  "ready_task_output_event_sequence": 4540,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1200-20261216171207",
-      "timestamp_utc": "2026-12-16T17:12:07+00:00",
-      "plan_revision": 1200,
-      "event_sequence": 4270,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-244"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1203-20261216174029",
       "timestamp_utc": "2026-12-16T17:40:29+00:00",
@@ -16960,15 +17001,26 @@
         "TASK-259"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1267-20261217043924",
+      "timestamp_utc": "2026-12-17T04:39:24+00:00",
+      "plan_revision": 1267,
+      "event_sequence": 4540,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-260"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-259",
-  "current_task_entered_at_utc": "2026-12-17T04:04:00+00:00",
-  "current_task_event_sequence": 4527,
-  "current_task_ready_output_id": "continuous-hardening-r1264-20261217040358",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T04:25:02+00:00",
-  "current_task_closure_event_sequence": 4535,
+  "current_task_id": "TASK-260",
+  "current_task_entered_at_utc": "2026-12-17T04:39:26+00:00",
+  "current_task_event_sequence": 4541,
+  "current_task_ready_output_id": "continuous-hardening-r1267-20261217043924",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-17T04:54:14+00:00",
+  "current_task_closure_event_sequence": 4549,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19599,22 +19651,33 @@
       "event_sequence": 4535,
       "entry_event_sequence": 4527,
       "ready_task_output_id": "continuous-hardening-r1264-20261217040358"
+    },
+    {
+      "task_id": "TASK-260",
+      "status": "verified",
+      "reason": "checkpoint TASK260 fresh System terminal twentycase component accepted: Two private strict QA sources and two docs; actual immutable258 System twentycase plus current original wholegraph/54 pins and82 protected hashes",
+      "next": "Inspect and scope the already documented subsequent restricted-token release-leaf isolation acceptance within MB4. Read actual restricted actor access/token/held-parent logic and product release path/rights; implement the smallest meaningful real negative extension, preserve all20 cases and original resource/cap/ownership rules. Complete reviewed local checkpoint and authorized GitHub push before switching; continue sequentially through remaining MB4 and master backlog.",
+      "timestamp_utc": "2026-12-17T04:54:14+00:00",
+      "event_sequence": 4549,
+      "entry_event_sequence": 4541,
+      "ready_task_output_id": "continuous-hardening-r1267-20261217043924"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1264-20261217040448",
-  "pre_edit_plan_revision": 1264,
-  "pre_edit_at_utc": "2026-12-17T04:04:48+00:00",
-  "pre_edit_event_sequence": 4530,
-  "pre_edit_task_id": "TASK-259",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1267-20261217044307",
+  "pre_edit_plan_revision": 1267,
+  "pre_edit_at_utc": "2026-12-17T04:43:07+00:00",
+  "pre_edit_event_sequence": 4544,
+  "pre_edit_task_id": "TASK-260",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task259_backup_process.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task260_system_release.py",
+    ".idea-to-code/continuous-hardening/artifacts/task260_release_codec.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1264-20261217040358",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1264-20261217040358",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1267-20261217043924",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1267-20261217043924",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -28671,6 +28734,23 @@
       "plan_revision": 1264,
       "event_sequence": 4530,
       "at_utc": "2026-12-17T04:04:48+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1267-20261217044307",
+      "task_id": "TASK-260",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task260_system_release.py",
+        ".idea-to-code/continuous-hardening/artifacts/task260_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1267-20261217043924",
+      "exploration_output_id": "continuous-hardening-explore-r1267-20261217043924",
+      "visible_output_id": "continuous-hardening-visible-r1267-20261217044300",
+      "plan_revision": 1267,
+      "event_sequence": 4544,
+      "at_utc": "2026-12-17T04:43:07+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -37283,6 +37363,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1264-20261217040358",
       "event_sequence": 4529,
       "acquired_at_utc": "2026-12-17T04:04:47+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1267-20261217044302",
+      "owner": "agent",
+      "task_id": "TASK-260",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task260_system_release.py",
+        ".idea-to-code/continuous-hardening/artifacts/task260_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1267,
+      "ready_task_output_id": "continuous-hardening-r1267-20261217043924",
+      "exploration_output_id": "continuous-hardening-explore-r1267-20261217043924",
+      "event_sequence": 4543,
+      "acquired_at_utc": "2026-12-17T04:43:02+00:00"
     }
   ],
   "delegation_records": [
@@ -39191,6 +39287,16 @@
       "plan_revision": 1257,
       "event_sequence": 4513,
       "recorded_at_utc": "2026-12-17T03:43:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1264-20261217043916",
+      "classification": "new-related-scope",
+      "summary": "TASK260 fresh System release twentycase and wholegraph acceptance",
+      "rationale": "258 defines the terminal-negative method and259 verifies current execution/53-pin base. Read immutable258 actor protocol/go-ready-checked-done, strict native proof_matches, child reader and release ownership. New codec extends old256 unchanged prefix with exact version8/SD facts, preserving every original check. All material paths read before selecting this new original cohort.",
+      "action": "Actual REQ256 twentycase release acceptance using immutable258 actor/storage images and accepted259 current-backup Python34/seven-module process/pin context. New compiled-prefix t258-store UUID only; initial named service258, fixed ProgramFiles/MaskProxy image root and new protected QA258 root must be absent before activation. Keep inherited positive/independent child, all damaged/context/image cases and terminal missing-SID refusal; no SD restoration. The historical256 restore experiment stays failed. Current acceptance method follows D258/D260: exact terminal own-post descriptor plus original-ID deletion replaces the test-only restoration cycle, without changing the product or omitting any outcome/security boundary. Trusted OS sc.exe showsid runs in its own original Job to supply expected service SID data, not ownership authority or an immutable OS-tool claim; target CryptHashCertificate2 empty/abc preflight must pass before System activation. Eleven declared staged inputs/seven current SDK modules/54 source-runtime-ancestor pins, original payload1MiB/free256MiB and framing131072 remain. Actor output15s/16384 and process5s retain original256 caps; raw log fsynced/closed before parsing. Durable calling0 intent precedes go; original actor autonomously owns its single fresh SCM service/System process and independent child Job. Independently decode exact1736-byte version8 ready/done, all20 ordered encrypted input records with recipe/SHA, version2 SD archive with exact current service SID and own-post equality, all native denial/cleanup flags and original IDs. Original service/process/thread/child Jobs and actor/sc outer Jobs must retire; raw original Job counts reconcile tracked members, active0, then all54 pins close with receipts. Read-only postflight requires selected82 old hashes unchanged and exact new service/fixed/protected image absence; unknown ownership/close remains protected with no PID adoption or retry. No product51/SDK mutation, runtime installation, network/VPN forwarding, old256/259 cohort reuse or production installer/full-client/security claim.",
+      "plan_revision": 1264,
+      "event_sequence": 4536,
+      "recorded_at_utc": "2026-12-17T04:39:16+00:00"
     }
   ],
   "scope_override_records": [
@@ -40106,7 +40212,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1264-20261217040445",
+  "visible_output_id": "continuous-hardening-visible-r1267-20261217044300",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -44335,6 +44441,20 @@
       "at_utc": "2026-12-17T04:04:45+00:00",
       "assistant_body_sha256": "6ff70790801ae6bdf5c6261efba83d40d3f42f5b295dac89efcc4218cbdb2309",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1267-20261217044300",
+      "task_id": "TASK-260",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1267-20261217043924",
+      "exploration_output_id": "continuous-hardening-explore-r1267-20261217043924",
+      "plan_revision": 1267,
+      "event_sequence": 4542,
+      "at_utc": "2026-12-17T04:43:00+00:00",
+      "assistant_body_sha256": "bab87d2e72095cd6eb97d9e6e8600349d41dcfdfc2540cb41e2e85ee5b98d8d2",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -44642,9 +44762,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T04:03:55+00:00",
-  "master_backlog_plan_revision": 1264,
-  "master_backlog_event_sequence": 4523,
+  "master_backlog_synced_at_utc": "2026-12-17T04:39:21+00:00",
+  "master_backlog_plan_revision": 1267,
+  "master_backlog_event_sequence": 4537,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -47946,6 +48066,28 @@
         "REQ-256"
       ],
       "plan_revision": 1264
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:39:17+00:00",
+      "id": "D-260-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Actual REQ256 twentycase release acceptance using immutable258 actor/storage images and accepted259 current-backup Python34/seven-module process/pin context. New compiled-prefix t258-store UUID only; initial named service258, fixed ProgramFiles/MaskProxy image root and new protected QA258 root must be absent before activation. Keep inherited positive/independent child, all damaged/context/image cases and terminal missing-SID refusal; no SD restoration. The historical256 restore experiment stays failed. Current acceptance method follows D258/D260: exact terminal own-post descriptor plus original-ID deletion replaces the test-only restoration cycle, without changing the product or omitting any outcome/security boundary. Trusted OS sc.exe showsid runs in its own original Job to supply expected service SID data, not ownership authority or an immutable OS-tool claim; target CryptHashCertificate2 empty/abc preflight must pass before System activation. Eleven declared staged inputs/seven current SDK modules/54 source-runtime-ancestor pins, original payload1MiB/free256MiB and framing131072 remain. Actor output15s/16384 and process5s retain original256 caps; raw log fsynced/closed before parsing. Durable calling0 intent precedes go; original actor autonomously owns its single fresh SCM service/System process and independent child Job. Independently decode exact1736-byte version8 ready/done, all20 ordered encrypted input records with recipe/SHA, version2 SD archive with exact current service SID and own-post equality, all native denial/cleanup flags and original IDs. Original service/process/thread/child Jobs and actor/sc outer Jobs must retire; raw original Job counts reconcile tracked members, active0, then all54 pins close with receipts. Read-only postflight requires selected82 old hashes unchanged and exact new service/fixed/protected image absence; unknown ownership/close remains protected with no PID adoption or retry. No product51/SDK mutation, runtime installation, network/VPN forwarding, old256/259 cohort reuse or production installer/full-client/security claim. Technical acceptance clarification: REQ256 original description records the now-failed test-only SD restoration method; current requirements/acceptance matrix use the explicitly documented terminal-negative replacement from D258. It must never be reported as successful old restoration or retrospective256 acceptance. User product/security goal is unchanged. Local ordinary crypt32 empty/null/abc ABI probe succeeds1/error0/32-byte independent SHA; it is not target/System evidence. Microsoft primary Sc documentation lists showsid; actual local inactive-name showsid0 is public SID metadata only. Current backup must run its own query before activation. Preserve64fd bootstrap UNKNOWN and all older protected scopes.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1264
+    },
+    {
+      "timestamp_utc": "2026-12-17T04:54:11+00:00",
+      "id": "I-260-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: compose the accepted current259 execution context with immutable258 native images and an explicit version8 codec rather than another native/runtime implementation. Target SHA ABI and OS SID metadata are supporting preflight; only original actual System receipts satisfy acceptance. Preserve old256 failed restoration; new own-post terminal descriptor is exact and observed9404, not a semantic relaxation or restoration success. Historical model wire returns hex text; first incorrect bytes adaptation failed before remote execution and was fixed with fromhex. Diagnostic metadata readers initially assumed nonexistent frozen map/product26 dict; final preflight uses actual native51 map/product26 list. All local failures preserved. Fresh actual cohort first run succeeds. No useful new skill-rule change established.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1267
     }
   ],
   "pending_plan_update_sections": [],
@@ -48483,8 +48625,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "b6e546769e3dec30c53da630a417971bd9674873f77636e8f8caa6d9312cb6dc",
-  "ready_task_output_plan_fingerprint": "b6e546769e3dec30c53da630a417971bd9674873f77636e8f8caa6d9312cb6dc",
+  "exploration_output_plan_fingerprint": "b815fdd591c7760cfd5a45344c7eb67d5b43e221bb3c88ff97629659b4fa5244",
+  "ready_task_output_plan_fingerprint": "b815fdd591c7760cfd5a45344c7eb67d5b43e221bb3c88ff97629659b4fa5244",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
