@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 actual protected release adversarial acceptance
-- Next gate: REQ255 bounded real write/read component accepted; broader persistence negatives/recovery remain256+
+- Current focus: Paused at user-requested session boundary; TASK256 SDrestore diagnostic gap and new UNKNOWN remain
+- Next gate: REQ256 partial; actual SD restoration and whole native graph acceptance failed, no complete product claim
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-255 REQ-255 fourteen QA/docs paths/frozen51. Inspected task252-storage-probe.cpp create_objects writer closure, task252-child-reader.cpp StorageRuntime and storage_release.hpp live parent API. Controlled exploration/acceptance matrix/eight-field quality contract. Real System file create/write/flush/readback/reopen/live collision/closed-parent/independent image reader and original graph retirement; corrupt/permission/thread concurrency/fault recovery explicit256+. No product edits, cap increases, old UNKNOWN adoption or host/installer activation. | REQ-255 |
-| Implementer | Implemented TASK-255 REQ-255 eleven private QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1246-20261216215806 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1246-20261216215851. Frozen51 real System fixture composes live image/write-before-parent-close, existing release reader, held collisions, closed-parent refusal, independent child image binding, version6 1000-byte proof and own original-ID release cleanup. Retained explicit heap owners on failure, source-only QA O1 after two over-cap compilations, unchanged product Release/caps. Actual worker/raw coordinator derived from252, no old adoption/activation. | REQ-255 |
-| Validator | Validated TASK-255 REQ-255 source-only exact51/compiled26/source142SDK96pkg98/history252, strict pinned MSVC14.36.32532SDK10.0.22621C++20W4WXstatic, QA4cppO1/product13cppdefaultRelease, source ordering/explicit close/no repair. fixture-only13 models/66release receipt negatives, actual fresh System cohorttask255-storage-65b858697c create0/commit0/write-flush-readback4SD2Crypto2handles, existing read0/verify0/2SD1Crypto2handles/full image IDs-hash-bytes, held183/32 and closedparent13 zero read-Crypto, original independent child revision4. Actual318receipt mutations reject, raw4729bytes3writes/hash-fsync-close/readback, actualOScoordinator2864exit0/logclosed;three outerJobs+childJob/SCM/process/thread/ownedobjects/ownrelease-image absence before117pins/6oldmaps. Execsessions64799exit1/55822exit1/64294exit0 observed, failed source-builds retained; cap unchanged. Corrupt/permission/release-restricted/threaded/fault/crash/recovery not executed. | REQ-255 |
-| Reviewer | Reviewed TASK-255 REQ-255 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: bounded real write/read composition of mature original252 coordinator/child with frozen51 rather than new transport/large generic fixture/product refactor. Actual System/noThread/nativeSD/live-context/share0/DPAPI/write-flush-readback/separate reader actualimage and original resource retirement evidenced. Old14 denials not new release isolation; 318 receipt mutations not native corruption. Both oversized builds preserved, initial PE-data hypothesis refuted and O1 onlyQA demonstrably245760 under originalcap, product unchanged. No production initializer/host activation/rollback/fault/completepersistence or oldUNKNOWN cleanup claim. Next256 negative cases explicit, full MB requirements remain. | REQ-255 |
+| Planner | Planned requirements and acceptance matrix TASK-256 REQ-256 fourteen QA/docs paths/frozen51/26inputs/history255, Controlled Exploration and Implementation Quality Contract. Inspected storage_release.cpp read_record/verify/prepare_context and task255-release-cases.cpp. Twenty actual native damaged/truncated/header/cipher/strictSD/wrongroot/validDPAPIwrongnonce/wrongimage/finalpositive cases, encrypted input archive131072/4096chunks/flush-before-attempt, known close and own-ID byte restore; actualSD ownpost comparison. New1704wire20x8DWORD+16aggregates, originalcaps/QA-onlyO1/complete original graph. No product repair/old adoption/fullrecovery; restricted-token/race/fault/crash explicit257+. | REQ-256 |
+| Implementer | Implemented TASK-256 REQ-256 artifacts/task256-release-cases.cpp and ten companion QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1250-20261216221755 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1250-20261216221828. Added preowned twentycase native file mutation/existingread/expectedwrongcontext/image/strictSD and exactencrypted input archive;1704wire/version7/independent source-generated decoder/archive recipes. Frozen51 unchanged; missing explicit header corrected after preserving first failed build. Actual native cohort failed in SDrestore path; sources/context kept immutable, no retries/cleanup/adoption or complete delivery claim. | REQ-256 |
+| Validator | Validated TASK-256 REQ-256 source-only frozen51/compiled26/142SDK96pkg98/history255/pinnedC++20W4WXstatic/QA-onlyO1/sourceorder and fixedcaps251904-byte tool. fixture-only13models/437additional receipt-archive negatives pass; native System15input records/14complete, case14product5 zeroReadCrypto/knownclose/unchanged then SDrestore-path13. Native proof1704phase3stage38; secondSet0/fourthSDqueryattempt not enough to distinguish error/rawSD/profile branch. Cases15-19/independentchild/fullcleanup unverified. ActualOS23184exit1/logclosed, before-actor forced-drainedJobs/SCMabsentfalse/Delete0/zero117pins; new256UNKNOWN. ReadonlyOS10848exit0/logclosed/failedproofdownload/readydoneabsent. Fullraw7289 includes20waiting+7269collectorsuffix exacthash; corrected local analysis preserved. Before-finally4guardmaps match. Firstbuild13676exit1/second32315exit0/model38360exit0/preflight20547exit0 observed; initial connector exit collected late and reporting gap disclosed. No passing REQ256/full persistence. | REQ-256 |
+| Reviewer | Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: preserve bounded native failure and add distinct SD-stage results/full native descriptors in controlled future repair rather than speculate flags, weaken raw/profile assertion, retry executed context or mutate product51. Partial native evidence supports cases0-13/case14productrefusal, not verified SDrestore or wholeacceptance. Current source cannot disambiguate query4 from finaldescriptorchecks; no product defect established. New fixedimage namespace/service/117protections UNKNOWN preserved, primary repeat forbidden; backup needs independently approvedcontext. All original coordinator results/logs known or bounded diagnosis, source/build/context retained. User-requested pause after local partialcheckpoint, not full development done. | REQ-256 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -23790,4 +23790,101 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK255 actual SYSTEM protected release write/read component: Frozen51 real System release write/readback/existingread/heldcollisions/closedparent/independentimage reader/own-ID cleanup and three docs; verified: source-only exact51/26compiled/142SDK96pkg98/history252/strictpinnedC++20W4WXstatic/QAonlyO1/productRelease/current1246. fixture-only13models66release receipt negatives; actual System write0read0/fullimage/18332collisions/closedparent13;318actualreceiptmutationsreject/raw4729bytes3writes/hashfsyncclose;originalOSPID2864exit0/logclosed/3outerJobs+childJob/SCM-child-resource-retirement/ownrelease-image absence/117pins6oldmaps. Failed native264192 builds preserved;final245760 cap unchanged. No corruption/permission/releaseisolation/threadrace/fault/crash/initializer/fullpersistence claim.; gate: pass
 - Covers: REQ-255
+
+### 2026-12-16T22:17:37+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1246-20261216221737: new-related-scope TASK256 actual protected release damage and context/SD refusals
+
+### 2026-12-16T22:17:37+00:00 - requirement-add
+
+- Detail: REQ-256: MB4 real System release adversarial acceptance for unchanged51 after255 actual write/read. New exclusive owned service/store/image and immutable255 history; preserve all existing checks/caps/QA-only O1. Twenty native cases: pristine image-positive; magic/reserved/zero-count/over-count; empty/15/23/24-byte/mid/last-byte truncations; trailing/oversize; cipher corruption; actual restricted SD missingserviceSID; header count mismatch; wrong original root; valid SystemDPAPI wrongnonce; valid SystemDPAPI wrongimage digest with metadata success but actualimage refusal; final pristine/image success. Before each product attempt archive exact encrypted input, length/index/SHA; after known close prove input bytes unchanged. QA-only writes/restores own original-ID file; no product repair. ActualSD conflict restore only after originalID and own-postSD match, verify originalSD bytes, no CAS/hostileSystem guarantee. Existing20 complete owner slots/explicit close; retained onunknown. Extend1000-byte proof by704 to1704/version7, 20x8DWORD rows+16 aggregates; raw release-inputs.bin <=131072 saved beforebusiness assertions, each <=4096 write+flush, original close/hash/source/reader verified. Native header/SD/context failures refuse beforeCrypto where applicable; actualCrypto error class bounded and recorded, no arbitrary error acceptance. Whole Job/SCM/child/log/pin/guard cleanup and original release/image absence mandatory. No source repair, production initializer/activation, oldUNKNOWN/reboot/push. Restricted-token release leaf access, actual simultaneous race, write/flush/close faults, rollback/crash/fullruntime remain subsequent257+.
+- Covers: REQ-256
+
+### 2026-12-16T22:17:38+00:00 - record-D
+
+- Detail: D-256-1: MB4 real System release adversarial acceptance for unchanged51 after255 actual write/read. New exclusive owned service/store/image and immutable255 history; preserve all existing checks/caps/QA-only O1. Twenty native cases: pristine image-positive; magic/reserved/zero-count/over-count; empty/15/23/24-byte/mid/last-byte truncations; trailing/oversize; cipher corruption; actual restricted SD missingserviceSID; header count mismatch; wrong original root; valid SystemDPAPI wrongnonce; valid SystemDPAPI wrongimage digest with metadata success but actualimage refusal; final pristine/image success. Before each product attempt archive exact encrypted input, length/index/SHA; after known close prove input bytes unchanged. QA-only writes/restores own original-ID file; no product repair. ActualSD conflict restore only after originalID and own-postSD match, verify originalSD bytes, no CAS/hostileSystem guarantee. Existing20 complete owner slots/explicit close; retained onunknown. Extend1000-byte proof by704 to1704/version7, 20x8DWORD rows+16 aggregates; raw release-inputs.bin <=131072 saved beforebusiness assertions, each <=4096 write+flush, original close/hash/source/reader verified. Native header/SD/context failures refuse beforeCrypto where applicable; actualCrypto error class bounded and recorded, no arbitrary error acceptance. Whole Job/SCM/child/log/pin/guard cleanup and original release/image absence mandatory. No source repair, production initializer/activation, oldUNKNOWN/reboot/push. Restricted-token release leaf access, actual simultaneous race, write/flush/close faults, rollback/crash/fullruntime remain subsequent257+. All native owner/NT/crypto/SD/output slots registered before calls; preserve every failed first build/cohort withoutrebind. New archive private proofSD/current ownedroot, no plaintext nonce/ciphertext from realaccounts. Archive receipts are independent Python SHA checked, product unchanged flag requires actual byte comparison. Existing14 restricted denials remainoldobjects, not new release leaf isolation. New strictSD missingSID refusal is actual product predicate evidence, not all hostile privilege cases.
+- Covers: REQ-256
+
+### 2026-12-16T22:17:42+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-16T22:17:54+00:00 - role-planner
+
+- Detail: Planned requirements and acceptance matrix TASK-256 REQ-256 fourteen QA/docs paths/frozen51/26inputs/history255, Controlled Exploration and Implementation Quality Contract. Inspected storage_release.cpp read_record/verify/prepare_context and task255-release-cases.cpp. Twenty actual native damaged/truncated/header/cipher/strictSD/wrongroot/validDPAPIwrongnonce/wrongimage/finalpositive cases, encrypted input archive131072/4096chunks/flush-before-attempt, known close and own-ID byte restore; actualSD ownpost comparison. New1704wire20x8DWORD+16aggregates, originalcaps/QA-onlyO1/complete original graph. No product repair/old adoption/fullrecovery; restricted-token/race/fault/crash explicit257+.
+- Covers: REQ-256
+
+### 2026-12-16T22:17:55+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1250-20261216221755
+
+### 2026-12-16T22:17:57+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-256; ready_output=continuous-hardening-r1250-20261216221755
+
+### 2026-12-16T22:18:25+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1250-20261216221825 for TASK-256
+
+### 2026-12-16T22:18:26+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1250-20261216221826: agent owns TASK-256
+
+### 2026-12-16T22:18:28+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1250-20261216221828 for TASK-256
+
+### 2026-12-17T00:35:47+00:00 - record-F
+
+- Detail: F-256-1: First strict build task256-native-4xqj4ror fails C2039/C3861 in QA release cases: storage_security_matches used without explicit storage_security.hpp include. Actor compiles; no remote native/context/SCM test started. Preserve complete source/product/build/log hashes first-build-failure.json. Originalexecsession13676exit1 and connect69783exit0 observed; originalconnect exit was not collected before dependent local runner start, an execution-order mistake, not a claim of clean observed sequencing. Source build snapshot and current hash reconciliation required. User had to request progress; monitoring/reporting lapse acknowledged. Add only explicit QA header, no product/policy/assertion relaxation, fresh build and immediate finite polling.
+- Covers: REQ-256
+
+### 2026-12-17T01:54:49+00:00 - record-F
+
+- Detail: F-256-2: Actual cohort task256-storage-add478f946 failed. OriginalOScoordinator23184exit1/logfsyncedclosed; SYSTEM failed proof version7/1704 phase3/error13/stage38. Encrypted input archive22840bytes has15 complete index0..14 records/independentSHA;14 cases0..13 completed. Row14 actual strictSD missingSID refuses5 beforeRead/Crypto,knownclose/byteunchanged1,then QA restore path fails: second SetSecurityInfo returned0 and fourth SDquery was attempted; its result/validity versus final rawSD/profile checks not separately captured. No exact original/narrow/current/restored SD bytes persisted, cannot disambiguate or establish product defect/verifiedrestore. Cases15..19/independentchild/fullcleanup not reached. Preserve failed sources/build/context/logs/archive/proof; no rebind/assertionrelaxation. Native actor originaljoined/process_retired true but service_absentfalse/Delete0; outer before/actor Jobs forced-drained-closed, afterJob notrun; zero117pins closed. New UNKNOWN MaskProxyStorageProbe256, t256-store-fa44c2443a19, protectedMaskProxyQA256-fa44c2443a19 and fixedProgramFilesMaskProxy. ReadonlyOS10848exit0/logclosed downloadsfailed.bin1704,ready/doneabsent; no laterquery grants cleanup. Windows/Linux before-finally mapsmatch. Diagnosehelper46036 firstcomparedfullraw tocollector suffix incorrectly; fullraw7289 includes20-byte waiting prefix plus7269 collector suffix with exactdiagnostichash; framesmatch. Both original logs retained, no native bytes lost.
+- Covers: REQ-256
+
+### 2026-12-17T01:54:50+00:00 - record-D
+
+- Detail: D-256-2: User requests durable session recording and pause after current work for exit/re-entry. Finish only bounded diagnosis/review/localpartialcheckpoint now; do not launch nexttask. Onresume read activeledger/build-task256 failure-review and raw contexts, do not claim255/256 complete product. Controlled repair needs per-SD-stage result/length/control/fullbytes durably before assertions, with actual original and own-post state, no weaker restoration/assertion. Primary fixedProgramFilesMaskProxy now256UNKNOWN prevents another fresh exclusive fixed-image fixture; do not delete/adopt/reuse or rerun oldcohort. Independently explore approved backup10.20.30.10 context/toolchain/hostkey/runtime before any new native test; user provided backup but it is unused/unapproved asruntime, no primarycontext transplant. Preserve old7228972296/217227243246247 andnew256UNKNOWN; completeclients/masterrequirements remain.
+- Covers: REQ-256
+
+### 2026-12-17T01:54:52+00:00 - role-implementer
+
+- Detail: Implemented TASK-256 REQ-256 artifacts/task256-release-cases.cpp and ten companion QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1250-20261216221755 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1250-20261216221828. Added preowned twentycase native file mutation/existingread/expectedwrongcontext/image/strictSD and exactencrypted input archive;1704wire/version7/independent source-generated decoder/archive recipes. Frozen51 unchanged; missing explicit header corrected after preserving first failed build. Actual native cohort failed in SDrestore path; sources/context kept immutable, no retries/cleanup/adoption or complete delivery claim.
+- Covers: REQ-256
+
+### 2026-12-17T01:54:52+00:00 - role-validator
+
+- Detail: Validated TASK-256 REQ-256 source-only frozen51/compiled26/142SDK96pkg98/history255/pinnedC++20W4WXstatic/QA-onlyO1/sourceorder and fixedcaps251904-byte tool. fixture-only13models/437additional receipt-archive negatives pass; native System15input records/14complete, case14product5 zeroReadCrypto/knownclose/unchanged then SDrestore-path13. Native proof1704phase3stage38; secondSet0/fourthSDqueryattempt not enough to distinguish error/rawSD/profile branch. Cases15-19/independentchild/fullcleanup unverified. ActualOS23184exit1/logclosed, before-actor forced-drainedJobs/SCMabsentfalse/Delete0/zero117pins; new256UNKNOWN. ReadonlyOS10848exit0/logclosed/failedproofdownload/readydoneabsent. Fullraw7289 includes20waiting+7269collectorsuffix exacthash; corrected local analysis preserved. Before-finally4guardmaps match. Firstbuild13676exit1/second32315exit0/model38360exit0/preflight20547exit0 observed; initial connector exit collected late and reporting gap disclosed. No passing REQ256/full persistence.
+- Covers: REQ-256
+
+### 2026-12-17T01:54:53+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: preserve bounded native failure and add distinct SD-stage results/full native descriptors in controlled future repair rather than speculate flags, weaken raw/profile assertion, retry executed context or mutate product51. Partial native evidence supports cases0-13/case14productrefusal, not verified SDrestore or wholeacceptance. Current source cannot disambiguate query4 from finaldescriptorchecks; no product defect established. New fixedimage namespace/service/117protections UNKNOWN preserved, primary repeat forbidden; backup needs independently approvedcontext. All original coordinator results/logs known or bounded diagnosis, source/build/context retained. User-requested pause after local partialcheckpoint, not full development done.
+- Covers: REQ-256
+
+### 2026-12-17T01:54:54+00:00 - record-I
+
+- Detail: I-256: Learning: an actual SD conflict fixture needs each raw original/post/current/restored descriptor and separate API/validation/equality observations persisted before assertions. Encrypted-input evidence alone cannot explain descriptor mutation. Keep full log versus collector suffix distinct (waiting prefix20); no native byte loss. Missing include is QA bug; restore-path13 is bounded unclassified failure, not product defect. Record late result collection and user-visible reporting lapse, do not claim uninterrupted work. No skill changes installed. Preserve native-executed cohorts and use independent approved environment before future tests; no automatic UNKNOWN cleanup.
+- Covers: REQ-256
+
+## TASK256 partial native release damage diagnosis (gate: partial)
+
+- Timestamp: 2026-12-17T01:54:54+00:00
+- Delivered: Frozen51 QA adversarial fixture/1704wire/encrypted input archive/three docs and bounded failure diagnosis; user-requested session pause boundary
+- Verified: source-only exact51/26compiled/142SDK96pkg98/history255/strictpinnedbuild/QA-onlyO1/251904bytes/originalcaps/current1250. fixture-only13models437negative checks pass; actual15inputs/14complete/case14product5-knownclose-unchanged then unclassified SDrestore-path13;20case acceptance NOT complete. OriginalOS23184exit1/logclosed/readonly10848exit0/logclosed/failed1704/readydoneabsent. Before-actor Jobs forced-drained; SCMabsentfalse/Delete0/zero117pins/new256UNKNOWN. Fullraw7289=20waiting+7269suffix exacthash;4oldguardmaps match; native source/build/logs immutable. Firstcompile failure and monitoring/order/analysis errors preserved honestly.
+- Next: User asks pause after current work: inspect exact7tracked/11privateQA sources/secrets/index527 and localcommit partial diagnosis, no push. Preserve entire workingdir/.idea-to-code/build, do not clear logs or local. Onresume read AGENTS/rules/development/security/currentactiveledger/build-task256 failure-review then diagnose missing SD-stage native outputs; no guessed product fix/assertionrelaxation. Do not edit/rebind/retry256 cohort, remove/adopt newMaskProxyStorageProbe256/t256-store-fa44c2443a19/MaskProxyQA256-fa44c2443a19/fixedProgramFilesMaskProxy/117 UNKNOWN. Primary fixedimage cannot host another fresh fixture. Independently explore authorized backup10.20.30.10 hostkey/runtime/toolchain/isolation before any native use, no transplant ofprimarycontext. Controlledrepair needs actual perstage SDresult-length-control-fullbytes before assertions; broader restrictedrelease/threadrace/writeflushclosefaults/rollbackcrash/initializer/fullclients/masterpending. Keepold7228972296/217227243246247UNKNOWN.
+- Covers: REQ-256
+
+### Verification - TASK256 partial native release damage diagnosis (gate: partial)
+
+- Timestamp: 2026-12-17T01:54:54+00:00
+- Verified: source-only exact51/26compiled/142SDK96pkg98/history255/strictpinnedbuild/QA-onlyO1/251904bytes/originalcaps/current1250. fixture-only13models437negative checks pass; actual15inputs/14complete/case14product5-knownclose-unchanged then unclassified SDrestore-path13;20case acceptance NOT complete. OriginalOS23184exit1/logclosed/readonly10848exit0/logclosed/failed1704/readydoneabsent. Before-actor Jobs forced-drained; SCMabsentfalse/Delete0/zero117pins/new256UNKNOWN. Fullraw7289=20waiting+7269suffix exacthash;4oldguardmaps match; native source/build/logs immutable. Firstcompile failure and monitoring/order/analysis errors preserved honestly.
+- Covers: REQ-256
+
+### 2026-12-17T01:54:55+00:00 - checkpoint
+
+- Detail: TASK256 partial native release damage diagnosis: Frozen51 QA adversarial fixture/1704wire/encrypted input archive/three docs and bounded failure diagnosis; user-requested session pause boundary; verified: source-only exact51/26compiled/142SDK96pkg98/history255/strictpinnedbuild/QA-onlyO1/251904bytes/originalcaps/current1250. fixture-only13models437negative checks pass; actual15inputs/14complete/case14product5-knownclose-unchanged then unclassified SDrestore-path13;20case acceptance NOT complete. OriginalOS23184exit1/logclosed/readonly10848exit0/logclosed/failed1704/readydoneabsent. Before-actor Jobs forced-drained; SCMabsentfalse/Delete0/zero117pins/new256UNKNOWN. Fullraw7289=20waiting+7269suffix exacthash;4oldguardmaps match; native source/build/logs immutable. Firstcompile failure and monitoring/order/analysis errors preserved honestly.; gate: partial
+- Covers: REQ-256
 

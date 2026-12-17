@@ -1278361,6 +1278361,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278413,28 +1278414,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: TASK254 real SYSTEM file persistence remains unexecuted.
+- Trigger: TASK255 actual System positive/held collision complete; corrupt/header/context/SD negatives remain unexecuted.
 - Constraints:
-  - Fourteen QA/docs paths only; exact51 product frozen. Fresh primary85 native owner; preserve old UNKNOWN and all historical evidence, caps and original ownership.
+  - Fourteen new QA/docs paths; frozen51/142SDK96pkg98/history255. No cap changes, old adoption, activation, reboot or push.
 - Planned Scope:
-  - Required Now: Real SYSTEM release write/readback/existing read, held collisions, closed runtime parent refusal, independent original child decrypt and exact actual image admission; actual native resource closure and own-ID cleanup/absence.
-  - Deferred: Corrupt/truncate/permission conflicts/threaded concurrency/fault injection in256+, trusted installer/runtime/service composition, rollback/crash/IPC/journal/full clients.
-  - What READY Will Cover: Eleven new private QA inputs plus three docs. No product edits or full persistence acceptance.
+  - Required Now: Twenty actual System native data/SD/context/image cases with exact before-attempt input archive, after-attempt unchanged bytes, controlled own-ID restore, version7 proof and complete original resource retirement.
+  - Deferred: Restricted-token release access, simultaneous threaded race, write/flush/close faults, rollback/crash/initializer/runtime/IPC/journal/full clients.
+  - What READY Will Cover: Eleven private new QA inputs and three docs; no product changes or production recovery claim.
 - Options Considered:
-  - Reuse mature252 fixture with writer insertion before state/receipt close, selected over new privileged transport or huge all-fault fixture.
+  - Extend accepted255 original owner with bounded native cases and exact encrypted input evidence, selected over mocked decrypt errors or new transport.
 - Decision:
-  - Chosen option: Frozen51 and inherited image regression; new explicit preowned release helper and revised independent reader, version6 proof, immutable252 historical evidence.
-  - Decision reason: Tests the actual previously uncovered SystemDPAPI/file branches while preserving established original handle/Job/SCM retirement.
-  - Rejected options: Local guards as System file proof, record copies as live authority, widening caps, adopting old contexts or current same-name resources.
-  - Unverified items: Actual outputs until execution; release restricted-token access is not covered by old14 denials. No crash/rollback/fault proof.
+  - Chosen option: Twenty rows and16 aggregates extend1000 to1704 bytes; own-ID QA corruption/restore, live original Runtime and fresh release owners, preowned native outputs; valid SystemDPAPI wrongcontext/image counterexamples.
+  - Decision reason: Distinguishes actual read/header/decrypt/context/strictSD boundaries and metadata admission from whole image admission.
+  - Rejected options: Validator mutations as native tests, arbitrary native errors as expected refusal, repair in product, widened ACLs/caps, overwrite external changes or old failed cohorts.
+  - Unverified items: All actual case outputs until execution; malicious-System race/rollback and input archive close on failed owner path not inferred.
   - Decision adequacy:
-    - Alternatives checked: Source-read252 create_objects closes writers before child; image setup can move before closure. ChildRuntime record lifetime and release API demand original parents until close.
-    - Why selected path is better under current constraints: Uses existing isolated native coordinator and exact frozen components with a small QA-only addition.
-    - Not-proven-optimal boundary: Bounded first real acceptance only; later adversarial/fault cases and production integration mandatory.
+    - Alternatives checked: Read storage_release.cpp prepare_context/verify/read_record and task255-release-cases.cpp original metadata/relative open/knownclose/own cleanup. Header size24, cap16384, current SystemDPAPI and coupled Runtime define independent expected stages.
+    - Why selected path is better under current constraints: Small QA-only extension preserves frozen native implementation and mature coordinator/independent child retirement.
+    - Not-proven-optimal boundary: Twenty bounded cases, no exhaustive ciphertext fuzzing, runtime-create authority, product mutation or full fault/recovery acceptance.
 - Verification Plan:
-  - source-only: Exact51/142SDK96pkg98/history, bounded protocol/native call ordering, generated worker imports, byte-exact inputs, secrets and index.
-  - fixture-only: Strict pinned native QA build, model receipt corruption and actual fresh System write/read/collision/closed-parent/independent child; original graphs/logs/guards/pins and own release absence.
-- Required User Input: none; previously authorized isolated tests and local checkpoints.
+  - source-only: Exact51/compiled26/142SDK96pkg98/history255, strict pinned build/QA O1, 1704 wire/8192line/16384total/archive131072 bounds, no plaintext secrets, source ordering/native owners.
+  - fixture-only: Local exact generated decoder negatives, twenty actual System cases and input archive independentSHA/recipe/unchanged evidence; original Jobs/SCM/child/pins/logs/guards/own absence.
+- Required User Input: none; existing authorized isolated native tests and local checkpoints.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1278546,6 +1278547,8 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 | REQ-254 | MB4 protectedreleasecomponent | Originalfixedfile/SystemDPAPI/livecontexts | Localguardnegative-only | Not initializerauth | Old48/new51 | Businessvsnativeclosure | Existing8K-16Kbounds | No runtimecreate | ActualSYSfilepending255 | No secretsinputs | Local17CTest/source | Fullpersist/fault/recoverypending | source-only;fixture-only |
 
 | REQ-255 | MB4 actual release write/read | System original file and independent reader | Exact51 no activation | Fourteen QA/docs paths | Mature252 native owner | Held collisions/closed parent | Original caps | Old history exact | Owned graph before pins | Business/native facts separate | No secret logs | source-only;fixture-only | Corrupt/fault/recovery pending256+ |
+
+| REQ-256 | MB4 release adversarial evidence | Twenty actual data-SD-context-image cases | Frozen51 QA-only | Fourteen paths | Original255 owner | No repair/unknown retains | Original caps/archive131072 | Old255 exact | Known close then own restore | Actual input SHA/unchanged | No plaintext secrets | source-only;fixture-only | Race/fault/recovery pending257+ |
 
 ## Master Backlog
 
@@ -1279634,6 +1279637,8 @@ TASK253 inactiveReleaseBindingData embedsInstallationReceiptData,ownreleaseStora
 TASK254 inactiveStorageRelease. Separatecreate/livewrittenStorageIdentity+StorageInstallation+admittedImageRoot/nativeSD/trustedSID, existingopen/originaldir+liveRuntime/nativeSID;retainborrowedparentsuntilknownclose. Preownedthread/process querytoken slots;actualprimarySystem/noThread necessarycontext,callerfixedservice/initializer authstillmandatory. Validateactualdir/state/receipt/releaseSD with218/GetSecurityInfo completeallocation/8192acceptedlength,nonreparse-singlelink-knownIDs. BeforewriteexpectedContext comesfromlivecoupledreceipt/currentstate.receipt_data;readfromliveRuntime.record;SIDnative32canonicallyequalsrecord,notSIDauth. Fixedrelease NtCreateFile share0/createvsopen/preownedIOSTATUS/HANDLE/unusualoutputsUNKNOWN. Entropy224 domain16+old184canonicalreceipt+originalreleaseID24,DPAPIcurrentSystemUIForbidden;24header magic16/cipherlenLE4/reserved0/max16384 acceptedcipher,352plaintext. Onecommit:contextlive+fileempty,encode253/liveimageunchanged,preownedProtectoutput,onewriteCount/flush/readback/decrypt-once/canonical-exactcontext;anypartial/flush/readbackuncertain WriteUnknown,no retry. Existingverify one-read-exactsize/EOF+Unprotect/352codec/nativecontext+coupledrecord;imageRootadmission followsoutside beforewholeRuntimepublication. TwoCryptooutputs/fourSDowners,closeonce/zeroize/knownLocalFree/file-tokenClose;unknownretainswholeowner/parents. BusinessReleaseOutcome/error preserved independently from native_unknown/closed/close_error;resourceclosure notdataresult. Stats actualcalls/bytes withwriteUnknown evenzero-count failure. No file/path/callback/destructorcleanup/overwrite/truncate/delete/repair/actualinitializer endpoint. Local51strict/17CTest actualordinarySystemrefusal orSystem-invalidparents conditionalindependenttokenprobe;actualselfimpersonation rejectsbeforefileIO/knownrestore;fresh/close/repeat guards. No localSystempositive/fileIO branch acceptance. Next255 freshapprovedSystemfixture mustprovideactuallivewrittenparents andimage,corrupt/context/collision/concurrency/reopen/SD/token/free/JobSCM/pin evidence,olddata protected. Currentplanningcomplete beforeREADY;latermaterialdesignchange refreshgates.
 
 MB4 actual SYSTEM protected release acceptance for committed51, using a fresh dedicated owned native fixture, mature252 original coordinator and exclusive fresh image/store. Insert image admission and StorageRelease create/commit/readback before live state/receipt close; close release/image before parents. Then real Runtime/release existing-only read, exact record/image/ID verification, held create/open collisions and closed-parent refusal; separate original child independently decrypts release and admits actual image before close. Capture real counts/results in version6 private proof, preserve old14 restricted denials as old image/store coverage only. Cleanup release using own observed ID and known originals before old directory/image deletion, exact absence. Original process/thread/Job/SCM/log/pin/guard retirement or bounded UNKNOWN mandatory. Product51/142SDK96pkg98/history unchanged. No source repair, host activation, installer claims, reboot, push or old UNKNOWN adoption. Corruption/truncation, permission mutation, threaded concurrency and write/flush/close faults remain explicit next256+; this task does not close full persistence/recovery. New QA release owners retained on any unknown, explicit once close, actual raw business/close counters in proof before assertions. Writer liveimage opened from fresh fixed MaskProxy/abc SHA; no arbitrary path or old adoption. Independent child compares all image record fields then closes ImageRoot/release before Runtime. QA-only release cleanup uses original metadata ID and relative DELETE open, removes only its fresh file and verifies absence. Preserve all first failed builds/cohorts, use original raw logs before parsing. Source51 unchanged.
+
+MB4 real System release adversarial acceptance for unchanged51 after255 actual write/read. New exclusive owned service/store/image and immutable255 history; preserve all existing checks/caps/QA-only O1. Twenty native cases: pristine image-positive; magic/reserved/zero-count/over-count; empty/15/23/24-byte/mid/last-byte truncations; trailing/oversize; cipher corruption; actual restricted SD missingserviceSID; header count mismatch; wrong original root; valid SystemDPAPI wrongnonce; valid SystemDPAPI wrongimage digest with metadata success but actualimage refusal; final pristine/image success. Before each product attempt archive exact encrypted input, length/index/SHA; after known close prove input bytes unchanged. QA-only writes/restores own original-ID file; no product repair. ActualSD conflict restore only after originalID and own-postSD match, verify originalSD bytes, no CAS/hostileSystem guarantee. Existing20 complete owner slots/explicit close; retained onunknown. Extend1000-byte proof by704 to1704/version7, 20x8DWORD rows+16 aggregates; raw release-inputs.bin <=131072 saved beforebusiness assertions, each <=4096 write+flush, original close/hash/source/reader verified. Native header/SD/context failures refuse beforeCrypto where applicable; actualCrypto error class bounded and recorded, no arbitrary error acceptance. Whole Job/SCM/child/log/pin/guard cleanup and original release/image absence mandatory. No source repair, production initializer/activation, oldUNKNOWN/reboot/push. Restricted-token release leaf access, actual simultaneous race, write/flush/close faults, rollback/crash/fullruntime remain subsequent257+.
 ## Implementation Plan
 
 
@@ -1338851,3 +1338856,38 @@ Done Criteria:
 Planned Verification:
 - source-only: Frozen51/142SDK96pkg98/history/current gates/generated-worker/source-order/secrets/index.
 - fixture-only: Strict QA native build/models and actual System original file/reader/held-refusals/resource cleanup/guards/pins.
+
+### TASK-256: Verify native release damage and context refusals
+Covers: REQ-256
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task256_release_damage.py
+- .idea-to-code/continuous-hardening/artifacts/task256-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task256-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task256-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task256-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task256-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task256-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task256-image-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task256-image-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task256-release-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task256-release-cases.cpp
+- docs/windows-owner-installation.md
+- docs/windows-owner-state.md
+- docs/development.md
+Execution Details:
+- MB4 real System release adversarial acceptance for unchanged51 after255 actual write/read. New exclusive owned service/store/image and immutable255 history; preserve all existing checks/caps/QA-only O1. Twenty native cases: pristine image-positive; magic/reserved/zero-count/over-count; empty/15/23/24-byte/mid/last-byte truncations; trailing/oversize; cipher corruption; actual restricted SD missingserviceSID; header count mismatch; wrong original root; valid SystemDPAPI wrongnonce; valid SystemDPAPI wrongimage digest with metadata success but actualimage refusal; final pristine/image success. Before each product attempt archive exact encrypted input, length/index/SHA; after known close prove input bytes unchanged. QA-only writes/restores own original-ID file; no product repair. ActualSD conflict restore only after originalID and own-postSD match, verify originalSD bytes, no CAS/hostileSystem guarantee. Existing20 complete owner slots/explicit close; retained onunknown. Extend1000-byte proof by704 to1704/version7, 20x8DWORD rows+16 aggregates; raw release-inputs.bin <=131072 saved beforebusiness assertions, each <=4096 write+flush, original close/hash/source/reader verified. Native header/SD/context failures refuse beforeCrypto where applicable; actualCrypto error class bounded and recorded, no arbitrary error acceptance. Whole Job/SCM/child/log/pin/guard cleanup and original release/image absence mandatory. No source repair, production initializer/activation, oldUNKNOWN/reboot/push. Restricted-token release leaf access, actual simultaneous race, write/flush/close faults, rollback/crash/fullruntime remain subsequent257+.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected storage_release.cpp read_record/prepare_context/verify, task255-release-cases.cpp live Runtime/relative fixed file/own-ID removal and raw coordinator. Reuse exact51, no transport or product changes.
+- Assumption Handling: Verify valid reencrypted wrongnonce fails actual context while wrongdigest metadata succeeds but image refuses; public checksums/DPAPI not authority/freshness. SD restore only controlled own-post state, not atomic hostileSystem CAS.
+- Scope Boundary: Verify TASK-256 REQ-256 fourteen QA/docs paths; old255/frozen51/142SDK96pkg98/UNKNOWN exact, no source repair, activation/reboot/push.
+- Real Path / Mock Policy: Test actual native disk bytes/SystemDPAPI/header/context/SD/image cases; before-attempt encrypted input archive and actual byte-unchanged comparison. Receipt models do not stand in for native execution.
+- Regression Surface: Test strict pinned native build/QA-onlyO1, inherited255 positive/collisions/independent child/image/storage regressions, new1704 wire/generatedworker/20rows/input recipes/archivecaps/sourcehistory.
+- Security/Safety Notes: Verify preowned slots and stopped unknown paths, explicit knownclose before QA own-ID mutation/restore, compare actual own-post SD before restoring original. No widened permissions/product repair/log overwrite/old adoption.
+- Shortcut Risk Check: Verify no arbitrary native error pass, no masked failure, no removed checks/cap increase, no new PID reacquisition; original graph before pins and raw archive persisted before assertions/parsing.
+- Reviewer Must Verify: Verify Implementation Quality Contract, same-agent scope/boundary and obvious better alternative: bounded real corrupt-input fixture over mock-only or production API changes; report missing restricted-token/race/fault/crash coverage.
+Done Criteria:
+- Twenty actual System cases/independent input proof/unchanged bytes/controlled original-ID restore and complete resource retirement or bounded honest partial; review/local commit. Restricted-token/race/fault/recovery pending257+.
+Planned Verification:
+- source-only: Frozen51/26compiled/142SDK96pkg98/history255/strictbuild/bounds/owners/order/secrets/index.
+- fixture-only: Generated decoder negatives, actual20System cases/archiveSHA/byte recipes/unchanged/SDrestore/original JobsSCMchild/pins/guards/absence.

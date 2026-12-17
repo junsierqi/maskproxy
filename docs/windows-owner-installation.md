@@ -1589,3 +1589,85 @@ completed255 cohort. Trusted MSI/new disabled original service/fresh-store and
 runtime composition, rollback/crash/replay, IPC/journal, complete Windows/Linux
 clients and MB5-9 remain open. WFP72289/72296 and217/227/243/246/247 UNKNOWN are
 unchanged. No product host activation, reboot, network mutation or push.
+
+## TASK256 partial native release damage experiment and resume boundary
+
+TASK256 is partial and REQ256 has not passed. The product51 is unchanged.
+Local strict pinned MSVC/SDK C++20/W4/WX/static QA build passes, actor170496
+and tool251904 bytes remain within the original caps. Four QA cpp inputs alone
+use the previously selected/O1; product13 cpp defaults remain unchanged.
+Thirteen models and437 additional generated-receipt/archive negatives pass.
+Those local checks do not establish twenty real System cases or cleanup.
+
+Initial native build task256-native-4xqj4ror fails C2039/C3861 because the QA
+source omitted storage_security.hpp. Explicit include fixes it; all first
+sources/builds/logs remain, no product/policy/assertion change. Exec sessions
+13676(exit1),32315(exit0),38360(exit0),20547(exit0) are observed tool sessions,
+not OS PIDs. The earlier source connector69783 exit0 was collected after a
+dependent local runner had started: an execution-order mistake, not clean
+observed sequencing. Snapshot/current-source reconciliation confirms final
+executed inputs. The user also had to ask about progress; the reporting and
+result-collection lapse is recorded without claiming uninterrupted monitoring.
+
+Fresh real cohort task256-storage-add478f946 reaches System native stage38,
+then fails phase3/error13. Original coordinator OS PID23184 exits1, original
+log descriptor fsynced/closed. Raw encrypted input archive22840 bytes contains
+fifteen complete case records0..14 with independent Python SHA matches; fourteen
+cases0..13 complete. These cover baseline image admission and real damaged
+magic/reserved/count/empty/truncated/trailing/oversized/DPAPI-blob refusal.
+Recorded product failures keep exact input bytes unchanged and known resources
+close. This remains partial evidence, not REQ256 acceptance.
+
+Case14 actual missing-service-SID file SD causes product open refusal5, zero
+content reads/DPAPI, known explicit close and unchanged payload. The fixture
+then fails in the SD restoration verification path: second SetSecurityInfo
+returned0 and a fourth descriptor query was attempted. Existing telemetry
+cannot distinguish that query/result/descriptor validation from the subsequent
+full-byte/profile checks. No actual original/narrow/current/restored SD blobs
+were persisted before assertion. Do not invent a control-bit explanation,
+claim the restored policy matches, identify a product defect, or weaken the
+assertion. Cases15..19, the separate final child and full cleanup are unexecuted.
+
+Original native actor reports joined/process_retired, exit13, Delete calls0,
+service_absent false. Before/actor outer Jobs are forced/drained/closed; after
+Job did not run. Zero of117 protections have recorded close; no normal whole
+graph/pin retirement receipt exists. New UNKNOWN must retain service
+MaskProxyStorageProbe256, private control root
+C:/Users/test/mpqa-20261210/t256-store-fa44c2443a19, protected root
+C:/Program Files/MaskProxyQA256-fa44c2443a19, fixed image folder
+C:/Program Files/MaskProxy and all associated evidence/protections. Process
+death, a later named query or known Set return does not grant cleanup/adoption.
+
+Readonly diagnosis coordinator OS PID10848 exits0/log closed and downloads
+failed.bin1704; ready.bin/done.bin are absent. It performs no service/process/
+file mutation or saved-PID reacquisition. Full actor raw log is7289 bytes,
+including the20-byte waiting line plus7269-byte collector suffix. Each suffix
+hash matches the original diagnostic, and the full file frames match the
+diagnostic frames. An initial local diagnosis compared full file to suffix
+and failed; both the failed analysis and corrected source/hash explanation
+remain. No native bytes were lost. Windows/Linux before/finally protection
+maps match; this does not settle the new unknown scope.
+
+All frozen51/compiled26/source142SDK96/package98/history255 inputs remain exact.
+Evidence lives in build/task256-plan (failure-review.json, failure-diagnosis.json,
+preflight/model/build reviews, original coordinator/readonly results) and the
+ignored active artifacts/cohort. Keep the complete working directory and build;
+Git alone does not contain raw/native acceptance evidence. No credentials are
+written into this record. No reboot, push, product activation or old cleanup.
+
+User requests a pause after this current diagnosis/checkpoint to exit/re-enter.
+On resume read AGENTS.md, development-rules/development/security, current.json
+and its active ledger before edits. TASK255 commit ee2594a is accepted bounded
+write/read evidence; TASK256 remains partial, not a complete product. First
+review the actual SD-query/restore observability gap; future controlled repair
+must persist each original/own-post/restored SD and distinct native results
+before assertions, without relaxing security or restoring external changes.
+Do not edit/rebind/retry this native-executed256 cohort. Primary fixed image
+namespace is now UNKNOWN and cannot support another fresh exclusive fixture.
+The user-provided backup Windows10.20.30.10 is unused; independently establish
+its host key, approved runtime/toolchain/context and isolation before native
+use, never transplant the primary approved context. Source diagnosis/planning
+can continue while that is unresolved. Restricted-token release access, races,
+write/flush/close faults, rollback/crash, trusted initializer/runtime integration,
+full Windows/Linux and later platforms plus master remaining MBs remain open.
+Old72289/72296 and217/227/243/246/247 UNKNOWN are preserved alongside256.

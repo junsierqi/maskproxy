@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-16T22:12:55+00:00",
+  "updated_at_utc": "2026-12-17T01:54:55+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1246-20261216215806",
-  "exploration_output_plan_revision": 1246,
-  "exploration_output_at_utc": "2026-12-16T21:58:06+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1250-20261216221755",
+  "exploration_output_plan_revision": 1250,
+  "exploration_output_at_utc": "2026-12-16T22:17:55+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1246-20261216215806",
-  "ready_task_output_plan_revision": 1246,
-  "ready_task_output_at_utc": "2026-12-16T21:58:06+00:00",
-  "current_focus": "MB4 actual protected release adversarial acceptance",
-  "next_gate": "REQ255 bounded real write/read component accepted; broader persistence negatives/recovery remain256+",
+  "ready_task_output_id": "continuous-hardening-r1250-20261216221755",
+  "ready_task_output_plan_revision": 1250,
+  "ready_task_output_at_utc": "2026-12-16T22:17:55+00:00",
+  "current_focus": "Paused at user-requested session boundary; TASK256 SDrestore diagnostic gap and new UNKNOWN remain",
+  "next_gate": "REQ256 partial; actual SD restoration and whole native graph acceptance failed, no complete product claim",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3045,6 +3045,18 @@
       "covers": [
         "REQ-255"
       ]
+    },
+    {
+      "name": "TASK256 partial native release damage diagnosis",
+      "timestamp_utc": "2026-12-17T01:54:54+00:00",
+      "event_sequence": 4465,
+      "delivered": "Frozen51 QA adversarial fixture/1704wire/encrypted input archive/three docs and bounded failure diagnosis; user-requested session pause boundary",
+      "verified": "source-only exact51/26compiled/142SDK96pkg98/history255/strictpinnedbuild/QA-onlyO1/251904bytes/originalcaps/current1250. fixture-only13models437negative checks pass; actual15inputs/14complete/case14product5-knownclose-unchanged then unclassified SDrestore-path13;20case acceptance NOT complete. OriginalOS23184exit1/logclosed/readonly10848exit0/logclosed/failed1704/readydoneabsent. Before-actor Jobs forced-drained; SCMabsentfalse/Delete0/zero117pins/new256UNKNOWN. Fullraw7289=20waiting+7269suffix exacthash;4oldguardmaps match; native source/build/logs immutable. Firstcompile failure and monitoring/order/analysis errors preserved honestly.",
+      "next": "User asks pause after current work: inspect exact7tracked/11privateQA sources/secrets/index527 and localcommit partial diagnosis, no push. Preserve entire workingdir/.idea-to-code/build, do not clear logs or local. Onresume read AGENTS/rules/development/security/currentactiveledger/build-task256 failure-review then diagnose missing SD-stage native outputs; no guessed product fix/assertionrelaxation. Do not edit/rebind/retry256 cohort, remove/adopt newMaskProxyStorageProbe256/t256-store-fa44c2443a19/MaskProxyQA256-fa44c2443a19/fixedProgramFilesMaskProxy/117 UNKNOWN. Primary fixedimage cannot host another fresh fixture. Independently explore authorized backup10.20.30.10 hostkey/runtime/toolchain/isolation before any native use, no transplant ofprimarycontext. Controlledrepair needs actual perstage SDresult-length-control-fullbytes before assertions; broader restrictedrelease/threadrace/writeflushclosefaults/rollbackcrash/initializer/fullclients/masterpending. Keepold7228972296/217227243246247UNKNOWN.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-256"
+      ]
     }
   ],
   "blocks": [
@@ -4827,10 +4839,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-16T21:57:35+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-256",
+      "description": "MB4 real System release adversarial acceptance for unchanged51 after255 actual write/read. New exclusive owned service/store/image and immutable255 history; preserve all existing checks/caps/QA-only O1. Twenty native cases: pristine image-positive; magic/reserved/zero-count/over-count; empty/15/23/24-byte/mid/last-byte truncations; trailing/oversize; cipher corruption; actual restricted SD missingserviceSID; header count mismatch; wrong original root; valid SystemDPAPI wrongnonce; valid SystemDPAPI wrongimage digest with metadata success but actualimage refusal; final pristine/image success. Before each product attempt archive exact encrypted input, length/index/SHA; after known close prove input bytes unchanged. QA-only writes/restores own original-ID file; no product repair. ActualSD conflict restore only after originalID and own-postSD match, verify originalSD bytes, no CAS/hostileSystem guarantee. Existing20 complete owner slots/explicit close; retained onunknown. Extend1000-byte proof by704 to1704/version7, 20x8DWORD rows+16 aggregates; raw release-inputs.bin <=131072 saved beforebusiness assertions, each <=4096 write+flush, original close/hash/source/reader verified. Native header/SD/context failures refuse beforeCrypto where applicable; actualCrypto error class bounded and recorded, no arbitrary error acceptance. Whole Job/SCM/child/log/pin/guard cleanup and original release/image absence mandatory. No source repair, production initializer/activation, oldUNKNOWN/reboot/push. Restricted-token release leaf access, actual simultaneous race, write/flush/close faults, rollback/crash/fullruntime remain subsequent257+.",
+      "type": "functional",
+      "created_at_utc": "2026-12-16T22:17:37+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1246,
-  "event_sequence": 4452,
+  "plan_revision": 1250,
+  "event_sequence": 4466,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8488,6 +8507,16 @@
           "REQ-255"
         ],
         "plan_revision": 1246
+      },
+      {
+        "timestamp_utc": "2026-12-16T22:17:54+00:00",
+        "event_sequence": 4455,
+        "role": "planner",
+        "evidence": "Planned requirements and acceptance matrix TASK-256 REQ-256 fourteen QA/docs paths/frozen51/26inputs/history255, Controlled Exploration and Implementation Quality Contract. Inspected storage_release.cpp read_record/verify/prepare_context and task255-release-cases.cpp. Twenty actual native damaged/truncated/header/cipher/strictSD/wrongroot/validDPAPIwrongnonce/wrongimage/finalpositive cases, encrypted input archive131072/4096chunks/flush-before-attempt, known close and own-ID byte restore; actualSD ownpost comparison. New1704wire20x8DWORD+16aggregates, originalcaps/QA-onlyO1/complete original graph. No product repair/old adoption/fullrecovery; restricted-token/race/fault/crash explicit257+.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1250
       }
     ],
     "implementer": [
@@ -11283,6 +11312,16 @@
           "REQ-255"
         ],
         "plan_revision": 1246
+      },
+      {
+        "timestamp_utc": "2026-12-17T01:54:51+00:00",
+        "event_sequence": 4462,
+        "role": "implementer",
+        "evidence": "Implemented TASK-256 REQ-256 artifacts/task256-release-cases.cpp and ten companion QA inputs/three docs under READY_TASK_OUTPUT_ID continuous-hardening-r1250-20261216221755 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1250-20261216221828. Added preowned twentycase native file mutation/existingread/expectedwrongcontext/image/strictSD and exactencrypted input archive;1704wire/version7/independent source-generated decoder/archive recipes. Frozen51 unchanged; missing explicit header corrected after preserving first failed build. Actual native cohort failed in SDrestore path; sources/context kept immutable, no retries/cleanup/adoption or complete delivery claim.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1250
       }
     ],
     "validator": [
@@ -13867,6 +13906,16 @@
           "REQ-255"
         ],
         "plan_revision": 1246
+      },
+      {
+        "timestamp_utc": "2026-12-17T01:54:52+00:00",
+        "event_sequence": 4463,
+        "role": "validator",
+        "evidence": "Validated TASK-256 REQ-256 source-only frozen51/compiled26/142SDK96pkg98/history255/pinnedC++20W4WXstatic/QA-onlyO1/sourceorder and fixedcaps251904-byte tool. fixture-only13models/437additional receipt-archive negatives pass; native System15input records/14complete, case14product5 zeroReadCrypto/knownclose/unchanged then SDrestore-path13. Native proof1704phase3stage38; secondSet0/fourthSDqueryattempt not enough to distinguish error/rawSD/profile branch. Cases15-19/independentchild/fullcleanup unverified. ActualOS23184exit1/logclosed, before-actor forced-drainedJobs/SCMabsentfalse/Delete0/zero117pins; new256UNKNOWN. ReadonlyOS10848exit0/logclosed/failedproofdownload/readydoneabsent. Fullraw7289 includes20waiting+7269collectorsuffix exacthash; corrected local analysis preserved. Before-finally4guardmaps match. Firstbuild13676exit1/second32315exit0/model38360exit0/preflight20547exit0 observed; initial connector exit collected late and reporting gap disclosed. No passing REQ256/full persistence.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1250
       }
     ],
     "reviewer": [
@@ -16431,6 +16480,16 @@
           "REQ-255"
         ],
         "plan_revision": 1246
+      },
+      {
+        "timestamp_utc": "2026-12-17T01:54:53+00:00",
+        "event_sequence": 4464,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-256 REQ-256 Implementation Quality Contract same-agent review and scope/boundary review. Obvious better alternative: preserve bounded native failure and add distinct SD-stage results/full native descriptors in controlled future repair rather than speculate flags, weaken raw/profile assertion, retry executed context or mutate product51. Partial native evidence supports cases0-13/case14productrefusal, not verified SDrestore or wholeacceptance. Current source cannot disambiguate query4 from finaldescriptorchecks; no product defect established. New fixedimage namespace/service/117protections UNKNOWN preserved, primary repeat forbidden; backup needs independently approvedcontext. All original coordinator results/logs known or bounded diagnosis, source/build/context retained. User-requested pause after local partialcheckpoint, not full development done.",
+        "covers": [
+          "REQ-256"
+        ],
+        "plan_revision": 1250
       }
     ],
     "closer": []
@@ -16438,22 +16497,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4442,
+  "exploration_output_event_sequence": 4456,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4443,
+  "ready_task_output_event_sequence": 4457,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1177-20261216142607",
-      "timestamp_utc": "2026-12-16T14:26:07+00:00",
-      "plan_revision": 1177,
-      "event_sequence": 4186,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-238"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1181-20261216153025",
       "timestamp_utc": "2026-12-16T15:30:25+00:00",
@@ -16662,15 +16710,26 @@
         "TASK-255"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1250-20261216221755",
+      "timestamp_utc": "2026-12-16T22:17:55+00:00",
+      "plan_revision": 1250,
+      "event_sequence": 4457,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-256"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-255",
-  "current_task_entered_at_utc": "2026-12-16T21:58:08+00:00",
-  "current_task_event_sequence": 4444,
-  "current_task_ready_output_id": "continuous-hardening-r1246-20261216215806",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-16T22:12:55+00:00",
-  "current_task_closure_event_sequence": 4452,
+  "current_task_id": "TASK-256",
+  "current_task_entered_at_utc": "2026-12-16T22:17:57+00:00",
+  "current_task_event_sequence": 4458,
+  "current_task_ready_output_id": "continuous-hardening-r1250-20261216221755",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-17T01:54:55+00:00",
+  "current_task_closure_event_sequence": 4466,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19251,33 +19310,43 @@
       "event_sequence": 4452,
       "entry_event_sequence": 4444,
       "ready_task_output_id": "continuous-hardening-r1246-20261216215806"
+    },
+    {
+      "task_id": "TASK-256",
+      "status": "partial",
+      "reason": "checkpoint TASK256 partial native release damage diagnosis: Frozen51 QA adversarial fixture/1704wire/encrypted input archive/three docs and bounded failure diagnosis; user-requested session pause boundary",
+      "next": "User asks pause after current work: inspect exact7tracked/11privateQA sources/secrets/index527 and localcommit partial diagnosis, no push. Preserve entire workingdir/.idea-to-code/build, do not clear logs or local. Onresume read AGENTS/rules/development/security/currentactiveledger/build-task256 failure-review then diagnose missing SD-stage native outputs; no guessed product fix/assertionrelaxation. Do not edit/rebind/retry256 cohort, remove/adopt newMaskProxyStorageProbe256/t256-store-fa44c2443a19/MaskProxyQA256-fa44c2443a19/fixedProgramFilesMaskProxy/117 UNKNOWN. Primary fixedimage cannot host another fresh fixture. Independently explore authorized backup10.20.30.10 hostkey/runtime/toolchain/isolation before any native use, no transplant ofprimarycontext. Controlledrepair needs actual perstage SDresult-length-control-fullbytes before assertions; broader restrictedrelease/threadrace/writeflushclosefaults/rollbackcrash/initializer/fullclients/masterpending. Keepold7228972296/217227243246247UNKNOWN.",
+      "timestamp_utc": "2026-12-17T01:54:55+00:00",
+      "event_sequence": 4466,
+      "entry_event_sequence": 4458,
+      "ready_task_output_id": "continuous-hardening-r1250-20261216221755"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1246-20261216215851",
-  "pre_edit_plan_revision": 1246,
-  "pre_edit_at_utc": "2026-12-16T21:58:51+00:00",
-  "pre_edit_event_sequence": 4447,
-  "pre_edit_task_id": "TASK-255",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1250-20261216221828",
+  "pre_edit_plan_revision": 1250,
+  "pre_edit_at_utc": "2026-12-16T22:18:28+00:00",
+  "pre_edit_event_sequence": 4461,
+  "pre_edit_task_id": "TASK-256",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task255_release_system.py",
-    ".idea-to-code/continuous-hardening/artifacts/task255-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task255-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task255-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task255-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task255-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task255-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task255-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task255-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task255-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task255-release-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task256_release_damage.py",
+    ".idea-to-code/continuous-hardening/artifacts/task256-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task256-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task256-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task256-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task256-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task256-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task256-image-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task256-image-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task256-release-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task256-release-cases.cpp",
     "docs/windows-owner-installation.md",
     "docs/windows-owner-state.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1246-20261216215806",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1246-20261216215806",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1250-20261216221755",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1250-20261216221755",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -28201,6 +28270,33 @@
       "plan_revision": 1246,
       "event_sequence": 4447,
       "at_utc": "2026-12-16T21:58:51+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1250-20261216221828",
+      "task_id": "TASK-256",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task256_release_damage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task256-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task256-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task256-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task256-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-release-cases.cpp",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1250-20261216221755",
+      "exploration_output_id": "continuous-hardening-explore-r1250-20261216221755",
+      "visible_output_id": "continuous-hardening-visible-r1250-20261216221825",
+      "plan_revision": 1250,
+      "event_sequence": 4461,
+      "at_utc": "2026-12-16T22:18:28+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -36687,6 +36783,32 @@
       "exploration_output_id": "continuous-hardening-explore-r1246-20261216215806",
       "event_sequence": 4446,
       "acquired_at_utc": "2026-12-16T21:58:50+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1250-20261216221826",
+      "owner": "agent",
+      "task_id": "TASK-256",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task256_release_damage.py",
+        ".idea-to-code/continuous-hardening/artifacts/task256-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task256-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task256-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task256-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task256-release-cases.cpp",
+        "docs/windows-owner-installation.md",
+        "docs/windows-owner-state.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1250,
+      "ready_task_output_id": "continuous-hardening-r1250-20261216221755",
+      "exploration_output_id": "continuous-hardening-explore-r1250-20261216221755",
+      "event_sequence": 4460,
+      "acquired_at_utc": "2026-12-16T22:18:26+00:00"
     }
   ],
   "delegation_records": [
@@ -38555,6 +38677,16 @@
       "plan_revision": 1241,
       "event_sequence": 4438,
       "recorded_at_utc": "2026-12-16T21:57:34+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1246-20261216221737",
+      "classification": "new-related-scope",
+      "summary": "TASK256 actual protected release damage and context/SD refusals",
+      "rationale": "255 proved live System write/read only. Source-read StorageRelease.read_record shows size<=24/oversize/context beforeRead, header beforeUnprotect and decodedcontext beforepublication. Need actual damaged bytes and SD conflict evidence, not receipt models. Full native dataset retained.",
+      "action": "MB4 real System release adversarial acceptance for unchanged51 after255 actual write/read. New exclusive owned service/store/image and immutable255 history; preserve all existing checks/caps/QA-only O1. Twenty native cases: pristine image-positive; magic/reserved/zero-count/over-count; empty/15/23/24-byte/mid/last-byte truncations; trailing/oversize; cipher corruption; actual restricted SD missingserviceSID; header count mismatch; wrong original root; valid SystemDPAPI wrongnonce; valid SystemDPAPI wrongimage digest with metadata success but actualimage refusal; final pristine/image success. Before each product attempt archive exact encrypted input, length/index/SHA; after known close prove input bytes unchanged. QA-only writes/restores own original-ID file; no product repair. ActualSD conflict restore only after originalID and own-postSD match, verify originalSD bytes, no CAS/hostileSystem guarantee. Existing20 complete owner slots/explicit close; retained onunknown. Extend1000-byte proof by704 to1704/version7, 20x8DWORD rows+16 aggregates; raw release-inputs.bin <=131072 saved beforebusiness assertions, each <=4096 write+flush, original close/hash/source/reader verified. Native header/SD/context failures refuse beforeCrypto where applicable; actualCrypto error class bounded and recorded, no arbitrary error acceptance. Whole Job/SCM/child/log/pin/guard cleanup and original release/image absence mandatory. No source repair, production initializer/activation, oldUNKNOWN/reboot/push. Restricted-token release leaf access, actual simultaneous race, write/flush/close faults, rollback/crash/fullruntime remain subsequent257+.",
+      "plan_revision": 1246,
+      "event_sequence": 4453,
+      "recorded_at_utc": "2026-12-16T22:17:37+00:00"
     }
   ],
   "scope_override_records": [
@@ -39470,7 +39602,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1246-20261216215849",
+  "visible_output_id": "continuous-hardening-visible-r1250-20261216221825",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -43601,6 +43733,20 @@
       "at_utc": "2026-12-16T21:58:49+00:00",
       "assistant_body_sha256": "5376220969d0c9ab2318661023411f5906a03431189d2501e7e4e1b50f29e59a",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1250-20261216221825",
+      "task_id": "TASK-256",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "424194220e662256bfc451cc90cca8212f0c37536776d574018ef2c5d912e833",
+      "ready_task_output_id": "continuous-hardening-r1250-20261216221755",
+      "exploration_output_id": "continuous-hardening-explore-r1250-20261216221755",
+      "plan_revision": 1250,
+      "event_sequence": 4459,
+      "at_utc": "2026-12-16T22:18:25+00:00",
+      "assistant_body_sha256": "190c4f389f7f1f0cc8aded11d4e5ef133c10e84db3374d2ddbcbccb1a4924153",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -43908,9 +44054,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-16T21:58:04+00:00",
-  "master_backlog_plan_revision": 1246,
-  "master_backlog_event_sequence": 4440,
+  "master_backlog_synced_at_utc": "2026-12-16T22:17:42+00:00",
+  "master_backlog_plan_revision": 1250,
+  "master_backlog_event_sequence": 4454,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -46959,6 +47105,61 @@
         "REQ-255"
       ],
       "plan_revision": 1246
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:17:38+00:00",
+      "id": "D-256-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "MB4 real System release adversarial acceptance for unchanged51 after255 actual write/read. New exclusive owned service/store/image and immutable255 history; preserve all existing checks/caps/QA-only O1. Twenty native cases: pristine image-positive; magic/reserved/zero-count/over-count; empty/15/23/24-byte/mid/last-byte truncations; trailing/oversize; cipher corruption; actual restricted SD missingserviceSID; header count mismatch; wrong original root; valid SystemDPAPI wrongnonce; valid SystemDPAPI wrongimage digest with metadata success but actualimage refusal; final pristine/image success. Before each product attempt archive exact encrypted input, length/index/SHA; after known close prove input bytes unchanged. QA-only writes/restores own original-ID file; no product repair. ActualSD conflict restore only after originalID and own-postSD match, verify originalSD bytes, no CAS/hostileSystem guarantee. Existing20 complete owner slots/explicit close; retained onunknown. Extend1000-byte proof by704 to1704/version7, 20x8DWORD rows+16 aggregates; raw release-inputs.bin <=131072 saved beforebusiness assertions, each <=4096 write+flush, original close/hash/source/reader verified. Native header/SD/context failures refuse beforeCrypto where applicable; actualCrypto error class bounded and recorded, no arbitrary error acceptance. Whole Job/SCM/child/log/pin/guard cleanup and original release/image absence mandatory. No source repair, production initializer/activation, oldUNKNOWN/reboot/push. Restricted-token release leaf access, actual simultaneous race, write/flush/close faults, rollback/crash/fullruntime remain subsequent257+. All native owner/NT/crypto/SD/output slots registered before calls; preserve every failed first build/cohort withoutrebind. New archive private proofSD/current ownedroot, no plaintext nonce/ciphertext from realaccounts. Archive receipts are independent Python SHA checked, product unchanged flag requires actual byte comparison. Existing14 restricted denials remainoldobjects, not new release leaf isolation. New strictSD missingSID refusal is actual product predicate evidence, not all hostile privilege cases.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1247
+    },
+    {
+      "timestamp_utc": "2026-12-17T00:35:47+00:00",
+      "id": "F-256-1",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "First strict build task256-native-4xqj4ror fails C2039/C3861 in QA release cases: storage_security_matches used without explicit storage_security.hpp include. Actor compiles; no remote native/context/SCM test started. Preserve complete source/product/build/log hashes first-build-failure.json. Originalexecsession13676exit1 and connect69783exit0 observed; originalconnect exit was not collected before dependent local runner start, an execution-order mistake, not a claim of clean observed sequencing. Source build snapshot and current hash reconciliation required. User had to request progress; monitoring/reporting lapse acknowledged. Add only explicit QA header, no product/policy/assertion relaxation, fresh build and immediate finite polling.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1250
+    },
+    {
+      "timestamp_utc": "2026-12-17T01:54:49+00:00",
+      "id": "F-256-2",
+      "kind": "F",
+      "kind_label": "follow-up",
+      "text": "Actual cohort task256-storage-add478f946 failed. OriginalOScoordinator23184exit1/logfsyncedclosed; SYSTEM failed proof version7/1704 phase3/error13/stage38. Encrypted input archive22840bytes has15 complete index0..14 records/independentSHA;14 cases0..13 completed. Row14 actual strictSD missingSID refuses5 beforeRead/Crypto,knownclose/byteunchanged1,then QA restore path fails: second SetSecurityInfo returned0 and fourth SDquery was attempted; its result/validity versus final rawSD/profile checks not separately captured. No exact original/narrow/current/restored SD bytes persisted, cannot disambiguate or establish product defect/verifiedrestore. Cases15..19/independentchild/fullcleanup not reached. Preserve failed sources/build/context/logs/archive/proof; no rebind/assertionrelaxation. Native actor originaljoined/process_retired true but service_absentfalse/Delete0; outer before/actor Jobs forced-drained-closed, afterJob notrun; zero117pins closed. New UNKNOWN MaskProxyStorageProbe256, t256-store-fa44c2443a19, protectedMaskProxyQA256-fa44c2443a19 and fixedProgramFilesMaskProxy. ReadonlyOS10848exit0/logclosed downloadsfailed.bin1704,ready/doneabsent; no laterquery grants cleanup. Windows/Linux before-finally mapsmatch. Diagnosehelper46036 firstcomparedfullraw tocollector suffix incorrectly; fullraw7289 includes20-byte waiting prefix plus7269 collector suffix with exactdiagnostichash; framesmatch. Both original logs retained, no native bytes lost.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1250
+    },
+    {
+      "timestamp_utc": "2026-12-17T01:54:50+00:00",
+      "id": "D-256-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "User requests durable session recording and pause after current work for exit/re-entry. Finish only bounded diagnosis/review/localpartialcheckpoint now; do not launch nexttask. Onresume read activeledger/build-task256 failure-review and raw contexts, do not claim255/256 complete product. Controlled repair needs per-SD-stage result/length/control/fullbytes durably before assertions, with actual original and own-post state, no weaker restoration/assertion. Primary fixedProgramFilesMaskProxy now256UNKNOWN prevents another fresh exclusive fixed-image fixture; do not delete/adopt/reuse or rerun oldcohort. Independently explore approved backup10.20.30.10 context/toolchain/hostkey/runtime before any new native test; user provided backup but it is unused/unapproved asruntime, no primarycontext transplant. Preserve old7228972296/217227243246247 andnew256UNKNOWN; completeclients/masterrequirements remain.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1250
+    },
+    {
+      "timestamp_utc": "2026-12-17T01:54:54+00:00",
+      "id": "I-256",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: an actual SD conflict fixture needs each raw original/post/current/restored descriptor and separate API/validation/equality observations persisted before assertions. Encrypted-input evidence alone cannot explain descriptor mutation. Keep full log versus collector suffix distinct (waiting prefix20); no native byte loss. Missing include is QA bug; restore-path13 is bounded unclassified failure, not product defect. Record late result collection and user-visible reporting lapse, do not claim uninterrupted work. No skill changes installed. Preserve native-executed cohorts and use independent approved environment before future tests; no automatic UNKNOWN cleanup.",
+      "covers": [
+        "REQ-256"
+      ],
+      "plan_revision": 1250
     }
   ],
   "pending_plan_update_sections": [],
@@ -47496,8 +47697,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "ad8c14ba2832c3f5da7177ec128e87960b27d3f464b2d06ea8589985e5d23859",
-  "ready_task_output_plan_fingerprint": "ad8c14ba2832c3f5da7177ec128e87960b27d3f464b2d06ea8589985e5d23859",
+  "exploration_output_plan_fingerprint": "3a511ce34a152632ba5a7db849db7a312352ac74a6eb3cd43148703c17a07056",
+  "ready_task_output_plan_fingerprint": "3a511ce34a152632ba5a7db849db7a312352ac74a6eb3cd43148703c17a07056",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-16T02:30:53+00:00",
     "summary": "User corrects phase wording:continue full established product requirements;restates primary and backup authorized test hosts.",
