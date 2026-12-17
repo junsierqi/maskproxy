@@ -3,7 +3,7 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T10:40:15+00:00",
+  "updated_at_utc": "2026-12-17T10:43:57+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
@@ -51544,6 +51544,28 @@
       "text": "Explicit readonly typed QA-tooling qualification665 distinct from installed app6aad resolves280 role confusion without hashguard or native assertion relaxation; actual two normal targets/current96 pass. Source10methods70negatives include role types and frozen280, exact AST. Fresh actual stage uses retained historical t280 prefix with unique ee2c2e694cc5 exclusive path; no old280 reuse. Process identity files phase running are provenance, final retirement proved original parent/namespace scan and cleanup receipts, not PID adoption. Prelaunch helper exit0 was collected after remote coordinator launch (scheduling mistake); coordinator independently repeated exact snapshot and typed qualification beforeeffects, no prerequisite failed or inputs changed. Future dependent launch should collect helper completion first. No product defect or skill change inferred.",
       "covers": [
         "REQ-265"
+      ],
+      "plan_revision": 1346
+    },
+    {
+      "timestamp_utc": "2026-12-17T10:42:35+00:00",
+      "id": "I-282-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Readonly existing Windows isolation exploration after281; original two SSH/PowerShell metadata channels0closed/local coordinator0closed, no VM/feature/service/reboot/file mutation. Primary85 has running VMMS/vmcompute/HNS, GetVM succeeds and inventory empty, virtualization CPU flags true, ~6.25GB available RAM but observed C free1470898176 bytes only; earlier hypervisor flag alone was insufficient and not readiness authority. Backup30.10 has no observed VMMS/vmcompute/HNS/GetVM/Sandbox but CPU virtualization flags true, ~6.47GB RAM/C13642850304 bytes free. No clean full Windows guest or approved full-OS media/dedicated storage has been established. Existing noNIC/noDataDisk WinPE fixture cannot imply full installed SCM/service context. No conclusion that another physical Windows server is required; primary existing HyperV is a possible resource pending approved media and adequate storage review, never host reset/feature enable/reboot/oldUNKNOWN cleanup assumption. Both test servers remain usable nonconflicting. Private bounded survey build/windows-isolation-readonly-survey/result.json and original coordinator hashes retained; no credentials committed.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1346
+    },
+    {
+      "timestamp_utc": "2026-12-17T10:43:57+00:00",
+      "id": "I-282-2",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Supplemental readonly all fixed-volume query on both Windows hosts: original channels0closed/local0closed, no changes. Primary fixed volumes C1470914560 bytes free and E8687284224 bytes free; backup C13642674176 bytes free. No clean guest/media/storage allocation is thereby approved or full service validation established. HyperV running/empty inventory makes existing primary a candidate, not ready full Windows context. Additional physical server not required by evidence; no unowned file cleanup/disk use/reset/reboot is inferred. Retain private bounded build/windows-storage-readonly-survey/result.json and original receipts. Continue other independent MB4 work while current Windows fixedroot acceptance awaits an isolated full Windows context.",
+      "covers": [
+        "REQ-263"
       ],
       "plan_revision": 1346
     }
