@@ -2741,3 +2741,57 @@ close-error/retainedparents/original process-Job terminated0/SCM/54pins82guards
 acceptance. All product51/SDK/old sources/UNKNOWN and crash/recovery/initializer/
 runtime/fullclients/CI limitations remain. No blocked actual requirement is marked
 covered merely because the local rejection guard passes.
+
+
+## TASK273 corrected isolated close-failure host binding source and build
+
+This repairs the confirmed private QA defect from272; it is not actual REQ262
+native acceptance. Fifteen distinct273 native inputs derive from the exact final271
+sources, preserving every byte of271/272/270/product51/SDK/UNKNOWN. Only task/service/
+account/protected-root/magic namespace substitutions and the two approved host
+constants change. New header prefix is
+C:/Users/test/mpqa-20261213-7bcb07594b63/t273-store-, with approved native actorSID
+hash4f2ed56602bf2058224c33c4d70a55e04d79bcb31ca82a10546b386880fa6ab6.
+Neither environment/PATH nor fallback to primary determines these values. This is
+explicit QA target metadata, not service authentication or physical device proof.
+
+New builder qa_task273_close_fault.py freezes unchanged272 checker SHA256
+5c19d3fc26a8b016b3f21ad2a4f60e545679174061acddfe826f8dbbe0e9a4c9 and the exact270
+context/coordinator/codec provenance. Before compiler/stage creation, the checker
+still rejects actual frozen271's root/SID and accepts the actual273 source header:
+all five prefix/actorSID/service/account/protected macros are exact and unique.
+The guard repeats after build; its actual header/context/checker hashes and result
+are included in exclusive task273-close-retirement-build.json. Corrected in-memory
+models alone cannot satisfy this source/build check. Fifteen extra negative cases
+mutate each actual273 macro, then remove or duplicate each; all reject.
+
+All15 source projections compare exactly against final271 after the declared
+namespace/two-constant changes and formatting. No close/lifetime oracle changes:
+1280v14/1000positive prefix/96normal versus192UNKNOWN diagnosis/24facts/280tail/
+phaseaccurate112SD archive, heap Release/Runtime/directory retention/no delegated
+close/no retries, original process/thread/wholeJob/terminated0, noKill faultJob,
+normal baseline policy, private192 capture/wipe and originalID/ownpostSD/once
+deletion/absence remain unchanged. Unknown diagnosis never becomes native-close
+success; opaque nonce/private native-parent equality boundaries remain explicit.
+
+First rf2mjoe7 configure0/build0 passes fixed MSVC14.36.32532/SDK22621/C++20/
+staticCRT/W4WX/QA-O1 and original262144 cap: actor171008 SHA256
+354ef31f67f19bbfebae33d82cadbe302edcf5ed52047964ac1be5bad5f83afd;
+storage251392 SHA256
+79d9df1140c525dfb4d5935792a70e09c8d7837d324539ff41bf4f56e0f61d1c.
+Builder SHA2567adbdf6e8741ceb55dc3b227af155234a47562ee7c85fd9bcab59cd02c722290.
+build/task273-plan/review.json binds actual context guard/15logic projections/
+native51/product26/staged copies/builder/images/imports/15negatives/old270271272.
+Ruff-no-cache/clang-format19.1.5/source/build review pass, same-agent only. The
+original build coordinator is observed0; no remote program/service/test starts.
+Explicit local-output CLI runner keeps this task's step logs in273, avoiding the
+earlier nested module-global alias mistake. Prior271/272 defects remain historical.
+
+Source/build/context component only, REQ262 still partial. Next fresh274 must use
+this exact new receipt/current270 approved process context, newt273-store UUID and
+direct1280/192/112SD decoder. It must observe actual no-delegation close31/UNKNOWN/
+business5error0/no retry/retainedparents, then original natural child/wholeJob/
+terminated0 and complete native/SCM/outerJobs before54pins82guards/owned-ID-SD cleanup/
+exactabsence under original caps. Natural OS failures/crash/rollback/recovery/
+initializer/runtime/fullclients/CI and every oldUNKNOWN remain unverified; no
+known-misbound271 target test or frozen receipt rewrite is authorized by this repair.

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Actual close acceptance blocked; correct isolated native host binding273
-- Next gate: REQ262 actual blocked by wrong271host context; corrected source/build required
+- Current focus: Corrected273 context built; actual274 original-child close retirement next
+- Next gate: REQ262 partial until fresh actual closeerror/diagnostic/wholegraph acceptance
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned corrected REQ-262 requirements/acceptance matrix and TASK-272 implementation plan after confirmed final271 wrong primaryroot/SID versus approvedbackup270. D2722 narrows to one local-only QA preflight/two docs, no native edit/remote execution. Exact frozen15/native51/270context provenance/strict fixed macro/root-SID rejection with meaningful in-memory/hash negatives; actual native acceptance blocked until new corrected source/build273. Same-agent/no fallback/UNKNOWN adoption/old input rewrite; earlier1312 unshown unused. | REQ-262 |
-| Implementer | Implemented TASK-272 REQ-262 revised three-file localpreflight/two-doc scope under READY_TASK_OUTPUT_ID continuous-hardening-r1314-20261217074628 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1314-20261217074730. Exact frozen15/native51/product26/images/current270 context-source-codec hashes then strict one fixed root/SID/service/account/protected macro; bothactual271 mismatches refuse. Pure correctedmemory/eachfield/missingduplicate-malformed/hash-corrupt models, no native edits/remote code or credentials/actualdecoder/cohort. Preserve final271/firstlintsource and receipts/allUNKNOWN; actual component blocked, not accepted. | REQ-262 |
-| Validator | Validated TASK-272 REQ-262 source-only exact15/native51/product26/current270 source-context-codec provenance; actual271 root mpqa20261210/SIDhash9ca39 versus approvedbackup mpqa20261213-7bcb07594b63/hash4f2ed rejects both. Five meaningful modelmethods cover correctedmemory only/eachmacro/missingduplicate-malformed/inputhash corruption. Final Ruff-no-cache/format and no-network-subprocess/eval-exec imports source review pass. Finalsource5c19d3fc26a8b016b3f21ad2a4f60e545679174061acddfe826f8dbbe0e9a4c9 matches exclusive-finalreceipt; first B023 sourcehash dfa1e retained exact preflight-first.py/originalreceipt. manual-inspection no272native/SSH/service/decoder/cohort and frozen271/old270/UNKNOWN unchanged. Actual SYSTEM acceptance unverified/blocked, no correctednative build or installed claim. | REQ-262 |
-| Reviewer | Reviewed TASK-272 REQ-262 Implementation Quality Contract in same-agent review. User-intent fit: honest prelaunch refusal and correction of missed271host constants, no fabricated product defect/feature/native acceptance. Obvious better alternative: reject frozenbad271 locally then stage distinct correctednative273 rather than execute knownwrong target, fallback primary, rewrite frozen bytes or adopt UNKNOWN. Exactroot plusSIDhash from frozen270 and strict service/account/protected macros avoid partial compatibility; five-model guard is source evidence only, correctedmemory never built. Source no remote/native launch/credential path; allfrozen15/native51/current270/oldUNKNOWN preserved. Earlier1312 unshownunused/D2722scope gates1314; firstlint/alias mistakes preserved and corrected without falsifying receipts. Actual originalchild closeerror/wholegraph remains blocked; no nonce/nonzero/auth oracle invented, remaining recovery/fullproduct/CI open. | REQ-262 |
+| Planner | Planned REQ-262 requirements/acceptance matrix and TASK-273 implementation plan after blocked272. Read exact final27115sources/retirementreceipt,272strictfixedmacro/rootSID guard and frozen270 approvedcontext. NewfifteenQA/builder/twodocs, onlynamespace/two host constants corrected, actualheader guard-before-build rejects271/accepts273; freeze272checker/source15/product26/native51/oldcontexts. Strict build only, actual274 missing; original1280/192/SD/UNKNOWN-child lifetime/Jobterminated0/phasecleanup unchanged. Same-agent/explicit output runner/no remote effects or productdefect assertion/allUNKNOWN preserved. | REQ-262 |
+| Implementer | Implemented TASK-273 REQ-262 fifteen new private native inputs/builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1317-20261217075317 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1317-20261217075411. Exact final271 projections plusnew273 namespace/magic and approvedbackup fixedroot/SIDhash, unchanged1280v14/192UNKNOWN/normal96/112SD/originalchildJobterminated0/lifetime logic. Builder freezes272checker and270context, rejectsactual271/acceptsactual273 allfive macros beforetoolchain and afterbuild, exclusive contextguard receipt. No product51/SDK/old271272/UNKNOWN/remote change. | REQ-262 |
+| Validator | Validated TASK-273 REQ-262 source-only actual273 header/root-SID-service-account-protected macros pass frozen270context, bad271 rejectsbothmismatches; unchanged272checker/context/coordinator/codec hashes,15actualmacro negativecases refuse. All15 native projection bytes exact afterdeclarednamespace/twohostconstants, product26/native51/stagedcopies/builder/images/imports/old270271272/Ruff-no-cache/format19.1.5 pass. fixture-only firstrf2mjoe7 config0/build0 pinnedMSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1 actor171008/storage251392 under262144, originalcoordinator0. Newreceipt contextguard equalbeforeafter/sourceactualheaderhash. No remote/native component test, REQ262 actual274 unverified/alloldUNKNOWN protected; no naturalfault/unmodifiedbinary/crash/fullproduct/CI claim. | REQ-262 |
+| Reviewer | Reviewed TASK-273 REQ-262 Implementation Quality Contract in same-agent review. User-intent fit: evidenced private fixture-context correction, no fabricated productdefect or scope expansion. Obvious better alternative: two correct constants/distinct namespace/reusedstrictguard instead of oldinput rewrite/primary fallback/new production framework. Actual newheader guard plus15 projections/buildprovenance establishes source compatibility only, not target authentication/native acceptance. Original heapparents/UNKNOWN-no-retry/no delegatedclose/normal96 versus192diagnosis/opaque nonce/nativeparent check/Jobterminated0/perphaseSD-ID cleanup unchanged. Allmacro negative/missingduplicate checks and old271 refusal retained. Earliermissedreview/logging mistakes disclosed; all oldfailures/UNKNOWN remain. Fresh274 actual wholegraph mandatory, remaining recovery/initializer/fullclients/CI open. | REQ-262 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -25409,5 +25409,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T07:51:36+00:00 - checkpoint
 
 - Detail: TASK272 actual close-error acceptance blocked by frozen host-context defect: Local-only exact-context preflight source/two docs, observedtwo-mismatch refusal and preserved271failure; verified: source-only actual frozen271prefix/SID mismatch rejected; exact15/native51/product26/270provenance/five modelmethods/finalRuffformat/import review. manual-inspection no remote/native/decoder/cohort/credentials or frozeninput/UNKNOWN mutation. First B023 source and receipt retained, finalnewreceipt exact5c19d3fc; helper alias logs preserved. ActualREQ262 remains blocked/unverified, not passed.; gate: fail
+- Covers: REQ-262
+
+### 2026-12-17T07:53:09+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1314-20261217075309: scope-correction TASK273 repair isolated fixture host binding
+
+### 2026-12-17T07:53:09+00:00 - record-D
+
+- Detail: D-273-1: REQ262 controlled source repair after272 locally blocked final271 wrong-host constants. Derive fifteen distinct native QA inputs from frozen final271_uvjk1lv source/build and newbuilder, no old271 or272 input/result rewrite. All native logic/wire1280v14/96normal-vs192UNKNOWNdiagnostic/24facts/perphase112SD/originalJob/terminated0/heap-parent retention remain byte-equivalent after exact namespace substitution. New service273/account273/t273-store/protectedQA273/magic4d503273 only. Correct fixed TASK273_PREFIX to C:/Users/test/mpqa-20261213-7bcb07594b63/t273-store- and ACTOR_SID to actual approved backup principal S-1-5-21-3520117733-2377218388-2042041407-1001. Compare literal SID SHA to frozen270 user_sid_sha256 before generating/building; root from exact frozen270 context, never environment/PATH/fallback/oldprimary. These are explicit QA target metadata, not service authentication or copied device proof. Builder must validate actual273 header through unchanged272 assess_wire against frozen270 context, all five namespace macros/root/SIDhash required; preserve negative271 rejection and actual273 acceptance before compiling. Freeze272checker source5c19d3fc26a8b016b3f21ad2a4f60e545679174061acddfe826f8dbbe0e9a4c9 and prior270 context/coordinator/codec provenance; no memory-only corrected model as actual273 header acceptance. Record target context hash and passed fixed guard in new exclusive task273-close-retirement-build.json, preserving native51/product26/fifteen QA input/sourcebuilder/image/import hashes. Pinned MSVC14.36/SDK22621/staticCRT/C++20/W4WX/QA-onlyO1/original262144 cap; exact thirteen product TUs with release included viaCloseHandle-only QA wrapper unchanged. Source/build only, no remote program/service/credentials/network/runtime effects. All original proof/SCM/UNKNOWN/phasecleanup/native-parent/originalID guards stay as271; no oracle/cap/close retry/kill/PID adoption changes. Same-agent source/build/context regression and explicit previous missed271review recorded. Local explicit-output CLI runner avoids nested mutable-module log ownership. Actual original-child close-error/context/nativegraph1280/192/112SD/SCM54pins82guards acceptance remains deferred to fresh task274, no source-only/native/fullproduct/CI claim or UNKNOWN clearance. Earlier271 positive build remains historical/known misbound forbackup and must not be executed. New273 is a distinct source/build prerequisite, not retroactive271 acceptance. Actual279? No task beyond274 is planned here; requirement scope remains REQ262 and active MB4.
+- Covers: REQ-262
+
+### 2026-12-17T07:53:14+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T07:53:15+00:00 - role-planner
+
+- Detail: Planned REQ-262 requirements/acceptance matrix and TASK-273 implementation plan after blocked272. Read exact final27115sources/retirementreceipt,272strictfixedmacro/rootSID guard and frozen270 approvedcontext. NewfifteenQA/builder/twodocs, onlynamespace/two host constants corrected, actualheader guard-before-build rejects271/accepts273; freeze272checker/source15/product26/native51/oldcontexts. Strict build only, actual274 missing; original1280/192/SD/UNKNOWN-child lifetime/Jobterminated0/phasecleanup unchanged. Same-agent/explicit output runner/no remote effects or productdefect assertion/allUNKNOWN preserved.
+- Covers: REQ-262
+
+### 2026-12-17T07:53:17+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1317-20261217075317
+
+### 2026-12-17T07:53:18+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-273; ready_output=continuous-hardening-r1317-20261217075317
+
+### 2026-12-17T07:54:09+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1317-20261217075409 for TASK-273
+
+### 2026-12-17T07:54:10+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1317-20261217075410: agent owns TASK-273
+
+### 2026-12-17T07:54:11+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1317-20261217075411 for TASK-273
+
+### 2026-12-17T07:57:39+00:00 - record-I
+
+- Detail: I-273-1: Source repair: check actual header against frozen approvedcontext before compiler/stage and again afterbuild, not only a corrected memory model. New273 root/SID/namespace pass allfive fixed macros; frozenbad271 still rejected. Fifteen exact logic projections show no accidental lifetime/oracle change; all original failures/UNKNOWN preserved. Explicit local-output CLI function prevents nested module-global log ownership. D2731 trailing stray Actual279 wording grants/plans no such task; scope remains273source then274actual, no fabricated task/result or skill change.
+- Covers: REQ-262
+
+### 2026-12-17T07:57:40+00:00 - role-implementer
+
+- Detail: Implemented TASK-273 REQ-262 fifteen new private native inputs/builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1317-20261217075317 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1317-20261217075411. Exact final271 projections plusnew273 namespace/magic and approvedbackup fixedroot/SIDhash, unchanged1280v14/192UNKNOWN/normal96/112SD/originalchildJobterminated0/lifetime logic. Builder freezes272checker and270context, rejectsactual271/acceptsactual273 allfive macros beforetoolchain and afterbuild, exclusive contextguard receipt. No product51/SDK/old271272/UNKNOWN/remote change.
+- Covers: REQ-262
+
+### 2026-12-17T07:57:40+00:00 - role-validator
+
+- Detail: Validated TASK-273 REQ-262 source-only actual273 header/root-SID-service-account-protected macros pass frozen270context, bad271 rejectsbothmismatches; unchanged272checker/context/coordinator/codec hashes,15actualmacro negativecases refuse. All15 native projection bytes exact afterdeclarednamespace/twohostconstants, product26/native51/stagedcopies/builder/images/imports/old270271272/Ruff-no-cache/format19.1.5 pass. fixture-only firstrf2mjoe7 config0/build0 pinnedMSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1 actor171008/storage251392 under262144, originalcoordinator0. Newreceipt contextguard equalbeforeafter/sourceactualheaderhash. No remote/native component test, REQ262 actual274 unverified/alloldUNKNOWN protected; no naturalfault/unmodifiedbinary/crash/fullproduct/CI claim.
+- Covers: REQ-262
+
+### 2026-12-17T07:57:41+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-273 REQ-262 Implementation Quality Contract in same-agent review. User-intent fit: evidenced private fixture-context correction, no fabricated productdefect or scope expansion. Obvious better alternative: two correct constants/distinct namespace/reusedstrictguard instead of oldinput rewrite/primary fallback/new production framework. Actual newheader guard plus15 projections/buildprovenance establishes source compatibility only, not target authentication/native acceptance. Original heapparents/UNKNOWN-no-retry/no delegatedclose/normal96 versus192diagnosis/opaque nonce/nativeparent check/Jobterminated0/perphaseSD-ID cleanup unchanged. Allmacro negative/missingduplicate checks and old271 refusal retained. Earliermissedreview/logging mistakes disclosed; all oldfailures/UNKNOWN remain. Fresh274 actual wholegraph mandatory, remaining recovery/initializer/fullclients/CI open.
+- Covers: REQ-262
+
+## TASK273 corrected native fixture context source/build; actual pending (gate: partial)
+
+- Timestamp: 2026-12-17T07:57:42+00:00
+- Delivered: Fifteen distinct corrected private QA inputs/builder/two docs with exact approvedcontext guard and original native lifetime logic
+- Verified: source-only actual273 fixedcontext accepted/bad271rejected beforetoolchain and afterbuild; unchanged272guard/270provenance/15logicprojections/product26/native51/stagedcopies/images/imports/15macro negatives/Ruff/format/oldinputs. fixture-only firstrf2mjoe7 config0/build0 actor171008/storage251392 under262144 originalcoordinator0. Newexclusive contextguard receipt; no remote/native closeerror test or REQ262 actual acceptance/allUNKNOWN preserved.
+- Next: Commit and authorized push corrected source/build checkpoint. Next TASK274 fresh actual original-child close-error with exact task273-close-retirement-build.json/current270 approved process/runtime/newt273-store UUID. Direct1280v14/192UNKNOWN/112SD reader must preserve opaque nonce/nativeparentbinding boundary, normal96prefix and original faultChildTelemetry/24facts/phaseaccuratecleanup216same+cleanupchanged; natural originalprocess/wholeJobterminated0 before originalID-ownpostSD deletion and allSCM/child/outerJobs before54pins82guards/exactabsence/caps. No old271execution/defaultfacts/nonce oracle/source-only acceptance. Then recovery/initializer/runtime/fullclients and remainingMBs, alloldUNKNOWN unchanged.
+- Covers: REQ-262
+
+### Verification - TASK273 corrected native fixture context source/build; actual pending (gate: partial)
+
+- Timestamp: 2026-12-17T07:57:42+00:00
+- Verified: source-only actual273 fixedcontext accepted/bad271rejected beforetoolchain and afterbuild; unchanged272guard/270provenance/15logicprojections/product26/native51/stagedcopies/images/imports/15macro negatives/Ruff/format/oldinputs. fixture-only firstrf2mjoe7 config0/build0 actor171008/storage251392 under262144 originalcoordinator0. Newexclusive contextguard receipt; no remote/native closeerror test or REQ262 actual acceptance/allUNKNOWN preserved.
+- Covers: REQ-262
+
+### 2026-12-17T07:57:42+00:00 - checkpoint
+
+- Detail: TASK273 corrected native fixture context source/build; actual pending: Fifteen distinct corrected private QA inputs/builder/two docs with exact approvedcontext guard and original native lifetime logic; verified: source-only actual273 fixedcontext accepted/bad271rejected beforetoolchain and afterbuild; unchanged272guard/270provenance/15logicprojections/product26/native51/stagedcopies/images/imports/15macro negatives/Ruff/format/oldinputs. fixture-only firstrf2mjoe7 config0/build0 actor171008/storage251392 under262144 originalcoordinator0. Newexclusive contextguard receipt; no remote/native closeerror test or REQ262 actual acceptance/allUNKNOWN preserved.; gate: partial
 - Covers: REQ-262
 
