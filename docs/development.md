@@ -2965,3 +2965,6 @@ TASK275 adds an inactive existing-only InstalledRuntime composition. Pinned stan
 
 
 TASK276 repairs the observed test-only root-ID collision using three bounded distinct candidates and deterministic zero/one/two-collision examples. Fresh pinned standalone native54 build and all18 CTests pass; native receipt27refusals/6semantic/13owned objects absent and new installed-runtime8local cases pass. Two reparse subcases explicitly skip1314. Product53 other native inputs unchanged; original275 failure/corpus/archive/UNKNOWN preserved. See [repair and actual local results](windows-owner-installation.md#task276-native-fixture-identity-collision-repaired). Actual SYSTEM composition remains pending.
+
+
+TASK277 stages a build-only SYSTEM InstalledRuntime fixture: unchanged current54/product28, immutable255 positive base plus owned fixed MaskProxyOwner data, five planned cases, originalID/two-phase rawSD/ordered cleanup, proof2680v15. Pinned final configure/build0/0, source/header15negatives/format/import review pass; two original failed builds remain. No target execution or SYSTEM acceptance yet. Next278 needs independent decoder/guarded actual lifecycle; preserve limits and oldUNKNOWN. See [staged fixture and failures](windows-owner-installation.md#task277-staged-system-installed-runtime-fixture).

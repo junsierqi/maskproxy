@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Actual SYSTEM existing-only InstalledRuntime composition acceptance
-- Next gate: REQ264 fixture repair accepted; REQ263 actual SYSTEM and remaining MB4 pending
+- Current focus: Independent decoder and actual guarded SYSTEM InstalledRuntime fixture acceptance
+- Next gate: REQ263 staged only; actual SYSTEM composition and lifetime pending278
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-276 REQ-264 requirements and acceptance matrix/design/implementation plan after scoped partial275 checkpoint/push. Inspected actual failure/source/codec and original IDs root...f4/state...f5/receipt...f6. Test-only bounded candidate excluding original and two other IDs; deterministic no/one/two-collision examples and actual native encrypted mismatch tests; full18CTest pinned fresh54 snapshot/53 unchanged and original failure retained. No codec or product change, actual SYSTEM composition remains pending. | REQ-264 |
-| Implementer | Implemented TASK-276 REQ-264 under READY_TASK_OUTPUT_ID continuous-hardening-r1328-20261217084627 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1328-20261217084652. Test-only different_root bounded masks1..3 excludes actual state/receipt while preserving context; three deterministic no/one/two collision cases encode valid context. Native encrypted wrong-context test still asserts encode success then reader refusal. Two docs updated, product codec/assertions/other53/CMake unchanged, original275 failure retained. | REQ-264 |
-| Validator | Validated TASK-276 REQ-264 fixture-only command ctest --test-dir build/windows-owner-task276-lxd7inra/build -C Release --output-on-failure -V after pinned fresh configure/build0/0. OriginalCTest0/all18pass/logsclosed; collision3/native receipt27refusals6semantic/SD28/receiptcrypto14frees12handles26/dirclose4/statecrypto9frees9/fixturehandles37memory32cryptofree6/ownedabsence13/corpus18; installed_runtime8contextcloses2/controlclose1/threadrestored. Two native reparse subcases explicitlyskip1314. source-only54snapshot/other53 unchanged/all51archive hashes/old275 exit8 and failed fixture/corpus retained/format/diff review. No SYSTEMpositive/recovery/fullproduct/CI acceptance. | REQ-264 |
-| Reviewer | Reviewed TASK-276 REQ-264 Implementation Quality Contract in same-agent review. User intent fit: fixes actual observed fixture collision, no invented product defect. At most two forbidden IDs among three distinct nonzero masks, root always differs and volume/context remain unchanged; deterministic3 and actual encrypted wrong-context negatives reviewed. Obvious better alternative is this bounded test helper instead of weakening codec or random unchanged reruns. All18 original CTests pass/explicit two1314skips/owned cleanup outputs and retained corpus reviewed. Other53/product/CMake/archive51/history/275failure preserved. REQ264 finite fixture repair accepted; full local suite now passes following partial275, but actualSYSTEM/composition/initializer/recovery/fullclients remain unverified. | REQ-264 |
+| Planner | Replanned TASK-277 REQ-263 implementation plan/design and requirements acceptance matrix clarification D2772 before build. Actual source StorageIdentity existing state share0 precedes Release. Second composition must fail32 with Runtime directorySD1/no crypto/Release untouched and first record intact; do not invent release-stage race or relax product. Same twelveQA/builder/two docs/current54 unchanged, source/build only; no target execution. Initial incorrect release-stage planning retained. | REQ-263 |
+| Implementer | Implemented TASK-277 REQ-263 build-only fixture under Initial READY_TASK_OUTPUT_ID continuous-hardening-r1331-20261217085430/PRE_EDIT_OK_ID continuous-hardening-preedit-r1331-20261217085507; corrected READY_TASK_OUTPUT_ID continuous-hardening-r1333-20261217085936/PRE_EDIT_OK_ID continuous-hardening-preedit-r1333-20261217090010. Twelve private nativeQA/builder/twodocs. Immutable255 positive base/current54+actual28product including unmodified Release; new owned fixedroot producer/five planned readers/ID+rawSD/knownclose-before-oncecleanup and2680v15 ABI. D2772 second reader fails atstate notRelease. Actualheader backupguard uses exact270/unchanged272 assess_wire, explicit current54/archive51 instead of obsolete current51 fallback. No target execution/product edits; firsttwo native builds retained. | REQ-263 |
+| Validator | Validated TASK-277 REQ-263 source-only command python build/task277-plan/review.py: exact54/28compiled source snapshot/archive51/original255ten/six renamed projections/ABI2680tail1680/header15negatives/Ruff-no-cache/format/imports/caps. fixture-only command python .idea-to-code/continuous-hardening/artifacts/qa_task277_installed_runtime.py --build finaldq87ye2d pinned configure0/build0/original logsclosed, actor171520/storage258048 eachunder262144, actualheader repeated guardpass/bad271 rejects. Firstu_hcbp1f link2019 and second_82hl5cg C2039 bothoriginalconfigure0/build1/logsclosed/snapshots preserved; no test/nativefixture/remote execution in this task. All five runtime cases/SD/lifetime expectations remain unverified pending278, no SYSTEM/fullproduct claim. | REQ-263 |
+| Reviewer | Reviewed TASK-277 REQ-263 Implementation Quality Contract in same-agent review. User intent: actual product composition acceptance preparation, no feature/authority invention. Obvious better alternative is immutable positive base plus one owned module/current28 product, instead of principal/path bypass, extra fault branch or adding public rawhandles for QA. D2772 actual earliest exclusive state gate/casefacts reviewed. Native outputs preowned, UNKNOWN retains, original IDs/two-phase rawSD/control9004 and close-before-delete order/source ABI/caps/provenance reviewed. Separate metadata access respects Release API. Finalbuild and15headernegatives/six sourceprojections reviewed with both failures preserved; no runtime results fabricated. Approve only build-stage partial checkpoint; actual278decoder/coordinator/SYSTEM/wholegraph/fixedrootabsence still required. QAabc image/service seed not package/currentimage authority; initializer/recovery/fullMB4 still open. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -25728,4 +25728,115 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK276 repair native fixture identity collision: Test-only bounded distinct root-ID candidates/three deterministic collision cases/two docs; verified: fixture-only fresh pinned native54 configure/build/CTest0/0/0, all18pass; candidate3/receipt27refusals6semantic/13owned objects absent/corpus18/newruntime8cases/contextcloses2/controlclose1/threadrestored; two1314reparse subcases explicitly skipped. source-only exact54/other53/product unchanged/archive51/old275failure and corpus retained/format/diff/same-agent review. ActualSYSTEMcomposition pending.; gate: pass
 - Covers: REQ-264
+
+### 2026-12-17T08:54:22+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1328-20261217085422: new-related-scope TASK277 stage isolated existing-only InstalledRuntime fixture
+
+### 2026-12-17T08:54:23+00:00 - record-D
+
+- Detail: D-277-1: Stage only a fresh isolated SYSTEM InstalledRuntime fixture for REQ263 after276 local18CTest. Derive ten immutable255 positive/normalchild/image/release inputs, correct fixed277 host macros to the frozen270 backup context using unchanged272 assess_wire without calling obsolete frozen51 working-tree guard. Add one small owned installed-cases module and compile unmodified current28 product CPP/HPP from exact276 native54. No instrumented product Release or actual target run in TASK277. Exercise planned missing fixed data root, wrong trusted digest, actual existing-only full-binding read, concurrent exclusive-release refusal preserving first reader, and a new reader after known close. QA creates its own fixed ProgramFiles/MaskProxyOwner exclusively only after absence, strict actual SYSTEM/service SID SD, writes state/installation/release through current components bound to existing QA-owned fixed MaskProxy image. Original ID pins and raw before/after SD evidence for all four data objects; every producer/reader closes before metadata/ID-checked once disposition/known close/exact absence, image cleanup later. Preallocate noncopy native owners before APIs; UNKNOWN retains whole module, no destructor/retry/adoption/restore/privilege/network change. Base1000 prefix unchanged except magic/version, append explicit fixed cases/counters/IDs/bounded rawSDs, keep raw actor16384/outer131072/per-image262144/upload1MiB and original child/Job limits. Actual remote coordinator/codec/preflight/wholegraph acceptance follows separate TASK278; full image-replacement binding mismatch, injected composed close faults, original-writer crash/recovery, trusted package/current-executing-image caller and initializer/fullMB4 remain unverified. Preserve275 failure/native51 archive/current54/all old QA and UNKNOWN. Alternatives: weaken fixed product path or instrument principal bypass would not exercise product; reuse repeated fault273 instrumentation adds unrelated branch and prevents unmodified claim. Choose unchanged255 positive base/current28 product plus small isolated owned data producer/reader/cleanup module; preserve native54 inputs exactly.
+- Covers: REQ-263
+
+### 2026-12-17T08:54:27+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T08:54:28+00:00 - role-planner
+
+- Detail: Planned TASK-277 REQ-263 requirements/acceptance matrix/design/implementation plan after27618CTest. Read current InstalledRuntime/fixedroots/producers/readers/255positive/273hostguard/272assess_wire/274lifecycle. Twelve QA sources/builder/twodocs only; unchanged54/actual28 product/current26historical archive context explicit. Stage fixedroot exclusive producer/five existing-only cases/ID+rawSD ownership and once cleanup after known closes, no actual target run. All nativeUNKNOWN/history retained and source/build not SYSTEM/fullclient acceptance.
+- Covers: REQ-263
+
+### 2026-12-17T08:54:30+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1331-20261217085430
+
+### 2026-12-17T08:54:32+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-277; ready_output=continuous-hardening-r1331-20261217085430
+
+### 2026-12-17T08:55:05+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1331-20261217085505 for TASK-277
+
+### 2026-12-17T08:55:06+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1331-20261217085506: agent owns TASK-277
+
+### 2026-12-17T08:55:07+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1331-20261217085507 for TASK-277
+
+### 2026-12-17T08:59:19+00:00 - record-D
+
+- Detail: D-277-2: Source inspection before build shows StorageIdentity::open_existing also uses share0. A simultaneous second InstalledRuntime therefore refuses ERROR_SHARING_VIOLATION at its state acquisition, after one directory SD query, with no state/receipt crypto and StorageRelease untouched. Initial277 wording exclusive-release was an incorrect fixture expectation, not a product defect. Preserve that planning history; current277 stages an exclusive-state refusal with first reader unchanged. No product relaxation or extra case/path bypass. Nothing has executed on target.
+- Covers: REQ-263
+
+### 2026-12-17T08:59:22+00:00 - role-planner
+
+- Detail: Replanned TASK-277 REQ-263 implementation plan/design and requirements acceptance matrix clarification D2772 before build. Actual source StorageIdentity existing state share0 precedes Release. Second composition must fail32 with Runtime directorySD1/no crypto/Release untouched and first record intact; do not invent release-stage race or relax product. Same twelveQA/builder/two docs/current54 unchanged, source/build only; no target execution. Initial incorrect release-stage planning retained.
+- Covers: REQ-263
+
+### 2026-12-17T08:59:35+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T08:59:37+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1333-20261217085936
+
+### 2026-12-17T08:59:38+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-277; ready_output=continuous-hardening-r1333-20261217085936
+
+### 2026-12-17T09:00:08+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1333-20261217090008 for TASK-277
+
+### 2026-12-17T09:00:09+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1333-20261217090009: agent owns TASK-277
+
+### 2026-12-17T09:00:11+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1333-20261217090010 for TASK-277
+
+### 2026-12-17T09:07:28+00:00 - record-I
+
+- Detail: I-277-1: Learning: read actual earliest exclusive state open before naming a release-stage competition; D2772 corrects it before build. CMake newline-sensitive generation omitted newQA TU and firstbuildlink2019; builder now inventories five actualQA units. Nonexistent Release.file compile failure fixed by separate originalID-checked metadata access, no public product accessor. Both build failures/snapshots preserved. Projection-only formatter review must assume actualtask filename for mainheader sorting; corrected review no source rewrite. No new skill rule needed; no target run.
+- Covers: REQ-263
+
+### 2026-12-17T09:07:29+00:00 - role-implementer
+
+- Detail: Implemented TASK-277 REQ-263 build-only fixture under Initial READY_TASK_OUTPUT_ID continuous-hardening-r1331-20261217085430/PRE_EDIT_OK_ID continuous-hardening-preedit-r1331-20261217085507; corrected READY_TASK_OUTPUT_ID continuous-hardening-r1333-20261217085936/PRE_EDIT_OK_ID continuous-hardening-preedit-r1333-20261217090010. Twelve private nativeQA/builder/twodocs. Immutable255 positive base/current54+actual28product including unmodified Release; new owned fixedroot producer/five planned readers/ID+rawSD/knownclose-before-oncecleanup and2680v15 ABI. D2772 second reader fails atstate notRelease. Actualheader backupguard uses exact270/unchanged272 assess_wire, explicit current54/archive51 instead of obsolete current51 fallback. No target execution/product edits; firsttwo native builds retained.
+- Covers: REQ-263
+
+### 2026-12-17T09:07:30+00:00 - role-validator
+
+- Detail: Validated TASK-277 REQ-263 source-only command python build/task277-plan/review.py: exact54/28compiled source snapshot/archive51/original255ten/six renamed projections/ABI2680tail1680/header15negatives/Ruff-no-cache/format/imports/caps. fixture-only command python .idea-to-code/continuous-hardening/artifacts/qa_task277_installed_runtime.py --build finaldq87ye2d pinned configure0/build0/original logsclosed, actor171520/storage258048 eachunder262144, actualheader repeated guardpass/bad271 rejects. Firstu_hcbp1f link2019 and second_82hl5cg C2039 bothoriginalconfigure0/build1/logsclosed/snapshots preserved; no test/nativefixture/remote execution in this task. All five runtime cases/SD/lifetime expectations remain unverified pending278, no SYSTEM/fullproduct claim.
+- Covers: REQ-263
+
+### 2026-12-17T09:07:30+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-277 REQ-263 Implementation Quality Contract in same-agent review. User intent: actual product composition acceptance preparation, no feature/authority invention. Obvious better alternative is immutable positive base plus one owned module/current28 product, instead of principal/path bypass, extra fault branch or adding public rawhandles for QA. D2772 actual earliest exclusive state gate/casefacts reviewed. Native outputs preowned, UNKNOWN retains, original IDs/two-phase rawSD/control9004 and close-before-delete order/source ABI/caps/provenance reviewed. Separate metadata access respects Release API. Finalbuild and15headernegatives/six sourceprojections reviewed with both failures preserved; no runtime results fabricated. Approve only build-stage partial checkpoint; actual278decoder/coordinator/SYSTEM/wholegraph/fixedrootabsence still required. QAabc image/service seed not package/currentimage authority; initializer/recovery/fullMB4 still open.
+- Covers: REQ-263
+
+## TASK277 stage installed runtime SYSTEM fixture (gate: partial)
+
+- Timestamp: 2026-12-17T09:07:31+00:00
+- Delivered: Twelve private QA native inputs/build-only coordinator/two docs; unchanged product54 and actual28 compiled inputs
+- Verified: source-only exact54/28/archive51/255ten/six projections/ABI2680v15/header15negative/Ruff/format/import/caps review. fixture-only finaldq87ye2d pinned configure/build0/0/logsclosed/actor171520/storage258048; two failed builds preserved. native_executed false; all five runtime cases/rawSD/lifetime are pending278, no SYSTEM/fullproduct acceptance.
+- Next: Commit/push TASK277 build-only checkpoint. Scope278 independent2680 decoder/models/actual source semantics/strict rawSD and exact files, new current54+28 builder guard and explicit fixed ProgramFiles MaskProxyOwner absence before any target write. Then execute fresh backup SYSTEM cohort using available stdin credentials, monitor original coordinators/process/thread/SCM/child/wholeJobs before54pins82guards, preserve all failures and oldUNKNOWN. Keep existing caps and differentiate state-stage sharing refusal; no more speculative fault variants or claim fullMB4.
+- Covers: REQ-263
+
+### Verification - TASK277 stage installed runtime SYSTEM fixture (gate: partial)
+
+- Timestamp: 2026-12-17T09:07:31+00:00
+- Verified: source-only exact54/28/archive51/255ten/six projections/ABI2680v15/header15negative/Ruff/format/import/caps review. fixture-only finaldq87ye2d pinned configure/build0/0/logsclosed/actor171520/storage258048; two failed builds preserved. native_executed false; all five runtime cases/rawSD/lifetime are pending278, no SYSTEM/fullproduct acceptance.
+- Covers: REQ-263
+
+### 2026-12-17T09:07:32+00:00 - checkpoint
+
+- Detail: TASK277 stage installed runtime SYSTEM fixture: Twelve private QA native inputs/build-only coordinator/two docs; unchanged product54 and actual28 compiled inputs; verified: source-only exact54/28/archive51/255ten/six projections/ABI2680v15/header15negative/Ruff/format/import/caps review. fixture-only finaldq87ye2d pinned configure/build0/0/logsclosed/actor171520/storage258048; two failed builds preserved. native_executed false; all five runtime cases/rawSD/lifetime are pending278, no SYSTEM/fullproduct acceptance.; gate: partial
+- Covers: REQ-263
 

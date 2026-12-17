@@ -1278385,6 +1278385,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278437,30 +1278438,31 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Actual native fixture failed because XOR1 root ID equals the state ID.
+- Trigger: Local InstalledRuntime negative cases and18CTest pass, actual SYSTEM composition remains unverified.
 - Constraints:
-  - Preserve original failed fixture/corpus/logs, codec assertions and all product inputs.
+  - Current native54/product28 immutable, no product path override or principal bypass; no target execution in this build-only task.
+  - Fixed MaskProxyOwner must be absent and exclusively QA created; originalIDs/rawSD/ordered retirement before cleanup. All old UNKNOWN untouched.
 - Planned Scope:
-  - Required Now: Test-only bounded distinct-ID candidate and deterministic collision regression, full18CTest.
-  - Deferred: Actual SYSTEM composition and caller/initializer/recovery/full clients.
-  - What READY Will Cover: One existing native test and two docs.
+  - Required Now: Twelve private native QA inputs and one pinned builder, two docs, local source/build review.
+  - Deferred: Actual remote coordinator/decoder/wholegraph acceptance in278; image replacement mismatch/close injection/crash recovery/authenticated initializer/fullclients.
+  - What READY Will Cover: Build-only isolated existing-only composition fixture, no remote writes.
 - Options Considered:
-  - Random ID or rerun unchanged: hides nondeterministic failure.
-  - Three deterministic nonzero masks excluding both forbidden IDs.
-  - Relax distinct-ID codec: violates existing receipt invariant.
+  - Product path/principal overrides: avoids the actual fixed existing-only path.
+  - Reuse instrumented close-fault273 whole fixture: unrelated fault branch and substituted Release TU.
+  - Immutable255 positive base plus one owned fixed-root composition module/current28 product.
 - Decision:
-  - Chosen option: Three deterministic masks and explicit one/two/no collision examples.
-  - Decision reason: Small bounded fixture correction keeps valid-but-wrong rejection meaningful.
-  - Rejected options: Random retry and weaker product assertions.
-  - Unverified items: Full suite after repair and actual SYSTEM composition.
+  - Chosen option: Positive255 base, strict backup-header guard, owned fixed data root and unmodified28 product inputs.
+  - Decision reason: Exercises actual composition without changing product trust or carrying unrelated close injection.
+  - Rejected options: Principal bypass, old51 working-tree fallback, unknown resource adoption and instrumented Release as unmodified product.
+  - Unverified items: All actual277 fixture runtime results pending278; source/build are not SYSTEM or fullMB4 acceptance.
   - Decision adequacy:
-    - Alternatives checked: Inspect original source, codec distinct-ID rule and actual original IDs ...a0f4/...a0f5/...a0f6.
-    - Why selected path is better under current constraints: At most two candidate exclusions among three distinct alternatives, no native resource/retry changes.
-    - Not-proven-optimal boundary: Test data construction only; no production authorization or recovery result.
+    - Alternatives checked: Inspect full InstalledRuntime, fixed-root acquisition, producer/readers,255 base,272 assess_wire and274 actual lifecycle.
+    - Why selected path is better under current constraints: Reuses immutable accepted mechanics and adds one explicit ownership/lifetime module.
+    - Not-proven-optimal boundary: QA abc image/seed/service context are not package/current-executing-image authentication or production initializer.
 - Verification Plan:
-  - source-only: Exact native54 except one test, old51 archive/source snapshot and failed corpus preserved; format/diff/secrets review.
-  - fixture-only: Deterministic collision examples plus actual encrypted reader refusals and all18 pinned native CTests with observed coordinator/skips/cleanup.
-- Required User Input: none; existing continuous development/checkpoint/push authorization.
+  - source-only: Byte-exact54/28 compile inputs/old51 archive/255 ten originals, corrected actual header versus frozen270 context; rawSD/ID/close logic/caps/format/imports.
+  - fixture-only: Fresh pinned standalone build only, finite observed original configure/build coordinators; no actual target tests in277.
+- Required User Input: none; isolated development/checkpoint/push already authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279381,6 +1279383,8 @@ REQ256 technical acceptance clarification (D-260-1): the original failed SD-rest
 | REQ-263 | MB4 owned installed runtime composition | Actual principal before fixedexisting roots, full live data-image binding, ordered UNKNOWN-aware release | Runtimecreate/parsedrecord authority/unmatched image/early parentclose | Inactive nativeclass, trustedcaller authority still needed | ExistingRoot/Runtime/Release/ImageRoot | Refusal terminal/once close/no record on unknown | Fixed token256-16384/root16/data bounds | No service/MSI/IPC activation | Native parent lifetime/record admission not recovery | No secrets | Native54/51archive/localtests | ActualSYSTEMpositive pending | source-only;fixture-only |
 
 | REQ-264 | Native fixture collision repair | Valid distinct candidate despite both XOR collisions | Do not weaken codec | Test only | Existing encrypted reader | Bounded three candidates | No new authority | Existing owners | Preserve275 failure | No secrets | All18CTest | SYSTEM pending | source-only;fixture-only |
+
+REQ-263 TASK277 acceptance extension: stage/build unmodified actual existing-only SYSTEM composition fixture only; actual results pending278. Missing root/wrong digest/full binding/exclusive collision/newreader and original-ID/rawSD cleanup planned, no complete caller/recovery claim.
 ## Design
 
 
@@ -1279718,7 +1279722,12 @@ Actual finite REQ262 original-child close-error/retirement using exact final273_
 MB4 existing REQ235 runtime-composition obligation after actual individual storage/image/release and finite fault components. Add inactive InstalledRuntime private-owned existing-only composition, not a confirmed defect fix or new public initializer. Three native files/CMake and four docs only; host/service/installer/IPC/Python SDK remain unlinked/unchanged. open_existing accepts only complete stable trusted native fixed-service SID and independently authenticated release digest supplied by trusted native caller; no client path/name/SD or create/initialize option. Necessary actual no-thread-impersonation/primarySYSTEM/single enabled non-deny matching serviceSID checks precede filesystem calls. Fixed bounded TokenUser256/TokenGroups16384 buffers with aligned headers, returned-size/count/SID-pointer bounds; no privilege adjustment/reversion, original output HANDLE slots preowned before calls. Caller still authenticates fixed service/package/current executing image; parameters/format/System membership alone do not establish that authority. Own InstallationImageRoot/trusted digest; StorageRoot inspect mode; fixed open_storage_owner_directory(FILE_OPEN only), StorageRuntime state/receipt actualSD-before-data and StorageRelease open/verify. Full binding requires live coupled receipt plus actual admitted image directory/file/digest/bytes, using private noncopy/nonmove owners. No mutable child or raw directory exposure. record rechecks live child records/context, absent after refusal/close/UNKNOWN; it is an admission observation, not continuous ACL/device-map monitoring, rollback freshness, writer recovery or network permission. Explicit close order release thenruntime thenowneddirectory then data ancestors thenimage/itsancestors then original process/thread querytokens. Unknown child/output/close blocks later dependencies and keeps entire owner; no destructor cleanup/retry/auto repair/delete/adoption. Business fresh/refused/admitted outcome/error is distinct from native_unknown/closed/close_error and survives closefailure. Knownclose idempotent; every open attempt terminal, including refusal. Own directory result uncertainty preserved, never invalidhandles closed as known. Meaningful local native tests cover fresh publication/once close/reopen; complete invalidSID variants; actual ordinary or missing-enabled-service principal refusal before any OS root/image/data operation; actual self impersonation refusal/originaltoken onceclose/ownthread restore; no-record/reentry/error preservation/counters/nativeparents. Fake serviceSID absence is independently checked before local validSID call so no local fixed productroot access on a SYSTEM runner. These are local negative/context evidence only; actual SYSTEM positive/binding mismatch/unknown-concurrency-recovery remain subsequent scoped validation, no mocks as acceptance. Run all eighteen standalone CTests including the new installed_runtime and preserve historical reparse skip1314 if observed. Before CMake change, freeze all current native51 bytes/manifest including original CMake and Git provenance under task275-plan/frozen51; never rewrite old accepted51/QA/context receipts. Current native context becomes54 withthree newfiles and one explicit CMake registration change; prior50 bytes unchanged. Existing product26 CPP/HPP remain byteexact. Old QA functions that require current native51/CMake cannot simply be reused after this change; next native acceptance needs explicit54 inputs/28compile-set and archivedold51 comparisons, no working-tree/installed fallback. Use fresh standalone pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/format19.1.5 build with finite original coordinator/test monitoring and exact new native54 hashes. RootCMake remains backend aggregate, no packaging move/tooldependency/network/productionactivation. Preserve source142/SDK96/package98/history/oldUNKNOWN and all local failures; same-agent review/partial product status, checkpoint/push once scoped tests pass.
 
 Repair the observed storage_installation fixture-only root-ID mutation collision. Select among three nonzero XOR masks while excluding original root/state/receipt IDs; prove the first/second collision and collision-free cases with deterministic identities, and retain native encrypted valid-but-wrong reader rejection. Preserve codec assertions, product sources and all original TASK275 failure evidence. Build pinned fresh native54 snapshot and observe all18 CTests; actual SYSTEM InstalledRuntime admission remains pending.
+
+Stage only a fresh isolated SYSTEM InstalledRuntime fixture for REQ263 after276 local18CTest. Derive ten immutable255 positive/normalchild/image/release inputs, correct fixed277 host macros to the frozen270 backup context using unchanged272 assess_wire without calling obsolete frozen51 working-tree guard. Add one small owned installed-cases module and compile unmodified current28 product CPP/HPP from exact276 native54. No instrumented product Release or actual target run in TASK277. Exercise planned missing fixed data root, wrong trusted digest, actual existing-only full-binding read, concurrent exclusive-release refusal preserving first reader, and a new reader after known close. QA creates its own fixed ProgramFiles/MaskProxyOwner exclusively only after absence, strict actual SYSTEM/service SID SD, writes state/installation/release through current components bound to existing QA-owned fixed MaskProxy image. Original ID pins and raw before/after SD evidence for all four data objects; every producer/reader closes before metadata/ID-checked once disposition/known close/exact absence, image cleanup later. Preallocate noncopy native owners before APIs; UNKNOWN retains whole module, no destructor/retry/adoption/restore/privilege/network change. Base1000 prefix unchanged except magic/version, append explicit fixed cases/counters/IDs/bounded rawSDs, keep raw actor16384/outer131072/per-image262144/upload1MiB and original child/Job limits. Actual remote coordinator/codec/preflight/wholegraph acceptance follows separate TASK278; full image-replacement binding mismatch, injected composed close faults, original-writer crash/recovery, trusted package/current-executing-image caller and initializer/fullMB4 remain unverified. Preserve275 failure/native51 archive/current54/all old QA and UNKNOWN.
+
+Source inspection before build shows StorageIdentity::open_existing also uses share0. A simultaneous second InstalledRuntime therefore refuses ERROR_SHARING_VIOLATION at its state acquisition, after one directory SD query, with no state/receipt crypto and StorageRelease untouched. Initial277 wording exclusive-release was an incorrect fixture expectation, not a product defect. Preserve that planning history; current277 stages an exclusive-state refusal with first reader unchanged. No product relaxation or extra case/path bypass. Nothing has executed on target.
 ## Implementation Plan
+
 
 
 
@@ -1339573,3 +1339582,41 @@ Done Criteria:
 Planned Verification:
 - source-only: New54 hash snapshot/unchanged53/history/format/diff/secrets.
 - fixture-only: Actual native receipt corruption/context rejection, deterministic candidate cases and full18CTest.
+
+### TASK-277: Stage actual installed runtime composition fixture
+Covers: REQ-263
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task277-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task277-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task277-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task277-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task277-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task277-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task277-image-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task277-image-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task277-release-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task277-release-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task277-installed-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task277-installed-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/qa_task277_installed_runtime.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Stage only a fresh isolated SYSTEM InstalledRuntime fixture for REQ263 after276 local18CTest. Derive ten immutable255 positive/normalchild/image/release inputs, correct fixed277 host macros to the frozen270 backup context using unchanged272 assess_wire without calling obsolete frozen51 working-tree guard. Add one small owned installed-cases module and compile unmodified current28 product CPP/HPP from exact276 native54. No instrumented product Release or actual target run in TASK277. Exercise planned missing fixed data root, wrong trusted digest, actual existing-only full-binding read, concurrent exclusive-state refusal (the first existing data open; Release remains untouched) preserving first reader, and a new reader after known close. QA creates its own fixed ProgramFiles/MaskProxyOwner exclusively only after absence, strict actual SYSTEM/service SID SD, writes state/installation/release through current components bound to existing QA-owned fixed MaskProxy image. Original ID pins and raw before/after SD evidence for all four data objects; every producer/reader closes before metadata/ID-checked once disposition/known close/exact absence, image cleanup later. Preallocate noncopy native owners before APIs; UNKNOWN retains whole module, no destructor/retry/adoption/restore/privilege/network change. Base1000 prefix unchanged except magic/version, append explicit fixed cases/counters/IDs/bounded rawSDs, keep raw actor16384/outer131072/per-image262144/upload1MiB and original child/Job limits. Actual remote coordinator/codec/preflight/wholegraph acceptance follows separate TASK278; full image-replacement binding mismatch, injected composed close faults, original-writer crash/recovery, trusted package/current-executing-image caller and initializer/fullMB4 remain unverified. Preserve275 failure/native51 archive/current54/all old QA and UNKNOWN.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected InstalledRuntime/current producer/readers,255 positive fixture and273 fixed host correction, unchanged272 assess_wire/frozen270 context and274 original lifecycle.
+- Assumption Handling: Verify QA fixedabc image/service seed is not trusted package/current-executing-image authority; native SYSTEM/SID is necessary context only; all actual cases pending278.
+- Scope Boundary: Verify TASK-277 REQ-263 twelve QA native inputs/one builder/two docs only, current54/product28/host/SDK/package unchanged; no target run or old51 guard bypass.
+- Real Path / Mock Policy: Verify unmodified28 product translation inputs and actual fixedroot existing-only class in staged fixture, no mock/bypass/substituted Release; build-only not actual runtime acceptance.
+- Regression Surface: Test fresh pinned MSVC14.36/SDK22621 C++20 staticCRT W4WX configure/build; Verify original255 ten inputs/native54/archive51 and newproofABI/header/caps/closegraph/source.
+- Security/Safety Notes: Verify native owner preallocation/UNKNOWN retention/producer-reader close beforeID-checked once cleanup/rawsameSD, explicit preflight fixeddata absence planned before target.
+- Shortcut Risk Check: Verify no runtimecreate/pathoverride/privilege/network/init activation/destructor retry/oldunknown adoption or import-only CRT TerminateProcess false claim; no remote acceptance from local build.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract/current54+28/archive51/context guard/exact snapshots/ABI/SD/native lifetime/caps. Obvious better alternative is immutable positive base with small composition module rather than extra fault variants or product bypass.
+Done Criteria:
+- Source/ABI/contextguard/native54+28/import/caps checks and fresh pinned build pass; explicitly no actual execution. Review/docs/checkpoint/commit/push before278 actual scope.
+Planned Verification:
+- source-only: Fixedheader/frozencontext/new54/exact28/archive51/255 originals/ownership-SD-ABI/source/imports/caps/format.
+- fixture-only: Pinned build-only fresh configure/build original coordinators observed, no remote execution.
+
+Source clarification D-277-2: Source inspection before build shows StorageIdentity::open_existing also uses share0. A simultaneous second InstalledRuntime therefore refuses ERROR_SHARING_VIOLATION at its state acquisition, after one directory SD query, with no state/receipt crypto and StorageRelease untouched. Initial277 wording exclusive-release was an incorrect fixture expectation, not a product defect. Preserve that planning history; current277 stages an exclusive-state refusal with first reader unchanged. No product relaxation or extra case/path bypass. Nothing has executed on target.

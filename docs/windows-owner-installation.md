@@ -2959,3 +2959,66 @@ isolated stage. Format/source/diff review is same-agent. REQ264's fixture repair
 passes; this completes the full local-suite check following partial275, but actual
 SYSTEM InstalledRuntime binding/mismatch/lifetime, initializer/caller authentication,
 recovery, packaging, VPN and fullMB4 acceptance remain pending.
+
+
+## TASK277 staged SYSTEM installed-runtime fixture
+
+Build-only staging for REQ263 passes in `task277-native-dq87ye2d`; no target
+execution occurred. Twelve private native QA inputs and one builder derive the
+immutable255 positive/normal-child/image/release base, plus an owned fixed-data
+composition module. All current54 native inputs remain unchanged from276;
+actual compiled product28 headers/sources include unmodified StorageRelease and
+InstalledRuntime. Original51 archive and ten255 inputs remain byte-exact.
+This preserves the fixed product path and principal checks without a bypass.
+
+The staged module requires absent `C:\Program Files\MaskProxyOwner`, then QA
+exclusively creates it with strict actual SYSTEM/service-SID security. It writes
+state/installation/release using existing components and the QA-owned fixed abc
+image. Five planned cases are: absent data root, wrong trusted digest, full live
+binding read, simultaneous exclusive-state refusal with first reader unchanged,
+and a new reader after known close. These cases have NOT executed yet.
+D2772 corrects initial release-stage wording: actual state open uses share0 and
+rejects the second composition before Release. No assertion or product sharing
+rule is changed to reach the initially imagined branch.
+
+All owners and native output slots precede API calls and remain held on UNKNOWN.
+Five24-DWORD case records, four original IDs, sixteen lifetime counters, SD byte
+lengths and two phases of four128-byte raw-SD slots append1680 bytes to the
+unchanged1000-byte positive prefix (distinct magic/version15), total2680.
+Before/after SD queries validate strict policy/control9004 and exact original IDs
+and bytes. Producer/reader closures precede original-ID metadata/delete opens,
+once dispositions/known close/exact absence; image cleanup follows data cleanup.
+Actual lifecycle/SD/receipt evidence and all numerical runtime expectations are
+pending the separate278 decoder/coordinator and real SYSTEM execution.
+
+Fixed host macros are checked against byte-exact approved270 backup context using
+unchanged272 assess_wire before and after build. Its obsolete working-tree51
+frozen() is deliberately not called: current54 and archived51 are verified
+explicitly, without a fallback. Bad271 still rejects prefix/SID. Fifteen mutated
+fixed-header cases refuse; six renamed child/image/release source projections
+match. Format/Ruff/import/current54+28/provenance/ABI review passes, same-agent.
+Per-image262144/rawactor16384/outer131072/upload1MiB and existing process/Job
+bounds remain. Actor=171520 bytes SHA256
+506728f2e96196d99ce0b91c74697039bcccdbe2f853474b40a67b7d2cfe414f; storage=258048 bytes
+SHA256 acad46ed3e1e160aa438f1323255e02f0859fda55091b5b2be13b54af04d56f6.
+Builder SHA256 3be11ff903c7e95b1a660ab085388eacdef73bf3f2fa7e63835b549049c0f197; exclusive
+task277-installed-runtime-build.json binds exact inputs/toolchain/images.
+
+Two original failed build snapshots remain: u_hcbp1f configure0/build1 with a
+missing QA module in add_executable (link2019), and _82hl5cg configure0/build1
+with nonexistent StorageRelease::file() (C2039). The final builder checks all five
+actual QA translation units. QA now uses a separate read-attributes/READ_CONTROL
+metadata open, checks its ID against the public release file_identity(), and
+keeps it through cleanup. No product raw-handle accessor was added. Final pinned
+MSVC14.36.32532/SDK22621/staticCRT/C++20/W4WX configure0/build0 logs closed;
+no remote or native fixture tests ran. First projection-review check used the
+wrong assumed filename for formatter main-header ordering; corrected review
+uses the actual task277 filename, without changing accepted build inputs.
+
+Next278 must independently decode exact2680/proof phases/rawSDs and actual source
+expectations, enforce fixed data-root absence before target, preserve all original
+coordinators/SCM/process/thread/wholeJobs/54pins/82guards and caps, and observe
+original cleanup receipts. abc/QA service context is not production package/current
+executing-image authentication. Image replacement mismatch/composed close-fault/
+crash-writer recovery/initializer/fullMB4/client/VPN/CI remain unverified. All
+old UNKNOWN and original275 failure evidence remain preserved.
