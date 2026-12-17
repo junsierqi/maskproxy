@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T07:07:16+00:00",
+  "updated_at_utc": "2026-12-17T07:13:12+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1296-20261217070231",
-  "exploration_output_plan_revision": 1296,
-  "exploration_output_at_utc": "2026-12-17T07:02:31+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1300-20261217070855",
+  "exploration_output_plan_revision": 1300,
+  "exploration_output_at_utc": "2026-12-17T07:08:55+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1296-20261217070231",
-  "ready_task_output_plan_revision": 1296,
-  "ready_task_output_at_utc": "2026-12-17T07:02:31+00:00",
-  "current_focus": "Completed-write injected failure accepted; flush-failure exploration next",
-  "next_gate": "REQ260 finite component accepted; flush/close/recovery/full MB4 still open",
+  "ready_task_output_id": "continuous-hardening-r1300-20261217070855",
+  "ready_task_output_plan_revision": 1300,
+  "ready_task_output_at_utc": "2026-12-17T07:08:55+00:00",
+  "current_focus": "Flush-failure source built; actual270 branch and wholegraph next",
+  "next_gate": "REQ261 partial until actual SYSTEM controlled flush-failure and wholegraph",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3225,6 +3225,18 @@
       "covers": [
         "REQ-260"
       ]
+    },
+    {
+      "name": "TASK269 controlled completed-flush failure source/build; actual pending",
+      "timestamp_utc": "2026-12-17T07:13:11+00:00",
+      "event_sequence": 4675,
+      "delivered": "Fifteen private native QA inputs/builder/two docs, explicit real write-flush versus reported-flush-error facts and original cleanup",
+      "verified": "source-only exact15/native51/product26/old267268/builder/images/imports/format/Ruff/native delegation/18facts/1448v13/448tail/SD-ID/lifetime review. fixture-only firstw1oazo8m config0/build0 actor171008/storage254976 under262144. Comparator/warning failures retained without native source change; original coordinator0. No remote test, actualREQ261 unverified/allUNKNOWN protected.",
+      "next": "Commit and authorized push source/build checkpoint. Next TASK270 fresh actual SYSTEM exact269-flush-fault-build.json/current268 process context/newt269-store UUID. Direct1448v13 schema must require native full write and flush success then reportedFALSE31/write_unknown/no-record/no-retry/knownclose,18facts/fulltail/files, original112SDtargetSID-ID-SHA bytes/disposition/absence and full originalSCMchildJobs before54pins82guards/originalcaps. Instrumented component only, not unmodified executable/naturalOSfailure/crashdurability. Preserve prior sources/receipts/allUNKNOWN; separately design close-failure child-retirement then recovery/initializer/runtime/fullclients/master backlog.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-261"
+      ]
     }
   ],
   "blocks": [
@@ -5042,10 +5054,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-17T06:54:19+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-261",
+      "description": "Existing REQ254/256 flush-failure obligation, source/build prerequisite after accepted actual268 controlled write failure. Exact frozen267/268 baseline becomes newservice269/t269-store/PFQA269. No product51/SDK/history edits. Explicit QA-only instrumented TU includes byte-exact storage_release.cpp, maps only WriteFile/FlushFileBuffers after native headers; twelve other product TUs unchanged. Not natural OS fault or unmodified executable. Winner arms one-shot before commit. Write wrapper delegates original arguments once and returns its real BOOL/count/error, requiring full actual success to satisfy case. Flush wrapper delegates original HANDLE exactly once; only actual success is reported as FALSE/ERROR_GEN_FAILURE31. Native failure is preserved and cannot satisfy this oracle, duplicate calls cannot issue another native operation. Distinct actual and returned facts for both APIs. Expected commit31/write_unknown6/no-record/read0/crypto1free1/SD4free4/handles2/knownclose, written24+cipher, write_attempt1/flush_attempt1. Second commit/verify both1247 with no more write/flush. Business outcome/error survive known close. Collision183/c0000035 noIO, liveparents/original2thread6event wait-finalcheck/originalID capture before close/strict same ownpostSD two112header archive/once deletion/closes/absence preserved. Hook private winner then join, disabled before ordinary positive baseline. Extend injection12 to18DWORD at1376: enabled_once,write_calls,write_requested,write_delegated,native_write_success,native_write_bytes,native_write_error,returned_write_success,returned_write_error,flush_calls,commit_retry_error,verify_retry_error,flush_delegated,native_flush_success,native_flush_error,returned_flush_success,returned_flush_error,reserved. Expected(1,1,total,1,1,total,0,1,0,1,1247,1247,1,1,0,0,31,0). Proof1448/v13/tail448, all native layout assertions and actor same ready/done tail. Successful flush API is observed only; no powerloss/crash/rollback durability guarantee inferred. Fifteen private native inputs/one builder/two docs only; pinned MSVC14.36/SDK22621/staticCRT/C++20/W4WX/QA-O1/original262144 cap, byte-exact product26/native51/old267268. Source/build only, actual SYSTEM direct1448 decoder/wholegraph next270. Close-failure and uncertain retirement need separate original-process strategy; no handle sabotage or consumed-close retry. Crash/recovery/initializer/runtime/fullclient/CI and allUNKNOWN remain open.",
+      "type": "functional",
+      "created_at_utc": "2026-12-17T07:08:47+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1296,
-  "event_sequence": 4662,
+  "plan_revision": 1300,
+  "event_sequence": 4676,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8852,6 +8871,16 @@
           "REQ-260"
         ],
         "plan_revision": 1296
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:08:54+00:00",
+        "event_sequence": 4665,
+        "role": "planner",
+        "evidence": "Planned requirements REQ-261 acceptance matrix and TASK-269 implementation plan for existing flush failure obligation after accepted268. Read commit/record/read_record/close/guards and265 exact original worker/lifetime/ID/SD/actor/build. FifteenQA/builder/two docs, explicit instrumented TU/name wrappers/real full WriteFile and FlushFileBuffers required before reported31, no record/no retry/known close and originalID deletion. Source/build only,1448v13/eighteen native-return facts, actual SYSTEM next270. Same-agent review/no delegation; all UNKNOWN and other fault/fullproduct remain open.",
+        "covers": [
+          "REQ-261"
+        ],
+        "plan_revision": 1300
       }
     ],
     "implementer": [
@@ -11787,6 +11816,16 @@
           "REQ-260"
         ],
         "plan_revision": 1296
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:13:09+00:00",
+        "event_sequence": 4672,
+        "role": "implementer",
+        "evidence": "Implemented TASK-269 REQ-261 fifteen private QA inputs/builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1300-20261217070855 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1300-20261217070938. Frozen267-derived explicit QA-only TU includes product storage_release.cpp unchanged, one real original WriteFile return unchanged/one real FlushFileBuffers success then returnedFALSE31, separate18facts1448v13/448tail. No-record/read0/no retry/write_unknown31/knownclose original ownership, actorfulltail/native-return oracle; collision/parents/thread-event/SD-ID cleanup preserved. No native51/SDK/old267268/UNKNOWN/remote mutation.",
+        "covers": [
+          "REQ-261"
+        ],
+        "plan_revision": 1300
       }
     ],
     "validator": [
@@ -14511,6 +14550,16 @@
           "REQ-260"
         ],
         "plan_revision": 1296
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:13:10+00:00",
+        "event_sequence": 4673,
+        "role": "validator",
+        "evidence": "Validated TASK-269 REQ-261 source-only exact15/native51/product26/builder/images/imports/old267268/Ruff-no-cache/format19.1.5 and delegation/duplicate guard/18facts/1448v13/originalID-SD/lifetime source review. fixture-only firstw1oazo8m config0/build0 pinnedMSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1 actor171008/storage254976 under262144. Native owner original coordinator observed0; no remote service/test begun. Comparator case projections/SyntaxWarning failures preserved, corrected harness only. Actual SYSTEM270 remains unverified, REQ261 partial, all UNKNOWN protected; no unmodifiedbinary/naturalfault/powerlossdurability/fullproduct/CI claim.",
+        "covers": [
+          "REQ-261"
+        ],
+        "plan_revision": 1300
       }
     ],
     "reviewer": [
@@ -17225,6 +17274,16 @@
           "REQ-260"
         ],
         "plan_revision": 1296
+      },
+      {
+        "timestamp_utc": "2026-12-17T07:13:11+00:00",
+        "event_sequence": 4674,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-269 REQ-261 Implementation Quality Contract in same-agent review. User-intent fit: existing flush-failure obligation isolated without new product semantics/defect claim. Obvious better alternative: small explicit267-derived QA-only variation rather than production injection API, host faults or borrowedhandle sabotage. Real original write returned normally/fullcount required, real original flush success separate from returnedFALSE31, duplicate calls cannot delegate again; native failure rejects oracle. write_unknown/no record/no retries/knownclose and business error preservation separate from native lifetime. OriginalID/strict same ownpostSD/once disposition/absence and originalthread/event-beforeparent barriers retained. All15/native51/product26/images/build provenance and actor18facts/fulltail reviewed. Source/build only; actual270/closefailure-uncertainty/crash/initializer/fullclient/CI/alloldUNKNOWN stay open.",
+        "covers": [
+          "REQ-261"
+        ],
+        "plan_revision": 1300
       }
     ],
     "closer": []
@@ -17232,22 +17291,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4652,
+  "exploration_output_event_sequence": 4666,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4653,
+  "ready_task_output_event_sequence": 4667,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1232-20261216201316",
-      "timestamp_utc": "2026-12-16T20:13:16+00:00",
-      "plan_revision": 1232,
-      "event_sequence": 4391,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-252"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1233-20261216203621",
       "timestamp_utc": "2026-12-16T20:36:21+00:00",
@@ -17456,15 +17504,26 @@
         "TASK-268"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1300-20261217070855",
+      "timestamp_utc": "2026-12-17T07:08:55+00:00",
+      "plan_revision": 1300,
+      "event_sequence": 4667,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-269"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-268",
-  "current_task_entered_at_utc": "2026-12-17T07:02:33+00:00",
-  "current_task_event_sequence": 4654,
-  "current_task_ready_output_id": "continuous-hardening-r1296-20261217070231",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-17T07:07:16+00:00",
-  "current_task_closure_event_sequence": 4662,
+  "current_task_id": "TASK-269",
+  "current_task_entered_at_utc": "2026-12-17T07:08:57+00:00",
+  "current_task_event_sequence": 4668,
+  "current_task_ready_output_id": "continuous-hardening-r1300-20261217070855",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-17T07:13:12+00:00",
+  "current_task_closure_event_sequence": 4676,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -20185,23 +20244,47 @@
       "event_sequence": 4662,
       "entry_event_sequence": 4654,
       "ready_task_output_id": "continuous-hardening-r1296-20261217070231"
+    },
+    {
+      "task_id": "TASK-269",
+      "status": "partial",
+      "reason": "checkpoint TASK269 controlled completed-flush failure source/build; actual pending: Fifteen private native QA inputs/builder/two docs, explicit real write-flush versus reported-flush-error facts and original cleanup",
+      "next": "Commit and authorized push source/build checkpoint. Next TASK270 fresh actual SYSTEM exact269-flush-fault-build.json/current268 process context/newt269-store UUID. Direct1448v13 schema must require native full write and flush success then reportedFALSE31/write_unknown/no-record/no-retry/knownclose,18facts/fulltail/files, original112SDtargetSID-ID-SHA bytes/disposition/absence and full originalSCMchildJobs before54pins82guards/originalcaps. Instrumented component only, not unmodified executable/naturalOSfailure/crashdurability. Preserve prior sources/receipts/allUNKNOWN; separately design close-failure child-retirement then recovery/initializer/runtime/fullclients/master backlog.",
+      "timestamp_utc": "2026-12-17T07:13:12+00:00",
+      "event_sequence": 4676,
+      "entry_event_sequence": 4668,
+      "ready_task_output_id": "continuous-hardening-r1300-20261217070855"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1296-20261217070310",
-  "pre_edit_plan_revision": 1296,
-  "pre_edit_at_utc": "2026-12-17T07:03:10+00:00",
-  "pre_edit_event_sequence": 4657,
-  "pre_edit_task_id": "TASK-268",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1300-20261217070938",
+  "pre_edit_plan_revision": 1300,
+  "pre_edit_at_utc": "2026-12-17T07:09:38+00:00",
+  "pre_edit_event_sequence": 4671,
+  "pre_edit_task_id": "TASK-269",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task268_system_write_fault.py",
-    ".idea-to-code/continuous-hardening/artifacts/task268_release_codec.py",
+    ".idea-to-code/continuous-hardening/artifacts/task269-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task269-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task269-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task269-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-image-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-image-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-release-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-release-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-release-create.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-release-create.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-write-fault.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-write-fault.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task269-instrumented-release.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task269_flush_fault.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1296-20261217070231",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1296-20261217070231",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1300-20261217070855",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1300-20261217070855",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -29458,6 +29541,37 @@
       "plan_revision": 1296,
       "event_sequence": 4657,
       "at_utc": "2026-12-17T07:03:10+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1300-20261217070938",
+      "task_id": "TASK-269",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task269-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task269-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task269-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task269-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-release-create.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-release-create.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-write-fault.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-write-fault.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-instrumented-release.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task269_flush_fault.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1300-20261217070855",
+      "exploration_output_id": "continuous-hardening-explore-r1300-20261217070855",
+      "visible_output_id": "continuous-hardening-visible-r1300-20261217070935",
+      "plan_revision": 1300,
+      "event_sequence": 4671,
+      "at_utc": "2026-12-17T07:09:38+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -38261,6 +38375,36 @@
       "exploration_output_id": "continuous-hardening-explore-r1296-20261217070231",
       "event_sequence": 4656,
       "acquired_at_utc": "2026-12-17T07:03:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1300-20261217070936",
+      "owner": "agent",
+      "task_id": "TASK-269",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task269-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task269-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task269-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task269-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-release-create.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-release-create.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-write-fault.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-write-fault.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task269-instrumented-release.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task269_flush_fault.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1300,
+      "ready_task_output_id": "continuous-hardening-r1300-20261217070855",
+      "exploration_output_id": "continuous-hardening-explore-r1300-20261217070855",
+      "event_sequence": 4670,
+      "acquired_at_utc": "2026-12-17T07:09:36+00:00"
     }
   ],
   "delegation_records": [
@@ -40259,6 +40403,16 @@
       "plan_revision": 1293,
       "event_sequence": 4649,
       "recorded_at_utc": "2026-12-17T07:02:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1296-20261217070847",
+      "classification": "new-related-scope",
+      "summary": "TASK269 controlled completed-flush failure source/build",
+      "rationale": "TASK268 accepted controlled write failure; documented flush/close acceptance remains. Read actual StorageRelease commit/read_record/record/close guards, native counter fields and265 creator/ID/SD cleanup/actor/build. A QA-only completed-flush error isolates the existing write_unknown contract without disk exhaustion, handle sabotage or production changes. No defect is asserted before evidence.",
+      "action": "Existing REQ254/256 flush-failure obligation, source/build prerequisite after accepted actual268 controlled write failure. Exact frozen267/268 baseline becomes newservice269/t269-store/PFQA269. No product51/SDK/history edits. Explicit QA-only instrumented TU includes byte-exact storage_release.cpp, maps only WriteFile/FlushFileBuffers after native headers; twelve other product TUs unchanged. Not natural OS fault or unmodified executable. Winner arms one-shot before commit. Write wrapper delegates original arguments once and returns its real BOOL/count/error, requiring full actual success to satisfy case. Flush wrapper delegates original HANDLE exactly once; only actual success is reported as FALSE/ERROR_GEN_FAILURE31. Native failure is preserved and cannot satisfy this oracle, duplicate calls cannot issue another native operation. Distinct actual and returned facts for both APIs. Expected commit31/write_unknown6/no-record/read0/crypto1free1/SD4free4/handles2/knownclose, written24+cipher, write_attempt1/flush_attempt1. Second commit/verify both1247 with no more write/flush. Business outcome/error survive known close. Collision183/c0000035 noIO, liveparents/original2thread6event wait-finalcheck/originalID capture before close/strict same ownpostSD two112header archive/once deletion/closes/absence preserved. Hook private winner then join, disabled before ordinary positive baseline. Extend injection12 to18DWORD at1376: enabled_once,write_calls,write_requested,write_delegated,native_write_success,native_write_bytes,native_write_error,returned_write_success,returned_write_error,flush_calls,commit_retry_error,verify_retry_error,flush_delegated,native_flush_success,native_flush_error,returned_flush_success,returned_flush_error,reserved. Expected(1,1,total,1,1,total,0,1,0,1,1247,1247,1,1,0,0,31,0). Proof1448/v13/tail448, all native layout assertions and actor same ready/done tail. Successful flush API is observed only; no powerloss/crash/rollback durability guarantee inferred. Fifteen private native inputs/one builder/two docs only; pinned MSVC14.36/SDK22621/staticCRT/C++20/W4WX/QA-O1/original262144 cap, byte-exact product26/native51/old267268. Source/build only, actual SYSTEM direct1448 decoder/wholegraph next270. Close-failure and uncertain retirement need separate original-process strategy; no handle sabotage or consumed-close retry. Crash/recovery/initializer/runtime/fullclient/CI and allUNKNOWN remain open.",
+      "plan_revision": 1296,
+      "event_sequence": 4663,
+      "recorded_at_utc": "2026-12-17T07:08:47+00:00"
     }
   ],
   "scope_override_records": [
@@ -41174,7 +41328,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1296-20261217070307",
+  "visible_output_id": "continuous-hardening-visible-r1300-20261217070935",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -45529,6 +45683,20 @@
       "at_utc": "2026-12-17T07:03:07+00:00",
       "assistant_body_sha256": "2ecb5a778b3f3d8f605ce7c765380325209635f1a8d092f774a18158de05431f",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1300-20261217070935",
+      "task_id": "TASK-269",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1300-20261217070855",
+      "exploration_output_id": "continuous-hardening-explore-r1300-20261217070855",
+      "plan_revision": 1300,
+      "event_sequence": 4669,
+      "at_utc": "2026-12-17T07:09:35+00:00",
+      "assistant_body_sha256": "89fab891e750ec48c215752cb541f61374e988bd3de70c66c260e7480c9544b1",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -45836,9 +46004,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T07:02:28+00:00",
-  "master_backlog_plan_revision": 1296,
-  "master_backlog_event_sequence": 4650,
+  "master_backlog_synced_at_utc": "2026-12-17T07:08:53+00:00",
+  "master_backlog_plan_revision": 1300,
+  "master_backlog_event_sequence": 4664,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -49338,6 +49506,28 @@
         "REQ-260"
       ],
       "plan_revision": 1296
+    },
+    {
+      "timestamp_utc": "2026-12-17T07:08:48+00:00",
+      "id": "D-269-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Existing REQ254/256 flush-failure obligation, source/build prerequisite after accepted actual268 controlled write failure. Exact frozen267/268 baseline becomes newservice269/t269-store/PFQA269. No product51/SDK/history edits. Explicit QA-only instrumented TU includes byte-exact storage_release.cpp, maps only WriteFile/FlushFileBuffers after native headers; twelve other product TUs unchanged. Not natural OS fault or unmodified executable. Winner arms one-shot before commit. Write wrapper delegates original arguments once and returns its real BOOL/count/error, requiring full actual success to satisfy case. Flush wrapper delegates original HANDLE exactly once; only actual success is reported as FALSE/ERROR_GEN_FAILURE31. Native failure is preserved and cannot satisfy this oracle, duplicate calls cannot issue another native operation. Distinct actual and returned facts for both APIs. Expected commit31/write_unknown6/no-record/read0/crypto1free1/SD4free4/handles2/knownclose, written24+cipher, write_attempt1/flush_attempt1. Second commit/verify both1247 with no more write/flush. Business outcome/error survive known close. Collision183/c0000035 noIO, liveparents/original2thread6event wait-finalcheck/originalID capture before close/strict same ownpostSD two112header archive/once deletion/closes/absence preserved. Hook private winner then join, disabled before ordinary positive baseline. Extend injection12 to18DWORD at1376: enabled_once,write_calls,write_requested,write_delegated,native_write_success,native_write_bytes,native_write_error,returned_write_success,returned_write_error,flush_calls,commit_retry_error,verify_retry_error,flush_delegated,native_flush_success,native_flush_error,returned_flush_success,returned_flush_error,reserved. Expected(1,1,total,1,1,total,0,1,0,1,1247,1247,1,1,0,0,31,0). Proof1448/v13/tail448, all native layout assertions and actor same ready/done tail. Successful flush API is observed only; no powerloss/crash/rollback durability guarantee inferred. Fifteen private native inputs/one builder/two docs only; pinned MSVC14.36/SDK22621/staticCRT/C++20/W4WX/QA-O1/original262144 cap, byte-exact product26/native51/old267268. Source/build only, actual SYSTEM direct1448 decoder/wholegraph next270. Close-failure and uncertain retirement need separate original-process strategy; no handle sabotage or consumed-close retry. Crash/recovery/initializer/runtime/fullclient/CI and allUNKNOWN remain open. Alternatives: natural disk-full would affect host/unrelated data and is rejected; generic production dependency injection adds unnecessary product surface; close-failure injection requires a separate original child-retirement design and is deferred. One controlled complete-flush failure is a finite existing-obligation subcase, not all fault/recovery acceptance. Hook disabled outside winning commit; real arguments/result/count independently retained and full write must actually succeed.",
+      "covers": [
+        "REQ-261"
+      ],
+      "plan_revision": 1297
+    },
+    {
+      "timestamp_utc": "2026-12-17T07:13:08+00:00",
+      "id": "I-269-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: separate both native and returned write/flush facts; only actual successful flush becomes reported31. Existing write_unknown/known-close branch needs no production change. Review generator initially left267 mixedcase/uppercase rename projections; inherited child comparisons fail until comparison harness corrected, accepted source/build bytes unchanged. Initial Python string escape SyntaxWarning corrected using raw construction. No actual test or skill rule change implied.",
+      "covers": [
+        "REQ-261"
+      ],
+      "plan_revision": 1300
     }
   ],
   "pending_plan_update_sections": [],
@@ -49875,8 +50065,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "22aef33d244b7c1bb6820c57df773a09afec0948a785093476e1e3145f39d473",
-  "ready_task_output_plan_fingerprint": "22aef33d244b7c1bb6820c57df773a09afec0948a785093476e1e3145f39d473",
+  "exploration_output_plan_fingerprint": "da083a161ae40afe9d2620ed4a1cfe266bb3e68b551d4409b4c1c3020d7bdb81",
+  "ready_task_output_plan_fingerprint": "da083a161ae40afe9d2620ed4a1cfe266bb3e68b551d4409b4c1c3020d7bdb81",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

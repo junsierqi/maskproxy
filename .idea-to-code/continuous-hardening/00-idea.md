@@ -1278375,6 +1278375,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278427,28 +1278428,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger:267 strict source/build passes; actual controlled completed-write error and original wholegraph unverified.
+- Trigger: Actual controlled write failure accepted268; existing flush-error acceptance remains.
 - Constraints:
-  - Exact267/266/product51/SDK/all UNKNOWN and original caps; four-file QA/docs scope, no native or production changes.
+  - Frozen51/SDK/267268/allUNKNOWN, original caps, no host volume fault or borrowed-handle sabotage.
 - Planned Scope:
-  - Required Now: Actual native-success versus reported-failure evidence/direct1424 schema, no record/retry/flush, original native/SD-ID/wholegraph/pin/guard closure.
-  - Deferred: Flush/close faults/crash/rollback/initializer/runtime/fullclients/CI and remaining MBs.
-  - What READY Will Cover: Two private QA sources and two docs, finite injected write-error component only.
+  - Required Now: Explicit QA-only real-write/real-flush versus reported-flush-error source/build, write_unknown/no-record/no-retry/knownclose/original ownership cleanup.
+  - Deferred: Actual SYSTEM direct1448 reader/wholegraph next270; close faults/uncertain retirement/crash/rollback/initializer/fullclients/CI and remaining MBs.
+  - What READY Will Cover: Fifteen private native QA inputs/private builder/two docs only.
 - Options Considered:
-  - Reuse266 original process/runtime/112SD lifecycle with explicit direct1424v12 altered failure profiles and twelve native-return facts.
+  - Reuse accepted267 instrumentation with eighteen separate native-versus-returned facts; only successful FlushFileBuffers becomes FALSE31.
 - Decision:
-  - Chosen option: Fresh t267-store UUID and strict direct decoder; real full write then injected29/write_unknown/no-record/no-retry/knownclose, unchanged positive baseline and wholegraph.
-  - Decision reason: Actual branch and original API facts can be checked without another native variant or hidden successful-creator wire projection.
-  - Rejected options: Source models as native results, ordinary-user fallback, oldwire reinterpretation, relaxed caps, UNKNOWN reuse or failure-as-no-bytes claims.
-  - Unverified items: Actual new outcomes; controlled injection does not prove natural fault, unmodified executable, durability or complete recovery.
+  - Chosen option: Frozen267-derived QA-only wrapper/new269 namespace, original API results kept separate and full typed actor1448v13 oracle.
+  - Decision reason: Actual flush-stage branch can be exercised without production test interfaces, native source changes or volume disruption.
+  - Rejected options: Hidden substitution, natural host failure, success fabricated from source, assumed crash durability or close retry.
+  - Unverified items: Native SYSTEM result/wholegraph next270 and all other recovery/fullproduct obligations.
   - Decision adequacy:
-    - Alternatives checked: Verify final267 hook/instrumented TU/creator/actor/build and current266 codec/SD/original process closure evidence.
-    - Why selected path is better under current constraints: Small direct reader and existing wholegraph retain native source and host trust boundaries.
-    - Not-proven-optimal boundary: Trusted QA seed/OS SID metadata and finite native waits are not production initialization or arbitrary-stall guarantees.
+    - Alternatives checked: Verify inspected storage_release.cpp flush branch/commit guards/knownclose and final267 hook/lifetime/SD-ID/actor, actual268 evidence.
+    - Why selected path is better under current constraints: Tiny explicit variation reuses original owner and byte-exact native inputs under existing image cap.
+    - Not-proven-optimal boundary: Instrumented branch only, real API success does not establish powerloss/crash recovery or privileged CAS.
 - Verification Plan:
-  - source-only: Frozen15/native51/product26/current7/runtime34/old266, both winner orders/exact native-return profile/SD-ID-SHA semantics and counterexamples, Ruff/diff/secrets/caps.
-  - fixture-only: Actual injected29 after realfullwrite/no retry/no flush/knownclose plus original SCMchildJobs54pins82guards/exactabsence, or bounded preservedUNKNOWN.
-- Required User Input: none; authorized isolated QA/GitHub context remains.
+  - source-only: Exact15/native51/product26/old267268,18facts/1448v13/112SD and original ownership barriers, format/import/Ruff/diff/secrets.
+  - fixture-only: Pinned strict build/original262144 cap, no remote execution in269.
+- Required User Input: none; authorized isolated QA/source/GitHub scope remains.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279361,6 +1279362,8 @@ Deferred: Production service SID/privileged owner/provider/sublayer/journal,old-
 REQ256 technical acceptance clarification (D-260-1): the original failed SD-restoration experiment remains historical. The effective twentycase acceptance uses the D258 terminal missing-SID case after all positive/independent reads, exact unchanged own-post descriptor and original-ID deletion. No restoration success, omitted case, product-policy relaxation or old-cohort completion may be inferred.
 
 | REQ-260 | MB4 completed-write error injection | Actual full delegated write then reported29/write_unknown/no-record/no-retry/known-close | Hidden substitution/failure means no bytes | Explicit QA-only instrumented TU | Frozen51/265266 | Real failure rejects oracle | Original caps | No production activation | OriginalID/SD/wholegraph | No secrets | Native and returned facts separate | ActualSYSTEM next268 | source-only;fixture-only |
+
+| REQ-261 | MB4 completed-flush error injection | Actual full delegated write and flush then reported31/write_unknown/no-record/no-retry/known-close | Hidden substitution/failure means no bytes | Explicit QA-only instrumented TU | Frozen51/267268 | Real failure rejects oracle | Original caps | No production activation | OriginalID/SD/wholegraph | No secrets | Native and returned facts separate | ActualSYSTEM next270 | source-only;fixture-only |
 ## Design
 
 
@@ -1279682,6 +1279685,8 @@ Actual REQ259 exclusive creator race with immutable265 finalr8a3orjc images/task
 Existing REQ254/256 write-failure obligation, source/build prerequisite. Exact frozen265 creator/positive/child/image baseline becomes new service267/t267-store/PFQA267. No product51 or SDK edit. QA-only instrumented translation unit includes the byte-exact storage_release.cpp through a wrapper; only WriteFile and FlushFileBuffers names are substituted after native headers, no private-member access or source rewriting. Other twelve product translation units compile unchanged. Explicitly not an unmodified executable or natural OS failure. One exclusive creator winner enables a one-shot hook immediately before commit; real WriteFile is delegated once with original arguments. Only after real success/full count the hook reports FALSE/ERROR_WRITE_FAULT29, retaining real success/count/error and returned result separately. A real failure stays its real failure and rejects this controlled-case oracle; no counterfeit success or invented byte count. Flush wrapper records any trial call but must observe zero. Disable hook immediately after commit and reject any duplicate hook/write. Expected commit29/write_unknown6/no record/read0/crypto1free1/SD4free4/handles2/known close; collision183/nativec0000035 remains noIO. Explicit second commit and verify must return ERROR_ALREADY_INITIALIZED without another write or flush. Preserve business outcome/error through known close. Capture original file identity before close, not an absent accepted record. Append twelve DWORD injection facts to376 creator tail ->424tail/1424v12: enabled_once,write_calls,requested,delegated,actual_success,actual_written,actual_error,returned_success,returned_error,flush_calls,commit_retry_error,verify_retry_error. Require one real successful full write/request24+cipher and returnedFALSE29, zero flush, two1247 retries. No physical durability inferred without flush; failure does not imply zero bytes. Reuse original two threads/six events/5000ms finite wait-finalcheck and unchanged live parents; original known thread/native closes precede originalID/strict ownpostSD two112header archive observations/once deletion/absence. Native hook data only read after original worker retirement, no concurrent mutation by loser. Baseline positive path runs hook-disabled and real flush/readback. Same tail ready/done includes injection facts. Fifteen native QA inputs/one builder/two docs only. Strict pinned MSVC14.36/SDK22621/staticCRT/W4WX/C++20/original262144cap, QA-onlyO1, product26 byteexact and old265266 unchanged. Source/build only now, actual SYSTEM/direct1424 reader/wholegraph next. Flush/close injection/crash/rollback/initializer/runtime/fullclient/CI and all UNKNOWN remain open.
 
 Actual finite REQ260 controlled completed-write failure using exact267 final5y03_rrd images/task267-write-fault-build.json and current266 process/runtime context. New service267/t267-store/protectedQA267 UUID only; frozen15/native51/product26/current7/Python34 and all prior executed contexts unchanged. Explicit QA instrumented binary, not naturalOSfault/unmodifiedbinary/durability/fullfailure recovery. Direct1424v12 decoder retains1000positive/image/14denials/independentchild prefix, original creator rows/liveparents/coord/cleanup/trialID and adds12facts at1376. Either winner order: onecreate0/commit29/outcome6/no-record/read0/crypto1free1/SD4free4/handles2/knownclose/write_attempt1/flush0/cipher1..16384/written24+cipher; collision183/nativec0000035/noIO remains. Facts exactly(1,1,total,1,1,total,0,0,29,0,1247,1247): full real native WriteFile success/count separately from returnedFALSE29, no additional write/flush on rejected retries. Do not project267 wire as successful creator266. Exact1424 files/full424tail ready-done equality and raw actor frames; full112SD two-record expected targetSID/originaltrialID/SHA/strict relative ownpostbytes/once disposition/closes/absence counters as266. No acceptedrecord/cipher equality or global postdeletion ID uniqueness inference. Original native two threads/sixevents and full SCM/service50/child/outerJobs knownretire before54pinpairs;82protectedhashes/exactabsence/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s/native5000mswait unchanged. Rawclose beforeparse/calling0beforego, original coordinators and failed bounded diagnosis observed. Four private QA/docs files only, no native edits/remote production activation/network/runtimeinstall. Source models/negative mutations cannot substitute native results; actual failure retains allUNKNOWN/no retry/adoption. Flush/close faults/crash/rollback/initializer/runtime/IPC/fullclients/CI remain open.
+
+Existing REQ254/256 flush-failure obligation, source/build prerequisite after accepted actual268 controlled write failure. Exact frozen267/268 baseline becomes newservice269/t269-store/PFQA269. No product51/SDK/history edits. Explicit QA-only instrumented TU includes byte-exact storage_release.cpp, maps only WriteFile/FlushFileBuffers after native headers; twelve other product TUs unchanged. Not natural OS fault or unmodified executable. Winner arms one-shot before commit. Write wrapper delegates original arguments once and returns its real BOOL/count/error, requiring full actual success to satisfy case. Flush wrapper delegates original HANDLE exactly once; only actual success is reported as FALSE/ERROR_GEN_FAILURE31. Native failure is preserved and cannot satisfy this oracle, duplicate calls cannot issue another native operation. Distinct actual and returned facts for both APIs. Expected commit31/write_unknown6/no-record/read0/crypto1free1/SD4free4/handles2/knownclose, written24+cipher, write_attempt1/flush_attempt1. Second commit/verify both1247 with no more write/flush. Business outcome/error survive known close. Collision183/c0000035 noIO, liveparents/original2thread6event wait-finalcheck/originalID capture before close/strict same ownpostSD two112header archive/once deletion/closes/absence preserved. Hook private winner then join, disabled before ordinary positive baseline. Extend injection12 to18DWORD at1376: enabled_once,write_calls,write_requested,write_delegated,native_write_success,native_write_bytes,native_write_error,returned_write_success,returned_write_error,flush_calls,commit_retry_error,verify_retry_error,flush_delegated,native_flush_success,native_flush_error,returned_flush_success,returned_flush_error,reserved. Expected(1,1,total,1,1,total,0,1,0,1,1247,1247,1,1,0,0,31,0). Proof1448/v13/tail448, all native layout assertions and actor same ready/done tail. Successful flush API is observed only; no powerloss/crash/rollback durability guarantee inferred. Fifteen private native inputs/one builder/two docs only; pinned MSVC14.36/SDK22621/staticCRT/C++20/W4WX/QA-O1/original262144 cap, byte-exact product26/native51/old267268. Source/build only, actual SYSTEM direct1448 decoder/wholegraph next270. Close-failure and uncertain retirement need separate original-process strategy; no handle sabotage or consumed-close retry. Crash/recovery/initializer/runtime/fullclient/CI and allUNKNOWN remain open.
 ## Implementation Plan
 
 
@@ -1339291,3 +1339296,42 @@ Done Criteria:
 Planned Verification:
 - source-only: Frozen inputs, direct1424 failure/native-return/SD semantic models and negatives, source provenance/Ruff/diff/secrets.
 - fixture-only: Actual SYSTEM instrumented branch and full original nativeSCMchildJobs/pins/guards under original caps.
+
+### TASK-269: Stage controlled completed-flush failure fixture
+Covers: REQ-261
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task269-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task269-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task269-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task269-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task269-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task269-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task269-image-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task269-image-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task269-release-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task269-release-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task269-release-create.hpp
+- .idea-to-code/continuous-hardening/artifacts/task269-release-create.cpp
+- .idea-to-code/continuous-hardening/artifacts/task269-write-fault.hpp
+- .idea-to-code/continuous-hardening/artifacts/task269-write-fault.cpp
+- .idea-to-code/continuous-hardening/artifacts/task269-instrumented-release.cpp
+- .idea-to-code/continuous-hardening/artifacts/qa_task269_flush_fault.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Existing REQ254/256 flush-failure obligation, source/build prerequisite after accepted actual268 controlled write failure. Exact frozen267/268 baseline becomes newservice269/t269-store/PFQA269. No product51/SDK/history edits. Explicit QA-only instrumented TU includes byte-exact storage_release.cpp, maps only WriteFile/FlushFileBuffers after native headers; twelve other product TUs unchanged. Not natural OS fault or unmodified executable. Winner arms one-shot before commit. Write wrapper delegates original arguments once and returns its real BOOL/count/error, requiring full actual success to satisfy case. Flush wrapper delegates original HANDLE exactly once; only actual success is reported as FALSE/ERROR_GEN_FAILURE31. Native failure is preserved and cannot satisfy this oracle, duplicate calls cannot issue another native operation. Distinct actual and returned facts for both APIs. Expected commit31/write_unknown6/no-record/read0/crypto1free1/SD4free4/handles2/knownclose, written24+cipher, write_attempt1/flush_attempt1. Second commit/verify both1247 with no more write/flush. Business outcome/error survive known close. Collision183/c0000035 noIO, liveparents/original2thread6event wait-finalcheck/originalID capture before close/strict same ownpostSD two112header archive/once deletion/closes/absence preserved. Hook private winner then join, disabled before ordinary positive baseline. Extend injection12 to18DWORD at1376: enabled_once,write_calls,write_requested,write_delegated,native_write_success,native_write_bytes,native_write_error,returned_write_success,returned_write_error,flush_calls,commit_retry_error,verify_retry_error,flush_delegated,native_flush_success,native_flush_error,returned_flush_success,returned_flush_error,reserved. Expected(1,1,total,1,1,total,0,1,0,1,1247,1247,1,1,0,0,31,0). Proof1448/v13/tail448, all native layout assertions and actor same ready/done tail. Successful flush API is observed only; no powerloss/crash/rollback durability guarantee inferred. Fifteen private native inputs/one builder/two docs only; pinned MSVC14.36/SDK22621/staticCRT/C++20/W4WX/QA-O1/original262144 cap, byte-exact product26/native51/old267268. Source/build only, actual SYSTEM direct1448 decoder/wholegraph next270. Close-failure and uncertain retirement need separate original-process strategy; no handle sabotage or consumed-close retry. Crash/recovery/initializer/runtime/fullclient/CI and allUNKNOWN remain open.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected storage_release.cpp commit/read_record/record/close and final265 creator/barrier/SD/ID/actor plus266 actual wholegraph.
+- Assumption Handling: Verify failure does not imply no bytes, actual successful full WriteFile and actual flush required before forced31, instrumented scope explicit; no natural OS fault/durability/full recovery inferred.
+- Scope Boundary: Verify TASK-269 REQ-261 private fifteen native QA files/builder/two docs only; no product51/SDK/old265266/UNKNOWN/remote mutation.
+- Real Path / Mock Policy: Test strict build only now; real WriteFile delegation compiled into QA-only wrapper, actual SYSTEM is unverified until next task. No invented native return/count.
+- Regression Surface: Verify inspected task269-storage-wire.h1448v13/creator22word profiles/eighteen injection words and task269-service-actor.c equality, original positive14denials/image/independentchild and cleanup112SD headers.
+- Security/Safety Notes: Verify no borrowed handle sabotage/disk exhaustion; original known thread/file/SD closures before originalID/ownpostSD deletion, native uncertainty blocks proof/SCM/pins.
+- Shortcut Risk Check: Verify no native source rewrite/private access/error oracle relaxation/hidden instrumentation/old artifact mutation or incomplete actual acceptance claim.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract and actual build/input provenance. Obvious better alternative is a tiny test-only TU wrapper; leave correct production behavior unchanged.
+Done Criteria:
+- Strict source/build/provenance/actor/ownership review passes or failures preserved; no actual SYSTEM acceptance claim; focused checkpoint/push.
+Planned Verification:
+- source-only: Exact inputs/wrapper/hook/native-return counters/originalID/SD/wholegraph boundaries, format/import/diff/secrets.
+- fixture-only: Pinned strict build and original262144 image cap, no remote execution.

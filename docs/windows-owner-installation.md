@@ -2443,3 +2443,64 @@ uncertain native retirement/crash/rollback/recovery, production initializer/runt
 IPC/fullclients/CI, QA-seed/OS-metadata trust limits and every old primary/64fd/older
 UNKNOWN remain open. No saved-PID adoption, SD restoration/repair, privileged CAS,
 global ID nonreuse, ordinary-user fallback or production activation is inferred.
+
+
+## TASK269 controlled completed-flush failure source and build
+
+REQ261 isolates the already documented REQ254/256 flush-error obligation after
+TASK268's finite write-error component. Fifteen private QA inputs and
+qa_task269_flush_fault.py derive from exact267 sources in newservice269/t269-store/
+protectedQA269. Frozen native51/product26/SDK/old267268 and allUNKNOWN remain exact.
+No new product defect or feature is asserted. The explicit QA-only translation-unit
+wrapper includes byte-exact storage_release.cpp with only two native API name
+substitutions. Twelve other product translation units remain normally compiled.
+This is not an unmodified executable or natural OS-failure experiment.
+
+The exclusive winner arms a one-shot hook before commit. Original synchronous
+WriteFile arguments are delegated once; its real success/count/error is returned
+unchanged. FlushFileBuffers receives the original HANDLE exactly once; only actual
+success becomes reported FALSE/ERROR_GEN_FAILURE31. Real failures and short writes
+retain native results and reject the controlled oracle. Duplicate attempts cannot
+delegate another native write/flush. Separate native and returned fields cover both
+APIs; disabled hook preserves the ordinary positive baseline's real flush/readback.
+
+Expected business result is commit31/write_unknown6/no-record/read0 with actual
+full write and actual flush success, crypto1/free1/SD4/free4/handles2/knownclose,
+write_attempt1/flush_attempt1. Two1247 commit/verify guards issue no extra I/O.
+Error31/outcome6 must survive native close. Collision183/c0000035 remains noIO.
+Original trialID is retained independently of an absent accepted record. Original
+two-thread/six-event wait/exit/close, live-parent snapshots,5000ms wait-finalcheck,
+strict same ownpostSD/originalID/two112header archive/once disposition/closes/absence
+are unchanged. Native UNKNOWN blocks proof/SCM/parent release; no close sabotage,
+consumed-close retry, restoration or privileged CAS is introduced.
+
+Proof1448/version13 keeps the positive1000 prefix and448-byte tail; eighteen DWORD
+injection fields start at1376. First twelve are enabled,write_calls,requested,
+write_delegated,native_write_success,native_written,native_write_error,
+returned_write_success,returned_write_error,flush_calls,commit_retry,verify_retry.
+Additional six are flush_delegated,native_flush_success,native_flush_error,
+returned_flush_success,returned_flush_error,reserved. Exact expected tuple is
+(1,1,total,1,1,total,0,1,0,1,1247,1247,1,1,0,0,31,0), total24+cipher1..16384.
+Ready/done compare all448 tail bytes and actor validates both native/returned facts.
+Microsoft documents the nonzero-success/zero-failure contract and per-file flush
+operation in [FlushFileBuffers](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-flushfilebuffers).
+This test records the API result, without powerloss/crash/rollback recovery claims.
+
+First native w1oazo8m config0/build0 passes fixed MSVC14.36.32532/SDK22621/C++20/
+staticCRT/W4WX/QA-onlyO1 and original262144 cap: actor171008 SHA256
+191e03f322f78e4f9c3bd44cbbc7817e4f80979dcb1dd6003baf63ba6cf6f16e;
+storage254976 SHA256
+733d76093e270353c1fed73b2a27860f103520fcca3b3024d7d408f00537a04c.
+Exclusive task269-flush-fault-build.json/build/task269-plan/review.json bind all15
+inputs/26 byte-exact compile inputs/native51/builder/images/imports. Builder SHA256
+79dba4f4a50f81ed5278493763a255aa25adeedc11e35e8e1605d3ef0f603104.
+Ruff-no-cache/clang-format19.1.5/source/owner review passes, same-agent only. Review
+initially retained mixed-case/uppercase267 rename projections and rejected inherited
+child comparisons; only the comparison harness was corrected, no accepted input was
+rewritten. Initial harness string escaping emitted a SyntaxWarning; raw string
+construction removes it. Original failures remain. No skill changes are proposed.
+
+Source/build only; TASK269 starts no remote service or test. Actual SYSTEM injected
+flush result/direct1448 decoder/whole original SCMchildJobs-before54pins82guards
+requires TASK270. Close-failure/uncertain retirement/crash/recovery/initializer/
+runtime/IPC/fullclients/CI and every oldUNKNOWN remain open.
