@@ -3,7 +3,7 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T14:20:02+00:00",
+  "updated_at_utc": "2026-12-17T14:26:02+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
@@ -51727,6 +51727,17 @@
       "text": "Initial source models14pass/1error caught LF-vs-CRLF wrapper boundary before any actual; fresh282 matches frozen281 CRLF explicitly, oldinputs unchanged, source15methods139negatives/Ruff/format then pass. Same256MiB available-capacity floor now applies actual owned/data stage filesystem, not historical unrelated/opt scratch; remote qualification/capacity/setup0closed. Current96 fault assertions and independent55 audit AST retain all statements with provenance/stage/action/runtimeparent substitutions only. Actual09c9ed19efbf two normal-exit expected fault diagnostics/five installed recoveries pass; serviceuncertainty pending1 notrestored, file restorefixture explicit. Raw audit/local recomputation/wholeoriginal graph agree, all product256/96/98/142/54/runtime/oldUNKNOWN unchanged.",
       "covers": [
         "REQ-266"
+      ],
+      "plan_revision": 1350
+    },
+    {
+      "timestamp_utc": "2026-12-17T14:26:02+00:00",
+      "id": "I-283-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Post282 readonly MB4 dependency exploration: service_host remains inactive identity stub; InstalledRuntime requires independently authenticated service/package/current executing image, host/MSI/IPC not implemented. service_installation only observes disabled SCM service. No current-executing-image admission implementation found by source search; do not substitute pathname/hash/component or Linux proof for authority. Next existing fixedpath SYSTEM composition actual requires clean fullWindows context under preserved278/256 UNKNOWN rule before complete caller/service activation acceptance. Primary HyperV runs with emptyVM inventory and limited C-E space; no fullOS media/template/dedicated guest storage established. Asked existing hypervisor/clean template location asynchronously while282 ran; no reply observed. No additional physicalserver mandate, host reset/feature enable/newmedia download or oldUNKNOWN cleanup authorized/inferred. Current96 Linux normal281 and fault282 accepted/pushed, not fullMB4 or MB5..9 completion. All started tests/coordinators closed; no background development claim. UI notice internalcause and which output was hidden remain unverified, no product failure or Daybreak requirement inferred; actual282 ran once after collected preflight0. Await missing isolation facts for this external validation gate; keep caller/initializer/recovery pending. First record command with two positional covers was CLI-rejected without mutation; corrected to one covered REQ263, no duplicate record.",
+      "covers": [
+        "REQ-263"
       ],
       "plan_revision": 1350
     }
