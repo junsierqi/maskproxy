@@ -1278363,6 +1278363,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278415,28 +1278416,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: TASK256 has an unclassified SD restoration failure and no raw descriptor evidence.
+- Trigger: Actual257 local SD roundtrip changes control; old256 is partial and cannot be retried.
 - Constraints:
-  - Preserve frozen51, executed256 and all UNKNOWN resources; no product repair or relaxed assertions.
+  - Preserve product51, executed256/257 and every UNKNOWN; no security assertion relaxation or unsupported filesystem setter.
 - Planned Scope:
-  - Required Now: Fresh local ordinary-user owned-file native SD roundtrip with durable per-stage observations and explicit resource closure; read-only backup provenance audit.
-  - Deferred: Actual System twentycase retry in a fresh approved environment, restricted-token/race/write/flush/close/crash/initializer/full client acceptance.
-  - What READY Will Cover: One private task-evidence-only Python probe and two documentation files for REQ256 diagnosis.
+  - Required Now: New native QA terminal permission-negative source, complete per-stage SD archive, strict local pinned build and source/receipt checks.
+  - Deferred: Fresh actual SYSTEM wholegraph run, restricted-token release access, races/faults/crash/initializer/full client and new runtime installations.
+  - What READY Will Cover: Eleven private QA inputs and two docs; no product changes or native SYSTEM claim.
 - Options Considered:
-  - A small native local file experiment records missing observations before assertions; selected over guessing control bits, changing product policy or retrying256.
+  - Terminal permission negative after all positive and independent reads avoids descriptor restoration; selected over relaxing policy or using an unsuitable setter.
 - Decision:
-  - Chosen option: Original HANDLE file operations, explicit native output ownership, exclusive fsynced stage receipts containing full descriptor bytes and separate query/set/equality facts.
-  - Decision reason: Establishes a narrow OS roundtrip fact with no SYSTEM/service/network or legacy-resource mutation.
-  - Rejected options: Mock outputs as native evidence, treating semantic equality as raw equality, deleting unknown roots, or changing product51.
-  - Unverified items: SYSTEM release-file outcome, malicious privileged races, full product/recovery acceptance.
+  - Chosen option: Keep every previous damage/context/image expectation; schedule case14 last and leave its exact narrow descriptor until original-ID/own-post deletion. Durable separate SD archive with query/set facts and a new explicit wire version.
+  - Decision reason: Smaller than a descriptor-restoration mechanism; removes a test-only mutation cycle without relaxing the observed product contract.
+  - Rejected options: Raw equality replaced by semantic equality, ignoring control bits, SetKernelObjectSecurity on files, old-cohort retry or primary context transplant.
+  - Unverified items: All new actual SYSTEM/native lifetimes, current backup runtime execution/pins and wholegraph acceptance; build success does not prove them.
   - Decision adequacy:
-    - Alternatives checked: Read task256-release-cases.cpp DamageSD.query, damage_set, damage_narrow, damage_restore_sd and storage_security.cpp exact control/owner/ACL predicate; Set success does not prove subsequent query or byte equality.
-    - Why selected path is better under current constraints: Minimal private diagnostic of one file and four observations, no generic production framework or second ownership system.
-    - Not-proven-optimal boundary: Current-user file descriptor behavior is a fixture fact, not the SYSTEM predicate or old failure cause.
+    - Alternatives checked: Read actual256 release write/read/damage/remove, probe create_objects/read child/ready/remove, actor proof_matches and wire. Inspect independent child token/Job ownership and current backup34/marker/archive hash evidence.
+    - Why selected path is better under current constraints: Negative occurs last; no later product read needs the changed descriptor, and exact original-ID/current-own-post evidence constrains QA deletion.
+    - Not-proven-optimal boundary: QA redesign only; malicious privileged races are not an atomic security CAS. Runtime/installer/recovery semantics remain open.
 - Verification Plan:
-  - source-only: Frozen51/executed256 byte preservation, source review, no credential persistence, scoped diff and history review.
-  - fixture-only: Real local GetSecurityInfo/SetSecurityInfo roundtrip; four persisted descriptors, exact comparison and known explicit closure; raw records independently decoded. Parser/model checks cannot substitute for native results.
-- Required User Input: none for local diagnostic; backup authentication restored by user, current runtime approval remains to audit.
+  - source-only: Product51/executed256/257 exact, strict pinned C++20/W4/WX/static build and original262144 image cap; QA-only O1; new wire/SD/input bounds and ordering; diff/secrets/index review.
+  - fixture-only: Independent decoder/model checks of new wire/case order/archive bounds only; no native SYSTEM substitution.
+- Required User Input: none; existing isolated-test and GitHub push authorization.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279642,6 +1279643,8 @@ MB4 actual SYSTEM protected release acceptance for committed51, using a fresh de
 MB4 real System release adversarial acceptance for unchanged51 after255 actual write/read. New exclusive owned service/store/image and immutable255 history; preserve all existing checks/caps/QA-only O1. Twenty native cases: pristine image-positive; magic/reserved/zero-count/over-count; empty/15/23/24-byte/mid/last-byte truncations; trailing/oversize; cipher corruption; actual restricted SD missingserviceSID; header count mismatch; wrong original root; valid SystemDPAPI wrongnonce; valid SystemDPAPI wrongimage digest with metadata success but actualimage refusal; final pristine/image success. Before each product attempt archive exact encrypted input, length/index/SHA; after known close prove input bytes unchanged. QA-only writes/restores own original-ID file; no product repair. ActualSD conflict restore only after originalID and own-postSD match, verify originalSD bytes, no CAS/hostileSystem guarantee. Existing20 complete owner slots/explicit close; retained onunknown. Extend1000-byte proof by704 to1704/version7, 20x8DWORD rows+16 aggregates; raw release-inputs.bin <=131072 saved beforebusiness assertions, each <=4096 write+flush, original close/hash/source/reader verified. Native header/SD/context failures refuse beforeCrypto where applicable; actualCrypto error class bounded and recorded, no arbitrary error acceptance. Whole Job/SCM/child/log/pin/guard cleanup and original release/image absence mandatory. No source repair, production initializer/activation, oldUNKNOWN/reboot/push. Restricted-token release leaf access, actual simultaneous race, write/flush/close faults, rollback/crash/fullruntime remain subsequent257+.
 
 Controlled repair of REQ256 observability only: a fresh local ordinary-user owned-file fixture records original/narrow/current/restored native security descriptors, each API result, validity/length/control/revision and exact byte equality separately before assertions. Exclusive durable event files retain raw descriptors and first failures; original file HANDLE and native allocations close explicitly with receipts. No SYSTEM inference, service/host network writes, product51 changes, old256 edits/adoption/cleanup or security assertion relaxation. The local fixture diagnoses native DACL roundtrip behavior only; actual SYSTEM twentycase REQ256 acceptance and full client remain open. Backup historical/current provenance audit is read-only.
+
+REQ256 controlled QA redesign: new frozen-product51 native fixture completes baseline and independent child reads before damage cases; schedules the missing-service-SID case last. No SD restoration. Retain every prior damaged/context/image expected refusal and original input archive; the terminal file is deleted only via original identity, unchanged own-post descriptor and preowned deletion HANDLE. New separate bounded65536-byte SD archive records full native descriptors and distinct query/set/error/control/profile results before assertions. Ready keeps original descriptor owners/archive open; final original deletion preparation repeats own-post comparison then explicitly closes five native descriptors and the archive. New wire version8/1736 bytes adds eight SD facts; old version7 readers reject it. Strict unchanged product compilation and source/decoder checks only in this task; fresh SYSTEM execution is subsequent scope. Current backup historical runtime34, owner marker and both archives match; preserve original78/79/153 and all primary UNKNOWN. No product policy, source51, runtime installation, service or network mutation in this local source/build checkpoint.
 ## Implementation Plan
 
 
@@ -1338918,3 +1338921,37 @@ Done Criteria:
 Planned Verification:
 - source-only: Scoped diff/frozen51/executed256/security review.
 - fixture-only: Actual ordinary-user SD roundtrip and independent persisted output checks with finite monitored original coordinator.
+
+### TASK-258: Stage terminal permission-negative native acceptance fixture
+Covers: REQ-256
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task258_terminal_acl.py
+- .idea-to-code/continuous-hardening/artifacts/task258-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task258-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task258-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task258-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task258-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task258-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task258-image-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task258-image-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task258-release-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task258-release-cases.cpp
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ256 controlled QA redesign: new frozen-product51 native fixture completes baseline and independent child reads before damage cases; schedules the missing-service-SID case last. No SD restoration. Retain every prior damaged/context/image expected refusal and original input archive; the terminal file is deleted only via original identity, unchanged own-post descriptor and preowned deletion HANDLE. New separate bounded65536-byte SD archive records full native descriptors and distinct query/set/error/control/profile results before assertions. Ready keeps original descriptor owners/archive open; final original deletion preparation repeats own-post comparison then explicitly closes five native descriptors and the archive. New wire version8/1736 bytes adds eight SD facts; old version7 readers reject it. Strict unchanged product compilation and source/decoder checks only in this task; fresh SYSTEM execution is subsequent scope. Current backup historical runtime34, owner marker and both archives match; preserve original78/79/153 and all primary UNKNOWN. No product policy, source51, runtime installation, service or network mutation in this local source/build checkpoint.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected artifacts/task256-release-cases.cpp damage_run/remove, task256-storage-probe.cpp create_objects and task256-service-actor.c proof_matches; product51 strict predicate stays unchanged.
+- Assumption Handling: Verify independent child precedes damage, permission negative is terminal, every prior expected error remains and own-post equality never means original restoration. SYSTEM execution is explicitly deferred.
+- Scope Boundary: Verify TASK-258 REQ-256 thirteen QA/docs paths only; reject product51 edits, old executed cohort mutation, service creation or network execution in this source checkpoint.
+- Real Path / Mock Policy: Strict native build and source/receipt models only; actual SYSTEM file/SCM/Job paths are not claimed until a fresh approved execution.
+- Regression Surface: Verify frozen51/old256/final257, all twenty expected rows, separate SD archive/version8/1736 wire, independent child ordering, original image caps and product compiler flags.
+- Security/Safety Notes: Verify preowned native output slots and durable full SD/query/set facts before assertions; exact original-ID/own-post comparison before delete, no restore or privilege fallback.
+- Shortcut Risk Check: Verify no lowered product assertion/cap, no arbitrary-error pass, no skipped case or fake resource closure. Open archive and descriptor owners remain held until terminal delete preparation.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract, requirements fit, exact source ordering and closure counters; obvious better alternative is terminal isolation over a new restoration mechanism. Report actual SYSTEM/current runtime gaps.
+Done Criteria:
+- All frozen inputs preserved, strict new native source build and bounded source/receipt checks pass; docs and focused commit/push explicitly retain native/System/full acceptance gaps.
+Planned Verification:
+- source-only: Strict pinned build/product51/source order/bounds/caps/history and diff/secrets/index.
+- fixture-only: Independent wire/archive receipt checks; no new native System execution.

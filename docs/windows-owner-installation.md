@@ -1745,3 +1745,69 @@ and commit1012883, records the exact historical-root inventory separately in
 build/task257-plan/backup-history-readonly.json and makes no deletion/adoption
 or runtime execution. The historical78 source path was inspected too late; future
 preflight parameters must be derived from the owning artifact before remote reads.
+
+## TASK258: terminal permission-negative fixture source and build
+
+TASK258 continues partial REQ256 with a new QA fixture; product51 remains exact.
+The baseline release read and original independent child now finish before all
+adversarial cases. The same twenty case identities and expected product outcomes
+remain:0..13,15..19, then14 (missing service SID). The permission-negative file is
+not restored. Its payload stays unchanged, and its exact narrow descriptor is
+observed again after refusal and immediately before QA deletion via the verified
+original-ID deletion HANDLE. This eliminates the test-only restoration cycle;
+it does not accept changed control bits as an original descriptor or relax the
+product predicate. The old256 run, its failures and every UNKNOWN remain frozen.
+
+A separate release-sd.bin archive is capped at65536 bytes/16 events/4096-byte
+writes. Version2 records have88-byte headers with the actual API return, error,
+pointer presence, validity, bounded length, control call/result/revision, strict
+profile result and SHA256, followed by exact native descriptor bytes. Each event
+flushes before the caller asserts its result. Stages10/18/20/30/40 record original
+query, DACL accessor, narrowing setter, narrow query and terminal own-post query;
+stage50 repeats exact own-post comparison before deletion. Ready holds all five
+native SD owners and the archive; done closes them explicitly. The new version8
+1736-byte proof adds eight SD facts and distinguishes ready/done counters. Old
+version7/1704-byte readers must reject it; a new actual coordinator is still needed.
+
+Independent archive decoding checks frame order/caps/SHA, raw relative header,
+SYSTEM owner/group, bounded ACL/ACE/full-access entries, the exact caller-provided
+expected service SID and unchanged own-post bytes. That expected SID must come
+from a separately trusted current context, not from the archive. Five local model
+methods pass: ready/done, each of84 header-word and6 digest mutations, malformed/
+truncated/duplicate/oversized records, recomputed-hash structural corruption and
+all20 case identities with14 last. These are synthetic codec fixtures, not native
+SYSTEM observations. A recomputed-digest mutation initially revealed that a mere
+service-namespace check accepted another service SID; requiring the explicit exact
+expected SID fixes the reader without weakening the negative assertion.
+
+Final strict pinned MSVC14.36.32532/SDK10.0.22621.0 C++20/W4/WX/static build
+in task258-native-d9rvg5zo passes. Actor171008 and tool253952 bytes both remain
+under the original262144-byte per-image cap. QA-only/O1 applies to four inputs;
+all13 product translation units keep original Release defaults. All26 compiled
+product inputs/51-source context match; inherited child/image cases, data variants,
+DPAPI context construction and expected product errors remain unchanged apart from
+new QA namespace/path metadata. No WFP or unsupported setter import was added.
+Ruff/format and selected native clang-format checks pass.
+
+First source generation stopped before compilation on an ambiguous nonce-clear
+replacement. Its snapshots are retained under build/task258-plan/first-generation;
+a broad task-number replacement was also found to affect numeric buffer sizes and
+was replaced with explicit identifier-only substitutions before any build. The
+first successful build task258-native-sw1fq13i is retained with its exact source,
+images/logs/receipt; formatting and explicit raw API return fields produced a fresh
+second build. No native executable was run in either cohort. Later pure decoder
+changes leave build/frozen/require/sha AST bodies identical to the executed final
+builder; both builder hashes and actual compile inputs are retained in the review.
+Two source-review assertions initially failed to account for the intended QA path
+rename and a forward declaration; their checks were corrected after inspecting the
+actual diff, without changing source behavior or claiming a native pass.
+
+Current backup audit reads the actual TASK78 root. Its34 Python files, ownership
+marker and runtime/source archives exactly match historical hashes. ACL snapshots
+and current boot/user metadata are retained privately; no old source, core stage,
+marker or archive was overwritten and no bootstrap was repeated. Inventory/hash
+agreement alone is not execution approval: original runtime/source read pins,
+current native identity, child/Job/SCM retirement, guards and raw receipts must be
+observed in a fresh authorized cohort. No new SYSTEM/service/network/runtime
+installation or full client acceptance occurs in this source/build checkpoint.
+Evidence: build/task258-plan/review.json and the immutable private build records.

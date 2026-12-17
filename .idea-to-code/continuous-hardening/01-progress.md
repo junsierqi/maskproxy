@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Corrected backup history; existing runtime needs current exact approval
-- Next gate: Terminal-negative design and currentbackup hash-ACL-marker approval remain pending
+- Current focus: Terminal-negative fixture source built; fresh current-backup native graph next
+- Next gate: REQ256 remains partial until fresh actual SYSTEM twentycase and wholegraph acceptance
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned requirements and acceptance matrix for TASK-257 REQ-256 three-file local SD telemetry diagnostic after inspecting task256-release-cases.cpp and product storage_security.cpp. Same-agent execution/review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract preserve frozen51/executed256. Native original-HANDLE query/set and full raw descriptors persist before assertions, explicit close/free observations. Source-only and ordinary-user fixture-only evidence; no System/service/old UNKNOWN mutation or full256 acceptance. | REQ-256 |
-| Implementer | Implemented TASK-257 REQ-256 two-doc correction under READY_TASK_OUTPUT_ID continuous-hardening-r1254-20261217030929 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1254-20261217031419. Exact historical78root derived from operation/result; private read-only coordinator inventory persisted, no product or257probe change. Corrects overgeneralized absence while preserving original1012883 and rawwrongpath evidence. | REQ-256 |
-| Validator | Validated TASK-257 REQ-256 source-only actual78operation/result/79PRIOR and two-doc diff. fixture-only freshbackupSSHreadonlyexit0 host26300/boot20261216, originalchannel/clientclosed, ancestor directories nonreparse beforedescent, actual historicalroot8entries includingpython/src/t79stage/ownership/archives. CurrentruntimehashACLmarker approval notestablished. Final257probe/source51/old256 unchanged; no newnativeSystem or bootstrap. Raw inventory SHA256 2cf7e26efbcc91b2c8790129f4fa64d868e6d4f0a970f5eecb4d4afe01497acf. | REQ-256 |
-| Reviewer | Reviewed TASK-257 REQ-256 Implementation Quality Contract same-agent review: correctuserintent and narrowedcounterexample, absenceofprimarypath cannotprovebackupabsence. Exact artifact-derived backup root exists. Obvious better alternative: inspect the owning historical artifact before remote probes; this is smaller and safer than blind bootstrap. Twodocs/ledger only, oldhistory/source/UNKNOWN retained; no runtimeapproval/full256 claim. Validation isfreshreadonlyinventory only, currenthashACLmarker/native stillunverified. No securitylimit or assertion weakened. | REQ-256 |
+| Planner | Planned requirements and acceptance matrix for TASK-258 REQ-256 terminal permission-negative QA source and strict local build. Same-agent execution/review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract use inspected256 release/probe/actor/wire and actual257 native raw evidence. Eleven private inputs/two docs, no product51 edits. All twenty expected rows retained, child before damage, case14 last, exact own-post predelete comparison, separate bounded SD archive and version8 wire. Actual SYSTEM/current runtime pins/wholegraph are deferred, never substituted by build/model success. | REQ-256 |
+| Implementer | Implemented TASK-258 REQ-256 eleven private QA inputs and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1257-20261217032203 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1257-20261217032238. Terminal case14 after baseline/independent child and other cases; no descriptor restoration. Original-ID/own-post predelete checks, explicit open owners until delete preparation, separate bounded SD archive version2/88-byte headers and proof version8/1736. Product51 unchanged. Two immutable build cohorts retained; no native execution. | REQ-256 |
+| Validator | Validated TASK-258 REQ-256 source-only strict pinned MSVC143-14.36.32532/SDK22621 C++20 W4WX static build task258-native-d9rvg5zo: actor171008/tool253952 under original262144 cap, product26/51 exact, four QA-only O1 and thirteen unchanged product units. Exact input/image hashes and old successful build retained. Inherited child/image/data variants/DPAPI and all expected errors match except QA namespace. Ordering and deletion-owner checks reviewed. fixture-only five independent codec model methods/109 negative mutations pass including recomputed digest with malformed descriptor/wrong exact SID. Ruff/format and native clang-format pass. Current decoder-only changes leave executed build/frozen/require/sha AST exact. Existing backup34/marker/archives exact readonly; no current runtime execution, System/SCM/wholegraph/fullclient acceptance claimed. | REQ-256 |
+| Reviewer | Reviewed TASK-258 REQ-256 Implementation Quality Contract in same-agent review. User-intent fit is rigorous acceptance repair, no new product feature. Thirteen scoped QA/docs paths, no product51/old256/257/UNKNOWN mutation. Obvious better alternative: terminal isolated permission-negative after all successful/independent reads is simpler than a restoration framework or weakening strict controls. Counterexamples retain every old error, exact service SID, malformed archive, original-ID and unchanged own-post comparisons. Model/build strength is explicitly source/codec only. Actual Windows SYSTEM results, original current runtime pins/Jobs/SCM/guards and full client remain unverified. No arbitrary-error pass, cap increase, fake closure or retrospective256 success. | REQ-256 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -24080,5 +24080,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T03:17:12+00:00 - checkpoint
 
 - Detail: TASK257 corrected actual backup inventory scope: Two-doc correction and exact artifact-derived backup inventory; original1012883 and first wrongpath result preserved; verified: source-only task78operation/result/79PRIOR maps exacthistoricalroot; fixture-only freshSSHreadonly0/knownchannelclientclose/safeancestorchain/8existingentries. Final257source/frozen51/old256 unchanged; no nativeSystem/bootstrap/hostwrite.; gate: partial
+- Covers: REQ-256
+
+### 2026-12-17T03:21:55+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1254-20261217032155: new-related-scope TASK258 terminal permission-negative native fixture source for partial REQ256
+
+### 2026-12-17T03:21:56+00:00 - record-D
+
+- Detail: D-258-1: REQ256 controlled QA redesign: new frozen-product51 native fixture completes baseline and independent child reads before damage cases; schedules the missing-service-SID case last. No SD restoration. Retain every prior damaged/context/image expected refusal and original input archive; the terminal file is deleted only via original identity, unchanged own-post descriptor and preowned deletion HANDLE. New separate bounded65536-byte SD archive records full native descriptors and distinct query/set/error/control/profile results before assertions. Ready keeps original descriptor owners/archive open; final original deletion preparation repeats own-post comparison then explicitly closes five native descriptors and the archive. New wire version8/1736 bytes adds eight SD facts; old version7 readers reject it. Strict unchanged product compilation and source/decoder checks only in this task; fresh SYSTEM execution is subsequent scope. Current backup historical runtime34, owner marker and both archives match; preserve original78/79/153 and all primary UNKNOWN. No product policy, source51, runtime installation, service or network mutation in this local source/build checkpoint. Same-agent scope. SetKernelObjectSecurity is rejected: Microsoft explicitly says not to use it for filesystem objects; SetFileSecurity is obsolete. Raw semantic equality is not original-byte equality. No restored-state claim will be manufactured. Executed256 remains immutable, source/build/remote results are separate. Current backup root is actual78 context, not the primary path. Initial dependent readonly launch occurred before local script creation completed, exited2/no remote work; original creating session was then collected before successful fresh launch. Preserve all outcomes.
+- Covers: REQ-256
+
+### 2026-12-17T03:22:00+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T03:22:01+00:00 - role-planner
+
+- Detail: Planned requirements and acceptance matrix for TASK-258 REQ-256 terminal permission-negative QA source and strict local build. Same-agent execution/review; no separate supervisor assigned. Controlled Exploration and Implementation Quality Contract use inspected256 release/probe/actor/wire and actual257 native raw evidence. Eleven private inputs/two docs, no product51 edits. All twenty expected rows retained, child before damage, case14 last, exact own-post predelete comparison, separate bounded SD archive and version8 wire. Actual SYSTEM/current runtime pins/wholegraph are deferred, never substituted by build/model success.
+- Covers: REQ-256
+
+### 2026-12-17T03:22:03+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1257-20261217032203
+
+### 2026-12-17T03:22:05+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-258; ready_output=continuous-hardening-r1257-20261217032203
+
+### 2026-12-17T03:22:35+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1257-20261217032235 for TASK-258
+
+### 2026-12-17T03:22:36+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1257-20261217032236: agent owns TASK-258
+
+### 2026-12-17T03:22:38+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1257-20261217032238 for TASK-258
+
+### 2026-12-17T03:39:36+00:00 - record-I
+
+- Detail: I-258-1: Learning from source preparation: broad numeric task-ID replacement can alter buffer bounds, so use explicit task/service/path identifiers only. First nonce-clear source replacement matched two sites and stopped before compilation; original partial sources preserved, no native run. Source review initially confused an intended QA namespace rename and a forward declaration with behavioral differences; inspect actual bodies. Independent descriptor decoder must match the exact expected service SID, not just service namespace, even when a corrupted payload has a recomputed SHA. Keep that SID a separately trusted context input; decoding grants no authority. All prior failures remain, no skill modification or product policy change.
+- Covers: REQ-256
+
+### 2026-12-17T03:39:37+00:00 - role-implementer
+
+- Detail: Implemented TASK-258 REQ-256 eleven private QA inputs and two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1257-20261217032203 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1257-20261217032238. Terminal case14 after baseline/independent child and other cases; no descriptor restoration. Original-ID/own-post predelete checks, explicit open owners until delete preparation, separate bounded SD archive version2/88-byte headers and proof version8/1736. Product51 unchanged. Two immutable build cohorts retained; no native execution.
+- Covers: REQ-256
+
+### 2026-12-17T03:39:38+00:00 - role-validator
+
+- Detail: Validated TASK-258 REQ-256 source-only strict pinned MSVC143-14.36.32532/SDK22621 C++20 W4WX static build task258-native-d9rvg5zo: actor171008/tool253952 under original262144 cap, product26/51 exact, four QA-only O1 and thirteen unchanged product units. Exact input/image hashes and old successful build retained. Inherited child/image/data variants/DPAPI and all expected errors match except QA namespace. Ordering and deletion-owner checks reviewed. fixture-only five independent codec model methods/109 negative mutations pass including recomputed digest with malformed descriptor/wrong exact SID. Ruff/format and native clang-format pass. Current decoder-only changes leave executed build/frozen/require/sha AST exact. Existing backup34/marker/archives exact readonly; no current runtime execution, System/SCM/wholegraph/fullclient acceptance claimed.
+- Covers: REQ-256
+
+### 2026-12-17T03:39:39+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-258 REQ-256 Implementation Quality Contract in same-agent review. User-intent fit is rigorous acceptance repair, no new product feature. Thirteen scoped QA/docs paths, no product51/old256/257/UNKNOWN mutation. Obvious better alternative: terminal isolated permission-negative after all successful/independent reads is simpler than a restoration framework or weakening strict controls. Counterexamples retain every old error, exact service SID, malformed archive, original-ID and unchanged own-post comparisons. Model/build strength is explicitly source/codec only. Actual Windows SYSTEM results, original current runtime pins/Jobs/SCM/guards and full client remain unverified. No arbitrary-error pass, cap increase, fake closure or retrospective256 success.
+- Covers: REQ-256
+
+## TASK258 terminal permission-negative source and build; parent256 partial (gate: partial)
+
+- Timestamp: 2026-12-17T03:39:39+00:00
+- Delivered: New QA terminal-negative source, version8 proof and full native SD archive reader, two docs; frozen product unchanged
+- Verified: source-only strict pinned build actor171008/tool253952, source51/compiled26/history exact, inherited cases and expected errors unchanged, QA-only O1/format/Ruff/diff checks. fixture-only five codec model methods/109 negative checks pass. Both original build cohorts preserved; current decoder-only edits retain executed build AST. Backup readonly34/marker/archives exact. No new native System/cohort/runtime execution; REQ256 not accepted.
+- Next: Develop fresh current-backup native coordinator using exact258 images/source and trusted explicit historical Python34 context. Verify current ACL/token/known host/runtime and source read pins before native use, original whole Jobs/SCM/child and input/SD archive receipts before pin closure. Keep all256 and older UNKNOWN, never rebind old cohorts; no old source/runtime fallback or bootstrap. Then actual twentycase acceptance and reviewed localcommit/push; full MB4/master remains open.
+- Covers: REQ-256
+
+### Verification - TASK258 terminal permission-negative source and build; parent256 partial (gate: partial)
+
+- Timestamp: 2026-12-17T03:39:39+00:00
+- Verified: source-only strict pinned build actor171008/tool253952, source51/compiled26/history exact, inherited cases and expected errors unchanged, QA-only O1/format/Ruff/diff checks. fixture-only five codec model methods/109 negative checks pass. Both original build cohorts preserved; current decoder-only edits retain executed build AST. Backup readonly34/marker/archives exact. No new native System/cohort/runtime execution; REQ256 not accepted.
+- Covers: REQ-256
+
+### 2026-12-17T03:39:40+00:00 - checkpoint
+
+- Detail: TASK258 terminal permission-negative source and build; parent256 partial: New QA terminal-negative source, version8 proof and full native SD archive reader, two docs; frozen product unchanged; verified: source-only strict pinned build actor171008/tool253952, source51/compiled26/history exact, inherited cases and expected errors unchanged, QA-only O1/format/Ruff/diff checks. fixture-only five codec model methods/109 negative checks pass. Both original build cohorts preserved; current decoder-only edits retain executed build AST. Backup readonly34/marker/archives exact. No new native System/cohort/runtime execution; REQ256 not accepted.; gate: partial
 - Covers: REQ-256
 
