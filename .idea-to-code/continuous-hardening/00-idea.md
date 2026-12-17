@@ -1278379,6 +1278379,8 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278430,31 +1278432,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 ## Controlled Exploration
 
 - Exploration Needed: yes
-- Exploration Mode: option-comparison
-- Trigger: Real write/flush injected branches accepted268/270; close/native-unknown lifetime remains unverified.
+- Exploration Mode: no-fork
+- Trigger: Prelaunch code inspection confirms final271 embeds historical primary root/SID, mismatching approved backup270 context.
 - Constraints:
-  - Exact51/SDK/255/269270/allUNKNOWN, original image/actor/outer caps; no consumed-close retry or forced retirement.
+  - No remote execution or frozen271/old270/product51/UNKNOWN mutation; preserve failures, three-file local preflight/docs scope.
 - Planned Scope:
-  - Required Now: Dedicated original-child UNKNOWN-close diagnosis/source-build and separate process/wholeJob retirement before parent originalID/SD cleanup.
-  - Deferred: Actual SYSTEM/direct1280 reader/wholegraph next272; crash/rollback/recovery/initializer/runtime/fullclients/CI and remaining MBs.
-  - What READY Will Cover: Fifteen private QA inputs/builder/two docs only.
+  - Required Now: Exact frozen build/context check, observed root/SID-hash mismatch rejection and in-memory counterexamples, document missed review and blocked actual acceptance.
+  - Deferred: Corrected native source/build273, then actual UNKNOWN-close/wholegraph; remaining recovery/initializer/fullclients/CI.
+  - What READY Will Cover: One private local-only preflight QA source and two docs; no actual coordinator/decoder or remote test.
 - Options Considered:
-  - Fail close in service parent: leaves whole service owner graph uncertain and complicates safe independent cleanup.
-  - Dedicated original child retains Release/Runtime/directory until natural process exit; original parent Job proves graph retirement separately.
-  - Close underlying handle then report failure: risks consumed/reused-handle retry and is rejected.
+  - Reject misbound frozen271 locally and stage a distinct corrected source/build after this blocked checkpoint.
 - Decision:
-  - Chosen option: Dedicated fixed child/no native close delegation, explicit UNKNOWN diagnostic separate from normal96 receipt, original process/wholeJob retirement then strict originalID/twoSD cleanup.
-  - Decision reason: Exercises existing native_unknown/no-retry/business-result preservation while retaining live parents and avoiding fabricated native-close success.
-  - Rejected options: Parent uncertain-close reuse, hidden instrumentation, actual-close then retry, forced Job close, PID adoption, process exit as descendant proof or diagnostic as close receipt.
-  - Unverified items: Actual close branch/wholegraph/diagnostic and other recovery/production obligations.
+  - Chosen option: Exact approved270 context comparison before any target action; preserve bad271 and reject it with both mismatches.
+  - Decision reason: Build success is not approved-host compatibility; no fallback to primary host or overwrite of frozen inputs.
+  - Rejected options: Execute known wrong fixture, mutate accepted271 bytes, use primary host/old UNKNOWN or hide failed preflight as actual acceptance.
+  - Unverified items: All actual close-error native outcomes remain blocked; corrected in-memory model is not a native source/build result.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected storage_release.cpp close/record,255 independent-child fixed role/atomic original process Job/bounded pipe and release metadata,265 raw SD capture,270 actual wholegraph.
-    - Why selected path is better under current constraints: Reuses finite original process capabilities and exact product source; child retention ends at observed original process/Job retirement without retrying uncertain owners.
-    - Not-proven-optimal boundary: Controlled no-delegation close error does not model every OS close failure or crashes; host failure remains UNKNOWN and no automatic cleanup authority follows.
+    - Alternatives checked: Verify final271 header/root/SID, final receipt input hash and exact270 context root/user_sid_sha256/source provenance.
+    - Why selected path is better under current constraints: Small local guard prevents wrong-host effects and creates repeatable regression before the corrected native checkpoint.
+    - Not-proven-optimal boundary: Static context guard is not target authentication or native acceptance; full actual original graph still required later.
 - Verification Plan:
-  - source-only: Frozen15/native51/product26/255269270, hook scope/no actual close, heap owner retention/UNKNOWN guards,192diagnostic/1280v14/per-phase cleanup/112SD semantics, format/import/Ruff/diff/secrets.
-  - fixture-only: Pinned strict native build under262144; no remote execution in271.
-- Required User Input: none; isolated QA/source/GitHub scope already authorized.
+  - source-only: Exact15/native51/product26/frozen270 context, actual root/SID mismatches rejected; pure in-memory expected context/each independent mismatch/duplicate macros/source hash corruption models.
+  - manual-inspection: No remote process or credentials used; final271 and all UNKNOWN unchanged; diff/secrets/format/Ruff.
+- Required User Input: none; scoped reversible repair already authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279698,7 +1279698,10 @@ Existing REQ254/256 flush-failure obligation, source/build prerequisite after ac
 Actual finite REQ261 controlled completed-flush failure using exact269 finalw1oazo8m images/task269-flush-fault-build.json and current268 process/runtime context. New service269/t269-store/protectedQA269 UUID only; frozen15/native51/product26/current7/Python34 and all prior executed contexts unchanged. Explicit QA instrumented binary, not naturalOSfault/unmodifiedbinary/durability/fullfailure recovery. Direct1448v13 decoder retains1000positive/image/14denials/independentchild prefix, original creator rows/liveparents/coord/cleanup/trialID and adds18facts at1376. Either winner order: onecreate0/commit31/outcome6/no-record/read0/crypto1free1/SD4free4/handles2/knownclose/write_attempt1/flush1/cipher1..16384/written24+cipher; collision183/nativec0000035/noIO remains. Facts exactly(1,1,total,1,1,total,0,1,0,1,1247,1247,1,1,0,0,31,0): full real native WriteFile and FlushFileBuffers success/count separately from returnedFALSE31, no additional write/flush on rejected retries. Do not project267 wire as successful creator266. Exact1448 files/full448tail ready-done equality and raw actor frames; full112SD two-record expected targetSID/originaltrialID/SHA/strict relative ownpostbytes/once disposition/closes/absence counters as266. No acceptedrecord/cipher equality or global postdeletion ID uniqueness inference. Original native two threads/sixevents and full SCM/service50/child/outerJobs knownretire before54pinpairs;82protectedhashes/exactabsence/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s/native5000mswait unchanged. Rawclose beforeparse/calling0beforego, original coordinators and failed bounded diagnosis observed. Four private QA/docs files only, no native edits/remote production activation/network/runtimeinstall. Source models/negative mutations cannot substitute native results; actual failure retains allUNKNOWN/no retry/adoption. Close faults/crash/rollback/initializer/runtime/IPC/fullclients/CI remain open.
 
 Existing REQ254/256 close-failure obligation after finite write268/flush270 acceptance. Source/build prerequisite only, newservice271/t271-store/PFQA271, frozen255 positive/image/normal96byte independent-reader baseline plus distinct close-fault child. Product51/SDK/old269270 unchanged. QA-only TU includes byte-exact storage_release.cpp, maps only CloseHandle after native headers; all other product TUs unchanged. Hook armed only in new fixed close-fault child after successful original Release verification/full Runtime binding and independently admitted image then known image close. It borrows the first original file HANDLE, verifies observed ID against Release precloseID and GetHandleInformation, records no native CloseHandle delegation, reports FALSE31. It never closes, duplicates, reopens by path, retains authority from a number, or retries a consumed handle. Ordinary service/normalchild hook disabled. Expected Release.close false/native_unknowntrue/closedfalse/close_error31 but business read_verified5/error0 preserved; record becomes unavailable. Second close false and commit/verify1247 without another hook call. Freed ReleaseSD2/crypto1,closedhandles0; original file remains known valid under QA hook, Runtime still admitted/nativecloses0 and original inherited directory retained. Complete ChildState allocated before APIs and never deleted/unwound to destructor cleanup; retain Release/Runtime/directory through natural child exit. Control token and diagnostic pipe knownclose permitted, no borrowed parent closure. Separate fixed --close-fault-reader role and192byte diagnostic: original96nonce/context prefix plus24DWORD facts. This is explicitly UNKNOWN native-close diagnosis, never successful close receipt. Facts: armed1,hookcalls1,nativeclosecalls0,returned0,error31,IDmatch1,validbefore1,validafter1,firstclose0,secondclose0,nativeunknown1,closed0,closeerror31,outcome5,error0,record0,commit1247,verify1247,SDfrees2,cryptofrees1,closedhandles0,runtimeadmitted1,runtimecloses0,directoryretained1. Prefix SDmatches9/frees6/crypto3/frees1/nativeknowncloses4/directoryclose0/read1/tokenclose1; nonce and ciphertext independently match parent. No nonce plaintext in public logs. Parent uses original atomic Job-list/handle-list CreateProcess/suspended identity/token/SID/path/birth checks, natural exit0/original thread0 and complete original Job accounting+membership empty, then closes originals and parses bounded diagnostic with EOF. No savedPID or terminate/adoption. Fault Job retains active-process1 but omits kill-on-close to avoid forced child closure if parent fails; normal baseline retains old policy. Fault inherited_handles_closed is1 for explicit pipe only, not2 or process-retirement-as-nativeclose. Original process/wholeJob retirement is separate evidence that retained native references are gone. Unknown graph/diagnostic blocks ordinary proof/cleanup/SCM and external pin release; any host/process crash is still UNKNOWN, not recovered acceptance. Append280bytes to1000positive prefix ->1280/v14: fault ChildTelemetry120 at1000, diagnostic24words96 at1120, cleanup16words64 at1216. Full tail ready/done exact except cleanup closure phase fields which follow actual pre/post lifecycle; exact per-phase values required, no fabricated done facts in ready. Parent owns original baseline releaseID/held metadata. Capture stage10 original SD/ID after writerclose and before both child roles, stage20 from independent deleteHANDLE after fault original process/Job retirement; strict targetSID/SHA/raw ownpostbytes equal before once disposition/closes/absence. Reuse explicit112header semantic capture to close-sd.bin<=65536/safe raw-before-assert/twoSDfrees/archiveclose, original baseline releaseID at976. No restoration/privileged CAS/globalID nonreuse. Fifteen private native inputs/builder/two docs only. Pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1/original262144 cap and actor15s16384/outer40s unchanged. Source/build only now; actual SYSTEM/direct1280+192diagnostic+112SD/wholegraph next272. No naturalOSclosefailure/unmodifiedbinary/fullrecovery/initializer/runtime/fullclients/CI claim, alloldUNKNOWN preserved.
+
+Actual finite REQ262 original-child close-error/retirement using exact final271_uvjk1lv/task271-close-retirement-build.json/current270 approved process/runtime context. Newservice271/t271-store/PFQA271 UUID only. Frozen15/native51/product26/current7/Python34/old269270/final271 and allUNKNOWN unchanged; four QA/docs files only. Direct1280v14 reader keeps1000normal positive/image/14actor-denial/96byte-child prefix and distinct fault280tail: ChildTelemetry120 at1000,diagnostic96 at1120,cleanup64 at1216. Require original fault process/threadexit0/wholeJob accounting active0terminated0/member0/nativeoriginal closes/receipt192/inherited explicitclose1, observed accounting totals/querycounts and exact24diagnostic words. No numericPID uniqueness after retirement is invented. Read private close-child.bin exactly192 and match first16DWORD magic4d504346/v5/originalfaultpid/System-SID-noThread/SD9free6/crypto3free1/knownnativecloses4/directoryclose0/read1/statecipher/tokenclose1/receiptcipher, plus diagnostic24 words exactlysameproof. UnknownRelease stays closedfalse/nativeunknowntrue/31/outcome5/businesserror0/no record/secondclosefalse/two1247guards/SDfree2/cryptofree1/closedhandles0; nativehookcalls1/delegated0/originalIDvalidbeforeafter/liveRuntimeanddirectory retained. Original process/wholeJob retirement is separate from a successful native close and never clears the diagnostic flags. Private nonce32 is opaque in external proof; full nonce/canonical Runtime binding equality is enforced by the compiled original native parent before it archives bytes. Inspect actual storage_receipt codec: no all-zero nonce prohibition exists, so do not invent nonzero/independently-known nonce or semantic nonce-flip rejection. External reader returns only diagnostic SHA/nonce SHA for byte provenance, not authentication or externally reconstructed binding. Model both opaque nonce values as allowed; independent readback must match original decoded event/file hash, so later archive corruption is rejected. Raw nonce never logged/published. Decode close-sd.bin<=65536 exactlytwo112header/rawSD expectedtargetSID/originalreleaseID976/SHA/strict Systemowner/group twoACL entries/sameownpostbytes/stages10,20. Derive firstrecordbytes/writes for ready cleanup(1capture0free/openarchive) and fullarchive for done(2capture2free/same/disposition/closes/absence/closedarchive). Child+diagnosis216same ready/done, cleanupactualphase differs; no old creator projection or fabricated done facts. Original native normalchild/faultchild/SCM/service50/thread/process/wholeJobs retire before54pinpairs82guards/exactabsence. Keep1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s/inner originalwaits and no forced/nativeclose retry/PIDadoption. Calling0 beforego/rawactorclose beforeparse/privatebinarycapture closedbyoriginalparent beforeacceptance. Failure preserves bounded diagnostic/UNKNOWN/no unknown cleanup. Explicit QA no-delegation close instrumentation only, not naturalOSfailure/unmodifiedbinary/crashrecovery/initializer/runtime/IPC/fullclients/security/CI. Earlier write268/flush270/race264/leaf262 results stay historical, not falsely rerun. Complete finite acceptance or preserve failures; continue remaining recovery/initializer/master work afterwards.
 ## Implementation Plan
+
 
 
 
@@ -1339411,3 +1339414,27 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact inputs/close hook/UNKNOWN parent retention/normal-versus-diagnostic wire/originalJob/SD-ID cleanup, format/import/Ruff/diff/secrets.
 - fixture-only: Pinned strict native build/original262144 cap, actual execution deferred272.
+
+### TASK-272: Reject misbound close-failure fixture before target launch
+Covers: REQ-262
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task272_system_close_fault.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Read exact final271 header: TASK271_PREFIX C:/Users/test/mpqa-20261210/t271-store- and actorSID hash differ from frozen current270 approved backup root C:/Users/test/mpqa-20261213-7bcb07594b63 and user_sid_sha256. No remote272/source edits occurred. This is a confirmed private QA host-binding defect and missed271review, not product defect. Preserve final271/middle/firstfailed builds; do not execute or rewrite them. Current272 is reduced to local exact-context preflight/negative models/docs, actual acceptance blocked. Next273 stages fresh corrected native inputs, then fresh actual acceptance after build/context checks.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected final271 header/retirement-build.json and frozen270 context/source/runner hashes, parent/actor fixed path/SID comparisons.
+- Assumption Handling: Verify both exactroot and SIDhash required, no fallback/actual native result from corrected memory model, hashes are provenance not host authentication.
+- Scope Boundary: Verify TASK-272 REQ-262 one private local preflight QA source/two docs only, no native51/SDK/271/old270/UNKNOWN or remote changes.
+- Real Path / Mock Policy: Test actual local frozen-input/context rejection; pure models do not execute native code and cannot satisfy actual SYSTEM acceptance.
+- Regression Surface: Verify inspected task271-storage-wire.h fixed macros and approved270 context; Test python .idea-to-code/continuous-hardening/artifacts/qa_task272_system_close_fault.py --preflight for exact-context/duplicate macro/hash-corruption cases.
+- Security/Safety Notes: Verify no remote import/launch/credentials or bad-source rewriting; preserve original15 inputs/builds/native51/UNKNOWN and local unrelated file.
+- Shortcut Risk Check: Verify no known-bad target execution, primary-host fallback, source hash ignoring, duplicate/default macro acceptance or in-memory correction called installed/native acceptance.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract and missing271host guard. Obvious better alternative is explicit local rejection then distinct corrected source/build, without an unnecessary target probe.
+Done Criteria:
+- Actual local preflight rejects both fixed context mismatches with frozen inputs unchanged and meaningful counterexamples pass; actual SYSTEM blocked, documented checkpoint/push then corrected source273.
+Planned Verification:
+- source-only: Frozen15/native51/context/source and exact root/SID/duplicate/hash negative models.
+- manual-inspection: No remote work/credential use, docs/diff/secrets/Ruff/format.

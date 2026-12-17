@@ -2677,3 +2677,67 @@ receipt/current270 approved context with direct1280/192/112SD independent decode
 full original native/SCM/child/outerJobs retirement before54pins82guards/exactabsence
 under original15s/16384/40s/caps. Natural OS errors/crash/rollback/recovery/initializer/
 runtime/IPC/fullclients/CI and every old primary/64fd/older UNKNOWN remain open.
+
+
+## TASK272 local preflight blocks the misbound close-failure fixture
+
+Actual REQ262 SYSTEM acceptance is **blocked, not passed**. Before any272 QA edit,
+credential use or remote launch, inspection finds final271's frozen header still
+uses historical primary root C:/Users/test/mpqa-20261210/t271-store- and principal
+SHA2569ca39b1f2d680aa033bb828c1b12cfd0ff424de4916431c9e42adef2bf0a47e8.
+Current accepted270 backup context instead requires
+C:/Users/test/mpqa-20261213-7bcb07594b63/t271-store- and native userSID SHA256
+4f2ed56602bf2058224c33c4d70a55e04d79bcb31ca82a10546b386880fa6ab6.
+The old255-derived constants escaped271's source/build review. This is a confirmed
+private QA fixture/host-binding defect and a missed review check; no new product
+defect is asserted. Build success and original coordinator exit do not establish
+approved-host compatibility. Final271/middle/failed build inputs remain unchanged
+and must not be executed or silently rewritten for the backup host.
+
+D2722 reduces current TASK272 to a local-only preflight QA source and two docs;
+the earlier1312 actual-ready display was neither displayed nor leased/preedited or
+used. Refreshed1314 display/lease/preedit precede edits. No272 actual decoder,
+cohort, SSH coordinator, native program or remote service was created. Source name
+qa_task272_system_close_fault.py remains, but its only CLI is --preflight; it imports
+no network/subprocess module and cannot run a remote/native test.
+
+The guard verifies final27115 input hashes/native51/product26/image bytes/cap and
+the exact frozen270 context/coordinator/codec provenance. It extracts exactly one
+fixed C wide-string macro each for task-prefix,actorSID,service,account and protected
+prefix; approved root and native userSID hash come from that context. Both observed
+prefix and actorSID mismatches reject271. No primary-host fallback or old UNKNOWN
+adoption is attempted. The five source-only test methods cover actual two-mismatch
+rejection, a corrected in-memory model, each fixed macro mismatch independently,
+missing/duplicate/malformed declarations and corrupt/missing/extra/nonbinary inputs.
+Corrected memory bytes are not edited, compiled or installed native inputs.
+
+Final five-method run and Ruff-no-cache/format pass. Exclusive
+task272-host-preflight-final.json/build/task272-plan/review.json retain the rejection,
+source SHA2565c19d3fc26a8b016b3f21ad2a4f60e545679174061acddfe826f8dbbe0e9a4c9,
+source-only/model boundary and no-remote result. Initial preflight models passed
+despite Ruff B023 loop-capture diagnostics because separate PowerShell native
+commands continued after lint failure. Preserve its original source byte-exact in
+build/task272-plan/preflight-first.py and original task272-host-preflight.json;
+bind lambda defaults and rerun through check=True sequencing into a new exclusive
+final receipt. No original result is overwritten or relabeled lint-clean.
+
+Local helper aliasing also placed some272 CLI step outputs in build/task271-plan
+because an inherited run function retained its original module globals; current
+ledger/root/slug/returned gate arguments remained correct, and append-numbered
+outputs were preserved without replacement. Future runner calls use explicit
+local output ownership rather than nested mutable module aliases. This is an
+execution-helper mistake, not evidence that the skill or native product ran tests.
+
+The originally proposed actual decoder's privacy boundary remains: raw192's nonce
+is opaque externally; native parent's compiled equality check binds the private
+baseline nonce before archiving. storage_receipt.cpp has no all-zero nonce ban, so
+no new nonzero/independently-known nonce oracle is invented. Hashes are byte provenance,
+not authentication. That future actual work has not been implemented or executed272.
+
+Next273 must stage distinct corrected native inputs and a new build receipt, then
+the local guard must accept that actual header/build against exact270 context and
+still reject271. Only a subsequent fresh task may perform actual1280/192/SD/native
+close-error/retainedparents/original process-Job terminated0/SCM/54pins82guards
+acceptance. All product51/SDK/old sources/UNKNOWN and crash/recovery/initializer/
+runtime/fullclients/CI limitations remain. No blocked actual requirement is marked
+covered merely because the local rejection guard passes.
