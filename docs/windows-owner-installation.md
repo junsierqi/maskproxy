@@ -2172,3 +2172,79 @@ Concurrent create, write/flush/close faults, rollback/crash/initializer/runtime/
 packaging/fullclients and remote CI remain open. This is finite component evidence,
 not production bootstrap/security approval. All old failures and primary/64fd/older
 UNKNOWN scopes remain protected without adoption, retry or cleanup.
+
+## TASK265 synchronized release creation fixture source and build
+
+REQ259 continues the creator race explicitly left open by REQ256/258/264.
+Two independent Release writers and private binding results borrow live written
+state/receipt and one admitted image. Inspected parent getters and metadata calls
+are read-only; parent close/free counters must remain zero in both snapshots.
+Each snapshot records state/receipt outcomes3/3, image/context match1/1 and close/
+free sums0/0. Separate result objects avoid a C++ data race even if an unexpected
+double creator succeeds. The accepted reader race264 remains historical.
+
+Six original unnamed events/two native threads retain ready/start/attempt/release
+ordering and the5000ms wait/finalcheck contract. Both first create attempts precede
+owner release; one creator0 and one collision183/native0xc0000035 are required in
+either row order. Winner performs actual primary-SYSTEM DPAPI, one write/flush,
+readback and typed parent/image/original-file-ID binding match. Its22-word profile
+requires written_verified, crypto2/free2, SD4/free4 and two handle closes. Loser
+must have no data/crypto, SD3/free3 and one handle close. All original threads,
+child owners and eight event/thread handles retire before the trial is removed;
+parents remain live for the unchanged positive baseline writer.
+
+QA opens only its trial release relative to the original parent, matches the
+winner's observed original ID, and records its exact own-post SD. An independent
+DELETE handle must match that ID and the same strict SD byte-for-byte before one
+disposition. Both original opens close, then exact2/native0xc0000034/null absence
+is observed. There is no overwrite, ACL repair/restoration, arbitrary cleanup or
+hostile-SYSTEM atomic CAS claim. A later recreated baseline may reuse an opaque
+filesystem ID; the trial ID is not required globally unique across deletion.
+
+Separate creation-sd.bin retains two112-byte headers plus bounded safe relative
+SD bytes/SHA before policy assertions: stages10 metadata and20 predelete. Header
+contains14 DWORDs/API-object-pointer/control/profile facts, original ID24 and SHA32.
+GetSecurityInfo pointers are read only on known success/valid self-relative form;
+unknown output stays preowned. A failed SHA stores its diagnostic error in the
+otherwise-zero reserved field and still attempts durable safe-byte capture before
+rejection. Accepted records require the canonical zero field and exact digest.
+Two LocalFree successes/archive close are explicit. The
+[GetSecurityInfo buffer contract](https://learn.microsoft.com/en-us/windows/desktop/api/aclapi/nf-aclapi-getsecurityinfo)
+and [relative descriptor flag](https://learn.microsoft.com/en-us/windows/desktop/SecAuthZ/absolute-and-self-relative-security-descriptors)
+govern this capture. Writes stay <=4096 and archive <=65536. Unknown output/close
+retains the whole original context and blocks ordinary proof/cleanup/SCM status.
+
+Creation tail376 bytes contains two22-word rows,12 parent,16 coordinator,16 cleanup
+words and trial ID24, following the unchanged1000-byte positive baseline. Full
+proof is1376/version11; SD header is112 with ID offset56/digest80. Actor validates
+all profiles/cleanup counters and exact same creation tail across ready/done. New
+service265/t265-store/protectedQA265 and audited backup principal only; historical
+262 damage/leaf and264 reader-race coverage is not claimed rerun by this fixture.
+
+Final r8a3orjc pinned MSVC14.36.32532/SDK22621/staticCRT/C++20/W4WX build succeeds:
+actor171008/storage254464 remain below original262144. Five QA-only O1 units and
+13 unchanged product units/26 inputs/51 files remain. Exclusive
+task265-create-build.json and executed builder/current12 inputs/copied26/image/
+import bytes match exactly. Four inherited child/image modules and all prior actor
+checks are preserved with declared identifiers/version; old255/263/264/Desktop
+baseline is unchanged. Ruff/no-cache and clang-format19.1.5/source ownership review
+pass in same-agent review. Bounded own-namespace peer snapshot0 does not establish
+PID ownership or authorize process cleanup.
+
+Failures remain: a generation selector matched both write/read parameter tails;
+11 pre-fix generated files are archived, then selection is limited to write.
+First strict ajhto030 build fails C4057 DWORD-pointer/wire uint32 mismatch and
+C2678 missing InstallationImageRecord equality. Correct wire pointer type and
+existing component's explicit directory/file/digest/size comparison fix the QA
+adapter without product edits or warning suppression. Both original build
+coordinators reach observed exits. A concurrent Ruff cache write warning is retained;
+separate no-cache check passes without cache permission changes. The archival
+completion was collected after the selector correction; its11-file list and
+unchanged pre-fix file bytes are retained, not presented as a new execution input.
+
+This accepts source/build only; no native creator fixture has run and REQ259 is
+partial. TASK266 must decode real1376/version11/raw SD/ID/creator/commit/deletion
+and complete original SCM/child/Job/pin/guard retirement on a fresh cohort. Neither
+source nor models prove actual creation, fairness/stress, arbitrary synchronous
+call bounds or rollback freshness. All old failures/UNKNOWN and remaining write/
+flush/close fault/crash/initializer/fullclient/CI gates remain open.
