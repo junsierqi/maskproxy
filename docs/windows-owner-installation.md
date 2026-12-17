@@ -2880,3 +2880,50 @@ Every old primary/64fd/older UNKNOWN and271/272 failures remain unchanged. Next
 inspect existing initializer/runtime/ownership/recovery requirements and actual
 callers before choosing the next scoped implementation; do not invent more fault
 cases or mark full MB4/packaging/VPN/security/CI complete from this finite result.
+
+
+## TASK275 inactive installed runtime composition: partial
+
+`InstalledRuntime` privately owns the existing image root, data ancestors,
+owner directory, Runtime and Release readers. It opens existing objects only.
+No-thread-impersonation, actual primary SYSTEM and a single enabled non-deny
+service SID precede filesystem access. Token buffers and returned SID pointers
+are bounded. Admission binds the live receipt to the actual image directory,
+file ID, trusted digest and byte count. No child handle or mutable owner escapes.
+Close retires dependent readers before their directory, ancestors and original
+tokens; uncertain outputs or close failure retain parents without retry.
+Business outcome remains separate from native retirement status.
+
+This class is inactive: no host, MSI, IPC or networking linkage. Its trusted native
+caller must authenticate the fixed service, package/current executing image and
+release digest independently. SYSTEM membership, SID format and parsed records
+do not supply that authority. Admission is an observation, not continuous ACL
+monitoring, rollback prevention, original-writer recovery or network permission.
+
+Pinned MSVC14.36.32532/SDK10.0.22621.0 C++20 static-CRT/W4WX configure and build
+passed in `build/windows-owner-task275-y3lytrxl`. Original configure/build/CTest
+coordinator exits were 0/0/8; all three output logs closed. CTest ran all18 cases:
+17 passed, including the new eight installed-runtime native context/refusal cases.
+Independent fake-SID absence, two original context closes, one control-token close,
+no filesystem/crypto acquisition, terminal refusal and own-thread restoration
+passed. Image reparse was explicitly skipped with native1314, without privilege
+adjustment. Actual SYSTEM composition/binding mismatch/unknown lifetime and
+recovery acceptance remain unexecuted. This checkpoint is partial, not acceptance.
+
+The unchanged storage_installation test failed at its valid-but-wrong fixture
+encoding. Read-only fsutil observations of its retained a/state/installation IDs
+are respectively 0x000000000000000000030000001ea0f4 / ...a0f5 / ...a0f6.
+Its root.file[0] XOR1 creates the actual state ID, violating the codec's distinct-ID
+precondition. The codec correctly refuses the malformed candidate. Preserve the
+first source snapshot, failed log, retained encrypted corpus and fixture directory;
+no cleanup retry or passing result is inferred from test-process exit1. Next fix
+only the test candidate construction so it remains valid and differs from all
+three original IDs, then rerun the complete native suite. Do not weaken the codec.
+
+All original51 native inputs are archived byte-exact before the CMake edit in
+`build/task275-plan/frozen51`, with Git cbdbcac provenance and hashes. New native
+input set54 adds three files and ten CMake lines; original other50 and product26
+CPP/HPP remain exact. Source-record.json binds all54 to the executed snapshot.
+Old acceptance requiring current51 must use its archived inputs, never silently
+accept the changed CMake/current54. Python packaging and root CMake are unchanged.
+Same-agent review only; old UNKNOWN states and failures remain historical.

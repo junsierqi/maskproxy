@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T08:11:56+00:00",
+  "updated_at_utc": "2026-12-17T08:44:08+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1320-20261217075948",
-  "exploration_output_plan_revision": 1320,
-  "exploration_output_at_utc": "2026-12-17T07:59:48+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1324-20261217082744",
+  "exploration_output_plan_revision": 1324,
+  "exploration_output_at_utc": "2026-12-17T08:27:44+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1320-20261217075948",
-  "ready_task_output_plan_revision": 1320,
-  "ready_task_output_at_utc": "2026-12-17T07:59:48+00:00",
-  "current_focus": "Finite close-error retirement accepted; inspect remaining initializer-runtime-recovery product integration",
-  "next_gate": "REQ262 finite component accepted; MB4 initializer/recovery/fullclient and later MBs open",
+  "ready_task_output_id": "continuous-hardening-r1324-20261217082744",
+  "ready_task_output_plan_revision": 1324,
+  "ready_task_output_at_utc": "2026-12-17T08:27:44+00:00",
+  "current_focus": "Repair observed native fixture ID collision; complete native suite before SYSTEM acceptance",
+  "next_gate": "REQ263 partial: local17/18; SYSTEM composition pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3297,6 +3297,18 @@
       "covers": [
         "REQ-262"
       ]
+    },
+    {
+      "name": "TASK275 inactive installed runtime partial checkpoint",
+      "timestamp_utc": "2026-12-17T08:44:08+00:00",
+      "event_sequence": 4770,
+      "delivered": "Inactive native owned composition/new native negative tests/fourdocs; host and package unchanged",
+      "verified": "fixture-only pinned configure/build0/0; all18 original CTests observed17pass/one inherited malformed fixture-ID collision fail; new8cases pass/two contextcloses/controlclose1/threadrestored/no root acquisition; image reparse1314skip. source-only native54 snapshot/original51archive/unchanged50/product26 and same-agent review. Retained failed fixture/corpus/log; actual SYSTEMpositive unverified.",
+      "next": "Commit/push explicit partial TASK275; separately scope repair of storage_installation test XOR candidate collision without changing codec, rerun full native suite then continue actual SYSTEM composition acceptance. Preserve old UNKNOWN and failed fixture, no cleanup retry.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-263"
+      ]
     }
   ],
   "blocks": [
@@ -5128,10 +5140,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-17T07:24:41+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-263",
+      "description": "MB4 existing REQ235 runtime-composition obligation after actual individual storage/image/release and finite fault components. Add inactive InstalledRuntime private-owned existing-only composition, not a confirmed defect fix or new public initializer. Three native files/CMake and four docs only; host/service/installer/IPC/Python SDK remain unlinked/unchanged. open_existing accepts only complete stable trusted native fixed-service SID and independently authenticated release digest supplied by trusted native caller; no client path/name/SD or create/initialize option. Necessary actual no-thread-impersonation/primarySYSTEM/single enabled non-deny matching serviceSID checks precede filesystem calls. Fixed bounded TokenUser256/TokenGroups16384 buffers with aligned headers, returned-size/count/SID-pointer bounds; no privilege adjustment/reversion, original output HANDLE slots preowned before calls. Caller still authenticates fixed service/package/current executing image; parameters/format/System membership alone do not establish that authority. Own InstallationImageRoot/trusted digest; StorageRoot inspect mode; fixed open_storage_owner_directory(FILE_OPEN only), StorageRuntime state/receipt actualSD-before-data and StorageRelease open/verify. Full binding requires live coupled receipt plus actual admitted image directory/file/digest/bytes, using private noncopy/nonmove owners. No mutable child or raw directory exposure. record rechecks live child records/context, absent after refusal/close/UNKNOWN; it is an admission observation, not continuous ACL/device-map monitoring, rollback freshness, writer recovery or network permission. Explicit close order release thenruntime thenowneddirectory then data ancestors thenimage/itsancestors then original process/thread querytokens. Unknown child/output/close blocks later dependencies and keeps entire owner; no destructor cleanup/retry/auto repair/delete/adoption. Business fresh/refused/admitted outcome/error is distinct from native_unknown/closed/close_error and survives closefailure. Knownclose idempotent; every open attempt terminal, including refusal. Own directory result uncertainty preserved, never invalidhandles closed as known. Meaningful local native tests cover fresh publication/once close/reopen; complete invalidSID variants; actual ordinary or missing-enabled-service principal refusal before any OS root/image/data operation; actual self impersonation refusal/originaltoken onceclose/ownthread restore; no-record/reentry/error preservation/counters/nativeparents. Fake serviceSID absence is independently checked before local validSID call so no local fixed productroot access on a SYSTEM runner. These are local negative/context evidence only; actual SYSTEM positive/binding mismatch/unknown-concurrency-recovery remain subsequent scoped validation, no mocks as acceptance. Run all eighteen standalone CTests including the new installed_runtime and preserve historical reparse skip1314 if observed. Before CMake change, freeze all current native51 bytes/manifest including original CMake and Git provenance under task275-plan/frozen51; never rewrite old accepted51/QA/context receipts. Current native context becomes54 withthree newfiles and one explicit CMake registration change; prior50 bytes unchanged. Existing product26 CPP/HPP remain byteexact. Old QA functions that require current native51/CMake cannot simply be reused after this change; next native acceptance needs explicit54 inputs/28compile-set and archivedold51 comparisons, no working-tree/installed fallback. Use fresh standalone pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/format19.1.5 build with finite original coordinator/test monitoring and exact new native54 hashes. RootCMake remains backend aggregate, no packaging move/tooldependency/network/productionactivation. Preserve source142/SDK96/package98/history/oldUNKNOWN and all local failures; same-agent review/partial product status, checkpoint/push once scoped tests pass.",
+      "type": "functional",
+      "created_at_utc": "2026-12-17T08:27:36+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1320,
-  "event_sequence": 4757,
+  "plan_revision": 1324,
+  "event_sequence": 4771,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9018,6 +9037,16 @@
           "REQ-262"
         ],
         "plan_revision": 1320
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:27:43+00:00",
+        "event_sequence": 4760,
+        "role": "planner",
+        "evidence": "Planned REQ-263 requirements/acceptance matrix and TASK-275 implementation plan for existing235 runtime-owned integration after274finite close evidence. Read complete root/existingdir/runtime/release/image/binding/host/installer and17CTest/CMake. Three newnative/CMake/fourdocs, actual context before filesystem/full live binding/private owners/ordered onceclose with business-native split; no host/MSI/IPC/initializer or authinvention. Freezeall51beforeCMake, new54/unchanged50/product26/package context explicit. Actual local negative/context tests/all18CTest under fixed toolchain, no SYSTEMpositive/fullproduct claim; originalcoordinator/skip/failures observed. Same-agent/no delegatedreview, allUNKNOWN preserved.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1324
       }
     ],
     "implementer": [
@@ -12013,6 +12042,16 @@
           "REQ-262"
         ],
         "plan_revision": 1320
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:43:58+00:00",
+        "event_sequence": 4767,
+        "role": "implementer",
+        "evidence": "Implemented TASK-275 REQ-263 inactive owned existing-only composition under READY_TASK_OUTPUT_ID continuous-hardening-r1324-20261217082744 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1324-20261217083022. Three new native files/CMake/fourdocs; original51 archive, current54 exact executed snapshot/other50/product26 unchanged. Principal-before-filesystem, private roots/readers/full live image-binding, bounded token groups, explicit once close/UNKNOWN parents/business-native split. No service/MSI/IPC/initializer activation. Documented actual inherited fixture failure and pending SYSTEM path.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1324
       }
     ],
     "validator": [
@@ -14797,6 +14836,16 @@
           "REQ-262"
         ],
         "plan_revision": 1320
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:44:06+00:00",
+        "event_sequence": 4768,
+        "role": "validator",
+        "evidence": "Implemented TASK-275 REQ-263 inactive owned existing-only composition under READY_TASK_OUTPUT_ID continuous-hardening-r1324-20261217082744 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1324-20261217083022. Three new native files/CMake/fourdocs; original51 archive, current54 exact executed snapshot/other50/product26 unchanged. Validated command ctest --test-dir build/windows-owner-task275-y3lytrxl/build -C Release --output-on-failure -V; fixture-only configure/build exits0/0, original CTest8/output logs closed/all18 observed:17pass/new eight cases pass/no-filesystem/context closes2/control close1/ownthread restored/groupqueries0. Historical image reparse skip1314. Existing storage_installation process1 retained root/corpus, fsutil read-only IDs prove XOR collides state ID. No cleanup receipt inferred; preserve sources/logs/corpus. source-only exact54/old50/product26/archive51 and source review; actual SYSTEM positive/composed mismatch/native-unknown/recovery unverified. No blanket tests-pass claim.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1324
       }
     ],
     "reviewer": [
@@ -17571,6 +17620,16 @@
           "REQ-262"
         ],
         "plan_revision": 1320
+      },
+      {
+        "timestamp_utc": "2026-12-17T08:44:07+00:00",
+        "event_sequence": 4769,
+        "role": "reviewer",
+        "evidence": "Implemented TASK-275 REQ-263 inactive owned existing-only composition under READY_TASK_OUTPUT_ID continuous-hardening-r1324-20261217082744 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1324-20261217083022. Three new native files/CMake/fourdocs; original51 archive, current54 exact executed snapshot/other50/product26 unchanged. Implementation Quality Contract same-agent review: class closes documented owned-lifetime/binding gap with existing components, caller authentication retained. Obvious better alternative is a single small private composition instead of repeated unowned assembly or premature host activation. No create/repair/delete/privilege/fallback/destructor retry, full record comparison and dependency order reviewed. New negatives actual native, inherited test failure correctly retained and diagnosed from actual IDs. Local suite incomplete and SYSTEM path unverified: approve only partial rollback checkpoint, not REQ263/full MB4 acceptance. Next separately repair malformed fixture candidate then rerun all18 before SYSTEM validation.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1324
       }
     ],
     "closer": []
@@ -17578,22 +17637,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4747,
+  "exploration_output_event_sequence": 4761,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4748,
+  "ready_task_output_event_sequence": 4762,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1257-20261217032203",
-      "timestamp_utc": "2026-12-17T03:22:03+00:00",
-      "plan_revision": 1257,
-      "event_sequence": 4503,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-258"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1261-20261217034522",
       "timestamp_utc": "2026-12-17T03:45:22+00:00",
@@ -17802,15 +17850,26 @@
         "TASK-274"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1324-20261217082744",
+      "timestamp_utc": "2026-12-17T08:27:44+00:00",
+      "plan_revision": 1324,
+      "event_sequence": 4762,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-275"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-274",
-  "current_task_entered_at_utc": "2026-12-17T07:59:50+00:00",
-  "current_task_event_sequence": 4749,
-  "current_task_ready_output_id": "continuous-hardening-r1320-20261217075948",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-17T08:11:56+00:00",
-  "current_task_closure_event_sequence": 4757,
+  "current_task_id": "TASK-275",
+  "current_task_entered_at_utc": "2026-12-17T08:27:46+00:00",
+  "current_task_event_sequence": 4763,
+  "current_task_ready_output_id": "continuous-hardening-r1324-20261217082744",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-17T08:44:08+00:00",
+  "current_task_closure_event_sequence": 4771,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -20591,23 +20650,37 @@
       "event_sequence": 4757,
       "entry_event_sequence": 4749,
       "ready_task_output_id": "continuous-hardening-r1320-20261217075948"
+    },
+    {
+      "task_id": "TASK-275",
+      "status": "partial",
+      "reason": "checkpoint TASK275 inactive installed runtime partial checkpoint: Inactive native owned composition/new native negative tests/fourdocs; host and package unchanged",
+      "next": "Commit/push explicit partial TASK275; separately scope repair of storage_installation test XOR candidate collision without changing codec, rerun full native suite then continue actual SYSTEM composition acceptance. Preserve old UNKNOWN and failed fixture, no cleanup retry.",
+      "timestamp_utc": "2026-12-17T08:44:08+00:00",
+      "event_sequence": 4771,
+      "entry_event_sequence": 4763,
+      "ready_task_output_id": "continuous-hardening-r1324-20261217082744"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1320-20261217080041",
-  "pre_edit_plan_revision": 1320,
-  "pre_edit_at_utc": "2026-12-17T08:00:41+00:00",
-  "pre_edit_event_sequence": 4752,
-  "pre_edit_task_id": "TASK-274",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1324-20261217083022",
+  "pre_edit_plan_revision": 1324,
+  "pre_edit_at_utc": "2026-12-17T08:30:22+00:00",
+  "pre_edit_event_sequence": 4766,
+  "pre_edit_task_id": "TASK-275",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task274_system_close_fault.py",
-    ".idea-to-code/continuous-hardening/artifacts/task274_release_codec.py",
+    "clients/desktop/windows_service/installed_runtime.hpp",
+    "clients/desktop/windows_service/installed_runtime.cpp",
+    "clients/desktop/windows_service/installed_runtime_test.cpp",
+    "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-installation.md",
-    "docs/development.md"
+    "docs/development.md",
+    "docs/security.md",
+    "docs/repository-layout.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1320-20261217075948",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1320-20261217075948",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1324-20261217082744",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1324-20261217082744",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -30007,6 +30080,27 @@
       "plan_revision": 1320,
       "event_sequence": 4752,
       "at_utc": "2026-12-17T08:00:41+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1324-20261217083022",
+      "task_id": "TASK-275",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/installed_runtime.hpp",
+        "clients/desktop/windows_service/installed_runtime.cpp",
+        "clients/desktop/windows_service/installed_runtime_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1324-20261217082744",
+      "exploration_output_id": "continuous-hardening-explore-r1324-20261217082744",
+      "visible_output_id": "continuous-hardening-visible-r1324-20261217083019",
+      "plan_revision": 1324,
+      "event_sequence": 4766,
+      "at_utc": "2026-12-17T08:30:22+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -38947,6 +39041,26 @@
       "exploration_output_id": "continuous-hardening-explore-r1320-20261217075948",
       "event_sequence": 4751,
       "acquired_at_utc": "2026-12-17T08:00:40+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1324-20261217083020",
+      "owner": "agent",
+      "task_id": "TASK-275",
+      "files": [
+        "clients/desktop/windows_service/installed_runtime.hpp",
+        "clients/desktop/windows_service/installed_runtime.cpp",
+        "clients/desktop/windows_service/installed_runtime_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/development.md",
+        "docs/security.md",
+        "docs/repository-layout.md"
+      ],
+      "plan_revision": 1324,
+      "ready_task_output_id": "continuous-hardening-r1324-20261217082744",
+      "exploration_output_id": "continuous-hardening-explore-r1324-20261217082744",
+      "event_sequence": 4765,
+      "acquired_at_utc": "2026-12-17T08:30:20+00:00"
     }
   ],
   "delegation_records": [
@@ -41015,6 +41129,16 @@
       "plan_revision": 1317,
       "event_sequence": 4744,
       "recorded_at_utc": "2026-12-17T07:59:40+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1320-20261217082736",
+      "classification": "new-related-scope",
+      "summary": "TASK275 inactive owned installed-runtime composition",
+      "rationale": "Read full service_host/entry, InstallerSession,235 design, StorageRoot/fixedexisting directory/StorageRuntime/Release/ImageRoot/ReleaseBinding and CMake/tests. Existing individual components leave OS roots/directory/image+data binding/lifetime assembled by caller. Implement the already documented existing-only composition as a small private owner, preserve authentication/installer/recovery boundaries; no production feature inferred from QA acceptance.",
+      "action": "MB4 existing REQ235 runtime-composition obligation after actual individual storage/image/release and finite fault components. Add inactive InstalledRuntime private-owned existing-only composition, not a confirmed defect fix or new public initializer. Three native files/CMake and four docs only; host/service/installer/IPC/Python SDK remain unlinked/unchanged. open_existing accepts only complete stable trusted native fixed-service SID and independently authenticated release digest supplied by trusted native caller; no client path/name/SD or create/initialize option. Necessary actual no-thread-impersonation/primarySYSTEM/single enabled non-deny matching serviceSID checks precede filesystem calls. Fixed bounded TokenUser256/TokenGroups16384 buffers with aligned headers, returned-size/count/SID-pointer bounds; no privilege adjustment/reversion, original output HANDLE slots preowned before calls. Caller still authenticates fixed service/package/current executing image; parameters/format/System membership alone do not establish that authority. Own InstallationImageRoot/trusted digest; StorageRoot inspect mode; fixed open_storage_owner_directory(FILE_OPEN only), StorageRuntime state/receipt actualSD-before-data and StorageRelease open/verify. Full binding requires live coupled receipt plus actual admitted image directory/file/digest/bytes, using private noncopy/nonmove owners. No mutable child or raw directory exposure. record rechecks live child records/context, absent after refusal/close/UNKNOWN; it is an admission observation, not continuous ACL/device-map monitoring, rollback freshness, writer recovery or network permission. Explicit close order release thenruntime thenowneddirectory then data ancestors thenimage/itsancestors then original process/thread querytokens. Unknown child/output/close blocks later dependencies and keeps entire owner; no destructor cleanup/retry/auto repair/delete/adoption. Business fresh/refused/admitted outcome/error is distinct from native_unknown/closed/close_error and survives closefailure. Knownclose idempotent; every open attempt terminal, including refusal. Own directory result uncertainty preserved, never invalidhandles closed as known. Meaningful local native tests cover fresh publication/once close/reopen; complete invalidSID variants; actual ordinary or missing-enabled-service principal refusal before any OS root/image/data operation; actual self impersonation refusal/originaltoken onceclose/ownthread restore; no-record/reentry/error preservation/counters/nativeparents. Fake serviceSID absence is independently checked before local validSID call so no local fixed productroot access on a SYSTEM runner. These are local negative/context evidence only; actual SYSTEM positive/binding mismatch/unknown-concurrency-recovery remain subsequent scoped validation, no mocks as acceptance. Run all eighteen standalone CTests including the new installed_runtime and preserve historical reparse skip1314 if observed. Before CMake change, freeze all current native51 bytes/manifest including original CMake and Git provenance under task275-plan/frozen51; never rewrite old accepted51/QA/context receipts. Current native context becomes54 withthree newfiles and one explicit CMake registration change; prior50 bytes unchanged. Existing product26 CPP/HPP remain byteexact. Old QA functions that require current native51/CMake cannot simply be reused after this change; next native acceptance needs explicit54 inputs/28compile-set and archivedold51 comparisons, no working-tree/installed fallback. Use fresh standalone pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/format19.1.5 build with finite original coordinator/test monitoring and exact new native54 hashes. RootCMake remains backend aggregate, no packaging move/tooldependency/network/productionactivation. Preserve source142/SDK96/package98/history/oldUNKNOWN and all local failures; same-agent review/partial product status, checkpoint/push once scoped tests pass.",
+      "plan_revision": 1320,
+      "event_sequence": 4758,
+      "recorded_at_utc": "2026-12-17T08:27:36+00:00"
     }
   ],
   "scope_override_records": [
@@ -41930,7 +42054,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1320-20261217080039",
+  "visible_output_id": "continuous-hardening-visible-r1324-20261217083019",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -46369,6 +46493,20 @@
       "at_utc": "2026-12-17T08:00:39+00:00",
       "assistant_body_sha256": "d70e9af846b363b363e982c972110eb7193fd0032db97b65c3b333c53cefc6bc",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1324-20261217083019",
+      "task_id": "TASK-275",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1324-20261217082744",
+      "exploration_output_id": "continuous-hardening-explore-r1324-20261217082744",
+      "plan_revision": 1324,
+      "event_sequence": 4764,
+      "at_utc": "2026-12-17T08:30:19+00:00",
+      "assistant_body_sha256": "2b1d7018dc9fd765110535c4b0f21707f876d2e4fe697aebaa93f5f47031e799",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -46676,9 +46814,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T07:59:45+00:00",
-  "master_backlog_plan_revision": 1320,
-  "master_backlog_event_sequence": 4745,
+  "master_backlog_synced_at_utc": "2026-12-17T08:27:41+00:00",
+  "master_backlog_plan_revision": 1324,
+  "master_backlog_event_sequence": 4759,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -50354,6 +50492,28 @@
         "REQ-262"
       ],
       "plan_revision": 1320
+    },
+    {
+      "timestamp_utc": "2026-12-17T08:27:37+00:00",
+      "id": "D-275-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "MB4 existing REQ235 runtime-composition obligation after actual individual storage/image/release and finite fault components. Add inactive InstalledRuntime private-owned existing-only composition, not a confirmed defect fix or new public initializer. Three native files/CMake and four docs only; host/service/installer/IPC/Python SDK remain unlinked/unchanged. open_existing accepts only complete stable trusted native fixed-service SID and independently authenticated release digest supplied by trusted native caller; no client path/name/SD or create/initialize option. Necessary actual no-thread-impersonation/primarySYSTEM/single enabled non-deny matching serviceSID checks precede filesystem calls. Fixed bounded TokenUser256/TokenGroups16384 buffers with aligned headers, returned-size/count/SID-pointer bounds; no privilege adjustment/reversion, original output HANDLE slots preowned before calls. Caller still authenticates fixed service/package/current executing image; parameters/format/System membership alone do not establish that authority. Own InstallationImageRoot/trusted digest; StorageRoot inspect mode; fixed open_storage_owner_directory(FILE_OPEN only), StorageRuntime state/receipt actualSD-before-data and StorageRelease open/verify. Full binding requires live coupled receipt plus actual admitted image directory/file/digest/bytes, using private noncopy/nonmove owners. No mutable child or raw directory exposure. record rechecks live child records/context, absent after refusal/close/UNKNOWN; it is an admission observation, not continuous ACL/device-map monitoring, rollback freshness, writer recovery or network permission. Explicit close order release thenruntime thenowneddirectory then data ancestors thenimage/itsancestors then original process/thread querytokens. Unknown child/output/close blocks later dependencies and keeps entire owner; no destructor cleanup/retry/auto repair/delete/adoption. Business fresh/refused/admitted outcome/error is distinct from native_unknown/closed/close_error and survives closefailure. Knownclose idempotent; every open attempt terminal, including refusal. Own directory result uncertainty preserved, never invalidhandles closed as known. Meaningful local native tests cover fresh publication/once close/reopen; complete invalidSID variants; actual ordinary or missing-enabled-service principal refusal before any OS root/image/data operation; actual self impersonation refusal/originaltoken onceclose/ownthread restore; no-record/reentry/error preservation/counters/nativeparents. Fake serviceSID absence is independently checked before local validSID call so no local fixed productroot access on a SYSTEM runner. These are local negative/context evidence only; actual SYSTEM positive/binding mismatch/unknown-concurrency-recovery remain subsequent scoped validation, no mocks as acceptance. Run all eighteen standalone CTests including the new installed_runtime and preserve historical reparse skip1314 if observed. Before CMake change, freeze all current native51 bytes/manifest including original CMake and Git provenance under task275-plan/frozen51; never rewrite old accepted51/QA/context receipts. Current native context becomes54 withthree newfiles and one explicit CMake registration change; prior50 bytes unchanged. Existing product26 CPP/HPP remain byteexact. Old QA functions that require current native51/CMake cannot simply be reused after this change; next native acceptance needs explicit54 inputs/28compile-set and archivedold51 comparisons, no working-tree/installed fallback. Use fresh standalone pinned MSVC14.36/SDK22621/C++20/staticCRT/W4WX/format19.1.5 build with finite original coordinator/test monitoring and exact new native54 hashes. RootCMake remains backend aggregate, no packaging move/tooldependency/network/productionactivation. Preserve source142/SDK96/package98/history/oldUNKNOWN and all local failures; same-agent review/partial product status, checkpoint/push once scoped tests pass. Alternatives: a pure image-record predicate is smaller but does not own roots/dependent lifetime/UNKNOWN; immediate service-host/MSI linkage lacks established package/current-image/initializer/recovery gates. Choose one private composition class with existing components, no callback/framework or token side-effect API. TokenGroups uses actual returned native buffer, enabled/non-deny SID semantics per Microsoft GetTokenInformation/TOKEN_GROUPS docs. Fixed class inputs are trusted-native preconditions, not subscription/node/device credentials. Source integration/local evidence does not establish natural SYSTEM positive or full client.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1321
+    },
+    {
+      "timestamp_utc": "2026-12-17T08:43:35+00:00",
+      "id": "I-275-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Preserved first local CTest failure: existing fixture assumed root.file first-byte XOR1 stays distinct, actual retained root ID ...a0f4/state ...a0f5/receipt ...a0f6 contradict that assumption. Codec refusal is correct; no product assertion relaxed. New local eight cases pass;17/18 not full acceptance. Close partial before separately scoped test repair. Workflow caught real nondeterministic fixture problem, not new product policy; no skill change needed.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1324
     }
   ],
   "pending_plan_update_sections": [],
@@ -50891,8 +51051,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "1901042ddd31f0db4dbce5e3c33e4ef8d06bfcfa10a67d07cf2ba3055f01ab2b",
-  "ready_task_output_plan_fingerprint": "1901042ddd31f0db4dbce5e3c33e4ef8d06bfcfa10a67d07cf2ba3055f01ab2b",
+  "exploration_output_plan_fingerprint": "59c39bdca3b5417fd5c8007582650581f77f22f1bb6f81f13cb5c7c3e87ff89c",
+  "ready_task_output_plan_fingerprint": "59c39bdca3b5417fd5c8007582650581f77f22f1bb6f81f13cb5c7c3e87ff89c",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

@@ -78,3 +78,6 @@ TASK218 adds an inactive [native service-storage security predicate](windows-ser
 目录整理不改变预算、设备绑定或系统恢复规则。当前 Windows 首次安装任务仍有未退役记录与严格校验失败；常用协议集成、国际化及后续平台等仍见活动账本，不能通过整理目录宣称它们完成。
 
 TASK215 standalone native entry commands and limits: [Windows service entry](windows-service-entry.md). Root CMake and Python wheel/sdist ownership remain unchanged.
+
+
+TASK275 adds installed_runtime.hpp/.cpp/_test.cpp to the standalone windows_service component (native54, eighteen CTests); CMake adds an inactive library and test only, host unlinked. Old51 inputs are archived byte-exact before CMake changes; old50 other native files/package inputs/root CMake remain unchanged. Configure/build and17/18 tests pass; preserved old fixture-ID collision blocks full local acceptance. See [partial composition checkpoint](windows-owner-installation.md#task275-inactive-installed-runtime-composition-partial).
