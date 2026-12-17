@@ -3085,3 +3085,52 @@ build/models. A further real fixed-path run requires a fresh explicitly approved
 isolated Windows context: backup278 and primary256 fixed-root UNKNOWN cannot be
 cleaned or silently adopted to make room. Caller/initializer/recovery/fullMB4/
 VPN/packaging/CI remain unverified. Full cleanup is not inferred from process exit.
+
+
+## TASK279 source-backed read-count oracle repair, local only
+
+Fresh279 fixes only successful cases2/4 expected release_reads from1 to2 in native
+actor and independent codec. Namespace/magic/version17 distinguish these inputs;
+all other case, security, lifetime, EOF and limit assertions remain unchanged.
+Twelve native source projections and exact codec projection verify this boundary.
+Product54/current28, all executed278 coordinator/codec/native/context/raw/failure,
+frozen277 and original51 archive remain byte-exact. No remote coordinator or
+actual279 target run exists. Backup270 header guard is a build reference only,
+not readiness or permission to reuse backup278's UNKNOWN fixed names.
+
+Pinned local pkn_e_b7 configure/build0/0 and closed original logs pass. Actor172544
+SHA256 7158d934b5ee17d2b85e155b8d760134fec3687d1f37e194dc25faa39bf32a2c; storage258048 SHA256
+e6d4551b1956523eae0696e789489e31b16e732bef1d986d3b25806ae1098bd7 preserve262144 limit.
+Builder SHA256 c7efc69c2bd6a578cbdb11e8529775076c67ea07d93ae7c50c6b06367d9f3bb3; codec
+3c00c69445a96d0c8f517bf5576bf8ab57c8e406a55bd517d2da62063c35a8c3. Exclusive task279-installed-runtime-build.json
+binds exact inputs and toolchain. Canonical2680/Base64 four frames/8192line/
+16384actor/131072outer/upload1MiB bounds are unchanged.
+
+Nine source-model methods/372 negatives pass, including explicit0/1/3 wrong
+counts. Regression directly compares all five expected case tuples to historical
+actual278 ready, verifies both successful counters2 and both product source
+increments/payload+EOF reads. Only a memory copy's namespace/version is normalized
+to parse that historical partial ready; four original captured SDs are independently
+validated with the old OS-reported service SID. The old failed three-frame stream
+still refuses full acceptance. No done/cleanup/after-protection evidence is forged.
+
+Six extracted native C predicate cases also pass against historical ready, using
+exact old/new functions from their immutable compiled snapshots. Original ready
+produces oldfalse/newtrue; changing both counts to1 produces oldtrue/newfalse.
+Zero/three counts, nonzero SD padding and impossible state-crypto on the sharing
+refusal reject. This checks native case/SD parsing, not SCM/principal/runtime or
+new SYSTEM execution. All original configure/build/test coordinators exit0 with
+closed output. First local predicate harness ac2y_g35 configure0/build1 missed
+the C11 setting required by the existing header's _Static_assert; corrected
+generated harness uses C11 like the real fixture. Preserve its original snapshot
+and C2143 log. Product/native fixture inputs were not changed by this harness fix.
+
+Source/format/Ruff/import/caps/provenance review is same-agent. Local oracle repair
+passes; REQ263 remains partial because actual278 failed and no new whole original
+process/Job/SCM/cleanup/postguard proof exists.54 pins with zero explicit close
+receipts, fixed names and cohort stay UNKNOWN. A fresh explicitly approved isolated
+Windows context has been requested asynchronously; none has been supplied at this
+checkpoint. Do not clean, adopt, close-retry or run279 in backup278/primary256 fixed
+roots. Further actual acceptance, trusted initializer/caller, recovery/fullMB4/
+client/VPN/packaging/CI remain pending. No additional product requirement is inferred
+from the fixture error or from the unavailable test environment.

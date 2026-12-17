@@ -1278387,6 +1278387,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278439,31 +1278440,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: Actual SYSTEM composition pending; independent decoder preflight exposes hex frame above existing8192 perline cap.
+- Trigger: Actual278 ready and source show two reads, old fixture oracle expects one; actual failed and contexts remainUNKNOWN.
 - Constraints:
-  - Preserve frozen277/current54/product28,8192line/16384actor/131072outer/image262144/upload1MiB/time and native ownership limits.
-  - New fixeddata root must be absent/exclusive QA create, originalID/rawsameSD knownclose-before-cleanup; oldUNKNOWN untouched.
+  - Preserve executed278/frozen277/product54+28/archive51/allUNKNOWN, EOF/security/limits. Local only, new context required for real run.
 - Planned Scope:
-  - Required Now: Fresh278 native12/builder/Base64 codec/original-lifecycle remote coordinator/two docs; build/models then one bounded actual backup cohort and independent readback.
-  - Deferred: Full caller/initializer/image replacement/composed close injection/crash recovery/fullMB4/laterMBs.
-  - What READY Will Cover: Seventeen QA/document paths, isolated actual SYSTEM composition acceptance with existing authorization.
+  - Required Now: Fresh279 native12/builder/codec/two docs; correct two expected words using historical actual and source; pinned local build/negative/native predicate regression.
+  - Deferred: Remote coordinator/new approved Windows context and complete actualSYSTEM/initializer/recovery/fullMB4.
+  - What READY Will Cover: Sixteen QA/document paths and local-only regression, no remote changes.
 - Options Considered:
-  - Increase perline cap to fit proof hex: weakens existing bound just to fit fixture.
-  - Print only1000prefix: loses full native-actor comparison of downloaded tails.
-  - Fresh16 Base64 full2680, canonical strict independent decode, frozen277 untouched.
+  - Change product statistics/skip EOF to fit old oracle: invalidates integrity behavior.
+  - Edit executed278 or reuse UNKNOWN fixedroots: destroys evidence/ownership boundary.
+  - Fresh279 two-word oracle correction anchored to actual historical ready and source increments.
 - Decision:
-  - Chosen option: Canonical full-proof Base64 within existing four frames and byte-exact independent files, fresh278 native namespace/inputs.
-  - Decision reason: Keeps original bounds and whole proof bytes without altering product path/principal/lifetime behavior.
-  - Rejected options: Cap expansion, omitted native proof tail, rewriting frozen277 or mock/nativeprincipal bypass.
-  - Unverified items: Fresh build/model/actualSYSTEM/five cases/rawSD/wholegraph results pending execution.
+  - Chosen option: Fresh279 two expected read counts become2; all other behavior/assertions/caps stay exact.
+  - Decision reason: Fixes a confirmed QA error using actual source and native evidence, without inventing a product defect.
+  - Rejected options: Product weakening, old artifact rewrite, unsafe rerun or extra fault variants.
+  - Unverified items: All actual279 results and complete original retirement/cleanup/recovery remain pending a new context.
   - Decision adequacy:
-    - Alternatives checked: Inspect277 wire2680/actor hex loops and274 strict8192line/16384actor decoder, actual-lifecycle runner/contextguards.
-    - Why selected path is better under current constraints: 3576 Base64 chars per full proof preserve8192 storage-line budget and direct file equality.
-    - Not-proven-optimal boundary: QA output encoding only, not product protocol or production authentication/recovery authority.
+    - Alternatives checked: Inspect actual278 cases2/4 word21=2 and StorageRelease::read_record payload/EOF increments, frozen actor and codec CASES.
+    - Why selected path is better under current constraints: Two explicit fixture words plus regressions preserve product and original failed evidence.
+    - Not-proven-optimal boundary: Historical partial ready reparse is source regression, not a new successful SYSTEM run or complete cleanup.
 - Verification Plan:
-  - source-only: Current54/actual28/277 frozen/51archive and namespace projections, strict model negative/canonical Base64/rawSD/JSON/file checks, headerguard/format/import/caps.
-  - fixture-only: Fresh pinned native build then actual backup SYSTEM fivecases/normalchild/image/release/14denials/original SCM+process+wholeJobs before54pins/82guards and exact absence with independent file/result/event readback.
-- Required User Input: none; user supplied backup credentials and continuous development/acceptance/commit/push authorization. Keep credentials in memory/stdin only.
+  - source-only: Exact54+28/278/277/archive51/projections, direct actual/source oracle regression, strict negative/canonicalBase64/SD/file models and format/import/caps.
+  - fixture-only: Pinned fresh local native build and optional extracted actual old/new native predicate regression only; no target execution.
+- Required User Input: New approved isolated Windows context is needed only for later real acceptance; asynchronous request pending, local repair authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279388,6 +1279388,8 @@ REQ256 technical acceptance clarification (D-260-1): the original failed SD-rest
 REQ-263 TASK277 acceptance extension: stage/build unmodified actual existing-only SYSTEM composition fixture only; actual results pending278. Missing root/wrong digest/full binding/exclusive collision/newreader and original-ID/rawSD cleanup planned, no complete caller/recovery claim.
 
 REQ-263 TASK278 acceptance extension: actual full2680v16 canonicalBase64 proofs/fivecases/raw strict SD/current54+28/original lifetime and cleanup; preserve8192line and all earlier caps, no production authority/recovery claim. Frozen277 unused hex build remains historical.
+
+REQ-263 TASK279 local oracle repair: exactly two reads from actual278/source; preserve executed inputs/UNKNOWN and all product/EOF/caps, new actual environment still required.
 ## Design
 
 
@@ -1279731,6 +1279733,8 @@ Stage only a fresh isolated SYSTEM InstalledRuntime fixture for REQ263 after276 
 Source inspection before build shows StorageIdentity::open_existing also uses share0. A simultaneous second InstalledRuntime therefore refuses ERROR_SHARING_VIOLATION at its state acquisition, after one directory SD query, with no state/receipt crypto and StorageRelease untouched. Initial277 wording exclusive-release was an incorrect fixture expectation, not a product defect. Preserve that planning history; current277 stages an exclusive-state refusal with first reader unchanged. No product relaxation or extra case/path bypass. Nothing has executed on target.
 
 REQ263 actual isolated SYSTEM InstalledRuntime acceptance after277 build-only staging. Decoder integration preflight found two2680 proofs in one hex storage frame exceed existing8192 line cap, despite total16384 actor cap. Preserve frozen277 inputs/images/unexecuted status; derive fresh278 twelve nativeQA inputs and pinned builder, only namespace/magic/version16 and canonical Base64 stdout representation change. Five existing-only cases/raw SD/fixedroot producer/lifetime logic stays exact from277; current54/product28 unchanged. Keep all framing/per-image/upload/free-space/time bounds, no cap expansion. Independent direct2680v16 decoder validates full Base64 and byte-exact downloaded ready/done, unchanged1000positive/image/release/normalchild prefix, 5x24case facts, 4originalIDs,16phaseaccurate counters,4SDlengths and two4x128rawSD phases with strict9004/SYSTEM/group/twoFAACE/exact serviceSID/bounds/coverage/no padding or altered SD. Missingfixedroot/wrongdigest/fullbinding/exclusive-state refusal with firstreader intact/newreader afterclose; no fake release-stage collision. Test source models/negative semantic and framing/file mutations before target. Derive coordinator from accepted274 original lifecycle, new278 builder/actual-header guard/exact54+28+277frozen comparisons; do not call obsolete frozen51 guard. Enforce exact service/fixedimage/fixeddata/PFQA absence before native execution and aftercleanup, preserve approved backup root/runtime34/current7/82guards/54pins/twoouterJobs and original SCM/process/thread/normalchild/wholeJobs, calling0 fsyncclose-before-go and raw-output fsyncclose-before-decode. Use supplied credentials only via memory/stdin, known hostkey policy, no private output staged. Execute one fresh owned backup cohort with finite original coordinator monitoring and independent original result/event/file readback or bounded retained UNKNOWN on failure; no savedPID adoption/retry/unknown cleanup. Scope is finite actual existing-only component, not authenticated package/currentexecutingimage initializer, image-replacement mismatch/closeinjection/originalwritercrash recovery/fullMB4/client/VPN/CI. Preserve all277/275 failures/archive51/olderUNKNOWN and commit/push only truthful scoped result.
+
+Fresh local-only correction of REQ263 fixture read-count oracle after actual278 failed/committed67fbf0b. Native StorageRelease reads payload plus separate EOF; immutable actual278 ready cases2/4 each report2, while old native actor and codec expected1. Derive fresh279 twelve QA native files/builder/codec, namespace/magic/version17 and ONLY those two expected read-count words change; no product54/28/EOF/security-limit/assertion change. Preserve executed278 inputs/coordinator/codec/build/context/raw/failure and fixedrootUNKNOWN, frozen277/archive51/history byteexact. Keep full2680/canonicalBase64/8192line/16384actor/131072outer/image262144/upload1MiB limits and all other exact case/SD/cleanup expectations. Add regression comparing oracle directly to actual historical ready and source two increments, reject old count1/0/3, reparse historical partial ready SD with expected old native SID without manufacturing done/cleanup/fullacceptance. If a generated local native actor-predicate regression is used, extract exact old/new functions and compare oldfalse/newtrue against historical ready; no SCM/filesystem target calls. Pinned fresh native build and local source-model/canonical-frame/SD/file negatives/exact projections/format/imports review only. Old backup270 context macro guard is a local build reference, not permission or readiness to execute on blocked backup278; no remote coordinator or actual run in279. Fresh approved isolated Windows context remains required for next actual acceptance; asynchronous request pending while local work continues. Do not clean/adopt/retry any UNKNOWN or add speculative faults; actual fullSYSTEM caller/initializer/recovery/fullMB4 remains unverified. Focused truthful partial source checkpoint/commit/push.
 ## Implementation Plan
 
 
@@ -1339663,3 +1339667,40 @@ Done Criteria:
 Planned Verification:
 - source-only: New12QA/strict fullproof codec/models/current54+28/277frozen/archive51/namespace projections/actualheaderguard/format/import/caps.
 - fixture-only: Fresh pinned build then actualbackup SYSTEM/original lifecycle/rawfile-result-event readback/strictSD/ownedcleanup54pins82guards with bounded original monitoring.
+
+### TASK-279: Correct actual-backed fixture read-count oracle
+Covers: REQ-263
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task279-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task279-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task279-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task279-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task279-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task279-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task279-image-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task279-image-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task279-release-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task279-release-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task279-installed-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task279-installed-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/qa_task279_installed_runtime.py
+- .idea-to-code/continuous-hardening/artifacts/task279_release_codec.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Fresh local-only correction of REQ263 fixture read-count oracle after actual278 failed/committed67fbf0b. Native StorageRelease reads payload plus separate EOF; immutable actual278 ready cases2/4 each report2, while old native actor and codec expected1. Derive fresh279 twelve QA native files/builder/codec, namespace/magic/version17 and ONLY those two expected read-count words change; no product54/28/EOF/security-limit/assertion change. Preserve executed278 inputs/coordinator/codec/build/context/raw/failure and fixedrootUNKNOWN, frozen277/archive51/history byteexact. Keep full2680/canonicalBase64/8192line/16384actor/131072outer/image262144/upload1MiB limits and all other exact case/SD/cleanup expectations. Add regression comparing oracle directly to actual historical ready and source two increments, reject old count1/0/3, reparse historical partial ready SD with expected old native SID without manufacturing done/cleanup/fullacceptance. If a generated local native actor-predicate regression is used, extract exact old/new functions and compare oldfalse/newtrue against historical ready; no SCM/filesystem target calls. Pinned fresh native build and local source-model/canonical-frame/SD/file negatives/exact projections/format/imports review only. Old backup270 context macro guard is a local build reference, not permission or readiness to execute on blocked backup278; no remote coordinator or actual run in279. Fresh approved isolated Windows context remains required for next actual acceptance; asynchronous request pending while local work continues. Do not clean/adopt/retry any UNKNOWN or add speculative faults; actual fullSYSTEM caller/initializer/recovery/fullMB4 remains unverified. Focused truthful partial source checkpoint/commit/push.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected actual278 originalready/cases and StorageRelease::read_record two explicit increments, old native/codec oracle; reuse fixed existing-only and original lifecycle shape without target execution.
+- Assumption Handling: Verify model constants anchored to historical actual facts and source calls, no fabricated done/cleanup/afterhashes/newSYSTEM results; old approved header context is build reference only.
+- Scope Boundary: Verify TASK-279 REQ-263 fresh12native/builder/codec/twodocs only; product54/current28 and all executed278/277/context/history/UNKNOWN remain exact, no remote coordinator or run.
+- Real Path / Mock Policy: Test historical actual partialready reparse and explicit source increment oracle; local generated predicate if used performs SD structure only, not SCM/SYSTEM admission. No source/model success substitutes actual complete runtime.
+- Regression Surface: Test fresh pinned native build and local codec methods, old1/0/3 refusal and all exact case/SD/canonicalBase64/file/JSON negatives; Verify direct historical true2 source oracle and current54+28/projections/imports/caps.
+- Security/Safety Notes: Verify no EOF removal/statistics manipulation/product edits/cap relaxation/unknown cleanup/retry/adoption; native output/parent-lifetime source unchanged. New environment question remains pending for futureactual.
+- Shortcut Risk Check: Verify only two exact expectedread words change besides new namespace/version, historical failed278 remainsfailed and all incomplete cleanup/postguard unknown; do not mutate frozen artifacts or fake a complete fourth frame.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract/two actualsource-backed oracle corrections/native-codec agreement/exact oldinputs/newbuild/local-model limits. Obvious better alternative is fixing fresh QA oracle instead of product weakening or blocked-context rerun.
+Done Criteria:
+- Fresh native build/two-word projection/direct historical-source regression/negative models/format/import/caps pass; all old inputs/UNKNOWN preserved. Honest local-only partial checkpoint/commit/push; actual acceptance awaits fresh approved context.
+Planned Verification:
+- source-only: Exact54+28/278/277/51archive/namespace-two-word projections/source-actual oracle/models/caps/format.
+- fixture-only: Pinned local native build and optional exact extracted old/new predicate regression, no remote execution.

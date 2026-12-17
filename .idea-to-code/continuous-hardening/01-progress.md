@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Fresh fixture oracle correction; obtain new approved isolated Windows context for actual acceptance
-- Next gate: REQ263 actual failed and unaccepted; Windows fixedroot contexts protected UNKNOWN
+- Current focus: Await new approved isolated Windows context for corrected actual composition acceptance
+- Next gate: Local fixture repair passes; REQ263 actual remains blocked and all UNKNOWN protected
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-278 REQ-263 requirements/acceptance matrix/design/implementation plan after277build-only checkpoint1f57490. Read277full2680/hex actor and2748192line cap/coordinator/strict decoder; source-only framing contradiction found beforetarget. Fresh278native12/actual28 current54/product unchanged/builder/canonicalBase64 codec/guarded coordinator/twodocs. Full3576char proof and exactfile readback, five cases/rawSDstrict semantics/models beforeactual, fixeddataabsence/nativewholegraph54pins82guards/caps and honestboundedUNKNOWN retained. Preserve frozen277 andalloldfailure/history, no productpolicy/caller/recovery invention. | REQ-263 |
-| Implementer | Implemented TASK-278 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1336-20261217091113 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1336-20261217091212. Fresh twelve nativeQA/builder/coordinator/direct2680v16 Base64 codec/two docs; product54/current28/frozen277 untouched. Strict fullproof canonical encoding/file equality/SD coverage/SID/case/lifetime models, native15vector extraction and original274 lifecycle/newfixeddata guard/stdincredentials/exactapprovedcontext. One actual d466a6bad653 failed; executed allinputs immutable, diagnosis exact read-count expectation error and retained UNKNOWN. No product patch or post-execution fixture rewrite/extra run. | REQ-263 |
-| Validator | Validated TASK-278 REQ-263 source-only python build/task278-plan/model_codec.py eightmethods365negatives/modelraw7881maxline7373/eventunder4096; check_encoder fifteen extracted nativecases against Python0/closed; pinned fresh native build0/0/actor172544storage258048/exact54+28/277preserved/projections11/Ruff/import/headerguard/caps. fixture-only actuald466a6bad653 coordinator0/0/0/1/1allchannelsclosed/localNodePython1closed, calling0/raw7625EOFclosed. Original ready2680 equalsBase64 stdout, only case2/4 word21 reads2 differs planned1; source lines352/357 payload+EOF confirms fixture oracle wrong. Actor13/threeframes/native1460stage60/no complete original independentJob-SCM-cleanup/54pins0explicit closes.21events4497SHA matches originalresult acceptedfalse/native_safefalse/jobs_retiredfalse; failurepost stops namedservicepresent before aftermaps. Bounded diagnosis, preserve executed files/cohort/fixednames/UNKNOWN; actual component NOT accepted, no retry/adoption/cleanup/rerun. No product/fullclient/CI success claim. | REQ-263 |
-| Reviewer | Reviewed TASK-278 REQ-263 Implementation Quality Contract in same-agent review: actual SYSTEM fails, do not approve component. Native/decoder/model shared wrong oracle, actual product correctly reads payload and EOF; source inspection missed explicit increments. Obvious better alternative is fresh fixture expectation correction backed by both actual tuple and source, preserving EOF/product assertions, instead of product weakening or changing frozen executed inputs. Canonical fullBase64/caps/file equality/SDparser/current54+28/frozen277/15encoder+365models reviewed only for finite source evidence; they do not outweigh actual failed coordinator and missing complete original Job-SCM-cleanup/postguard. Retain54pins0close/cohort/service/fixedroots and allolderUNKNOWN. Approve only honest partial rollback checkpoint/push, with fresh approved Windows context needed before next real fixedpath run; local fresh repair may continue independently. No invented physicaldevice/package/currentimage/initializer/recovery/fullMB4 authority. | REQ-263 |
+| Planner | Planned TASK-279 REQ-263 requirements/acceptance matrix/design/implementation plan after actual278 partial checkpoint67fbf0b. Source and actual case2/4 read count2 confirm faulty fixture oracle1, no product defect. Fresh12QA/builder/codec/twodocs/current54+28 unchanged, exactly two expectation words plus namespace/version. Direct historical-source regression and old1/0/3 negatives, pinned fresh local build, optional extracted actor SD predicate compare, no actual target/coordinator. Preserve executed278/frozen277/UNKNOWN/EOF/caps; new approved Windows context requested asynchronously, actual complete acceptance still blocked. | REQ-263 |
+| Implementer | Implemented TASK-279 REQ-263 local-only fresh fixture oracle repair under READY_TASK_OUTPUT_ID continuous-hardening-r1339-20261217092820 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1339-20261217092856. Twelve nativeQA/builder/codec/twodocs: exact namespace/version17 and case2/4 word21 expected1-to2 only, all other assertions/EOF/caps/product54+28 unchanged. Builder preserves executed278 native/source/coordinator/codec/context and frozen277/archive51. Historical actual ready/source regression and old-count rejection added; no remote coordinator/actual279 run or UNKNOWN cleanup. | REQ-263 |
+| Validator | Validated TASK-279 REQ-263 source-only python build/task279-plan/review.py and model_codec.py:9methods/372semantic-framing negatives, direct actual278 fivecase equality/two increments/payload+EOF/old0-1-3 refusal, historical rawSD4 reparse with OS SID and failedthreeframe stillrefused. Exact12native namespace-two-word and codec projections/current54+28/executed278/frozen277/archive51/Ruff/format/import/caps pass. fixture-only pinned pkn_e_b7 configure/build0/0/closedlogs actor172544storage258048; extracted original old/new C predicates6cases all0/outputclosed prove actualreadyold0new1 and incorrectboth1old1new0; SDpadding/wrongstatecrypto reject. First generated harness C11 omission configure0/build1 source/logpreserved, corrected harness C11 as realfixture. No SCM/actual279/System/fullclient/CI acceptance; old54pin0close/UNKNOWN unchanged and newcontext pending. | REQ-263 |
+| Reviewer | Reviewed TASK-279 REQ-263 Implementation Quality Contract in same-agent review. User intent fit: correct own evidenced QA oracle error, no product/requirement fabrication. Obvious better alternative is exact two-word fresh fixture correction backed by actual278 and two source increments rather than EOF removal/statistics changes/oldexecuted overwrite or blocked-context rerun. Native/codec projections preserve all other assertions and caps; historical partial reparse/9models372negatives/extracted C6cases and independent original logs reviewed with source/runtime distinction. No complete actual279 or retirement/postguard claimed. Approve only local repair partial checkpoint/push; actualREQ263/fullMB4 still blocked on new approved isolated Windows context, with every oldUNKNOWN retained. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -25915,5 +25915,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T09:25:34+00:00 - checkpoint
 
 - Detail: TASK278 actual installed runtime attempt partial with preserved failure: Fresh compact fullproof nativeQA/strict decoder/coordinator/local checks/two docs; immutable executed failed SYSTEM cohort and bounded diagnosis; verified: source-only new54+28/frozen277/projections11/build0/0/encoder15/models8methods365negatives/caps/Ruff pass. fixture-only actuald466a6bad653 FAILED: ready2680/B64 exact; actualrelease_reads2 vs incorrectexpected1 at case2/4; actor13/native checked timeout1460stage60; originalcoordinators0/0/0/1/1allclosed/local1closed;21events4497match. Complete original independentJob-SCM-cleanup/postguard unverified,54pins0explicit closes and fixednames/cohort remainUNKNOWN. No full component acceptance.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-17T09:28:12+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1336-20261217092812: new-related-scope TASK279 correct proven fixture oracle locally
+
+### 2026-12-17T09:28:13+00:00 - record-D
+
+- Detail: D-279-1: Fresh local-only correction of REQ263 fixture read-count oracle after actual278 failed/committed67fbf0b. Native StorageRelease reads payload plus separate EOF; immutable actual278 ready cases2/4 each report2, while old native actor and codec expected1. Derive fresh279 twelve QA native files/builder/codec, namespace/magic/version17 and ONLY those two expected read-count words change; no product54/28/EOF/security-limit/assertion change. Preserve executed278 inputs/coordinator/codec/build/context/raw/failure and fixedrootUNKNOWN, frozen277/archive51/history byteexact. Keep full2680/canonicalBase64/8192line/16384actor/131072outer/image262144/upload1MiB limits and all other exact case/SD/cleanup expectations. Add regression comparing oracle directly to actual historical ready and source two increments, reject old count1/0/3, reparse historical partial ready SD with expected old native SID without manufacturing done/cleanup/fullacceptance. If a generated local native actor-predicate regression is used, extract exact old/new functions and compare oldfalse/newtrue against historical ready; no SCM/filesystem target calls. Pinned fresh native build and local source-model/canonical-frame/SD/file negatives/exact projections/format/imports review only. Old backup270 context macro guard is a local build reference, not permission or readiness to execute on blocked backup278; no remote coordinator or actual run in279. Fresh approved isolated Windows context remains required for next actual acceptance; asynchronous request pending while local work continues. Do not clean/adopt/retry any UNKNOWN or add speculative faults; actual fullSYSTEM caller/initializer/recovery/fullMB4 remains unverified. Focused truthful partial source checkpoint/commit/push. Alternatives: change product read_calls/skip EOF invalidates actual integrity behavior; edit executed278 destroys provenance; repeat on blocked fixedroot violates ownership. Choose two word oracle correction in fresh279 and direct historical/source regression. No new product requirement or policy invented.
+- Covers: REQ-263
+
+### 2026-12-17T09:28:17+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T09:28:18+00:00 - role-planner
+
+- Detail: Planned TASK-279 REQ-263 requirements/acceptance matrix/design/implementation plan after actual278 partial checkpoint67fbf0b. Source and actual case2/4 read count2 confirm faulty fixture oracle1, no product defect. Fresh12QA/builder/codec/twodocs/current54+28 unchanged, exactly two expectation words plus namespace/version. Direct historical-source regression and old1/0/3 negatives, pinned fresh local build, optional extracted actor SD predicate compare, no actual target/coordinator. Preserve executed278/frozen277/UNKNOWN/EOF/caps; new approved Windows context requested asynchronously, actual complete acceptance still blocked.
+- Covers: REQ-263
+
+### 2026-12-17T09:28:20+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1339-20261217092820
+
+### 2026-12-17T09:28:22+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-279; ready_output=continuous-hardening-r1339-20261217092820
+
+### 2026-12-17T09:28:54+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1339-20261217092854 for TASK-279
+
+### 2026-12-17T09:28:55+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1339-20261217092855: agent owns TASK-279
+
+### 2026-12-17T09:28:56+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1339-20261217092856 for TASK-279
+
+### 2026-12-17T09:34:59+00:00 - record-I
+
+- Detail: I-279-1: Two-counter QA repair now anchored to historical actual tuple plus explicit product payload/EOF increments; old1/0/3 refuse. Exact native predicate extraction demonstrates historical ready oldfalse/newtrue, no fabricated done/cleanup. First generated predicate harness lacked C11 required by actual frozen header; originalcompilefail retained, fixed harness configuration only. No product defect, new requirement or skill change inferred. Fresh context request pending while local repair completed; preserve all failed278/UNKNOWN and stop dependent actual runs until supplied.
+- Covers: REQ-263
+
+### 2026-12-17T09:35:00+00:00 - role-implementer
+
+- Detail: Implemented TASK-279 REQ-263 local-only fresh fixture oracle repair under READY_TASK_OUTPUT_ID continuous-hardening-r1339-20261217092820 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1339-20261217092856. Twelve nativeQA/builder/codec/twodocs: exact namespace/version17 and case2/4 word21 expected1-to2 only, all other assertions/EOF/caps/product54+28 unchanged. Builder preserves executed278 native/source/coordinator/codec/context and frozen277/archive51. Historical actual ready/source regression and old-count rejection added; no remote coordinator/actual279 run or UNKNOWN cleanup.
+- Covers: REQ-263
+
+### 2026-12-17T09:35:00+00:00 - role-validator
+
+- Detail: Validated TASK-279 REQ-263 source-only python build/task279-plan/review.py and model_codec.py:9methods/372semantic-framing negatives, direct actual278 fivecase equality/two increments/payload+EOF/old0-1-3 refusal, historical rawSD4 reparse with OS SID and failedthreeframe stillrefused. Exact12native namespace-two-word and codec projections/current54+28/executed278/frozen277/archive51/Ruff/format/import/caps pass. fixture-only pinned pkn_e_b7 configure/build0/0/closedlogs actor172544storage258048; extracted original old/new C predicates6cases all0/outputclosed prove actualreadyold0new1 and incorrectboth1old1new0; SDpadding/wrongstatecrypto reject. First generated harness C11 omission configure0/build1 source/logpreserved, corrected harness C11 as realfixture. No SCM/actual279/System/fullclient/CI acceptance; old54pin0close/UNKNOWN unchanged and newcontext pending.
+- Covers: REQ-263
+
+### 2026-12-17T09:35:01+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-279 REQ-263 Implementation Quality Contract in same-agent review. User intent fit: correct own evidenced QA oracle error, no product/requirement fabrication. Obvious better alternative is exact two-word fresh fixture correction backed by actual278 and two source increments rather than EOF removal/statistics changes/oldexecuted overwrite or blocked-context rerun. Native/codec projections preserve all other assertions and caps; historical partial reparse/9models372negatives/extracted C6cases and independent original logs reviewed with source/runtime distinction. No complete actual279 or retirement/postguard claimed. Approve only local repair partial checkpoint/push; actualREQ263/fullMB4 still blocked on new approved isolated Windows context, with every oldUNKNOWN retained.
+- Covers: REQ-263
+
+## TASK279 local source-backed read-count oracle repair (gate: partial)
+
+- Timestamp: 2026-12-17T09:35:02+00:00
+- Delivered: Fresh nativeQA/builder/codec/two docs correcting exactly two expected read counts; product and old executed inputs unchanged
+- Verified: source-only9models/372negatives/direct historical actual-source oracle/strict rawSD4/failedthreeframe refusal/exact12native and codec projections/current54+28/278/277/archive51/Ruff/import/format/caps. fixture-only pinned localbuild0/0/closedlogs/actor172544storage258048/extracted old-new native predicates6cases all0/closed; first C11 harness omission failure preserved. No actual279/SCM/newSYSTEM/fullproduct acceptance; old54pins0close/cohort/fixedroots UNKNOWN retained.
+- Next: Commit/push local TASK279 repair checkpoint. Required next acceptance is blocked until user supplies a fresh explicitly approved isolated Windows context, requested asynchronously. Do not rerun in backup278/primary256 fixedrootUNKNOWN or clean/adopt old resources. With new context, first establish approved hostkey/SID/root/runtime/source/protection manifest, bind fresh native header/guard/namespace and only then plan actual fivecase/whole original process-Job-SCM/cleanup/postguard acceptance using corrected two-read oracle. Preserve all old failures; initializer/caller/recovery/fullMB4 and laterMBs remain unresolved.
+- Covers: REQ-263
+
+### Verification - TASK279 local source-backed read-count oracle repair (gate: partial)
+
+- Timestamp: 2026-12-17T09:35:02+00:00
+- Verified: source-only9models/372negatives/direct historical actual-source oracle/strict rawSD4/failedthreeframe refusal/exact12native and codec projections/current54+28/278/277/archive51/Ruff/import/format/caps. fixture-only pinned localbuild0/0/closedlogs/actor172544storage258048/extracted old-new native predicates6cases all0/closed; first C11 harness omission failure preserved. No actual279/SCM/newSYSTEM/fullproduct acceptance; old54pins0close/cohort/fixedroots UNKNOWN retained.
+- Covers: REQ-263
+
+### 2026-12-17T09:35:02+00:00 - checkpoint
+
+- Detail: TASK279 local source-backed read-count oracle repair: Fresh nativeQA/builder/codec/two docs correcting exactly two expected read counts; product and old executed inputs unchanged; verified: source-only9models/372negatives/direct historical actual-source oracle/strict rawSD4/failedthreeframe refusal/exact12native and codec projections/current54+28/278/277/archive51/Ruff/import/format/caps. fixture-only pinned localbuild0/0/closedlogs/actor172544storage258048/extracted old-new native predicates6cases all0/closed; first C11 harness omission failure preserved. No actual279/SCM/newSYSTEM/fullproduct acceptance; old54pins0close/cohort/fixedroots UNKNOWN retained.; gate: partial
 - Covers: REQ-263
 
