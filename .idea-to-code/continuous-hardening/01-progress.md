@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Flush-failure source built; actual270 branch and wholegraph next
-- Next gate: REQ261 partial until actual SYSTEM controlled flush-failure and wholegraph
+- Current focus: Completed-flush injected failure accepted; close-failure original-child retirement exploration next
+- Next gate: REQ261 finite component accepted; close/uncertainrecovery/full MB4 open
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned requirements REQ-261 acceptance matrix and TASK-269 implementation plan for existing flush failure obligation after accepted268. Read commit/record/read_record/close/guards and265 exact original worker/lifetime/ID/SD/actor/build. FifteenQA/builder/two docs, explicit instrumented TU/name wrappers/real full WriteFile and FlushFileBuffers required before reported31, no record/no retry/known close and originalID deletion. Source/build only,1448v13/eighteen native-return facts, actual SYSTEM next270. Same-agent review/no delegation; all UNKNOWN and other fault/fullproduct remain open. | REQ-261 |
-| Implementer | Implemented TASK-269 REQ-261 fifteen private QA inputs/builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1300-20261217070855 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1300-20261217070938. Frozen267-derived explicit QA-only TU includes product storage_release.cpp unchanged, one real original WriteFile return unchanged/one real FlushFileBuffers success then returnedFALSE31, separate18facts1448v13/448tail. No-record/read0/no retry/write_unknown31/knownclose original ownership, actorfulltail/native-return oracle; collision/parents/thread-event/SD-ID cleanup preserved. No native51/SDK/old267268/UNKNOWN/remote mutation. | REQ-261 |
-| Validator | Validated TASK-269 REQ-261 source-only exact15/native51/product26/builder/images/imports/old267268/Ruff-no-cache/format19.1.5 and delegation/duplicate guard/18facts/1448v13/originalID-SD/lifetime source review. fixture-only firstw1oazo8m config0/build0 pinnedMSVC14.36/SDK22621/C++20/staticCRT/W4WX/QA-O1 actor171008/storage254976 under262144. Native owner original coordinator observed0; no remote service/test begun. Comparator case projections/SyntaxWarning failures preserved, corrected harness only. Actual SYSTEM270 remains unverified, REQ261 partial, all UNKNOWN protected; no unmodifiedbinary/naturalfault/powerlossdurability/fullproduct/CI claim. | REQ-261 |
-| Reviewer | Reviewed TASK-269 REQ-261 Implementation Quality Contract in same-agent review. User-intent fit: existing flush-failure obligation isolated without new product semantics/defect claim. Obvious better alternative: small explicit267-derived QA-only variation rather than production injection API, host faults or borrowedhandle sabotage. Real original write returned normally/fullcount required, real original flush success separate from returnedFALSE31, duplicate calls cannot delegate again; native failure rejects oracle. write_unknown/no record/no retries/knownclose and business error preservation separate from native lifetime. OriginalID/strict same ownpostSD/once disposition/absence and originalthread/event-beforeparent barriers retained. All15/native51/product26/images/build provenance and actor18facts/fulltail reviewed. Source/build only; actual270/closefailure-uncertainty/crash/initializer/fullclient/CI/alloldUNKNOWN stay open. | REQ-261 |
+| Planner | Planned corrected REQ-261 requirements/acceptance matrix and TASK-270 implementation plan before any QA edit or target launch. Exact269 finalw1oazo8m/current268 original context/direct1448v13/18facts requires actual real write and real flush success, then reportedFALSE31/write_unknown/no-record/no-retry/knownclose; explicit native/returned profile no success projection. Exploration/assumptions inherited29/no-flush phrases corrected under D2702, new READY required. Four files/54pins82guards/allcaps/allUNKNOWN preserved; same-agent only, actual unverified. | REQ-261 |
+| Implementer | Implemented TASK-270 REQ-261 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1305-20261217071511 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1305-20261217071557, afterD2702 plan semantic repair before edits. Exact269/current268/direct1448v13/18native-return facts: realwrite and realflush success then reportedFALSE31/write_unknown/no record/no read/two1247guards/knownclose, full448tail/files and112SDtargetSID-ID-SHA/sameownpostbytes. Originalcaps/calling0/rawclose/nativeSCMchildJobs54pins82guards retained. No native51/SDK/269/old268/UNKNOWN changes; explicit QA instrumentation only. | REQ-261 |
+| Validator | Validated TASK-270 REQ-261 fixture-only firstfresh56bc9a9139be: winnerrow0 realWriteFile606 returnedtrue then realFlushFileBuffers1success returnedFALSE31; commit31/write_unknown6/no-record/read0/two1247guards/noextraIO, cipher582/crypto1free1/SD4free4/handles2/knownclose preserveserror31. Loser183/c0000035noIO, parent snapshots/original2thread6event retirement; exacttrialID/two9004strictSD/SHA/targetSID/samebytes/archive448/fourwrites/SD2free2/once disposition/closes/absence.1448readydone/full448tail/raw6521/fourframes/131events48952/result exact. NativeSCMservice50/child/two outerJobs0total2active0terminated0 matchingtracked1 retire before54pins;fiveRPC0closed/local0closed/82guards/exactabsence/payload536240/minfree13668888576/allcaps. source-only sevenmodels/560word/663actual semantic-with-matchingfiles/SD-frame-native-return negatives/Ruff/format/frozen15/native51/product26/current7/runtime34/old268 pass. AlloldUNKNOWN protected; instrumented component not naturalfault/unmodifiedbinary/crashdurability/fullrecovery/fullproduct/CI. | REQ-261 |
+| Reviewer | Reviewed TASK-270 REQ-261 Implementation Quality Contract in same-agent review. User-intent fit: finite existing flush-failure acceptance, no speculative feature or defect assertion. Exact269 instrumentation/direct1448 native-versus-returned facts and actualwrite606/flushsuccess/reportFALSE31 distinguish API action from business admission; no record/retry/read follows and business result survives known close. Original trialID/strict same ownpostSD/once disposition/absence and original SCMchildJobs before54pins82guards observed.663counterexamples include changed native/returned facts with matchingfiles and rehashed sameSD semantic corruption. Obvious better alternative: immutable269/current268 lifecycle/direct schema avoids newnativevariant/production injection API/volume sabotage. Plan semantic repair refreshed gates beforeedit, firstactualpass/no rerun. Trustedseed/metadata, finitewait and alloldUNKNOWN plus closefailure/uncertainretirement/crash/initializer/fullclient/CI remain open. | REQ-261 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -25111,5 +25111,109 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T07:13:12+00:00 - checkpoint
 
 - Detail: TASK269 controlled completed-flush failure source/build; actual pending: Fifteen private native QA inputs/builder/two docs, explicit real write-flush versus reported-flush-error facts and original cleanup; verified: source-only exact15/native51/product26/old267268/builder/images/imports/format/Ruff/native delegation/18facts/1448v13/448tail/SD-ID/lifetime review. fixture-only firstw1oazo8m config0/build0 actor171008/storage254976 under262144. Comparator/warning failures retained without native source change; original coordinator0. No remote test, actualREQ261 unverified/allUNKNOWN protected.; gate: partial
+- Covers: REQ-261
+
+### 2026-12-17T07:14:20+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1300-20261217071420: new-related-scope TASK270 actual controlled completed-flush failure
+
+### 2026-12-17T07:14:21+00:00 - record-D
+
+- Detail: D-270-1: Actual finite REQ261 controlled completed-flush failure using exact269 finalw1oazo8m images/task269-flush-fault-build.json and current268 process/runtime context. New service269/t269-store/protectedQA269 UUID only; frozen15/native51/product26/current7/Python34 and all prior executed contexts unchanged. Explicit QA instrumented binary, not naturalOSfault/unmodifiedbinary/durability/fullfailure recovery. Direct1448v13 decoder retains1000positive/image/14denials/independentchild prefix, original creator rows/liveparents/coord/cleanup/trialID and adds18facts at1376. Either winner order: onecreate0/commit31/outcome6/no-record/read0/crypto1free1/SD4free4/handles2/knownclose/write_attempt1/flush1/cipher1..16384/written24+cipher; collision183/nativec0000035/noIO remains. Facts exactly(1,1,total,1,1,total,0,1,0,1,1247,1247,1,1,0,0,31,0): full real native WriteFile and FlushFileBuffers success/count separately from returnedFALSE31, no additional write/flush on rejected retries. Do not project267 wire as successful creator266. Exact1448 files/full448tail ready-done equality and raw actor frames; full112SD two-record expected targetSID/originaltrialID/SHA/strict relative ownpostbytes/once disposition/closes/absence counters as266. No acceptedrecord/cipher equality or global postdeletion ID uniqueness inference. Original native two threads/sixevents and full SCM/service50/child/outerJobs knownretire before54pinpairs;82protectedhashes/exactabsence/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s/native5000mswait unchanged. Rawclose beforeparse/calling0beforego, original coordinators and failed bounded diagnosis observed. Four private QA/docs files only, no native edits/remote production activation/network/runtimeinstall. Source models/negative mutations cannot substitute native results; actual failure retains allUNKNOWN/no retry/adoption. Close faults/crash/rollback/initializer/runtime/IPC/fullclients/CI remain open. All prior source/build and actual acceptance receipts remain immutable. No old failed coordinator, PID or namespace is adopted.
+- Covers: REQ-261
+
+### 2026-12-17T07:14:25+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T07:14:26+00:00 - role-planner
+
+- Detail: Planned REQ-261 requirements/acceptance matrix and TASK-270 implementation plan after269 strict source/build. Read exact hook/instrumented TU/native-return facts/creator/actor1448/SD-ID/build and266 process/runtime/codec/wholegraph. Fourfiles/direct1448v13 altered write_unknown31/no-record/no-retry/knownclose profiles and eighteen native-versus-returned facts, original54pins82guards/caps. Actual instrumented SYSTEM unverified; models no substitute. Same-agent/no delegation, all UNKNOWN and otherfault/fullproduct/CI preserved.
+- Covers: REQ-261
+
+### 2026-12-17T07:14:28+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1303-20261217071428
+
+### 2026-12-17T07:14:29+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-270; ready_output=continuous-hardening-r1303-20261217071428
+
+### 2026-12-17T07:15:06+00:00 - record-D
+
+- Detail: D-270-2: Before edits, review found inherited exploration/Assumption text still said injected29/no flush/write-error/267266 while TASK270 execution correctly required actual269/native flush success then31. Correct current exploration and current TASK270 assumptions to exact269/current268 and31/flush1; no product/QA sources or target action occurred under stale1303 gate. Refresh backlog/plan/READY/display/lease/preedit; preserve earlier step outputs/D2701 and previous evidence. Do not use substring replacement as semantic planning review.
+- Covers: REQ-261
+
+### 2026-12-17T07:15:08+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T07:15:10+00:00 - role-planner
+
+- Detail: Planned corrected REQ-261 requirements/acceptance matrix and TASK-270 implementation plan before any QA edit or target launch. Exact269 finalw1oazo8m/current268 original context/direct1448v13/18facts requires actual real write and real flush success, then reportedFALSE31/write_unknown/no-record/no-retry/knownclose; explicit native/returned profile no success projection. Exploration/assumptions inherited29/no-flush phrases corrected under D2702, new READY required. Four files/54pins82guards/allcaps/allUNKNOWN preserved; same-agent only, actual unverified.
+- Covers: REQ-261
+
+### 2026-12-17T07:15:11+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1305-20261217071511
+
+### 2026-12-17T07:15:13+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-270; ready_output=continuous-hardening-r1305-20261217071511
+
+### 2026-12-17T07:15:54+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1305-20261217071554 for TASK-270
+
+### 2026-12-17T07:15:55+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1305-20261217071555: agent owns TASK-270
+
+### 2026-12-17T07:15:57+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1305-20261217071557 for TASK-270
+
+### 2026-12-17T07:19:48+00:00 - record-I
+
+- Detail: I-270-1: Learning: semantic review before edits caught inherited29/no-flush/write-error/old267266 phrases despite correct new execution31/flush1/exact269-current268. D2702 corrects current exploration/assumptions and refreshes gates1305 before QA edits/target. Earlier1303 outputs remain historical unused; substring replacement is not semantic review. Actual real write606 and native flushsuccess1 versus returnedFALSE31 prove finite write_unknown/no-record/no-retry/knownclose path.663 actual semantic negatives/7models, no installed skill change; all original UNKNOWN remains.
+- Covers: REQ-261
+
+### 2026-12-17T07:19:49+00:00 - role-implementer
+
+- Detail: Implemented TASK-270 REQ-261 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1305-20261217071511 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1305-20261217071557, afterD2702 plan semantic repair before edits. Exact269/current268/direct1448v13/18native-return facts: realwrite and realflush success then reportedFALSE31/write_unknown/no record/no read/two1247guards/knownclose, full448tail/files and112SDtargetSID-ID-SHA/sameownpostbytes. Originalcaps/calling0/rawclose/nativeSCMchildJobs54pins82guards retained. No native51/SDK/269/old268/UNKNOWN changes; explicit QA instrumentation only.
+- Covers: REQ-261
+
+### 2026-12-17T07:19:50+00:00 - role-validator
+
+- Detail: Validated TASK-270 REQ-261 fixture-only firstfresh56bc9a9139be: winnerrow0 realWriteFile606 returnedtrue then realFlushFileBuffers1success returnedFALSE31; commit31/write_unknown6/no-record/read0/two1247guards/noextraIO, cipher582/crypto1free1/SD4free4/handles2/knownclose preserveserror31. Loser183/c0000035noIO, parent snapshots/original2thread6event retirement; exacttrialID/two9004strictSD/SHA/targetSID/samebytes/archive448/fourwrites/SD2free2/once disposition/closes/absence.1448readydone/full448tail/raw6521/fourframes/131events48952/result exact. NativeSCMservice50/child/two outerJobs0total2active0terminated0 matchingtracked1 retire before54pins;fiveRPC0closed/local0closed/82guards/exactabsence/payload536240/minfree13668888576/allcaps. source-only sevenmodels/560word/663actual semantic-with-matchingfiles/SD-frame-native-return negatives/Ruff/format/frozen15/native51/product26/current7/runtime34/old268 pass. AlloldUNKNOWN protected; instrumented component not naturalfault/unmodifiedbinary/crashdurability/fullrecovery/fullproduct/CI.
+- Covers: REQ-261
+
+### 2026-12-17T07:19:50+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-270 REQ-261 Implementation Quality Contract in same-agent review. User-intent fit: finite existing flush-failure acceptance, no speculative feature or defect assertion. Exact269 instrumentation/direct1448 native-versus-returned facts and actualwrite606/flushsuccess/reportFALSE31 distinguish API action from business admission; no record/retry/read follows and business result survives known close. Original trialID/strict same ownpostSD/once disposition/absence and original SCMchildJobs before54pins82guards observed.663counterexamples include changed native/returned facts with matchingfiles and rehashed sameSD semantic corruption. Obvious better alternative: immutable269/current268 lifecycle/direct schema avoids newnativevariant/production injection API/volume sabotage. Plan semantic repair refreshed gates beforeedit, firstactualpass/no rerun. Trustedseed/metadata, finitewait and alloldUNKNOWN plus closefailure/uncertainretirement/crash/initializer/fullclient/CI remain open.
+- Covers: REQ-261
+
+### 2026-12-17T07:20:09+00:00 - record-I
+
+- Detail: I-270-2: Checkpoint refused compressed fixture-only56/source-only7 validation labels before checkpoint records. Add spaces and resume checkpoint/Git only; prior role records stay as executed. No repeated target test or duplicate role evidence.
+- Covers: REQ-261
+
+## TASK270 actual controlled completed-flush failure accepted (gate: pass)
+
+- Timestamp: 2026-12-17T07:20:10+00:00
+- Delivered: Two private QA sources/two docs, actual native-write-flush success versus reported-flush failure/no-record/no-retry/knownclose and original ownership retirement
+- Verified: fixture-only 56bc9a9139be realwrite606/nativetrue returntrue/realflushsuccess1 then returnedFALSE31/write_unknown/no-record/read0/two1247guards/noextraIO/knownclose. Original2thread6events/liveparents/trialID/two9004SD/archive448/once deletion/closes/absence.1448v13/full448tail/raw6521/131events48952/nativeSCMservice50/child/twoouterJobs total2active0terminated0 before54pins/fiveRPC0closed/local0/82guards/exactabsence/caps. source-only 7models/663actualnegatives/Ruff/frozen15/native51/current7/runtime34/old268. Gates1305 refreshed beforeedit; firstactualpass/instrumentedcomponent only/allUNKNOWN protected.
+- Next: Commit and authorized push this accepted finite REQ261 component. Next inspect original independent-child storage reader/process/Job ownership and StorageRelease.close failure branch. Design explicit QA-only failed CloseHandle without actually consuming the original handle or retrying; retain Release plus borrowed Runtime/directory until the original child naturally exits and original process/wholeJob proves retirement before parent-owned ID/SD cleanup/pins. Diagnostic unknown record must never masquerade as a successful native-close receipt. Use new namespace/frozen prior sources/finite caps; source/build first, then actual native acceptance or honest boundedUNKNOWN. No savedPID/adoption/forcedclose/releaseparent whilechildlive. Continue uncertainrecovery/crash/initializer/runtime/fullclients and remaining MBs.
+- Covers: REQ-261
+
+### Verification - TASK270 actual controlled completed-flush failure accepted (gate: pass)
+
+- Timestamp: 2026-12-17T07:20:10+00:00
+- Verified: fixture-only 56bc9a9139be realwrite606/nativetrue returntrue/realflushsuccess1 then returnedFALSE31/write_unknown/no-record/read0/two1247guards/noextraIO/knownclose. Original2thread6events/liveparents/trialID/two9004SD/archive448/once deletion/closes/absence.1448v13/full448tail/raw6521/131events48952/nativeSCMservice50/child/twoouterJobs total2active0terminated0 before54pins/fiveRPC0closed/local0/82guards/exactabsence/caps. source-only 7models/663actualnegatives/Ruff/frozen15/native51/current7/runtime34/old268. Gates1305 refreshed beforeedit; firstactualpass/instrumentedcomponent only/allUNKNOWN protected.
+- Covers: REQ-261
+
+### 2026-12-17T07:20:11+00:00 - checkpoint
+
+- Detail: TASK270 actual controlled completed-flush failure accepted: Two private QA sources/two docs, actual native-write-flush success versus reported-flush failure/no-record/no-retry/knownclose and original ownership retirement; verified: fixture-only 56bc9a9139be realwrite606/nativetrue returntrue/realflushsuccess1 then returnedFALSE31/write_unknown/no-record/read0/two1247guards/noextraIO/knownclose. Original2thread6events/liveparents/trialID/two9004SD/archive448/once deletion/closes/absence.1448v13/full448tail/raw6521/131events48952/nativeSCMservice50/child/twoouterJobs total2active0terminated0 before54pins/fiveRPC0closed/local0/82guards/exactabsence/caps. source-only 7models/663actualnegatives/Ruff/frozen15/native51/current7/runtime34/old268. Gates1305 refreshed beforeedit; firstactualpass/instrumentedcomponent only/allUNKNOWN protected.; gate: pass
 - Covers: REQ-261
 

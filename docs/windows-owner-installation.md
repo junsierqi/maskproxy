@@ -2504,3 +2504,77 @@ Source/build only; TASK269 starts no remote service or test. Actual SYSTEM injec
 flush result/direct1448 decoder/whole original SCMchildJobs-before54pins82guards
 requires TASK270. Close-failure/uncertain retirement/crash/recovery/initializer/
 runtime/IPC/fullclients/CI and every oldUNKNOWN remain open.
+
+
+## TASK270 actual controlled completed-flush failure
+
+REQ261's finite injected flush-error component passes on fresh56bc9a9139be's first
+actual run, exact269w1oazo8m images/current268 runtime/process context and new269
+namespace. Explicit QA instrumentation remains: this is not a natural OS failure,
+unmodified executable, powerloss/crash durability or full recovery acceptance.
+Winner row0 creates0, original WriteFile succeeds with606 bytes and returns that
+success unchanged; original FlushFileBuffers succeeds once, then its substituted
+return is FALSE/error31. Exact eighteen facts at1376 are
+(1,1,606,1,1,606,0,1,0,1,1247,1247,1,1,0,0,31,0).
+Commit returns31/write_unknown6/no record/read0; cipher582/crypto1free1/SD4free4/
+handles2/knownclose, write_attempt1/flush_attempt1. Both subsequent commit/verify
+attempts return1247 with no extra native write/flush. Business error31/outcome6
+survive native closure. Collision row1 refuses183/c0000035/noIO. A reported flush
+failure does not imply no write or no completed flush; no data admission follows.
+
+Original written-parent snapshots remain(3,3,1,1,0,0) twice. Two original workers/
+six events retain ready2/attempt2 before release and original waits/exits0/eight
+handle closes before trial cleanup. Original trialID matches both strict SDs/
+target serviceSID/control9004/SHA; same ownpost bytes precede once disposition,
+known closes and exact2/c0000034/null absence. Archive448/two112 headers/two112
+descriptors/four writes/SD2queries2frees/archiveclose pass; archive SHA256
+08802ed9c1feacbc66d9cba2b34fd092d1ce2f5861d32046f26d368f6a6dc835.
+Normal positive write/flush/readback runs hook-disabled; the positive image/
+14actor-denial/independentchild prefix also passes. Historical264/262 is not rerun.
+
+Direct1448/version13 ready/done binary files match raw6521/four actor frames and
+all448 tail bytes.131 events/48952 bytes match result and independent log hash
+1d522d41c17e6b10a1f2a0b2e580a4a133896f0e80c722355365b919bec1e703.
+Native SCM/service50/thread/process/independentchild and two original outerJobs0/0
+retire before54 explicit pin-close pairs. Raw48-byte Job records each total2/
+active0/terminated0 match one tracked extra member. All five original SSH
+preflight/stage/ready/run/post coordinators exit0/channelclosed, local Node-owned
+coordinator0/closed/empty stderr.82 protected hashes match all four maps and exact
+service/fixed-root absence passes. Payload536240/freeC minimum13668888576 preserve
+original1MiB/256MiB and all framing/actor/process/outer bounds. Service exit50 is
+the fixture's intentional unsupported result, not production service readiness.
+
+Seven source-only model methods/560 fixed-word negatives and663 actual downloaded
+receipt negatives pass. These cover either physical winner, all eighteen native/
+returned facts, live-parent/thread ownership, exact proof files/fulltail, two SD
+headers/IDs/digests/targetSID, matching rehashed malformed SD semantics, malformed
+frames/files and exact native booleans. Semantic wire mutations carry matching
+proof files, rather than relying on file mismatch. Actual record mutation is not
+native fault execution. Frozen15/native51/product26/current7/runtime34/old268 and
+Ruff-no-cache/format/source/originalgraph review pass. Same-agent review only.
+Source SHA2569f6a2750df0ef0dfb393dfdad46650ab9286310ee7775f9133a86007b867472f,
+runner a38b7ccb5a586d6286906d7c691f64e3c4c8b35a0cb2f456d24cecac6a1bc2cd,
+codec cb0616f812c95d5b490eabe39780ca816f9aeb12047909095dc67093b367b385.
+Exclusive task270-system-flush-fault-audit.json/cohort and
+build/task270-plan/review.json preserve authority/provenance and original receipts.
+
+Before QA edits/remote execution, semantic plan review found inherited exploration/
+assumption phrases still said error29/no-flush/write-error/old267266 although the
+new execution contract required31/flush1/exact269-current268. D2702 corrects those
+current plan sections and refreshes backlog/READY1305/display/lease/preedit before
+edits. Earlier1303 gate/step outputs remain unused and historical. This execution
+mistake shows substring replacement is not semantic review; no skill rule change
+is claimed. An idle Node reset explicitly executed no launch; imports were restored
+before the one original coordinator. No actual target failure/rerun occurred.
+
+REQ261 finite flush-error component is accepted. Close-failure/native-uncertain
+ownership needs an original child/process/wholeJob retirement strategy, never
+close-and-retry or saved-PID adoption. Crash/rollback/recovery, production initializer/
+runtime/IPC/fullclients/CI, QA seed/OS metadata trust limits and every primary/64fd/
+older UNKNOWN remain open. No SD restore/repair, privileged CAS, global opaque-ID
+nonreuse or production activation is inferred.
+
+TASK270 checkpoint command initially rejected compressed validation labels
+fixture-only56/source-only7 before writing checkpoint records. Existing role
+evidence remains; corrected label spacing is retried only for checkpoint/Git
+steps, without duplicate role records or any target test rerun.
