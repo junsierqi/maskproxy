@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T06:29:40+00:00",
+  "updated_at_utc": "2026-12-17T06:50:52+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1285-20261217060723",
-  "exploration_output_plan_revision": 1285,
-  "exploration_output_at_utc": "2026-12-17T06:07:23+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1289-20261217063340",
+  "exploration_output_plan_revision": 1289,
+  "exploration_output_at_utc": "2026-12-17T06:33:40+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1285-20261217060723",
-  "ready_task_output_plan_revision": 1285,
-  "ready_task_output_at_utc": "2026-12-17T06:07:23+00:00",
-  "current_focus": "Creator source built; actual266 creator/SD/deletion wholegraph next",
-  "next_gate": "REQ259 partial until actual System creator race/originalID-SD cleanup/wholegraph",
+  "ready_task_output_id": "continuous-hardening-r1289-20261217063340",
+  "ready_task_output_plan_revision": 1289,
+  "ready_task_output_at_utc": "2026-12-17T06:33:40+00:00",
+  "current_focus": "Actual creator component accepted; write-flush-close fault exploration next",
+  "next_gate": "REQ259 finite creator component accepted; failure-recovery and remaining MB4 gates open",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3189,6 +3189,18 @@
       "covers": [
         "REQ-259"
       ]
+    },
+    {
+      "name": "TASK266 actual synchronized exclusive release creation accepted",
+      "timestamp_utc": "2026-12-17T06:50:52+00:00",
+      "event_sequence": 4633,
+      "delivered": "Two private explicitv11/SD QA sources/two docs and real creator/commit/fullbinding/originalID-ownpostSD cleanup with whole original resource graph",
+      "verified": "fixture-only eb27f1da01bb exactone0/commit0/fullbinding/write606/readback andone183/c0000035/noIO, liveparents and original2thread6event retirement. Two same9004 SDs/targetSID/originalID/archive448/once disposition/closes/absence,1376readydone/raw6233/131events48869/result exact. Native service50/SCM/child and outerJobs total2active0terminated0 before54pins;fiveRPCs0/closed/local0/82guards/exactabsence/allcaps. source-only sevenmodels/627actualreceiptnegatives/Ruff/final12/native51/current7/runtime34/old264 exact. Historical264262 notrerun; plan gates refreshed beforeedits/allUNKNOWN preserved, finitecomponent only.",
+      "next": "Commit and authorized push this accepted checkpoint. Next inspect the already documented write/flush/close fault and uncertain-outcome recovery obligation. Select the smallest honest QA strategy: explicitly distinguish controlled injected API returns from natural OS failures/unmodified binaries, avoid host disk exhaustion/dismount or sabotaging borrowed handles. A reported failure cannot imply no bytes persisted; uncertain child owners/parents must remain referenced until original child/process/Job retirement before any owned-ID cleanup/pin release. Read actual API/owner transition surfaces and prepare concrete bounded source/build scope before tests, preserving product51/current contexts/oldUNKNOWN/caps. Continue initializer/runtime/client/master requirements after meaningful failure/recovery evidence.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-259"
+      ]
     }
   ],
   "blocks": [
@@ -5001,8 +5013,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1285,
-  "event_sequence": 4619,
+  "plan_revision": 1289,
+  "event_sequence": 4634,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8779,6 +8791,16 @@
           "REQ-259"
         ],
         "plan_revision": 1285
+      },
+      {
+        "timestamp_utc": "2026-12-17T06:33:03+00:00",
+        "event_sequence": 4622,
+        "role": "planner",
+        "evidence": "Planned TASK-266 REQ-259 direct actual creator requirements/acceptance matrix/controlled exploration grounded in final265 private writer/parent/event/SD-ID/SCM guards and current264 original lifecycle. Plan-check initially rejected compressed Regression Surface wording; explicit native wire/actor inputs and python model command now pass. Four files, direct1376v11/376tail and112SDtwo targetSID/ID/SHA records, original54pins82guards/allcaps. Actual target unverified; source/model cannot substitute. Same-agent/no independent supervisor; all old failures/UNKNOWN/remainingfault/fullproduct limits intact.",
+        "covers": [
+          "REQ-259"
+        ],
+        "plan_revision": 1289
       }
     ],
     "implementer": [
@@ -11684,6 +11706,16 @@
           "REQ-259"
         ],
         "plan_revision": 1285
+      },
+      {
+        "timestamp_utc": "2026-12-17T06:50:50+00:00",
+        "event_sequence": 4630,
+        "role": "implementer",
+        "evidence": "Implemented TASK-266 REQ-259 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1289-20261217063340 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1289-20261217063425. Exact265r8a3orjc/current264/newt265-store. Direct1376v11/22wordcreator profiles/parent12/coord16/cleanup16/trialID24 and112SDtwo-record strict expected targetSID/ID/SHA/ownpost bytes. Exact ready/done files/tail, independent trialcipher/no post-deletion ID uniqueness assumption, explicitREQ259audit. Original54pins82guards/caps/wholegraph; no native/SDK/product/history edit or oldcohort reuse.",
+        "covers": [
+          "REQ-259"
+        ],
+        "plan_revision": 1289
       }
     ],
     "validator": [
@@ -14378,6 +14410,16 @@
           "REQ-259"
         ],
         "plan_revision": 1285
+      },
+      {
+        "timestamp_utc": "2026-12-17T06:50:50+00:00",
+        "event_sequence": 4631,
+        "role": "validator",
+        "evidence": "Validated TASK-266 REQ-259 fixture-only fresheb27f1da01bb: both original ready/attempts precederelease; row1create0/commit0/written_verified/fulltypedbinding/cipher582/written606/read2/crypto2free2/SD4free4/handles2, row0collision183/nativec0000035/no-record/noIO/SD3free3/handle1. Both primarySystem/knownclose; parent snapshots3,3,1,1,0,0 unchanged; original2thread6event waits/exits/closes before ownedtrial removal. Two112SDheaders/two112descriptors/archive448/writes4/stages10,20/controls9004/exact targetSID/originaltrialID/ownpostbytes;SD2queries2frees/disposition1/filecloses2/exact2c0000034null absence/archiveclose. Raw6233/fourframes/1376readydone same376tail/131events48869/result independently downloaded. NativeSCM/service50/thread/process/independentchild and outerJobs0/0 raw48total2active0terminated0 matchingtracked1 retire before54pinpairs. FiveRPCs0/closed/localNode0/stdio closed;82guards/exactabsence/payload534975/minfree13671620608/originalcaps. source-only sevenmodels/524word/627actualsemantic-file-SD-frame negatives/Ruff-no-cache/format/final12/native51/product26/current7/runtime34/old264 exact. AlloldUNKNOWN protected, no fairness/CAS/IDnonreuse/fullproduct/CI claim.",
+        "covers": [
+          "REQ-259"
+        ],
+        "plan_revision": 1289
       }
     ],
     "reviewer": [
@@ -17062,6 +17104,16 @@
           "REQ-259"
         ],
         "plan_revision": 1285
+      },
+      {
+        "timestamp_utc": "2026-12-17T06:50:51+00:00",
+        "event_sequence": 4632,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-266 REQ-259 Implementation Quality Contract in same-agent review. User-intent fit: real exclusive creator/commit/retirement closes an existing concurrency gap, no fabricated product feature. Actual one0/one183/nativeprofiles, full canonical binding, independent private rows/live-parent snapshots and all attempts before release prove scoped contention. OriginalID/strictSD/same raw bytes and known nativefile closes/absence justify deleting only the owned trial; no privileged CAS/rollback/globalID uniqueness inferred. Actual1376files/112SD/SHA/targetSID/native counters are independent of prose/source models, and627 mutations include semantic checks with matching file bytes/rehashed bothSDs. Original nativeSCMchildJobs before54pins82guards/exactabsence verified. Obvious better alternative: immutable265/current264 lifecycle and a small explicit reader avoid another native implementation/permission change. Fresh run firstpass; source/plan/cache/type failures remain historical. Finite component/seed/OSmetadata/native-wait limitations and writeflushclosefault/crash/initializer/runtime/IPC/fullclients/CI plus alloldUNKNOWN remain open.",
+        "covers": [
+          "REQ-259"
+        ],
+        "plan_revision": 1289
       }
     ],
     "closer": []
@@ -17069,22 +17121,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4609,
+  "exploration_output_event_sequence": 4624,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4610,
+  "ready_task_output_event_sequence": 4625,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1221-20261216185849",
-      "timestamp_utc": "2026-12-16T18:58:49+00:00",
-      "plan_revision": 1221,
-      "event_sequence": 4355,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-250"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1224-20261216191825",
       "timestamp_utc": "2026-12-16T19:18:25+00:00",
@@ -17293,15 +17334,26 @@
         "TASK-265"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1289-20261217063340",
+      "timestamp_utc": "2026-12-17T06:33:40+00:00",
+      "plan_revision": 1289,
+      "event_sequence": 4625,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-266"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-265",
-  "current_task_entered_at_utc": "2026-12-17T06:07:25+00:00",
-  "current_task_event_sequence": 4611,
-  "current_task_ready_output_id": "continuous-hardening-r1285-20261217060723",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T06:29:40+00:00",
-  "current_task_closure_event_sequence": 4619,
+  "current_task_id": "TASK-266",
+  "current_task_entered_at_utc": "2026-12-17T06:33:42+00:00",
+  "current_task_event_sequence": 4626,
+  "current_task_ready_output_id": "continuous-hardening-r1289-20261217063340",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-17T06:50:52+00:00",
+  "current_task_closure_event_sequence": 4634,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19992,34 +20044,33 @@
       "event_sequence": 4619,
       "entry_event_sequence": 4611,
       "ready_task_output_id": "continuous-hardening-r1285-20261217060723"
+    },
+    {
+      "task_id": "TASK-266",
+      "status": "verified",
+      "reason": "checkpoint TASK266 actual synchronized exclusive release creation accepted: Two private explicitv11/SD QA sources/two docs and real creator/commit/fullbinding/originalID-ownpostSD cleanup with whole original resource graph",
+      "next": "Commit and authorized push this accepted checkpoint. Next inspect the already documented write/flush/close fault and uncertain-outcome recovery obligation. Select the smallest honest QA strategy: explicitly distinguish controlled injected API returns from natural OS failures/unmodified binaries, avoid host disk exhaustion/dismount or sabotaging borrowed handles. A reported failure cannot imply no bytes persisted; uncertain child owners/parents must remain referenced until original child/process/Job retirement before any owned-ID cleanup/pin release. Read actual API/owner transition surfaces and prepare concrete bounded source/build scope before tests, preserving product51/current contexts/oldUNKNOWN/caps. Continue initializer/runtime/client/master requirements after meaningful failure/recovery evidence.",
+      "timestamp_utc": "2026-12-17T06:50:52+00:00",
+      "event_sequence": 4634,
+      "entry_event_sequence": 4626,
+      "ready_task_output_id": "continuous-hardening-r1289-20261217063340"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1285-20261217060916",
-  "pre_edit_plan_revision": 1285,
-  "pre_edit_at_utc": "2026-12-17T06:09:16+00:00",
-  "pre_edit_event_sequence": 4614,
-  "pre_edit_task_id": "TASK-265",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1289-20261217063425",
+  "pre_edit_plan_revision": 1289,
+  "pre_edit_at_utc": "2026-12-17T06:34:25+00:00",
+  "pre_edit_event_sequence": 4629,
+  "pre_edit_task_id": "TASK-266",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task265-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task265-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task265-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task265-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task265-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task265-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task265-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task265-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task265-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task265-release-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task265-release-create.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task265-release-create.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task265_release_create.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task266_system_create.py",
+    ".idea-to-code/continuous-hardening/artifacts/task266_release_codec.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1285-20261217060723",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1285-20261217060723",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1289-20261217063340",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1289-20261217063340",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -29211,6 +29262,23 @@
       "plan_revision": 1285,
       "event_sequence": 4614,
       "at_utc": "2026-12-17T06:09:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1289-20261217063425",
+      "task_id": "TASK-266",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task266_system_create.py",
+        ".idea-to-code/continuous-hardening/artifacts/task266_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1289-20261217063340",
+      "exploration_output_id": "continuous-hardening-explore-r1289-20261217063340",
+      "visible_output_id": "continuous-hardening-visible-r1289-20261217063423",
+      "plan_revision": 1289,
+      "event_sequence": 4629,
+      "at_utc": "2026-12-17T06:34:25+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -37952,6 +38020,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1285-20261217060723",
       "event_sequence": 4613,
       "acquired_at_utc": "2026-12-17T06:09:15+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1289-20261217063424",
+      "owner": "agent",
+      "task_id": "TASK-266",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task266_system_create.py",
+        ".idea-to-code/continuous-hardening/artifacts/task266_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1289,
+      "ready_task_output_id": "continuous-hardening-r1289-20261217063340",
+      "exploration_output_id": "continuous-hardening-explore-r1289-20261217063340",
+      "event_sequence": 4628,
+      "acquired_at_utc": "2026-12-17T06:34:24+00:00"
     }
   ],
   "delegation_records": [
@@ -39920,6 +40004,16 @@
       "plan_revision": 1281,
       "event_sequence": 4606,
       "recorded_at_utc": "2026-12-17T06:07:14+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1285-20261217063225",
+      "classification": "new-related-scope",
+      "summary": "TASK266 actual original exclusive creator and owned trial retirement",
+      "rationale": "265 strict source/build passes, actual creator/commit/SD/deletion unverified. Read exact Creator worker/private binding/live parent snapshots/112SDdurable capture/originalID disposition/actor checks and finalreceipt; reuse actual264 lifecycle with a direct1376 decoder rather than new native changes or old wire projection.",
+      "action": "Actual REQ259 exclusive creator race with immutable265 finalr8a3orjc images/task265-create-build.json and accepted current264 process/runtime context. New t265-store UUID/service265/protectedQA265 only; frozen12/native51/compiled26/current7/Python34 before target, absence/SID/SHA preflight and durable calling0/go. Direct1376/v11 decoder preserves1000 positive/image/14denial/independent-child prefix. Two22word creator rows in either order require exactly one0/commit0/written_verified/full record/crypto2free2/SD4free4/handles2/write-flush and one183/nativec0000035/refused/no-record/noIO/SD3free3/handle1. Winner cipher independently bounded1..16384/written24+cipher, not assumed equal later baseline. Parent12 exact snapshots(3,3,1,1,0,0) twice; original coord16 ready2/start1/attempt2/release1/threadwait-exit0/eight closes/liveness before owned trial removal. Decode cleanup16 and trialID24, exact same tail ready/done and exact1376 binary file readbacks. Independently decode creation-sd.bin <=65536: exactly two112byte14DWORD+ID24+SHA32 headers magic4d504353/v1/stages10,20; status/object0/known-pointer-valid-relative-control/revision/profile/reserved0, rawSD<=8192, SHA/actual target serviceSID, exact SYSTEM owner/group/allow ACL and unchanged ownpost bytes. Both recorded IDs equal native trialID; derive events/byte/writes from actual framing and compare cleanup counters. No global trialID inequality against recreated baseline, no restore/CAS/rollback claim. Source-only models cannot replace actual native creator/commit/SD/deletion/absence; failure readback preserves bounded failed.bin/archive/unknown, never retries or adopts original IDs/PIDs. Historical264reader and26220case/leaf remain unchanged and not rerun. Maintain11files/54pins/82guards/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait-finalcheck, no arbitrary OS stall/fairness/stress guarantee. Full original SCM/service/thread/process/independentchild/outerJobs/native resources retire before54pin pairs/exactabsence/guards. No native/SDK/product/runtime install/network/production initializer/fullclient/security/CI claim; write/flush/close faults/rollback/crash/initializer/remaining MBs stay open.",
+      "plan_revision": 1285,
+      "event_sequence": 4620,
+      "recorded_at_utc": "2026-12-17T06:32:25+00:00"
     }
   ],
   "scope_override_records": [
@@ -40835,7 +40929,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1285-20261217060913",
+  "visible_output_id": "continuous-hardening-visible-r1289-20261217063423",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -45148,6 +45242,20 @@
       "at_utc": "2026-12-17T06:09:13+00:00",
       "assistant_body_sha256": "9d35c573427eb987625ce864c79872c42e09e94007027a645f19eae620f4d148",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1289-20261217063423",
+      "task_id": "TASK-266",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1289-20261217063340",
+      "exploration_output_id": "continuous-hardening-explore-r1289-20261217063340",
+      "plan_revision": 1289,
+      "event_sequence": 4627,
+      "at_utc": "2026-12-17T06:34:23+00:00",
+      "assistant_body_sha256": "a99dc8897df2a2ebdbd2b724a8311bb6dd8510880add98433f3908e4fab9d8e1",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -45455,9 +45563,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T06:07:20+00:00",
-  "master_backlog_plan_revision": 1285,
-  "master_backlog_event_sequence": 4607,
+  "master_backlog_synced_at_utc": "2026-12-17T06:33:38+00:00",
+  "master_backlog_plan_revision": 1289,
+  "master_backlog_event_sequence": 4623,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -48891,6 +48999,28 @@
         "REQ-259"
       ],
       "plan_revision": 1285
+    },
+    {
+      "timestamp_utc": "2026-12-17T06:32:25+00:00",
+      "id": "D-266-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Actual REQ259 exclusive creator race with immutable265 finalr8a3orjc images/task265-create-build.json and accepted current264 process/runtime context. New t265-store UUID/service265/protectedQA265 only; frozen12/native51/compiled26/current7/Python34 before target, absence/SID/SHA preflight and durable calling0/go. Direct1376/v11 decoder preserves1000 positive/image/14denial/independent-child prefix. Two22word creator rows in either order require exactly one0/commit0/written_verified/full record/crypto2free2/SD4free4/handles2/write-flush and one183/nativec0000035/refused/no-record/noIO/SD3free3/handle1. Winner cipher independently bounded1..16384/written24+cipher, not assumed equal later baseline. Parent12 exact snapshots(3,3,1,1,0,0) twice; original coord16 ready2/start1/attempt2/release1/threadwait-exit0/eight closes/liveness before owned trial removal. Decode cleanup16 and trialID24, exact same tail ready/done and exact1376 binary file readbacks. Independently decode creation-sd.bin <=65536: exactly two112byte14DWORD+ID24+SHA32 headers magic4d504353/v1/stages10,20; status/object0/known-pointer-valid-relative-control/revision/profile/reserved0, rawSD<=8192, SHA/actual target serviceSID, exact SYSTEM owner/group/allow ACL and unchanged ownpost bytes. Both recorded IDs equal native trialID; derive events/byte/writes from actual framing and compare cleanup counters. No global trialID inequality against recreated baseline, no restore/CAS/rollback claim. Source-only models cannot replace actual native creator/commit/SD/deletion/absence; failure readback preserves bounded failed.bin/archive/unknown, never retries or adopts original IDs/PIDs. Historical264reader and26220case/leaf remain unchanged and not rerun. Maintain11files/54pins/82guards/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait-finalcheck, no arbitrary OS stall/fairness/stress guarantee. Full original SCM/service/thread/process/independentchild/outerJobs/native resources retire before54pin pairs/exactabsence/guards. No native/SDK/product/runtime install/network/production initializer/fullclient/security/CI claim; write/flush/close faults/rollback/crash/initializer/remaining MBs stay open. All original first-generation/compile failures and oldUNKNOWN remain immutable. Use explicit req259_component_accepted and task266-system-create-audit.json. Accepted SD reserved0 is canonical; nonzero hash error is diagnostic failure only. Native GetSecurityInfo has no unsafe dereference on error, exact pointer/native slots remain authority; OS showsid supplies expected data only. Source native deadline is not an independent duration measurement. Shared parent getters are unchanged, all mutable binding rows private.",
+      "covers": [
+        "REQ-259"
+      ],
+      "plan_revision": 1285
+    },
+    {
+      "timestamp_utc": "2026-12-17T06:50:49+00:00",
+      "id": "I-266-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: plan-check rejected compressed Verify1000 Regression Surface wording; explicit inspected native wire/actor and model command pass, then backlog sync is required after plan revision before READY. Both failures retained; refreshed1289 display/lease/preedit precedes edits. Explicit creator schema permits either physical winner order and separate trial cipher/ID reuse boundaries; actual winner row1 contrasts reader264 row0. Two matching rehashed malformed SDs test semantic constraints, not only hash/equality mismatch. Wire semantic mutations carry matching file bytes. Actual627 refusals/first fresh run0 support scoped result without source changes or skill-rule change.",
+      "covers": [
+        "REQ-259"
+      ],
+      "plan_revision": 1289
     }
   ],
   "pending_plan_update_sections": [],
@@ -49428,8 +49558,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "1a05cc9a10b75675c0f744c783789fa00f912d9b6422c98e45e13bf738420c55",
-  "ready_task_output_plan_fingerprint": "1a05cc9a10b75675c0f744c783789fa00f912d9b6422c98e45e13bf738420c55",
+  "exploration_output_plan_fingerprint": "7b8c19e28d3640c295c8b27ec204fed623d89cb2adc4b0213b9b380d2f93bff7",
+  "ready_task_output_plan_fingerprint": "7b8c19e28d3640c295c8b27ec204fed623d89cb2adc4b0213b9b380d2f93bff7",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

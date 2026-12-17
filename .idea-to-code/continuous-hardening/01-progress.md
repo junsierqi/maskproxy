@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Creator source built; actual266 creator/SD/deletion wholegraph next
-- Next gate: REQ259 partial until actual System creator race/originalID-SD cleanup/wholegraph
+- Current focus: Actual creator component accepted; write-flush-close fault exploration next
+- Next gate: REQ259 finite creator component accepted; failure-recovery and remaining MB4 gates open
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-265 REQ-259 source/build prerequisite for actual exclusive create race, requirements/acceptance matrix and controlled exploration grounded in Release create/commit/close, const parent getters and255liveimage/263barriers/264 actual. Twelve native+builder+two docs, two private writer records and stable written parents, exactone0/one183/winnercommit/22wordprofiles and original2thread6event retirement. Separate originalID/ownpostSD2events/112byte archive before once owned disposition/absence, no restore or CAS/nonreuse claim.1376v11/376tail/originalcaps. Same-agent/no separate supervisor; actual266/fault/fullproduct unverified, alloldUNKNOWN and snapshots protected. | REQ-259 |
-| Implementer | Implemented TASK-265 REQ-259 twelve private native inputs/builder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1285-20261217060723 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1285-20261217060916. Two separate creator/binding owners borrow stable written state/receipt/image, original6events2threads/attempts before release, winner actual commit/full parent-image-ownID match/loser183 noIO, exact22word profiles. Parent snapshots/8native closes then owned trialID+two durable raw ownpostSD observations/once disposition/absence, SD2frees/archiveclose and unknown-proof/SCM guard. Full preowned State before APIs,1376v11/376tail/112SDheader. No native product51/SDK/history or remote mutation; all failures preserved. | REQ-259 |
-| Validator | Validated TASK-265 REQ-259 source-only final task265-native-r8a3orjc config0/build0 pinnedMSVC14.36.32532/SDK22621/staticCRT/C++20/W4WX/fiveQA-onlyO1;actor171008/storage254464 under262144. Exact12inputs/26productcopies/native51/executedbuilder/image/import hashes; static1376/376/88/112/ID56/digest80/creation1000 layouts. Four inherited child/image modules and original actor checks/equality preserved; new creator profiles/runtime-free borrowed-parent snapshots/threadwait/event lifetime/ID+SD before disposition/rawflush-before-policy/once outputs/no unsafe pointer reads reviewed. Old255263264/Desktop exact; Ruff/no-cache and format19.1.5 pass. Generation11files and firstC4057/C2678 failure remain, both originalbuild coordinators observed/limitedownpeers0. fixture-only actual System creator/SD/deletion/SCM/wholegraph notrun;266 remains mandatory. No rollback/CAS/IDnonreuse/fullproduct/CI acceptance. | REQ-259 |
-| Reviewer | Reviewed TASK-265 REQ-259 Implementation Quality Contract in same-agent review. User-intent fit: concrete actual-creator prerequisite for existing concurrency obligation, no new product behavior or permission change. Obvious better alternative: focused255 baseline with separate children/stable live parents and owned trial removal avoids production API hooks, shared mutable writer/record, closed-parent authority copy or larger binary cap. Source captures exact create0/collision183 and committed canonical binding, rawSD/API/object/control+ID before assertions, same ownpost bytes and original IDs before once disposition, known absence; no restore/repair/hostileSystem CAS or lifetime ID uniqueness assumption. Original threads/events and children retire before QA removal; all unknown outputs/closes retain original owners and block proof/ordinary cleanup/SCM, no retry/adoption/force. Explicit typed image comparison follows existing component, no ABI pointer cast or warningsuppression. Exact source/build is not actual OS evidence; actual266 plus write/flush/closefault/crash/initializer/runtime/fullclients/CI and all oldUNKNOWN remain open. | REQ-259 |
+| Planner | Planned TASK-266 REQ-259 direct actual creator requirements/acceptance matrix/controlled exploration grounded in final265 private writer/parent/event/SD-ID/SCM guards and current264 original lifecycle. Plan-check initially rejected compressed Regression Surface wording; explicit native wire/actor inputs and python model command now pass. Four files, direct1376v11/376tail and112SDtwo targetSID/ID/SHA records, original54pins82guards/allcaps. Actual target unverified; source/model cannot substitute. Same-agent/no independent supervisor; all old failures/UNKNOWN/remainingfault/fullproduct limits intact. | REQ-259 |
+| Implementer | Implemented TASK-266 REQ-259 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1289-20261217063340 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1289-20261217063425. Exact265r8a3orjc/current264/newt265-store. Direct1376v11/22wordcreator profiles/parent12/coord16/cleanup16/trialID24 and112SDtwo-record strict expected targetSID/ID/SHA/ownpost bytes. Exact ready/done files/tail, independent trialcipher/no post-deletion ID uniqueness assumption, explicitREQ259audit. Original54pins82guards/caps/wholegraph; no native/SDK/product/history edit or oldcohort reuse. | REQ-259 |
+| Validator | Validated TASK-266 REQ-259 fixture-only fresheb27f1da01bb: both original ready/attempts precederelease; row1create0/commit0/written_verified/fulltypedbinding/cipher582/written606/read2/crypto2free2/SD4free4/handles2, row0collision183/nativec0000035/no-record/noIO/SD3free3/handle1. Both primarySystem/knownclose; parent snapshots3,3,1,1,0,0 unchanged; original2thread6event waits/exits/closes before ownedtrial removal. Two112SDheaders/two112descriptors/archive448/writes4/stages10,20/controls9004/exact targetSID/originaltrialID/ownpostbytes;SD2queries2frees/disposition1/filecloses2/exact2c0000034null absence/archiveclose. Raw6233/fourframes/1376readydone same376tail/131events48869/result independently downloaded. NativeSCM/service50/thread/process/independentchild and outerJobs0/0 raw48total2active0terminated0 matchingtracked1 retire before54pinpairs. FiveRPCs0/closed/localNode0/stdio closed;82guards/exactabsence/payload534975/minfree13671620608/originalcaps. source-only sevenmodels/524word/627actualsemantic-file-SD-frame negatives/Ruff-no-cache/format/final12/native51/product26/current7/runtime34/old264 exact. AlloldUNKNOWN protected, no fairness/CAS/IDnonreuse/fullproduct/CI claim. | REQ-259 |
+| Reviewer | Reviewed TASK-266 REQ-259 Implementation Quality Contract in same-agent review. User-intent fit: real exclusive creator/commit/retirement closes an existing concurrency gap, no fabricated product feature. Actual one0/one183/nativeprofiles, full canonical binding, independent private rows/live-parent snapshots and all attempts before release prove scoped contention. OriginalID/strictSD/same raw bytes and known nativefile closes/absence justify deleting only the owned trial; no privileged CAS/rollback/globalID uniqueness inferred. Actual1376files/112SD/SHA/targetSID/native counters are independent of prose/source models, and627 mutations include semantic checks with matching file bytes/rehashed bothSDs. Original nativeSCMchildJobs before54pins82guards/exactabsence verified. Obvious better alternative: immutable265/current264 lifecycle and a small explicit reader avoid another native implementation/permission change. Fresh run firstpass; source/plan/cache/type failures remain historical. Finite component/seed/OSmetadata/native-wait limitations and writeflushclosefault/crash/initializer/runtime/IPC/fullclients/CI plus alloldUNKNOWN remain open. | REQ-259 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -24789,5 +24789,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T06:29:40+00:00 - checkpoint
 
 - Detail: TASK265 synchronized release creation source/build; actual creator pending: Twelve private native inputs/separatebuilder/two docs, stable-parent two-creator ownership and durable originalID/SD trial cleanup before positive baseline; verified: source-only finalr8a3orjc config0/build0 actor171008/storage254464 under262144, exact12inputs/product26/native51/builder/images/imports/old255263264/Desktop. Static1376v11/376tail/112SD/88row and all parent/thread/event/typedbinding/originalID+rawSD/once-disposition/absence/unknown guards pass review. Ruff-no-cache/clang-format19.1.5 pass;11generation files/firstcompileC4057C2678/cache warning preserved. Originalbuild coordinators observed, limitedownpeers0. Actual native notrun;REQ259 partial/allUNKNOWN protected.; gate: partial
+- Covers: REQ-259
+
+### 2026-12-17T06:32:25+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1285-20261217063225: new-related-scope TASK266 actual original exclusive creator and owned trial retirement
+
+### 2026-12-17T06:32:26+00:00 - record-D
+
+- Detail: D-266-1: Actual REQ259 exclusive creator race with immutable265 finalr8a3orjc images/task265-create-build.json and accepted current264 process/runtime context. New t265-store UUID/service265/protectedQA265 only; frozen12/native51/compiled26/current7/Python34 before target, absence/SID/SHA preflight and durable calling0/go. Direct1376/v11 decoder preserves1000 positive/image/14denial/independent-child prefix. Two22word creator rows in either order require exactly one0/commit0/written_verified/full record/crypto2free2/SD4free4/handles2/write-flush and one183/nativec0000035/refused/no-record/noIO/SD3free3/handle1. Winner cipher independently bounded1..16384/written24+cipher, not assumed equal later baseline. Parent12 exact snapshots(3,3,1,1,0,0) twice; original coord16 ready2/start1/attempt2/release1/threadwait-exit0/eight closes/liveness before owned trial removal. Decode cleanup16 and trialID24, exact same tail ready/done and exact1376 binary file readbacks. Independently decode creation-sd.bin <=65536: exactly two112byte14DWORD+ID24+SHA32 headers magic4d504353/v1/stages10,20; status/object0/known-pointer-valid-relative-control/revision/profile/reserved0, rawSD<=8192, SHA/actual target serviceSID, exact SYSTEM owner/group/allow ACL and unchanged ownpost bytes. Both recorded IDs equal native trialID; derive events/byte/writes from actual framing and compare cleanup counters. No global trialID inequality against recreated baseline, no restore/CAS/rollback claim. Source-only models cannot replace actual native creator/commit/SD/deletion/absence; failure readback preserves bounded failed.bin/archive/unknown, never retries or adopts original IDs/PIDs. Historical264reader and26220case/leaf remain unchanged and not rerun. Maintain11files/54pins/82guards/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait-finalcheck, no arbitrary OS stall/fairness/stress guarantee. Full original SCM/service/thread/process/independentchild/outerJobs/native resources retire before54pin pairs/exactabsence/guards. No native/SDK/product/runtime install/network/production initializer/fullclient/security/CI claim; write/flush/close faults/rollback/crash/initializer/remaining MBs stay open. All original first-generation/compile failures and oldUNKNOWN remain immutable. Use explicit req259_component_accepted and task266-system-create-audit.json. Accepted SD reserved0 is canonical; nonzero hash error is diagnostic failure only. Native GetSecurityInfo has no unsafe dereference on error, exact pointer/native slots remain authority; OS showsid supplies expected data only. Source native deadline is not an independent duration measurement. Shared parent getters are unchanged, all mutable binding rows private.
+- Covers: REQ-259
+
+### 2026-12-17T06:32:30+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T06:33:03+00:00 - role-planner
+
+- Detail: Planned TASK-266 REQ-259 direct actual creator requirements/acceptance matrix/controlled exploration grounded in final265 private writer/parent/event/SD-ID/SCM guards and current264 original lifecycle. Plan-check initially rejected compressed Regression Surface wording; explicit native wire/actor inputs and python model command now pass. Four files, direct1376v11/376tail and112SDtwo targetSID/ID/SHA records, original54pins82guards/allcaps. Actual target unverified; source/model cannot substitute. Same-agent/no independent supervisor; all old failures/UNKNOWN/remainingfault/fullproduct limits intact.
+- Covers: REQ-259
+
+### 2026-12-17T06:33:38+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T06:33:41+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1289-20261217063340
+
+### 2026-12-17T06:33:42+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-266; ready_output=continuous-hardening-r1289-20261217063340
+
+### 2026-12-17T06:34:23+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1289-20261217063423 for TASK-266
+
+### 2026-12-17T06:34:24+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1289-20261217063424: agent owns TASK-266
+
+### 2026-12-17T06:34:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1289-20261217063425 for TASK-266
+
+### 2026-12-17T06:50:49+00:00 - record-I
+
+- Detail: I-266-1: Learning: plan-check rejected compressed Verify1000 Regression Surface wording; explicit inspected native wire/actor and model command pass, then backlog sync is required after plan revision before READY. Both failures retained; refreshed1289 display/lease/preedit precedes edits. Explicit creator schema permits either physical winner order and separate trial cipher/ID reuse boundaries; actual winner row1 contrasts reader264 row0. Two matching rehashed malformed SDs test semantic constraints, not only hash/equality mismatch. Wire semantic mutations carry matching file bytes. Actual627 refusals/first fresh run0 support scoped result without source changes or skill-rule change.
+- Covers: REQ-259
+
+### 2026-12-17T06:50:50+00:00 - role-implementer
+
+- Detail: Implemented TASK-266 REQ-259 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1289-20261217063340 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1289-20261217063425. Exact265r8a3orjc/current264/newt265-store. Direct1376v11/22wordcreator profiles/parent12/coord16/cleanup16/trialID24 and112SDtwo-record strict expected targetSID/ID/SHA/ownpost bytes. Exact ready/done files/tail, independent trialcipher/no post-deletion ID uniqueness assumption, explicitREQ259audit. Original54pins82guards/caps/wholegraph; no native/SDK/product/history edit or oldcohort reuse.
+- Covers: REQ-259
+
+### 2026-12-17T06:50:50+00:00 - role-validator
+
+- Detail: Validated TASK-266 REQ-259 fixture-only fresheb27f1da01bb: both original ready/attempts precederelease; row1create0/commit0/written_verified/fulltypedbinding/cipher582/written606/read2/crypto2free2/SD4free4/handles2, row0collision183/nativec0000035/no-record/noIO/SD3free3/handle1. Both primarySystem/knownclose; parent snapshots3,3,1,1,0,0 unchanged; original2thread6event waits/exits/closes before ownedtrial removal. Two112SDheaders/two112descriptors/archive448/writes4/stages10,20/controls9004/exact targetSID/originaltrialID/ownpostbytes;SD2queries2frees/disposition1/filecloses2/exact2c0000034null absence/archiveclose. Raw6233/fourframes/1376readydone same376tail/131events48869/result independently downloaded. NativeSCM/service50/thread/process/independentchild and outerJobs0/0 raw48total2active0terminated0 matchingtracked1 retire before54pinpairs. FiveRPCs0/closed/localNode0/stdio closed;82guards/exactabsence/payload534975/minfree13671620608/originalcaps. source-only sevenmodels/524word/627actualsemantic-file-SD-frame negatives/Ruff-no-cache/format/final12/native51/product26/current7/runtime34/old264 exact. AlloldUNKNOWN protected, no fairness/CAS/IDnonreuse/fullproduct/CI claim.
+- Covers: REQ-259
+
+### 2026-12-17T06:50:51+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-266 REQ-259 Implementation Quality Contract in same-agent review. User-intent fit: real exclusive creator/commit/retirement closes an existing concurrency gap, no fabricated product feature. Actual one0/one183/nativeprofiles, full canonical binding, independent private rows/live-parent snapshots and all attempts before release prove scoped contention. OriginalID/strictSD/same raw bytes and known nativefile closes/absence justify deleting only the owned trial; no privileged CAS/rollback/globalID uniqueness inferred. Actual1376files/112SD/SHA/targetSID/native counters are independent of prose/source models, and627 mutations include semantic checks with matching file bytes/rehashed bothSDs. Original nativeSCMchildJobs before54pins82guards/exactabsence verified. Obvious better alternative: immutable265/current264 lifecycle and a small explicit reader avoid another native implementation/permission change. Fresh run firstpass; source/plan/cache/type failures remain historical. Finite component/seed/OSmetadata/native-wait limitations and writeflushclosefault/crash/initializer/runtime/IPC/fullclients/CI plus alloldUNKNOWN remain open.
+- Covers: REQ-259
+
+## TASK266 actual synchronized exclusive release creation accepted (gate: pass)
+
+- Timestamp: 2026-12-17T06:50:52+00:00
+- Delivered: Two private explicitv11/SD QA sources/two docs and real creator/commit/fullbinding/originalID-ownpostSD cleanup with whole original resource graph
+- Verified: fixture-only eb27f1da01bb exactone0/commit0/fullbinding/write606/readback andone183/c0000035/noIO, liveparents and original2thread6event retirement. Two same9004 SDs/targetSID/originalID/archive448/once disposition/closes/absence,1376readydone/raw6233/131events48869/result exact. Native service50/SCM/child and outerJobs total2active0terminated0 before54pins;fiveRPCs0/closed/local0/82guards/exactabsence/allcaps. source-only sevenmodels/627actualreceiptnegatives/Ruff/final12/native51/current7/runtime34/old264 exact. Historical264262 notrerun; plan gates refreshed beforeedits/allUNKNOWN preserved, finitecomponent only.
+- Next: Commit and authorized push this accepted checkpoint. Next inspect the already documented write/flush/close fault and uncertain-outcome recovery obligation. Select the smallest honest QA strategy: explicitly distinguish controlled injected API returns from natural OS failures/unmodified binaries, avoid host disk exhaustion/dismount or sabotaging borrowed handles. A reported failure cannot imply no bytes persisted; uncertain child owners/parents must remain referenced until original child/process/Job retirement before any owned-ID cleanup/pin release. Read actual API/owner transition surfaces and prepare concrete bounded source/build scope before tests, preserving product51/current contexts/oldUNKNOWN/caps. Continue initializer/runtime/client/master requirements after meaningful failure/recovery evidence.
+- Covers: REQ-259
+
+### Verification - TASK266 actual synchronized exclusive release creation accepted (gate: pass)
+
+- Timestamp: 2026-12-17T06:50:52+00:00
+- Verified: fixture-only eb27f1da01bb exactone0/commit0/fullbinding/write606/readback andone183/c0000035/noIO, liveparents and original2thread6event retirement. Two same9004 SDs/targetSID/originalID/archive448/once disposition/closes/absence,1376readydone/raw6233/131events48869/result exact. Native service50/SCM/child and outerJobs total2active0terminated0 before54pins;fiveRPCs0/closed/local0/82guards/exactabsence/allcaps. source-only sevenmodels/627actualreceiptnegatives/Ruff/final12/native51/current7/runtime34/old264 exact. Historical264262 notrerun; plan gates refreshed beforeedits/allUNKNOWN preserved, finitecomponent only.
+- Covers: REQ-259
+
+### 2026-12-17T06:50:52+00:00 - checkpoint
+
+- Detail: TASK266 actual synchronized exclusive release creation accepted: Two private explicitv11/SD QA sources/two docs and real creator/commit/fullbinding/originalID-ownpostSD cleanup with whole original resource graph; verified: fixture-only eb27f1da01bb exactone0/commit0/fullbinding/write606/readback andone183/c0000035/noIO, liveparents and original2thread6event retirement. Two same9004 SDs/targetSID/originalID/archive448/once disposition/closes/absence,1376readydone/raw6233/131events48869/result exact. Native service50/SCM/child and outerJobs total2active0terminated0 before54pins;fiveRPCs0/closed/local0/82guards/exactabsence/allcaps. source-only sevenmodels/627actualreceiptnegatives/Ruff/final12/native51/current7/runtime34/old264 exact. Historical264262 notrerun; plan gates refreshed beforeedits/allUNKNOWN preserved, finitecomponent only.; gate: pass
 - Covers: REQ-259
 

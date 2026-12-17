@@ -2248,3 +2248,62 @@ and complete original SCM/child/Job/pin/guard retirement on a fresh cohort. Neit
 source nor models prove actual creation, fairness/stress, arbitrary synchronous
 call bounds or rollback freshness. All old failures/UNKNOWN and remaining write/
 flush/close fault/crash/initializer/fullclient/CI gates remain open.
+
+## TASK266 actual synchronized exclusive release creation
+
+Fresh backup cohort eb27f1da01bb accepts the finite REQ259 creator component with
+exact265 finalr8a3orjc images and current264 process/runtime context. Both original
+native threads publish ready and first create attempts before owner release.
+Row1 creates0/commits0/written_verified and matches the complete typed parent/
+image/original-file binding; row0 returns collision183/native0xc0000035 with no
+record/data/crypto. Winner ciphertext582/written606, one write/flush/readback,
+crypto2/free2, SD4/free4 and two handles are observed. Loser SD3/free3/one handle
+and both primary-SYSTEM/known-close profiles match exactly. Either winner order is
+accepted; no baseline-cipher equality is assumed.
+
+Parent snapshots before/after remain(3,3,1,1,0,0). Both original thread waits/exits0
+and two thread/six event HANDLE closes precede QA trial removal. Exact original
+trial ID matches metadata/predelete observations; two raw SDs have control0x9004,
+SYSTEM owner/group, exact target service SID/allow ACL and identical bytes. The
+448-byte creation-sd.bin contains two112-byte headers/two112-byte descriptors,
+four writes and two events, with exact independent SHA. Native SD queries2/frees2,
+one disposition, two original file closes, exact2/nativec0000034/null absence and
+archive close are known before the unchanged baseline writer proceeds. No ACL
+repair/restoration or privileged atomic CAS occurs. Trial ID differs from the later
+baseline in this run; decoder/model explicitly allow legitimate post-deletion reuse.
+
+Original1376-byte/version11 ready/done files match actor hex bytes, and the376-byte
+creation tail remains identical across lifecycle. Independent raw6233-byte/four-frame
+decoding retains all original positive/image/14-denial/independent-child checks.
+Historical264 reader-race and262 twentycase/leaf evidence is not claimed rerun.
+Original native service50/SCM/thread/process/independent child retire naturally,
+actor0 and OS SID query0 outer Jobs each report raw48-byte total2 matching original
+leader/tracked member, active0/terminated0. Handles/ports/members/streams/allocations,
+native data/absence checks and wholegraph retirement precede54 pin-close pairs.
+
+All five original coordinators exit0/channel closed and original local coordinator
+exits0/streams closed. The131-event/48869-byte log/result/proofs/archive readbacks
+match hashes; all82 historical hashes match four guard maps, and exact new service/
+fixed/protected roots are absent. Payload534975 remains below1MiB and minimum
+freeC13671620608 exceeds256MiB. Original15s/16384-byte actor output,5s process,40s
+outer/131072 framing/native5000ms wait-finalcheck contracts remain. No active test
+is left unobserved or arbitrary OS-stall/fairness/stress guarantee inferred.
+
+Seven model tests include524 fixed-word negatives, both creator orders, differing
+trial/baseline cipher sizes and allowed later ID reuse; SD/header/ID/digest and
+rehashed matching malformed descriptor counterexamples are separate. Independent
+mutations of downloaded actual wire/files/SD/frame evidence reject627 cases.
+Semantic wire mutations carry matching independent file bytes, and malformed SD
+semantics mutate/recompute both records to avoid crediting simple readback/equality
+mismatch. Exact final12/native51/product26/current7/runtime34/old264/Desktop,
+Ruff-no-cache/format and same-agent source/original ownership review pass. This
+fresh actual cohort succeeds on its first run.
+
+Planning failures remain recorded: compressed Regression Surface wording lacked
+concrete references, then a repaired plan needed backlog resynchronization before
+READY. Explicit native wire/actor paths and model command pass; current1289
+display/lease/pre-edit preceded all actual QA edits. No stale gate was used.
+This finite creator component does not close write/flush/close fault, rollback/
+crash/initializer/runtime/IPC/packaging/fullclient or remote CI gates. QA seed/OS
+metadata trust and every old failure/primary/64fd/older UNKNOWN remain explicit,
+without retry, adoption or opportunistic cleanup.

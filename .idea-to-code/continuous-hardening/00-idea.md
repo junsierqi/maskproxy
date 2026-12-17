@@ -1278372,6 +1278372,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278424,28 +1278425,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: Actual existing-release race accepted264, actual exclusive creator/commit race remains open.
+- Trigger:265 creator source/build accepted; real creator/commit/owned SD-ID cleanup/wholegraph missing.
 - Constraints:
-  - Immutable51/SDK/255/263264 and all UNKNOWN; original caps, no remote activation or parent mutation/close during writers.
+  - Immutable265/264/product51/SDK and all UNKNOWN, exact new namespace and original caps; no native edits or production activation.
 - Planned Scope:
-  - Required Now: Focused two-creator native source/build and exact owned-trial SD/ID removal before positive baseline.
-  - Deferred: Actual266/independent1376v11+SD reader/wholegraph, write-flush-close faults/crash/initializer/fullclients/CI and remaining MBs.
-  - What READY Will Cover: Twelve private native inputs/one builder/two docs, source/build prerequisite only.
+  - Required Now: Actual original two-creator outcomes/direct1376v11 and112SD independent decode, original native/pin/guard closure.
+  - Deferred: Write-flush-close faults/rollback/crash/initializer/runtime/IPC/fullclients/CI and remaining MBs.
+  - What READY Will Cover: Two private QA sources/two docs, finite actual creator component only.
 - Options Considered:
-  - Separate writer objects share stable written state/receipt/image; direct creator race before baseline avoids copying closed parent authority. Post-close exact originalID/SD and owned deletion restore only absence, never ACLs.
+  - Reuse current264 original process/runtime and exact265 binaries, explicit1000-positive prefix plus376tail/SD parser; no altered binary or projected read-race wire.
 - Decision:
-  - Chosen option: Six original event/two thread contention, one creator0/one183, winner commit/readback, own trialID and two durably captured exact SD observations before once disposition/absence; baseline then creates its own release normally.
-  - Decision reason: Tests the actual exclusive-create/write boundary with unchanged product and explicit ownership; raw SD evidence prevents the historical256 diagnosis gap.
-  - Rejected options: Sequential collision relabeling, shared mutable writer or result, parent close/overwrite/ACL restoration, unknown output cleanup, binary cap increase or old-cohort reuse.
-  - Unverified items: Actual creator statuses/OS cleanup/1376proof until266; exact image size until build; arbitrary stalls/concurrent external System/crash/fault/full product remain open.
+  - Chosen option: Fresh t265-store UUID, direct strict1376v11 profiles/snapshots/cleanup/trialID plus two complete target-SID/ID/SHA/rawSD records, wholegraph before54pins.
+  - Decision reason: Actual create/write/deletion behavior is independently reviewed while existing mature resource ownership and product inputs remain unchanged.
+  - Rejected options: Sequential collision as concurrency, oldwire projection/archive fabrication, ID nonreuse/CAS claims, unknown cleanup or larger bounds.
+  - Unverified items: Every new actual target outcome; arbitrary stalls/fairness/stress/fault/security/initializer/fullclient remain open.
   - Decision adequacy:
-    - Alternatives checked: Verify inspected storage_release.cpp create/commit/context/close, state/receipt/image record implementations,255 live image write placement and263 original event/wait/cancel ownership plus264 actual evidence.
-    - Why selected path is better under current constraints: Small focused fixture reuses mature positive baseline and native owner pattern, no product hook/framework/new transport/permission fallback.
-    - Not-proven-optimal boundary: Controlled two-thread fixture is not fairness/stress/production initialization; exact own-post check is not hostileSystem atomic CAS or fileID nonreuse/rollback proof.
+    - Alternatives checked: Verify inspected final265create/private row/parent/event/SD-ID/once deletion/actor and build receipt, current264 actual proof/resource/source context.
+    - Why selected path is better under current constraints: No native/runtime/toolchain change; a small explicit evidence reader tests the exact built path without added product framework.
+    - Not-proven-optimal boundary: QA seed/OS SID metadata trust and finite two-thread component do not establish production initialization, rollback freshness or a privileged CAS.
 - Verification Plan:
-  - source-only: Exact12/native51/product26/history, strict pinned build/caps/imports/1376v11/376tail/112SD layout, thread-parent/ID/SD/no-retry/no-write-before-known guards, diff/secrets.
-  - fixture-only: Deferred266 actual creator0/183/commit/canonical match/ID+rawSD/known deletion/absence/original native wholegraph/pins/guards, never substituted by source/model.
-- Required User Input: none; authorized sequential MB4 and GitHub push.
+  - source-only: Frozen12/native51/product26/current7/runtime34/history, profiles/order/SDheader/relative structure/digests/bounds/ID/equality models, no secrets/diff/caps/original ordering.
+  - fixture-only: Actual0/183/commit/canonical binding, originalID+strict same rawSD/disposition/absence and complete nativeSCMchildJobs54pins82guards/exactabsence, or bounded preservedUNKNOWN.
+- Required User Input: none; approved isolated host/GitHub push context remains.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279671,7 +1279672,10 @@ MB4/REQ256 deferred actual concurrent release admission, source/build prerequisi
 Actual REQ258 synchronized existing-release admission using exact immutable263 final1z49h8fd images/task263-race-build.json and accepted current262 process/runtime context. New t263-store UUID/service263/protectedQA263; all12native/product51 hashes/current7/Python34 exact before target, absence/SID/SHA preflight and durable calling0 before go. Independent direct1288/v10 decoder preserves unchanged1000-byte positive/image/independent-child/14denial prefix checks except declared namespace/version. Decode two22-word rows in either order with exact one open0/verify0/read_verified/full-record-match/SD2/free2/read2/crypto1/free1/handles2 and one open32/nativec0000043/refused/no-record/SD1/free1/read0/crypto0/handles1. Both primarySystem/no-write/known close; exact runtime12/coord16 fields include two original threads, ready2/start1/attempt2/release1, actual waits/exits0/eight handle closes before parent and original Runtime closure. Ready/done race tail must be byte-identical; independently download ready.bin/done.bin and compare exact bytes to actor frames. Focused fixture has no damage input/SD archives; historical262 twentycase/leaf evidence remains frozen and is not claimed rerun. Read failed.bin only for bounded diagnosis if failure, never as acceptance. Keep11staged files/54pins/82guards, original1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait/finalcheck contract. No arbitrary synchronous-call stall guarantee or scheduler fairness/same-cycle claim. Original service/SCM/thread/process/independent child/outer Jobs retire, raw kernel totals reconcile original tracked members and zeroactive, native data verified before54pin-close pairs/exactabsence/guards. Unknown retains originals/namespace without savedPID adoption/retry/rebind/cleanup. No native/SDK/product/runtime install/network/production initializer/fullclient/security/remoteCI claim; concurrentcreate/mutation/fault/crash and remaining MBs stay open.
 
 MB4 deferred actual concurrent release create, source/build prerequisite only. New focused255-positive baseline/newservice265/t265-store/protectedQA265 with backup principal, product51/SDK/accepted263264 untouched. Two separate StorageRelease writer owners/original native threads borrow unchanged live written state/receipt and admitted image parents; inspected const getters/local metadata are read-only and parents cannot close during children. Reuse six original unnamed ready/start/attempt/release events and one5000ms wait/finalcheck deadline: both first create attempts precede owner release, exactly one create0 and one collision183/nativec0000035 in either order. Winner commit performs actual System DPAPI/one write/flush/readback/full typed parent-image-ownID record match; loser zeroIO/crypto. Separate22word rows require winner written_verified/crypto2free2/SD4free4/handles2 and loser refused/SD3free3/handle1, all noThread/primarySystem/knownclose. Original thread waits/exits0/two thread-six event closes precede any QA file removal; parents stay live for the subsequent unchanged positive baseline. Two parent snapshots6words each require outcomes3/3,image-present/context-match1/1,close/free sums0/0. Before baseline release creation, QA opens only its fresh trial leaf relative to the original parent, matches observed original winnerID, captures exact own-post SD, opens an independent delete HANDLE, matches sameID/strictSD and byte-exact own-post SD again before one disposition. Close originals once, observe exact2/nativec0000034/null absence; no ACL repair/restore/hostileSystem CAS or global ID nonreuse claim. Every SD/API/object/control result and safe self-relative raw bytes/SHA are flushed before policy assertions to separate creation-sd.bin <=65536; two112byte headers14DWORD+ID24+SHA32, ordered10metadata/20predelete, each rawSD<=8192/writes<=4096. Native outputs preowned, no dereference on uncertain API pointer, two LocalFree calls and archive close explicit; unknown retains parent/namespace and blocks ordinary proof/SCM. Append376-byte tail to1000 positive prefix for1376/version11: writer rows44DWORD, parent12, coordinator16, cleanup16 and original trialID24. No trialID uniqueness against a later recreated baseline is assumed. Strict pinned MSVC/SDK/C++20/staticCRT/W4WX/fiveQA-onlyO1/original262144image cap and complete owner preallocation remain. Source/build only; actual writer race/SD archive/strict independent reader/wholegraph next266. Accepted264 reader race and26220case/leaf stay historical, not falsely rerun. No remote activation/runtime/network/product change; write/flush/close faults/rollback/crash/initializer/fullclients/CI remain open.
+
+Actual REQ259 exclusive creator race with immutable265 finalr8a3orjc images/task265-create-build.json and accepted current264 process/runtime context. New t265-store UUID/service265/protectedQA265 only; frozen12/native51/compiled26/current7/Python34 before target, absence/SID/SHA preflight and durable calling0/go. Direct1376/v11 decoder preserves1000 positive/image/14denial/independent-child prefix. Two22word creator rows in either order require exactly one0/commit0/written_verified/full record/crypto2free2/SD4free4/handles2/write-flush and one183/nativec0000035/refused/no-record/noIO/SD3free3/handle1. Winner cipher independently bounded1..16384/written24+cipher, not assumed equal later baseline. Parent12 exact snapshots(3,3,1,1,0,0) twice; original coord16 ready2/start1/attempt2/release1/threadwait-exit0/eight closes/liveness before owned trial removal. Decode cleanup16 and trialID24, exact same tail ready/done and exact1376 binary file readbacks. Independently decode creation-sd.bin <=65536: exactly two112byte14DWORD+ID24+SHA32 headers magic4d504353/v1/stages10,20; status/object0/known-pointer-valid-relative-control/revision/profile/reserved0, rawSD<=8192, SHA/actual target serviceSID, exact SYSTEM owner/group/allow ACL and unchanged ownpost bytes. Both recorded IDs equal native trialID; derive events/byte/writes from actual framing and compare cleanup counters. No global trialID inequality against recreated baseline, no restore/CAS/rollback claim. Source-only models cannot replace actual native creator/commit/SD/deletion/absence; failure readback preserves bounded failed.bin/archive/unknown, never retries or adopts original IDs/PIDs. Historical264reader and26220case/leaf remain unchanged and not rerun. Maintain11files/54pins/82guards/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait-finalcheck, no arbitrary OS stall/fairness/stress guarantee. Full original SCM/service/thread/process/independentchild/outerJobs/native resources retire before54pin pairs/exactabsence/guards. No native/SDK/product/runtime install/network/production initializer/fullclient/security/CI claim; write/flush/close faults/rollback/crash/initializer/remaining MBs stay open.
 ## Implementation Plan
+
 
 
 
@@ -1339190,3 +1339194,28 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact frozen inputs/strict build/once-owner/thread-parent/ID+SD/archive guards and diff.
 - fixture-only: Deferred266, no synthetic/source substitution.
+
+### TASK-266: Verify actual synchronized release creation
+Covers: REQ-259
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task266_system_create.py
+- .idea-to-code/continuous-hardening/artifacts/task266_release_codec.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Actual REQ259 exclusive creator race with immutable265 finalr8a3orjc images/task265-create-build.json and accepted current264 process/runtime context. New t265-store UUID/service265/protectedQA265 only; frozen12/native51/compiled26/current7/Python34 before target, absence/SID/SHA preflight and durable calling0/go. Direct1376/v11 decoder preserves1000 positive/image/14denial/independent-child prefix. Two22word creator rows in either order require exactly one0/commit0/written_verified/full record/crypto2free2/SD4free4/handles2/write-flush and one183/nativec0000035/refused/no-record/noIO/SD3free3/handle1. Winner cipher independently bounded1..16384/written24+cipher, not assumed equal later baseline. Parent12 exact snapshots(3,3,1,1,0,0) twice; original coord16 ready2/start1/attempt2/release1/threadwait-exit0/eight closes/liveness before owned trial removal. Decode cleanup16 and trialID24, exact same tail ready/done and exact1376 binary file readbacks. Independently decode creation-sd.bin <=65536: exactly two112byte14DWORD+ID24+SHA32 headers magic4d504353/v1/stages10,20; status/object0/known-pointer-valid-relative-control/revision/profile/reserved0, rawSD<=8192, SHA/actual target serviceSID, exact SYSTEM owner/group/allow ACL and unchanged ownpost bytes. Both recorded IDs equal native trialID; derive events/byte/writes from actual framing and compare cleanup counters. No global trialID inequality against recreated baseline, no restore/CAS/rollback claim. Source-only models cannot replace actual native creator/commit/SD/deletion/absence; failure readback preserves bounded failed.bin/archive/unknown, never retries or adopts original IDs/PIDs. Historical264reader and26220case/leaf remain unchanged and not rerun. Maintain11files/54pins/82guards/1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait-finalcheck, no arbitrary OS stall/fairness/stress guarantee. Full original SCM/service/thread/process/independentchild/outerJobs/native resources retire before54pin pairs/exactabsence/guards. No native/SDK/product/runtime install/network/production initializer/fullclient/security/CI claim; write/flush/close faults/rollback/crash/initializer/remaining MBs stay open.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected final265actual writer/parent/SD-ID cleanup/actor/finalreceipt and264 original native process/pin/guard/framing context.
+- Assumption Handling: Verify no trialID uniqueness after deletion, cipher equivalence, privileged CAS or source deadline duration claim. Actual all outcomes need target evidence; historical264/262 not rerun.
+- Scope Boundary: Verify TASK-266 REQ-259 four private QA/docs paths only; no265/native51/SDK/264/UNKNOWN edits, exact newservice265/image/stage, no production/runtime/network activation.
+- Real Path / Mock Policy: Test actual original creator threads/DPAPI/ID/SD/deletion/SCM path; independent models are codec counterexamples only and cannot satisfy actual acceptance.
+- Regression Surface: Verify inspected artifacts/task265-storage-wire.h and task265-service-actor.c exact1000-prefix/1376v11/22word profiles/112SD header; Test python build/task266-plan/model_codec.py -v and actual new System fixture. Preserve positive/image/14denial/child checks, targetSID/ID/SHA/ownpost equality, exact54pins82guards and original caps.
+- Security/Safety Notes: Verify calling0 beforego/raw close beforeparse/targetSID+rawSDhash+ownpostID equality and all original nativeSCMchildJobs before pins; uncertain outputs retain original context/no retry/PID adoption/cleanup.
+- Shortcut Risk Check: Verify no oldwire reinterpretation/default-zero/count or oracle relaxation/fakeSDrestore/archive/IDnonreuse/duration/security claim or hidden execution failure.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract, actual original API/byte provenance and disclosed limits. Obvious better alternative is immutable265/current264 lifecycle with explicit direct decoder.
+Done Criteria:
+- Actual native creator/full prefix/SD-ID cleanup/fullgraph54pins82guards pass or bounded preserved partialUNKNOWN; reviewed checkpoint/push.
+Planned Verification:
+- source-only: Frozen inputs/direct codec profiles/SD-ID-SHA-order-bounds negatives/namespace/caps/diff/secrets.
+- fixture-only: Actual native0/183/commit/ownedSD-ID deletion/SCMchildJobs/pins/guards without substitution.
