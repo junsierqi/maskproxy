@@ -2119,3 +2119,56 @@ rows, verify both physical attempt phases and original service/process/thread/
 child/Job/pin/guard retirement in a fresh cohort. Controlled two-thread contention
 does not establish same-cycle execution, fairness, create races or stress capacity.
 All old failures/UNKNOWN, trusted-seed limits and fault/full-client gates persist.
+
+## TASK264 actual synchronized existing-release admission
+
+Fresh backup cohort53830d4715c2 accepts the finite REQ258 existing-release race
+using exact263 final1z49h8fd images and current262 runtime/process context.
+Two original native threads own separate Release objects and borrow one unchanged
+Runtime. Both ready and both first-attempt events are observed before file-owner
+release. Row0 opens0/verifies0/read_verified and matches the complete original
+binding; row1 returns sharing32/native0xc0000043 with no record/data reads/crypto.
+The decoder accepts either physical winner order, requiring exactly one of each.
+Both rows retain primary-SYSTEM/no-write/known-close/error0 facts. Winner has two
+SD queries/frees, two data reads, one crypto/free and two handle closes; loser has
+one SD query/free and one handle close. Observed winner ciphertext count is582.
+
+The exact72-word tail reports two original thread waits/exits0, two thread and six
+event HANDLE closes before parent Runtime close. Parent reports descriptor3/free3,
+zero token closes and state/receipt crypto/free/file-close1 each, outcome closed.
+Ready and done1288-byte/version10 files match the actor's hex frames exactly;
+the race tail is byte-identical across both phases. Independent raw5881-byte/four
+frame review retains the original positive/image/14-denial/independent-child checks.
+No damage-input or SD archive is expected or fabricated by this focused fixture;
+historical262 twentycase/leaf coverage remains unchanged and is not claimed rerun.
+
+Original service50/process/thread/SCM retirement and deletion are known, actor0
+and OS SID query0 outer Jobs retire naturally. Each original raw48-byte Job query
+returns1/error0, total2 matching leader plus one tracked member, active0/terminated0.
+Original handle/port/member/stream/allocation close and native proof decoding
+precede all54 explicit pin-close pairs. All five original coordinators exit0 with
+closed channels; the original local coordinator exits0/streams closed. No active
+acceptance test is left unobserved. Service/fixed/protected image absence is checked
+again, and all82 historical hashes match four guard maps.
+
+The131-event/48582-byte log/result and both native proof files are independently
+downloaded and checked. Payload524540 stays below1MiB; minimum freeC13672714240
+exceeds256MiB. Original15s/16384-byte actor output,5s process,40s outer and131072
+framing caps remain. Native5000ms wait/finalcheck is source-enforced; there is no
+claim of arbitrary synchronous-call preemption or separately measured race duration.
+The controlled contention window does not establish same-cycle execution, fairness,
+stress capacity or concurrent create behavior.
+
+Five source-only codec model tests pass, including492 fixed-word mutations, both
+winner orders, no/double winner, changed physical row order across phases, malformed
+frames and corrupt/missing independent files. Independent mutations of downloaded
+actual evidence reject535 counterexamples; for semantic mutations the supplied
+proof files are changed with the wire, so mere readback mismatch cannot explain
+their rejection. Exact final12/product51/compiled26/current7/runtime34, old262,
+Desktop baseline, Ruff/format and same-agent original-graph review pass. The fresh
+actual cohort succeeds on its first run; new audit uses explicit REQ258 labeling.
+
+Concurrent create, write/flush/close faults, rollback/crash/initializer/runtime/IPC,
+packaging/fullclients and remote CI remain open. This is finite component evidence,
+not production bootstrap/security approval. All old failures and primary/64fd/older
+UNKNOWN scopes remain protected without adoption, retry or cleanup.

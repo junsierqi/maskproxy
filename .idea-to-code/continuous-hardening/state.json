@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-17T05:37:16+00:00",
+  "updated_at_utc": "2026-12-17T05:53:31+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1278-20261217052332",
-  "exploration_output_plan_revision": 1278,
-  "exploration_output_at_utc": "2026-12-17T05:23:32+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1281-20261217054051",
+  "exploration_output_plan_revision": 1281,
+  "exploration_output_at_utc": "2026-12-17T05:40:51+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1278-20261217052332",
-  "ready_task_output_plan_revision": 1278,
-  "ready_task_output_at_utc": "2026-12-17T05:23:32+00:00",
-  "current_focus": "Synchronized release source built; actual264 contention and wholegraph next",
-  "next_gate": "REQ258 partial until fresh actual two-owner release contention and wholegraph",
+  "ready_task_output_id": "continuous-hardening-r1281-20261217054051",
+  "ready_task_output_plan_revision": 1281,
+  "ready_task_output_at_utc": "2026-12-17T05:40:51+00:00",
+  "current_focus": "Actual existing-release contention accepted; concurrent-create exploration next",
+  "next_gate": "REQ258 finite existing-release race accepted; concurrentcreate and remaining MB4 gates open",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3165,6 +3165,18 @@
       "covers": [
         "REQ-258"
       ]
+    },
+    {
+      "name": "TASK264 actual synchronized existing-release admission accepted",
+      "timestamp_utc": "2026-12-17T05:53:31+00:00",
+      "event_sequence": 4604,
+      "delivered": "Two private explicitv10 QA sources/two docs and actual two-original-thread release contention/record/ownership evidence with independently matched native proof files",
+      "verified": "fixture-only53830d4715c2 ready2/attempt2beforerelease, exactone0/fullrecord andone32/c0000043/noIO, twothread/sixeventcloses before sharedRuntimeclose. All72facts/exact1288v10ready-done/raw5881/131events48582bytes/result independently checked. Native service50/SCM/child and two outerJobs total2active0terminated0 retire before54pinpairs;fiveRPCs0/closed/local0/82guards/exactabsence/originalcaps. source-only five models/535actualreceiptnegatives/Ruff/final12/product26/native51/current7/runtime34/old262 exact. Historical20cases/leaf notrerun/allUNKNOWN preserved; finitecomponent only.",
+      "next": "Commit and authorized push this accepted component checkpoint. Next inspect the already documented concurrent-create obligation: separate writer owners must share only stable live written state/receipt and admitted image parents, one exclusive creator/one collision, winner actual commit/readback and all original child/thread/native closures. Any QA-only removal before the baseline must use exact observed original ID/own-postSD and known closes, with no repair/restore/CAS claim; choose the smallest safe focused source/build before actual acceptance. Preserve all accepted263264/product51/SDK and oldUNKNOWN, original caps and no source or wire shortcuts. Continue scoped write/flush/close fault/recovery/initializer/fullclient/master backlog after real create evidence.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-258"
+      ]
     }
   ],
   "blocks": [
@@ -4970,8 +4982,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1278,
-  "event_sequence": 4591,
+  "plan_revision": 1281,
+  "event_sequence": 4605,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -8728,6 +8740,16 @@
           "REQ-258"
         ],
         "plan_revision": 1278
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:40:49+00:00",
+        "event_sequence": 4594,
+        "role": "planner",
+        "evidence": "Planned TASK-264 REQ-258 requirements/acceptance matrix and actual dedicated race source scope after accepted263 source/build. Inspected worker/native event/original thread and shared parent lifetime, actor72word exact/equality and finalimages, current262 execution. Four QA/docs files only; exact1288v10/1000prefix+72tail/ready-done actual files, either valid winner order and no fake20case/SD archives. Source/model separate from actual two native owners and fullgraph54pins82guards. Same-agent/no separate supervisor; oldUNKNOWN/caps/historical evidence intact, actual outcomes and broader create/fault/fullproduct unverified.",
+        "covers": [
+          "REQ-258"
+        ],
+        "plan_revision": 1281
       }
     ],
     "implementer": [
@@ -11613,6 +11635,16 @@
           "REQ-258"
         ],
         "plan_revision": 1278
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:53:29+00:00",
+        "event_sequence": 4601,
+        "role": "implementer",
+        "evidence": "Implemented TASK-264 REQ-258 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1281-20261217054051 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1281-20261217054130. Exact immutable2631z49h8fd/current262 context/newt263-store UUID. Direct1288/v10 reader retains1000prefix and strict22wordtwo rows/runtime12/coord16/eitherorder/exacttail equality, actual ready/done files matched to rawframes; no fake20case/SD archives. ExplicitREQ258audit key and fixedfilename, final12/product51/current7 hashes, original54pins82guards/allcaps. No native/SDK/policy/oldcontext edit.",
+        "covers": [
+          "REQ-258"
+        ],
+        "plan_revision": 1281
       }
     ],
     "validator": [
@@ -14287,6 +14319,16 @@
           "REQ-258"
         ],
         "plan_revision": 1278
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:53:29+00:00",
+        "event_sequence": 4602,
+        "role": "validator",
+        "evidence": "Validated TASK-264 REQ-258 fixture-only fresh53830d4715c2: two original native threads ready2/start1/attempt2/release1, row0open0/verify0/fulloriginalrecord/read_verified/SD2free2/read2/crypto1free1/handles2 and row1sharing32/nativec0000043/no-record/noIO/SD1free1/handle1. Both primarySystem/no-write/knownclosed; original threadwaits/exits0/twothread+sixe Eventcloses before Runtime descriptor3free3/state-receipt crypto/free/close1 each/outcomeclosed. Exact1288v10 ready/done files and identical72wordtail/raw5881/fourframes/131events48582bytes/result independent readback. Native SCM/service50/thread/process/independentchild and actor0/showsid0 Jobs raw48total2/active0/terminated0 matchingtracked1 retire before54pinpairs. FiveRPCs0/channelclosed/localNode0/stdio closed,82guards/exactabsence;payload524540/minfree13672714240/originalcaps. source-only five models/492word mutations/535actualsemantic-file-frame negatives/Ruff/format/final12/product26/native51/current7/runtime34/old262/Desktop exact. Historical20caseleaf notrerun, oldUNKNOWN preserved; no fairness/create/fullproduct/CI claim.",
+        "covers": [
+          "REQ-258"
+        ],
+        "plan_revision": 1281
       }
     ],
     "reviewer": [
@@ -16951,6 +16993,16 @@
           "REQ-258"
         ],
         "plan_revision": 1278
+      },
+      {
+        "timestamp_utc": "2026-12-17T05:53:30+00:00",
+        "event_sequence": 4603,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-264 REQ-258 Implementation Quality Contract in same-agent review. User-intent fit: actual synchronized existing-only admission closes the explicitly deferred scoped race component, with no product feature/permission change. Two independent mutable Release owners share only one stable live parent; original barriers hold success until both attempts, full canonical record and exact0/32/native/stat/close profiles prove measured contention rather than prior sequential collision. Original thread/event8closes before parent, independentchild/SCM/wholeJobs before54pins and82guards/exactabsence are explicit actual evidence. Either row order permitted but unchanged physical rows required across life. Obvious better alternative: immutable263/current262 context plus a small dedicated direct decoder avoids another native implementation/runtime or oldwire/archive fabrication. Semantic negative proof-file bytes track wire mutations, so535 refusals include real decoder constraints. Source/models/build separate from actual; controlled contention not same-cycle/fairness/stress/create proof. Arbitrary OS-call stalls, seed trust, fault/crash/initializer/runtime/IPC/fullclient/CI and oldUNKNOWN remain explicit.",
+        "covers": [
+          "REQ-258"
+        ],
+        "plan_revision": 1281
       }
     ],
     "closer": []
@@ -16958,22 +17010,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4581,
+  "exploration_output_event_sequence": 4595,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4582,
+  "ready_task_output_event_sequence": 4596,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1212-20261216181201",
-      "timestamp_utc": "2026-12-16T18:12:01+00:00",
-      "plan_revision": 1212,
-      "event_sequence": 4326,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-248"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1217-20261216183202",
       "timestamp_utc": "2026-12-16T18:32:02+00:00",
@@ -17182,15 +17223,26 @@
         "TASK-263"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1281-20261217054051",
+      "timestamp_utc": "2026-12-17T05:40:51+00:00",
+      "plan_revision": 1281,
+      "event_sequence": 4596,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-264"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-263",
-  "current_task_entered_at_utc": "2026-12-17T05:23:34+00:00",
-  "current_task_event_sequence": 4583,
-  "current_task_ready_output_id": "continuous-hardening-r1278-20261217052332",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-17T05:37:16+00:00",
-  "current_task_closure_event_sequence": 4591,
+  "current_task_id": "TASK-264",
+  "current_task_entered_at_utc": "2026-12-17T05:40:53+00:00",
+  "current_task_event_sequence": 4597,
+  "current_task_ready_output_id": "continuous-hardening-r1281-20261217054051",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-17T05:53:31+00:00",
+  "current_task_closure_event_sequence": 4605,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -19861,34 +19913,33 @@
       "event_sequence": 4591,
       "entry_event_sequence": 4583,
       "ready_task_output_id": "continuous-hardening-r1278-20261217052332"
+    },
+    {
+      "task_id": "TASK-264",
+      "status": "verified",
+      "reason": "checkpoint TASK264 actual synchronized existing-release admission accepted: Two private explicitv10 QA sources/two docs and actual two-original-thread release contention/record/ownership evidence with independently matched native proof files",
+      "next": "Commit and authorized push this accepted component checkpoint. Next inspect the already documented concurrent-create obligation: separate writer owners must share only stable live written state/receipt and admitted image parents, one exclusive creator/one collision, winner actual commit/readback and all original child/thread/native closures. Any QA-only removal before the baseline must use exact observed original ID/own-postSD and known closes, with no repair/restore/CAS claim; choose the smallest safe focused source/build before actual acceptance. Preserve all accepted263264/product51/SDK and oldUNKNOWN, original caps and no source or wire shortcuts. Continue scoped write/flush/close fault/recovery/initializer/fullclient/master backlog after real create evidence.",
+      "timestamp_utc": "2026-12-17T05:53:31+00:00",
+      "event_sequence": 4605,
+      "entry_event_sequence": 4597,
+      "ready_task_output_id": "continuous-hardening-r1281-20261217054051"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1278-20261217052416",
-  "pre_edit_plan_revision": 1278,
-  "pre_edit_at_utc": "2026-12-17T05:24:16+00:00",
-  "pre_edit_event_sequence": 4586,
-  "pre_edit_task_id": "TASK-263",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1281-20261217054130",
+  "pre_edit_plan_revision": 1281,
+  "pre_edit_at_utc": "2026-12-17T05:41:30+00:00",
+  "pre_edit_event_sequence": 4600,
+  "pre_edit_task_id": "TASK-264",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task263-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task263-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task263-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task263-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task263-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task263-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task263-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task263-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task263-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task263-release-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task263-release-race.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task263-release-race.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task263_release_race.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task264_system_race.py",
+    ".idea-to-code/continuous-hardening/artifacts/task264_release_codec.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1278-20261217052332",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1278-20261217052332",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1281-20261217054051",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1281-20261217054051",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -29035,6 +29086,23 @@
       "plan_revision": 1278,
       "event_sequence": 4586,
       "at_utc": "2026-12-17T05:24:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1281-20261217054130",
+      "task_id": "TASK-264",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task264_system_race.py",
+        ".idea-to-code/continuous-hardening/artifacts/task264_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1281-20261217054051",
+      "exploration_output_id": "continuous-hardening-explore-r1281-20261217054051",
+      "visible_output_id": "continuous-hardening-visible-r1281-20261217054128",
+      "plan_revision": 1281,
+      "event_sequence": 4600,
+      "at_utc": "2026-12-17T05:41:30+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -37733,6 +37801,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1278-20261217052332",
       "event_sequence": 4585,
       "acquired_at_utc": "2026-12-17T05:24:15+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1281-20261217054129",
+      "owner": "agent",
+      "task_id": "TASK-264",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task264_system_race.py",
+        ".idea-to-code/continuous-hardening/artifacts/task264_release_codec.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1281,
+      "ready_task_output_id": "continuous-hardening-r1281-20261217054051",
+      "exploration_output_id": "continuous-hardening-explore-r1281-20261217054051",
+      "event_sequence": 4599,
+      "acquired_at_utc": "2026-12-17T05:41:29+00:00"
     }
   ],
   "delegation_records": [
@@ -39681,6 +39765,16 @@
       "plan_revision": 1274,
       "event_sequence": 4578,
       "recorded_at_utc": "2026-12-17T05:23:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1278-20261217054043",
+      "classification": "new-related-scope",
+      "summary": "TASK264 actual synchronized original release-owner contention",
+      "rationale": "263 source/build accepted; no actual race outcomes yet. Read exact worker/event/currentRuntime lifetime, native actor72word checks/same-tail and final images, plus current262 original runtime/Job/pin framing. Direct focused1288 proof needs its own codec; old20case/SD archive contracts cannot be projected onto it.",
+      "action": "Actual REQ258 synchronized existing-release admission using exact immutable263 final1z49h8fd images/task263-race-build.json and accepted current262 process/runtime context. New t263-store UUID/service263/protectedQA263; all12native/product51 hashes/current7/Python34 exact before target, absence/SID/SHA preflight and durable calling0 before go. Independent direct1288/v10 decoder preserves unchanged1000-byte positive/image/independent-child/14denial prefix checks except declared namespace/version. Decode two22-word rows in either order with exact one open0/verify0/read_verified/full-record-match/SD2/free2/read2/crypto1/free1/handles2 and one open32/nativec0000043/refused/no-record/SD1/free1/read0/crypto0/handles1. Both primarySystem/no-write/known close; exact runtime12/coord16 fields include two original threads, ready2/start1/attempt2/release1, actual waits/exits0/eight handle closes before parent and original Runtime closure. Ready/done race tail must be byte-identical; independently download ready.bin/done.bin and compare exact bytes to actor frames. Focused fixture has no damage input/SD archives; historical262 twentycase/leaf evidence remains frozen and is not claimed rerun. Read failed.bin only for bounded diagnosis if failure, never as acceptance. Keep11staged files/54pins/82guards, original1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait/finalcheck contract. No arbitrary synchronous-call stall guarantee or scheduler fairness/same-cycle claim. Original service/SCM/thread/process/independent child/outer Jobs retire, raw kernel totals reconcile original tracked members and zeroactive, native data verified before54pin-close pairs/exactabsence/guards. Unknown retains originals/namespace without savedPID adoption/retry/rebind/cleanup. No native/SDK/product/runtime install/network/production initializer/fullclient/security/remoteCI claim; concurrentcreate/mutation/fault/crash and remaining MBs stay open.",
+      "plan_revision": 1278,
+      "event_sequence": 4592,
+      "recorded_at_utc": "2026-12-17T05:40:43+00:00"
     }
   ],
   "scope_override_records": [
@@ -40596,7 +40690,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1278-20261217052414",
+  "visible_output_id": "continuous-hardening-visible-r1281-20261217054128",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -44881,6 +44975,20 @@
       "at_utc": "2026-12-17T05:24:14+00:00",
       "assistant_body_sha256": "bd310ca07ca53edb80692c8b3384285fc77c88a4a46d6b8ba7adcc1ac4d6aac2",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1281-20261217054128",
+      "task_id": "TASK-264",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1281-20261217054051",
+      "exploration_output_id": "continuous-hardening-explore-r1281-20261217054051",
+      "plan_revision": 1281,
+      "event_sequence": 4598,
+      "at_utc": "2026-12-17T05:41:28+00:00",
+      "assistant_body_sha256": "5a276cbb54820a83d632d488ab010acc841b05b638b6945c159731095bdb6c78",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -45188,9 +45296,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-17T05:23:29+00:00",
-  "master_backlog_plan_revision": 1278,
-  "master_backlog_event_sequence": 4579,
+  "master_backlog_synced_at_utc": "2026-12-17T05:40:48+00:00",
+  "master_backlog_plan_revision": 1281,
+  "master_backlog_event_sequence": 4593,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -48580,6 +48688,28 @@
         "REQ-258"
       ],
       "plan_revision": 1278
+    },
+    {
+      "timestamp_utc": "2026-12-17T05:40:43+00:00",
+      "id": "D-264-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Actual REQ258 synchronized existing-release admission using exact immutable263 final1z49h8fd images/task263-race-build.json and accepted current262 process/runtime context. New t263-store UUID/service263/protectedQA263; all12native/product51 hashes/current7/Python34 exact before target, absence/SID/SHA preflight and durable calling0 before go. Independent direct1288/v10 decoder preserves unchanged1000-byte positive/image/independent-child/14denial prefix checks except declared namespace/version. Decode two22-word rows in either order with exact one open0/verify0/read_verified/full-record-match/SD2/free2/read2/crypto1/free1/handles2 and one open32/nativec0000043/refused/no-record/SD1/free1/read0/crypto0/handles1. Both primarySystem/no-write/known close; exact runtime12/coord16 fields include two original threads, ready2/start1/attempt2/release1, actual waits/exits0/eight handle closes before parent and original Runtime closure. Ready/done race tail must be byte-identical; independently download ready.bin/done.bin and compare exact bytes to actor frames. Focused fixture has no damage input/SD archives; historical262 twentycase/leaf evidence remains frozen and is not claimed rerun. Read failed.bin only for bounded diagnosis if failure, never as acceptance. Keep11staged files/54pins/82guards, original1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait/finalcheck contract. No arbitrary synchronous-call stall guarantee or scheduler fairness/same-cycle claim. Original service/SCM/thread/process/independent child/outer Jobs retire, raw kernel totals reconcile original tracked members and zeroactive, native data verified before54pin-close pairs/exactabsence/guards. Unknown retains originals/namespace without savedPID adoption/retry/rebind/cleanup. No native/SDK/product/runtime install/network/production initializer/fullclient/security/remoteCI claim; concurrentcreate/mutation/fault/crash and remaining MBs stay open. Preserve first263 cap failure and both successful263/older snapshots. Use new audit key req258_component_accepted and exact task264-system-race-audit.json before execution, avoiding frozen262 legacy-label ambiguity. The5000ms deadline is source-enforced waits/finalcheck, not independent wall-clock proof or arbitrary kernel-call preemption. Shared Runtime read-only subcalls were inspected; mutable Release owners remain separate, no concurrent parent close. Real contention requires both first attempts before owner release, not simultaneous CPU instructions.",
+      "covers": [
+        "REQ-258"
+      ],
+      "plan_revision": 1278
+    },
+    {
+      "timestamp_utc": "2026-12-17T05:53:28+00:00",
+      "id": "I-264-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Learning: use a dedicated direct1288/v10 reader for the focused positive/race fixture; historical26220case/SD/leaf checks remain historical instead of fake archives or projected wires. Strict either-order winner profiles and same physical tail across ready/done avoid scheduler assumptions. For downloaded semantic mutation tests, update associated proof-file bytes with wire bytes so readback mismatch alone cannot count as semantic rejection; actual535 negatives include every72tailword in bothphases. New exact audit filename/REQ258 key before execution avoids earlier legacy metadata ambiguity. Fresh actual succeeds first run; no useful new installed skill-rule change identified.",
+      "covers": [
+        "REQ-258"
+      ],
+      "plan_revision": 1281
     }
   ],
   "pending_plan_update_sections": [],
@@ -49117,8 +49247,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "8beb264acca6d4ff018dc5c51915f550f64266bda931c39e94ce34cca34c93b0",
-  "ready_task_output_plan_fingerprint": "8beb264acca6d4ff018dc5c51915f550f64266bda931c39e94ce34cca34c93b0",
+  "exploration_output_plan_fingerprint": "58c0755b7711afdb24df45924cf3a201b5f4b70442c5b23485c6fafdf36dce62",
+  "ready_task_output_plan_fingerprint": "58c0755b7711afdb24df45924cf3a201b5f4b70442c5b23485c6fafdf36dce62",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

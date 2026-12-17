@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Synchronized release source built; actual264 contention and wholegraph next
-- Next gate: REQ258 partial until fresh actual two-owner release contention and wholegraph
+- Current focus: Actual existing-release contention accepted; concurrent-create exploration next
+- Next gate: REQ258 finite existing-release race accepted; concurrentcreate and remaining MB4 gates open
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-263 REQ-258 source/build prerequisite for actual synchronized existing-release admission, explicitly required subsequent race work. Read Runtime/getter metadata/lifetime and Release exclusive access/private state,255 existing-reader stats and262 image cap. Requirements/acceptance matrix/controlled exploration choose separate child owners with one stable parent, six original unnamed events/two original threads/all attempts before release/5s/no forced threads, exact72word tail and small255 baseline. Twelve native+builder+two docs; actual264/concurrentcreate/fullproduct remain unverified, same-agent/no independent supervisor. Preserve every old context/UNKNOWN/cap/product source. | REQ-258 |
-| Implementer | Implemented TASK-263 REQ-258 twelve private native inputs/separatebuilder/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1278-20261217052332 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1278-20261217052416. Focused immutable255 positive baseline/new263backup namespace and two independent Release owners sharing one stable Runtime. Six original unnamed events/two originalthreads/ready-start-attempt-release/aggregate5s deadline; all attempts precede release, winner full actual expected binding/loser32 noIO, original waits/exits and8native closes before parent. Preowned outputs/once close/cancel/unknown retention/proof-SCM guard. Explicit72word288tail/1288v10 and strict native actor profiles/equality. No product51/SDK/old255261262 edit or remote activation. | REQ-258 |
-| Validator | Validated TASK-263 REQ-258 source-only final task263-native-1z49h8fd config0/build0, pinnedMSVC14.36.32532/SDK22621/staticCRT/C++20/W4WX/fiveQA-onlyO1. Actor170496/storage249856 below262144, exact12inputs/product26copies/native51/executedbuilder/image/import hashes. C/C++ staticassert1288/tail288/worker88/offset1000; four inherited child/image modules normalized identifier/format exact, native actor retains old checks plus new row/runtime/coordinator and same-tail checks. Actual source has separate mutable children/stable parent, no forced threads/write/ACL changes, exact caller expected binding and original parent/thread/handle lifetime guards. Ruff/format19.1.5 pass. First compile0/cap319488 failure retained, no success receipt; linker data19800hex to8600hex proves layout effect. All originalbuild coordinators observed, limitedown-namespace peer snapshot0. fixture-only actual System contention/SCM/wholegraph notrun, next264 mandatory; historical262 cases are not claimed rerun. | REQ-258 |
-| Reviewer | Reviewed TASK-263 REQ-258 Implementation Quality Contract in same-agent review. User-intent fit: smallest concrete source prerequisite for already deferred real admission races, no new product feature. Obvious better alternative: independent Release owners borrow one stable Runtime and use small255 baseline rather than shared mutable child buffers, two-runtime earlier collisions or near-cap261 growth. Source getters inspected for unchanged parent/local metadata operations; no close until original threads exit and both child closes known. Event synchronization/original handle lifetime matches Microsoft wait/memory-ordering contracts; no guessed retirement, forcing/adoption or thread/event close while waiting. Exact one0/one32 profiles keep API/outcome/close evidence distinct; both attempts before release proves contention window, not CPU same-cycle/fairness/stress. Preowned heap State reduces static bytes without weakening checks; first failed cap evidence retained. Full native264 proof stillrequired; create races/mutation/fault/crash/initializer/runtime/IPC/fullclient/CI and all oldUNKNOWN remain open. | REQ-258 |
+| Planner | Planned TASK-264 REQ-258 requirements/acceptance matrix and actual dedicated race source scope after accepted263 source/build. Inspected worker/native event/original thread and shared parent lifetime, actor72word exact/equality and finalimages, current262 execution. Four QA/docs files only; exact1288v10/1000prefix+72tail/ready-done actual files, either valid winner order and no fake20case/SD archives. Source/model separate from actual two native owners and fullgraph54pins82guards. Same-agent/no separate supervisor; oldUNKNOWN/caps/historical evidence intact, actual outcomes and broader create/fault/fullproduct unverified. | REQ-258 |
+| Implementer | Implemented TASK-264 REQ-258 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1281-20261217054051 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1281-20261217054130. Exact immutable2631z49h8fd/current262 context/newt263-store UUID. Direct1288/v10 reader retains1000prefix and strict22wordtwo rows/runtime12/coord16/eitherorder/exacttail equality, actual ready/done files matched to rawframes; no fake20case/SD archives. ExplicitREQ258audit key and fixedfilename, final12/product51/current7 hashes, original54pins82guards/allcaps. No native/SDK/policy/oldcontext edit. | REQ-258 |
+| Validator | Validated TASK-264 REQ-258 fixture-only fresh53830d4715c2: two original native threads ready2/start1/attempt2/release1, row0open0/verify0/fulloriginalrecord/read_verified/SD2free2/read2/crypto1free1/handles2 and row1sharing32/nativec0000043/no-record/noIO/SD1free1/handle1. Both primarySystem/no-write/knownclosed; original threadwaits/exits0/twothread+sixe Eventcloses before Runtime descriptor3free3/state-receipt crypto/free/close1 each/outcomeclosed. Exact1288v10 ready/done files and identical72wordtail/raw5881/fourframes/131events48582bytes/result independent readback. Native SCM/service50/thread/process/independentchild and actor0/showsid0 Jobs raw48total2/active0/terminated0 matchingtracked1 retire before54pinpairs. FiveRPCs0/channelclosed/localNode0/stdio closed,82guards/exactabsence;payload524540/minfree13672714240/originalcaps. source-only five models/492word mutations/535actualsemantic-file-frame negatives/Ruff/format/final12/product26/native51/current7/runtime34/old262/Desktop exact. Historical20caseleaf notrerun, oldUNKNOWN preserved; no fairness/create/fullproduct/CI claim. | REQ-258 |
+| Reviewer | Reviewed TASK-264 REQ-258 Implementation Quality Contract in same-agent review. User-intent fit: actual synchronized existing-only admission closes the explicitly deferred scoped race component, with no product feature/permission change. Two independent mutable Release owners share only one stable live parent; original barriers hold success until both attempts, full canonical record and exact0/32/native/stat/close profiles prove measured contention rather than prior sequential collision. Original thread/event8closes before parent, independentchild/SCM/wholeJobs before54pins and82guards/exactabsence are explicit actual evidence. Either row order permitted but unchanged physical rows required across life. Obvious better alternative: immutable263/current262 context plus a small dedicated direct decoder avoids another native implementation/runtime or oldwire/archive fabrication. Semantic negative proof-file bytes track wire mutations, so535 refusals include real decoder constraints. Source/models/build separate from actual; controlled contention not same-cycle/fairness/stress/create proof. Arbitrary OS-call stalls, seed trust, fault/crash/initializer/runtime/IPC/fullclient/CI and oldUNKNOWN remain explicit. | REQ-258 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -24630,5 +24630,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T05:37:16+00:00 - checkpoint
 
 - Detail: TASK263 synchronized release admission source/build; actual race pending: Twelve private native QA inputs/separatebuilder/two docs, two independent original-thread release owners/stable parent and72word ownership tail; verified: source-only final1z49h8fd strict config0/build0 actor170496/storage249856 under262144; exact12inputs/product26/native51/builder/image/import/historical255261262/Desktop source. Static1288v10/288tail/88row/offset1000, stableparent/privatechildren/ready-start-attempt-release/5s/once outputs/originalwaits8closes/unknown gates and actor profiles/equality reviewed. Ruff/clang-format19.1.5 pass. First compiled cap319488 failure and PE evidence preserved; all originals observed/limitedownpeers0. No actual System race, REQ258 partial/allUNKNOWN protected.; gate: partial
+- Covers: REQ-258
+
+### 2026-12-17T05:40:43+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1278-20261217054043: new-related-scope TASK264 actual synchronized original release-owner contention
+
+### 2026-12-17T05:40:43+00:00 - record-D
+
+- Detail: D-264-1: Actual REQ258 synchronized existing-release admission using exact immutable263 final1z49h8fd images/task263-race-build.json and accepted current262 process/runtime context. New t263-store UUID/service263/protectedQA263; all12native/product51 hashes/current7/Python34 exact before target, absence/SID/SHA preflight and durable calling0 before go. Independent direct1288/v10 decoder preserves unchanged1000-byte positive/image/independent-child/14denial prefix checks except declared namespace/version. Decode two22-word rows in either order with exact one open0/verify0/read_verified/full-record-match/SD2/free2/read2/crypto1/free1/handles2 and one open32/nativec0000043/refused/no-record/SD1/free1/read0/crypto0/handles1. Both primarySystem/no-write/known close; exact runtime12/coord16 fields include two original threads, ready2/start1/attempt2/release1, actual waits/exits0/eight handle closes before parent and original Runtime closure. Ready/done race tail must be byte-identical; independently download ready.bin/done.bin and compare exact bytes to actor frames. Focused fixture has no damage input/SD archives; historical262 twentycase/leaf evidence remains frozen and is not claimed rerun. Read failed.bin only for bounded diagnosis if failure, never as acceptance. Keep11staged files/54pins/82guards, original1MiB/free256MiB/framing131072/actor15s16384/process5s/outer40s and native5000ms wait/finalcheck contract. No arbitrary synchronous-call stall guarantee or scheduler fairness/same-cycle claim. Original service/SCM/thread/process/independent child/outer Jobs retire, raw kernel totals reconcile original tracked members and zeroactive, native data verified before54pin-close pairs/exactabsence/guards. Unknown retains originals/namespace without savedPID adoption/retry/rebind/cleanup. No native/SDK/product/runtime install/network/production initializer/fullclient/security/remoteCI claim; concurrentcreate/mutation/fault/crash and remaining MBs stay open. Preserve first263 cap failure and both successful263/older snapshots. Use new audit key req258_component_accepted and exact task264-system-race-audit.json before execution, avoiding frozen262 legacy-label ambiguity. The5000ms deadline is source-enforced waits/finalcheck, not independent wall-clock proof or arbitrary kernel-call preemption. Shared Runtime read-only subcalls were inspected; mutable Release owners remain separate, no concurrent parent close. Real contention requires both first attempts before owner release, not simultaneous CPU instructions.
+- Covers: REQ-258
+
+### 2026-12-17T05:40:48+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-17T05:40:49+00:00 - role-planner
+
+- Detail: Planned TASK-264 REQ-258 requirements/acceptance matrix and actual dedicated race source scope after accepted263 source/build. Inspected worker/native event/original thread and shared parent lifetime, actor72word exact/equality and finalimages, current262 execution. Four QA/docs files only; exact1288v10/1000prefix+72tail/ready-done actual files, either valid winner order and no fake20case/SD archives. Source/model separate from actual two native owners and fullgraph54pins82guards. Same-agent/no separate supervisor; oldUNKNOWN/caps/historical evidence intact, actual outcomes and broader create/fault/fullproduct unverified.
+- Covers: REQ-258
+
+### 2026-12-17T05:40:51+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1281-20261217054051
+
+### 2026-12-17T05:40:53+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-264; ready_output=continuous-hardening-r1281-20261217054051
+
+### 2026-12-17T05:41:28+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1281-20261217054128 for TASK-264
+
+### 2026-12-17T05:41:29+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1281-20261217054129: agent owns TASK-264
+
+### 2026-12-17T05:41:30+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1281-20261217054130 for TASK-264
+
+### 2026-12-17T05:53:28+00:00 - record-I
+
+- Detail: I-264-1: Learning: use a dedicated direct1288/v10 reader for the focused positive/race fixture; historical26220case/SD/leaf checks remain historical instead of fake archives or projected wires. Strict either-order winner profiles and same physical tail across ready/done avoid scheduler assumptions. For downloaded semantic mutation tests, update associated proof-file bytes with wire bytes so readback mismatch alone cannot count as semantic rejection; actual535 negatives include every72tailword in bothphases. New exact audit filename/REQ258 key before execution avoids earlier legacy metadata ambiguity. Fresh actual succeeds first run; no useful new installed skill-rule change identified.
+- Covers: REQ-258
+
+### 2026-12-17T05:53:29+00:00 - role-implementer
+
+- Detail: Implemented TASK-264 REQ-258 two private QA sources/two docs under READY_TASK_OUTPUT_ID continuous-hardening-r1281-20261217054051 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1281-20261217054130. Exact immutable2631z49h8fd/current262 context/newt263-store UUID. Direct1288/v10 reader retains1000prefix and strict22wordtwo rows/runtime12/coord16/eitherorder/exacttail equality, actual ready/done files matched to rawframes; no fake20case/SD archives. ExplicitREQ258audit key and fixedfilename, final12/product51/current7 hashes, original54pins82guards/allcaps. No native/SDK/policy/oldcontext edit.
+- Covers: REQ-258
+
+### 2026-12-17T05:53:29+00:00 - role-validator
+
+- Detail: Validated TASK-264 REQ-258 fixture-only fresh53830d4715c2: two original native threads ready2/start1/attempt2/release1, row0open0/verify0/fulloriginalrecord/read_verified/SD2free2/read2/crypto1free1/handles2 and row1sharing32/nativec0000043/no-record/noIO/SD1free1/handle1. Both primarySystem/no-write/knownclosed; original threadwaits/exits0/twothread+sixe Eventcloses before Runtime descriptor3free3/state-receipt crypto/free/close1 each/outcomeclosed. Exact1288v10 ready/done files and identical72wordtail/raw5881/fourframes/131events48582bytes/result independent readback. Native SCM/service50/thread/process/independentchild and actor0/showsid0 Jobs raw48total2/active0/terminated0 matchingtracked1 retire before54pinpairs. FiveRPCs0/channelclosed/localNode0/stdio closed,82guards/exactabsence;payload524540/minfree13672714240/originalcaps. source-only five models/492word mutations/535actualsemantic-file-frame negatives/Ruff/format/final12/product26/native51/current7/runtime34/old262/Desktop exact. Historical20caseleaf notrerun, oldUNKNOWN preserved; no fairness/create/fullproduct/CI claim.
+- Covers: REQ-258
+
+### 2026-12-17T05:53:30+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-264 REQ-258 Implementation Quality Contract in same-agent review. User-intent fit: actual synchronized existing-only admission closes the explicitly deferred scoped race component, with no product feature/permission change. Two independent mutable Release owners share only one stable live parent; original barriers hold success until both attempts, full canonical record and exact0/32/native/stat/close profiles prove measured contention rather than prior sequential collision. Original thread/event8closes before parent, independentchild/SCM/wholeJobs before54pins and82guards/exactabsence are explicit actual evidence. Either row order permitted but unchanged physical rows required across life. Obvious better alternative: immutable263/current262 context plus a small dedicated direct decoder avoids another native implementation/runtime or oldwire/archive fabrication. Semantic negative proof-file bytes track wire mutations, so535 refusals include real decoder constraints. Source/models/build separate from actual; controlled contention not same-cycle/fairness/stress/create proof. Arbitrary OS-call stalls, seed trust, fault/crash/initializer/runtime/IPC/fullclient/CI and oldUNKNOWN remain explicit.
+- Covers: REQ-258
+
+## TASK264 actual synchronized existing-release admission accepted (gate: pass)
+
+- Timestamp: 2026-12-17T05:53:31+00:00
+- Delivered: Two private explicitv10 QA sources/two docs and actual two-original-thread release contention/record/ownership evidence with independently matched native proof files
+- Verified: fixture-only53830d4715c2 ready2/attempt2beforerelease, exactone0/fullrecord andone32/c0000043/noIO, twothread/sixeventcloses before sharedRuntimeclose. All72facts/exact1288v10ready-done/raw5881/131events48582bytes/result independently checked. Native service50/SCM/child and two outerJobs total2active0terminated0 retire before54pinpairs;fiveRPCs0/closed/local0/82guards/exactabsence/originalcaps. source-only five models/535actualreceiptnegatives/Ruff/final12/product26/native51/current7/runtime34/old262 exact. Historical20cases/leaf notrerun/allUNKNOWN preserved; finitecomponent only.
+- Next: Commit and authorized push this accepted component checkpoint. Next inspect the already documented concurrent-create obligation: separate writer owners must share only stable live written state/receipt and admitted image parents, one exclusive creator/one collision, winner actual commit/readback and all original child/thread/native closures. Any QA-only removal before the baseline must use exact observed original ID/own-postSD and known closes, with no repair/restore/CAS claim; choose the smallest safe focused source/build before actual acceptance. Preserve all accepted263264/product51/SDK and oldUNKNOWN, original caps and no source or wire shortcuts. Continue scoped write/flush/close fault/recovery/initializer/fullclient/master backlog after real create evidence.
+- Covers: REQ-258
+
+### Verification - TASK264 actual synchronized existing-release admission accepted (gate: pass)
+
+- Timestamp: 2026-12-17T05:53:31+00:00
+- Verified: fixture-only53830d4715c2 ready2/attempt2beforerelease, exactone0/fullrecord andone32/c0000043/noIO, twothread/sixeventcloses before sharedRuntimeclose. All72facts/exact1288v10ready-done/raw5881/131events48582bytes/result independently checked. Native service50/SCM/child and two outerJobs total2active0terminated0 retire before54pinpairs;fiveRPCs0/closed/local0/82guards/exactabsence/originalcaps. source-only five models/535actualreceiptnegatives/Ruff/final12/product26/native51/current7/runtime34/old262 exact. Historical20cases/leaf notrerun/allUNKNOWN preserved; finitecomponent only.
+- Covers: REQ-258
+
+### 2026-12-17T05:53:31+00:00 - checkpoint
+
+- Detail: TASK264 actual synchronized existing-release admission accepted: Two private explicitv10 QA sources/two docs and actual two-original-thread release contention/record/ownership evidence with independently matched native proof files; verified: fixture-only53830d4715c2 ready2/attempt2beforerelease, exactone0/fullrecord andone32/c0000043/noIO, twothread/sixeventcloses before sharedRuntimeclose. All72facts/exact1288v10ready-done/raw5881/131events48582bytes/result independently checked. Native service50/SCM/child and two outerJobs total2active0terminated0 retire before54pinpairs;fiveRPCs0/closed/local0/82guards/exactabsence/originalcaps. source-only five models/535actualreceiptnegatives/Ruff/final12/product26/native51/current7/runtime34/old262 exact. Historical20cases/leaf notrerun/allUNKNOWN preserved; finitecomponent only.; gate: pass
 - Covers: REQ-258
 
