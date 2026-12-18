@@ -4708,3 +4708,61 @@ scope. Source review plus actual least-rights feasibility evidence is needed
 before target handoff. No installed skill or product policy is modified.
 REQ267 store fault/concurrency/crash recovery/caller and fullMB4 remain open.
 Same-agent review of the bounded prerequisite defect only.
+
+
+## TASK307 documented pipe read access derivative built
+
+The new private parent source differs from frozen302v2 by exactly one byte-
+projected expression: pipe DuplicateHandle requests GENERIC_READ in place of
+FILE_READ_DATA|SYNCHRONIZE. Reversing that statement recovers the complete old
+parent source byte-for-byte. Every other native helper/client/wire-v2/package/
+codec/model/CMake/product input remains unchanged. The documented grant maps
+to0x120089, matching306 actual successful GetNamedPipeInfo evidence. It adds
+read-EA/read-attributes/read-control, not write/delete/token/process-control or
+Job-set access. The receiver query and all admission/retirement gates remain.
+
+The private builder uses named fresh output/receipt/source-slot substitutions,
+an exact CMake filename adapter, extra frozen-history checks and accepted305
+context lineage. Its normalized AST equals the preserved expected projection.
+The first generator asserted before producing/executing a builder because an
+overbroad stage-prefix substitution also matched the old CMake name; its helper
+is preserved. The corrected generator targets only the exact prefix literal.
+No failed target or native build was hidden by that source-generation stop.
+
+Fresh task307-native-h1y93mbd passes all ten original pinned build/check commands:
+MSVC14.36/SDK22621/C++20/staticCRT/W4WX, native format, Ruff and74 frozen pure
+protocol counterexamples. Helper152576/DLL146944/client164352 bytes and MSI
+167936 bytes stay below262144. Their SHA256 values are respectively
+30c9935b3a4102d3915a8255698b3940d295f6f08d7f610b55e586948233ca62,
+9b1e483bfdfd370729f2a359439520410897bf331de8028b2d73dc1561c4e182,
+65759e13e8bfe909cdff1ca4edc28566aefb51379808db196c380d599f791b29,
+and19c2f0f5834214fb013b60524f054e0239d1666fb7c3ab3d2eeae4e1099cb4cd.
+
+Actual local DLL load invokes three invalidMSI0 gates: all1603 with errors6/6/6,
+zero file/child outputs, then originalDLL free once succeeds. Original helper
+16280 exits5 and client19280 exits740, outputEOF observed; no actual MSI/intent
+creation in this ordinary non-SYSTEM/non-admin context. Package construction
+closes66 SDK handles, accepted inspection50; missing-no-impersonate/publication
+schema variants reject. Pure models are5 synthetic positive/74 negative records,
+not real SYSTEM/handoff evidence.
+
+The new compiled runfef054db5ab7 has a fresh remote namespace and carries the
+accepted305 current-context receipt hash. Public protocol/QA metadata remain
+version2 and QA302 names/ProductCode; these names are not authorization and
+none of the old compiled runs is reused. Old invalid302v2 receipt/images remain
+historical. No target connection/upload/installation occurs in307.
+
+All59 product/SDK inputs and frozen299-306 source/captures remain byte-exact.
+Same128-byte five-capability wire, trueMSI gate, receiver native binding/ACK,
+suspended-own-helper cancellation boundary, active1/noKill/noBreakaway Job,
+total1-active0-term0-members0, original process/thread/host/EOF and unknown-close
+retention remain unchanged. No frame/image/context/time or process limit rises.
+No ProgramFiles/SCM/store/DPAPI/VPN operation or old cleanup occurs.
+
+This source/build checkpoint addresses I3061 but does not accept actual SYSTEM
+pipe transfer, USER callback ACK, helper cancellation or shared MSI host timing.
+Next separately gate one fresh trueMSI readonly observer using these frozen307
+images, unchanged303 worker/receiver, and accepted305 current context. Observe
+every original coordinator/Job/child/pipe/host/input pin or bounded partial;
+never kill the shared MSI host or turn timeout into retirement. REQ267 faults,
+concurrency/crash recovery/caller and fullMB4 remain open. Same-agent review.

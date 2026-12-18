@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 documented read-only pipe handoff prerequisite
-- Next gate: Partial: nativepipe query access mismatch found and reproduced before target
+- Current focus: MB4 REQ267 genuine MSI host observation with documented pipe read grant
+- Next gate: Source/build/local negative evidence passes; actual SYSTEM handoff/host observation pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-306 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: two privateQA/two docs, controller-only frozen302v2/303worker-receiver/295profile and305currentcontext. Namedprojection/newcohort/exclusive unusedremote namespace, original55/currentnative inventory beforeafter, five readcaps/ACK/originalclient-helper-thread-host/strict wholeJobs/EOF before55pins. All caps unchanged, actualoneattempt then boundedpartial ifanyunknown; no sharedhostkill/rawPID/writefault or fullREQ267 acceptance. Product59/SDK/history preserved. | REQ-267 |
-| Implementer | Implemented TASK-306 REQ-267 required pretarget native API feasibility under READY_TASK_OUTPUT_ID continuous-hardening-r1430-20261218105151 PRE_EDIT_OK_ID continuous-hardening-preedit-r1430-20261218105420. One of two plannedprivateQA files plusdocs; actualcontroller notcreated because confirmedI3061 frozenpipegrant insufficient. Native samepipe original30024exit0EOF/4knownoncecloses/reduced100001 GetInfoFalse5/full120089True/PeekTrue/abcRead. All59-305 unchanged, no target or MSI; newfrozen derivative needed, not acceptance. | REQ-267 |
-| Validator | Validated command/path TASK-306 REQ-267 source-only: official GetNamedPipeInfo requiresGENERIC_READ, frozen302parent onlyFILE_READ_DATA\|SYNCHRONIZE and303 realquery; exact59-305/SDK/sourcehistory unchanged. fixture-only: actual local13956-35784-30024exit0EOF format/Ruff/nativePipe; originalCreatePipe+2originalduplicates, NtQueryObject masks100001/120089, reduced infoNULLandflagsFalse5/PeekTrue, genericbothInfoTrue/PeekTrue, actualabcwrite-read,4knownoncecloses. No target orcontrollercreated; no actualSYSTEM/handoff/host proof. Current305 separatecontext unchanged, limits/assertions notrelaxed. | REQ-267 |
-| Reviewer | Reviewed TASK-306 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern actualreceiver query vs sender reducedpipegrant and official accesscontract; native30024 controlledsamepipe/actualgrantedmasks/callerrors proves defect, dataRead alone insufficient. Obvious better alternative to deletingGetNamedPipeInfo or runningknownbad frozenv2 is fresh one-line GENERIC_READ derivative retainingreadonly/no control-token-write grant and everygate/Job/ACK/lifetime predicate. All59-305/rawfailure evidence preserved. Approve boundedpartial/replan only; no actualtarget/controller/MSI run or fullREQ267 claim. | REQ-267 |
+| Planner | Planned TASK-307 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: only pipe grant expression changes to documentedGENERIC_READ mapped120089/native306proof. TwoprivateQA/two docs/newparent-byteinverse/namedbuilder/freshcompiledrun-receipt/current305lineage; all59-306-SDK and other native bytes/ABI/realgate/ACK/Job/lifetime/caps unchanged. Build/pinnedformat-Ruff/localinvalidMSI0-helper-client/package74protocol evidence only, no target until308. No query removal/token-write-control grants or fullREQ267 claim. | REQ-267 |
+| Implementer | Implemented TASK-307 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1433-20261218105915 PRE_EDIT_OK_ID continuous-hardening-preedit-r1433-20261218110001. One pipe expression toGENERIC_READ, fullparent byteinverse and namedbuilder AST exact; twoprivateQA/two docs/all59-306-SDK frozen. Fresh fef054db5ab7/nativeh1y93mbd/receipt/current305lineage,10pinnedcommands0/localMSI0gate-beforeoutputs/DLLfree/helper16280exit5/client19280exit740EOF/74pure negatives. No actualtarget; ABI/gates/ACK/Job/lifetime/caps unchanged, actual308/fullREQ267 pending. | REQ-267 |
+| Validator | Validated command/path TASK-307 REQ-267 source-only: parent inverse exact oneGENERIC_READ pipegrant, builder namedprojection AST/CMakesourceadapter/frozen59-306-SDK/ABI2/read-onlyrights/realgate/ACK/Job/retirement/caps unchanged. PinnedMSVC14.36 SDK22621 W4WX staticCRT nativeformat/Ruff all10commands0EOF; images152576-146944-164352/MSI167936 under262144. fixture-only: actualinvalidMSI0 exports3x1603/errors6/noFS-child/knownDLLfree, originalhelper16280exit5/client19280exit740EOF;74negative5positive synthetic protocol records, SDKbuild66/acceptedinspection50 knownclose/2schema variants rejected. Generator firstassertion beforebuild preserved/fixed exactprefix, no target. ActualSYS transfer/cancel/hostretirement not established. | REQ-267 |
+| Reviewer | Reviewed TASK-307 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern byte-exact inverse guarantees only pipe access expression changed; namedbuilder AST/plumbing/freshcontext vs immutable302v2. Obvious better alternative to removingreceiverGetNamedPipeInfo or broader controls is documentedGENERIC_READ, mapped120089 proved306, no write-delete-token-processcontrol/JobSET. All originalgate/binding/ACK/Job/unknown-retention/limits and native59/history preserved. Build/localrefusal74models scope honest; approve source/build partialcheckpoint, actual308 required before realhandoff/host acceptance and fullREQ267 remainsopen. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -28750,5 +28750,133 @@ Same-agent review of the bounded prerequisite defect only.
 ### 2026-12-18T10:57:18+00:00 - checkpoint
 
 - Detail: TASK306 native pipe access defect before target: Confirmed native sender/receiver pipe access mismatch with original API handles and documented contract; prevented invalid target attempt; verified: source-only: documentedGENERIC_READ vs frozen100001 and303query/frozen59-305. fixture-only: local30024exit0EOF/NtQueryObject100001 deny5 vs120089success/PeekTrue/abcRead/4knownoncecloses; format/Ruff0. No actualtarget/controller/MSI.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T10:59:07+00:00 - record-D
+
+- Detail: D-307-1: REQ267/I3061 source/build correction only. Create one new private parent-DLL source by byte-exact substitution of the sole pipe DuplicateHandle access expression FILE_READ_DATA|SYNCHRONIZE with documented GENERIC_READ, mapped read-only0x120089 as observed in306. Preserve every other byte of302v2 native parent and all original helper/client/wire-v2/package/codec/models/CMake/product59/SDK/history. New private builder is an exact named projection of302v2 builder with fresh307 output/stage/receipt names, newparent source slot/CMake filename adapter, extended frozen306-history checks and accepted305 current-context lineage. Two private QA files/two docs, no target connection/upload/MSI install/SCM/store/DPAPI/VPN mutation. The five-capability128-byte v2 ABI, gate/binding/ACK-before-Resume, cancellation only fully verified suspended ownhelper, no sharedhostkill/rawPID adoption/unknown closeretry, active1/noKill Job and total1-active0-term0-members0 retirement stay unchanged. Generic pipe read adds only read-EA/read-attributes/read-control to read-data/synchronize; no write/delete/token/process-terminate/Job-set grants or removal of receiver query. Use fresh compiled run/remote namespace; preserve invalid302v2 as historical source/build evidence, never overwrite its receipt. Reuse approved305 host metadata and original285 root/runtime lineage without claiming newtarget acceptance. PinnedMSVC14.36/SDK22621/staticCRT/C++20/W4WX staged helper->boundparentDLL->SDKMSI->boundclient builds, actual local invalidMSI0 gate-beforeoutputs/knownDLLfree/nonSYS-helper5/nonadmin-client740-or-path87, package SDK-schema/knownclosure/negative variants and frozen74 protocol models. Verify inverse parent byte projection and named builder projection, raw ABI/source rights/caps/format/Ruff/current305/306nativepipe evidence. Same original image262144/context1MiB/frame/time limits, source field/Job/counter assertions unchanged. Observe original commands/native handles/processEOF or boundeddiagnosis, progress<=60sec. Same-agent review/docs/roles/partialcheckpoint/commit/push then separate actual308 genuineMSI observer with corrected newfrozen images/current305. Actual SYSTEM handoff/host latency/cancellation, REQ267 faults/concurrency/crash recovery/caller/fullMB4 remain open.
+- Covers: REQ-267
+
+### 2026-12-18T10:59:12+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T10:59:13+00:00 - role-planner
+
+- Detail: Planned TASK-307 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: only pipe grant expression changes to documentedGENERIC_READ mapped120089/native306proof. TwoprivateQA/two docs/newparent-byteinverse/namedbuilder/freshcompiledrun-receipt/current305lineage; all59-306-SDK and other native bytes/ABI/realgate/ACK/Job/lifetime/caps unchanged. Build/pinnedformat-Ruff/localinvalidMSI0-helper-client/package74protocol evidence only, no target until308. No query removal/token-write-control grants or fullREQ267 claim.
+- Covers: REQ-267
+
+### 2026-12-18T10:59:15+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1433-20261218105915
+
+### 2026-12-18T10:59:17+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-307; ready_output=continuous-hardening-r1433-20261218105915
+
+### 2026-12-18T10:59:58+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1433-20261218105958 for TASK-307
+
+### 2026-12-18T10:59:59+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1433-20261218105959: agent owns TASK-307
+
+### 2026-12-18T11:00:01+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1433-20261218110001 for TASK-307
+
+### 2026-12-18T11:04:17+00:00 - record-D
+
+- Detail: D-307-2: ## TASK307 documented pipe read access derivative built
+
+The new private parent source differs from frozen302v2 by exactly one byte-
+projected expression: pipe DuplicateHandle requests GENERIC_READ in place of
+FILE_READ_DATA|SYNCHRONIZE. Reversing that statement recovers the complete old
+parent source byte-for-byte. Every other native helper/client/wire-v2/package/
+codec/model/CMake/product input remains unchanged. The documented grant maps
+to0x120089, matching306 actual successful GetNamedPipeInfo evidence. It adds
+read-EA/read-attributes/read-control, not write/delete/token/process-control or
+Job-set access. The receiver query and all admission/retirement gates remain.
+
+The private builder uses named fresh output/receipt/source-slot substitutions,
+an exact CMake filename adapter, extra frozen-history checks and accepted305
+context lineage. Its normalized AST equals the preserved expected projection.
+The first generator asserted before producing/executing a builder because an
+overbroad stage-prefix substitution also matched the old CMake name; its helper
+is preserved. The corrected generator targets only the exact prefix literal.
+No failed target or native build was hidden by that source-generation stop.
+
+Fresh task307-native-h1y93mbd passes all ten original pinned build/check commands:
+MSVC14.36/SDK22621/C++20/staticCRT/W4WX, native format, Ruff and74 frozen pure
+protocol counterexamples. Helper152576/DLL146944/client164352 bytes and MSI
+167936 bytes stay below262144. Their SHA256 values are respectively
+30c9935b3a4102d3915a8255698b3940d295f6f08d7f610b55e586948233ca62,
+9b1e483bfdfd370729f2a359439520410897bf331de8028b2d73dc1561c4e182,
+65759e13e8bfe909cdff1ca4edc28566aefb51379808db196c380d599f791b29,
+and19c2f0f5834214fb013b60524f054e0239d1666fb7c3ab3d2eeae4e1099cb4cd.
+
+Actual local DLL load invokes three invalidMSI0 gates: all1603 with errors6/6/6,
+zero file/child outputs, then originalDLL free once succeeds. Original helper
+16280 exits5 and client19280 exits740, outputEOF observed; no actual MSI/intent
+creation in this ordinary non-SYSTEM/non-admin context. Package construction
+closes66 SDK handles, accepted inspection50; missing-no-impersonate/publication
+schema variants reject. Pure models are5 synthetic positive/74 negative records,
+not real SYSTEM/handoff evidence.
+
+The new compiled runfef054db5ab7 has a fresh remote namespace and carries the
+accepted305 current-context receipt hash. Public protocol/QA metadata remain
+version2 and QA302 names/ProductCode; these names are not authorization and
+none of the old compiled runs is reused. Old invalid302v2 receipt/images remain
+historical. No target connection/upload/installation occurs in307.
+
+All59 product/SDK inputs and frozen299-306 source/captures remain byte-exact.
+Same128-byte five-capability wire, trueMSI gate, receiver native binding/ACK,
+suspended-own-helper cancellation boundary, active1/noKill/noBreakaway Job,
+total1-active0-term0-members0, original process/thread/host/EOF and unknown-close
+retention remain unchanged. No frame/image/context/time or process limit rises.
+No ProgramFiles/SCM/store/DPAPI/VPN operation or old cleanup occurs.
+
+This source/build checkpoint addresses I3061 but does not accept actual SYSTEM
+pipe transfer, USER callback ACK, helper cancellation or shared MSI host timing.
+Next separately gate one fresh trueMSI readonly observer using these frozen307
+images, unchanged303 worker/receiver, and accepted305 current context. Observe
+every original coordinator/Job/child/pipe/host/input pin or bounded partial;
+never kill the shared MSI host or turn timeout into retirement. REQ267 faults,
+concurrency/crash recovery/caller and fullMB4 remain open. Same-agent review.
+- Covers: REQ-267
+
+### 2026-12-18T11:04:18+00:00 - role-implementer
+
+- Detail: Implemented TASK-307 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1433-20261218105915 PRE_EDIT_OK_ID continuous-hardening-preedit-r1433-20261218110001. One pipe expression toGENERIC_READ, fullparent byteinverse and namedbuilder AST exact; twoprivateQA/two docs/all59-306-SDK frozen. Fresh fef054db5ab7/nativeh1y93mbd/receipt/current305lineage,10pinnedcommands0/localMSI0gate-beforeoutputs/DLLfree/helper16280exit5/client19280exit740EOF/74pure negatives. No actualtarget; ABI/gates/ACK/Job/lifetime/caps unchanged, actual308/fullREQ267 pending.
+- Covers: REQ-267
+
+### 2026-12-18T11:04:18+00:00 - role-validator
+
+- Detail: Validated command/path TASK-307 REQ-267 source-only: parent inverse exact oneGENERIC_READ pipegrant, builder namedprojection AST/CMakesourceadapter/frozen59-306-SDK/ABI2/read-onlyrights/realgate/ACK/Job/retirement/caps unchanged. PinnedMSVC14.36 SDK22621 W4WX staticCRT nativeformat/Ruff all10commands0EOF; images152576-146944-164352/MSI167936 under262144. fixture-only: actualinvalidMSI0 exports3x1603/errors6/noFS-child/knownDLLfree, originalhelper16280exit5/client19280exit740EOF;74negative5positive synthetic protocol records, SDKbuild66/acceptedinspection50 knownclose/2schema variants rejected. Generator firstassertion beforebuild preserved/fixed exactprefix, no target. ActualSYS transfer/cancel/hostretirement not established.
+- Covers: REQ-267
+
+### 2026-12-18T11:04:19+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-307 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern byte-exact inverse guarantees only pipe access expression changed; namedbuilder AST/plumbing/freshcontext vs immutable302v2. Obvious better alternative to removingreceiverGetNamedPipeInfo or broader controls is documentedGENERIC_READ, mapped120089 proved306, no write-delete-token-processcontrol/JobSET. All originalgate/binding/ACK/Job/unknown-retention/limits and native59/history preserved. Build/localrefusal74models scope honest; approve source/build partialcheckpoint, actual308 required before realhandoff/host acceptance and fullREQ267 remainsopen.
+- Covers: REQ-267
+
+## TASK307 documented readonly pipe grant built (gate: partial)
+
+- Timestamp: 2026-12-18T11:04:20+00:00
+- Delivered: One-expression pipe read grant correction with inverse proof and fresh pinned native observer/package/client build
+- Verified: source-only: exactparent inverse/namedbuilder AST/frozen59-306/ABI/gates-Job-caps/pinned10commands0/format-Ruff. fixture-only: actualinvalidMSI0/nooutputs/knownfree/helper16280exit5/client19280exit740EOF/packageSDK/74syntheticnegatives. No target.
+- Next: Commit/push307 then TASK308 actualreadonly genuineMSI observer with new307 frozen build/runfef054db5ab7, byte-exact303worker/receiver/295process derivative and admitted305 currentfullsnapshot beforeafter. Newlocalcohort and exclusive nevercreatedcompiledremote namespace; keepalloldscopes/unknown. Nativeclient-helper-thread-host/wholeJobs/pipe/55pins originalobserved or boundedpartial, no sharedhostkill/PIDadoption/timeoutasretirement. FullREQ267 faults-recovery-caller/MB4 pending.
+- Covers: REQ-267
+
+### Verification - TASK307 documented readonly pipe grant built (gate: partial)
+
+- Timestamp: 2026-12-18T11:04:20+00:00
+- Verified: source-only: exactparent inverse/namedbuilder AST/frozen59-306/ABI/gates-Job-caps/pinned10commands0/format-Ruff. fixture-only: actualinvalidMSI0/nooutputs/knownfree/helper16280exit5/client19280exit740EOF/packageSDK/74syntheticnegatives. No target.
+- Covers: REQ-267
+
+### 2026-12-18T11:04:21+00:00 - checkpoint
+
+- Detail: TASK307 documented readonly pipe grant built: One-expression pipe read grant correction with inverse proof and fresh pinned native observer/package/client build; verified: source-only: exactparent inverse/namedbuilder AST/frozen59-306/ABI/gates-Job-caps/pinned10commands0/format-Ruff. fixture-only: actualinvalidMSI0/nooutputs/knownfree/helper16280exit5/client19280exit740EOF/packageSDK/74syntheticnegatives. No target.; gate: partial
 - Covers: REQ-267
 

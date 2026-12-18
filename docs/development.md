@@ -3072,3 +3072,6 @@ TASK305 [accepts a separate current context](windows-owner-installation.md#task3
 
 
 TASK306 is [partial before target](windows-owner-installation.md#task306-pipe-permission-defect-found-before-target): localnative30024exit0EOF reproduces GetNamedPipeInfo deny5 at frozen0x100001; GENERIC_READ mapped0x120089 succeeds on samepipe, abcRead/4knownoncecloses. No target/controller/MSI run. All59-305 frozen. Next fresh nativebuild derivative changes only pipe grant to documentedreadonly access, keeps original queries/lifetime/caps; current305 context remainsaccepted and fullREQ267 pending.
+
+
+TASK307 [builds the corrected readonly pipe grant](windows-owner-installation.md#task307-documented-pipe-read-access-derivative-built): one parent expression changes to GENERIC_READ, inverse byte-exact; all other native59/302-306/SDK frozen. Fresh pinnedbuild10commands0/format-Ruff/74protocol negatives and actualMSI0/nonSYS helper16280exit5/client19280exit740 EOF pass, MSI167936 and allimages<262144. No target; newrun/frozenreceipt/current305 lineage ready for separatelygated actual308. FullREQ267 remainsopen.

@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T10:57:18+00:00",
+  "updated_at_utc": "2026-12-18T11:04:21+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1430-20261218105151",
-  "exploration_output_plan_revision": 1430,
-  "exploration_output_at_utc": "2026-12-18T10:51:51+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1433-20261218105915",
+  "exploration_output_plan_revision": 1433,
+  "exploration_output_at_utc": "2026-12-18T10:59:15+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1430-20261218105151",
-  "ready_task_output_plan_revision": 1430,
-  "ready_task_output_at_utc": "2026-12-18T10:51:51+00:00",
-  "current_focus": "MB4 REQ267 documented read-only pipe handoff prerequisite",
-  "next_gate": "Partial: nativepipe query access mismatch found and reproduced before target",
+  "ready_task_output_id": "continuous-hardening-r1433-20261218105915",
+  "ready_task_output_plan_revision": 1433,
+  "ready_task_output_at_utc": "2026-12-18T10:59:15+00:00",
+  "current_focus": "MB4 REQ267 genuine MSI host observation with documented pipe read grant",
+  "next_gate": "Source/build/local negative evidence passes; actual SYSTEM handoff/host observation pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3681,6 +3681,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK307 documented readonly pipe grant built",
+      "timestamp_utc": "2026-12-18T11:04:20+00:00",
+      "event_sequence": 5224,
+      "delivered": "One-expression pipe read grant correction with inverse proof and fresh pinned native observer/package/client build",
+      "verified": "source-only: exactparent inverse/namedbuilder AST/frozen59-306/ABI/gates-Job-caps/pinned10commands0/format-Ruff. fixture-only: actualinvalidMSI0/nooutputs/knownfree/helper16280exit5/client19280exit740EOF/packageSDK/74syntheticnegatives. No target.",
+      "next": "Commit/push307 then TASK308 actualreadonly genuineMSI observer with new307 frozen build/runfef054db5ab7, byte-exact303worker/receiver/295process derivative and admitted305 currentfullsnapshot beforeafter. Newlocalcohort and exclusive nevercreatedcompiledremote namespace; keepalloldscopes/unknown. Nativeclient-helper-thread-host/wholeJobs/pipe/55pins originalobserved or boundedpartial, no sharedhostkill/PIDadoption/timeoutasretirement. FullREQ267 faults-recovery-caller/MB4 pending.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5549,8 +5561,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1430,
-  "event_sequence": 5212,
+  "plan_revision": 1433,
+  "event_sequence": 5225,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9787,6 +9799,16 @@
           "REQ-267"
         ],
         "plan_revision": 1430
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:59:13+00:00",
+        "event_sequence": 5214,
+        "role": "planner",
+        "evidence": "Planned TASK-307 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: only pipe grant expression changes to documentedGENERIC_READ mapped120089/native306proof. TwoprivateQA/two docs/newparent-byteinverse/namedbuilder/freshcompiledrun-receipt/current305lineage; all59-306-SDK and other native bytes/ABI/realgate/ACK/Job/lifetime/caps unchanged. Build/pinnedformat-Ruff/localinvalidMSI0-helper-client/package74protocol evidence only, no target until308. No query removal/token-write-control grants or fullREQ267 claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1433
       }
     ],
     "implementer": [
@@ -13102,6 +13124,16 @@
           "REQ-267"
         ],
         "plan_revision": 1430
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:04:18+00:00",
+        "event_sequence": 5221,
+        "role": "implementer",
+        "evidence": "Implemented TASK-307 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1433-20261218105915 PRE_EDIT_OK_ID continuous-hardening-preedit-r1433-20261218110001. One pipe expression toGENERIC_READ, fullparent byteinverse and namedbuilder AST exact; twoprivateQA/two docs/all59-306-SDK frozen. Fresh fef054db5ab7/nativeh1y93mbd/receipt/current305lineage,10pinnedcommands0/localMSI0gate-beforeoutputs/DLLfree/helper16280exit5/client19280exit740EOF/74pure negatives. No actualtarget; ABI/gates/ACK/Job/lifetime/caps unchanged, actual308/fullREQ267 pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1433
       }
     ],
     "validator": [
@@ -16206,6 +16238,16 @@
           "REQ-267"
         ],
         "plan_revision": 1430
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:04:18+00:00",
+        "event_sequence": 5222,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-307 REQ-267 source-only: parent inverse exact oneGENERIC_READ pipegrant, builder namedprojection AST/CMakesourceadapter/frozen59-306-SDK/ABI2/read-onlyrights/realgate/ACK/Job/retirement/caps unchanged. PinnedMSVC14.36 SDK22621 W4WX staticCRT nativeformat/Ruff all10commands0EOF; images152576-146944-164352/MSI167936 under262144. fixture-only: actualinvalidMSI0 exports3x1603/errors6/noFS-child/knownDLLfree, originalhelper16280exit5/client19280exit740EOF;74negative5positive synthetic protocol records, SDKbuild66/acceptedinspection50 knownclose/2schema variants rejected. Generator firstassertion beforebuild preserved/fixed exactprefix, no target. ActualSYS transfer/cancel/hostretirement not established.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1433
       }
     ],
     "reviewer": [
@@ -19300,6 +19342,16 @@
           "REQ-267"
         ],
         "plan_revision": 1430
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:04:19+00:00",
+        "event_sequence": 5223,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-307 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern byte-exact inverse guarantees only pipe access expression changed; namedbuilder AST/plumbing/freshcontext vs immutable302v2. Obvious better alternative to removingreceiverGetNamedPipeInfo or broader controls is documentedGENERIC_READ, mapped120089 proved306, no write-delete-token-processcontrol/JobSET. All originalgate/binding/ACK/Job/unknown-retention/limits and native59/history preserved. Build/localrefusal74models scope honest; approve source/build partialcheckpoint, actual308 required before realhandoff/host acceptance and fullREQ267 remainsopen.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1433
       }
     ],
     "closer": []
@@ -19307,22 +19359,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5202,
+  "exploration_output_event_sequence": 5215,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5203,
+  "ready_task_output_event_sequence": 5216,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1368-20261218035504",
-      "timestamp_utc": "2026-12-18T03:55:04+00:00",
-      "plan_revision": 1368,
-      "event_sequence": 4952,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-288"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1371-20261218040600",
       "timestamp_utc": "2026-12-18T04:06:00+00:00",
@@ -19531,15 +19572,26 @@
         "TASK-306"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1433-20261218105915",
+      "timestamp_utc": "2026-12-18T10:59:15+00:00",
+      "plan_revision": 1433,
+      "event_sequence": 5216,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-307"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-306",
-  "current_task_entered_at_utc": "2026-12-18T10:51:53+00:00",
-  "current_task_event_sequence": 5204,
-  "current_task_ready_output_id": "continuous-hardening-r1430-20261218105151",
+  "current_task_id": "TASK-307",
+  "current_task_entered_at_utc": "2026-12-18T10:59:17+00:00",
+  "current_task_event_sequence": 5217,
+  "current_task_ready_output_id": "continuous-hardening-r1433-20261218105915",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T10:57:18+00:00",
-  "current_task_closure_event_sequence": 5212,
+  "current_task_closed_at_utc": "2026-12-18T11:04:21+00:00",
+  "current_task_closure_event_sequence": 5225,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22640,23 +22692,33 @@
       "event_sequence": 5212,
       "entry_event_sequence": 5204,
       "ready_task_output_id": "continuous-hardening-r1430-20261218105151"
+    },
+    {
+      "task_id": "TASK-307",
+      "status": "partial",
+      "reason": "checkpoint TASK307 documented readonly pipe grant built: One-expression pipe read grant correction with inverse proof and fresh pinned native observer/package/client build",
+      "next": "Commit/push307 then TASK308 actualreadonly genuineMSI observer with new307 frozen build/runfef054db5ab7, byte-exact303worker/receiver/295process derivative and admitted305 currentfullsnapshot beforeafter. Newlocalcohort and exclusive nevercreatedcompiledremote namespace; keepalloldscopes/unknown. Nativeclient-helper-thread-host/wholeJobs/pipe/55pins originalobserved or boundedpartial, no sharedhostkill/PIDadoption/timeoutasretirement. FullREQ267 faults-recovery-caller/MB4 pending.",
+      "timestamp_utc": "2026-12-18T11:04:21+00:00",
+      "event_sequence": 5225,
+      "entry_event_sequence": 5217,
+      "ready_task_output_id": "continuous-hardening-r1433-20261218105915"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1430-20261218105420",
-  "pre_edit_plan_revision": 1430,
-  "pre_edit_at_utc": "2026-12-18T10:54:20+00:00",
-  "pre_edit_event_sequence": 5207,
-  "pre_edit_task_id": "TASK-306",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1433-20261218110001",
+  "pre_edit_plan_revision": 1433,
+  "pre_edit_at_utc": "2026-12-18T11:00:01+00:00",
+  "pre_edit_event_sequence": 5220,
+  "pre_edit_task_id": "TASK-307",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task306_host_observer.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task306_host_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/task307-host-parent.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task307_host_build.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1430-20261218105151",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1430-20261218105151",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1433-20261218105915",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1433-20261218105915",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32774,6 +32836,23 @@
       "plan_revision": 1430,
       "event_sequence": 5207,
       "at_utc": "2026-12-18T10:54:20+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1433-20261218110001",
+      "task_id": "TASK-307",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task307-host-parent.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task307_host_build.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1433-20261218105915",
+      "exploration_output_id": "continuous-hardening-explore-r1433-20261218105915",
+      "visible_output_id": "continuous-hardening-visible-r1433-20261218105958",
+      "plan_revision": 1433,
+      "event_sequence": 5220,
+      "at_utc": "2026-12-18T11:00:01+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -42398,6 +42477,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1430-20261218105151",
       "event_sequence": 5206,
       "acquired_at_utc": "2026-12-18T10:54:18+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1433-20261218105959",
+      "owner": "agent",
+      "task_id": "TASK-307",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task307-host-parent.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task307_host_build.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1433,
+      "ready_task_output_id": "continuous-hardening-r1433-20261218105915",
+      "exploration_output_id": "continuous-hardening-explore-r1433-20261218105915",
+      "event_sequence": 5219,
+      "acquired_at_utc": "2026-12-18T10:59:59+00:00"
     }
   ],
   "delegation_records": [
@@ -45571,7 +45666,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1430-20261218105417",
+  "visible_output_id": "continuous-hardening-visible-r1433-20261218105958",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -50486,6 +50581,20 @@
       "at_utc": "2026-12-18T10:54:17+00:00",
       "assistant_body_sha256": "9225c76277e4fffeb3c6f96497e94c357bd558c65685168c316a9e42f147eb5b",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1433-20261218105958",
+      "task_id": "TASK-307",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1433-20261218105915",
+      "exploration_output_id": "continuous-hardening-explore-r1433-20261218105915",
+      "plan_revision": 1433,
+      "event_sequence": 5218,
+      "at_utc": "2026-12-18T10:59:58+00:00",
+      "assistant_body_sha256": "1caae5cbd7423f75a88b6a7cadadd4a5c58b425b774da88bcdccefc2beef8819",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -50793,9 +50902,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T10:51:48+00:00",
-  "master_backlog_plan_revision": 1430,
-  "master_backlog_event_sequence": 5200,
+  "master_backlog_synced_at_utc": "2026-12-18T10:59:12+00:00",
+  "master_backlog_plan_revision": 1433,
+  "master_backlog_event_sequence": 5213,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -55373,6 +55482,28 @@
         "REQ-267"
       ],
       "plan_revision": 1430
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:59:07+00:00",
+      "id": "D-307-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ267/I3061 source/build correction only. Create one new private parent-DLL source by byte-exact substitution of the sole pipe DuplicateHandle access expression FILE_READ_DATA|SYNCHRONIZE with documented GENERIC_READ, mapped read-only0x120089 as observed in306. Preserve every other byte of302v2 native parent and all original helper/client/wire-v2/package/codec/models/CMake/product59/SDK/history. New private builder is an exact named projection of302v2 builder with fresh307 output/stage/receipt names, newparent source slot/CMake filename adapter, extended frozen306-history checks and accepted305 current-context lineage. Two private QA files/two docs, no target connection/upload/MSI install/SCM/store/DPAPI/VPN mutation. The five-capability128-byte v2 ABI, gate/binding/ACK-before-Resume, cancellation only fully verified suspended ownhelper, no sharedhostkill/rawPID adoption/unknown closeretry, active1/noKill Job and total1-active0-term0-members0 retirement stay unchanged. Generic pipe read adds only read-EA/read-attributes/read-control to read-data/synchronize; no write/delete/token/process-terminate/Job-set grants or removal of receiver query. Use fresh compiled run/remote namespace; preserve invalid302v2 as historical source/build evidence, never overwrite its receipt. Reuse approved305 host metadata and original285 root/runtime lineage without claiming newtarget acceptance. PinnedMSVC14.36/SDK22621/staticCRT/C++20/W4WX staged helper->boundparentDLL->SDKMSI->boundclient builds, actual local invalidMSI0 gate-beforeoutputs/knownDLLfree/nonSYS-helper5/nonadmin-client740-or-path87, package SDK-schema/knownclosure/negative variants and frozen74 protocol models. Verify inverse parent byte projection and named builder projection, raw ABI/source rights/caps/format/Ruff/current305/306nativepipe evidence. Same original image262144/context1MiB/frame/time limits, source field/Job/counter assertions unchanged. Observe original commands/native handles/processEOF or boundeddiagnosis, progress<=60sec. Same-agent review/docs/roles/partialcheckpoint/commit/push then separate actual308 genuineMSI observer with corrected newfrozen images/current305. Actual SYSTEM handoff/host latency/cancellation, REQ267 faults/concurrency/crash recovery/caller/fullMB4 remain open.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1430
+    },
+    {
+      "timestamp_utc": "2026-12-18T11:04:17+00:00",
+      "id": "D-307-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK307 documented pipe read access derivative built\n\nThe new private parent source differs from frozen302v2 by exactly one byte-\nprojected expression: pipe DuplicateHandle requests GENERIC_READ in place of\nFILE_READ_DATA|SYNCHRONIZE. Reversing that statement recovers the complete old\nparent source byte-for-byte. Every other native helper/client/wire-v2/package/\ncodec/model/CMake/product input remains unchanged. The documented grant maps\nto0x120089, matching306 actual successful GetNamedPipeInfo evidence. It adds\nread-EA/read-attributes/read-control, not write/delete/token/process-control or\nJob-set access. The receiver query and all admission/retirement gates remain.\n\nThe private builder uses named fresh output/receipt/source-slot substitutions,\nan exact CMake filename adapter, extra frozen-history checks and accepted305\ncontext lineage. Its normalized AST equals the preserved expected projection.\nThe first generator asserted before producing/executing a builder because an\noverbroad stage-prefix substitution also matched the old CMake name; its helper\nis preserved. The corrected generator targets only the exact prefix literal.\nNo failed target or native build was hidden by that source-generation stop.\n\nFresh task307-native-h1y93mbd passes all ten original pinned build/check commands:\nMSVC14.36/SDK22621/C++20/staticCRT/W4WX, native format, Ruff and74 frozen pure\nprotocol counterexamples. Helper152576/DLL146944/client164352 bytes and MSI\n167936 bytes stay below262144. Their SHA256 values are respectively\n30c9935b3a4102d3915a8255698b3940d295f6f08d7f610b55e586948233ca62,\n9b1e483bfdfd370729f2a359439520410897bf331de8028b2d73dc1561c4e182,\n65759e13e8bfe909cdff1ca4edc28566aefb51379808db196c380d599f791b29,\nand19c2f0f5834214fb013b60524f054e0239d1666fb7c3ab3d2eeae4e1099cb4cd.\n\nActual local DLL load invokes three invalidMSI0 gates: all1603 with errors6/6/6,\nzero file/child outputs, then originalDLL free once succeeds. Original helper\n16280 exits5 and client19280 exits740, outputEOF observed; no actual MSI/intent\ncreation in this ordinary non-SYSTEM/non-admin context. Package construction\ncloses66 SDK handles, accepted inspection50; missing-no-impersonate/publication\nschema variants reject. Pure models are5 synthetic positive/74 negative records,\nnot real SYSTEM/handoff evidence.\n\nThe new compiled runfef054db5ab7 has a fresh remote namespace and carries the\naccepted305 current-context receipt hash. Public protocol/QA metadata remain\nversion2 and QA302 names/ProductCode; these names are not authorization and\nnone of the old compiled runs is reused. Old invalid302v2 receipt/images remain\nhistorical. No target connection/upload/installation occurs in307.\n\nAll59 product/SDK inputs and frozen299-306 source/captures remain byte-exact.\nSame128-byte five-capability wire, trueMSI gate, receiver native binding/ACK,\nsuspended-own-helper cancellation boundary, active1/noKill/noBreakaway Job,\ntotal1-active0-term0-members0, original process/thread/host/EOF and unknown-close\nretention remain unchanged. No frame/image/context/time or process limit rises.\nNo ProgramFiles/SCM/store/DPAPI/VPN operation or old cleanup occurs.\n\nThis source/build checkpoint addresses I3061 but does not accept actual SYSTEM\npipe transfer, USER callback ACK, helper cancellation or shared MSI host timing.\nNext separately gate one fresh trueMSI readonly observer using these frozen307\nimages, unchanged303 worker/receiver, and accepted305 current context. Observe\nevery original coordinator/Job/child/pipe/host/input pin or bounded partial;\nnever kill the shared MSI host or turn timeout into retirement. REQ267 faults,\nconcurrency/crash recovery/caller and fullMB4 remain open. Same-agent review.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1433
     }
   ],
   "pending_plan_update_sections": [],
@@ -55910,8 +56041,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "cc550d87e655843a60f57294d051cc4a2a3b4c1ebd6e2cf8d3a9b61d6212b7f3",
-  "ready_task_output_plan_fingerprint": "cc550d87e655843a60f57294d051cc4a2a3b4c1ebd6e2cf8d3a9b61d6212b7f3",
+  "exploration_output_plan_fingerprint": "d9b830f89efdeffd4b58a7d94d068691b4941c82c2ee38abe573eea9fc278f0c",
+  "ready_task_output_plan_fingerprint": "d9b830f89efdeffd4b58a7d94d068691b4941c82c2ee38abe573eea9fc278f0c",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
