@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T03:44:47+00:00",
+  "updated_at_utc": "2026-12-18T03:52:43+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1362-20261218034011",
-  "exploration_output_plan_revision": 1362,
-  "exploration_output_at_utc": "2026-12-18T03:40:11+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1365-20261218034615",
+  "exploration_output_plan_revision": 1365,
+  "exploration_output_at_utc": "2026-12-18T03:46:15+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1362-20261218034011",
-  "ready_task_output_plan_revision": 1362,
-  "ready_task_output_at_utc": "2026-12-18T03:40:11+00:00",
-  "current_focus": "Fresh actual SYSTEM InstalledRuntime acceptance on verified new Windows context",
-  "next_gate": "Local build prerequisite passes; actual SYSTEM unrun",
+  "ready_task_output_id": "continuous-hardening-r1365-20261218034615",
+  "ready_task_output_plan_revision": 1365,
+  "ready_task_output_at_utc": "2026-12-18T03:46:15+00:00",
+  "current_focus": "REQ263 composition uncertainty/failure/concurrency/recovery after actual positive component",
+  "next_gate": "Actual fivecase component accepted; parent failure/recovery scope remains",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3441,6 +3441,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK287 actual SYSTEM existing-only component accepted; parent partial",
+      "timestamp_utc": "2026-12-18T03:52:43+00:00",
+      "event_sequence": 4946,
+      "delivered": "Fresh actual fivecase SYSTEM admission/refusal/binding/collision/reopen and independent full lifetime/poststate proof",
+      "verified": "source-only:5methods264negative proofs/exact frozen inputs/Ruff/PSparse. fixture-only: actual5+2RPC0closed/local0closed/full2680-read2-rawSD/2originalJobs-before54pins/131events49759/55guards and outsidebaseline equal. Actual positive component accepted; wholeREQ263 partial, no production activation/fullMB4.",
+      "next": "Commit/push287, then inspect InstalledRuntime close/unknown/dependency ordering and current tests versus required composition uncertainty/concurrency/recovery. Select smallest evidenced missing REQ263 component and plan/implement/native-validate it separately; preserve accepted287/286/285 and all historical failures/UNKNOWN. Do not invent trusted package identity or activate production host/initializer/IPC/network paths.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-263"
+      ]
     }
   ],
   "blocks": [
@@ -5302,8 +5314,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1362,
-  "event_sequence": 4933,
+  "plan_revision": 1365,
+  "event_sequence": 4947,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9320,6 +9332,16 @@
           "REQ-263"
         ],
         "plan_revision": 1362
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:46:13+00:00",
+        "event_sequence": 4936,
+        "role": "planner",
+        "evidence": "Planned TASK-287 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for coordinator/models/two docs. Exact285 runtime/framed transport and286 native build, original278 runner only namespace change. Source gates precede one actual monitored SYSTEM component; all oldUNKNOWN/product/frozen sources preserved, complete raw Job/pin/SCM/postguard proofs mandatory, production caller/recovery/fullMB4 deferred.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1365
       }
     ],
     "implementer": [
@@ -12435,6 +12457,16 @@
           "REQ-263"
         ],
         "plan_revision": 1362
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:52:40+00:00",
+        "event_sequence": 4943,
+        "role": "implementer",
+        "evidence": "Implemented TASK-287 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1365-20261218034615 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1365-20261218034643. Added qa_task287_system_installed_runtime.py and qa_task287_system_models.py plus two docs. Reused exact285 framed decoder and memory manifest adapter, exact286 build/current root/34runtime7seed/55guard, original278 runner namespace-only. Added independent raw Job/event/pin checks and local codec readback; no product/native binary/old failed changes. One fresh actual coordinator complete; scoped positive component recorded, whole requirement remainspartial.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1365
       }
     ],
     "validator": [
@@ -15339,6 +15371,16 @@
           "REQ-263"
         ],
         "plan_revision": 1362
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:52:41+00:00",
+        "event_sequence": 4944,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-287 REQ-263 source-only:5methods264negative raw Job/result/order/pin cases, exact oldrunner namespace/current54-28/native286/codec/runtime/archive/failure projections, frame36814-command3325 originalcaps, Ruff-format/PSparse. fixture-only: oneactual b42943a1f0b8 fivecase SYSTEM positive/missingroot/wrongdigest/sharingcollision/reopen, full2680 canonicalBase64/read2/four112SD ready-done exact independent readback.5RPC+2outsideRPC0closed/local0closed, original2Jobs raw48 total2known2active0terminated0/EOF/exit0 before54pins,131events49759hash6ea41f.../55guards/outside baseline equal and fixed native names absent. No saved PID adoption/cleanup retry; all started coordinators observed. Scoped component only; wholeREQ263 uncertainty/recovery/trusted caller/fullMB4 pending.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1365
       }
     ],
     "reviewer": [
@@ -18233,6 +18275,16 @@
           "REQ-263"
         ],
         "plan_revision": 1362
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:52:42+00:00",
+        "event_sequence": 4945,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-287 REQ-263 Implementation Quality Contract in same-agent review. Fresh actual positive/refusal/binding/collision/reopen accepts corrected two-read native proof with no source/bound weakening. Independent native raw Job/pin/codec/fixed-name/outside evidence complete; all original coordinators known0closed, no historical failure relabel or UNKNOWN cleanup. Obvious better alternative to accepting only synthetic/build/login results is this original actual native run and full independent readback. QA trusted setup remains bounded component evidence; parent requirement stayspartial for uncertainty/concurrency/recovery and production authority/initializer/IPC/fullVPN/fullMB4. Next inspect actual composition failure ownership before linking.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1365
       }
     ],
     "closer": []
@@ -18240,22 +18292,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4923,
+  "exploration_output_event_sequence": 4937,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4924,
+  "ready_task_output_event_sequence": 4938,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1303-20261217071428",
-      "timestamp_utc": "2026-12-17T07:14:28+00:00",
-      "plan_revision": 1303,
-      "event_sequence": 4681,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-270"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1305-20261217071511",
       "timestamp_utc": "2026-12-17T07:15:11+00:00",
@@ -18464,15 +18505,26 @@
         "TASK-286"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1365-20261218034615",
+      "timestamp_utc": "2026-12-18T03:46:15+00:00",
+      "plan_revision": 1365,
+      "event_sequence": 4938,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-287"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-286",
-  "current_task_entered_at_utc": "2026-12-18T03:40:13+00:00",
-  "current_task_event_sequence": 4925,
-  "current_task_ready_output_id": "continuous-hardening-r1362-20261218034011",
+  "current_task_id": "TASK-287",
+  "current_task_entered_at_utc": "2026-12-18T03:46:17+00:00",
+  "current_task_event_sequence": 4939,
+  "current_task_ready_output_id": "continuous-hardening-r1365-20261218034615",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T03:44:47+00:00",
-  "current_task_closure_event_sequence": 4933,
+  "current_task_closed_at_utc": "2026-12-18T03:52:43+00:00",
+  "current_task_closure_event_sequence": 4947,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21373,36 +21425,33 @@
       "event_sequence": 4933,
       "entry_event_sequence": 4925,
       "ready_task_output_id": "continuous-hardening-r1362-20261218034011"
+    },
+    {
+      "task_id": "TASK-287",
+      "status": "partial",
+      "reason": "checkpoint TASK287 actual SYSTEM existing-only component accepted; parent partial: Fresh actual fivecase SYSTEM admission/refusal/binding/collision/reopen and independent full lifetime/poststate proof",
+      "next": "Commit/push287, then inspect InstalledRuntime close/unknown/dependency ordering and current tests versus required composition uncertainty/concurrency/recovery. Select smallest evidenced missing REQ263 component and plan/implement/native-validate it separately; preserve accepted287/286/285 and all historical failures/UNKNOWN. Do not invent trusted package identity or activate production host/initializer/IPC/network paths.",
+      "timestamp_utc": "2026-12-18T03:52:43+00:00",
+      "event_sequence": 4947,
+      "entry_event_sequence": 4939,
+      "ready_task_output_id": "continuous-hardening-r1365-20261218034615"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1362-20261218034055",
-  "pre_edit_plan_revision": 1362,
-  "pre_edit_at_utc": "2026-12-18T03:40:55+00:00",
-  "pre_edit_event_sequence": 4928,
-  "pre_edit_task_id": "TASK-286",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1365-20261218034643",
+  "pre_edit_plan_revision": 1365,
+  "pre_edit_at_utc": "2026-12-18T03:46:43+00:00",
+  "pre_edit_event_sequence": 4942,
+  "pre_edit_task_id": "TASK-287",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task286-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task286-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task286-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task286-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task286-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task286-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task286-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task286-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task286-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task286-release-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task286-installed-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task286-installed-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task286_installed_runtime.py",
-    ".idea-to-code/continuous-hardening/artifacts/task286_release_codec.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task286_context_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task287_system_installed_runtime.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task287_system_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1362-20261218034011",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1362-20261218034011",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1365-20261218034615",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1365-20261218034615",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -31089,6 +31138,23 @@
       "plan_revision": 1362,
       "event_sequence": 4928,
       "at_utc": "2026-12-18T03:40:55+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1365-20261218034643",
+      "task_id": "TASK-287",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task287_system_installed_runtime.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task287_system_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1365-20261218034615",
+      "exploration_output_id": "continuous-hardening-explore-r1365-20261218034615",
+      "visible_output_id": "continuous-hardening-visible-r1365-20261218034640",
+      "plan_revision": 1365,
+      "event_sequence": 4942,
+      "at_utc": "2026-12-18T03:46:43+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -40303,6 +40369,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1362-20261218034011",
       "event_sequence": 4927,
       "acquired_at_utc": "2026-12-18T03:40:53+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1365-20261218034642",
+      "owner": "agent",
+      "task_id": "TASK-287",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task287_system_installed_runtime.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task287_system_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1365,
+      "ready_task_output_id": "continuous-hardening-r1365-20261218034615",
+      "exploration_output_id": "continuous-hardening-explore-r1365-20261218034615",
+      "event_sequence": 4941,
+      "acquired_at_utc": "2026-12-18T03:46:42+00:00"
     }
   ],
   "delegation_records": [
@@ -42491,6 +42573,16 @@
       "plan_revision": 1359,
       "event_sequence": 4920,
       "recorded_at_utc": "2026-12-18T03:40:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1362-20261218034606",
+      "classification": "new-related-scope",
+      "summary": "TASK287 actual fresh SYSTEM component",
+      "rationale": "286 fresh pinned native build passed and pushed5452446; approved285 root supports actual new isolated component acceptance. Original278 failed remains frozen.",
+      "action": "REQ-263 TASK287 fresh actual SYSTEM existing-only InstalledRuntime component on approved285 context with exact286 build. Preserve frozen286 native12/builder/codec/images and54product/28inputs; no product edits. Adapt old278 coordinator only actual admitted285 root/runtime34/source7/55guard and independent hostkey, exact286 service namespace/version18/read2, fresh cohort. Use exact285 length-framed PowerShell transport and memory manifest adapter (no EOF wait); original RUNNER only namespace286 substitution. Retain full2680/Base64/fivecases/OSserviceSID/rawSD/all actor15s-outer40s/byte caps/54pins/original2Jobs/SCM-fixedroot cleanup-beforepins. Add independent raw accounting/order validator and direct codec readback. Existing55guards and outside definitions checked pre/post via exact285 post bootstrap, no prior failed root adoption or cleanup. Local source models/projections/PS parse/Ruff before one actual finite monitored run; record bounded failure or honest component result. Trusted production service/caller/initializer/IPC/recovery/fullVPN/MB4 remain pending. Credentials memory/stdin only; explicit user authorization covers host and commit/push.",
+      "plan_revision": 1362,
+      "event_sequence": 4934,
+      "recorded_at_utc": "2026-12-18T03:46:06+00:00"
     }
   ],
   "scope_override_records": [
@@ -43406,7 +43498,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1362-20261218034052",
+  "visible_output_id": "continuous-hardening-visible-r1365-20261218034640",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -48027,6 +48119,20 @@
       "at_utc": "2026-12-18T03:40:52+00:00",
       "assistant_body_sha256": "eea08786a8caf93da3b48acaaa0edd20528a8b5057009bdecaed724393f4919b",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1365-20261218034640",
+      "task_id": "TASK-287",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1365-20261218034615",
+      "exploration_output_id": "continuous-hardening-explore-r1365-20261218034615",
+      "plan_revision": 1365,
+      "event_sequence": 4940,
+      "at_utc": "2026-12-18T03:46:40+00:00",
+      "assistant_body_sha256": "d7f4b33617ec2411b510b410346bce88f9c6a5883e04612dbfc03a938d7099e9",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -48334,9 +48440,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T03:40:08+00:00",
-  "master_backlog_plan_revision": 1362,
-  "master_backlog_event_sequence": 4921,
+  "master_backlog_synced_at_utc": "2026-12-18T03:46:12+00:00",
+  "master_backlog_plan_revision": 1365,
+  "master_backlog_event_sequence": 4935,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -52342,6 +52448,28 @@
         "REQ-263"
       ],
       "plan_revision": 1362
+    },
+    {
+      "timestamp_utc": "2026-12-18T03:46:07+00:00",
+      "id": "D-287-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ-263 TASK287 fresh actual SYSTEM existing-only InstalledRuntime component on approved285 context with exact286 build. Preserve frozen286 native12/builder/codec/images and54product/28inputs; no product edits. Adapt old278 coordinator only actual admitted285 root/runtime34/source7/55guard and independent hostkey, exact286 service namespace/version18/read2, fresh cohort. Use exact285 length-framed PowerShell transport and memory manifest adapter (no EOF wait); original RUNNER only namespace286 substitution. Retain full2680/Base64/fivecases/OSserviceSID/rawSD/all actor15s-outer40s/byte caps/54pins/original2Jobs/SCM-fixedroot cleanup-beforepins. Add independent raw accounting/order validator and direct codec readback. Existing55guards and outside definitions checked pre/post via exact285 post bootstrap, no prior failed root adoption or cleanup. Local source models/projections/PS parse/Ruff before one actual finite monitored run; record bounded failure or honest component result. Trusted production service/caller/initializer/IPC/recovery/fullVPN/MB4 remain pending. Credentials memory/stdin only; explicit user authorization covers host and commit/push. Alternative using old failed coordinator transport/root would repeat known defects. Use original native lifecycle with proved framed transport and admitted context; never weaken proof.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1362
+    },
+    {
+      "timestamp_utc": "2026-12-18T03:52:39+00:00",
+      "id": "I-287-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Fresh b42943a1f0b8 actual SYSTEM existing-only fivecase component accepted with exact286 native and285 runtime/context:5RPC+2outsideRPC0closed/local0closed,2originalJobs/raw48 total2known2active0terminated0 before54pins, full2680canonicalBase64/read2/raw112SD/fixed-name cleanup,131events49759SHA6ea41f.../55guards andoutside baseline equal. Old278/256/259/283UNKNOWN and284failure unchanged. Product54/28/142-96-98/native12 frozen. WholeREQ263 remainsopen for composition uncertainty/concurrency/recovery; trusted production caller/installer/IPC/fullMB4 pending. No useful further skill change found; direct original evidence and finite monitoring resolved actual blocker.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1365
     }
   ],
   "pending_plan_update_sections": [],
@@ -52879,8 +53007,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "89f963122ebd5fc8f573689f86e4b43bed0f5bb11f0558302554c58c42d8718b",
-  "ready_task_output_plan_fingerprint": "89f963122ebd5fc8f573689f86e4b43bed0f5bb11f0558302554c58c42d8718b",
+  "exploration_output_plan_fingerprint": "f532184bfb4926d98da2cf10f601fcce6b70e0a3133bf0ad56c2f51dccadb3e0",
+  "ready_task_output_plan_fingerprint": "f532184bfb4926d98da2cf10f601fcce6b70e0a3133bf0ad56c2f51dccadb3e0",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

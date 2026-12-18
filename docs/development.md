@@ -2995,3 +2995,6 @@ TASK285 new Windows ordinary QA context passes a complete original run: signatur
 
 
 TASK286 fresh context-bound native fixture builds with pinned MSVC/SDK and unchanged54native/28product. Exact12/codec projections,13models372codec negatives plus context/admission negatives, formatting/import/size checks pass. Initial local guard refused LF-constant versus CRLF-executed hash transcription before compiler, now explicit regression; frozen bytes unchanged. No remote execution. ParentREQ263 actualSYSTEM pending; next fresh framed coordinator on285 approved context. See [native build](windows-owner-installation.md#task286-new-context-native-fixture-build-actual-system-pending).
+
+
+TASK287 fresh actual SYSTEM InstalledRuntime positive/refusal/binding/collision/reopen component accepted: frozen286 native/285 runtime;5RPC+2outsideRPC0closed/local0closed, complete2680/Base64/fivecases/read2/rawSD,2originalJobs independent48byte accounting before54pins,131events49759 and55postguard/outside snapshots equal.5source methods264negatives/Ruff/PS parse pass. No product change; old failures/UNKNOWN preserved. WholeREQ263 composition uncertainty/recovery and trusted production caller/initializer/IPC/fullVPN/MB4 remain pending. See [SYSTEM component evidence](windows-owner-installation.md#task287-actual-system-installedruntime-component-accepted).

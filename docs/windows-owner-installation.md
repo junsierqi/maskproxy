@@ -3391,3 +3391,64 @@ installer/initializer/IPC/recovery/fullVPN and MB4 remain pending. Preserve old2
 256/259/283UNKNOWN and original284failure; no oldroot adoption/cleanup/retry.
 
 Private task286-installed-runtime-build.json SHA256 c386b0b70590abf49bed047a4542bfcb7727cfd8a053defa65a34b838b5314e0; actor SHA256 6e49bc9ee07d295f6459b24033e2536e2d46c2808b29aeb1bf2146a86e7fcfa3; storage SHA256 b042bb323eedc432c788be0c1615bd8e3b8e513b6f91a11665a9ecd26f2ffa8c.
+
+
+## TASK287 actual SYSTEM InstalledRuntime component accepted
+
+The separately staged coordinator uses exact286 build and approved285 private
+runtime34/current QA seed7 on the new authorized Windows host. Original278 native
+runner is unchanged except namespace286; no product54/28/source142/SDK96/package98,
+native12/codec/build binary or old failed/UNKNOWN input changed. The transport
+uses byte-exact285 length-framed decoder (body65532/total65536/command8192) and a
+size/hash-bound private manifest/runner memory-stdin adapter. Native child EOF,
+original actor15s/outer40s and every original proof/cleanup bound stay mandatory.
+The actual full-stage packet is36814bytes/command3325chars, not an increased cap.
+
+Before remote launch, five source-model methods/264 negative cases pass for
+original48byte Job API/accounting and once-close/pin order, result/context/frame
+bounds and exact old runner/frozen native projections; Ruff/format and native
+PowerShell parser pass. Synthetic model proofs are explicitly source-only.
+No model, successful build or login identity is used as actual SYSTEM authority.
+
+One original actual cohort b42943a1f0b8 completes: preflight/stage/ready/run/post
+RPCs all0/channelclosed, two independent admitted285 pre/post bootstrap RPCs
+also0/channelclosed, and original local coordinator0/closed/stderr empty. The
+PowerShell phase stderr contains CLIXML module-preparation progress, not an error;
+raw streams and hashes remain retained. Actual actor runs as non-impersonating
+SYSTEM with its admitted enabled service SID and completes all five existing-only
+composition cases: missing root refusal, wrong release digest refusal, valid
+admission/binding, sharing collision refusal, and reopen after known close.
+The two successful cases each report exactly2 release reads (payload and EOF),
+not the old rejected1-word oracle. Four canonical bounded actor frames contain
+full2680byte ready/done proofs; independent file readback and strict native-SID
+raw descriptor checks pass. Four112byte SDs match before/after; all fixed counters,
+actual file IDs, live binding, original child/producer/native cleanup receipts
+are checked by the frozen actor and independently re-decoded locally.
+
+Two original outer Jobs (each including its observed console child) have exact
+raw48byte accounting total==known==2, active0/terminated0 before known close;
+exit0, outputEOF and fully retired graphs are observed. All54 pins close in
+ordered once-only pairs after both Jobs, with native_safe/calling/final receipts.
+Three original native-name checks observe absent test service and fixed image/
+data/protected roots before/between/after owned activity. Captured131events/
+49759bytes SHA256 is
+6ea41f077020ed0f378ea0c25d90789a414bee6a712c2680adebec305adc9d21.
+All55 admitted runtime/source/marker/archive/old ordinary-stage hashes match
+before/after and independent outside environment/Python registry/associations/
+service-definition snapshots equal the admitted baseline. New private fixture
+and evidence files remain retained; old278/256/259/283UNKNOWN and original284
+failure remain untouched, not adopted, retried, retired or rewritten successful.
+
+This accepts the fresh actual positive/refusal/binding/collision/reopen component
+of REQ263, resolving the earlier278 fixture-oracle blocker. REQ263 remains open
+for separately scoped composition uncertainty/failure/concurrency/recovery
+obligations; its broader requirement must not be auto-closed from this component.
+QA account/SYSTEM and native fixture setup are trusted; parameters, path hashes,
+cloned account SID and lookup metadata do not authenticate a production caller.
+Trusted package/service/current-image admission, installer initializer,
+authenticated IPC, durable recovery/fullVPN and fullMB4 remain pending. Same-agent
+review only. Next inspect composition close/uncertainty ownership against current
+native tests and existing fault evidence, select the smallest missing required
+component, then plan/build/validate it before production linking or activation.
+
+Private task287-system-installed-runtime-audit.json SHA256 5e2e5d2c51d6f133c0c38e6e5a260f844aa79ba56964bf8c1bfe6ef151de223d; executed coordinator SHA256 072f68b284013ba58a431167c2cefbc53c5a40144eaa15ca79d277e38d1e32a7; runner raw SHA256 d1106d1effdd53d65ec1602216ed6014bac1157e8ac2b62e7e500977fda0fff6.

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Fresh actual SYSTEM InstalledRuntime acceptance on verified new Windows context
-- Next gate: Local build prerequisite passes; actual SYSTEM unrun
+- Current focus: REQ263 composition uncertainty/failure/concurrency/recovery after actual positive component
+- Next gate: Actual fivecase component accepted; parent failure/recovery scope remains
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-286 REQ-263 requirements/acceptance matrix/implementation plan and quality contract. Fresh12 native inputs/builder/codec/models/two docs only; reversible namespace/root/version changes from279 and exact accepted285 provenance guard. Local pinned build and negative cases before separately scoped actualSYSTEM; oldUNKNOWN/failures/product/native54 unchanged. | REQ-263 |
-| Implementer | Implemented TASK-286 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1362-20261218034011 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1362-20261218034055. Added fresh task286 native12 QA sources, qa_task286_installed_runtime.py, task286_release_codec.py, qa_task286_context_models.py and two docs. Changed only namespace/root/magic/version18 from corrected279, bound actual285 audit/raw executed files/public hostkey/header. Kept all product54/28 and old inputs/UNKNOWN, no remote invocation. Initial raw-hash transcription refused and corrected before build; explicit newline proof added. | REQ-263 |
-| Validator | Validated command/path TASK-286 REQ-263 source-only:13methods372codec-framing-case-SD negatives plus wrong/duplicate macro and six frozen corruption cases; exact12native/codec substitutions/product28 frozen copies/current54/archive/source142-SDK96-package98; rawCRLF versus normalizedLF explicit proof, Ruffcheck-format/clang-format pass. fixture-only: pinned MSVC14.36/SDK22621 C++20 W4WX static actual configure0/build0 original outputs closed, actor172544/storage258048 imports/caps pass. No remote or native SYSTEM execution; initial local admission failure retained and fixed, parentREQ263 partial. | REQ-263 |
-| Reviewer | Reviewed TASK-286 REQ-263 Implementation Quality Contract in same-agent review. Exact context-only projections preserve corrected two-read full2680/fivecase/SD/Base64/limits; original product54/28 and all failed/UNKNOWN provenance unchanged. Obvious better alternative to reusing old-context binaries or normalizing frozen bytes is a fresh pinned rebuild with exact raw executable-context binding and separate text projection. Local configure/build/models pass; this is prerequisite only, not SYSTEM/production authentication/recovery/fullMB4. Next actual coordinator remains separately scoped. | REQ-263 |
+| Planner | Planned TASK-287 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for coordinator/models/two docs. Exact285 runtime/framed transport and286 native build, original278 runner only namespace change. Source gates precede one actual monitored SYSTEM component; all oldUNKNOWN/product/frozen sources preserved, complete raw Job/pin/SCM/postguard proofs mandatory, production caller/recovery/fullMB4 deferred. | REQ-263 |
+| Implementer | Implemented TASK-287 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1365-20261218034615 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1365-20261218034643. Added qa_task287_system_installed_runtime.py and qa_task287_system_models.py plus two docs. Reused exact285 framed decoder and memory manifest adapter, exact286 build/current root/34runtime7seed/55guard, original278 runner namespace-only. Added independent raw Job/event/pin checks and local codec readback; no product/native binary/old failed changes. One fresh actual coordinator complete; scoped positive component recorded, whole requirement remainspartial. | REQ-263 |
+| Validator | Validated command/path TASK-287 REQ-263 source-only:5methods264negative raw Job/result/order/pin cases, exact oldrunner namespace/current54-28/native286/codec/runtime/archive/failure projections, frame36814-command3325 originalcaps, Ruff-format/PSparse. fixture-only: oneactual b42943a1f0b8 fivecase SYSTEM positive/missingroot/wrongdigest/sharingcollision/reopen, full2680 canonicalBase64/read2/four112SD ready-done exact independent readback.5RPC+2outsideRPC0closed/local0closed, original2Jobs raw48 total2known2active0terminated0/EOF/exit0 before54pins,131events49759hash6ea41f.../55guards/outside baseline equal and fixed native names absent. No saved PID adoption/cleanup retry; all started coordinators observed. Scoped component only; wholeREQ263 uncertainty/recovery/trusted caller/fullMB4 pending. | REQ-263 |
+| Reviewer | Reviewed TASK-287 REQ-263 Implementation Quality Contract in same-agent review. Fresh actual positive/refusal/binding/collision/reopen accepts corrected two-read native proof with no source/bound weakening. Independent native raw Job/pin/codec/fixed-name/outside evidence complete; all original coordinators known0closed, no historical failure relabel or UNKNOWN cleanup. Obvious better alternative to accepting only synthetic/build/login results is this original actual native run and full independent readback. QA trusted setup remains bounded component evidence; parent requirement stayspartial for uncertainty/concurrency/recovery and production authority/initializer/IPC/fullVPN/fullMB4. Next inspect actual composition failure ownership before linking. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26566,5 +26566,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-18T03:44:47+00:00 - checkpoint
 
 - Detail: TASK286 fresh native fixture built; actual SYSTEM pending: Fresh exact-context native12/builder/codec/source models and actual pinned build; verified: source-only:13model methods372codec negatives plus context/admission cases and exact frozen projections/Ruff/clang-format. fixture-only: pinned configure0/build0/imports/caps and original output closure, no native target execution. ParentREQ263 partial.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-18T03:46:06+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1362-20261218034606: new-related-scope TASK287 actual fresh SYSTEM component
+
+### 2026-12-18T03:46:07+00:00 - record-D
+
+- Detail: D-287-1: REQ-263 TASK287 fresh actual SYSTEM existing-only InstalledRuntime component on approved285 context with exact286 build. Preserve frozen286 native12/builder/codec/images and54product/28inputs; no product edits. Adapt old278 coordinator only actual admitted285 root/runtime34/source7/55guard and independent hostkey, exact286 service namespace/version18/read2, fresh cohort. Use exact285 length-framed PowerShell transport and memory manifest adapter (no EOF wait); original RUNNER only namespace286 substitution. Retain full2680/Base64/fivecases/OSserviceSID/rawSD/all actor15s-outer40s/byte caps/54pins/original2Jobs/SCM-fixedroot cleanup-beforepins. Add independent raw accounting/order validator and direct codec readback. Existing55guards and outside definitions checked pre/post via exact285 post bootstrap, no prior failed root adoption or cleanup. Local source models/projections/PS parse/Ruff before one actual finite monitored run; record bounded failure or honest component result. Trusted production service/caller/initializer/IPC/recovery/fullVPN/MB4 remain pending. Credentials memory/stdin only; explicit user authorization covers host and commit/push. Alternative using old failed coordinator transport/root would repeat known defects. Use original native lifecycle with proved framed transport and admitted context; never weaken proof.
+- Covers: REQ-263
+
+### 2026-12-18T03:46:12+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T03:46:13+00:00 - role-planner
+
+- Detail: Planned TASK-287 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for coordinator/models/two docs. Exact285 runtime/framed transport and286 native build, original278 runner only namespace change. Source gates precede one actual monitored SYSTEM component; all oldUNKNOWN/product/frozen sources preserved, complete raw Job/pin/SCM/postguard proofs mandatory, production caller/recovery/fullMB4 deferred.
+- Covers: REQ-263
+
+### 2026-12-18T03:46:15+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1365-20261218034615
+
+### 2026-12-18T03:46:17+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-287; ready_output=continuous-hardening-r1365-20261218034615
+
+### 2026-12-18T03:46:40+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1365-20261218034640 for TASK-287
+
+### 2026-12-18T03:46:42+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1365-20261218034642: agent owns TASK-287
+
+### 2026-12-18T03:46:43+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1365-20261218034643 for TASK-287
+
+### 2026-12-18T03:52:39+00:00 - record-I
+
+- Detail: I-287-1: Fresh b42943a1f0b8 actual SYSTEM existing-only fivecase component accepted with exact286 native and285 runtime/context:5RPC+2outsideRPC0closed/local0closed,2originalJobs/raw48 total2known2active0terminated0 before54pins, full2680canonicalBase64/read2/raw112SD/fixed-name cleanup,131events49759SHA6ea41f.../55guards andoutside baseline equal. Old278/256/259/283UNKNOWN and284failure unchanged. Product54/28/142-96-98/native12 frozen. WholeREQ263 remainsopen for composition uncertainty/concurrency/recovery; trusted production caller/installer/IPC/fullMB4 pending. No useful further skill change found; direct original evidence and finite monitoring resolved actual blocker.
+- Covers: REQ-263
+
+### 2026-12-18T03:52:40+00:00 - role-implementer
+
+- Detail: Implemented TASK-287 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1365-20261218034615 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1365-20261218034643. Added qa_task287_system_installed_runtime.py and qa_task287_system_models.py plus two docs. Reused exact285 framed decoder and memory manifest adapter, exact286 build/current root/34runtime7seed/55guard, original278 runner namespace-only. Added independent raw Job/event/pin checks and local codec readback; no product/native binary/old failed changes. One fresh actual coordinator complete; scoped positive component recorded, whole requirement remainspartial.
+- Covers: REQ-263
+
+### 2026-12-18T03:52:41+00:00 - role-validator
+
+- Detail: Validated command/path TASK-287 REQ-263 source-only:5methods264negative raw Job/result/order/pin cases, exact oldrunner namespace/current54-28/native286/codec/runtime/archive/failure projections, frame36814-command3325 originalcaps, Ruff-format/PSparse. fixture-only: oneactual b42943a1f0b8 fivecase SYSTEM positive/missingroot/wrongdigest/sharingcollision/reopen, full2680 canonicalBase64/read2/four112SD ready-done exact independent readback.5RPC+2outsideRPC0closed/local0closed, original2Jobs raw48 total2known2active0terminated0/EOF/exit0 before54pins,131events49759hash6ea41f.../55guards/outside baseline equal and fixed native names absent. No saved PID adoption/cleanup retry; all started coordinators observed. Scoped component only; wholeREQ263 uncertainty/recovery/trusted caller/fullMB4 pending.
+- Covers: REQ-263
+
+### 2026-12-18T03:52:42+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-287 REQ-263 Implementation Quality Contract in same-agent review. Fresh actual positive/refusal/binding/collision/reopen accepts corrected two-read native proof with no source/bound weakening. Independent native raw Job/pin/codec/fixed-name/outside evidence complete; all original coordinators known0closed, no historical failure relabel or UNKNOWN cleanup. Obvious better alternative to accepting only synthetic/build/login results is this original actual native run and full independent readback. QA trusted setup remains bounded component evidence; parent requirement stayspartial for uncertainty/concurrency/recovery and production authority/initializer/IPC/fullVPN/fullMB4. Next inspect actual composition failure ownership before linking.
+- Covers: REQ-263
+
+## TASK287 actual SYSTEM existing-only component accepted; parent partial (gate: partial)
+
+- Timestamp: 2026-12-18T03:52:43+00:00
+- Delivered: Fresh actual fivecase SYSTEM admission/refusal/binding/collision/reopen and independent full lifetime/poststate proof
+- Verified: source-only:5methods264negative proofs/exact frozen inputs/Ruff/PSparse. fixture-only: actual5+2RPC0closed/local0closed/full2680-read2-rawSD/2originalJobs-before54pins/131events49759/55guards and outsidebaseline equal. Actual positive component accepted; wholeREQ263 partial, no production activation/fullMB4.
+- Next: Commit/push287, then inspect InstalledRuntime close/unknown/dependency ordering and current tests versus required composition uncertainty/concurrency/recovery. Select smallest evidenced missing REQ263 component and plan/implement/native-validate it separately; preserve accepted287/286/285 and all historical failures/UNKNOWN. Do not invent trusted package identity or activate production host/initializer/IPC/network paths.
+- Covers: REQ-263
+
+### Verification - TASK287 actual SYSTEM existing-only component accepted; parent partial (gate: partial)
+
+- Timestamp: 2026-12-18T03:52:43+00:00
+- Verified: source-only:5methods264negative proofs/exact frozen inputs/Ruff/PSparse. fixture-only: actual5+2RPC0closed/local0closed/full2680-read2-rawSD/2originalJobs-before54pins/131events49759/55guards and outsidebaseline equal. Actual positive component accepted; wholeREQ263 partial, no production activation/fullMB4.
+- Covers: REQ-263
+
+### 2026-12-18T03:52:43+00:00 - checkpoint
+
+- Detail: TASK287 actual SYSTEM existing-only component accepted; parent partial: Fresh actual fivecase SYSTEM admission/refusal/binding/collision/reopen and independent full lifetime/poststate proof; verified: source-only:5methods264negative proofs/exact frozen inputs/Ruff/PSparse. fixture-only: actual5+2RPC0closed/local0closed/full2680-read2-rawSD/2originalJobs-before54pins/131events49759/55guards and outsidebaseline equal. Actual positive component accepted; wholeREQ263 partial, no production activation/fullMB4.; gate: partial
 - Covers: REQ-263
 
