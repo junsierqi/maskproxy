@@ -3066,3 +3066,6 @@ TASK303 is [partial: OS preflight refused](windows-owner-installation.md#task303
 
 
 TASK304 is [partial: current context differs](windows-owner-installation.md#task304-current-context-admission-remains-partial). Original8696exit1EOF/beforeRPC1closed; no after/audit/MSI. Readonly15332exit0EOF identifies exactly OSbuild/servicecount/serviceDefs-digest variance; current252 vs old274, identities/reason unknown. Entry-only version migration and inconsistent synthetic OS/outside model corrected with cross-field refusal regression;72existing negatives pass. Preserve oldbaseline/all59-303/failedlong-command31352. Next inspect current services and separately decide explicitcurrentcontext, no blanket rebaseline or newserver requirement.
+
+
+TASK305 [accepts a separate current context](windows-owner-installation.md#task305-separately-observed-current-context-accepted): original10808exit0EOF/twoRPC0closed, exact26300/service252 snapshot and boundednativeinventory equaltwice; original55/privateACL/hostkey/SID preserved, noMaskProxyservice/fixednamespaces. Expectedcurrent independently fixed304, historical26100baseline unchanged/3variancekeys disclosed.87negatives/nativePSparse/Ruff pass, all59-304 frozen. Readonly only; actualMSI/helper/hostretirement and fullREQ267 remainpending.

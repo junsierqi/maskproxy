@@ -1278415,6 +1278415,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278467,28 +1278468,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: Actual303 preflight refused26100; readonly diagnosis confirms current26300, sameSID and newstage absent.
+- Trigger: Actual304 observes current26300/service252 and distinctdigest; old26100/service274 cannot be represented ascurrent.
 - Constraints:
-  - Two privateQA/two docs; all59/SDK/302/303/history frozen. Readonly only, no oldcleanup or product/native test execution.
+  - Two privateQA/two docs/readonly; all59-SDK-302-304-history and oldbaseline frozen, currentexpected independently fixed to304 before task.
 - Planned Scope:
-  - Required Now: Explicit current26300 admission using pinnedhostkey/SID/privateACL/all55/fulloutside equal twice with exact newprofile source projection.
-  - Deferred: Fresh genuineMSI observer invocation, writefault/recovery/caller and fullMB4.
-  - What READY Will Cover: Profile/models/review and one readonly actual coordinator with two bounded snapshots; no MSI/client/helper upload or launch.
+  - Required Now: Separate explicitcurrent26300 admission with exact independently knownoutside/55/privateACL/hostkey/SID plus native service inventory and fixednamespace absence, stable twice.
+  - Deferred: TrueMSI observer, initializerfault/recovery/caller/fullMB4.
+  - What READY Will Cover: Namedprofile transforms/models/review then one readonly actualcoordinator, no writes/upload/MSI or cleanup.
 - Options Considered:
-  - Explicit exact26300 profile with historical26100 bytes retained and allother guards unchanged.
+  - Preserve historicalbaseline and separately admit exact independently observed currentcontext, requiring unchanged unaffected fields and two fullsnapshot/inventory equality.
 - Decision:
-  - Chosen option: Re-admit current26300 on the already authorized host through a separate readonly profile and receipt.
-  - Decision reason: Source drift is known; existing55 hashes match but oldOS gate prevented fulloutside validation.
-  - Rejected options: Relabel historical26100 ascurrent, wildcardOS acceptance, replacing server or retrying failed303, cleaningunknown scopes.
-  - Unverified items: Current fulloutside/privateACL stability; OSversion/signature metadata is not vulnerability or product acceptance.
+  - Chosen option: Newexplicit26300/service252 context with its own receipt and originalhost serviceinventory, not a new historical-equivalence claim.
+  - Decision reason: Current OS and services are already known to differ; private55 remain available and samehost authorized, so currentcontext can be tested without rewriting oldfacts.
+  - Rejected options: Ignoringservicedigest, using ownfreshoutput as expected, OSwildcard, fakeoldserviceidentities, forcingnewserver or cleaningUNKNOWN.
+  - Unverified items: Actual currentservice names and stability/privateACL/fixednamespace absence; service change cause/oldrawlist unknown.
   - Decision adequacy:
-    - Alternatives checked: Verify original285 post/profile/fulloutside/guard and303 actualCIM/version/55hash result plus frozen source.
-    - Why selected path is better under current constraints: Independently records exact newcontext with allother assertions retained, no protectedwrites.
-    - Not-proven-optimal boundary: Doesnot prove runtime client/host retirement, storefault/recovery or productioncaller.
+    - Alternatives checked: Verify304 actual independentoutside snapshot/projectionfailure and old28555/runtime/privateACL/hostkey/nativeSID guards.
+    - Why selected path is better under current constraints: Uses exact independentexpectedcurrent rather than fallback; preserves historicalbaseline and records actualvariance explicitly.
+    - Not-proven-optimal boundary: Context observation doesnot establish vulnerability clearance, physicaldevice or MSIhost retirement.
 - Verification Plan:
-  - source-only: Exact one version-literal profile projection/all59-history/oldassertions preserved/Ruff/context models and bounded read-only protocol.
-  - fixture-only: Separate synthetic mutation cases and two actual readonly OS/SID/55/privateACL/outside snapshots via one originalcoordinator.
-- Required User Input: none; samehost alreadyauthorized.
+  - source-only: Exactnamedprofile transforms/frozen59-304/onlypost/minimumreadonly rights/caps/source hashes/Ruff.
+  - fixture-only: Independent current-vs-historical/cross-field/inventory/variance negatives, then actual two readonly snapshots/55/outside/nativeinventory/namespace or boundedpartial.
+- Required User Input: none; samehost/currentWindows test alreadyauthorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279840,7 +1279841,10 @@ Confirmed QA design defect I3021 discovered in source review before any realtarg
 Existing REQ267 lifetime prerequisite after partial302: one fresh readonly trueMSI observation on authorized test@10.20.30.11, using immutable302v2 helper/DLL/client/MSI and approved285 Python/source7 plus frozen295 natural-only QA process derivative. Three private QA files/two docs; no product59/SDK/302 or old evidence changes. Add only helper.exe to explicit12-file stage and55 input pins within unchanged1MiB/262144-image/8192line/16384stream/65536context/4096event/131072events/256events caps. Before target, compile/Ruff/source projection/pure negative models and exact source-hash pretarget review. Receiver creates Worker128 from original selfH birth/pinned runtime FileID128+SHA and fixed compiled run76aeb928c9ee; keep original client stdin open for context then ACK. Client capsule128v2 decoded against receiver/run, then actual native process-thread-host identities/birth/exacthelper and System32 MSI paths, nativeSYSTEM token queries/knownclose, noninherited pipe type/read-only Job query/flags8-active1/noKill-noBreakaway/total1-active1-term0/member originalhelper must all pass before ACK1. No savedPID adoption, unknown capability close or token/terminate/write/Job-set grants. Observe original client process/wholeSDK Job natural retirement/outputEOF, then helper originalprocess-thread signaled and96byte observation/pipeEOF; host signaled with typed wait/error/exittime, timeout stays diagnosticpartial. Close admitted original helper process/thread once before strict wholehelperJob total1-active0-term0-members0; only then pipe/host/Job knownclose and55pins. Never stop/kill sharedMSIhost or cleanup/reuse historicalUNKNOWN. Pre-resume source cancellation belongs only frozen302 fullyverified suspendedhelper; unknown source failure or timeout retains graph, boundeddiagnosis and private captures. Parent302 generic postgate errors lack full details: failedhandoff can only be partial, never inferred successful or silently retried. Original coordinator30sec invocation,5sec helper wait/ACK, finite polling<=30sec/progress<=60sec; originalRPC/coordinator/Jobs/peers/55guard/outside comparisons observed or boundedrecord. No ProgramFiles/SCM/data/DPAPI/VPN mutation. Same-agent review/ledger scoped acceptance or partial/checkpoint/commit/push; fullREQ267 writeflush-close/concurrency/crash/recovery/caller/fullMB4 stayopen.
 
 REQ267/I3032 explicit current Windows context prerequisite: one read-only admission on same authorized test@10.20.30.11 for independently observed Windows11Pro64 Build26300, not rewrite/relax historical26100. Two privateQA/two docs; product59/SDK/302/303/oldfailures frozen. Use pinned SSHhostkey and current nativeSID, exact approved285 runtime34/source7/archive-sidecars/oldordinary10/manifest original55 hashes and strict private-directory/file ACL/reparse/link guards, full outside env/registry/association/service definitions equality against originalbaseline. New explicit26300 profile is exact frozen285 PowerShell with only one old26100 version literal substituted and new metadata appended for current OSbuild/version/64-bit; retain all other source bytes/predicates, supportedcontext26300 only, reject26100/otherOS in newprofile. Observe same readonly post twice via original boundedRPC to establish stable fullsnapshot before/after, no create/extract/stage/upload/runtime/nativeclient/MSI/helper/SCM/store/DPAPI/VPN mutation or cleanup. Keep original55 baseline and oldadmission historical, new304 receipt identifies actual26300 lineage/currentcomparison; OSversion is not signing/device/VPN/security-clearance evidence. Build pure context/mutation/old-vs-new profile regression plus exactsource/projection/credentials scan before one originalcoordinator invocation; finite20sec RPC/poll<=30/progress<=60, originalcommands/channel/EOF observed or boundedrecord. Record actualpass only if both snapshots nativeOS26300/64bit/SID/root/profile/all55/outside equal; otherwise partial and preserve privatecaptures, no retry or guess. Same-agent review/docs/ledger/checkpoint/commit/push then fresh separatelygated trueMSI readonlyobserver; parent302 diagnostic/handoff/host latency and REQ267fault/recovery/caller/fullMB4 remainopen.
+
+REQ267 current testcontext prerequisite after partial304: explicit new Windows26300 context, independently fixed to already observed304 readonly snapshot with service252/digest08e71d5d8e21161c209c4889a4762442f0ab554fab8135ddeb39175e22935f06. This is a separately gated newcontext, never equal-to-old26100 admission or silent digest ignore. Preserve oldbaseline files/assertions and all59/SDK/302-304/history; two privateQA/two docs, no newserver or remote write/upload/nativeMSI/helper/SCM/store action. Newreadonly profile projects frozen285 functions with named exact transformations: fixed26300 OSgate, historicalbaseline hash-comparison retained separately, fullcurrent outside must equal independent304 snapshot exactly; never learn newexpected from this invocation or fallback. Every other hash/ACL/reparse/link/runtime/source/hostkey/SID guard stays. Capture same actual sorted native service array as existing Outside computation into bounded per-service name+canonical-definition-hash inventory; inspect names, require count252/unique<=1024/name<=256/digesthex and exactsameinventory twice. No rawservice credential paths inlogs. Require no MaskProxy-prefixed service and fixedProgramFiles MaskProxy/Owner absence, read-only only; never cleanup occupied namespaces. Actual newcontext uses approved34runtime/7source/sidecars/oldordinary10/manifest55 originalhashes, accountSID and privateACL; compare unaffected oldoutside fields exactly and disclose only OSbuild/servicecount/servicedigest variance. NativeOS/outside cross-field strict26300 and originalhistorical26100/current252 comparisontyped; no wildcard version/boolean aliases. Two full originalRPC snapshots must equal independentexpectedcurrent and eachother beforepass, within20sec each/command8192/frame65536/stdout65536, originalcoordinator/EOF/channel evidence or boundedpartial; one actual admission aftermodels/source/Ruff/hash review. Readonly inventories and newbaseline metadata are diagnostic context, not physicaldevice/production/vulnerability clearance or MSIhost acceptance. Same-agent review/docs/ledger/checkpoint/commit/push, then separately gate fresh trueMSI observer; fullREQ267 faults/recovery/caller/MB4 remainopen.
 ## Implementation Plan
+
 
 
 
@@ -1340525,3 +1340529,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact newprofile literal projection/history/caps/minimumreadonly transport.
 - fixture-only: Pure context negatives separately, actual originalRPC OS26300/SID/privateACL/all55/fulloutside stable twice and EOF.
+
+
+### TASK-305: Admit separately observed current Windows context
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task305_current_context.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task305_context_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267 current testcontext prerequisite after partial304: explicit new Windows26300 context, independently fixed to already observed304 readonly snapshot with service252/digest08e71d5d8e21161c209c4889a4762442f0ab554fab8135ddeb39175e22935f06. This is a separately gated newcontext, never equal-to-old26100 admission or silent digest ignore. Preserve oldbaseline files/assertions and all59/SDK/302-304/history; two privateQA/two docs, no newserver or remote write/upload/nativeMSI/helper/SCM/store action. Newreadonly profile projects frozen285 functions with named exact transformations: fixed26300 OSgate, historicalbaseline hash-comparison retained separately, fullcurrent outside must equal independent304 snapshot exactly; never learn newexpected from this invocation or fallback. Every other hash/ACL/reparse/link/runtime/source/hostkey/SID guard stays. Capture same actual sorted native service array as existing Outside computation into bounded per-service name+canonical-definition-hash inventory; inspect names, require count252/unique<=1024/name<=256/digesthex and exactsameinventory twice. No rawservice credential paths inlogs. Require no MaskProxy-prefixed service and fixedProgramFiles MaskProxy/Owner absence, read-only only; never cleanup occupied namespaces. Actual newcontext uses approved34runtime/7source/sidecars/oldordinary10/manifest55 originalhashes, accountSID and privateACL; compare unaffected oldoutside fields exactly and disclose only OSbuild/servicecount/servicedigest variance. NativeOS/outside cross-field strict26300 and originalhistorical26100/current252 comparisontyped; no wildcard version/boolean aliases. Two full originalRPC snapshots must equal independentexpectedcurrent and eachother beforepass, within20sec each/command8192/frame65536/stdout65536, originalcoordinator/EOF/channel evidence or boundedpartial; one actual admission aftermodels/source/Ruff/hash review. Readonly inventories and newbaseline metadata are diagnostic context, not physicaldevice/production/vulnerability clearance or MSIhost acceptance. Same-agent review/docs/ledger/checkpoint/commit/push, then separately gate fresh trueMSI observer; fullREQ267 faults/recovery/caller/MB4 remainopen.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source285 typedpost/55/privateACL/outside and304 independentobserved26300/252/digest; namedtransforms preserve originalfunctions.
+- Assumption Handling: Verify oldrawserviceidentity/causeunknown; metadata notsecurityclearance, currentexpected fixed beforetask notselfoutput.
+- Scope Boundary: Verify twoprivateQA/two docs/read-only inventory/snapshots; no currentnativeMSI/upload/store/SCM writes or historicalcleanup.
+- Real Path / Mock Policy: Test native actual serviceinventory/OS/55/privateACL separately from purecontext models; no invented currentpass or old22service list.
+- Regression Surface: Test exactnamedprojection/current-vs-old/cross-field/variance/nativeinventory/caps/Ruff and originalboundedRPC results.
+- Security/Safety Notes: Verify originalhostkey/SID/all55/privateACL/minimumreadonly, no credentialslogs/rawservicepaths, no MaskProxyservice/fixednamespace occupancy.
+- Shortcut Risk Check: Verify allcurrent fields equal independent304 expected and repeatedsnapshots, historicalbaseline unchanged/separate; no ignore/fallback/currentselflearning.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to oldbaseline mutation/newserver is explicit separatelyaudited exact currentcontext with disclosedvariance.
+Done Criteria:
+- Exactnamedprofile/frozen/models/Ruff then actualindependentcurrent outside55/nativeinventory/no fixednamespace/stabletwice or boundedpartial; ledger/docs/checkpoint/commit/push, no MSIhost claim.
+Planned Verification:
+- source-only: Named transforms preserve originalfunctions/guards/history/minimumreadonly/caps.
+- fixture-only: Purecontext-inventory negatives; actual20secRPC two equalcurrent snapshots/55/privateACL/nativeinventory/namespace/originalEOF/channel.

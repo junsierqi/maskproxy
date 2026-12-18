@@ -4591,3 +4591,71 @@ No new server is required merely to inspect this already authorized host.
 Only a separately gated accepted current context may run the genuine MSI
 observer. Actual SYSTEM handoff/host retirement, REQ267 fault/concurrency/crash
 recovery/production caller and fullMB4 remain open. Same-agent partial review.
+
+
+## TASK305 separately observed current context accepted
+
+Current Windows26300/service252 is admitted as its own test context, using the
+independent304 readonly snapshot fixed before this task. It is not equal to the
+historical26100/service274 environment. The original baseline file and all old
+source/assertions/captures remain unchanged. The disclosed differing fields are
+exactly windows_build,service_count and service_definitions_sha256; every other
+outside summary must still equal the old snapshot. Cause and old raw service
+identities remain unknown.
+
+Named reversible profile transformations preserve all other old285 bytes:
+exact26300 entry gate; capture the same native sorted service array already
+used by Outside; compare the on-disk historical baseline separately against its
+original value; compare fullcurrent Outside against independent304 expected;
+append typed current metadata/bounded name+definition-hash service inventory.
+Only readonly post is framed. No wildcard, skipped service digest, learned
+expected value from this invocation, oldfile rewrite or newserver is used.
+
+Actual original coordinator10808 exits0/outputEOF with empty stderr. Its before
+and after RPCs each exit0/channelclosed in5.618/5.219s. Full native snapshots
+and service inventories are identical, including identical stdoutSHA
+3e51b22c1c58a40cd532bc682906f5d44aefa2b4856588fa564959eb38521358.
+Each snapshot reports actual26300/version10.0.26300/64-bit OS+PowerShell,
+original account SID, original root/profile/privateACL/reparse/link checks and
+all55 runtime/source/archive/ordinary-stage hashes equal historical values.
+The separate historical baseline also matches its unchanged native file.
+
+The same native service array produces the unchanged current full-definition
+digest08e71d5d8e21161c209c4889a4762442f0ab554fab8135ddeb39175e22935f06
+and252 unique bounded service names/per-definition hashes, stable twice. Names
+were inspected; msiserver/sshd are present, no MaskProxy-prefixed service exists.
+Native readonly checks find fixed ProgramFiles MaskProxy and MaskProxyOwner
+absent. Inventory emits no raw service command lines/credentials. This does not
+infer which old services changed or evaluate every service's security.
+
+Original local check processes28036/32140/12736/34700 exit0/outputEOF: Ruff
+format/check,87 context/inventory/OS/typed-variance negative vectors, and native
+PowerShell parser success without executing the profile. Named transformation
+inverse recovers the old profile byte-for-byte. Full bootstrap frame39989 bytes
+fits65536, command fits8192, each RPC keeps20s/stdout65536 limits. The first
+synthetic test incorrectly labelled an unchanged null-to-null assignment as a
+negative; its failed observation is disclosed and the mutator now guarantees
+an actual value change. No implementation assertion was relaxed. Boolean/int
+aliases in flat outside records are explicitly rejected.
+
+All59 product inputs, SDK and frozen299-304 evidence remain byte-exact. No
+remote upload/extraction/runtime/nativeclient/helper/MSI, ProgramFiles, service,
+store, DPAPI or VPN mutation/cleanup occurred. Host key/account/runtime hashes
+are context evidence, not physical-machine proof or vulnerability clearance.
+Acceptance covers only this explicit current readonly environment. Actual
+SYSTEM handoff/helper/sharedMSIhost retirement remain unrun; REQ267 faults,
+concurrency/crash recovery/production caller and fullMB4 remain open.
+
+Workflow learning: profile model positives must represent one coherent native
+snapshot, and expected external changes must be independently fixed before
+running. Reviewing a single version predicate misses composite snapshot
+constraints. The old false-positive304 model and originalfailed attempt remain
+historical. No installed skill or repository policy was changed.
+
+Next separately gate the frozen302v2 genuineMSI readonly observer using this
+accepted current profile and the reviewed303 receiver. Use a new actual local
+cohort; the compiled remote t302-host-76aeb928c9ee namespace has never been
+created or used. Recheck its absence before any upload, never reuse a protected
+old scope. Observe every original coordinator/process/thread/Job/pipe/host and
+input pin, record timeout/unknown as partial; no shared MSI host termination.
+Same-agent scoped review; no full development or packaging acceptance claim.
