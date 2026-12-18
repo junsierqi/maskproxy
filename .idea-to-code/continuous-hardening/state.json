@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T07:47:03+00:00",
+  "updated_at_utc": "2026-12-18T08:07:12+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1391-20261218063915",
-  "exploration_output_plan_revision": 1391,
-  "exploration_output_at_utc": "2026-12-18T06:39:15+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1395-20261218075334",
+  "exploration_output_plan_revision": 1395,
+  "exploration_output_at_utc": "2026-12-18T07:53:34+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1391-20261218063915",
-  "ready_task_output_plan_revision": 1391,
-  "ready_task_output_at_utc": "2026-12-18T06:39:15+00:00",
-  "current_focus": "Existing MB4 strict native LF emitter correction and fresh realMSI acceptance",
-  "next_gate": "Partial recorded failure: native component good but worker framing/pin close incomplete; full execution not accepted",
+  "ready_task_output_id": "continuous-hardening-r1395-20261218075334",
+  "ready_task_output_plan_revision": 1395,
+  "ready_task_output_at_utc": "2026-12-18T07:53:34+00:00",
+  "current_focus": "MB4 existing REQ267 initializer uncertainty evidence",
+  "next_gate": "Scoped normal execution passes; full REQ267 fault/recovery and production caller remain pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3549,6 +3549,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK296 strict LF normal MSI acceptance",
+      "timestamp_utc": "2026-12-18T08:07:11+00:00",
+      "event_sequence": 5072,
+      "delivered": "Checked native emitter binary mode and actual old-new CRT regression; fresh real SYSTEM normal initializer full closure acceptance",
+      "verified": "source-only: pinnedbuild W4WX/Ruff/nativeformat/PSparse/generated-worker4/projection/frozen57-294-295-source7-runtime34. fixture-only: actual original local740 ran0 oldCRLF refusal/newLF diagnostic; actual985d2ae3598a originalclient0/strict6063LF/threephase/System-initializer-binding-close-collision-readback-ownedcleanup;two original no-killJobs knownclose/54pins/55outsideequal/fiveRPC-local0closed.",
+      "next": "Commit/push scoped296 acceptance then independently inspect existing REQ267 remaining write/close uncertainty and crash recovery; plan minimum evidenced next task before edits. Production caller/package trust/activation/IPC/CLI/VPN/fullMB4 remain pending. Preserve all old failures/UNKNOWN and frozen inputs.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5417,8 +5429,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1391,
-  "event_sequence": 5058,
+  "plan_revision": 1395,
+  "event_sequence": 5073,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9525,6 +9537,26 @@
           "REQ-267"
         ],
         "plan_revision": 1391
+      },
+      {
+        "timestamp_utc": "2026-12-18T07:53:02+00:00",
+        "event_sequence": 5060,
+        "role": "planner",
+        "evidence": "Planned TASK-296 REQ-267/I2951 requirements/acceptance matrix/Implementation Quality Contract: six privateQA/two docs, minimal stdoutbinary beforeAction, old/mainnew actualnative developmentpath ran0 emission regression, frozen294/295/57/source7/profile/strictLF preserved and newexclusivecohort with original normalfixedresource retirement alreadyproven. Fullonefresh actualnativeMsi0/3phase/knowncleanup/2noKillJobs/54pins/55outside or retainedpartial; no newserver/productfeature/decoderleniency or historicalrewrite. Fault/recovery/caller/fullMB4 remainpending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1394
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:07:08+00:00",
+        "event_sequence": 5068,
+        "role": "planner",
+        "evidence": "Planned TASK-296 REQ-267 requirements/acceptance matrix current revision1395 re-reviewed after disclosed I2961 ordering failure. Original Planner1394 preceded mode-only requirements correction; task files, minimal binary emitter, strictLF, frozen57/294/295/source7/runtime34, actual noInstall native emission and fresh normal original2Jobs/54pins/55outside criteria unchanged. This current Planner record occurs after execution, never backdated. No new scope or authority. Implementation Quality Contract and deferred uncertainty/recovery/caller/fullMB4 remain identical.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1395
       }
     ],
     "implementer": [
@@ -12730,6 +12762,16 @@
           "REQ-267"
         ],
         "plan_revision": 1391
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:07:09+00:00",
+        "event_sequence": 5069,
+        "role": "implementer",
+        "evidence": "Implemented TASK-296 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1395-20261218075334 PRE_EDIT_OK_ID continuous-hardening-preedit-r1395-20261218075425. Six private QA/two docs only: checked binary stdout before execute/MSI, strictLF/core/profile/caps unchanged. Real old/new original native processes both740 ran0 beforeMSI, oldCRLF refuses/newLF diagnostic accepts. Exact sourceprojection plus importsort; frozen57/294/295 bytes. Fresh real985d2ae3598a normalMSI0/threephase, original twoJobs natural knownclose/54orderedpins/55outsideequal/fiveRPC-local0closed. Remaining faults/recovery/caller/fullMB4 pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1395
       }
     ],
     "validator": [
@@ -15724,6 +15766,16 @@
           "REQ-267"
         ],
         "plan_revision": 1391
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:07:10+00:00",
+        "event_sequence": 5070,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-296 REQ-267 source-only: pinned nativebuild0/W4WX, Ruff lint-format/nativeformat/PSparse/generated-worker4 tests/21event mutants; original first import-order lint failure preserved/corrected. Exact57/294/295/rawfailedcaptures/source7/runtime34 frozen; exactprojection+importsort/targetRUNNER-PS identical. fixture-only: actual local old/new original740 ran0/noMSI EOF captures show realCRT oldCRLF refusal/newLF diagnostic; actual fresh985d2ae3598a native0/6063LF/threephases/realSYS initializer fullbinding-knownclose-collision183-readback-ownedcleanup. Original liveH PID12692/birth134420546606570714;2no-killJobs actual flags0/account total==known active0terminated0/membership0/knownclose,54orderedpins,55outsideequal;fiveRPC-local0closed. No unobserved tests. Normal scoped path passes; fullREQ267 fault/recovery/productioncaller/MB4 remain pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1395
       }
     ],
     "reviewer": [
@@ -18708,6 +18760,16 @@
           "REQ-267"
         ],
         "plan_revision": 1391
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:07:11+00:00",
+        "event_sequence": 5071,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-296 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to decoderleniency/normalizing historicalcaptures is checkedbinary stdout before execution plus actual original native emitter test; implemented minimaloriginfix. Exact frozen core/profile/57/294/295 inputs and failedb005/privatepinuncertainty preserved. Actual new original process/2naturalJobs/54pin/55baseline closure observed, strictLF fullMSI0 genuineSYSTEM component acceptance. No additionalhost needed, no sharedMSIhostkill/oldcohortreuse/securitylimit relaxation or fabricated productchange. Source mock cases remain namedfixture-only. Approve scoped normal acceptance, not write/close uncertainty/crash recovery/caller/activation/fullMB4.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1395
       }
     ],
     "closer": []
@@ -18715,22 +18777,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5048,
+  "exploration_output_event_sequence": 5062,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5049,
+  "ready_task_output_event_sequence": 5063,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1331-20261217085430",
-      "timestamp_utc": "2026-12-17T08:54:30+00:00",
-      "plan_revision": 1331,
-      "event_sequence": 4790,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-277"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1333-20261217085936",
       "timestamp_utc": "2026-12-17T08:59:36+00:00",
@@ -18939,15 +18990,26 @@
         "TASK-295"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1395-20261218075334",
+      "timestamp_utc": "2026-12-18T07:53:34+00:00",
+      "plan_revision": 1395,
+      "event_sequence": 5063,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-296"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-295",
-  "current_task_entered_at_utc": "2026-12-18T06:39:17+00:00",
-  "current_task_event_sequence": 5050,
-  "current_task_ready_output_id": "continuous-hardening-r1391-20261218063915",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T07:47:03+00:00",
-  "current_task_closure_event_sequence": 5058,
+  "current_task_id": "TASK-296",
+  "current_task_entered_at_utc": "2026-12-18T07:53:36+00:00",
+  "current_task_event_sequence": 5064,
+  "current_task_ready_output_id": "continuous-hardening-r1395-20261218075334",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-18T08:07:12+00:00",
+  "current_task_closure_event_sequence": 5073,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21938,32 +22000,37 @@
       "event_sequence": 5058,
       "entry_event_sequence": 5050,
       "ready_task_output_id": "continuous-hardening-r1391-20261218063915"
+    },
+    {
+      "task_id": "TASK-296",
+      "status": "verified",
+      "reason": "checkpoint TASK296 strict LF normal MSI acceptance: Checked native emitter binary mode and actual old-new CRT regression; fresh real SYSTEM normal initializer full closure acceptance",
+      "next": "Commit/push scoped296 acceptance then independently inspect existing REQ267 remaining write/close uncertainty and crash recovery; plan minimum evidenced next task before edits. Production caller/package trust/activation/IPC/CLI/VPN/fullMB4 remain pending. Preserve all old failures/UNKNOWN and frozen inputs.",
+      "timestamp_utc": "2026-12-18T08:07:12+00:00",
+      "event_sequence": 5073,
+      "entry_event_sequence": 5064,
+      "ready_task_output_id": "continuous-hardening-r1395-20261218075334"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1391-20261218064034",
-  "pre_edit_plan_revision": 1391,
-  "pre_edit_at_utc": "2026-12-18T06:40:34+00:00",
-  "pre_edit_event_sequence": 5053,
-  "pre_edit_task_id": "TASK-295",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1395-20261218075425",
+  "pre_edit_plan_revision": 1395,
+  "pre_edit_at_utc": "2026-12-18T07:54:25+00:00",
+  "pre_edit_event_sequence": 5067,
+  "pre_edit_task_id": "TASK-296",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task295-msi-client.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task295-msi-client.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task295-msi-main.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task295-phase-model.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task295-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task295-qa-msi-process.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_build.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_codec.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_models.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task295_system_initializer.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task295_system_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/task296-msi-main.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task296-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task296_initializer_build.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task296_initializer_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task296_system_initializer.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task296_system_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1391-20261218063915",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1391-20261218063915",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1395-20261218075334",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1395-20261218075334",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -31854,6 +31921,27 @@
       "plan_revision": 1391,
       "event_sequence": 5053,
       "at_utc": "2026-12-18T06:40:34+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1395-20261218075425",
+      "task_id": "TASK-296",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task296-msi-main.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task296-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task296_initializer_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task296_initializer_models.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task296_system_initializer.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task296_system_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1395-20261218075334",
+      "exploration_output_id": "continuous-hardening-explore-r1395-20261218075334",
+      "visible_output_id": "continuous-hardening-visible-r1395-20261218075422",
+      "plan_revision": 1395,
+      "event_sequence": 5067,
+      "at_utc": "2026-12-18T07:54:25+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -41263,6 +41351,26 @@
       "exploration_output_id": "continuous-hardening-explore-r1391-20261218063915",
       "event_sequence": 5052,
       "acquired_at_utc": "2026-12-18T06:40:32+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1395-20261218075423",
+      "owner": "agent",
+      "task_id": "TASK-296",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task296-msi-main.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task296-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task296_initializer_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task296_initializer_models.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task296_system_initializer.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task296_system_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1395,
+      "ready_task_output_id": "continuous-hardening-r1395-20261218075334",
+      "exploration_output_id": "continuous-hardening-explore-r1395-20261218075334",
+      "event_sequence": 5066,
+      "acquired_at_utc": "2026-12-18T07:54:23+00:00"
     }
   ],
   "delegation_records": [
@@ -44436,7 +44544,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1391-20261218064031",
+  "visible_output_id": "continuous-hardening-visible-r1395-20261218075422",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -49183,6 +49291,20 @@
       "at_utc": "2026-12-18T06:40:31+00:00",
       "assistant_body_sha256": "5d1159deb71eb0562f977ed18a5b3b99d7d3cf6bf8d419ff49bd43babc0b4ffc",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1395-20261218075422",
+      "task_id": "TASK-296",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1395-20261218075334",
+      "exploration_output_id": "continuous-hardening-explore-r1395-20261218075334",
+      "plan_revision": 1395,
+      "event_sequence": 5065,
+      "at_utc": "2026-12-18T07:54:22+00:00",
+      "assistant_body_sha256": "75be6ed3d8494458abc15d60877fc62f91fee2fa5c4ce696c55a94107d77ae6a",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -49490,9 +49612,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T06:39:12+00:00",
-  "master_backlog_plan_revision": 1391,
-  "master_backlog_event_sequence": 5046,
+  "master_backlog_synced_at_utc": "2026-12-18T07:53:32+00:00",
+  "master_backlog_plan_revision": 1395,
+  "master_backlog_event_sequence": 5061,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -53740,6 +53862,39 @@
         "REQ-267"
       ],
       "plan_revision": 1391
+    },
+    {
+      "timestamp_utc": "2026-12-18T07:52:56+00:00",
+      "id": "D-296-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Existing REQ267/I2951 confirmed QA CRT emitter fix and fresh complete MSI execution, not new product functionality. Freeze exact old295 source11/build/client and failedb005 rawoutput/events/context/worker result/coordinators plus294 package/16CPP/current57/source7/runtime34; never edit old captures, rerun/clean/reuse oldprivatecohort or adopt oldpins. Add six private QA/two docs. Copy old native main and set stdout binary with checked _setmode(_fileno(stdout),_O_BINARY) BEFORE execute/MSI; keep same exact3016byte protocol1/strict singleLF parser/no CRLF alias. Build new main with unmodified frozen295 client/header/predicate/QAprofile and unchanged StorageObject helper, pinnedMSVC14.36 SDK22621 C++20 staticCRT W4WX;294 DLL/package unchanged. Use prior pure predicates as references, no new product SDK/host/CLI/network authority. Real no-install old/main-new main subprocess regression on explicit DEVELOPMENT paths: actual user-admin observation predicts740 or fixedprefix87 refusal before any MsiInstall, facts.ran0; old real CRT frame isCRLF and strict parser refuses, new actual stdout isLF and strict output-record parser accepts its diagnostic shape (never claim actualMSIpositive from localnegative). Keep original PID observations/EOF/exit/outputs and byte hashes, no normalization/rewrite. New coordinator is exact295 projection only client build/newlocalcohort/audit/one-attempt guard/review paths; preserve identical target RUNNER/pure strict decoder and no-kill natural-only profile. Remote path stays approved t295-msi-NEW12hex since that is frozen client package-path protocol, not reuse of b005; new task296 localcohort and freshUUID, exclusive stage/create refusescollision. Native fixedMaskProxy/Owner/service294 namespace had original known CA cleanup beforeMsi0 and two originalJobretirement/independentabsence55outsideequal, so existing30.11 can be used; old privatepin-close uncertainty remainsprotected. Before one newactual scope, check caps/frame/sourcemodels/real native emitter regression/source projection/PSparse and source hashes. Actual adminclient->realSYS deferredgate/full native threephase/initializer-knownclose/collision183/genericreadback/ownedcleanup plus originalRootH PIDbirth, two no-killJob rawflags0/raw48total==knownactive0terminated0/member0/knownclose,54orderedinputpincloses/55outsideequal and originalRPC/client closed results all required. No sharedMSIhost ownership/killing, no oldUNKNOWN query/cleanup, no assertion/time/image/stream/event/context limit changes. Record actual outcome honestly; source or targetfailure partial preserved, complete normal execution only if full original receipts. Review/checkpoint/commit/push then remaining originalREQ267 fault/uncertainty/recovery and productioncaller/activation/IPC/VPN/fullMB4 stillpending. Inspected old295 native main/codecs/bounded-diagnosis/actual raw6064 CRLF and original source/read-only after receipts. Alternative acceptingCRLF or normalizingoldproof would weaken the selected frozenLF protocol; choose emitter correction and real native negative regression. Fixednamespace reuse uses original resource/Job proofs, never STOPPED/PID0 or mere absence alone. Normal shared engine residency is not owned process retirement.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1391
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:06:22+00:00",
+      "id": "D-296-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "\n\n## TASK296 strict LF emitter and normal MSI acceptance\n\nCorrected the private QA native emitter at its source: checked stdout binary\nmode before execute/MSI. Strict single-LF decoder, 3016-byte protocol, all caps,\nfrozen295 client/predicate/no-kill profile and original294 DLL/package stay\nunchanged. Old295 CRLF failure and its private pin-close uncertainty remain\nhistorical/protected; this does not convert the old run to accepted.\n\nPinned MSVC14.36/SDK22621 W4WX builds pass. New client160256 and predicate122368\nbytes fit262144. Actual original local old/new processes both refuse740 before\nMSI (ran0, EOF/exit observed): old6066-byte CRLF is rejected; new6065-byte LF\nis accepted only as a diagnostic frame. This is real CRT evidence, not a Python\nwriter simulation or positive installer test. New coordinator is exact source\nprojection plus import sorting; target RUNNER and PowerShell remain byte-exact.\nThe first lint check found rename-induced import order; sorted imports and\nsubsequent lint/format/native-format/generated-worker4 tests/PS parser pass.\n\nFresh actual cohort task296-msi-985d2ae3598a on the existing authorized Windows\nhost completes normally. Original admin client PID12692/birth134420546606570714\nand image are observed from its original HANDLE. MSI returns0; strict6063-byte\nLF frame decodes all three immediate/deferred/commit phase records. Actual\nNoImpersonate deferred SYSTEM gate, fresh initializer/full live binding/known\nclose, second creation183 refusal, independent existing-only Runtime/Release\nreadback and recorded owned resource cleanup all pass. Product state remains\nUNKNOWN before/after; original callback/UI/package/SID references close.\n\nBoth original no-kill Jobs retire naturally: raw flags0, accounting total==known\nwith active0/terminated0, independent assigned0/listed0 membership headers,\nknown once-only complete graph close and job_terminated false. All54 pins close\nin order after both Jobs;130 events/23669 bytes have SHA256\n a4da3324b68210c152679b4af430dadb8d2360998e0fc3ec8995b14dac9b1235.\nAll five original RPC channels exit0/closed; original local coordinator exits0,\nstdout/stderr close. Fixed owned roots/service are absent;55 protected hashes\nand outside environment/registry/association/service definitions remain equal.\nShared Windows Installer hosts are unowned and are not killed or claimed retired.\n\nThis closes only normal-path frame correction and execution acceptance. All57\nproduct inputs, source7/runtime34, old294/295 sources and raw failures remain\nbyte-exact. Inactive production initializer still has no production caller or\nactivation/IPC authority. REQ267 write/close uncertainty, crash recovery, package\ntrust and full MB4 CLI/UI/VPN acceptance remain pending. Same-agent review.\n",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1395
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:07:08+00:00",
+      "id": "I-296-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Workflow ordering defect: changing only Controlled Exploration mode to supported option-comparison advanced plan1394 to1395 after initial Planner. READY/pre-edit1395 succeeded, but post-execution Implementer recording refused absent Planner1395. Original failed command retained; no backdated claim. Re-review identical TASK296 scope/requirements/acceptance matrix at current revision before recording remaining roles. Execution/gate evidence and all captured results remain original. Future requirement updates must renew Planner before READY even when only metadata changes.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1395
     }
   ],
   "pending_plan_update_sections": [],
@@ -54277,8 +54432,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "7f6d26ea067cecd69523bf6a0affb2d84123adce910fe93df8f17c556f107797",
-  "ready_task_output_plan_fingerprint": "7f6d26ea067cecd69523bf6a0affb2d84123adce910fe93df8f17c556f107797",
+  "exploration_output_plan_fingerprint": "b6ca70e0387ed9776615fcfb58661e5b5e2a0c8b56b0183645fb551470f7457a",
+  "ready_task_output_plan_fingerprint": "b6ca70e0387ed9776615fcfb58661e5b5e2a0c8b56b0183645fb551470f7457a",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

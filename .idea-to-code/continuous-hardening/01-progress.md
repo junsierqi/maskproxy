@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Existing MB4 strict native LF emitter correction and fresh realMSI acceptance
-- Next gate: Partial recorded failure: native component good but worker framing/pin close incomplete; full execution not accepted
+- Current focus: MB4 existing REQ267 initializer uncertainty evidence
+- Next gate: Scoped normal execution passes; full REQ267 fault/recovery and production caller remain pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-295 REQ-267 requirements/acceptance matrix/Implementation Quality Contract: eleven private QA/two docs, direct enabled-admin pinned MSI client into actual294 deferredSYSTEM gate, pure bounded960byte native decoder matched to independentPython, explicit source7-derived QA no-kill/natural-only Job profile using real OS flags/accounting. Current57/16CPP/294 package unchanged, no irrelevant legacy store rerun/product SDK activation, one fresh target attempt after source/build/model checks, original callback/resource/SCM/client/job/pin/baseline observations or preservedbounded failure; fault/recovery/caller/fullMB4 remain pending. | REQ-267 |
-| Implementer | Implemented TASK-295 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1391-20261218063915 PRE_EDIT_OK_ID continuous-hardening-preedit-r1391-20261218064034. Eleven private QA/two docs, small ordinaryadmin pinnedMSI client and pure960phase byte checks, actualsource7 QA no-kill/natural-only profile with five exactallowedspans/current57/294DLL16 unchanged. Compiledpurepredicate529/source-worker/event models plus one actual b005scope. NativeMsi0/component cleanup and two natural originalJobs known, but realCRTCRLF violates strictLF and worker/local1closed/pins0explicit. Exact failure/rawnative/localold-main no-install reproduction and readonlypost baseline preserved; no product bug fabricated, no sharedhost kill/namespaceoldprivate cleanup or false fullacceptance. New emitterfix scope next. | REQ-267 |
-| Validator | Validated command/path TASK-295 REQ-267 source-only: native57/source7/runtime34/294DLL16 unchanged, no nativeSD APIs on wire, five exactQA job spans/noTerm, nativeformat/Ruff/PSparser/generatedworker4models/21eventmutants. fixture-only: pinnedbuild0(after preservedW4WX unsignedwarningfailure),529compiledvectors493refusal36positive incl32opaque/4reader negatives/104frame mutants/7unitJobguard negatives. Actual b005originalclient0 EOF/headerRootH PID-birth/three realMsi phases/unknownQAproductbeforeafter/UIpackageSIDclose and strict componentfacts/SD/nativeownedcleanup match; two originalJobs flags0/raw48totalknown2active0terminated0/member0/naturalclose/held54pins. StrictLF rejects6064CRTCRLF; originalworker/local1closed/pins0explicit FAIL preserved, no accepted audit. Separate real old-main localnoInstall repro and failurepost0+readonly285post0/closed55guards-outsideequal bound diagnosis. No backgroundtests remain unobserved; no fullREQ267/MB4/caller/fault/recovery acceptance. | REQ-267 |
-| Reviewer | Reviewed TASK-295 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to relaxing decoder/normalizing failed proof is correcting native emitter binary mode and adding actual native no-install emission regression; originalfailure staysfailed. Direct admin client genuinely usesSYSdeferred gate, unboundedserializedSD never reachesNativeAPI, no-kill profile uses real flags/accounting and preserves originalSDK outsideJob spans. Native Msi0/fullcomponentdata-knowncleanup/RootH birth/two originalJobs naturalclose and baseline are real partial evidence; worker/local1/pins0explicit prevents wholeacceptance. Originalfixeddata/service/image graph retiredbeforeMsi0 and absence/55outsideequal allow newexclusive scope on samehost, oldprivateb005 remainsprotected/notreused orcleaned. No PID0/name-as-retirement or userSID-asphysicalproof, no sharedMSIhost ownership/killing, no inventedproduct requirement. All limits/57/294/source7 unchanged. Approve only partial recordedfailure checkpoint, fixemitter/freshscope then outstandingfault/recovery/caller/MB4. | REQ-267 |
+| Planner | Planned TASK-296 REQ-267 requirements/acceptance matrix current revision1395 re-reviewed after disclosed I2961 ordering failure. Original Planner1394 preceded mode-only requirements correction; task files, minimal binary emitter, strictLF, frozen57/294/295/source7/runtime34, actual noInstall native emission and fresh normal original2Jobs/54pins/55outside criteria unchanged. This current Planner record occurs after execution, never backdated. No new scope or authority. Implementation Quality Contract and deferred uncertainty/recovery/caller/fullMB4 remain identical. | REQ-267 |
+| Implementer | Implemented TASK-296 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1395-20261218075334 PRE_EDIT_OK_ID continuous-hardening-preedit-r1395-20261218075425. Six private QA/two docs only: checked binary stdout before execute/MSI, strictLF/core/profile/caps unchanged. Real old/new original native processes both740 ran0 beforeMSI, oldCRLF refuses/newLF diagnostic accepts. Exact sourceprojection plus importsort; frozen57/294/295 bytes. Fresh real985d2ae3598a normalMSI0/threephase, original twoJobs natural knownclose/54orderedpins/55outsideequal/fiveRPC-local0closed. Remaining faults/recovery/caller/fullMB4 pending. | REQ-267 |
+| Validator | Validated command/path TASK-296 REQ-267 source-only: pinned nativebuild0/W4WX, Ruff lint-format/nativeformat/PSparse/generated-worker4 tests/21event mutants; original first import-order lint failure preserved/corrected. Exact57/294/295/rawfailedcaptures/source7/runtime34 frozen; exactprojection+importsort/targetRUNNER-PS identical. fixture-only: actual local old/new original740 ran0/noMSI EOF captures show realCRT oldCRLF refusal/newLF diagnostic; actual fresh985d2ae3598a native0/6063LF/threephases/realSYS initializer fullbinding-knownclose-collision183-readback-ownedcleanup. Original liveH PID12692/birth134420546606570714;2no-killJobs actual flags0/account total==known active0terminated0/membership0/knownclose,54orderedpins,55outsideequal;fiveRPC-local0closed. No unobserved tests. Normal scoped path passes; fullREQ267 fault/recovery/productioncaller/MB4 remain pending. | REQ-267 |
+| Reviewer | Reviewed TASK-296 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to decoderleniency/normalizing historicalcaptures is checkedbinary stdout before execution plus actual original native emitter test; implemented minimaloriginfix. Exact frozen core/profile/57/294/295 inputs and failedb005/privatepinuncertainty preserved. Actual new original process/2naturalJobs/54pin/55baseline closure observed, strictLF fullMSI0 genuineSYSTEM component acceptance. No additionalhost needed, no sharedMSIhostkill/oldcohortreuse/securitylimit relaxation or fabricated productchange. Source mock cases remain namedfixture-only. Approve scoped normal acceptance, not write/close uncertainty/crash recovery/caller/activation/fullMB4. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -27280,5 +27280,135 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-18T07:47:03+00:00 - checkpoint
 
 - Detail: TASK295 partial actual native MSI and CRT framing failure preserved: Actual native SYS initializer/collision/readback/knownownedcleanup and natural originalJob evidence; strict LF worker catches CRT CRLF, exact failed coordinator/pin state, real old-main no-install reproduction and independent postbaseline; verified: source-only: exact57/294DLL16/source7/runtime34/QA jobspans/nativeformat-lint-PSparse/source-worker/21eventmutants. fixture-only:529compiledvectors493negative36positive incl32opaque/4reader/104frame/7unitguard; actualnativeMsi0threephases/componentcleanup/two originalJobflags0-raw48totalknown2active0terminated0-member0-knownclose; originalworker/local1closed/pins0explicit FAIL on CRLF, not accepted. Failurepost0 and separate readonly285post0closed55guards-outsideequal, realoldmain localran0CRLF repro.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T07:52:56+00:00 - record-D
+
+- Detail: D-296-1: Existing REQ267/I2951 confirmed QA CRT emitter fix and fresh complete MSI execution, not new product functionality. Freeze exact old295 source11/build/client and failedb005 rawoutput/events/context/worker result/coordinators plus294 package/16CPP/current57/source7/runtime34; never edit old captures, rerun/clean/reuse oldprivatecohort or adopt oldpins. Add six private QA/two docs. Copy old native main and set stdout binary with checked _setmode(_fileno(stdout),_O_BINARY) BEFORE execute/MSI; keep same exact3016byte protocol1/strict singleLF parser/no CRLF alias. Build new main with unmodified frozen295 client/header/predicate/QAprofile and unchanged StorageObject helper, pinnedMSVC14.36 SDK22621 C++20 staticCRT W4WX;294 DLL/package unchanged. Use prior pure predicates as references, no new product SDK/host/CLI/network authority. Real no-install old/main-new main subprocess regression on explicit DEVELOPMENT paths: actual user-admin observation predicts740 or fixedprefix87 refusal before any MsiInstall, facts.ran0; old real CRT frame isCRLF and strict parser refuses, new actual stdout isLF and strict output-record parser accepts its diagnostic shape (never claim actualMSIpositive from localnegative). Keep original PID observations/EOF/exit/outputs and byte hashes, no normalization/rewrite. New coordinator is exact295 projection only client build/newlocalcohort/audit/one-attempt guard/review paths; preserve identical target RUNNER/pure strict decoder and no-kill natural-only profile. Remote path stays approved t295-msi-NEW12hex since that is frozen client package-path protocol, not reuse of b005; new task296 localcohort and freshUUID, exclusive stage/create refusescollision. Native fixedMaskProxy/Owner/service294 namespace had original known CA cleanup beforeMsi0 and two originalJobretirement/independentabsence55outsideequal, so existing30.11 can be used; old privatepin-close uncertainty remainsprotected. Before one newactual scope, check caps/frame/sourcemodels/real native emitter regression/source projection/PSparse and source hashes. Actual adminclient->realSYS deferredgate/full native threephase/initializer-knownclose/collision183/genericreadback/ownedcleanup plus originalRootH PIDbirth, two no-killJob rawflags0/raw48total==knownactive0terminated0/member0/knownclose,54orderedinputpincloses/55outsideequal and originalRPC/client closed results all required. No sharedMSIhost ownership/killing, no oldUNKNOWN query/cleanup, no assertion/time/image/stream/event/context limit changes. Record actual outcome honestly; source or targetfailure partial preserved, complete normal execution only if full original receipts. Review/checkpoint/commit/push then remaining originalREQ267 fault/uncertainty/recovery and productioncaller/activation/IPC/VPN/fullMB4 stillpending. Inspected old295 native main/codecs/bounded-diagnosis/actual raw6064 CRLF and original source/read-only after receipts. Alternative acceptingCRLF or normalizingoldproof would weaken the selected frozenLF protocol; choose emitter correction and real native negative regression. Fixednamespace reuse uses original resource/Job proofs, never STOPPED/PID0 or mere absence alone. Normal shared engine residency is not owned process retirement.
+- Covers: REQ-267
+
+### 2026-12-18T07:53:00+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T07:53:02+00:00 - role-planner
+
+- Detail: Planned TASK-296 REQ-267/I2951 requirements/acceptance matrix/Implementation Quality Contract: six privateQA/two docs, minimal stdoutbinary beforeAction, old/mainnew actualnative developmentpath ran0 emission regression, frozen294/295/57/source7/profile/strictLF preserved and newexclusivecohort with original normalfixedresource retirement alreadyproven. Fullonefresh actualnativeMsi0/3phase/knowncleanup/2noKillJobs/54pins/55outside or retainedpartial; no newserver/productfeature/decoderleniency or historicalrewrite. Fault/recovery/caller/fullMB4 remainpending.
+- Covers: REQ-267
+
+### 2026-12-18T07:53:32+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T07:53:34+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1395-20261218075334
+
+### 2026-12-18T07:53:36+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-296; ready_output=continuous-hardening-r1395-20261218075334
+
+### 2026-12-18T07:54:22+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1395-20261218075422 for TASK-296
+
+### 2026-12-18T07:54:23+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1395-20261218075423: agent owns TASK-296
+
+### 2026-12-18T07:54:25+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1395-20261218075425 for TASK-296
+
+### 2026-12-18T08:06:22+00:00 - record-D
+
+- Detail: D-296-2:
+
+## TASK296 strict LF emitter and normal MSI acceptance
+
+Corrected the private QA native emitter at its source: checked stdout binary
+mode before execute/MSI. Strict single-LF decoder, 3016-byte protocol, all caps,
+frozen295 client/predicate/no-kill profile and original294 DLL/package stay
+unchanged. Old295 CRLF failure and its private pin-close uncertainty remain
+historical/protected; this does not convert the old run to accepted.
+
+Pinned MSVC14.36/SDK22621 W4WX builds pass. New client160256 and predicate122368
+bytes fit262144. Actual original local old/new processes both refuse740 before
+MSI (ran0, EOF/exit observed): old6066-byte CRLF is rejected; new6065-byte LF
+is accepted only as a diagnostic frame. This is real CRT evidence, not a Python
+writer simulation or positive installer test. New coordinator is exact source
+projection plus import sorting; target RUNNER and PowerShell remain byte-exact.
+The first lint check found rename-induced import order; sorted imports and
+subsequent lint/format/native-format/generated-worker4 tests/PS parser pass.
+
+Fresh actual cohort task296-msi-985d2ae3598a on the existing authorized Windows
+host completes normally. Original admin client PID12692/birth134420546606570714
+and image are observed from its original HANDLE. MSI returns0; strict6063-byte
+LF frame decodes all three immediate/deferred/commit phase records. Actual
+NoImpersonate deferred SYSTEM gate, fresh initializer/full live binding/known
+close, second creation183 refusal, independent existing-only Runtime/Release
+readback and recorded owned resource cleanup all pass. Product state remains
+UNKNOWN before/after; original callback/UI/package/SID references close.
+
+Both original no-kill Jobs retire naturally: raw flags0, accounting total==known
+with active0/terminated0, independent assigned0/listed0 membership headers,
+known once-only complete graph close and job_terminated false. All54 pins close
+in order after both Jobs;130 events/23669 bytes have SHA256
+ a4da3324b68210c152679b4af430dadb8d2360998e0fc3ec8995b14dac9b1235.
+All five original RPC channels exit0/closed; original local coordinator exits0,
+stdout/stderr close. Fixed owned roots/service are absent;55 protected hashes
+and outside environment/registry/association/service definitions remain equal.
+Shared Windows Installer hosts are unowned and are not killed or claimed retired.
+
+This closes only normal-path frame correction and execution acceptance. All57
+product inputs, source7/runtime34, old294/295 sources and raw failures remain
+byte-exact. Inactive production initializer still has no production caller or
+activation/IPC authority. REQ267 write/close uncertainty, crash recovery, package
+trust and full MB4 CLI/UI/VPN acceptance remain pending. Same-agent review.
+
+- Covers: REQ-267
+
+### 2026-12-18T08:07:08+00:00 - record-I
+
+- Detail: I-296-1: Workflow ordering defect: changing only Controlled Exploration mode to supported option-comparison advanced plan1394 to1395 after initial Planner. READY/pre-edit1395 succeeded, but post-execution Implementer recording refused absent Planner1395. Original failed command retained; no backdated claim. Re-review identical TASK296 scope/requirements/acceptance matrix at current revision before recording remaining roles. Execution/gate evidence and all captured results remain original. Future requirement updates must renew Planner before READY even when only metadata changes.
+- Covers: REQ-267
+
+### 2026-12-18T08:07:08+00:00 - role-planner
+
+- Detail: Planned TASK-296 REQ-267 requirements/acceptance matrix current revision1395 re-reviewed after disclosed I2961 ordering failure. Original Planner1394 preceded mode-only requirements correction; task files, minimal binary emitter, strictLF, frozen57/294/295/source7/runtime34, actual noInstall native emission and fresh normal original2Jobs/54pins/55outside criteria unchanged. This current Planner record occurs after execution, never backdated. No new scope or authority. Implementation Quality Contract and deferred uncertainty/recovery/caller/fullMB4 remain identical.
+- Covers: REQ-267
+
+### 2026-12-18T08:07:09+00:00 - role-implementer
+
+- Detail: Implemented TASK-296 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1395-20261218075334 PRE_EDIT_OK_ID continuous-hardening-preedit-r1395-20261218075425. Six private QA/two docs only: checked binary stdout before execute/MSI, strictLF/core/profile/caps unchanged. Real old/new original native processes both740 ran0 beforeMSI, oldCRLF refuses/newLF diagnostic accepts. Exact sourceprojection plus importsort; frozen57/294/295 bytes. Fresh real985d2ae3598a normalMSI0/threephase, original twoJobs natural knownclose/54orderedpins/55outsideequal/fiveRPC-local0closed. Remaining faults/recovery/caller/fullMB4 pending.
+- Covers: REQ-267
+
+### 2026-12-18T08:07:10+00:00 - role-validator
+
+- Detail: Validated command/path TASK-296 REQ-267 source-only: pinned nativebuild0/W4WX, Ruff lint-format/nativeformat/PSparse/generated-worker4 tests/21event mutants; original first import-order lint failure preserved/corrected. Exact57/294/295/rawfailedcaptures/source7/runtime34 frozen; exactprojection+importsort/targetRUNNER-PS identical. fixture-only: actual local old/new original740 ran0/noMSI EOF captures show realCRT oldCRLF refusal/newLF diagnostic; actual fresh985d2ae3598a native0/6063LF/threephases/realSYS initializer fullbinding-knownclose-collision183-readback-ownedcleanup. Original liveH PID12692/birth134420546606570714;2no-killJobs actual flags0/account total==known active0terminated0/membership0/knownclose,54orderedpins,55outsideequal;fiveRPC-local0closed. No unobserved tests. Normal scoped path passes; fullREQ267 fault/recovery/productioncaller/MB4 remain pending.
+- Covers: REQ-267
+
+### 2026-12-18T08:07:11+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-296 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to decoderleniency/normalizing historicalcaptures is checkedbinary stdout before execution plus actual original native emitter test; implemented minimaloriginfix. Exact frozen core/profile/57/294/295 inputs and failedb005/privatepinuncertainty preserved. Actual new original process/2naturalJobs/54pin/55baseline closure observed, strictLF fullMSI0 genuineSYSTEM component acceptance. No additionalhost needed, no sharedMSIhostkill/oldcohortreuse/securitylimit relaxation or fabricated productchange. Source mock cases remain namedfixture-only. Approve scoped normal acceptance, not write/close uncertainty/crash recovery/caller/activation/fullMB4.
+- Covers: REQ-267
+
+## TASK296 strict LF normal MSI acceptance (gate: pass)
+
+- Timestamp: 2026-12-18T08:07:11+00:00
+- Delivered: Checked native emitter binary mode and actual old-new CRT regression; fresh real SYSTEM normal initializer full closure acceptance
+- Verified: source-only: pinnedbuild W4WX/Ruff/nativeformat/PSparse/generated-worker4/projection/frozen57-294-295-source7-runtime34. fixture-only: actual original local740 ran0 oldCRLF refusal/newLF diagnostic; actual985d2ae3598a originalclient0/strict6063LF/threephase/System-initializer-binding-close-collision-readback-ownedcleanup;two original no-killJobs knownclose/54pins/55outsideequal/fiveRPC-local0closed.
+- Next: Commit/push scoped296 acceptance then independently inspect existing REQ267 remaining write/close uncertainty and crash recovery; plan minimum evidenced next task before edits. Production caller/package trust/activation/IPC/CLI/VPN/fullMB4 remain pending. Preserve all old failures/UNKNOWN and frozen inputs.
+- Covers: REQ-267
+
+### Verification - TASK296 strict LF normal MSI acceptance (gate: pass)
+
+- Timestamp: 2026-12-18T08:07:11+00:00
+- Verified: source-only: pinnedbuild W4WX/Ruff/nativeformat/PSparse/generated-worker4/projection/frozen57-294-295-source7-runtime34. fixture-only: actual original local740 ran0 oldCRLF refusal/newLF diagnostic; actual985d2ae3598a originalclient0/strict6063LF/threephase/System-initializer-binding-close-collision-readback-ownedcleanup;two original no-killJobs knownclose/54pins/55outsideequal/fiveRPC-local0closed.
+- Covers: REQ-267
+
+### 2026-12-18T08:07:12+00:00 - checkpoint
+
+- Detail: TASK296 strict LF normal MSI acceptance: Checked native emitter binary mode and actual old-new CRT regression; fresh real SYSTEM normal initializer full closure acceptance; verified: source-only: pinnedbuild W4WX/Ruff/nativeformat/PSparse/generated-worker4/projection/frozen57-294-295-source7-runtime34. fixture-only: actual original local740 ran0 oldCRLF refusal/newLF diagnostic; actual985d2ae3598a originalclient0/strict6063LF/threephase/System-initializer-binding-close-collision-readback-ownedcleanup;two original no-killJobs knownclose/54pins/55outsideequal/fiveRPC-local0closed.; gate: pass
 - Covers: REQ-267
 

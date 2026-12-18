@@ -4093,3 +4093,46 @@ cohort. No full REQ267/MB4, uncertainty/recovery, production caller/package trus
 activation/IPC/CLI/VPN or vulnerability clearance is claimed. Same-agent review.
 
 Private raw client output SHA256 aa29eab62d6dc18b6fe9e392c9bae6843478a06b0be2fdae94e72d8aae8f97e5; raw events SHA256 fe1e1f34fc904dedd5e05035d76d3a1dc4fbbd931bd55d7c67cb0092115d3adb; bounded diagnosis SHA256 f84333457c89d34dfb50059a9fd899043bfa93b3c85b16c7db67253165f7f70f; exact frozen old main remains at task295-native-jd_gd155.
+
+
+## TASK296 strict LF emitter and normal MSI acceptance
+
+Corrected the private QA native emitter at its source: checked stdout binary
+mode before execute/MSI. Strict single-LF decoder, 3016-byte protocol, all caps,
+frozen295 client/predicate/no-kill profile and original294 DLL/package stay
+unchanged. Old295 CRLF failure and its private pin-close uncertainty remain
+historical/protected; this does not convert the old run to accepted.
+
+Pinned MSVC14.36/SDK22621 W4WX builds pass. New client160256 and predicate122368
+bytes fit262144. Actual original local old/new processes both refuse740 before
+MSI (ran0, EOF/exit observed): old6066-byte CRLF is rejected; new6065-byte LF
+is accepted only as a diagnostic frame. This is real CRT evidence, not a Python
+writer simulation or positive installer test. New coordinator is exact source
+projection plus import sorting; target RUNNER and PowerShell remain byte-exact.
+The first lint check found rename-induced import order; sorted imports and
+subsequent lint/format/native-format/generated-worker4 tests/PS parser pass.
+
+Fresh actual cohort task296-msi-985d2ae3598a on the existing authorized Windows
+host completes normally. Original admin client PID12692/birth134420546606570714
+and image are observed from its original HANDLE. MSI returns0; strict6063-byte
+LF frame decodes all three immediate/deferred/commit phase records. Actual
+NoImpersonate deferred SYSTEM gate, fresh initializer/full live binding/known
+close, second creation183 refusal, independent existing-only Runtime/Release
+readback and recorded owned resource cleanup all pass. Product state remains
+UNKNOWN before/after; original callback/UI/package/SID references close.
+
+Both original no-kill Jobs retire naturally: raw flags0, accounting total==known
+with active0/terminated0, independent assigned0/listed0 membership headers,
+known once-only complete graph close and job_terminated false. All54 pins close
+in order after both Jobs;130 events/23669 bytes have SHA256
+ a4da3324b68210c152679b4af430dadb8d2360998e0fc3ec8995b14dac9b1235.
+All five original RPC channels exit0/closed; original local coordinator exits0,
+stdout/stderr close. Fixed owned roots/service are absent;55 protected hashes
+and outside environment/registry/association/service definitions remain equal.
+Shared Windows Installer hosts are unowned and are not killed or claimed retired.
+
+This closes only normal-path frame correction and execution acceptance. All57
+product inputs, source7/runtime34, old294/295 sources and raw failures remain
+byte-exact. Inactive production initializer still has no production caller or
+activation/IPC authority. REQ267 write/close uncertainty, crash recovery, package
+trust and full MB4 CLI/UI/VPN acceptance remain pending. Same-agent review.
