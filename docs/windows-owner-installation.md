@@ -5220,3 +5220,58 @@ rundown/Statefault/DPAPI/VPN or fullREQ267/MB4 acceptance. Next separately scope
 read-only framed-input/branch diagnostics and auth-copy integration, before
 another fresh native binding. Do not rerun either burned stage or perform
 cleanup by name; do not infer a cause from the two stage timeouts alone.
+
+
+## TASK316 readonly frame and precreation boundary observed
+
+The private probe preserves original315 post-mode script bytes and adds trace
+markers around the original285 binary frame reader and script commitment check.
+Small post input is21612 bytes; full context_raw post input is37745, compared
+with original failed stage37746. A separate stage-readonly projection ends
+before the original PrivateNew function boundary: creation/write definitions
+and all subsequent ready/write handling are absent. It returns only protected
+guard/stage/mutation=false. Remote wrapper restricts exactly the expected
+post/stage mode before invoking the hash-bound script. A new diagnostic-only
+e772dee6ac09 identity is never compiled or used for native execution.
+
+I3151 is corrected in the inactive QA connect_owned helper: hand a shallow
+ephemeral dict copy to the existing pinned consuming connector, retain the
+owner only through its operation, then clear it. Independent harmless synthetic
+connector success/refusal proves owner survival and preserved exceptions.
+All five actual SSH child paths additionally assert the owner still has its
+expected fields after the real connector returns. No auth value is printed,
+stored or passed in argv. This is QA integration proof, not product authority.
+
+Original local checks25216/21552/31824/34336 exit0/outputEOF: Ruff/format, six
+operation refusals/full frame/context commitments/exact post-script projection/
+zero stage creation code and native parse of six PowerShell wrapper/script
+profiles. A real isolated -I worker rejects an invalid label before connection,
+with original child/three pipe threads/input/EOF retired and no stderr. This
+also checks the explicit approved private import path used by actual children.
+
+Original coordinator17072 exits0/outputEOF/empty stderr in25.461s. Five original
+local children all complete naturally0 with input closure/both EOFs and all
+three tracked non-daemon pipe threads retired: before33184/5.642s, same-connection
+small+large10748/5.985s, fresh-large8704/3.744s, stage-readonly17284/3.779s and
+after31176/5.113s. Every remote RPC returns0/channelclosed. Startup, header-read,
+body-read, JSON-read and script-verified markers occur in all four packet
+responses; stage-readonly additionally reports before-private-create and
+mutation=false. Native PowerShell first-use CLIXML progress is preserved as raw
+stderr, not mistaken for a failed phase or normalized acceptance data.
+
+Independent full305 before/after snapshots and252-service inventory are exactly
+equal to both accepted305 observations. Original55/privateACL/SID/pinned key/
+fixednamespace checks remain intact. No directory, service, nativeMSI, protected
+store, DPAPI or VPN operation is executed. Original59-315 sources, builds,
+failedbindings and all prior UNKNOWN remain byte-exact.
+
+This narrows the original two silent stage timeouts: large framing, JSON,
+script verification, protected guard checks and the branch up to private
+creation can work on this host under the original bounds. It does not prove a
+specific failing creation/write call or original remote-command EOS, and does
+not justify more timeout budget/new server. Next use one fresh owned ordinary
+private-directory primitive with per-call traces for security-descriptor
+construction, directory Create, ACL verification and manifest Write/Flush,
+bounded original-child ownership and explicit original-resource cleanup or
+preserved unknown. No nativeMSI rebuild/retry until that result is understood.
+SCM lifetime, Statefault/recovery/caller and fullREQ267/MB4 remain open.

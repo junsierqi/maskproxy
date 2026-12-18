@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T12:41:33+00:00",
+  "updated_at_utc": "2026-12-18T12:50:00+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1459-20261218123126",
-  "exploration_output_plan_revision": 1459,
-  "exploration_output_at_utc": "2026-12-18T12:31:26+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1462-20261218124347",
+  "exploration_output_plan_revision": 1462,
+  "exploration_output_at_utc": "2026-12-18T12:43:47+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1459-20261218123127",
-  "ready_task_output_plan_revision": 1459,
-  "ready_task_output_at_utc": "2026-12-18T12:31:27+00:00",
-  "current_focus": "MB4 REQ267 readonly stage transport diagnosis and credential ownership fit",
-  "next_gate": "Actual stage fails before native execution; precise primaryerror and independent protection evidence recorded",
+  "ready_task_output_id": "continuous-hardening-r1462-20261218124347",
+  "ready_task_output_plan_revision": 1462,
+  "ready_task_output_at_utc": "2026-12-18T12:43:47+00:00",
+  "current_focus": "MB4 REQ267 isolate private staging directory creation primitive",
+  "next_gate": "Readonly large framing and precreation branch accepted; actual creation-write cause and SCM proof pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3789,6 +3789,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK316 readonly frame and precreation boundary accepted",
+      "timestamp_utc": "2026-12-18T12:50:00+00:00",
+      "event_sequence": 5343,
+      "delivered": "Read-only framed-input and branch evidence plus explicit consumed-auth owner copy helper",
+      "verified": "source-only: readonlyprojections/modeguards/framecommitments/authcopy/frozen59-315/nativePSparse/Ruff; fixture-only: sixkindrefusals/harmlessconnect-consumption/sixprofiles/isolatedworkerrefusal. Actual17072exit0EOF/fiveoriginalchildgraphs0/allRPC0closed/fullframe andprecreation traces/current305beforeafter55-inventory equal; no remote writes.",
+      "next": "Commit/push316 then TASK317 freshordinary private-directory primitive only, no nativeMSI build/retry: per-call traces before-after DirectorySecurity creation/SD apply/DirectoryInfo.Create/CheckPrivate and originalmanifestWrite-Flush. New UUID namespace under approvedprivate root, neverburnedstage; exactSD/SID/ACL/reparse checks, originalhandle lifetime/ownedcleanup or preserveUNKNOWN, bounded314 originalchild coordinator and full305beforeafter. Diagnose sourcecall before choosingfix; includeauthcopy helper for realconnect. Original313/315stageEOS stillUNKNOWN, no newserver/limitrelaxation/namecleanup/fullREQ267 claim.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5657,8 +5669,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1459,
-  "event_sequence": 5331,
+  "plan_revision": 1462,
+  "event_sequence": 5344,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9985,6 +9997,16 @@
           "REQ-267"
         ],
         "plan_revision": 1459
+      },
+      {
+        "timestamp_utc": "2026-12-18T12:43:45+00:00",
+        "event_sequence": 5333,
+        "role": "planner",
+        "evidence": "Planned TASK-316 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Source31520s stage timeout/primaryerror and285connect dictconsumption, readonly19768full305/stagesabsent plus9144simple3channels0 narrow theories. Two privateQA/two docs/frozen59-315. Source/model/nativeparse/Ruff first; readonly small/fullcontext framing and guarded no-write stagebranch trace in original31420s+5s child, ephemeralauthcopy with independentharmless consumingconnector test. Independent305beforeafter/55/inventory orboundedUNKNOWN, no nativebuild-MSI-SCM-directory-Statewrites/oldrunretry/limitrelaxation/newserver demand.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1462
       }
     ],
     "implementer": [
@@ -13390,6 +13412,16 @@
           "REQ-267"
         ],
         "plan_revision": 1459
+      },
+      {
+        "timestamp_utc": "2026-12-18T12:49:57+00:00",
+        "event_sequence": 5340,
+        "role": "implementer",
+        "evidence": "Implemented TASK-316 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1462-20261218124347 PRE_EDIT_OK_ID continuous-hardening-preedit-r1462-20261218124430. Two privateQA/two docs/readonlysmall-largepost/tracedframe/sourcecommitment/nonmutatingstageprefix/newdiagnosticrun/authowner-copy helper. Localmodels/nativeparse/Ruff and actual17072exit0EOF/fiveoriginalchildren0/wholeIOgraphsretired/current305beforeafter equal. All59-315 unchanged/no remote directory-MSI-SCM-Statewrites. Evidence narrows afterprecreation boundary; actualcreationcause and originalstageEOS remainunknown/fullREQ267 open.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1462
       }
     ],
     "validator": [
@@ -16584,6 +16616,16 @@
           "REQ-267"
         ],
         "plan_revision": 1459
+      },
+      {
+        "timestamp_utc": "2026-12-18T12:49:58+00:00",
+        "event_sequence": 5341,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-316 REQ-267 source-only: originalpost script exact/stageprefix no creation-write code/modeguards/framehash-caps/authcopy/frozen59-315/Ruff/sixnativePSprofiles. fixture-only: original25216-21552-31824-34336exit0EOF/6operationrefusals/fullcontextcommitment/harmless consumingconnector success-refusal ownerretained/realisolated -I labelrefusal beforeconnect. Actual17072exit0EOF25.461s/5originalchildren33184-10748-8704-17284-31176exit0/all3IOthreads/input-bothEOF knownretired. Sameconnection21612small-37745large/freshlarge/stage34454readonly allRPC0closed/start-header-body-JSON-scriptverified traces; stage precreation marker/mutationfalse. Realconnector ownercopy assertion and full305beforeafter/252serviceinventory/original55 equal. No specificcreationcause/remoteoldEOS/SCM proof.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1462
       }
     ],
     "reviewer": [
@@ -19768,6 +19810,16 @@
           "REQ-267"
         ],
         "plan_revision": 1459
+      },
+      {
+        "timestamp_utc": "2026-12-18T12:49:59+00:00",
+        "event_sequence": 5342,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-316 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern read-only fixedmodes/hashbound originalpost and trimmedprecreationprefix removes mutationfunctions/readybranch; authcopy preserves consumingconnector semantics without secretpersistence. Obvious better alternative to anotherblindnative build or timeoutincrease is firstmissing-boundary evidence: actuallargeframes/readJSON/scriptguard/precreation allpass, so creation-write calls need freshownedprimitive trace. Alloriginal20s+5s children/IOthreads retired, exact305 beforeafter and59-315 intact. CLIXML rawprogress preserved/no normalization. Approve scopedreadonly diagnosis only; causalclaim/oldEOS/service-Statefault/recovery/fullMB4 remainunverified.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1462
       }
     ],
     "closer": []
@@ -19775,22 +19827,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5321,
+  "exploration_output_event_sequence": 5334,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5322,
+  "ready_task_output_event_sequence": 5335,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1400-20261218081210",
-      "timestamp_utc": "2026-12-18T08:12:10+00:00",
-      "plan_revision": 1400,
-      "event_sequence": 5078,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-297"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1403-20261218082324",
       "timestamp_utc": "2026-12-18T08:23:24+00:00",
@@ -19999,15 +20040,26 @@
         "TASK-315"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1462-20261218124347",
+      "timestamp_utc": "2026-12-18T12:43:47+00:00",
+      "plan_revision": 1462,
+      "event_sequence": 5335,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-316"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-315",
-  "current_task_entered_at_utc": "2026-12-18T12:31:29+00:00",
-  "current_task_event_sequence": 5323,
-  "current_task_ready_output_id": "continuous-hardening-r1459-20261218123127",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T12:41:33+00:00",
-  "current_task_closure_event_sequence": 5331,
+  "current_task_id": "TASK-316",
+  "current_task_entered_at_utc": "2026-12-18T12:43:49+00:00",
+  "current_task_event_sequence": 5336,
+  "current_task_ready_output_id": "continuous-hardening-r1462-20261218124347",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-18T12:50:00+00:00",
+  "current_task_closure_event_sequence": 5344,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -23198,24 +23250,33 @@
       "event_sequence": 5331,
       "entry_event_sequence": 5323,
       "ready_task_output_id": "continuous-hardening-r1459-20261218123127"
+    },
+    {
+      "task_id": "TASK-316",
+      "status": "verified",
+      "reason": "checkpoint TASK316 readonly frame and precreation boundary accepted: Read-only framed-input and branch evidence plus explicit consumed-auth owner copy helper",
+      "next": "Commit/push316 then TASK317 freshordinary private-directory primitive only, no nativeMSI build/retry: per-call traces before-after DirectorySecurity creation/SD apply/DirectoryInfo.Create/CheckPrivate and originalmanifestWrite-Flush. New UUID namespace under approvedprivate root, neverburnedstage; exactSD/SID/ACL/reparse checks, originalhandle lifetime/ownedcleanup or preserveUNKNOWN, bounded314 originalchild coordinator and full305beforeafter. Diagnose sourcecall before choosingfix; includeauthcopy helper for realconnect. Original313/315stageEOS stillUNKNOWN, no newserver/limitrelaxation/namecleanup/fullREQ267 claim.",
+      "timestamp_utc": "2026-12-18T12:50:00+00:00",
+      "event_sequence": 5344,
+      "entry_event_sequence": 5336,
+      "ready_task_output_id": "continuous-hardening-r1462-20261218124347"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1459-20261218123206",
-  "pre_edit_plan_revision": 1459,
-  "pre_edit_at_utc": "2026-12-18T12:32:06+00:00",
-  "pre_edit_event_sequence": 5326,
-  "pre_edit_task_id": "TASK-315",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1462-20261218124430",
+  "pre_edit_plan_revision": 1462,
+  "pre_edit_at_utc": "2026-12-18T12:44:30+00:00",
+  "pre_edit_event_sequence": 5339,
+  "pre_edit_task_id": "TASK-316",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task315_scm_build.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task315_scm_lifetime.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task315_scm_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task316_transport_probe.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task316_transport_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1459-20261218123127",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1459-20261218123126",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1462-20261218124347",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1462-20261218124347",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -33486,6 +33547,23 @@
       "plan_revision": 1459,
       "event_sequence": 5326,
       "at_utc": "2026-12-18T12:32:06+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1462-20261218124430",
+      "task_id": "TASK-316",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task316_transport_probe.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task316_transport_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1462-20261218124347",
+      "exploration_output_id": "continuous-hardening-explore-r1462-20261218124347",
+      "visible_output_id": "continuous-hardening-visible-r1462-20261218124427",
+      "plan_revision": 1462,
+      "event_sequence": 5339,
+      "at_utc": "2026-12-18T12:44:30+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -43254,6 +43332,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1459-20261218123126",
       "event_sequence": 5325,
       "acquired_at_utc": "2026-12-18T12:32:04+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1462-20261218124428",
+      "owner": "agent",
+      "task_id": "TASK-316",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task316_transport_probe.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task316_transport_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1462,
+      "ready_task_output_id": "continuous-hardening-r1462-20261218124347",
+      "exploration_output_id": "continuous-hardening-explore-r1462-20261218124347",
+      "event_sequence": 5338,
+      "acquired_at_utc": "2026-12-18T12:44:28+00:00"
     }
   ],
   "delegation_records": [
@@ -46427,7 +46521,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1459-20261218123203",
+  "visible_output_id": "continuous-hardening-visible-r1462-20261218124427",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -51468,6 +51562,20 @@
       "at_utc": "2026-12-18T12:32:03+00:00",
       "assistant_body_sha256": "1842559548e21fd06d41f82c583741bff1306e714891adf9c920467f9bfcd7d6",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1462-20261218124427",
+      "task_id": "TASK-316",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1462-20261218124347",
+      "exploration_output_id": "continuous-hardening-explore-r1462-20261218124347",
+      "plan_revision": 1462,
+      "event_sequence": 5337,
+      "at_utc": "2026-12-18T12:44:27+00:00",
+      "assistant_body_sha256": "86e7ff9b6b5a65310ea081a434c453007e5bb3a62b86dfc0eec3fbcc04a5479b",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -51775,9 +51883,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T12:31:23+00:00",
-  "master_backlog_plan_revision": 1459,
-  "master_backlog_event_sequence": 5319,
+  "master_backlog_synced_at_utc": "2026-12-18T12:43:44+00:00",
+  "master_backlog_plan_revision": 1462,
+  "master_backlog_event_sequence": 5332,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -56608,6 +56716,28 @@
         "REQ-267"
       ],
       "plan_revision": 1459
+    },
+    {
+      "timestamp_utc": "2026-12-18T12:43:39+00:00",
+      "id": "D-316-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ267 readonly diagnosis of315 stage timeout plus I3151 authownership fix only. Two privateQA/two docs; all59-315/SDK/nativebuilder-controllers/failedbindings frozen, no MSI/nativebuild/service/directory/State writes. Newinactive connect_owned helper gives existing285 consuming connector an ephemeraldictcopy; independent harmless consuming-connector model verifies owner survives and no authlogs/files/args. Readonly framed smallpost vs fullcontext_raw post and explicitly nonmutating stage-branch boundary trace; exact frozenPS/script commitments and new diagnostic-only12hex context, never burnedbinding execution. Trace startup/header/body/JSON/verified-script/branch readiness only. Wholeoriginal local diagnostic child supervised31420s+5s retirement, source/model/nativePSparse/Ruff before realSSH readonly groups; originalphase error/trace/EOF and independentcurrent305 beforeafter/55/serviceinventory observed or boundedUNKNOWN. Pure timing/schema models not nativeSCM acceptance. No guessedcause/thirdchannel conclusion/timeout or securitylimit relaxation/namecleanup/newserver demand. Record result/roles/checkpoint/commit/push; fresh actualbinding only after cause and authintegration narrowed/fullREQ267 pending.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1459
+    },
+    {
+      "timestamp_utc": "2026-12-18T12:49:56+00:00",
+      "id": "D-316-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK316 readonly frame and precreation boundary observed\n\nThe private probe preserves original315 post-mode script bytes and adds trace\nmarkers around the original285 binary frame reader and script commitment check.\nSmall post input is21612 bytes; full context_raw post input is37745, compared\nwith original failed stage37746. A separate stage-readonly projection ends\nbefore the original PrivateNew function boundary: creation/write definitions\nand all subsequent ready/write handling are absent. It returns only protected\nguard/stage/mutation=false. Remote wrapper restricts exactly the expected\npost/stage mode before invoking the hash-bound script. A new diagnostic-only\ne772dee6ac09 identity is never compiled or used for native execution.\n\nI3151 is corrected in the inactive QA connect_owned helper: hand a shallow\nephemeral dict copy to the existing pinned consuming connector, retain the\nowner only through its operation, then clear it. Independent harmless synthetic\nconnector success/refusal proves owner survival and preserved exceptions.\nAll five actual SSH child paths additionally assert the owner still has its\nexpected fields after the real connector returns. No auth value is printed,\nstored or passed in argv. This is QA integration proof, not product authority.\n\nOriginal local checks25216/21552/31824/34336 exit0/outputEOF: Ruff/format, six\noperation refusals/full frame/context commitments/exact post-script projection/\nzero stage creation code and native parse of six PowerShell wrapper/script\nprofiles. A real isolated -I worker rejects an invalid label before connection,\nwith original child/three pipe threads/input/EOF retired and no stderr. This\nalso checks the explicit approved private import path used by actual children.\n\nOriginal coordinator17072 exits0/outputEOF/empty stderr in25.461s. Five original\nlocal children all complete naturally0 with input closure/both EOFs and all\nthree tracked non-daemon pipe threads retired: before33184/5.642s, same-connection\nsmall+large10748/5.985s, fresh-large8704/3.744s, stage-readonly17284/3.779s and\nafter31176/5.113s. Every remote RPC returns0/channelclosed. Startup, header-read,\nbody-read, JSON-read and script-verified markers occur in all four packet\nresponses; stage-readonly additionally reports before-private-create and\nmutation=false. Native PowerShell first-use CLIXML progress is preserved as raw\nstderr, not mistaken for a failed phase or normalized acceptance data.\n\nIndependent full305 before/after snapshots and252-service inventory are exactly\nequal to both accepted305 observations. Original55/privateACL/SID/pinned key/\nfixednamespace checks remain intact. No directory, service, nativeMSI, protected\nstore, DPAPI or VPN operation is executed. Original59-315 sources, builds,\nfailedbindings and all prior UNKNOWN remain byte-exact.\n\nThis narrows the original two silent stage timeouts: large framing, JSON,\nscript verification, protected guard checks and the branch up to private\ncreation can work on this host under the original bounds. It does not prove a\nspecific failing creation/write call or original remote-command EOS, and does\nnot justify more timeout budget/new server. Next use one fresh owned ordinary\nprivate-directory primitive with per-call traces for security-descriptor\nconstruction, directory Create, ACL verification and manifest Write/Flush,\nbounded original-child ownership and explicit original-resource cleanup or\npreserved unknown. No nativeMSI rebuild/retry until that result is understood.\nSCM lifetime, Statefault/recovery/caller and fullREQ267/MB4 remain open.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1462
     }
   ],
   "pending_plan_update_sections": [],
@@ -57145,8 +57275,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "f87c217a9b430223ad729f462426dc901a9b61bc70c2d32726511a3a06e4170a",
-  "ready_task_output_plan_fingerprint": "f87c217a9b430223ad729f462426dc901a9b61bc70c2d32726511a3a06e4170a",
+  "exploration_output_plan_fingerprint": "835046c0013094a3516c9af956f65dd2b073f4496de92c994ff59d53e97151c3",
+  "ready_task_output_plan_fingerprint": "835046c0013094a3516c9af956f65dd2b073f4496de92c994ff59d53e97151c3",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

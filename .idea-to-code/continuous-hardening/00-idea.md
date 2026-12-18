@@ -1278426,6 +1278426,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278477,28 +1278478,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 ## Controlled Exploration
 
 - Exploration Needed: yes
-- Exploration Mode: no-fork
-- Trigger:314 proves bounded local SFTP ownership;313 failed before MSI with oldstage retirement UNKNOWN.
+- Exploration Mode: option-comparison
+- Trigger:315 repeats silent20s stage timeout before directories/MSI, independentcontext and3simplechannels pass; connector consumesauthdict.
 - Constraints:
-  - Three privateQA/two docs, native59/SDK/312parent-observer/313-314 fixed, fresh compiledrun only.
+  - Two privateQA/two docs/frozen59-315, readonlySSH only under originalchild20s+5s and approved hostkey/context.
 - Planned Scope:
-  - Required Now: Integrate bounded exact batches, preserve primary phase errors, fresh build and one actual retained-SCM observation.
-  - Deferred: Statewrite fault/concurrency/crash recovery/productioncaller/fullMB4.
-  - What READY Will Cover: Named derivatives and local review before one actual attempt, accepted scope or boundedpartial.
+  - Required Now: Separate frame-size/read/JSON/branch evidence; copy auth before consuming connector.
+  - Deferred: Fresh nativebuild/actualSCM/Statefault/recovery/fullMB4.
+  - What READY Will Cover: Local source-model review and bounded readonly probes with original lifecycle/context evidence.
 - Options Considered:
-  - Reuse proven312 native source with fresh metadata and315 receipts; embed original313 observer and bound transfers through314.
+  - Raise timeout/newserver/retry oldrun: rejected without cause evidence.
+  - Readonly small-vs-fullframe/explicit no-write branch traces: chosen to locate first missing execution point.
 - Decision:
-  - Chosen option: Fresh native binding and bounded-batch controller with primary-error preservation.
-  - Decision reason: Repairs observed transport ownership failure while preserving all genuine native lifetime gates.
-  - Rejected options: Oldrun retry, unbounded pre-calling evidence download, timeout/Job/SD limit relaxation or cleanup by service name.
-  - Unverified items: Actual native SCM admission/rundown/deletion and remote stage command timing.
+  - Chosen option: Bounded readonly transport/branch diagnostics and explicit authcopy helper.
+  - Decision reason: Simple thirdchannel theory is disproven and nativeMSI has not started; isolate missing boundary before more builds.
+  - Rejected options: Reusing burnednativebinding, private directory creation, changing productauth or broad cleanup.
+  - Unverified items: Actual frame/startup/branch cause and future SCM lifecycle.
   - Decision adequacy:
-    - Alternatives checked: Frozen312 source/build,313 originalfailure/current305 diagnostics and314 six localchild graphs/strict schemas.
-    - Why selected path is better under current constraints: Tests missing SCM prerequisite with no protected State write.
-    - Not-proven-optimal boundary: Scoped test-only service observation doesnot establish production fault recovery or fullVPN.
+    - Alternatives checked:315 originalprimaryerror/readonly19768/directoriesabsent/3PSchannels9144/285dictclear source/314 ownership.
+    - Why selected path is better under current constraints: New evidence without service/protected data mutation or repeatednative build.
+    - Not-proven-optimal boundary: Diagnostic trace is not immutable process identity or realSCM acceptance.
 - Verification Plan:
-  - source-only: Named builder-controller-worker projections/unchanged helper/native APIs/bootstrap/path-caps/primary error/PSparse/Ruff/frozen59-314.
-  - fixture-only: Fresh pinned build/local negatives and independent74-19-87-62-35 models; then one actual genuineMSI/SCM lifetime or boundedpartial.
+  - source-only: Frozen inputs/readonlyguards/trace markers/framing commitments/authcopy/no credentialslogs/nativePSparse/Ruff.
+  - fixture-only: Independent consumption/schema/projection models then actual boundedreadonlySSH groups and full305 snapshots; no fakeMSI.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279873,7 +1279875,10 @@ REQ267 one actual retained-SCM reference prerequisite on authorized30.11/current
 REQ267 repair evidenced I3131 only: private bounded SFTP batch worker and local ownership tests/two docs. Keep all59-313/SDK/failures exact. Original owned local child covers connect/channel/subsystem/all transfers/close under20s wallclock, stdout-stderr caps, explicit original exit/outputEOF receipt; timeout terminates only owned local child then observes finite5s closure, no daemon thread/savedPID/remote process control. Credentials only ephemeral stdin, pinned hostkey/authorized host via unchanged285 transport, no credential files/args/logs. Exact fresh private stage/run and12 exclusive upload paths or five capped readonly evidence paths; preserve missing-vs-other IO errors. Worker failure cannot authorize cleanup/retry/claim remoteEOS, original phase failure must remain primary. Local actual child normal/nonzero/blocked completion and payload/path/limits negatives; synthetic worker timings are fixture-only not SCM/MSI proof. No remote connection/nativebuild/MSI/service/State/VPN action in314; separately fresh binding and controller integration required.
 
 REQ267 fresh retained-SCM acceptance with bounded314 batches. Three privateQA/two docs; native59/SDK/312parent-observer/313failedrun/314helper frozen. Named312 builder metadata-only derivative creates fresh compiledrun/private stage and receipt, no service/source/API/cap change. Named313 controller derivative selects newbuild, uses314 exact12 exclusiveupload/fivecappedreadonly evidence in originalownedlocalchild20s+5s, saves primary phase error class/source lines before any diagnosis and skips download before nativecalling marker. Original305 beforeafter/55pins/privateACL/SID/hostkey/252service inventory and genuineMSI/realSYSTEM/ACK-before-resume/strict helperJob1/nativehostH/EOF/fiveoncecaps/serviceowneddelete-after-original-lifetime/1060absence/55pinclose remain required. Before one actual attempt: pinnednative build/localMSI0-helper-client negatives, independent35SCM-event/74wire19audit87context62SCMpolicy/deployment/bootstrap/controller projection/Ruff/PSparse/frozen review. No retry/failedscope reuse/sharedhostkill/nameadoption/counter-limit relaxation/State-PF-DPAPI-VPN writes. Timeout/failure preserves rawphase/primaryerror/currentcontext and unknown originalgraph; localEOS never remoteEOS. One actual scopedresult or boundedpartial, docs/roles/checkpoint/commit/push; Statefault only after prerequisiteaccepted/fullREQ267-MB4 pending.
+
+REQ267 readonly diagnosis of315 stage timeout plus I3151 authownership fix only. Two privateQA/two docs; all59-315/SDK/nativebuilder-controllers/failedbindings frozen, no MSI/nativebuild/service/directory/State writes. Newinactive connect_owned helper gives existing285 consuming connector an ephemeraldictcopy; independent harmless consuming-connector model verifies owner survives and no authlogs/files/args. Readonly framed smallpost vs fullcontext_raw post and explicitly nonmutating stage-branch boundary trace; exact frozenPS/script commitments and new diagnostic-only12hex context, never burnedbinding execution. Trace startup/header/body/JSON/verified-script/branch readiness only. Wholeoriginal local diagnostic child supervised31420s+5s retirement, source/model/nativePSparse/Ruff before realSSH readonly groups; originalphase error/trace/EOF and independentcurrent305 beforeafter/55/serviceinventory observed or boundedUNKNOWN. Pure timing/schema models not nativeSCM acceptance. No guessedcause/thirdchannel conclusion/timeout or securitylimit relaxation/namecleanup/newserver demand. Record result/roles/checkpoint/commit/push; fresh actualbinding only after cause and authintegration narrowed/fullREQ267 pending.
 ## Implementation Plan
+
 
 
 
@@ -1340857,3 +1340862,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Namedderivatives/frozen59-314/nativeobserver/workerbootstrap/12paths/primaryphase-error/PSparse/Ruff.
 - fixture-only: Pinnednativebuild/localDLL-helper-client refusals/74wire19audit87context62SCM35events then one genuineSYSTEM-MSI-SCM lifetime attempt or boundedpartial.
+
+
+### TASK-316: Diagnose framed transport without remote writes
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task316_transport_probe.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task316_transport_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267 readonly diagnosis of315 stage timeout plus I3151 authownership fix only. Two privateQA/two docs; all59-315/SDK/nativebuilder-controllers/failedbindings frozen, no MSI/nativebuild/service/directory/State writes. Newinactive connect_owned helper gives existing285 consuming connector an ephemeraldictcopy; independent harmless consuming-connector model verifies owner survives and no authlogs/files/args. Readonly framed smallpost vs fullcontext_raw post and explicitly nonmutating stage-branch boundary trace; exact frozenPS/script commitments and new diagnostic-only12hex context, never burnedbinding execution. Trace startup/header/body/JSON/verified-script/branch readiness only. Wholeoriginal local diagnostic child supervised31420s+5s retirement, source/model/nativePSparse/Ruff before realSSH readonly groups; originalphase error/trace/EOF and independentcurrent305 beforeafter/55/serviceinventory observed or boundedUNKNOWN. Pure timing/schema models not nativeSCM acceptance. No guessedcause/thirdchannel conclusion/timeout or securitylimit relaxation/namecleanup/newserver demand. Record result/roles/checkpoint/commit/push; fresh actualbinding only after cause and authintegration narrowed/fullREQ267 pending.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source315 primaryfailure and285 FRAME_READER/connect finallyclear;314 originalchild supervisor and305 fullsnapshots.
+- Assumption Handling: Verify simplechannels success doesnot prove framedstage readiness, absentdirectories not originalEOS; authhelper tested with synthetic nonsecret values separately.
+- Scope Boundary: Verify two privateQA/two docs/frozen59-315 and no nativebuild/MSI/service/directory/State/VPN writes or burnedbinding execution.
+- Real Path / Mock Policy: source-only: Verify mandatoryreadonlyguards and frozen code commitments; fixture-only: pureconsumption/schema tests separate from actualreadonlySSH, no SCM-MSImocks as acceptance.
+- Regression Surface: Test small/fullframe lengths/trace guardedreadonly branch/newdiagnosticcontext/authcopy/frozenall/nativePSparse/Ruff and original20s+5s receipts.
+- Security/Safety Notes: Verify credentials ephemeralstdin copiesonly, read-only branch returnsbefore anyPrivateNew/WriteNew,314 originalchild only/no remotePIDcleanup, context305 beforeafter.
+- Shortcut Risk Check: Verify no timeout-limit relaxation/newserver/oldrun reuse/guessedcause, preserve original primaryfailure and full unknown if trace unavailable.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to more blind builds is readonly first-missing-boundary evidence and consumedauth ownership test.
+Done Criteria:
+- Source-model/nativeparse reviewed before boundedreadonly probes and independent305 checks; actualobserved orboundedUNKNOWN result, docs/roles/checkpoint/commit/push, no nativeSCM claim.
+Planned Verification:
+- source-only: Exactreadonly projections/framing/trace/authcopy/frozen59-315/nativePSparse/Ruff.
+- fixture-only: Synthetic consumption/schema predicates separately from actualreadonlySSH originalchild-coordinator receipts/context305 unchanged orboundeddiagnosis.

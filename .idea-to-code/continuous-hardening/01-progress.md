@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 readonly stage transport diagnosis and credential ownership fit
-- Next gate: Actual stage fails before native execution; precise primaryerror and independent protection evidence recorded
+- Current focus: MB4 REQ267 isolate private staging directory creation primitive
+- Next gate: Readonly large framing and precreation branch accepted; actual creation-write cause and SCM proof pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-315 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. ThreeprivateQA/two docs/named312freshmetadata-builder/313controller-to314boundedbatches, all59-314 fixed. Primaryphase errorclass-lines savedbeforediagnosis, nodownloadbeforecalling, exact12exclusiveuploads/fivecaps/credentialsstdin/originalchild20s+5s. Pinnedbuild-localnegatives/74-19-87-62-35/PSparse/Ruff/projection thenoneactual trueMSI-SYSTEM/creator-live observer/ACK/originalhost-helper-Job retirement/delete-once/1060absence/55pins/full305restore orboundedpartial. No oldreuse/nameadoption/sharedhostkill/Statewrite/fullREQ267 claim. | REQ-267 |
-| Implementer | Implemented TASK-315 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1459-20261218123127 PRE_EDIT_OK_ID continuous-hardening-preedit-r1459-20261218123206. ThreeprivateQA/two docs/namedfresh312builder and313controller/314boundedbatches/primaryphase error-beforediagnosis/precallingdownloadskip. Fresh81d build11commands0/localnegative/pure74-19-87-62-35 checks. Actual36172exit1EOF33.799s stage20s nooutput/noMSI-Svc-upload, failurepostopen5s timeout retainedwithoutmaskingprimary. Readonly19768exit0/full305-55 equal/twofailedstage namesabsent; PS3channels9144exit0. Disclose I3151 connector consumesauthdict beforefuturetransfer, actualbranchunreached; all59-314 exact/fullREQ267 open. | REQ-267 |
-| Validator | Validated command/path TASK-315 REQ-267 source-only: namedbuilder-controller AST/worker313 and312parent-observer unchanged/314exactpaths-caps/bootstrap/frozen59-314/nativePSparse/Ruff. fixture-only: pretarget32700-36136-18500-26088exit0EOF/74wire19audit87context62SCM35events; buildgqo8tvig11commands0/localDLL3MSI0error6-zeroSvc-child-FS-knownfree/helper17096exit5-client13552exit740EOF. Actual36172exit1EOF/stage20s NULLstatus-channelclosed/no callingmarker/noSFTPworker and primaryRuntimeError preservedbeforefailedpostSSHException5s. Readonly19768exit0/full305 acceptedbeforeafter equal/55/fixednamespace/noSvc; twofailedstage pathsabsent atobservation, originalstageEOSUNKNOWN. Initialcmdsyntax20104known1 preserved, PS9144threeRPC0closed. Sourceauthdictconsumption defectI3151 unexercisedactualneedsfix; noSCM acceptance. | REQ-267 |
-| Reviewer | Reviewed TASK-315 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern retains trueMSI/SYSTEM/ACK/helperJob1/hostEOS/ownedSvc-delete/55pins andallcaps. Obvious better alternative to rerunningburnedbindings or increasingtimeouts is readonly framedinput-vs-stage diagnosis plus explicit consumedauthcopy test. Actual primaryerror and precallingdownloadskip nowobserved, not remoteSFTP orSCM proof. Source-only projection missedconnect mutationfit; discloseI3151 and fixbeforefutureupload, no claimedruntimefailure. Simple3channels pass, so no thirdchannel conclusion; failedcmdsyntax separate. Current305/55 unchanged andstagepathsabsent doesnotproveoriginalremoteEOS. Approve partialonly, no namecleanup/oldreuse/fullREQ267 extrapolation. | REQ-267 |
+| Planner | Planned TASK-316 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Source31520s stage timeout/primaryerror and285connect dictconsumption, readonly19768full305/stagesabsent plus9144simple3channels0 narrow theories. Two privateQA/two docs/frozen59-315. Source/model/nativeparse/Ruff first; readonly small/fullcontext framing and guarded no-write stagebranch trace in original31420s+5s child, ephemeralauthcopy with independentharmless consumingconnector test. Independent305beforeafter/55/inventory orboundedUNKNOWN, no nativebuild-MSI-SCM-directory-Statewrites/oldrunretry/limitrelaxation/newserver demand. | REQ-267 |
+| Implementer | Implemented TASK-316 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1462-20261218124347 PRE_EDIT_OK_ID continuous-hardening-preedit-r1462-20261218124430. Two privateQA/two docs/readonlysmall-largepost/tracedframe/sourcecommitment/nonmutatingstageprefix/newdiagnosticrun/authowner-copy helper. Localmodels/nativeparse/Ruff and actual17072exit0EOF/fiveoriginalchildren0/wholeIOgraphsretired/current305beforeafter equal. All59-315 unchanged/no remote directory-MSI-SCM-Statewrites. Evidence narrows afterprecreation boundary; actualcreationcause and originalstageEOS remainunknown/fullREQ267 open. | REQ-267 |
+| Validator | Validated command/path TASK-316 REQ-267 source-only: originalpost script exact/stageprefix no creation-write code/modeguards/framehash-caps/authcopy/frozen59-315/Ruff/sixnativePSprofiles. fixture-only: original25216-21552-31824-34336exit0EOF/6operationrefusals/fullcontextcommitment/harmless consumingconnector success-refusal ownerretained/realisolated -I labelrefusal beforeconnect. Actual17072exit0EOF25.461s/5originalchildren33184-10748-8704-17284-31176exit0/all3IOthreads/input-bothEOF knownretired. Sameconnection21612small-37745large/freshlarge/stage34454readonly allRPC0closed/start-header-body-JSON-scriptverified traces; stage precreation marker/mutationfalse. Realconnector ownercopy assertion and full305beforeafter/252serviceinventory/original55 equal. No specificcreationcause/remoteoldEOS/SCM proof. | REQ-267 |
+| Reviewer | Reviewed TASK-316 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern read-only fixedmodes/hashbound originalpost and trimmedprecreationprefix removes mutationfunctions/readybranch; authcopy preserves consumingconnector semantics without secretpersistence. Obvious better alternative to anotherblindnative build or timeoutincrease is firstmissing-boundary evidence: actuallargeframes/readJSON/scriptguard/precreation allpass, so creation-write calls need freshownedprimitive trace. Alloriginal20s+5s children/IOthreads retired, exact305 beforeafter and59-315 intact. CLIXML rawprogress preserved/no normalization. Approve scopedreadonly diagnosis only; causalclaim/oldEOS/service-Statefault/recovery/fullMB4 remainunverified. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -29925,5 +29925,130 @@ cleanup by name; do not infer a cause from the two stage timeouts alone.
 ### 2026-12-18T12:41:33+00:00 - checkpoint
 
 - Detail: TASK315 partial stage timeout with preserved primary error: Fresh compiled retained-SCM binding and bounded-batch integration; actual pre-MSI primaryerror retained and evidence skip observed; verified: source-only: namedbuilder-controller/worker/native sources/frozen59-314/PSparse/Ruff; fixture-only:11buildcommands/localDLL-helper-client/74-19-87-62-35. Actual36172exit1EOF33.799s stage20s/noMSI-Svc-upload, failurepost5s secondary. Readonly19768exit0/full305-55 equal/bothfailednamesabsent/3simplePSchannels9144pass; sourceI3151 authdictconsumption confirmed.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T12:43:39+00:00 - record-D
+
+- Detail: D-316-1: REQ267 readonly diagnosis of315 stage timeout plus I3151 authownership fix only. Two privateQA/two docs; all59-315/SDK/nativebuilder-controllers/failedbindings frozen, no MSI/nativebuild/service/directory/State writes. Newinactive connect_owned helper gives existing285 consuming connector an ephemeraldictcopy; independent harmless consuming-connector model verifies owner survives and no authlogs/files/args. Readonly framed smallpost vs fullcontext_raw post and explicitly nonmutating stage-branch boundary trace; exact frozenPS/script commitments and new diagnostic-only12hex context, never burnedbinding execution. Trace startup/header/body/JSON/verified-script/branch readiness only. Wholeoriginal local diagnostic child supervised31420s+5s retirement, source/model/nativePSparse/Ruff before realSSH readonly groups; originalphase error/trace/EOF and independentcurrent305 beforeafter/55/serviceinventory observed or boundedUNKNOWN. Pure timing/schema models not nativeSCM acceptance. No guessedcause/thirdchannel conclusion/timeout or securitylimit relaxation/namecleanup/newserver demand. Record result/roles/checkpoint/commit/push; fresh actualbinding only after cause and authintegration narrowed/fullREQ267 pending.
+- Covers: REQ-267
+
+### 2026-12-18T12:43:44+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T12:43:45+00:00 - role-planner
+
+- Detail: Planned TASK-316 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Source31520s stage timeout/primaryerror and285connect dictconsumption, readonly19768full305/stagesabsent plus9144simple3channels0 narrow theories. Two privateQA/two docs/frozen59-315. Source/model/nativeparse/Ruff first; readonly small/fullcontext framing and guarded no-write stagebranch trace in original31420s+5s child, ephemeralauthcopy with independentharmless consumingconnector test. Independent305beforeafter/55/inventory orboundedUNKNOWN, no nativebuild-MSI-SCM-directory-Statewrites/oldrunretry/limitrelaxation/newserver demand.
+- Covers: REQ-267
+
+### 2026-12-18T12:43:47+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1462-20261218124347
+
+### 2026-12-18T12:43:49+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-316; ready_output=continuous-hardening-r1462-20261218124347
+
+### 2026-12-18T12:44:27+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1462-20261218124427 for TASK-316
+
+### 2026-12-18T12:44:28+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1462-20261218124428: agent owns TASK-316
+
+### 2026-12-18T12:44:30+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1462-20261218124430 for TASK-316
+
+### 2026-12-18T12:49:56+00:00 - record-D
+
+- Detail: D-316-2: ## TASK316 readonly frame and precreation boundary observed
+
+The private probe preserves original315 post-mode script bytes and adds trace
+markers around the original285 binary frame reader and script commitment check.
+Small post input is21612 bytes; full context_raw post input is37745, compared
+with original failed stage37746. A separate stage-readonly projection ends
+before the original PrivateNew function boundary: creation/write definitions
+and all subsequent ready/write handling are absent. It returns only protected
+guard/stage/mutation=false. Remote wrapper restricts exactly the expected
+post/stage mode before invoking the hash-bound script. A new diagnostic-only
+e772dee6ac09 identity is never compiled or used for native execution.
+
+I3151 is corrected in the inactive QA connect_owned helper: hand a shallow
+ephemeral dict copy to the existing pinned consuming connector, retain the
+owner only through its operation, then clear it. Independent harmless synthetic
+connector success/refusal proves owner survival and preserved exceptions.
+All five actual SSH child paths additionally assert the owner still has its
+expected fields after the real connector returns. No auth value is printed,
+stored or passed in argv. This is QA integration proof, not product authority.
+
+Original local checks25216/21552/31824/34336 exit0/outputEOF: Ruff/format, six
+operation refusals/full frame/context commitments/exact post-script projection/
+zero stage creation code and native parse of six PowerShell wrapper/script
+profiles. A real isolated -I worker rejects an invalid label before connection,
+with original child/three pipe threads/input/EOF retired and no stderr. This
+also checks the explicit approved private import path used by actual children.
+
+Original coordinator17072 exits0/outputEOF/empty stderr in25.461s. Five original
+local children all complete naturally0 with input closure/both EOFs and all
+three tracked non-daemon pipe threads retired: before33184/5.642s, same-connection
+small+large10748/5.985s, fresh-large8704/3.744s, stage-readonly17284/3.779s and
+after31176/5.113s. Every remote RPC returns0/channelclosed. Startup, header-read,
+body-read, JSON-read and script-verified markers occur in all four packet
+responses; stage-readonly additionally reports before-private-create and
+mutation=false. Native PowerShell first-use CLIXML progress is preserved as raw
+stderr, not mistaken for a failed phase or normalized acceptance data.
+
+Independent full305 before/after snapshots and252-service inventory are exactly
+equal to both accepted305 observations. Original55/privateACL/SID/pinned key/
+fixednamespace checks remain intact. No directory, service, nativeMSI, protected
+store, DPAPI or VPN operation is executed. Original59-315 sources, builds,
+failedbindings and all prior UNKNOWN remain byte-exact.
+
+This narrows the original two silent stage timeouts: large framing, JSON,
+script verification, protected guard checks and the branch up to private
+creation can work on this host under the original bounds. It does not prove a
+specific failing creation/write call or original remote-command EOS, and does
+not justify more timeout budget/new server. Next use one fresh owned ordinary
+private-directory primitive with per-call traces for security-descriptor
+construction, directory Create, ACL verification and manifest Write/Flush,
+bounded original-child ownership and explicit original-resource cleanup or
+preserved unknown. No nativeMSI rebuild/retry until that result is understood.
+SCM lifetime, Statefault/recovery/caller and fullREQ267/MB4 remain open.
+- Covers: REQ-267
+
+### 2026-12-18T12:49:57+00:00 - role-implementer
+
+- Detail: Implemented TASK-316 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1462-20261218124347 PRE_EDIT_OK_ID continuous-hardening-preedit-r1462-20261218124430. Two privateQA/two docs/readonlysmall-largepost/tracedframe/sourcecommitment/nonmutatingstageprefix/newdiagnosticrun/authowner-copy helper. Localmodels/nativeparse/Ruff and actual17072exit0EOF/fiveoriginalchildren0/wholeIOgraphsretired/current305beforeafter equal. All59-315 unchanged/no remote directory-MSI-SCM-Statewrites. Evidence narrows afterprecreation boundary; actualcreationcause and originalstageEOS remainunknown/fullREQ267 open.
+- Covers: REQ-267
+
+### 2026-12-18T12:49:58+00:00 - role-validator
+
+- Detail: Validated command/path TASK-316 REQ-267 source-only: originalpost script exact/stageprefix no creation-write code/modeguards/framehash-caps/authcopy/frozen59-315/Ruff/sixnativePSprofiles. fixture-only: original25216-21552-31824-34336exit0EOF/6operationrefusals/fullcontextcommitment/harmless consumingconnector success-refusal ownerretained/realisolated -I labelrefusal beforeconnect. Actual17072exit0EOF25.461s/5originalchildren33184-10748-8704-17284-31176exit0/all3IOthreads/input-bothEOF knownretired. Sameconnection21612small-37745large/freshlarge/stage34454readonly allRPC0closed/start-header-body-JSON-scriptverified traces; stage precreation marker/mutationfalse. Realconnector ownercopy assertion and full305beforeafter/252serviceinventory/original55 equal. No specificcreationcause/remoteoldEOS/SCM proof.
+- Covers: REQ-267
+
+### 2026-12-18T12:49:59+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-316 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern read-only fixedmodes/hashbound originalpost and trimmedprecreationprefix removes mutationfunctions/readybranch; authcopy preserves consumingconnector semantics without secretpersistence. Obvious better alternative to anotherblindnative build or timeoutincrease is firstmissing-boundary evidence: actuallargeframes/readJSON/scriptguard/precreation allpass, so creation-write calls need freshownedprimitive trace. Alloriginal20s+5s children/IOthreads retired, exact305 beforeafter and59-315 intact. CLIXML rawprogress preserved/no normalization. Approve scopedreadonly diagnosis only; causalclaim/oldEOS/service-Statefault/recovery/fullMB4 remainunverified.
+- Covers: REQ-267
+
+## TASK316 readonly frame and precreation boundary accepted (gate: pass)
+
+- Timestamp: 2026-12-18T12:50:00+00:00
+- Delivered: Read-only framed-input and branch evidence plus explicit consumed-auth owner copy helper
+- Verified: source-only: readonlyprojections/modeguards/framecommitments/authcopy/frozen59-315/nativePSparse/Ruff; fixture-only: sixkindrefusals/harmlessconnect-consumption/sixprofiles/isolatedworkerrefusal. Actual17072exit0EOF/fiveoriginalchildgraphs0/allRPC0closed/fullframe andprecreation traces/current305beforeafter55-inventory equal; no remote writes.
+- Next: Commit/push316 then TASK317 freshordinary private-directory primitive only, no nativeMSI build/retry: per-call traces before-after DirectorySecurity creation/SD apply/DirectoryInfo.Create/CheckPrivate and originalmanifestWrite-Flush. New UUID namespace under approvedprivate root, neverburnedstage; exactSD/SID/ACL/reparse checks, originalhandle lifetime/ownedcleanup or preserveUNKNOWN, bounded314 originalchild coordinator and full305beforeafter. Diagnose sourcecall before choosingfix; includeauthcopy helper for realconnect. Original313/315stageEOS stillUNKNOWN, no newserver/limitrelaxation/namecleanup/fullREQ267 claim.
+- Covers: REQ-267
+
+### Verification - TASK316 readonly frame and precreation boundary accepted (gate: pass)
+
+- Timestamp: 2026-12-18T12:50:00+00:00
+- Verified: source-only: readonlyprojections/modeguards/framecommitments/authcopy/frozen59-315/nativePSparse/Ruff; fixture-only: sixkindrefusals/harmlessconnect-consumption/sixprofiles/isolatedworkerrefusal. Actual17072exit0EOF/fiveoriginalchildgraphs0/allRPC0closed/fullframe andprecreation traces/current305beforeafter55-inventory equal; no remote writes.
+- Covers: REQ-267
+
+### 2026-12-18T12:50:00+00:00 - checkpoint
+
+- Detail: TASK316 readonly frame and precreation boundary accepted: Read-only framed-input and branch evidence plus explicit consumed-auth owner copy helper; verified: source-only: readonlyprojections/modeguards/framecommitments/authcopy/frozen59-315/nativePSparse/Ruff; fixture-only: sixkindrefusals/harmlessconnect-consumption/sixprofiles/isolatedworkerrefusal. Actual17072exit0EOF/fiveoriginalchildgraphs0/allRPC0closed/fullframe andprecreation traces/current305beforeafter55-inventory equal; no remote writes.; gate: pass
 - Covers: REQ-267
 
