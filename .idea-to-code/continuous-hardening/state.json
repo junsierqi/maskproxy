@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T05:19:53+00:00",
+  "updated_at_utc": "2026-12-18T05:47:54+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1380-20261218050803",
-  "exploration_output_plan_revision": 1380,
-  "exploration_output_at_utc": "2026-12-18T05:08:03+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1384-20261218053226",
+  "exploration_output_plan_revision": 1384,
+  "exploration_output_at_utc": "2026-12-18T05:32:26+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1380-20261218050803",
-  "ready_task_output_plan_revision": 1380,
-  "ready_task_output_at_utc": "2026-12-18T05:08:03+00:00",
-  "current_focus": "Existing MB4 trusted fresh-install initialization composition after verified existing-only runtime component",
-  "next_gate": "Bounded inactive existing-only REQ263 component verified; production owner MB4 remains incomplete",
+  "ready_task_output_id": "continuous-hardening-r1384-20261218053226",
+  "ready_task_output_plan_revision": 1384,
+  "ready_task_output_at_utc": "2026-12-18T05:32:26+00:00",
+  "current_focus": "Existing MB4 real MSI fresh-install composition acceptance",
+  "next_gate": "Inactive initializer source/local component only; actualMSI acceptance pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3513,6 +3513,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK293 inactive fresh-install source checkpoint",
+      "timestamp_utc": "2026-12-18T05:47:53+00:00",
+      "event_sequence": 5030,
+      "delivered": "Private create-only InstalledInitializer component, actual context/SD-before-data/live durable binding and explicit resource uncertainty; standalone target/nine native local cases/docs",
+      "verified": "source-only: frozen54/Git/current57/original53 unchanged/private composition/clangformat/same-agent quality review. fixture-only: pinned configure-build-all19CTest0/closed, nine real invalid-context/lifecycle cases, historical1314 skips. Second coordinator1 at exclusive-summary collision after three command0/closed; bounded diagnosis and both snapshots retained. Actual MSI positive/fault/collision not run.",
+      "next": "Commit/push293 partial source checkpoint, then plan actual scheduledSYSTEM MSI initializer positive/collision/uncertainty using existing real MSI fixture and new explicit57 product context16CPP/reference32. Preserve old54 accepted fixtures/failures/UNKNOWN, no fallback, no publicinit/ProductCode/signing authority invented. Original SCM ownership, actual descriptor/write/readback/livebinding and original coordinator/process/Job retirement/poststate must be observed. Continue existing earliest MB4; production caller/activation/IPC/writer recovery/CLI/VPN remain pending.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5372,10 +5384,17 @@
       "type": "functional",
       "created_at_utc": "2026-12-17T12:12:24+00:00",
       "state": "open"
+    },
+    {
+      "id": "REQ-267",
+      "description": "MB4 existingREQ235 fresh-install composition after verified existing-onlyREQ263; newREQ267 is a narrow implementation child of existing235/239/241/252/254, not a new feature or defect. Add inactive InstalledInitializer three native files/one standalone CMake target-test/five docs only. Own InstallerSession, image root, StorageRoot bootstrap parent, exclusive fixedowner-directory result, private State/InstallationReceipt/Release writers, bounded actualSD outputs and nativeSID/descriptor buffers. API takes borrowed realMSI session, trusted caller original exclusively-created fixed disabledSCM handle, complete stable native serviceSID and independently authenticated release digest; caller still proves package/code/service-image ownership, no ProductCode/signing identity or authority from public CAD marker invented. Actual nativeMSI scheduled/nonrollback/noncommit/SYSTEM/noimpersonation gate before SCM/image/root operations; readonly exact disabled-service config-SD plus STOPPED/PID0 necessary snapshot (not writer-retirement proof), no serviceStart. Constructor privately makes strict SYS/serviceSID selfrelative SD in fixedbuffers/no allocations; actual directory-state-receipt descriptors/kinds before childcreate or commit. Create-only fixed MaskProxyOwner/state/installation/release, complete knowncoupled commit/readback/image binding before publication; no existing fallback, repair, delete, rollback or publicCLI/host/MSI/network linkage. Record rechecks live coupling and suppressed after refusal/close/uncertainty; business outcome/error distinct native_unknown/write_unknown/closed/closeerror. Failed write/flush/readback attempt blocks parentretirement, unexpected outputs/close stop dependencychain with no retry/destructor cleanup; knownrefusal may close original known resources but never authorizes cleanup of protected incomplete store. Close release->receipt->state->fileSDs->directory->directorySD->dataancestors->image->MSI token owner, preserve original borrowed SCM/MSI. Freeze exact currentnative54/CMake/Git to293frozen54 BEFORE CMake edit; context becomes57, original53 nonCMake unchanged, actualinitializer compile16 original/new productCPPs/reference32, old54-only QA remains historical and must notfallbackcurrent. Single trusted operationthread/no context mutation, no exposed mutable child. Local native fresh/invalidSID/null-invalidborrowedSCM/realinvalidMSI context/terminal-reentry/zeroFS-SCM-crypto/no borrowedclose tests plus static noncopy/nonmove; actualMsi positive/uncertainty/concurrency/recovery remains separate required validation, mocks not acceptance. Pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX all19 standaloneCTests/nativeclang-format, preserve historical1314skip/failures/UNKNOWN; rootCMake backend aggregator/source142-SDK96-package98 unchanged. Source-only partial checkpoint/commit/push then actual MSI acceptance planned separately; no complete production/fullVPN/MB4 claim.",
+      "type": "functional",
+      "created_at_utc": "2026-12-18T05:32:18+00:00",
+      "state": "open"
     }
   ],
-  "plan_revision": 1380,
-  "event_sequence": 5017,
+  "plan_revision": 1384,
+  "event_sequence": 5031,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9452,6 +9471,16 @@
           "REQ-263"
         ],
         "plan_revision": 1380
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:32:24+00:00",
+        "event_sequence": 5020,
+        "role": "planner",
+        "evidence": "Planned TASK-293 REQ-267 derived existingREQ235/239/241/252/254 requirements/acceptance matrix/implementation plan and quality contract. Inactive fresh initializer3native/CMake5docs, trueMSI scheduledSYSTEM/noThread and original-disabled-service/image caller duties before private create-only writer/actualSD/commit/coupled publication; ordered onceclose/uncertain-write retention, no publicinit or package authority invented. Exact54archive/Git beforeCmake/new57/53unchanged and pinned19localnative tests, actualMSIpositive and production caller/recovery/fullMB4 separate.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1384
       }
     ],
     "implementer": [
@@ -12627,6 +12656,16 @@
           "REQ-263"
         ],
         "plan_revision": 1380
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:47:51+00:00",
+        "event_sequence": 5027,
+        "role": "implementer",
+        "evidence": "Implemented TASK-293 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1384-20261218053226 PRE_EDIT_OK_ID continuous-hardening-preedit-r1384-20261218053401. Three native files/CMake/five docs: private inactive initializer composes existing necessary realMSI gate, image/disabled-SCM observations, exclusive fixed store actualSD-before-data and coupled durable State/Receipt/Release writes. Record live checks; ordered no-retry retirement and failed-write/unknown retention. No host/runtime/publicinit/SCM mutation or invented package authority. Original53/current57/frozen54 and all old contexts preserved; actualMSI positive remains next.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1384
       }
     ],
     "validator": [
@@ -15591,6 +15630,16 @@
           "REQ-263"
         ],
         "plan_revision": 1380
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:47:51+00:00",
+        "event_sequence": 5028,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-293 REQ-267 source-only: exact frozen54/Git, original53 unchanged/current57, fixed-buffer strictSD/private noncopy owners/borrowedSCM-MSI lifetime and no unknown/write parent release. fixture-only: pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX configure/build/all19CTest0/closed in two original snapshots, nine actual native fresh/invalidSID/invalidservice/invalidMSI cases with zeroSCM-FS-data-crypto and terminal knownclose; historical two reparse1314 skips preserved. Second coordinator1 bounded exclusive-summary-name collision after all three commands0; original evidence retained, no background test left. Actual scheduled MSI positive/fault/collision and caller/production/MB4 unverified.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1384
       }
     ],
     "reviewer": [
@@ -18545,6 +18594,16 @@
           "REQ-263"
         ],
         "plan_revision": 1380
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:47:52+00:00",
+        "event_sequence": 5029,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-293 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to public initializer or marker-as-permission is inactive private existing-pattern composition and explicit trusted caller duties. Original real MSI gate precedes filesystem, actual SD precedes childcreate/write, readback/live record coupling and ordered retirement preserve borrowed owners; uncertain writes/outputs/closes retain dependencies without cleanup/retry. No oldwriter proof from stoppedPID0, no requirement for enabled service SID in MSI token, no guessed package identity. Frozen54/original53/current57, nine native negative/lifecycle cases and all19CTest0 reviewed; comment-only second snapshot and coordinator summary collision disclosed. Source-only partial checkpoint; actualMSI positive/fault/collision and activation/caller/recovery/fullMB4 remain required.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1384
       }
     ],
     "closer": []
@@ -18552,22 +18611,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5007,
+  "exploration_output_event_sequence": 5021,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5008,
+  "ready_task_output_event_sequence": 5022,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1320-20261217075948",
-      "timestamp_utc": "2026-12-17T07:59:48+00:00",
-      "plan_revision": 1320,
-      "event_sequence": 4748,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-274"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1324-20261217082744",
       "timestamp_utc": "2026-12-17T08:27:44+00:00",
@@ -18776,15 +18824,26 @@
         "TASK-292"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1384-20261218053226",
+      "timestamp_utc": "2026-12-18T05:32:26+00:00",
+      "plan_revision": 1384,
+      "event_sequence": 5022,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-293"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-292",
-  "current_task_entered_at_utc": "2026-12-18T05:08:05+00:00",
-  "current_task_event_sequence": 5009,
-  "current_task_ready_output_id": "continuous-hardening-r1380-20261218050803",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-18T05:19:53+00:00",
-  "current_task_closure_event_sequence": 5017,
+  "current_task_id": "TASK-293",
+  "current_task_entered_at_utc": "2026-12-18T05:32:28+00:00",
+  "current_task_event_sequence": 5023,
+  "current_task_ready_output_id": "continuous-hardening-r1384-20261218053226",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-18T05:47:54+00:00",
+  "current_task_closure_event_sequence": 5031,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21745,23 +21804,38 @@
       "event_sequence": 5017,
       "entry_event_sequence": 5009,
       "ready_task_output_id": "continuous-hardening-r1380-20261218050803"
+    },
+    {
+      "task_id": "TASK-293",
+      "status": "partial",
+      "reason": "checkpoint TASK293 inactive fresh-install source checkpoint: Private create-only InstalledInitializer component, actual context/SD-before-data/live durable binding and explicit resource uncertainty; standalone target/nine native local cases/docs",
+      "next": "Commit/push293 partial source checkpoint, then plan actual scheduledSYSTEM MSI initializer positive/collision/uncertainty using existing real MSI fixture and new explicit57 product context16CPP/reference32. Preserve old54 accepted fixtures/failures/UNKNOWN, no fallback, no publicinit/ProductCode/signing authority invented. Original SCM ownership, actual descriptor/write/readback/livebinding and original coordinator/process/Job retirement/poststate must be observed. Continue existing earliest MB4; production caller/activation/IPC/writer recovery/CLI/VPN remain pending.",
+      "timestamp_utc": "2026-12-18T05:47:54+00:00",
+      "event_sequence": 5031,
+      "entry_event_sequence": 5023,
+      "ready_task_output_id": "continuous-hardening-r1384-20261218053226"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1380-20261218050854",
-  "pre_edit_plan_revision": 1380,
-  "pre_edit_at_utc": "2026-12-18T05:08:54+00:00",
-  "pre_edit_event_sequence": 5012,
-  "pre_edit_task_id": "TASK-292",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1384-20261218053401",
+  "pre_edit_plan_revision": 1384,
+  "pre_edit_at_utc": "2026-12-18T05:34:01+00:00",
+  "pre_edit_event_sequence": 5026,
+  "pre_edit_task_id": "TASK-293",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task292_system_image_binding.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task292_system_models.py",
+    "clients/desktop/windows_service/installed_initializer.hpp",
+    "clients/desktop/windows_service/installed_initializer.cpp",
+    "clients/desktop/windows_service/installed_initializer_test.cpp",
+    "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-installation.md",
-    "docs/development.md"
+    "docs/windows-persistent-owner.md",
+    "docs/device-client.md",
+    "docs/development.md",
+    "docs/security.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1380-20261218050803",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1380-20261218050803",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1384-20261218053226",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1384-20261218053226",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -31583,6 +31657,28 @@
       "plan_revision": 1380,
       "event_sequence": 5012,
       "at_utc": "2026-12-18T05:08:54+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1384-20261218053401",
+      "task_id": "TASK-293",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/installed_initializer.hpp",
+        "clients/desktop/windows_service/installed_initializer.cpp",
+        "clients/desktop/windows_service/installed_initializer_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-persistent-owner.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1384-20261218053226",
+      "exploration_output_id": "continuous-hardening-explore-r1384-20261218053226",
+      "visible_output_id": "continuous-hardening-visible-r1384-20261218053358",
+      "plan_revision": 1384,
+      "event_sequence": 5026,
+      "at_utc": "2026-12-18T05:34:01+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -40926,6 +41022,27 @@
       "exploration_output_id": "continuous-hardening-explore-r1380-20261218050803",
       "event_sequence": 5011,
       "acquired_at_utc": "2026-12-18T05:08:52+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1384-20261218053400",
+      "owner": "agent",
+      "task_id": "TASK-293",
+      "files": [
+        "clients/desktop/windows_service/installed_initializer.hpp",
+        "clients/desktop/windows_service/installed_initializer.cpp",
+        "clients/desktop/windows_service/installed_initializer_test.cpp",
+        "clients/desktop/windows_service/CMakeLists.txt",
+        "docs/windows-owner-installation.md",
+        "docs/windows-persistent-owner.md",
+        "docs/device-client.md",
+        "docs/development.md",
+        "docs/security.md"
+      ],
+      "plan_revision": 1384,
+      "ready_task_output_id": "continuous-hardening-r1384-20261218053226",
+      "exploration_output_id": "continuous-hardening-explore-r1384-20261218053226",
+      "event_sequence": 5025,
+      "acquired_at_utc": "2026-12-18T05:34:00+00:00"
     }
   ],
   "delegation_records": [
@@ -43174,6 +43291,16 @@
       "plan_revision": 1377,
       "event_sequence": 5004,
       "recorded_at_utc": "2026-12-18T05:07:55+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1380-20261218053217",
+      "classification": "new-related-scope",
+      "summary": "TASK293 inactive fresh-install composition",
+      "rationale": "292 existing-onlyREQ263 verified bddada8; existingREQ235 selected separate installer initialization remains unimplemented. Compose accepted239/241/252/254 with owned outputs, not new public init or manufactured package authority.",
+      "action": "MB4 existingREQ235 fresh-install composition after verified existing-onlyREQ263; newREQ267 is a narrow implementation child of existing235/239/241/252/254, not a new feature or defect. Add inactive InstalledInitializer three native files/one standalone CMake target-test/five docs only. Own InstallerSession, image root, StorageRoot bootstrap parent, exclusive fixedowner-directory result, private State/InstallationReceipt/Release writers, bounded actualSD outputs and nativeSID/descriptor buffers. API takes borrowed realMSI session, trusted caller original exclusively-created fixed disabledSCM handle, complete stable native serviceSID and independently authenticated release digest; caller still proves package/code/service-image ownership, no ProductCode/signing identity or authority from public CAD marker invented. Actual nativeMSI scheduled/nonrollback/noncommit/SYSTEM/noimpersonation gate before SCM/image/root operations; readonly exact disabled-service config-SD plus STOPPED/PID0 necessary snapshot (not writer-retirement proof), no serviceStart. Constructor privately makes strict SYS/serviceSID selfrelative SD in fixedbuffers/no allocations; actual directory-state-receipt descriptors/kinds before childcreate or commit. Create-only fixed MaskProxyOwner/state/installation/release, complete knowncoupled commit/readback/image binding before publication; no existing fallback, repair, delete, rollback or publicCLI/host/MSI/network linkage. Record rechecks live coupling and suppressed after refusal/close/uncertainty; business outcome/error distinct native_unknown/write_unknown/closed/closeerror. Failed write/flush/readback attempt blocks parentretirement, unexpected outputs/close stop dependencychain with no retry/destructor cleanup; knownrefusal may close original known resources but never authorizes cleanup of protected incomplete store. Close release->receipt->state->fileSDs->directory->directorySD->dataancestors->image->MSI token owner, preserve original borrowed SCM/MSI. Freeze exact currentnative54/CMake/Git to293frozen54 BEFORE CMake edit; context becomes57, original53 nonCMake unchanged, actualinitializer compile16 original/new productCPPs/reference32, old54-only QA remains historical and must notfallbackcurrent. Single trusted operationthread/no context mutation, no exposed mutable child. Local native fresh/invalidSID/null-invalidborrowedSCM/realinvalidMSI context/terminal-reentry/zeroFS-SCM-crypto/no borrowedclose tests plus static noncopy/nonmove; actualMsi positive/uncertainty/concurrency/recovery remains separate required validation, mocks not acceptance. Pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX all19 standaloneCTests/nativeclang-format, preserve historical1314skip/failures/UNKNOWN; rootCMake backend aggregator/source142-SDK96-package98 unchanged. Source-only partial checkpoint/commit/push then actual MSI acceptance planned separately; no complete production/fullVPN/MB4 claim.",
+      "plan_revision": 1380,
+      "event_sequence": 5018,
+      "recorded_at_utc": "2026-12-18T05:32:17+00:00"
     }
   ],
   "scope_override_records": [
@@ -44089,7 +44216,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1380-20261218050851",
+  "visible_output_id": "continuous-hardening-visible-r1384-20261218053358",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -48794,6 +48921,20 @@
       "at_utc": "2026-12-18T05:08:51+00:00",
       "assistant_body_sha256": "d42f62e1c39810e98da5d652b9d924b0f8ae7ab8c07218bc518b34794e37231e",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1384-20261218053358",
+      "task_id": "TASK-293",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1384-20261218053226",
+      "exploration_output_id": "continuous-hardening-explore-r1384-20261218053226",
+      "plan_revision": 1384,
+      "event_sequence": 5024,
+      "at_utc": "2026-12-18T05:33:58+00:00",
+      "assistant_body_sha256": "6a6593bf0b40bf73d13480ad93c5e3785685160a6f97bdb813016a69632104ea",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -49101,9 +49242,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T05:08:00+00:00",
-  "master_backlog_plan_revision": 1380,
-  "master_backlog_event_sequence": 5005,
+  "master_backlog_synced_at_utc": "2026-12-18T05:32:23+00:00",
+  "master_backlog_plan_revision": 1384,
+  "master_backlog_event_sequence": 5019,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -53274,6 +53415,28 @@
         "REQ-263"
       ],
       "plan_revision": 1380
+    },
+    {
+      "timestamp_utc": "2026-12-18T05:32:18+00:00",
+      "id": "D-293-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "MB4 existingREQ235 fresh-install composition after verified existing-onlyREQ263; newREQ267 is a narrow implementation child of existing235/239/241/252/254, not a new feature or defect. Add inactive InstalledInitializer three native files/one standalone CMake target-test/five docs only. Own InstallerSession, image root, StorageRoot bootstrap parent, exclusive fixedowner-directory result, private State/InstallationReceipt/Release writers, bounded actualSD outputs and nativeSID/descriptor buffers. API takes borrowed realMSI session, trusted caller original exclusively-created fixed disabledSCM handle, complete stable native serviceSID and independently authenticated release digest; caller still proves package/code/service-image ownership, no ProductCode/signing identity or authority from public CAD marker invented. Actual nativeMSI scheduled/nonrollback/noncommit/SYSTEM/noimpersonation gate before SCM/image/root operations; readonly exact disabled-service config-SD plus STOPPED/PID0 necessary snapshot (not writer-retirement proof), no serviceStart. Constructor privately makes strict SYS/serviceSID selfrelative SD in fixedbuffers/no allocations; actual directory-state-receipt descriptors/kinds before childcreate or commit. Create-only fixed MaskProxyOwner/state/installation/release, complete knowncoupled commit/readback/image binding before publication; no existing fallback, repair, delete, rollback or publicCLI/host/MSI/network linkage. Record rechecks live coupling and suppressed after refusal/close/uncertainty; business outcome/error distinct native_unknown/write_unknown/closed/closeerror. Failed write/flush/readback attempt blocks parentretirement, unexpected outputs/close stop dependencychain with no retry/destructor cleanup; knownrefusal may close original known resources but never authorizes cleanup of protected incomplete store. Close release->receipt->state->fileSDs->directory->directorySD->dataancestors->image->MSI token owner, preserve original borrowed SCM/MSI. Freeze exact currentnative54/CMake/Git to293frozen54 BEFORE CMake edit; context becomes57, original53 nonCMake unchanged, actualinitializer compile16 original/new productCPPs/reference32, old54-only QA remains historical and must notfallbackcurrent. Single trusted operationthread/no context mutation, no exposed mutable child. Local native fresh/invalidSID/null-invalidborrowedSCM/realinvalidMSI context/terminal-reentry/zeroFS-SCM-crypto/no borrowedclose tests plus static noncopy/nonmove; actualMsi positive/uncertainty/concurrency/recovery remains separate required validation, mocks not acceptance. Pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX all19 standaloneCTests/nativeclang-format, preserve historical1314skip/failures/UNKNOWN; rootCMake backend aggregator/source142-SDK96-package98 unchanged. Source-only partial checkpoint/commit/push then actual MSI acceptance planned separately; no complete production/fullVPN/MB4 claim. Alternatives: link to old host/start service insideMSI or trust marker/ProductCode/client-supplied paths would cross unproven boundaries. Choose inactive component, actual native context/SD-before-data and exact private lifetime, caller authority still required. Existing descriptor policy uses plain protected twoACE selfrelative SYS/serviceSID for dir/files; use fixed native construction and semantic admission, no guessed112byte layout requirement. Msi context is not service-enabled-SID runtime context; service stays disabled. Original reserved production service namespace/actual package identity still separate.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1381
+    },
+    {
+      "timestamp_utc": "2026-12-18T05:47:50+00:00",
+      "id": "D-293-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Actual code constructs the strict SD inside initialize_fresh after native MSI/image/disabled-SCM gates, not in the C++ default constructor; earlier planning shorthand constructor means private construction, not pre-gate native work. Original caller SCM/package/image authority remains separate. Current57/original53 unchanged/frozen54 preserved; all19 native CTests pass, nine real invalid-context/lifecycle cases. Comment-only CMake clarification required second snapshot; three original commands0/closed, coordinator1 at exclusive existing-summary open, bounded artifact-name diagnosis only; preserve both snapshots, future stage-local summary, no source/test failure or unobserved work. ActualMSI positive and uncertainty/collision acceptance next, source checkpoint partial.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1384
     }
   ],
   "pending_plan_update_sections": [],
@@ -53811,8 +53974,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "9dd32963fee7535da6214ad0e73f01cc9c7ec7d466ca7f6665dc8253ecb02501",
-  "ready_task_output_plan_fingerprint": "9dd32963fee7535da6214ad0e73f01cc9c7ec7d466ca7f6665dc8253ecb02501",
+  "exploration_output_plan_fingerprint": "3865582e4bfa87ec6acf3e080c1235b8d246f9567844fd7330e7d581e3b53c7d",
+  "ready_task_output_plan_fingerprint": "3865582e4bfa87ec6acf3e080c1235b8d246f9567844fd7330e7d581e3b53c7d",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

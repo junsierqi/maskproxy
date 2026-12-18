@@ -42,7 +42,7 @@ if(WIN32)
   target_link_libraries(owner_service_installation PUBLIC advapi32)
   owner_warnings(owner_service_installation)
 
-  # Mechanical existing-image reader only; no host or initializer links it.
+  # Mechanical existing-image reader only; not package/initializer authority.
   add_library(owner_installation_image STATIC installation_image.cpp)
   target_compile_definitions(owner_installation_image PUBLIC UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
   target_link_libraries(owner_installation_image PUBLIC owner_storage_security ntdll crypt32)
@@ -60,7 +60,7 @@ if(WIN32)
   target_link_libraries(owner_installation_image_root PUBLIC owner_installation_image_security)
   owner_warnings(owner_installation_image_root)
 
-  # Canonical release binding data only; no host/initializer/persistence links.
+  # Canonical release binding data only; no installation authority.
   add_library(owner_release_binding STATIC release_binding.cpp)
   target_link_libraries(owner_release_binding PUBLIC owner_storage_security)
   owner_warnings(owner_release_binding)
@@ -74,6 +74,11 @@ if(WIN32)
   add_library(owner_installed_runtime STATIC installed_runtime.cpp)
   target_link_libraries(owner_installed_runtime PUBLIC owner_storage_release)
   owner_warnings(owner_installed_runtime)
+
+  # Inactive create-only MSI composition; neither host nor runtime links it.
+  add_library(owner_installed_initializer STATIC installed_initializer.cpp)
+  target_link_libraries(owner_installed_initializer PUBLIC owner_storage_release owner_installer_session owner_service_installation)
+  owner_warnings(owner_installed_initializer)
 endif()
 
 if(BUILD_TESTING)
@@ -171,5 +176,10 @@ if(BUILD_TESTING)
     owner_warnings(installed_runtime_test)
     add_test(NAME installed_runtime COMMAND installed_runtime_test)
     set_tests_properties(installed_runtime PROPERTIES TIMEOUT 10)
+    add_executable(installed_initializer_test installed_initializer_test.cpp)
+    target_link_libraries(installed_initializer_test PRIVATE owner_installed_initializer)
+    owner_warnings(installed_initializer_test)
+    add_test(NAME installed_initializer COMMAND installed_initializer_test)
+    set_tests_properties(installed_initializer PROPERTIES TIMEOUT 10)
   endif()
 endif()

@@ -2402,3 +2402,17 @@ SDK92/source134/冻结86/历史不变；不是安装92或已实现产品父监�
 
 
 TASK275 inactive InstalledRuntime privately couples existing image/data/release owners and orders dependency retirement. Actual SYSTEM/enabled-service-SID context is necessary, while fixed-service/package/current-executing-image and trusted release digest authentication remain caller obligations. No runtime initialization, privilege adjustment, ACL repair, network activation or UNKNOWN retry. Local negative tests passed; complete native suite has one preserved fixture-ID collision failure. SYSTEM positive/recovery/full security remain unverified. See [scope and evidence](windows-owner-installation.md#task275-inactive-installed-runtime-composition-partial).
+
+
+TASK293 adds inactive create-only `InstalledInitializer` under existing MB4/
+REQ235 (REQ267). Actual native MSI context precedes SCM/image/root access;
+private original resources, actual SD-before-data, durable live binding and
+ordered once-only retirement are composed without service activation, host/
+runtime linkage or public init authority. Caller package/service/image ownership
+is still independently required. Current native57/original53 non-CMake unchanged;
+pinned all19 CTests pass including nine local refusal/lifecycle cases, with
+historical reparse1314 skips. This is a partial source checkpoint: real scheduled
+MSI positive/fault/collision and production caller/activation/recovery/fullMB4
+remain pending. Two snapshots and the second coordinator's bounded summary-name
+collision are retained; no test remains running. See [initializer scope and
+evidence](windows-owner-installation.md#task293-inactive-fresh-install-composition-source-checkpoint).

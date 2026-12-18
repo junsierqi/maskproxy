@@ -214,3 +214,17 @@ WFP 安全描述符 Set 不允许在显式事务内执行。正常路径在创�
 原始检查记录在被忽略的 `build/task214-plan/`，结果由活动账本追踪。
 
 TASK235 defines the source/design-only [installer and runtime admission contract](windows-owner-installation.md): separate trusted fresh initialization and existing-only runtime, legacy namespace exclusion, and explicit unverified MSI/start/failure gates. No product source or host activation.
+
+
+TASK293 adds inactive create-only `InstalledInitializer` under existing MB4/
+REQ235 (REQ267). Actual native MSI context precedes SCM/image/root access;
+private original resources, actual SD-before-data, durable live binding and
+ordered once-only retirement are composed without service activation, host/
+runtime linkage or public init authority. Caller package/service/image ownership
+is still independently required. Current native57/original53 non-CMake unchanged;
+pinned all19 CTests pass including nine local refusal/lifecycle cases, with
+historical reparse1314 skips. This is a partial source checkpoint: real scheduled
+MSI positive/fault/collision and production caller/activation/recovery/fullMB4
+remain pending. Two snapshots and the second coordinator's bounded summary-name
+collision are retained; no test remains running. See [initializer scope and
+evidence](windows-owner-installation.md#task293-inactive-fresh-install-composition-source-checkpoint).

@@ -3859,3 +3859,75 @@ public init mode; real MSI/package/caller/recovery acceptance stays separately
 required. No additional test server is needed by this successful component run.
 
 Private task292-system-installed-runtime-audit.json SHA256 bf8c8cb1aa31fe259eba8b39830cb73cd3d9a300e9da30d550943e28bdac4390; coordinator SHA256 3c4fcc61c96d4cf9681982903ac94e8ed01dc1bbec0fed9412cf40b5c5672516; runner raw SHA256 cdabd9eb94f489a7c6e485bddecfe8c7484af1d75c48e82cbfdccb3c11f7fd14.
+
+
+## TASK293 inactive fresh-install composition: source checkpoint
+
+Existing MB4/REQ235 now has an inactive `InstalledInitializer` component
+(REQ267), separate from existing-only `InstalledRuntime`. It owns the MSI
+context gate, original image/OS ancestors, exclusive fixed data directory,
+state/installation/Release writers and actual descriptor allocations. No mutable
+child or original handle escapes. This static library is not linked into the
+service host or runtime; it is not an MSI entry point, installed package or
+public initialization command.
+
+The synchronous trusted caller supplies its real borrowed MSI session, original
+exclusively created fixed disabled service, complete stable service SID and
+independently authenticated release digest. Public CustomActionData/SID syntax,
+SYSTEM and STOPPED/PID0 observations do not authenticate package/code or service
+ownership, or prove old-writer retirement. Package/current executing-image
+authentication and the original SCM owner's lifetime remain caller obligations;
+no ProductCode/signing identity or public marker is invented as authority.
+
+The existing native MSI scheduled/nonrollback/noncommit/primary-SYSTEM/no-thread-
+impersonation checks precede all SCM/image/root operations. Read-only disabled
+service configuration/security and STOPPED/PID0/controls0 observations precede
+creation and repeat before publication; they are snapshots, not atomic locks.
+A never-started service may retain error1077, so exit-code0 is not required.
+The initializer does not require an enabled service SID in its own MSI token,
+does not enable/start the service and does not change its configuration.
+
+After those gates, the method constructs a strict protected selfrelative
+SYSTEM-owner/group, plain two-Allow-ACE SYSTEM/service-SID descriptor in fixed
+private buffers. Actual directory/state/installation file kind and SD are
+admitted through original handles before child creation or commit. Release
+performs its own actual-SD admission. Fixed MaskProxyOwner/state/installation/
+release acquisition is exclusive create-only. Complete durable write/flush/
+readback and live state/receipt/Release/image coupling precede publication;
+record() rechecks original directory and live coupling and returns nothing
+after refusal, close or uncertainty.
+
+Business outcome/error and native/write uncertainty/close result are separate.
+A failed commit after a write attempt retains the entire dependency graph;
+unexpected native output or close failure stops retirement without retry.
+Known close orders Release, receipt, state, file SDs, original data directory,
+directory SD, data ancestors, image, then MSI token owner. Original SCM/MSI
+borrows are never closed here. Known refusal may close known resources while
+leaving an incomplete protected store; it never authorizes adoption, deletion,
+rollback, repair or retry. No destructor cleanup, runtime create fallback,
+networking, IPC or service activation was added. One trusted operation thread
+with stable native inputs and unchanged context is required.
+
+Source validation froze the original54 inputs/CMake/Git blobs before edits.
+The context is now57: original53 non-CMake files remain byte-exact, three new
+files plus additive CMake targets/test. Pinned MSVC14.36.32532/linker and
+SDK10.0.22621.0, C++20/static CRT/W4WX build all19 standalone CTests successfully.
+New real-native local test has nine cases: fresh zero-resource close, five
+invalid complete SID forms, null/invalid service borrows, and actual MSI session0
+refusal. It checks terminal no-reentry, no SCM/roots/image/data/crypto/writes or
+publication and known idempotent close without consuming borrowed handles.
+No mocked successful MSI/SYSTEM context substitutes for acceptance. Historical
+storage/image reparse privilege1314 skips are disclosed and retained.
+
+This is a partial source/build/local-refusal checkpoint. Actual scheduled MSI
+positive initialization, durable readback/reopen, collision/uncertainty/retained
+dependencies and original SCM/process/Job retirement require separate real
+acceptance. Production caller/package authority, activation, IPC, writer-crash
+recovery, CLI/VPN and full MB4 remain pending. Current57 must be explicitly
+bound in new fixtures; prior54 QA guards remain historical and cannot silently
+fall back to current sources. Root backend CMake, Python/Web/SDK/package inputs
+and old failure/UNKNOWN contexts are unchanged. Same-agent review only.
+
+Private build stage: windows-owner-task293-1ilsvbyi; original three configure/build/CTest command receipts exit0/outputs closed; final review SHA256 9d91351e3738806a32a3c6195a704ee1ebb83dabab1b2d15d31182422506e333.
+
+The first byte-frozen build passed all19 tests. A comment-only CMake clarification triggered a second fresh snapshot; its three commands also passed, but its coordinator ended1 while exclusively creating an already-existing summary filename. The source/tests did not fail. The original records and both snapshots are preserved; the bounded artifact-name diagnosis is recorded separately. The future helper now writes stage-local summaries; no test was left running or unknown.

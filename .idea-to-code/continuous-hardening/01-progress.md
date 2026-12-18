@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Existing MB4 trusted fresh-install initialization composition after verified existing-only runtime component
-- Next gate: Bounded inactive existing-only REQ263 component verified; production owner MB4 remains incomplete
+- Current focus: Existing MB4 real MSI fresh-install composition acceptance
+- Next gate: Inactive initializer source/local component only; actualMSI acceptance pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-292 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for twoQA/two docs only, exact291 final15/all14unmodified productCPP/full2936-v20 on285 runtime/current7/55guards with executed287 framed/memory four-argument runner. Local source-negative gates before one actual SYSTEM full-context imageID refusal despite sameabc/digest, exact owned no-replace original restoration and positive; original normal-fivecase and Job-SCM-cleanup-before54pins/poststate mandatory. No raw192fault dependency, native mutation, unknown cleanup or hash-only authority; no production/recovery/fullMB4 claim, assess bounded requirement exactly after result. | REQ-263 |
-| Implementer | Implemented TASK-292 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1380-20261218050803 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1380-20261218050854. Added qa_task292_system_image_binding.py/qa_task292_system_models.py and two docs; exact executed287 framed-memory runner adapted only291 namespace/full2936, fourarg image codec/no raw192fault. Final291 native15/product14CPP/current54/old sources and failures immutable. One actual same-digest imageID fullbinding refusal/restored-positive complete. Original boundedREQ263 coverage mapped with unchanged non-goals; no production feature/authority invented. | REQ-263 |
-| Validator | Validated command/path TASK-292 REQ-263 source-only:6methods264negative accounting/pin/order/exact287 runner-namespace-full2936/no raw192/frozen15-54-reference28-14CPP/Ruff-format/PSparse/frame36814command3325. fixture-only: actual25af91309ebe SYSTEM normal-fivecase plus equalabc/hash/differentimageID full-context13/refused/no-record/knownclose, original-owned no-replace restore then0/admitted/originalbinding; exact2x24tuples/IDs/flags8191/errors0/helpercloses5/read2/full2936/canonicalSD.5+2RPC0closed/local0closed,2outer originalJobs raw48total2known2active0terminated0 before54pins/131events50182SHA8b5d.../55guards-outside equal/nativeSCM-fixednames absent. Coverage audit confirms current54 byteexact276 all18CTest with historical1314skip, plus287/288/290 actual obligations. BoundedREQ263 accepted; caller/initializer/IPC/writer-crash recovery/fullVPN/MB4 not accepted, all original coordinators observed. | REQ-263 |
-| Reviewer | Reviewed TASK-292 REQ-263 Implementation Quality Contract in same-agent review. Actual mismatch reaches full image/data/Release read2 and refuses on fileID despite equal digest/bytes, then exact owned restoration/positive proves original context; no wrongdigest/localprobe substitution, opaque-ID nonreuse, hash-only package authority or unknown cleanup. Original jobs/SCM/54pins/55guards complete and old failed contexts immutable. Obvious better alternative to fabricated IDs or extra speculative faults is this real original-reference experiment and exact original-contract coverage. Current54/276all18CTest/287positive-owner sharing/288tokenunknown/290retained-child uncertainty/292imagebinding cover bounded inactive existing-onlyREQ263; original non-goals remain pendingREQ235/214223/10/11/MB4, not weakened. Accept scoped component and continue fresh-install design; no publicinit/ProductCode/signing authority invented. | REQ-263 |
+| Planner | Planned TASK-293 REQ-267 derived existingREQ235/239/241/252/254 requirements/acceptance matrix/implementation plan and quality contract. Inactive fresh initializer3native/CMake5docs, trueMSI scheduledSYSTEM/noThread and original-disabled-service/image caller duties before private create-only writer/actualSD/commit/coupled publication; ordered onceclose/uncertain-write retention, no publicinit or package authority invented. Exact54archive/Git beforeCmake/new57/53unchanged and pinned19localnative tests, actualMSIpositive and production caller/recovery/fullMB4 separate. | REQ-267 |
+| Implementer | Implemented TASK-293 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1384-20261218053226 PRE_EDIT_OK_ID continuous-hardening-preedit-r1384-20261218053401. Three native files/CMake/five docs: private inactive initializer composes existing necessary realMSI gate, image/disabled-SCM observations, exclusive fixed store actualSD-before-data and coupled durable State/Receipt/Release writes. Record live checks; ordered no-retry retirement and failed-write/unknown retention. No host/runtime/publicinit/SCM mutation or invented package authority. Original53/current57/frozen54 and all old contexts preserved; actualMSI positive remains next. | REQ-267 |
+| Validator | Validated command/path TASK-293 REQ-267 source-only: exact frozen54/Git, original53 unchanged/current57, fixed-buffer strictSD/private noncopy owners/borrowedSCM-MSI lifetime and no unknown/write parent release. fixture-only: pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX configure/build/all19CTest0/closed in two original snapshots, nine actual native fresh/invalidSID/invalidservice/invalidMSI cases with zeroSCM-FS-data-crypto and terminal knownclose; historical two reparse1314 skips preserved. Second coordinator1 bounded exclusive-summary-name collision after all three commands0; original evidence retained, no background test left. Actual scheduled MSI positive/fault/collision and caller/production/MB4 unverified. | REQ-267 |
+| Reviewer | Reviewed TASK-293 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to public initializer or marker-as-permission is inactive private existing-pattern composition and explicit trusted caller duties. Original real MSI gate precedes filesystem, actual SD precedes childcreate/write, readback/live record coupling and ordered retirement preserve borrowed owners; uncertain writes/outputs/closes retain dependencies without cleanup/retry. No oldwriter proof from stoppedPID0, no requirement for enabled service SID in MSI token, no guessed package identity. Frozen54/original53/current57, nine native negative/lifecycle cases and all19CTest0 reviewed; comment-only second snapshot and coordinator summary collision disclosed. Source-only partial checkpoint; actualMSI positive/fault/collision and activation/caller/recovery/fullMB4 remain required. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -27044,4 +27044,86 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 
 - Detail: TASK292 actual image identity binding accepted; bounded REQ263 component verified: Actual same-digest different-image fullbinding refusal and original-restored admission, complete original lifetime/poststate and unchanged-contract component coverage; verified: source-only:6methods264negative/exact frozen sources/Ruff-PSparse; coverage current54 exact276all18CTest/historical1314skip. fixture-only: actual5+2RPC0closed/local0closed/full-context13refusal-restored0/2IDs-flags8191-errors0-helpercloses5/full2936-read2-rawSD/2outerJobs before54pins/131events50182/55guards-outside equal. Combined275276/287/288/290/292 verifies only inactive existing-onlyREQ263; no production caller/initializer/IPC/writer-crash recovery/fullVPN/MB4.; gate: pass
 - Covers: REQ-263
+
+### 2026-12-18T05:32:17+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1380-20261218053217: new-related-scope TASK293 inactive fresh-install composition
+
+### 2026-12-18T05:32:18+00:00 - requirement-add
+
+- Detail: REQ-267: MB4 existingREQ235 fresh-install composition after verified existing-onlyREQ263; newREQ267 is a narrow implementation child of existing235/239/241/252/254, not a new feature or defect. Add inactive InstalledInitializer three native files/one standalone CMake target-test/five docs only. Own InstallerSession, image root, StorageRoot bootstrap parent, exclusive fixedowner-directory result, private State/InstallationReceipt/Release writers, bounded actualSD outputs and nativeSID/descriptor buffers. API takes borrowed realMSI session, trusted caller original exclusively-created fixed disabledSCM handle, complete stable native serviceSID and independently authenticated release digest; caller still proves package/code/service-image ownership, no ProductCode/signing identity or authority from public CAD marker invented. Actual nativeMSI scheduled/nonrollback/noncommit/SYSTEM/noimpersonation gate before SCM/image/root operations; readonly exact disabled-service config-SD plus STOPPED/PID0 necessary snapshot (not writer-retirement proof), no serviceStart. Constructor privately makes strict SYS/serviceSID selfrelative SD in fixedbuffers/no allocations; actual directory-state-receipt descriptors/kinds before childcreate or commit. Create-only fixed MaskProxyOwner/state/installation/release, complete knowncoupled commit/readback/image binding before publication; no existing fallback, repair, delete, rollback or publicCLI/host/MSI/network linkage. Record rechecks live coupling and suppressed after refusal/close/uncertainty; business outcome/error distinct native_unknown/write_unknown/closed/closeerror. Failed write/flush/readback attempt blocks parentretirement, unexpected outputs/close stop dependencychain with no retry/destructor cleanup; knownrefusal may close original known resources but never authorizes cleanup of protected incomplete store. Close release->receipt->state->fileSDs->directory->directorySD->dataancestors->image->MSI token owner, preserve original borrowed SCM/MSI. Freeze exact currentnative54/CMake/Git to293frozen54 BEFORE CMake edit; context becomes57, original53 nonCMake unchanged, actualinitializer compile16 original/new productCPPs/reference32, old54-only QA remains historical and must notfallbackcurrent. Single trusted operationthread/no context mutation, no exposed mutable child. Local native fresh/invalidSID/null-invalidborrowedSCM/realinvalidMSI context/terminal-reentry/zeroFS-SCM-crypto/no borrowedclose tests plus static noncopy/nonmove; actualMsi positive/uncertainty/concurrency/recovery remains separate required validation, mocks not acceptance. Pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX all19 standaloneCTests/nativeclang-format, preserve historical1314skip/failures/UNKNOWN; rootCMake backend aggregator/source142-SDK96-package98 unchanged. Source-only partial checkpoint/commit/push then actual MSI acceptance planned separately; no complete production/fullVPN/MB4 claim.
+- Covers: REQ-267
+
+### 2026-12-18T05:32:18+00:00 - record-D
+
+- Detail: D-293-1: MB4 existingREQ235 fresh-install composition after verified existing-onlyREQ263; newREQ267 is a narrow implementation child of existing235/239/241/252/254, not a new feature or defect. Add inactive InstalledInitializer three native files/one standalone CMake target-test/five docs only. Own InstallerSession, image root, StorageRoot bootstrap parent, exclusive fixedowner-directory result, private State/InstallationReceipt/Release writers, bounded actualSD outputs and nativeSID/descriptor buffers. API takes borrowed realMSI session, trusted caller original exclusively-created fixed disabledSCM handle, complete stable native serviceSID and independently authenticated release digest; caller still proves package/code/service-image ownership, no ProductCode/signing identity or authority from public CAD marker invented. Actual nativeMSI scheduled/nonrollback/noncommit/SYSTEM/noimpersonation gate before SCM/image/root operations; readonly exact disabled-service config-SD plus STOPPED/PID0 necessary snapshot (not writer-retirement proof), no serviceStart. Constructor privately makes strict SYS/serviceSID selfrelative SD in fixedbuffers/no allocations; actual directory-state-receipt descriptors/kinds before childcreate or commit. Create-only fixed MaskProxyOwner/state/installation/release, complete knowncoupled commit/readback/image binding before publication; no existing fallback, repair, delete, rollback or publicCLI/host/MSI/network linkage. Record rechecks live coupling and suppressed after refusal/close/uncertainty; business outcome/error distinct native_unknown/write_unknown/closed/closeerror. Failed write/flush/readback attempt blocks parentretirement, unexpected outputs/close stop dependencychain with no retry/destructor cleanup; knownrefusal may close original known resources but never authorizes cleanup of protected incomplete store. Close release->receipt->state->fileSDs->directory->directorySD->dataancestors->image->MSI token owner, preserve original borrowed SCM/MSI. Freeze exact currentnative54/CMake/Git to293frozen54 BEFORE CMake edit; context becomes57, original53 nonCMake unchanged, actualinitializer compile16 original/new productCPPs/reference32, old54-only QA remains historical and must notfallbackcurrent. Single trusted operationthread/no context mutation, no exposed mutable child. Local native fresh/invalidSID/null-invalidborrowedSCM/realinvalidMSI context/terminal-reentry/zeroFS-SCM-crypto/no borrowedclose tests plus static noncopy/nonmove; actualMsi positive/uncertainty/concurrency/recovery remains separate required validation, mocks not acceptance. Pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX all19 standaloneCTests/nativeclang-format, preserve historical1314skip/failures/UNKNOWN; rootCMake backend aggregator/source142-SDK96-package98 unchanged. Source-only partial checkpoint/commit/push then actual MSI acceptance planned separately; no complete production/fullVPN/MB4 claim. Alternatives: link to old host/start service insideMSI or trust marker/ProductCode/client-supplied paths would cross unproven boundaries. Choose inactive component, actual native context/SD-before-data and exact private lifetime, caller authority still required. Existing descriptor policy uses plain protected twoACE selfrelative SYS/serviceSID for dir/files; use fixed native construction and semantic admission, no guessed112byte layout requirement. Msi context is not service-enabled-SID runtime context; service stays disabled. Original reserved production service namespace/actual package identity still separate.
+- Covers: REQ-267
+
+### 2026-12-18T05:32:23+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T05:32:24+00:00 - role-planner
+
+- Detail: Planned TASK-293 REQ-267 derived existingREQ235/239/241/252/254 requirements/acceptance matrix/implementation plan and quality contract. Inactive fresh initializer3native/CMake5docs, trueMSI scheduledSYSTEM/noThread and original-disabled-service/image caller duties before private create-only writer/actualSD/commit/coupled publication; ordered onceclose/uncertain-write retention, no publicinit or package authority invented. Exact54archive/Git beforeCmake/new57/53unchanged and pinned19localnative tests, actualMSIpositive and production caller/recovery/fullMB4 separate.
+- Covers: REQ-267
+
+### 2026-12-18T05:32:26+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1384-20261218053226
+
+### 2026-12-18T05:32:28+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-293; ready_output=continuous-hardening-r1384-20261218053226
+
+### 2026-12-18T05:33:59+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1384-20261218053358 for TASK-293
+
+### 2026-12-18T05:34:00+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1384-20261218053400: agent owns TASK-293
+
+### 2026-12-18T05:34:01+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1384-20261218053401 for TASK-293
+
+### 2026-12-18T05:47:50+00:00 - record-D
+
+- Detail: D-293-2: Actual code constructs the strict SD inside initialize_fresh after native MSI/image/disabled-SCM gates, not in the C++ default constructor; earlier planning shorthand constructor means private construction, not pre-gate native work. Original caller SCM/package/image authority remains separate. Current57/original53 unchanged/frozen54 preserved; all19 native CTests pass, nine real invalid-context/lifecycle cases. Comment-only CMake clarification required second snapshot; three original commands0/closed, coordinator1 at exclusive existing-summary open, bounded artifact-name diagnosis only; preserve both snapshots, future stage-local summary, no source/test failure or unobserved work. ActualMSI positive and uncertainty/collision acceptance next, source checkpoint partial.
+- Covers: REQ-267
+
+### 2026-12-18T05:47:51+00:00 - role-implementer
+
+- Detail: Implemented TASK-293 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1384-20261218053226 PRE_EDIT_OK_ID continuous-hardening-preedit-r1384-20261218053401. Three native files/CMake/five docs: private inactive initializer composes existing necessary realMSI gate, image/disabled-SCM observations, exclusive fixed store actualSD-before-data and coupled durable State/Receipt/Release writes. Record live checks; ordered no-retry retirement and failed-write/unknown retention. No host/runtime/publicinit/SCM mutation or invented package authority. Original53/current57/frozen54 and all old contexts preserved; actualMSI positive remains next.
+- Covers: REQ-267
+
+### 2026-12-18T05:47:51+00:00 - role-validator
+
+- Detail: Validated command/path TASK-293 REQ-267 source-only: exact frozen54/Git, original53 unchanged/current57, fixed-buffer strictSD/private noncopy owners/borrowedSCM-MSI lifetime and no unknown/write parent release. fixture-only: pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX configure/build/all19CTest0/closed in two original snapshots, nine actual native fresh/invalidSID/invalidservice/invalidMSI cases with zeroSCM-FS-data-crypto and terminal knownclose; historical two reparse1314 skips preserved. Second coordinator1 bounded exclusive-summary-name collision after all three commands0; original evidence retained, no background test left. Actual scheduled MSI positive/fault/collision and caller/production/MB4 unverified.
+- Covers: REQ-267
+
+### 2026-12-18T05:47:52+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-293 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to public initializer or marker-as-permission is inactive private existing-pattern composition and explicit trusted caller duties. Original real MSI gate precedes filesystem, actual SD precedes childcreate/write, readback/live record coupling and ordered retirement preserve borrowed owners; uncertain writes/outputs/closes retain dependencies without cleanup/retry. No oldwriter proof from stoppedPID0, no requirement for enabled service SID in MSI token, no guessed package identity. Frozen54/original53/current57, nine native negative/lifecycle cases and all19CTest0 reviewed; comment-only second snapshot and coordinator summary collision disclosed. Source-only partial checkpoint; actualMSI positive/fault/collision and activation/caller/recovery/fullMB4 remain required.
+- Covers: REQ-267
+
+## TASK293 inactive fresh-install source checkpoint (gate: partial)
+
+- Timestamp: 2026-12-18T05:47:53+00:00
+- Delivered: Private create-only InstalledInitializer component, actual context/SD-before-data/live durable binding and explicit resource uncertainty; standalone target/nine native local cases/docs
+- Verified: source-only: frozen54/Git/current57/original53 unchanged/private composition/clangformat/same-agent quality review. fixture-only: pinned configure-build-all19CTest0/closed, nine real invalid-context/lifecycle cases, historical1314 skips. Second coordinator1 at exclusive-summary collision after three command0/closed; bounded diagnosis and both snapshots retained. Actual MSI positive/fault/collision not run.
+- Next: Commit/push293 partial source checkpoint, then plan actual scheduledSYSTEM MSI initializer positive/collision/uncertainty using existing real MSI fixture and new explicit57 product context16CPP/reference32. Preserve old54 accepted fixtures/failures/UNKNOWN, no fallback, no publicinit/ProductCode/signing authority invented. Original SCM ownership, actual descriptor/write/readback/livebinding and original coordinator/process/Job retirement/poststate must be observed. Continue existing earliest MB4; production caller/activation/IPC/writer recovery/CLI/VPN remain pending.
+- Covers: REQ-267
+
+### Verification - TASK293 inactive fresh-install source checkpoint (gate: partial)
+
+- Timestamp: 2026-12-18T05:47:53+00:00
+- Verified: source-only: frozen54/Git/current57/original53 unchanged/private composition/clangformat/same-agent quality review. fixture-only: pinned configure-build-all19CTest0/closed, nine real invalid-context/lifecycle cases, historical1314 skips. Second coordinator1 at exclusive-summary collision after three command0/closed; bounded diagnosis and both snapshots retained. Actual MSI positive/fault/collision not run.
+- Covers: REQ-267
+
+### 2026-12-18T05:47:54+00:00 - checkpoint
+
+- Detail: TASK293 inactive fresh-install source checkpoint: Private create-only InstalledInitializer component, actual context/SD-before-data/live durable binding and explicit resource uncertainty; standalone target/nine native local cases/docs; verified: source-only: frozen54/Git/current57/original53 unchanged/private composition/clangformat/same-agent quality review. fixture-only: pinned configure-build-all19CTest0/closed, nine real invalid-context/lifecycle cases, historical1314 skips. Second coordinator1 at exclusive-summary collision after three command0/closed; bounded diagnosis and both snapshots retained. Actual MSI positive/fault/collision not run.; gate: partial
+- Covers: REQ-267
 

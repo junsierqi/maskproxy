@@ -2343,3 +2343,17 @@ has running HyperV/empty inventory but limited disk space, no default requiremen
 for another physical server and no oldUNKNOWN cleanup/reset/reboot authorization.
 
 Private evidence fingerprints: {"audit_sha256": "0077c90e8c90e2690c6490e556c4170e02d2f8826045f4a66d69dc161082f587", "coordinator_sha256": "baea046bca903aaf1e2f11d70676dba235353d387453aa14a4805d0dc4dae208", "independent_original_audit_sha256": "451189de9859234e7c5ed922c645c84b365fb60d41f123aff2eb90a94998d39f", "independent_review_sha256": "7b6ee1b42359077f54b6248876433e4abdcb0f8341ba6b13faaa98a5cae17e30", "run_seconds": 209.40833900001599, "run_sha256": "56ea4defd3c8e5419948cdffb2c25cb1b795880df745db1201ece5a242c55792", "safe_suites": {"test_desktop_crash": 13, "test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}}.
+
+
+TASK293 adds inactive create-only `InstalledInitializer` under existing MB4/
+REQ235 (REQ267). Actual native MSI context precedes SCM/image/root access;
+private original resources, actual SD-before-data, durable live binding and
+ordered once-only retirement are composed without service activation, host/
+runtime linkage or public init authority. Caller package/service/image ownership
+is still independently required. Current native57/original53 non-CMake unchanged;
+pinned all19 CTests pass including nine local refusal/lifecycle cases, with
+historical reparse1314 skips. This is a partial source checkpoint: real scheduled
+MSI positive/fault/collision and production caller/activation/recovery/fullMB4
+remain pending. Two snapshots and the second coordinator's bounded summary-name
+collision are retained; no test remains running. See [initializer scope and
+evidence](windows-owner-installation.md#task293-inactive-fresh-install-composition-source-checkpoint).

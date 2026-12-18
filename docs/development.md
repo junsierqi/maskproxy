@@ -3013,3 +3013,17 @@ TASK291 local image-ID substitution fixture build/ordinary primitive accepted: n
 
 
 TASK292 actual SYSTEM same-digest image-ID fullbinding refusal and original-restored admission accepted: exact291 native/all14CPP/285 runtime; mismatch13 reaches full crypto/read2 then knownclose, restored0/admitted originalbinding, actual2IDs/flags8191/errors0/helpercloses5/full2936/rawSD;5+2RPC0closed/local0closed,2originalJobs before54pins/131events50182/55guards-outsidebaseline equal.6models264negatives/Ruff/PSparse pass. Unchanged originalREQ263 bounded existing-only component now verified across275-276/287/288/290/292; no production caller/initializer/IPC/recovery/fullVPN/MB4 acceptance and all original failures/UNKNOWN preserved. Next existing fresh-install composition underREQ235; freeze54 before native edits. See [actual image binding](windows-owner-installation.md#task292-actual-same-digest-image-identity-binding-accepted).
+
+
+TASK293 adds inactive create-only `InstalledInitializer` under existing MB4/
+REQ235 (REQ267). Actual native MSI context precedes SCM/image/root access;
+private original resources, actual SD-before-data, durable live binding and
+ordered once-only retirement are composed without service activation, host/
+runtime linkage or public init authority. Caller package/service/image ownership
+is still independently required. Current native57/original53 non-CMake unchanged;
+pinned all19 CTests pass including nine local refusal/lifecycle cases, with
+historical reparse1314 skips. This is a partial source checkpoint: real scheduled
+MSI positive/fault/collision and production caller/activation/recovery/fullMB4
+remain pending. Two snapshots and the second coordinator's bounded summary-name
+collision are retained; no test remains running. See [initializer scope and
+evidence](windows-owner-installation.md#task293-inactive-fresh-install-composition-source-checkpoint).
