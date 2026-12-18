@@ -5057,3 +5057,53 @@ retire before owned service deletion/knowncloses/absence/full305 restoration.
 Actual rundown, deletion timing and current context restoration are unverified.
 No State writefault/recovery/caller/fullMB4 acceptance follows from this build.
 Same-agent source/build review; all old UNKNOWN remains protected.
+
+
+## TASK313 partial before MSI execution
+
+The private controller embeds the frozen312v2 process-local service observer
+into the proven303 worker. Admission is between five-capability validation and
+USER ACK while the original creator host is still live. Same-reference service
+snapshot, delete-once, observer close, native1060 absence and SCM close follow
+original host/helper/client/whole-Job retirement and precede55 pin closes.
+The bootstrap binds this changed worker's own SHA/length; exact12 support paths
+and frozen aae63873b13f compiled images remain enforced. No product source changes.
+
+Local four original check processes21296/8224/4548/34336 exit0/outputEOF:
+format/Ruff, native PowerShell parsing without execution,74 protocol,19 original
+audit,87 context,62 service-policy and35 independent service-event refusals.
+The latter reject missing/duplicate/reordered service receipts, premature
+deletion or capability retirement, wrong authority/lifetime flags and absent
+native1060 evidence. A model initially matched the worker's startup safe flag
+instead of its final post-retirement assignment; use the final occurrence.
+Initial lint/model logs remain preserved. Synthetic checks are not SCM proof.
+
+Actual original local coordinator21080 starts at12:14:08 UTC. Independent
+current305 snapshot and preflight exit0 pass, but the stage command yields no
+stdout/stderr and no exit status within its bound; its channel closes. No
+calling marker, upload, worker, MSI invocation or service creation is reached.
+The subsequent failure-evidence download has no observed completion because
+open_sftp/subsystem establishment has no explicit bound. At12:17:37 UTC, after
+208 seconds, only the original owned local child object is terminated; its
+output streams close and SIGTERM receipt is recorded. This is not a natural
+remote command retirement or successful test/cleanup claim.
+
+Independent read-only diagnostic560 exits1/outputEOF: an overly broad whole
+response equality included free disk space. The sole differing field is free
+space, not a protected digest. Preserve that failed diagnostic. Corrected
+diagnostic20368 exits0/outputEOF/empty stderr: guard RPC0/channelclosed3.699s,
+all55 protected hashes equal, then current305 RPC0/channelclosed5.463s and the
+complete native context/252-service inventory equal both independently accepted
+305 snapshots and this attempt's original before snapshot. No service or fixed
+protected namespace residue is observed. This does not establish the timed-out
+stage command's EOS: its retirement and partial private-directory contents stay
+UNKNOWN and protected. No remote kill, name-only cleanup or old scope reuse.
+
+All59 product/SDK/302-312 frozen inputs remain exact. No State/ProgramFiles/
+DPAPI/VPN writes occur. TASK313 is partial; retained-SCM rundown/deletion and
+REQ267 fault/recovery/caller/fullMB4 remain unverified. Next repair transport
+ownership: explicit bounded SFTP channel/subsystem setup and safe failure
+diagnostics, with original coordinator receipts and refusal tests. Do not
+retry this compiled run/private directory or begin State-write faults. A
+fresh separately gated native binding and actual SCM attempt follow only after
+the local transport repair. No additional server is needed for that work.

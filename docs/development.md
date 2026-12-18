@@ -3090,3 +3090,6 @@ TASK311 records [real MSI fault ownership design](windows-owner-installation.md#
 
 
 TASK312 [builds retained-SCM observer prerequisite](windows-owner-installation.md#task312-retained-scm-observer-fixture-built): realMSI-gated service-only parent, distinct live observer/deferred owneddelete, no crossprocessSCM. v2 fixes failure-only pcbBytesNeeded assumption;116v1files and C4324 failure preserved.11 pinnedcommands0/localMSI0-noService/DLLfree/helper16944exit5/client29568exit740EOF/74wire+62SCM-policy refusals pass; all59-311 frozen. No actualSCM creation/target;313 must establish rundown/delete/absence/305restoration before Statefault/fullREQ267.
+
+
+TASK313 [partial before MSI](windows-owner-installation.md#task313-partial-before-msi-execution): local74-19-87-62-35 models/nativePSparse/Ruff pass; original21080 preflight0 but stageexitUNKNOWN/no output, failureSFTP unbounded. Original owned local child stopped after208s/outputEOF, remote stage retirementUNKNOWN/protected. No upload/calling marker/MSI/service creation. Readonly20368exit0/2RPC0closed/all55/current305fullsnapshot equal; first560whole-response/free-space comparison failure retained. All59-312 exact. Repair explicit SFTP/subsystem bounds before freshbinding/actualSCM; no oldreuse/Statefault/fullREQ267 claim.

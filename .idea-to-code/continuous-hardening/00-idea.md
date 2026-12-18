@@ -1278423,6 +1278423,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278475,27 +1278476,27 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger:311 ownership design needs actual process-local SCM observer lifetime before uncertain store writes;310 readonlyhost proof alone is insufficient.
+- Trigger:312v2 builds retained-SCM parent/observer; actual namespace/context rundown and deletion still unrun.
 - Constraints:
-  - Four privateQA/two docs/build-only/all59-SDK-302-311 fixed. No service creation locally or target mutation; product originalcreator borrow unchanged.
+  - Two privateQA/two docs/worker-controller adaptation; all59-SDK-302-312 fixed; one dedicated neverstarted disabled QAservice/private stage only.
 - Planned Scope:
-  - Required Now: RealMSI parent service-reference fixture, bounded independent observer/descriptor models and fresh pinned package/client build.
-  - Deferred:313 actual SCM rundown/delete/absence/current305 restoration, then firstState writefault/recovery/caller/fullMB4.
-  - What READY Will Cover: Source/build/localinvalidcontext/pure service-policy evidence only, not actual SYSTEM service-reference acceptance.
+  - Required Now: One genuineMSI retainedcreator/independentliveobserver/nativehost retirement/delete-once/absence/current305 restoration observation.
+  - Deferred: Actual Statewrite fault/concurrency/crash recovery/caller/fullMB4.
+  - What READY Will Cover: Source/models/bootstrap/nativeparse review then one actualexclusive newnamespace attempt; boundedpartial ifanyunknown, no rerun.
 - Options Considered:
-  - Preserve original MSI creator and acquire separate QA observer ref before ACK; intentional creator retention until originalhostEOS.
+  - Embed reviewed312 observer into proven303 worker, acquire own SCM ref before ACK and defer own cleanup until wholeoriginal lifetime.
 - Decision:
-  - Chosen option: Dedicated service-only prerequisite from frozenobserver, preserving all original handle/Job/host gates.
-  - Decision reason: Isolates SCM namespace/context-rundown question without risking an uncertain protected State file.
-  - Rejected options: CrossprocessSCM transfer, initializeropen-by-name substitute, close/delete beforewriterEOS, startingservice or changingsharedhost lifecycle.
-  - Unverified items: Actual retained-SCM host latency and observer removal/absence remain313; descriptor models/nativebuild do not prove SCM rundown.
+  - Chosen option: Dedicated actual retainedservice reference prerequisite with explicit original/observer ownership.
+  - Decision reason: Native proof is needed before a protected Statewrite can be made uncertain; source intent is not rundown evidence.
+  - Rejected options: CrossprocessSCM context copy, no-observer creator retention, deletebeforehostEOS, name-only adoption or app-knownclose claim from OSexit.
+  - Unverified items: Retained-SCM host timing, native observer/config/SD and serviceabsence/currentcontext restoration.
   - Decision adequacy:
-    - Alternatives checked: Verify originalservice_installation policy/294 nativecreation/307 observer/310 actuallifetime/311 role design and Microsoft handle/delete semantics.
-    - Why selected path is better under current constraints: Minimal service-only live reference experiment establishes the missing ownership barrier before Statefault.
-    - Not-proven-optimal boundary: No initializerfault/crash/recovery/caller or fullMB4 acceptance.
+    - Alternatives checked: Verify312v2 source/API/model/pinnedbuild,310 actualhost and311 ownership requirements/current305 context.
+    - Why selected path is better under current constraints: Tests one missing lifetime barrier with service only, preserving all store/financial/device behavior.
+    - Not-proven-optimal boundary: Native service reference fixture doesnot establish initializerfault/recovery/productioncaller.
 - Verification Plan:
-  - source-only: Parent named additions/unchangedgate andreadcaps/SCMcreator retention/observer boundedAPI/caps/frozenhistory/pinnedbuild/Ruff/nativeformat.
-  - fixture-only: Pure SD/config/retirement/type negatives plus actualDLL invalidMSI0/noServicecall/free/helper/client refusal and74wire/package schema, no actualSCM creation.
+  - source-only: Namedcontroller/worker observer insertion/ABI/bootstrap hash/exact paths/312images/frozenhistory/limits/nativePSparse/Ruff.
+  - fixture-only: Pure descriptor/config/pointer/lifetime/context/event negatives separately; one actual nativeMSI service-reference rundown/oncecleanup/currentcontext or boundedpartial.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279864,7 +1279865,10 @@ REQ267 one actual readonly MSI host observation using fresh309 images/run798517f
 REQ267 design-only ownership milestone after310 trueMSI host lifetime. Two docs/ledger only, all535 tracked bytes except selecteddocs-ledger/product59/SDK/302-310 evidence frozen. Preserve InstalledInitializer original realMSI action-thread/original exclusively-created disabledSCM handle/trustedSID/image-digest contract and no mutablechildren. Do not pass SC_HANDLE crossprocess or replace initializer borrowedcreator with open-by-name. Plan stable external observer: genuineSYSTEM parent exclusively creates neverstarted disabled QAservice and retains originalSCM/service graph; while creator is alive and blocked on real USER ACK, approved worker opens its own QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE service reference and validates config/SID/security, then keeps that reference through originalhost retirement. This observer is only QA cleanup authority anchored by exclusive creation plus overlapping live references, not productionauth/SID-as-objectID. Service removal waits no runningservice/allrefs closed; no same-name adoption afterfailure. First require separate source/build and actual proof of SCM observer reference surviving intentional creator-handle retention until originalMSIhostEOS, then ownedDelete/onceclose/absence/current305 restoration; no state-store fault yet. Later state first-write fixture must retain unchanged product owner/native outputs on write_unknown, suppressrecord/retry/close; use actual original WriteFile partial1 then FALSE31 in one test-only storage_identity TU, allother product bytes unchanged. Read-only metadata opened separately while original share0 writer lives, IDs/SDs anchored, no mutable product handle export; SYSTEM cleanup actor waits originalhostH0 before own ID/SD-matched QA cleanup, originalwriter vs cleanupactor Jobs distinguished. OS retirement never relabelled native knownclose or product recovery. Design distinguishes existing310 proof, proposed/unverified SCM/file handoff, publicphase mocks rejected, inheritedproduct handles noninheritable/explicit metadata-only list. No code edits/tests/remote mutation in311, no asserted servicecause or physicaldevice/security clearance. Source/API review and role/docs checkpoint/commit/push, then bounded312build/313actual SCM reference prerequisite before fault fixture. All time/frame/rights/financial/device/UNKNOWN boundaries unchanged; fullREQ267/MB4 pending.
 
 REQ267/TASK311 source-build-only retained SCM reference prerequisite, four privateQA/two docs, allproduct59/SDK/302-311 history unchanged. Derive parent from frozen307: after real original deferredSYSTEM/noThread MSI gate and receiver/helper image binding, exclusively create fixed dedicated disabled neverstarted MaskProxyMsiReference312 service pointing only to pinned helper, set strict actualSYSTEM/Admin serviceSD/unrestrictedSID, inspect exact config-SD-SID/status using original service_installation.cpp. Retain original creator/SCM handles in preexisting heap Call graph through natural MSIhostEOS; never CloseServiceHandle/DeleteService/StartService in DLL, record intentional retention distinct from knownclose. Preserve entire existing five-readcap ABI2/GENERIC_READ/USER ACK/suspended helper/active1-noKill Job/host109ms priorproof only/unknown graph rules; no ProgramFiles/store/DPAPI/VPN writes. Build futureworker observer class: independently OpenSCMConnect/OpenService QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE while originalcreatorhost live beforeACK, validate bounded native config/SIDtype/SID96byte serviceSD and stoppedPID0, retain own process-local reference across hostEOS. This is QAobserver ref, never initializer originalborrow or name-only authority; no SC_HANDLE/MSIHANDLE transfer. After originalhost/helper/client/wholeJobs/EOF knownretired, compare same observer ref snapshot, ownedDelete once/CloseService once/bounded1060absence/managerClose once; any failed native output/delete/close retains graph with no retries/adoption/oldcleanup. Separate pure bounded service descriptor/config-context/model negatives and build-only native actualMSI0/noServicecalls/knownDLLfree/helper5/client740-or87/package schema/74wire evidence, no local service creation or target. Newbuilder named309 projection/freshrun/packageboundclient includes newparent, observer+models inputs, original service_installation.cpp CMake adapter and frozen311. PinnedMSVC14.36 SDK22621 C++20/W4WX/staticCRT, image262144/frame8192-stream16384/context1MiB/5sec/30sec limits unchanged. Native source aliases/diff reviewed, local descriptor models not claimed actualSCM, source-only ownership/cleanup preconditions and current305 lineage. Docs/roles/partialcheckpoint/commit/push then separatelygated313 trueMSI service-reference observation. No State writefault yet; allREQ267 fault/concurrency/crash recovery/caller/fullMB4 pending.
+
+REQ267 one actual retained-SCM reference prerequisite on authorized30.11/current305 using frozen312v2 images/runaae63873b13f and dedicated MaskProxyMsiReference312. Two privateQA/two docs, controller/generatedworker adaptation only; product59/SDK/302-312/history unchanged. Exact12support inventory/55pins/1MiB/newexclusive namespace, frozen302-v2 wire/helper/client,312parent and boundedobserver source. Embed reviewed observer funcs/class into worker, retain original303 Receiver/295natural-only process profile and realMSI/ACK/Job/pipe/host gates. BeforeACK after nativefivecap admission, worker independently OpenSCMConnect/OpenService0x30005 while originalcreatorhost live; verify exact compiledhelpercommand/disabledLocalSystem/unrestrictedSID/SYSTEM-AdminSD/stoppedPID0, retain own process-local ref. Parent exclusively createdservice and intentionally retains originalcreator+SCM untilhostEOS; no sourceCloseServiceHandle/DeleteService/start/stop. After clientMSI0/knowncallback-UI-intent-package closure/originalSDKJob+EOF and helper-host originalH0/thread0/pipeEOF/stricthelperJobempty/5capclose, observe same heldservice snapshot unchanged, Deleteonce/observerCloseonce/boundednative1060absence/managerCloseonce, then55pins. No SC_HANDLE/MSIHANDLE transfer or name-only authority, no priorfailure reuse/unknowncloseretry/sharedhostkill/rawPID adoption/counterrelaxation. Stage/current305 snapshots/252serviceinventory/original55/privateACL/SID/hostkey/fixednamespace absence equal beforeafter; temporary ownedservice must be absent before finalcontextcheck. Same5sec helper/ACK/absence, nativeworker30sec/RPC20sec/frame8192-stream16384/image262144/context65536/events4096-131072-256 limits. Source projection/workerbootstrap hash consistency/bounded observer policy/currentcontext-model negatives/nativePSparse/Ruff/frozen inputs review before one actual invocation. Any failure retains complete original service/native graph/pins and rawbounded diagnosis; no automaticrerun/delete/adoption/newserver demand. Only dedicated disabledneverstarted QAservice and privateinput/evidence mutations, no ProgramFiles/state/DPAPI/VPN. Record sourceintentional retention/OSretirement distinct from nativeknownclose; actualSCM rundown observation not product fault/recovery. Docs/roles/checkpoint/commit/push then firstState writefault design/build only if prerequisite accepted. FullREQ267/MB4 remainopen.
 ## Implementation Plan
+
 
 
 
@@ -1340765,3 +1340769,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Parent realgate/readcaps/creatorretention and boundedobserver/cleanup gates/build/frozen59-311/limits.
 - fixture-only: Servicepolicy pure negatives/localinvalidMSI0-noService/free/helper-client refusals/74wire/package schema; no actualSCM creation or target.
+
+
+### TASK-313: Verify retained SCM reference lifetime
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task313_scm_lifetime.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task313_scm_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267 one actual retained-SCM reference prerequisite on authorized30.11/current305 using frozen312v2 images/runaae63873b13f and dedicated MaskProxyMsiReference312. Two privateQA/two docs, controller/generatedworker adaptation only; product59/SDK/302-312/history unchanged. Exact12support inventory/55pins/1MiB/newexclusive namespace, frozen302-v2 wire/helper/client,312parent and boundedobserver source. Embed reviewed observer funcs/class into worker, retain original303 Receiver/295natural-only process profile and realMSI/ACK/Job/pipe/host gates. BeforeACK after nativefivecap admission, worker independently OpenSCMConnect/OpenService0x30005 while originalcreatorhost live; verify exact compiledhelpercommand/disabledLocalSystem/unrestrictedSID/SYSTEM-AdminSD/stoppedPID0, retain own process-local ref. Parent exclusively createdservice and intentionally retains originalcreator+SCM untilhostEOS; no sourceCloseServiceHandle/DeleteService/start/stop. After clientMSI0/knowncallback-UI-intent-package closure/originalSDKJob+EOF and helper-host originalH0/thread0/pipeEOF/stricthelperJobempty/5capclose, observe same heldservice snapshot unchanged, Deleteonce/observerCloseonce/boundednative1060absence/managerCloseonce, then55pins. No SC_HANDLE/MSIHANDLE transfer or name-only authority, no priorfailure reuse/unknowncloseretry/sharedhostkill/rawPID adoption/counterrelaxation. Stage/current305 snapshots/252serviceinventory/original55/privateACL/SID/hostkey/fixednamespace absence equal beforeafter; temporary ownedservice must be absent before finalcontextcheck. Same5sec helper/ACK/absence, nativeworker30sec/RPC20sec/frame8192-stream16384/image262144/context65536/events4096-131072-256 limits. Source projection/workerbootstrap hash consistency/bounded observer policy/currentcontext-model negatives/nativePSparse/Ruff/frozen inputs review before one actual invocation. Any failure retains complete original service/native graph/pins and rawbounded diagnosis; no automaticrerun/delete/adoption/newserver demand. Only dedicated disabledneverstarted QAservice and privateinput/evidence mutations, no ProgramFiles/state/DPAPI/VPN. Record sourceintentional retention/OSretirement distinct from nativeknownclose; actualSCM rundown observation not product fault/recovery. Docs/roles/checkpoint/commit/push then firstState writefault design/build only if prerequisite accepted. FullREQ267/MB4 remainopen.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source312 service-only creator/observer and310 originalhost-Jobs proof/311 ownedroles/305 snapshots, no product mutation.
+- Assumption Handling: Verify SCM context rundown isactualunproven; creator OSretirement notnativeknownclose and observer no productionauth substitute.
+- Scope Boundary: Verify twoprivateQA/two docs/frozen59-312-SDK; one disabledneverstarted QAservice, no State/ProgramFiles/DPAPI/VPN writes or oldcleanup.
+- Real Path / Mock Policy: source-only: Verify trueMSI gate/nativeSCM APIs/typedobserver; fixture-only: puremodels separately from one actualSYSTEM/SCM observation, no fakephase.
+- Regression Surface: Test namedcontroller/worker-bootstrap hash consistency/exact12paths/frozenimages/nativeAPI policy/pureevent negatives/nativePSparse/Ruff/caps.
+- Security/Safety Notes: Verify live originalcreator beforeobserverACK, no crossprocessSCM/name-only action, strictoriginalhost-Jobs retirement beforedeleteonce/absence/55pins; unknown graphs retained.
+- Shortcut Risk Check: Verify current305 beforeafter restoredonlyafterserviceabsence, no timeout/limit/counter relaxation or appknownclose fabricated from EOS.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to uncertainStatewrite withoutownership proof is dedicated actual service-reference prerequisite.
+Done Criteria:
+- Frozen/source/models/nativeparse then one completeactual retainedreference/cleanup/currentcontext result or boundedpartial; docs/roles/checkpoint/commit/push, no Statefault/fullREQ267 claim.
+Planned Verification:
+- source-only: Namedcontroller/generatedworker/observer/312images/bootstrap/exactpaths/frozen59-312/limits.
+- fixture-only: Purepolicy/event/context negatives separately; actualtrueMSI creator-observer-host/wholeJobs/onceSvcdelete/nativeabsence/55pins/current305 or boundedpartial.

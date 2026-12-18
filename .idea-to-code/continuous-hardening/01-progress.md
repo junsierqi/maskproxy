@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 actual retained SCM reference lifecycle prerequisite
-- Next gate: Source/build/localnegative and purepolicy evidence passes; native SCM rundown/cleanup unrun
+- Current focus: MB4 REQ267 bounded SSH failure evidence before actual retained SCM proof
+- Next gate: Local checks pass; actual stage timeout before MSI and unknown remote command retirement recorded
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-312 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. FourprivateQA/two docs/build-only/all59-311-SDK fixed. GenuineMSI originalcreator service retained untilhostEOS, distinct process-local observer QUERY-config-status/readcontrol/delete acquiredlive beforeACK, config-SID-SD/STOPPEDPID0, cleanup only afteroriginalhost+Jobs. Source parent/build namedprojection, nativeformat/Ruff/pinnedlocalinvalidMSI0-noservice/helper-client/package74wire and pureSCMpolicy negatives only; no actualSCM until313. Originalinitializerborrow unchanged/no SC_HANDLE transfer/name-only adoption/start/stop/sharedhostkill/unknownretry or Statefault/fullREQ267 claim. | REQ-267 |
-| Implementer | Implemented TASK-312 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1449-20261218114234 PRE_EDIT_OK_ID continuous-hardening-preedit-r1449-20261218114334. FourprivateQA/two docs/service-only parent named additions/independent process-local observer/purepolicy models/namedbuilder/newfrozenv2 receipt. Realgate beforeSvc creation, originalSCM graph retainedtohostEOS/no sourceStartDeleteClose, observer live-beforeACK and retirement/delete-once/absence gates. Corrected API success-size assumption beforetarget,116v1files and C4324 compilefailure preserved.11pinnedcommands0/localnegative/pure74+62 models; all59-311-SDK unchanged, no actualSCM or target/fullREQ267 claim. | REQ-267 |
-| Validator | Validated command/path TASK-312 REQ-267 source-only: parent namedexpected bytes/builder AST exact, realoriginalMSI gate before outputs/retainedoriginalSCM no close-delete-start, originalservice_installation.cpp linked unchanged, boundedobserver config-SID-SD/readquery-delete ownership/SIGINT/acquisition and originalhost-Jobs cleanup gates. All59-311-SDK/v1 frozen116 exact; failureonlypcbBytesNeeded fixed to nativeallocation/SDlength, original C4324 failure retained/naturalDWORD8 fix. fixture-only: v2dloi43we11commands0EOF pinnedW4WX/staticCRT/format-Ruff/74wire+34SD19snapshot4earlydelete5pointer negatives; actual DLL3invalidMSI0 errors6/zeroFS-child-Svc/knownfree/helper16944exit5/client29568exit740EOF/package66-50closes/2schema variants. No actualSCM/localservice creation or target; actual313 required. | REQ-267 |
-| Reviewer | Reviewed TASK-312 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern genuinecreator retained/process-local observer is separateQAref not originalborrow replacement; no SC_HANDLE duplication/name-only adoption/start/stop/hostkill/unknownretry. Obvious better alternative to unsafeStatefault beforeownership proof is service-only prerequisite with explicit delete-after-original-lifetime, same-held snapshot/oncecloses/nativeabsence. Nativevalidity/length contract fixed beforetarget, masks serviceALL vs fileALL tested; naturallyalignedSID avoidsW4WX suppression. All59-311/v1/failures/caps preserved. Approve source/build partial only, actual313SCM rundown/current305 restoration and laterStatefault/recovery/caller/fullMB4 open. | REQ-267 |
+| Planner | Planned TASK-313 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. TwoprivateQA/two docs/frozen312v2runaae63873b13f/compiledserviceMaskProxyMsiReference312/305current context. Namedworker observer insertion beforeACK/liveoriginalcreator, originalclient-helper-host/strictJobs then sameheldservice reference/deleteonce/closeonce/native1060absence/55pins/current305 restore. Bootstrap hashes must bind changedrunner, exact12paths/74-62-context-event models/nativeparse/Ruff beforeoneactual. Unknownservice/nativegraph retained/no retries/adoption/hostkill/storewrite or appknownclose fromOSexit; all59-312-SDK fixed/fullREQ267 open. | REQ-267 |
+| Implementer | Implemented TASK-313 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1452-20261218120143 PRE_EDIT_OK_ID continuous-hardening-preedit-r1452-20261218120320. Two privateQA/two docs/serviceobserver namedworker insertion/live-beforeACK/originallifetime-before-delete/onceclose-absence-beforepins/bootstrap newhash/exact12paths/frozen312v2. Local74-19-87-62-35 checks pass. Actual21080 fails stage before upload/calling/MSI/service; unboundedfailureSFTP diagnosed, originalownedlocalchild stopped after208s/outputEOF. Readonly20368exit0 confirms55/current305; remote stage retirementUNKNOWN preserved, all59-312 exact/fullREQ267 open. | REQ-267 |
+| Validator | Validated command/path TASK-313 REQ-267 source-only: build/task313-plan/pre-target-review.json exactsource/312v2 images/generatedworker/bootstrap/exact12paths/frozen59-312. fixture-only: original21296-8224-4548-34336exit0EOF Ruff/nativePSparse/74wire19audit87context62SCMpolicy35event refusals. Actual21080preflight0/stageexitNULL-channelclosed/no callingmarker-upload-MSI-service, stuckopen_sftp boundeddiagnosis208s then only originallocalchild SIGTERM/outputEOF. Readonly first560exit1/free-space equality bug preserved, corrected20368exit0/empty stderr/guardRPC0closed3.699/currentRPC0closed5.463/all55/full305 beforeafter equal. Remote stage command retirementUNKNOWN and privatecontents retained. No native SCM acceptance or Statefault/fullMB4. | REQ-267 |
+| Reviewer | Reviewed TASK-313 REQ-267 Implementation Quality Contract in same-agent review. Source pattern keeps originalnativeMSI/ACK/Job/caps/55pins limits; observer is separate process-local QAref not replacementborrow. Obvious better alternative to retrying failedbinding or unsafeStatefault is bound transport setup/failure acquisition first. Runtime failed beforeMSI; coordinator localstop not remoteEOS/knownclose. Independent305/55 diagnostics prove protectedcontext only, not partialstage retirement. Failedwhole-response comparison free-space correction preserved. No name-only cleanup/remotePID action/counterrelaxation/newserver demand. Approve partial checkpoint only; all59-312/failures unchanged and SCM rundown/fault-recovery/caller/fullMB4 open. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -29533,5 +29533,130 @@ Same-agent source/build review; all old UNKNOWN remains protected.
 ### 2026-12-18T11:58:43+00:00 - checkpoint
 
 - Detail: TASK312 retained SCM observer fixture built: GenuineMSI service-only retained creator source, independent observer/deferred owneddelete and fresh pinned v2 build with policy/API contract evidence; verified: source-only: namedparent/builder/originalgate-SCMretention/observerboundedownership/frozen59-311/116v1/caps. fixture-only:11pinnedcommands0/localinvalidMSI0-noSvc/knownfree/helper16944exit5/client29568exit740EOF/package/74wire+62SCMpolicy vectors. No actualSCM or target.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T12:01:35+00:00 - record-D
+
+- Detail: D-313-1: REQ267 one actual retained-SCM reference prerequisite on authorized30.11/current305 using frozen312v2 images/runaae63873b13f and dedicated MaskProxyMsiReference312. Two privateQA/two docs, controller/generatedworker adaptation only; product59/SDK/302-312/history unchanged. Exact12support inventory/55pins/1MiB/newexclusive namespace, frozen302-v2 wire/helper/client,312parent and boundedobserver source. Embed reviewed observer funcs/class into worker, retain original303 Receiver/295natural-only process profile and realMSI/ACK/Job/pipe/host gates. BeforeACK after nativefivecap admission, worker independently OpenSCMConnect/OpenService0x30005 while originalcreatorhost live; verify exact compiledhelpercommand/disabledLocalSystem/unrestrictedSID/SYSTEM-AdminSD/stoppedPID0, retain own process-local ref. Parent exclusively createdservice and intentionally retains originalcreator+SCM untilhostEOS; no sourceCloseServiceHandle/DeleteService/start/stop. After clientMSI0/knowncallback-UI-intent-package closure/originalSDKJob+EOF and helper-host originalH0/thread0/pipeEOF/stricthelperJobempty/5capclose, observe same heldservice snapshot unchanged, Deleteonce/observerCloseonce/boundednative1060absence/managerCloseonce, then55pins. No SC_HANDLE/MSIHANDLE transfer or name-only authority, no priorfailure reuse/unknowncloseretry/sharedhostkill/rawPID adoption/counterrelaxation. Stage/current305 snapshots/252serviceinventory/original55/privateACL/SID/hostkey/fixednamespace absence equal beforeafter; temporary ownedservice must be absent before finalcontextcheck. Same5sec helper/ACK/absence, nativeworker30sec/RPC20sec/frame8192-stream16384/image262144/context65536/events4096-131072-256 limits. Source projection/workerbootstrap hash consistency/bounded observer policy/currentcontext-model negatives/nativePSparse/Ruff/frozen inputs review before one actual invocation. Any failure retains complete original service/native graph/pins and rawbounded diagnosis; no automaticrerun/delete/adoption/newserver demand. Only dedicated disabledneverstarted QAservice and privateinput/evidence mutations, no ProgramFiles/state/DPAPI/VPN. Record sourceintentional retention/OSretirement distinct from nativeknownclose; actualSCM rundown observation not product fault/recovery. Docs/roles/checkpoint/commit/push then firstState writefault design/build only if prerequisite accepted. FullREQ267/MB4 remainopen.
+- Covers: REQ-267
+
+### 2026-12-18T12:01:40+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T12:01:41+00:00 - role-planner
+
+- Detail: Planned TASK-313 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. TwoprivateQA/two docs/frozen312v2runaae63873b13f/compiledserviceMaskProxyMsiReference312/305current context. Namedworker observer insertion beforeACK/liveoriginalcreator, originalclient-helper-host/strictJobs then sameheldservice reference/deleteonce/closeonce/native1060absence/55pins/current305 restore. Bootstrap hashes must bind changedrunner, exact12paths/74-62-context-event models/nativeparse/Ruff beforeoneactual. Unknownservice/nativegraph retained/no retries/adoption/hostkill/storewrite or appknownclose fromOSexit; all59-312-SDK fixed/fullREQ267 open.
+- Covers: REQ-267
+
+### 2026-12-18T12:01:43+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1452-20261218120143
+
+### 2026-12-18T12:01:45+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-313; ready_output=continuous-hardening-r1452-20261218120143
+
+### 2026-12-18T12:03:18+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1452-20261218120317 for TASK-313
+
+### 2026-12-18T12:03:19+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1452-20261218120319: agent owns TASK-313
+
+### 2026-12-18T12:03:20+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1452-20261218120320 for TASK-313
+
+### 2026-12-18T12:19:41+00:00 - record-I
+
+- Detail: I-313-1: Original stage RPC has no exit/output within bound; subsequent client.open_sftp subsystem establishment has no explicit bound and coordinator21080 requires original-owned local stop after208s/outputEOF. No MSI/service action. Readonly20368exit0/2RPC0closed/all55/full305 equal; remote stage retirement UNKNOWN/protected. Local source repair must bound channel+subsystem+downloads before fresh compiledrun; do not reuse attempt.
+- Covers: REQ-267
+
+### 2026-12-18T12:19:42+00:00 - record-D
+
+- Detail: D-313-2: ## TASK313 partial before MSI execution
+
+The private controller embeds the frozen312v2 process-local service observer
+into the proven303 worker. Admission is between five-capability validation and
+USER ACK while the original creator host is still live. Same-reference service
+snapshot, delete-once, observer close, native1060 absence and SCM close follow
+original host/helper/client/whole-Job retirement and precede55 pin closes.
+The bootstrap binds this changed worker's own SHA/length; exact12 support paths
+and frozen aae63873b13f compiled images remain enforced. No product source changes.
+
+Local four original check processes21296/8224/4548/34336 exit0/outputEOF:
+format/Ruff, native PowerShell parsing without execution,74 protocol,19 original
+audit,87 context,62 service-policy and35 independent service-event refusals.
+The latter reject missing/duplicate/reordered service receipts, premature
+deletion or capability retirement, wrong authority/lifetime flags and absent
+native1060 evidence. A model initially matched the worker's startup safe flag
+instead of its final post-retirement assignment; use the final occurrence.
+Initial lint/model logs remain preserved. Synthetic checks are not SCM proof.
+
+Actual original local coordinator21080 starts at12:14:08 UTC. Independent
+current305 snapshot and preflight exit0 pass, but the stage command yields no
+stdout/stderr and no exit status within its bound; its channel closes. No
+calling marker, upload, worker, MSI invocation or service creation is reached.
+The subsequent failure-evidence download has no observed completion because
+open_sftp/subsystem establishment has no explicit bound. At12:17:37 UTC, after
+208 seconds, only the original owned local child object is terminated; its
+output streams close and SIGTERM receipt is recorded. This is not a natural
+remote command retirement or successful test/cleanup claim.
+
+Independent read-only diagnostic560 exits1/outputEOF: an overly broad whole
+response equality included free disk space. The sole differing field is free
+space, not a protected digest. Preserve that failed diagnostic. Corrected
+diagnostic20368 exits0/outputEOF/empty stderr: guard RPC0/channelclosed3.699s,
+all55 protected hashes equal, then current305 RPC0/channelclosed5.463s and the
+complete native context/252-service inventory equal both independently accepted
+305 snapshots and this attempt's original before snapshot. No service or fixed
+protected namespace residue is observed. This does not establish the timed-out
+stage command's EOS: its retirement and partial private-directory contents stay
+UNKNOWN and protected. No remote kill, name-only cleanup or old scope reuse.
+
+All59 product/SDK/302-312 frozen inputs remain exact. No State/ProgramFiles/
+DPAPI/VPN writes occur. TASK313 is partial; retained-SCM rundown/deletion and
+REQ267 fault/recovery/caller/fullMB4 remain unverified. Next repair transport
+ownership: explicit bounded SFTP channel/subsystem setup and safe failure
+diagnostics, with original coordinator receipts and refusal tests. Do not
+retry this compiled run/private directory or begin State-write faults. A
+fresh separately gated native binding and actual SCM attempt follow only after
+the local transport repair. No additional server is needed for that work.
+- Covers: REQ-267
+
+### 2026-12-18T12:19:43+00:00 - role-implementer
+
+- Detail: Implemented TASK-313 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1452-20261218120143 PRE_EDIT_OK_ID continuous-hardening-preedit-r1452-20261218120320. Two privateQA/two docs/serviceobserver namedworker insertion/live-beforeACK/originallifetime-before-delete/onceclose-absence-beforepins/bootstrap newhash/exact12paths/frozen312v2. Local74-19-87-62-35 checks pass. Actual21080 fails stage before upload/calling/MSI/service; unboundedfailureSFTP diagnosed, originalownedlocalchild stopped after208s/outputEOF. Readonly20368exit0 confirms55/current305; remote stage retirementUNKNOWN preserved, all59-312 exact/fullREQ267 open.
+- Covers: REQ-267
+
+### 2026-12-18T12:19:44+00:00 - role-validator
+
+- Detail: Validated command/path TASK-313 REQ-267 source-only: build/task313-plan/pre-target-review.json exactsource/312v2 images/generatedworker/bootstrap/exact12paths/frozen59-312. fixture-only: original21296-8224-4548-34336exit0EOF Ruff/nativePSparse/74wire19audit87context62SCMpolicy35event refusals. Actual21080preflight0/stageexitNULL-channelclosed/no callingmarker-upload-MSI-service, stuckopen_sftp boundeddiagnosis208s then only originallocalchild SIGTERM/outputEOF. Readonly first560exit1/free-space equality bug preserved, corrected20368exit0/empty stderr/guardRPC0closed3.699/currentRPC0closed5.463/all55/full305 beforeafter equal. Remote stage command retirementUNKNOWN and privatecontents retained. No native SCM acceptance or Statefault/fullMB4.
+- Covers: REQ-267
+
+### 2026-12-18T12:19:45+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-313 REQ-267 Implementation Quality Contract in same-agent review. Source pattern keeps originalnativeMSI/ACK/Job/caps/55pins limits; observer is separate process-local QAref not replacementborrow. Obvious better alternative to retrying failedbinding or unsafeStatefault is bound transport setup/failure acquisition first. Runtime failed beforeMSI; coordinator localstop not remoteEOS/knownclose. Independent305/55 diagnostics prove protectedcontext only, not partialstage retirement. Failedwhole-response comparison free-space correction preserved. No name-only cleanup/remotePID action/counterrelaxation/newserver demand. Approve partial checkpoint only; all59-312/failures unchanged and SCM rundown/fault-recovery/caller/fullMB4 open.
+- Covers: REQ-267
+
+## TASK313 partial before MSI execution (gate: partial)
+
+- Timestamp: 2026-12-18T12:19:46+00:00
+- Delivered: Retained-SCM controller and independent event refusals; bounded diagnosis of pre-MSI stage timeout and unbounded failure download
+- Verified: source-only: namedworker/bootstrap/exact12paths/frozen312v2/all59-312. fixture-only:74wire19audit87context62SCMpolicy35events/Ruff/nativePSparse. Actualstage UNKNOWN beforeMSI; originallocal21080 stopped after208s/outputEOF. Readonly20368exit0/2RPC0closed/all55/full305 equal; remote stage retirementUNKNOWN.
+- Next: Commit/push313 partial then TASK314 local transport ownership repair: bound original SSH channel setup/subsystem/SFTP read-close, preserve primary stage exception plus independent failure diagnostics instead of hanging. Use pinned Python/Paramiko and finite originalprocess receipts, no mocked nativeSCM acceptance. Preserve failed aae63873b13f compiledrun/stage and all59-313; no repeat/newStatefault. Only after source/model review build fresh binding then separately gate one actual retained-SCM observation; fullREQ267/MB4 open.
+- Covers: REQ-267
+
+### Verification - TASK313 partial before MSI execution (gate: partial)
+
+- Timestamp: 2026-12-18T12:19:46+00:00
+- Verified: source-only: namedworker/bootstrap/exact12paths/frozen312v2/all59-312. fixture-only:74wire19audit87context62SCMpolicy35events/Ruff/nativePSparse. Actualstage UNKNOWN beforeMSI; originallocal21080 stopped after208s/outputEOF. Readonly20368exit0/2RPC0closed/all55/full305 equal; remote stage retirementUNKNOWN.
+- Covers: REQ-267
+
+### 2026-12-18T12:19:46+00:00 - checkpoint
+
+- Detail: TASK313 partial before MSI execution: Retained-SCM controller and independent event refusals; bounded diagnosis of pre-MSI stage timeout and unbounded failure download; verified: source-only: namedworker/bootstrap/exact12paths/frozen312v2/all59-312. fixture-only:74wire19audit87context62SCMpolicy35events/Ruff/nativePSparse. Actualstage UNKNOWN beforeMSI; originallocal21080 stopped after208s/outputEOF. Readonly20368exit0/2RPC0closed/all55/full305 equal; remote stage retirementUNKNOWN.; gate: partial
 - Covers: REQ-267
 
