@@ -3590,3 +3590,85 @@ production caller/package/current-image authority, initializer/IPC/durable recov
 and fullVPN/MB4 remain separate pending work, not newly invented class features.
 
 Final private build-record SHA256 c1e35f040c541dde3c087cdad5766fef95d8bfa99d6951911c37da025be43cf6; actor SHA256 b1857ae1368a738d6d651f693988b1d5d820f7284bb65d5735c2cee9a5340827; storage SHA256 073249400ec3f2faa3b27f519ef2873736698c6aae8101e1bf1a6475734b361a.
+
+
+## TASK290 actual retained-child composition uncertainty accepted
+
+One fresh original actual cohort4bdf55d3fcec uses exact final289 qsdpafrh native15/
+explicit instrumented Release and admitted285 runtime34/current QAseed7/root.
+No native/product54/reference28/source142/SDK96/package98 or executed289/287/288/
+oldUNKNOWN input changes. Fresh coordinator adapts only native namespace289,
+full2936 proof bounds and mandatory raw192 codec/readback to the executed287
+framed PowerShell/memory-manifest path. Source gates pass6methods/264 negative
+Job/accounting/order/pin cases, exact runner/source/proof substitutions, Ruff/
+format and PowerShell parse; frame36814/command3325 stays within prior bounds.
+
+Original preflight/stage/ready/run/post5RPCs exit0/channelclosed; independent
+admitted285 outside-before/outside-after2RPCs also0/channelclosed. Original local
+coordinator0/closed/stderr empty. All raw streams and executed sources remain
+retained. The original native normal child and all five existing-only installed
+cases pass, including the exact two Release reads in both positive cases.
+The second actual SYSTEM child opens the full live InstalledRuntime and verifies
+producer binding. Its explicit QA hook observes the exact original release file/
+valid HANDLE, delegates0 native closes and reports false31 once. Composition
+business outcome remains admitted2/error0 while native_unknown1/closed0/error31
+suppress record and reopen1247; both close calls use only one hook call. Runtime
+SDqueries3/frees0/datahandles0, Release SDqueries2/frees2/closedhandles0 and context
+closes0/imagehash1 match all24 diagnostic words. Actual native code additionally
+checks fixed token/principal/ancestor/runtime-crypto/read2/no-write properties.
+The entire composition and inherited directory stay referenced until natural
+original child exit; control token/pipe close explicitly, without native retry.
+This is controlled no-delegation failure, not a natural OS close failure.
+
+Independent local canonical decoder verifies all four actor frames, complete
+2936byte ready/done and separately downloaded192byte child file. Its SHA256 is
+17a4f974e67852505c3542acb9e1267062357a668e71a3db7addcb4058a6703d.
+The additive256 bytes are identical across phases; all original cases/IDs and
+four112byte actual service-SID SDs remain bound to their native before/after
+captures. Private raw contains the native nonce; it stays ignored/unstaged and
+never becomes a public semantic oracle. Only compiled parent checks that nonce
+against its original producer. Cross-lifetime PID reuse remains allowed; original
+process/thread capability, birth observations and wholeJob retirement are used.
+
+Both normal and fault original child Jobs have two successful accounting and
+membership queries, total2/active0/terminated0/finalmembers0 and one extra member
+observed. Original child process/thread/parent references/attributes/Job all close
+known; the fault child explicitly closes one inherited pipe, not its retained
+directory. Whole original Job/process retirement establishes those retained
+kernel references are gone; it does not rewrite UNKNOWN close as success. Parent
+then cleans only its own original fixed store/image/SCM resources. Original actor
+reports native service/root absence, and three independent native-name checks
+plus postbootstrap confirm fixed image/data/protected roots and test service
+absent. Two outer original Jobs each total==known==2/active0/terminated0 before
+known close; all54 pins close once in order afterward. Raw131events/50052bytes
+SHA256 is
+d6dbd4265b45a38a2c58004903ed0990f12f479f20e819bee0afe2f639bc344b.
+All55 admitted context hashes and outside environment/Python registry/association/
+service-definition snapshots equal the original baseline. No old278/256/259/283
+UNKNOWN,284failure or289 failed/pre-review build is adopted, retried or cleaned.
+
+Two reporting corrections preserve original sources/results: the executed290
+coordinator actually writes task290-system-installed-runtime-audit.json; the first
+read-only review helper assumed a close-fault suffix and got FileNotFoundError.
+Only that helper path was corrected, not the executed coordinator/audit or actual
+result. TASK289's aggregate394negative_models includes362 semantic/framing refusals
+and32 captured-hash provenance refusals; it also separately executes32 accepted
+opaque-nonce changes with matching recomputed hashes. Earlier prose calling all
+394 semantic negatives plus32 separate provenance refusals overstated that label.
+The original counts/source/JSON are unchanged; this is the authoritative split.
+390 extracted native-predicate vectors remain386fixed refusals/4positives.
+
+This accepts actual admitted-composition dependency retention/once-only failure
+and original-child retirement-before-owned-cleanup, complementing287 positive and
+288 ordinary-token evidence. Same-agent review only. REQ263 remains partial for
+the already documented same-digest different-image-file identity/binding mismatch
+experiment; wrong digest287 is not that case. Do not add unsupported concurrent
+method calls to a class whose contract requires one trusted operation thread.
+Automatic writer/crash recovery is a separate missing production-owner obligation,
+not an invented feature of this existing-only component. Trusted fixed service/
+package/current-executing-image caller, installer initializer/IPC, fullVPN and MB4
+remain pending. Next inspect original image-fixture ownership and add the smallest
+independently owned image-identity replacement/refusal/restoration experiment;
+no product change or test is justified merely to force a passing oracle.
+
+Private executed task290-system-installed-runtime-audit.json SHA256 07051bb9dc91db44bd1599643c1596d69843c8146cc1e54fbf6bef8356650ee2; coordinator SHA256 06e2fc5e00cedfcfbc29ef6f42f15e8aa43085bdbb14f6fc846536e18144bf96; runner raw SHA256 3a6af5dd2f0f2041af46f701625e13b0a036916457c2c8b523cd0522c558c62b.

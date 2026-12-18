@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Actual SYSTEM retained-child InstalledRuntime close uncertainty acceptance
-- Next gate: Local source/build prerequisite passes; actual native uncertainty unrun
+- Current focus: Actual same-digest image-file identity replacement mismatch in existing-only composition
+- Next gate: Actual positive/close-uncertainty components accepted; imageID binding mismatch pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-289 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for fresh15native/builder/codec/models/two docs only. Retain286 normalchild/fivecase, add original faultchild after producer preparation with actual InstalledRuntime/QA no-delegation Release close31/retained parents/no retry, original process-thread-wholeJob retirement before owned cleanup. Full2936/additive256/raw192/canonical frames under original caps; product54/28 frozen with explicit instrumented Release reference. Source-negative gates/pinned local build before separately scoped actual run; no production/recovery/fullMB4 claim. | REQ-263 |
-| Implementer | Implemented TASK-289 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1371-20261218040600 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1371-20261218040634. Added fresh task289 native15, qa_task289_installed_close_fault.py/task289_release_codec.py/qa_task289_close_models.py and two docs. Preserved normal/fivecase baseline, added independent admitted-composition no-delegation Release-close31 child with original retirement before parent-owned cleanup, additive256/full2936/raw192 bound diagnostics. Corrected local shadow index and removed unsupported PID-nonreuse predicate, separate final receipt preserves prior stages. Product54/reference28 and all old accepted/UNKNOWN unchanged; actual target unrun. | REQ-263 |
-| Validator | Validated command/path TASK-289 REQ-263 source-only:9methods394negative framing-case-SD-tail-raw proofs/32opaque nonce provenance cases, exact source/context/frozen54-reference28/helpers/instrumentation/Ruff-clangformat;390exact compiled native predicate vectors386refusals4positives including allowed cross-lifetimePIDreuse, original3commands0outputsclosed. fixture-only: final pinned MSVC14.36 SDK22621 C++20 W4WX configure0-build0 outputsclosed, actor173568/storage260608 original262144 cap/imports; model stream8562-line8053-event2280 within old limits. Earlier W4WX build1 and pre-reviewPID stage preserved with distinct final receipt. No target actor/storage or SYSTEM run in289; parentREQ263 actual uncertainty pending, no fullMB4. | REQ-263 |
-| Reviewer | Reviewed TASK-289 REQ-263 Implementation Quality Contract in same-agent review. Original normal/fivecase positive preserved; faultchild retains admitted composition after explicit no-delegation false31, original natural process/thread/Job-empty terminated0 gates parent-owned cleanup and SCM publication. Full2936/raw192/additive256 strict proof and source-native oracle agree; old byte/time/import/security limits retained. Obvious better alternative to producer unknown cleanup or numeric PID nonreuse is independent original child capabilities and retirement with allowed PIDreuse. Shadow warning/local pre-review assumption caught before remote, all prior stages/receipts immutable and final build separate. Accept source/build prerequisite only; actual fresh SYSTEM required next, production authority/recovery/fullMB4 pending. | REQ-263 |
+| Planner | Planned TASK-290 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for fresh coordinator/models/two docs, exact final289 native15/codec/full2936/raw192 on285 approved runtime/55guards with original287 framed transport. Source-negative gates before one actual retained-child SYSTEM run; original natural childprocess-thread-wholeJob empty/terminated0 before owned cleanup and outer2Jobs54pins/poststate mandatory. No native/product mutation, PIDnonreuse or nonce oracle; oldUNKNOWN/failed scopes immutable. Bounded composition completion separate from production caller/recovery/fullMB4. | REQ-263 |
+| Implementer | Implemented TASK-290 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1374-20261218042131 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1374-20261218042216. Added qa_task290_system_installed_close_fault.py/qa_task290_system_models.py and two docs. Exact287 coordinator/runner adapted only289 namespace/full2936/raw192 binding, final289 images/15inputs and285 runtime/current7/55guards; native/product/frozen old unchanged. One actual retained-child SYSTEM run complete. Corrected only read-only review helper audit filename assumption and289 count-label prose, preserving executed sources/results. | REQ-263 |
+| Validator | Validated command/path TASK-290 REQ-263 source-only:6methods264negative accounting/pin/order cases/exact frozen runner-native inputs/full2936/raw192/Ruff-format/PSparse/frame36814command3325. fixture-only: oneactual4bdf55d3fcec5+2RPC0closed/local0closed; normal/fivecases/read2 and admitted SYSTEM false31/onehook/no-delegation/recordoff/reopen1247/business2error0/retained dependencies/raw192SHA17a4... full2936 canonicalSD pass. Both original native childJobs rawtotal2active0terminated0members0/queries2 before parent-owned cleanup;2outer originalJobs raw48total2known2active0terminated0 before54pins/131events50052SHA d6db.../55guards-outside baseline equal/fixed native names absent. All original tests/coordinators observed; no oldUNKNOWN adoption. ParentREQ263 same-digest imageID mismatch pending; no production/recovery/fullMB4. | REQ-263 |
+| Reviewer | Reviewed TASK-290 REQ-263 Implementation Quality Contract in same-agent review. Actual retained-composition fault matches compiled assertions and independent full2936/raw192 readback; original natural childprocess-thread-wholeJob terminated0 precedes parent-owned cleanup, no native-close retry or unknown success rewrite. Original2outerJobs54pins/nativeSCM/postguard complete, all prior sources/failed/UNKNOWN immutable. Obvious better alternative to build-only acceptance, PIDnonreuse or synthetic nonce oracle is exact original capability/lifetime and provenance evidence. Actual audit filename/helper correction and394total=362semantic+32provenance counter correction are explicit. Accept this component only; existing image replacement binding mismatch remains next before boundedREQ263 closure, production authority/recovery/fullMB4 separate. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26797,5 +26797,87 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-18T04:19:58+00:00 - checkpoint
 
 - Detail: TASK289 retained-child composition fault fixture built; actual pending: Fresh independent faultchild/additive full2936 raw192 proof and explicit instrumented Release build/models; verified: source-only:9methods394negative cases/32opaque nonce provenance/390exact native predicate vectors/Ruff-clangformat/frozen54-reference28/context. fixture-only: final strict pinned configure0-build0 outputsclosed actor173568/storage260608 within262144 and all original caps; no target/SYSTEM execution. Earlier warning/PID-review stages immutable. ParentREQ263 partial.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-18T04:21:22+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1371-20261218042122: new-related-scope TASK290 actual retained-child composition uncertainty
+
+### 2026-12-18T04:21:23+00:00 - record-D
+
+- Detail: D-290-1: REQ-263 TASK290 actual retained-child SYSTEM composition close-uncertainty acceptance after committed289 local build59edebc. Fresh coordinator/models/two docs only, exact final task289-installed-close-fault-build.json/15QA/codec/2936proof/raw192, no native/product edits. Use admitted285 runtime34/source7/root55guards/outside baseline and original287 framed PS/memory-manifest transport, runner namespace289 plus explicit full2936/raw192 codec/readback only. Keep normal child/fivecase and independent faultchild natural originalprocess-thread-wholeJob/terminated0 gates; no-delegation false31 retains composition dependencies/no nativeclose retry, then only parent-owned cleanup after original retirement. Strict actor proof and independent fullraw/codec/event/accounting/pin validation. Original54pins/outer2Jobs/actor15s/outer40s/byte-image-upload/frame caps unchanged, no cross-lifetimePIDnonreuse assumption or external nonce semantic oracle. Local exact projections/negative models/PSparse/Ruff before one fresh actual finite monitored run or boundedUNKNOWN; no old failure adoption/cleanup/retry or production activation. Assess boundedREQ263 composition completion separately from trusted production caller/installer/initializer/IPC/durable recovery/fullVPN/MB4. Alternative using old failed coordinator transport/root would repeat known defects. Use original native lifecycle with proved framed transport and admitted context; never weaken proof.
+- Covers: REQ-263
+
+### 2026-12-18T04:21:28+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T04:21:29+00:00 - role-planner
+
+- Detail: Planned TASK-290 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for fresh coordinator/models/two docs, exact final289 native15/codec/full2936/raw192 on285 approved runtime/55guards with original287 framed transport. Source-negative gates before one actual retained-child SYSTEM run; original natural childprocess-thread-wholeJob empty/terminated0 before owned cleanup and outer2Jobs54pins/poststate mandatory. No native/product mutation, PIDnonreuse or nonce oracle; oldUNKNOWN/failed scopes immutable. Bounded composition completion separate from production caller/recovery/fullMB4.
+- Covers: REQ-263
+
+### 2026-12-18T04:21:31+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1374-20261218042131
+
+### 2026-12-18T04:21:33+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-290; ready_output=continuous-hardening-r1374-20261218042131
+
+### 2026-12-18T04:22:13+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1374-20261218042213 for TASK-290
+
+### 2026-12-18T04:22:14+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1374-20261218042214: agent owns TASK-290
+
+### 2026-12-18T04:22:16+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1374-20261218042216 for TASK-290
+
+### 2026-12-18T04:28:13+00:00 - record-I
+
+- Detail: I-290-1: One fresh actual4bdf55d3fcec SYSTEM retained-composition closefault accepted: final289 native/admitted285 runtime;5+2RPC0closed/local0closed, normal+fault original childJobs total2active0terminated0members0/extra1 then known-ownedcleanup, no-delegation31/onehook/retained owner/no-record/reopen1247/business admitted2error0, full2936/raw192SHA17a4.../SD/read2/2outerJobs before54pins/131events50052SHA d6db.../55guards andoutside baseline equal. All old failures/UNKNOWN/native54/reference28 frozen. Read-only helper first assumed close-fault audit suffix; actualsource writes installed-runtime suffix, corrected helper only. Actual image identity replacement mismatch still pending; do not invent unsupported concurrent calls or automatic recovery within existing-only class.
+- Covers: REQ-263
+
+### 2026-12-18T04:28:14+00:00 - record-I
+
+- Detail: I-290-2: Correct TASK289 prose counter label from source:394aggregate negatives=362semantic/framing refusals+32captured-hash nonce provenance refusals;32matching-rehashed opaque changes are accepted separately, not an invented semantic nonce oracle. Original negative_models394 JSON/source/tests unchanged.390compiled predicate vectors remain386refusals4positives. Preserve original report with this authoritative correction; no skill/tool behavior change.
+- Covers: REQ-263
+
+### 2026-12-18T04:28:15+00:00 - role-implementer
+
+- Detail: Implemented TASK-290 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1374-20261218042131 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1374-20261218042216. Added qa_task290_system_installed_close_fault.py/qa_task290_system_models.py and two docs. Exact287 coordinator/runner adapted only289 namespace/full2936/raw192 binding, final289 images/15inputs and285 runtime/current7/55guards; native/product/frozen old unchanged. One actual retained-child SYSTEM run complete. Corrected only read-only review helper audit filename assumption and289 count-label prose, preserving executed sources/results.
+- Covers: REQ-263
+
+### 2026-12-18T04:28:15+00:00 - role-validator
+
+- Detail: Validated command/path TASK-290 REQ-263 source-only:6methods264negative accounting/pin/order cases/exact frozen runner-native inputs/full2936/raw192/Ruff-format/PSparse/frame36814command3325. fixture-only: oneactual4bdf55d3fcec5+2RPC0closed/local0closed; normal/fivecases/read2 and admitted SYSTEM false31/onehook/no-delegation/recordoff/reopen1247/business2error0/retained dependencies/raw192SHA17a4... full2936 canonicalSD pass. Both original native childJobs rawtotal2active0terminated0members0/queries2 before parent-owned cleanup;2outer originalJobs raw48total2known2active0terminated0 before54pins/131events50052SHA d6db.../55guards-outside baseline equal/fixed native names absent. All original tests/coordinators observed; no oldUNKNOWN adoption. ParentREQ263 same-digest imageID mismatch pending; no production/recovery/fullMB4.
+- Covers: REQ-263
+
+### 2026-12-18T04:28:16+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-290 REQ-263 Implementation Quality Contract in same-agent review. Actual retained-composition fault matches compiled assertions and independent full2936/raw192 readback; original natural childprocess-thread-wholeJob terminated0 precedes parent-owned cleanup, no native-close retry or unknown success rewrite. Original2outerJobs54pins/nativeSCM/postguard complete, all prior sources/failed/UNKNOWN immutable. Obvious better alternative to build-only acceptance, PIDnonreuse or synthetic nonce oracle is exact original capability/lifetime and provenance evidence. Actual audit filename/helper correction and394total=362semantic+32provenance counter correction are explicit. Accept this component only; existing image replacement binding mismatch remains next before boundedREQ263 closure, production authority/recovery/fullMB4 separate.
+- Covers: REQ-263
+
+## TASK290 actual retained-child composition uncertainty accepted; image binding pending (gate: partial)
+
+- Timestamp: 2026-12-18T04:28:17+00:00
+- Delivered: Actual SYSTEM admitted-composition unknown retention and original-child wholeJob retirement before owned cleanup, full independent proof/poststate
+- Verified: source-only:6methods264negative cases/exact frozen source/Ruff-PSparse. fixture-only: actual5+2RPC0closed/local0closed/normal-fivecase-read2/false31-onehook-retainedowner/full2936raw192/2native childJobs total2active0terminated0members0 before ownedcleanup/2outerJobs before54pins/131events50052/55guards-outside equal. ParentREQ263 partial for alreadydocumented imageID replacement mismatch; no production/recovery/fullMB4.
+- Next: Commit/push290 then inspect current original image fixture and trusted image handle/SD/ID ownership. Plan smallest existingREQ263 same-digest different-file-image identity/binding mismatch native experiment: keep oldoriginalfile referenced, create independently owned replacement only in fresh controlled context, expect release binding refusal despite equal digest/bytes, restore only exact owned namespace with known native outcomes. Do not assume opaqueID or PID global nonreuse, expose child handles, adopt UNKNOWN, weaken assertions or invent new recovery behavior. First source/build/model review, actual separately monitored; broader production caller/initializer/IPC/recovery/fullMB4 remains pending.
+- Covers: REQ-263
+
+### Verification - TASK290 actual retained-child composition uncertainty accepted; image binding pending (gate: partial)
+
+- Timestamp: 2026-12-18T04:28:17+00:00
+- Verified: source-only:6methods264negative cases/exact frozen source/Ruff-PSparse. fixture-only: actual5+2RPC0closed/local0closed/normal-fivecase-read2/false31-onehook-retainedowner/full2936raw192/2native childJobs total2active0terminated0members0 before ownedcleanup/2outerJobs before54pins/131events50052/55guards-outside equal. ParentREQ263 partial for alreadydocumented imageID replacement mismatch; no production/recovery/fullMB4.
+- Covers: REQ-263
+
+### 2026-12-18T04:28:18+00:00 - checkpoint
+
+- Detail: TASK290 actual retained-child composition uncertainty accepted; image binding pending: Actual SYSTEM admitted-composition unknown retention and original-child wholeJob retirement before owned cleanup, full independent proof/poststate; verified: source-only:6methods264negative cases/exact frozen source/Ruff-PSparse. fixture-only: actual5+2RPC0closed/local0closed/normal-fivecase-read2/false31-onehook-retainedowner/full2936raw192/2native childJobs total2active0terminated0members0 before ownedcleanup/2outerJobs before54pins/131events50052/55guards-outside equal. ParentREQ263 partial for alreadydocumented imageID replacement mismatch; no production/recovery/fullMB4.; gate: partial
 - Covers: REQ-263
 

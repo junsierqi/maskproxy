@@ -1278398,6 +1278398,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278450,28 +1278451,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger:Positive287 and ordinary-token288 leave admitted composition parent-retention under failed Release close unverified.
+- Trigger:289 final strict build/models/predicate checks pass; admitted SYSTEM dependency-retention actual run pending.
 - Constraints:
-  - Preserve native54/28/old accepted and UNKNOWN bytes; keep every original image/upload/frame/time cap.
+  - Frozen289/current54/reference28/accepted285-288/oldUNKNOWN unchanged; all original caps/lifetime rules.
 - Planned Scope:
-  - Required Now: Fresh15 nativeQA/builder/codec/models/two docs; retain normal/fivecase baseline and add independent fault child with explicit raw proof and pinned local build.
-  - Deferred: Actual remote run/coordinator, trusted production caller/initializer/IPC/crash recovery/fullMB4.
-  - What READY Will Cover: Buildable exact-context no-delegation closefault and original-child retirement/strict proof validation, without target execution.
+  - Required Now: Fresh coordinator/models/two docs, full2936/raw192 and exact289 build; local gates then one actual original SYSTEM run.
+  - Deferred: Trusted production service/package/current-image caller, installer/initializer/IPC/durable crash recovery/fullVPN/MB4.
+  - What READY Will Cover: Original actual normal/fivecase/faultchild/wholeJob-retirement/owned-cleanup/54pin/55guard proof or boundedUNKNOWN.
 - Options Considered:
-  - Fault in producer then retry cleanup: unknown writer/dependencies cannot be adopted.
-  - Independent original child retains owner after failure; parent requires natural exit/wholeJob-empty before owned cleanup.
+  - Claim target acceptance from build/model or retry unknown owner close: unjustified.
+  - Reuse proved287 framed transport/285 runtime and exact289 native child/proof in a new cohort.
 - Decision:
-  - Chosen option: Add bounded original fault child and additive256-byte tail/raw192file under unchanged caps.
-  - Decision reason: Existing274 demonstrates independent process-retirement boundary; composition adds required parent-retention assertions, not invented concurrency API support.
-  - Rejected options: Production fault flag, destructor/retry, saved PID adoption, natural OSfailure claim, increased caps.
-  - Unverified items: Fresh strict local build/size/frame models, then separately scoped actual SYSTEM run.
+  - Chosen option: Minimal coordinator-only namespace/full-proof/raw-file adaptation and original monitored actual run.
+  - Decision reason: Native semantics/failure ownership are already source-built; actual retirement/poststate must be observed.
+  - Rejected options: Cap relaxation, oldroot adoption, saved PID reuse assumptions, external nonce oracle, global activation.
+  - Unverified items: Fresh actual retained-child SYSTEM run and all original cleanup/guard receipts.
   - Decision adequacy:
-    - Alternatives checked: Current InstalledRuntime close order; original287 fivecase and274 retained-child lifetime;288 token boundary.
-    - Why selected path is better under current constraints: Unknown native resources stay with original child until independently observed retirement; no cleanup authority inferred from failed close.
-    - Not-proven-optimal boundary: Explicit QA hook, same-agent review; no actual OSfailure/automatic recovery or production caller authority.
+    - Alternatives checked:287 actual transport/normal component,288 token boundary,289 final native/predicate/codec source evidence.
+    - Why selected path is better under current constraints: Preserves exact built images and established context; independently captures the missing actual fault lifecycle.
+    - Not-proven-optimal boundary: Explicit QA no-delegation hook, same-agent review; no natural OSfailure or production recovery/caller proof.
 - Verification Plan:
-  - source-only: Exact original frozen projection/instrumentation, full2936/raw192/SD/counter/EOF/frame negatives and actual compiled context guard/Ruff/format.
-  - fixture-only: Pinned local strict build/import/image262144/upload1MiB checks; no remote execution in289.
+  - source-only: Exact runner/coordinator substitutions/frozen inputs/fullproof/raw codec/negative accounting/order models/PSparse/Ruff.
+  - fixture-only: One original SYSTEM normal/fivecase/retainedfaultchild full2936/raw192/Job-SCM-ownedcleanup-before54pins/55guard-outside run or boundedUNKNOWN.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279419,6 +1279420,8 @@ REQ-263 TASK287 fresh actualSYSTEM composition coordinator; no production activa
 REQ-263 TASK288 actual ordinary token-close observation-fault boundary; no production change.
 
 REQ-263 TASK289 local positive composition retained-child closefault build; actualSYSTEM remains separate.
+
+REQ-263 TASK290 actual retained-child composition failure lifetime proof; no production activation.
 ## Design
 
 
@@ -1279784,6 +1279787,8 @@ REQ-263 TASK287 fresh actual SYSTEM existing-only InstalledRuntime component on 
 REQ-263 TASK288 close-uncertainty boundary for actual ordinary process/thread tokens, required but absent from installed_runtime_test. Fresh private QA instrumented copy replaces exactly one token-loop CloseHandle call with wrapper: actual original CloseHandle must succeed, then inject FALSE/ERROR_GEN_FAILURE31 once. Original product54/28 and accepted286/287 unchanged; no production API/seam or behavior change. Derived native test retains original fake-SID absence, no-files precondition, eight context cases/control-token/own-thread restore; only two token-owning refused owners change to assert unknown/native-notclosed/error31, unchanged business outcome/error, no-record/reopen refusal, counters unchanged and second close no extra native calls. Owners remain alive through original process exit; no token/PID adoption/retry or filesystem/service/network target. Exact source projections and formatting/imports before pinned isolated MSVC/SDK build and one bounded actual local test. This injects observation failure after real close, not actual OS close failure or positive SYSTEM parent-retention/recovery; those remain separate. Review/partial checkpoint/commit/push truthful scope, no fullREQ263/MB4 claim.
 
 REQ-263 TASK289 local build prerequisite for positive SYSTEM InstalledRuntime dependency-retention closefault. Preserve accepted287 positive and288 ordinary token boundary/current54/frozen product28. Fresh289 native15 plus builder/codec/models/two docs; exact286 positive baseline12 adapted namespace/version19 and additive256-byte fault tail yields full2936, still original image262144/upload1MiB/frame8192line-16384actor/15s-40s caps. Keep normal child and five existing-only cases unchanged; add second original native child after fixed producer/fivecases ready. Child opens actual InstalledRuntime, checks live expected binding, arms explicit QA Release close hook with original releaseID, delegates zero native closes and returns FALSE31. Composition must latch unknown, preserve admitted business outcome/error, suppress record/reopen/retry; Runtime/directory/image/token closure counters remainzero while original file HANDLE/ID staysvalid. Child retains entire owner and inherited directory through natural exit; parent verifies original process/thread/wholeJob empty and terminated0 before releasing its original child references or allowing owned fixed-store cleanup. Add complete120-byte child telemetry,24 diagnostic words, raw192-child SHA/length/reserved tail, separately flushed private raw file. Native actor/strict canonical codec/models validate every fixed fact and raw-file equality plus actual nonce checked only by native parent, never invented external nonce oracle. Exact current13 unmodified CPPs plus explicit instrumented Release derivative, all14 original product reference TUs/28 files frozen; never call obsolete51 guard. Pinned strict local build and negative models only in289; actual remote coordinator/run separately scoped next. No production caller/initializer/IPC/recovery/fullMB4 claim or oldUNKNOWN adoption.
+
+REQ-263 TASK290 actual retained-child SYSTEM composition close-uncertainty acceptance after committed289 local build59edebc. Fresh coordinator/models/two docs only, exact final task289-installed-close-fault-build.json/15QA/codec/2936proof/raw192, no native/product edits. Use admitted285 runtime34/source7/root55guards/outside baseline and original287 framed PS/memory-manifest transport, runner namespace289 plus explicit full2936/raw192 codec/readback only. Keep normal child/fivecase and independent faultchild natural originalprocess-thread-wholeJob/terminated0 gates; no-delegation false31 retains composition dependencies/no nativeclose retry, then only parent-owned cleanup after original retirement. Strict actor proof and independent fullraw/codec/event/accounting/pin validation. Original54pins/outer2Jobs/actor15s/outer40s/byte-image-upload/frame caps unchanged, no cross-lifetimePIDnonreuse assumption or external nonce semantic oracle. Local exact projections/negative models/PSparse/Ruff before one fresh actual finite monitored run or boundedUNKNOWN; no old failure adoption/cleanup/retry or production activation. Assess boundedREQ263 composition completion separately from trusted production caller/installer/initializer/IPC/durable recovery/fullVPN/MB4.
 ## Implementation Plan
 
 
@@ -1340036,3 +1340041,28 @@ Done Criteria:
 Planned Verification:
 - source-only: Frozen54/28/oldcohorts, instrumentation and full2936/raw192/security/framing negative models/Ruff/format.
 - fixture-only: Pinned local actual compiler/import/image/upload bounds; no remote run.
+
+### TASK-290: Verify actual retained-child SYSTEM composition fault
+Covers: REQ-263
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task290_system_installed_close_fault.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task290_system_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ-263 TASK290 actual retained-child SYSTEM composition close-uncertainty acceptance after committed289 local build59edebc. Fresh coordinator/models/two docs only, exact final task289-installed-close-fault-build.json/15QA/codec/2936proof/raw192, no native/product edits. Use admitted285 runtime34/source7/root55guards/outside baseline and original287 framed PS/memory-manifest transport, runner namespace289 plus explicit full2936/raw192 codec/readback only. Keep normal child/fivecase and independent faultchild natural originalprocess-thread-wholeJob/terminated0 gates; no-delegation false31 retains composition dependencies/no nativeclose retry, then only parent-owned cleanup after original retirement. Strict actor proof and independent fullraw/codec/event/accounting/pin validation. Original54pins/outer2Jobs/actor15s/outer40s/byte-image-upload/frame caps unchanged, no cross-lifetimePIDnonreuse assumption or external nonce semantic oracle. Local exact projections/negative models/PSparse/Ruff before one fresh actual finite monitored run or boundedUNKNOWN; no old failure adoption/cleanup/retry or production activation. Assess boundedREQ263 composition completion separately from trusted production caller/installer/initializer/IPC/durable recovery/fullVPN/MB4.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify executed287 framed/memory runner, accepted285 runtime/context and final289 native/codec/predicate gates.
+- Assumption Handling: Verify explicit no-delegation31 versus naturalOSfailure; original child identity/retirement rather than cross-lifetimePID uniqueness; nonce native-parent-only.
+- Scope Boundary: Verify two freshQA/two docs; frozen15/native54/reference28/images/oldUNKNOWN unchanged.
+- Real Path / Mock Policy: Test exact actual SYSTEM fixture after local models, not production caller/installer or installed96.
+- Regression Surface: Test full2936/raw192/diags/native Jobs/security/canonical frames; retain raw48 outer accounting and all54 onceclose pin ordering.
+- Security/Safety Notes: Verify actor15s-outer40s/original image-upload-frame-eventcaps; original faultprocess-thread-wholeJob empty/terminated0 before parentowned cleanup; no retries/adoption.
+- Shortcut Risk Check: Verify no product/native/image mutation, missing raw file or orphan graph accepted, no synthetic fixture as actual result.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract/actual original receipts/scope boundary. Obvious better alternative to build-only acceptance or unknown cleanup is one original run plus independent raw proof and poststate.
+Done Criteria:
+- Local source gates and one original actual run accepted or boundedUNKNOWN retained; review/checkpoint/commit/push truthful bounded scope, then advance existing MB4 requirements.
+Planned Verification:
+- source-only: Exact frozen/source/full2936/raw192/negative graph-order gates/PSparse/Ruff.
+- fixture-only: Actual normal/fivecase/faultchild/no-retry/retired originalJob-SCM-ownedcleanup-before54pins/55guard/outside or boundedUNKNOWN.
