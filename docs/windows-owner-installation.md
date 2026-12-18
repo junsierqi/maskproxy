@@ -5508,3 +5508,86 @@ validate inherited metadata rights and IDs/SDs, wait originalwriter-host EOS,
 then open owned deletion handles and emit per-call receipts without retry.
 Keep all originalfailure/UNKNOWN and build/source/model gates before actualrun.
 REQ267 recovery/concurrency/caller/fullMB4 remain open.
+
+
+## TASK321 isolated fault cleanup actor builds and refuses ordinary callers
+
+This explicitly scopes the next complete genuine-MSI fixture prerequisite to its
+cleanup owner first. Five private QA files compile the complete actor, shared
+original-handle access query/immutable DTO predicate and independent native
+policy probe. Native59 and all319/320/historical product and QA inputs stay exact;
+no product caller or installer is activated. Parent/client packaging and actual
+SYSTEM State-fault/cleanup remain separate next work, not replaced by this build.
+
+The complete heap owner exists before native outputs. Real no-thread-token and
+primary SYSTEM checks precede argument/foreign-handle access; an ordinary caller
+closes its known query token and returns5. The proposed parent must supply
+exactly eight distinct inheritable handles: original-host query/synchronize,
+private input/output pipes and separately acquired metadata-only ProgramFiles
+parent/ownerdir/State/imagedir/image references. The actor queries actual granted
+access and type, requiring exact masks and no protected-close flag; no mutable
+product writer, MSI or SCM context is transferred. The receiver-local five values
+inside the original128-byte capsule are validated as opaque DTO values and never
+used as actor HANDLEs.
+
+The private pipe must yield exactly640 bytes and original-writer EOF within5000ms;
+empty available bytes alone are insufficient. The actor checks the immutable
+fault facts, original parent/four object IDs, fixed image digest/size and full
+fixed QA service SID from native LookupAccountName while the creator remains
+live. Original metadata observations and native GetSecurityInfo descriptors
+must match commitments and unchanged product file-security predicates. The
+native allocation/result/free-attempt slots remain owned on any uncertainty;
+required-buffer output is never interpreted as success descriptor length.
+
+Original host PID/birth must match inherited host HANDLE, and own PID/birth must
+match the capsule. Only wait0/host exit0 within5000ms permits deletion. Metadata
+IDs/SDs are rechecked after host EOS, State size must be1, and deletion follows
+State/ownerdir/image/imagedir. Each fresh DELETE open is relative to the original
+held parent, verifies actual ID/SD before disposition, then known-once deletion
+and metadata closes precede relative native object-name-not-found2. An unexpected
+output is retained, never adopted/closed/retried to make the proof pass.
+
+The frozen32047-record journal/720-byte terminal is produced directly with
+per-call intent/result records. Delete-open result1 is an explicitly derived
+known-acquisition predicate over NTSTATUS/completion/information/handle, not a
+claimed native BOOL; absence MAXDWORD is the normalized sentinel only after
+STATUS_OBJECT_NAME_NOT_FOUND/no output/native mapping2, not a claimed raw
+NtCreateFile return. Raw status remains in the actor owner on failure.
+Disposition and CloseHandle records carry actual BOOL/error. A failed identity
+check emits its failed operation, then exits without a success terminal or retry.
+Other failures can leave only a strict prefix, which320 diagnoses as incomplete.
+Output-close success remains outside terminal authority: worker must observe
+actual EOF, original actor thread/process0 and whole owned Job retirement.
+Writer host EOS and actor Job emptiness remain different gates. No protected
+State content read, service operation, path fallback, repair or termination.
+
+Pinned MSVC14.36/SDK22621 C++20/staticCRT/W4WX, format/Ruff and old320 models pass.
+The initial build xz18dpex31420exit1 exposes C4389 signed comparison, preserved
+with EOF; explicit DWORD comparison fixes it without warning suppression.
+The first good local build clcfo2wz is preserved separately. Review then factors
+the exact native access query into the shared header and tests that original
+code on ordinary pinned files in final stage qfk3vwtw. Final ten commands all
+reach original EOF: nine exit0 and expected ordinary actor32936exit5/empty
+stdout-stderr. Three original policy processes36060/36472/6264 exit0; actual
+NtQueryObject returns0/56 bytes/granted0x120089, and each original input pin
+closes once before output. Ordinary vector files remain local; no State exists.
+Microsoft documents [the basic object information and granted-access field](https://learn.microsoft.com/en-us/windows/win32/api/winternl/nf-winternl-ntqueryobject);
+these scoped native observations add platform evidence, not a universal ABI claim.
+
+The independent Python320 decoder and native predicate agree on804 inputs:
+420 refusals and384 permitted/control vectors, including opaque metadata changes
+and unchanged zero-field controls. They are not804 negative tests and are not
+native ownership/SYSTEM authority. Three batches stay below262144 bytes, no
+image/frame/stream/event/time/Job cap increases. Actor169472 bytes SHA
+e0484d2ba5b291c69f36e8d3cdcde6ef9e5f9bb729f62d2af68f09ba91a12c1b.
+Raw local receipts and previous sources/build failures remain private/ignored.
+
+Acceptance covers source/build, actual ordinary refusal/access query and pure
+contract comparison only. Actual inherited handle admission, protected SD
+matching, host wait, deletion/47 journals/terminal, actor Job/SCM cleanup and
+full first-State fault remain unverified until producer integration and a
+separately gated genuine-MSI run. Same-agent review, no independent review claim.
+Next compose original294 fixed image/original creator/true MSI session,319 fault
+seam and this actor through640 binding and318 worker live-SCM ownership. Preserve
+all original UNKNOWN; do not demand another machine before observing a blocker.
+REQ267 concurrency/recovery/caller and fullMB4 remain open.

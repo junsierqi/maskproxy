@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 complete genuine MSI fault producer and cleanup actor build
-- Next gate: Protocol-layout component accepted; real fault producer/actor/cleanup unverified
+- Current focus: MB4 REQ267 genuineMSI fault producer/client package build
+- Next gate: Local actor build and ordinary refusal accepted; SYSTEM fault and cleanup unverified
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-320 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. SixprivateQA/two docs/all59-319 fixed. Newtest-only640 envelope keeps old128kernel5readonlycaps plus40faultfacts/4originalIDs-SDhashes/SvcSID-image metadata. Actor47journal40byte steps plus720terminal (2600total) in named4096 evidence profile, old96 unchanged/frame-stream-event caps preserved; perstep event instead fullstreamhex. OriginalMSI-session-SCMcreator stayparent, onlyreadonlymeta-host-pipes inherited and writerhostEOS distinctactorJob. Source/strictfact-SD-hash-order-partial-negative models/pinnednativeABIsizeof-offset probe beforefullproducer; no fakeSYSTEM/actualState-cleanup or fullREQ267 claim. | REQ-267 |
-| Implementer | Implemented TASK-320 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1474-20261218141747 PRE_EDIT_OK_ID continuous-hardening-preedit-r1474-20261218141826. SixprivateQA/two docs/new640fault envelope unchanged128kernel/40facts/original4objects-SDhashes-plusparent24/SvcSID-image metadata;47ordered40receipt+720terminal/new4096actor profile/old96 unchanged. Strictcomplete-vs-diagnostic codec/SD-hash-ID matching/nativeABI/localmodels. Pinned7commands0/native16272exit0EOF96bytes matches24layouts;56-452-88-47 plus74legacy negatives/2opaque variants separate. All59-319 fixed/no actualSYSTEM-MSI-State-cleanup proof. | REQ-267 |
-| Validator | Validated command/path TASK-320 REQ-267 source-only: versioned640-40-720/unchangedkernel128-host96/fivecaps/readonlymetadata-no mutableH-secret export/parentancestor identity24/ownership andeventbudget/frozen59-319/nativeformat-Ruff. fixture-only: stage limps0bo7originalcommands0EOF/pinnedW4WX-staticCRT and nativeABI16272exit0-empty stderr/96bytes/24exactsizeof-offsets. Synthetic56capsule452actor88descriptor47partial plus74legacy negatives;2opaque commitments-parent variants permitted separately, notnativeauth. Whole47successjournal+terminal2600 fits4096 whilehex5200 exceedsoneevent4096, requirepereventsplit. No actualSYSTEM-MSI-State-transfer-delete-closes/Jobs orSCM; producer andgatedactual stillneeded. | REQ-267 |
-| Reviewer | Reviewed TASK-320 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern exactnewprofile keeps legacyreadcaps andbounds; immutable40facts/originalIDs-SDs/ancestorID fillformer24reserved within640. Obvious better alternative to publicmutablegetters or untraceablepartialcleanup is typedoriginalbinding plus per-call intent/result and720terminal; actualnativeauthority remainsoutsidecodec. 47receipt2600budget/new4096 evidence materiallyneeded, old96notrelaxed, do not hexwhole5200 into4096event; ownactorJob notwriterEOS. NativeABI onlysizes/offsets andsyntheticSD-fields no SYSTEMproof. All59-319/failures intact; approve contractonly/fullparent-actor-build andrealStatefault/recovery/fullMB4 open. | REQ-267 |
+| Planner | Planned TASK-321 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Complete actor build is explicitly scoped prerequisite of fullMSI producer, fiveprivateQA/two docs/frozen59-320; nativeoutput owner first, primarySYSTEM/noThread then readonlyinherited nativeH checks/actualID-SD-serviceSID and640pipebinding; originalhost wait0exit0 before relativeDELETE/ID-SD/onceclose/absence/47journal+720terminal. Strictpurecodec versusPython320 and ordinarynonSYSTEM5/buildEOF only; no actualSYSTEM-fault-delete claim. Obvious alternative wholefixture deferred until cleanup owner review; parentclient and separatelygatedactual next. | REQ-267 |
+| Implementer | Implemented TASK-321 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1477-20261218144228 PRE_EDIT_OK_ID continuous-hardening-preedit-r1477-20261218144305. FiveprivateQA/twodocs/localbuild prerequisite/frozen59-320. Complete nativeactor primarySYSTEM/noThread beforeforeignH, eightreadonly-host-pipe inherit/exactaccess/nativeIDs-SDs/fullfixedserviceSID/640pipeEOF/originalhostEOS beforefreshrelativeDELETE-match-disposition-oncecloses-absence/47journal720terminal. PinnedW4WX/staticCRT/final10commands nine0/ordinary32936exit5EOF;804purevectors420refuse384permitted-controls;3actualoriginalfile accessquery0-56-0x120089/knownpinclose. C4389firstfailure preserved/fixedDWORD/v1goodbuild preserved/sharedqueryv2 evidence. No actualSYSTEM-fault-deletion-Job-SCM claim. | REQ-267 |
+| Validator | Validated command/path TASK-321 REQ-267 source-only: nativeoutputslots precede APIs/no destructor-retry/primarySYSTEM beforeargs/actualrights-type-inherit/distinct originalH/metadataID-SD/serviceSID/bindingEOFnotsimplyempty/hostwait0exit0beforedelete/fourrelativeoriginalID-SD admissions/oncecloses/nativeabsence mapping andderivedjournal predicates explicitlydocumented/47counts/terminal-outputcloseexternal/old59-320 exact/nativeformat-Ruff. fixture-only: final qfk3vwtw10originalcommandsEOF/nine0+ordinary32936exit5empty;W4WX-staticCRT build/actor169472;independent804purepredicates420reject384permitted-controls agreement, threeactualnativequeries return0-size56-grant0x120089 and3knowninputpincloses. PriorC4389build1 andv1good receipt preserved. No actualSYSTEM protected SD-hostwait-deletion or actorJob/SCM evidence. | REQ-267 |
+| Reviewer | Reviewed TASK-321 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to introducing an unknown fixedState beforecleanup review is complete isolated actorbuild first, then trueproducer. Actualoriginal-handle accessquery sharedwithactor andtestedordinary; exactwrite-free inheritance andno data/SCM/MSI/writerexport; capsule bits/UID-SID commitments notauthority withoutnativeadmission andoriginalhostEOS. Beforedelete gate, fourrelativeDELETE ID-SD/onceclose/absence and47journal order/720terminal source reviewed; delete-open/absence arederivedmarkers, actualBOOL records remainnative. No claimedrecovery/Job proof from code. Firstsignedwarning fixedwithoutdisable, initialfailure/v1good/source59-320 unchanged. Accept localbuild/refusal/purecontract component only; fullMSIparentclient/nativeSYSTEM actor andoriginalJob-SCM-before55pins remainnext/unverified. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -30563,5 +30563,158 @@ REQ267 recovery/concurrency/caller/fullMB4 remain open.
 ### 2026-12-18T14:34:00+00:00 - checkpoint
 
 - Detail: TASK320 fault evidence contract and native layout accepted: Versioned immutable fault binding/per-operation actor journal/terminal proof with independent strict codec and native layout evidence; verified: source-only: unchanged128kernel96host/fivecaps/new640-40-720/parentID/readonlyownership/no secrets/eventbudget/frozen59-319/format-Ruff. fixture-only:56-452-88-47+74legacy negatives/2opaque allowedvariants/pinned7commands0/nativeABI16272exit0EOF96bytes24layouts. No actualSYSTEM-MSI-State cleanup.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T14:42:20+00:00 - record-D
+
+- Detail: D-321-1: REQ267 prerequisite of complete genuine MSI first-State fault fixture: implement complete SYSTEM cleanup actor and strict immutable binding admission as one local-build component before parent/client integration. Five privateQA/two docs; native59/319/320 and all older inputs frozen. Actor owns complete heap graph before native output, primarySYSTEM/noThread before foreignH, only originalhost read/query/sync plus private input/output pipes and five separatelyacquired readonlymetadata; exact handle access/type/inherit/distinctness, original IDs and actual SD/nativepolicy commitments and independent fixedserviceSID. Read640 boundedbinding/knowninputclose; never use five targetreceiver-local kernelcap values asactorH. Originalhost wait0/exit0 then revalidate metadata IDs/SDs/State size1, fresh relative DELETE opens per State-ownerdir-image-imagedir only, match IDs/SDs before disposition, oncecloses and relative nativeabsence2, parentclose; 47ordered40byte native intent-result receipts plus720terminal, original96host proof and rawSD/IDs/capsulehash, <=4096. No data reads/SCM/MSI/product writer export/name adoption/retry/kill. Local pinned staticCRT W4WX build, ordinarynonSYSTEM refusal before args, independently Python320/native purecapsule negative agreement; no remote or actualSYSTEM/fault/deletion authority claimed. Scope refinement: full fixture is larger; compile/review this critical cleanup owner before adding producer, do not substitute sourcechecks for actualcleanup. Fullparent/client package and actualfault follow separately; REQ267/MB4 open.
+- Covers: REQ-267
+
+### 2026-12-18T14:42:25+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T14:42:27+00:00 - role-planner
+
+- Detail: Planned TASK-321 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Complete actor build is explicitly scoped prerequisite of fullMSI producer, fiveprivateQA/two docs/frozen59-320; nativeoutput owner first, primarySYSTEM/noThread then readonlyinherited nativeH checks/actualID-SD-serviceSID and640pipebinding; originalhost wait0exit0 before relativeDELETE/ID-SD/onceclose/absence/47journal+720terminal. Strictpurecodec versusPython320 and ordinarynonSYSTEM5/buildEOF only; no actualSYSTEM-fault-delete claim. Obvious alternative wholefixture deferred until cleanup owner review; parentclient and separatelygatedactual next.
+- Covers: REQ-267
+
+### 2026-12-18T14:42:28+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1477-20261218144228
+
+### 2026-12-18T14:42:30+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-321; ready_output=continuous-hardening-r1477-20261218144228
+
+### 2026-12-18T14:43:02+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1477-20261218144302 for TASK-321
+
+### 2026-12-18T14:43:04+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1477-20261218144304: agent owns TASK-321
+
+### 2026-12-18T14:43:05+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1477-20261218144305 for TASK-321
+
+### 2026-12-18T14:54:15+00:00 - record-D
+
+- Detail: D-321-2: ## TASK321 isolated fault cleanup actor builds and refuses ordinary callers
+
+This explicitly scopes the next complete genuine-MSI fixture prerequisite to its
+cleanup owner first. Five private QA files compile the complete actor, shared
+original-handle access query/immutable DTO predicate and independent native
+policy probe. Native59 and all319/320/historical product and QA inputs stay exact;
+no product caller or installer is activated. Parent/client packaging and actual
+SYSTEM State-fault/cleanup remain separate next work, not replaced by this build.
+
+The complete heap owner exists before native outputs. Real no-thread-token and
+primary SYSTEM checks precede argument/foreign-handle access; an ordinary caller
+closes its known query token and returns5. The proposed parent must supply
+exactly eight distinct inheritable handles: original-host query/synchronize,
+private input/output pipes and separately acquired metadata-only ProgramFiles
+parent/ownerdir/State/imagedir/image references. The actor queries actual granted
+access and type, requiring exact masks and no protected-close flag; no mutable
+product writer, MSI or SCM context is transferred. The receiver-local five values
+inside the original128-byte capsule are validated as opaque DTO values and never
+used as actor HANDLEs.
+
+The private pipe must yield exactly640 bytes and original-writer EOF within5000ms;
+empty available bytes alone are insufficient. The actor checks the immutable
+fault facts, original parent/four object IDs, fixed image digest/size and full
+fixed QA service SID from native LookupAccountName while the creator remains
+live. Original metadata observations and native GetSecurityInfo descriptors
+must match commitments and unchanged product file-security predicates. The
+native allocation/result/free-attempt slots remain owned on any uncertainty;
+required-buffer output is never interpreted as success descriptor length.
+
+Original host PID/birth must match inherited host HANDLE, and own PID/birth must
+match the capsule. Only wait0/host exit0 within5000ms permits deletion. Metadata
+IDs/SDs are rechecked after host EOS, State size must be1, and deletion follows
+State/ownerdir/image/imagedir. Each fresh DELETE open is relative to the original
+held parent, verifies actual ID/SD before disposition, then known-once deletion
+and metadata closes precede relative native object-name-not-found2. An unexpected
+output is retained, never adopted/closed/retried to make the proof pass.
+
+The frozen32047-record journal/720-byte terminal is produced directly with
+per-call intent/result records. Delete-open result1 is an explicitly derived
+known-acquisition predicate over NTSTATUS/completion/information/handle, not a
+claimed native BOOL; absence MAXDWORD is the normalized sentinel only after
+STATUS_OBJECT_NAME_NOT_FOUND/no output/native mapping2, not a claimed raw
+NtCreateFile return. Raw status remains in the actor owner on failure.
+Disposition and CloseHandle records carry actual BOOL/error. A failed identity
+check emits its failed operation, then exits without a success terminal or retry.
+Other failures can leave only a strict prefix, which320 diagnoses as incomplete.
+Output-close success remains outside terminal authority: worker must observe
+actual EOF, original actor thread/process0 and whole owned Job retirement.
+Writer host EOS and actor Job emptiness remain different gates. No protected
+State content read, service operation, path fallback, repair or termination.
+
+Pinned MSVC14.36/SDK22621 C++20/staticCRT/W4WX, format/Ruff and old320 models pass.
+The initial build xz18dpex31420exit1 exposes C4389 signed comparison, preserved
+with EOF; explicit DWORD comparison fixes it without warning suppression.
+The first good local build clcfo2wz is preserved separately. Review then factors
+the exact native access query into the shared header and tests that original
+code on ordinary pinned files in final stage qfk3vwtw. Final ten commands all
+reach original EOF: nine exit0 and expected ordinary actor32936exit5/empty
+stdout-stderr. Three original policy processes36060/36472/6264 exit0; actual
+NtQueryObject returns0/56 bytes/granted0x120089, and each original input pin
+closes once before output. Ordinary vector files remain local; no State exists.
+Microsoft documents [the basic object information and granted-access field](https://learn.microsoft.com/en-us/windows/win32/api/winternl/nf-winternl-ntqueryobject);
+these scoped native observations add platform evidence, not a universal ABI claim.
+
+The independent Python320 decoder and native predicate agree on804 inputs:
+420 refusals and384 permitted/control vectors, including opaque metadata changes
+and unchanged zero-field controls. They are not804 negative tests and are not
+native ownership/SYSTEM authority. Three batches stay below262144 bytes, no
+image/frame/stream/event/time/Job cap increases. Actor169472 bytes SHA
+e0484d2ba5b291c69f36e8d3cdcde6ef9e5f9bb729f62d2af68f09ba91a12c1b.
+Raw local receipts and previous sources/build failures remain private/ignored.
+
+Acceptance covers source/build, actual ordinary refusal/access query and pure
+contract comparison only. Actual inherited handle admission, protected SD
+matching, host wait, deletion/47 journals/terminal, actor Job/SCM cleanup and
+full first-State fault remain unverified until producer integration and a
+separately gated genuine-MSI run. Same-agent review, no independent review claim.
+Next compose original294 fixed image/original creator/true MSI session,319 fault
+seam and this actor through640 binding and318 worker live-SCM ownership. Preserve
+all original UNKNOWN; do not demand another machine before observing a blocker.
+REQ267 concurrency/recovery/caller and fullMB4 remain open.
+- Covers: REQ-267
+
+### 2026-12-18T14:54:16+00:00 - role-implementer
+
+- Detail: Implemented TASK-321 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1477-20261218144228 PRE_EDIT_OK_ID continuous-hardening-preedit-r1477-20261218144305. FiveprivateQA/twodocs/localbuild prerequisite/frozen59-320. Complete nativeactor primarySYSTEM/noThread beforeforeignH, eightreadonly-host-pipe inherit/exactaccess/nativeIDs-SDs/fullfixedserviceSID/640pipeEOF/originalhostEOS beforefreshrelativeDELETE-match-disposition-oncecloses-absence/47journal720terminal. PinnedW4WX/staticCRT/final10commands nine0/ordinary32936exit5EOF;804purevectors420refuse384permitted-controls;3actualoriginalfile accessquery0-56-0x120089/knownpinclose. C4389firstfailure preserved/fixedDWORD/v1goodbuild preserved/sharedqueryv2 evidence. No actualSYSTEM-fault-deletion-Job-SCM claim.
+- Covers: REQ-267
+
+### 2026-12-18T14:54:17+00:00 - role-validator
+
+- Detail: Validated command/path TASK-321 REQ-267 source-only: nativeoutputslots precede APIs/no destructor-retry/primarySYSTEM beforeargs/actualrights-type-inherit/distinct originalH/metadataID-SD/serviceSID/bindingEOFnotsimplyempty/hostwait0exit0beforedelete/fourrelativeoriginalID-SD admissions/oncecloses/nativeabsence mapping andderivedjournal predicates explicitlydocumented/47counts/terminal-outputcloseexternal/old59-320 exact/nativeformat-Ruff. fixture-only: final qfk3vwtw10originalcommandsEOF/nine0+ordinary32936exit5empty;W4WX-staticCRT build/actor169472;independent804purepredicates420reject384permitted-controls agreement, threeactualnativequeries return0-size56-grant0x120089 and3knowninputpincloses. PriorC4389build1 andv1good receipt preserved. No actualSYSTEM protected SD-hostwait-deletion or actorJob/SCM evidence.
+- Covers: REQ-267
+
+### 2026-12-18T14:54:17+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-321 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to introducing an unknown fixedState beforecleanup review is complete isolated actorbuild first, then trueproducer. Actualoriginal-handle accessquery sharedwithactor andtestedordinary; exactwrite-free inheritance andno data/SCM/MSI/writerexport; capsule bits/UID-SID commitments notauthority withoutnativeadmission andoriginalhostEOS. Beforedelete gate, fourrelativeDELETE ID-SD/onceclose/absence and47journal order/720terminal source reviewed; delete-open/absence arederivedmarkers, actualBOOL records remainnative. No claimedrecovery/Job proof from code. Firstsignedwarning fixedwithoutdisable, initialfailure/v1good/source59-320 unchanged. Accept localbuild/refusal/purecontract component only; fullMSIparentclient/nativeSYSTEM actor andoriginalJob-SCM-before55pins remainnext/unverified.
+- Covers: REQ-267
+
+## TASK321 isolated cleanup actor local build and ordinary refusal (gate: pass)
+
+- Timestamp: 2026-12-18T14:54:18+00:00
+- Delivered: Complete private cleanup actor source and strict nativeaccess/immutablebinding predicate, independentlychecked localbuild/refusal component before genuineMSIproducer
+- Verified: source-only: exact59-320/ownedoutput slots/readonly-H-ID-SD/SvcSID/640EOF/hostEOS-before-delete/47journal720terminal/failure-no retry/nativeformat-Ruff. fixture-only: final10originalcommands nine0+ordinary32936exit5EOF;3nativequeries0-56-0x120089/knownpinclose;804purevectors420reject384permitted-control/independentPython-native agreement. No actualSYSTEM State or deletion/Job-SCM.
+- Next: Commit/push321 then TASK322 build genuineMSI first-State-fault parent/client package integrating frozen319 instrumentedTU/fault31 and320640binding with321completeSYSTEMactor; original294 fixedProgramFiles imageabc3/exclusiveoriginalSvc creator borrowed sameMSI-actionthread, completeheapowner beforeoutputs; actualnoRecord-write_unknown-blockedclose-no dependencycloses/reentry1247-facts tapIDS/SD compare toseparate readonlymetadata andPFancestor. Reuse312-nativefivecaps readreceiver transfer/318 liveSCM lifetime, exact8actorH list/strictJobactive1/noKill/DETACHED/preassign/ACKthenResume; transmit640MSI marker/newclient buffer andreadonlypipe samebytes. Buildsource/negativeinvalidMSI andordinaryrefusals first, separatelygate actualremote fault. Newnamed4096actor evidence profile/perreceipt event split preservingold96/eventcaps; outeroriginalactor-process-thread-wholeJob/SCMabsence before55pins/current305restore. Keepfailedstages/oldUNKNOWN/noanothermachinewithoutblocker; REQ267 fullMB4 open.
+- Covers: REQ-267
+
+### Verification - TASK321 isolated cleanup actor local build and ordinary refusal (gate: pass)
+
+- Timestamp: 2026-12-18T14:54:18+00:00
+- Verified: source-only: exact59-320/ownedoutput slots/readonly-H-ID-SD/SvcSID/640EOF/hostEOS-before-delete/47journal720terminal/failure-no retry/nativeformat-Ruff. fixture-only: final10originalcommands nine0+ordinary32936exit5EOF;3nativequeries0-56-0x120089/knownpinclose;804purevectors420reject384permitted-control/independentPython-native agreement. No actualSYSTEM State or deletion/Job-SCM.
+- Covers: REQ-267
+
+### 2026-12-18T14:54:19+00:00 - checkpoint
+
+- Detail: TASK321 isolated cleanup actor local build and ordinary refusal: Complete private cleanup actor source and strict nativeaccess/immutablebinding predicate, independentlychecked localbuild/refusal component before genuineMSIproducer; verified: source-only: exact59-320/ownedoutput slots/readonly-H-ID-SD/SvcSID/640EOF/hostEOS-before-delete/47journal720terminal/failure-no retry/nativeformat-Ruff. fixture-only: final10originalcommands nine0+ordinary32936exit5EOF;3nativequeries0-56-0x120089/knownpinclose;804purevectors420reject384permitted-control/independentPython-native agreement. No actualSYSTEM State or deletion/Job-SCM.; gate: pass
 - Covers: REQ-267
 

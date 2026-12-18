@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T14:34:00+00:00",
+  "updated_at_utc": "2026-12-18T14:54:19+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1474-20261218141747",
-  "exploration_output_plan_revision": 1474,
-  "exploration_output_at_utc": "2026-12-18T14:17:47+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1477-20261218144228",
+  "exploration_output_plan_revision": 1477,
+  "exploration_output_at_utc": "2026-12-18T14:42:28+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1474-20261218141747",
-  "ready_task_output_plan_revision": 1474,
-  "ready_task_output_at_utc": "2026-12-18T14:17:47+00:00",
-  "current_focus": "MB4 REQ267 complete genuine MSI fault producer and cleanup actor build",
-  "next_gate": "Protocol-layout component accepted; real fault producer/actor/cleanup unverified",
+  "ready_task_output_id": "continuous-hardening-r1477-20261218144228",
+  "ready_task_output_plan_revision": 1477,
+  "ready_task_output_at_utc": "2026-12-18T14:42:28+00:00",
+  "current_focus": "MB4 REQ267 genuineMSI fault producer/client package build",
+  "next_gate": "Local actor build and ordinary refusal accepted; SYSTEM fault and cleanup unverified",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3849,6 +3849,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK321 isolated cleanup actor local build and ordinary refusal",
+      "timestamp_utc": "2026-12-18T14:54:18+00:00",
+      "event_sequence": 5408,
+      "delivered": "Complete private cleanup actor source and strict nativeaccess/immutablebinding predicate, independentlychecked localbuild/refusal component before genuineMSIproducer",
+      "verified": "source-only: exact59-320/ownedoutput slots/readonly-H-ID-SD/SvcSID/640EOF/hostEOS-before-delete/47journal720terminal/failure-no retry/nativeformat-Ruff. fixture-only: final10originalcommands nine0+ordinary32936exit5EOF;3nativequeries0-56-0x120089/knownpinclose;804purevectors420reject384permitted-control/independentPython-native agreement. No actualSYSTEM State or deletion/Job-SCM.",
+      "next": "Commit/push321 then TASK322 build genuineMSI first-State-fault parent/client package integrating frozen319 instrumentedTU/fault31 and320640binding with321completeSYSTEMactor; original294 fixedProgramFiles imageabc3/exclusiveoriginalSvc creator borrowed sameMSI-actionthread, completeheapowner beforeoutputs; actualnoRecord-write_unknown-blockedclose-no dependencycloses/reentry1247-facts tapIDS/SD compare toseparate readonlymetadata andPFancestor. Reuse312-nativefivecaps readreceiver transfer/318 liveSCM lifetime, exact8actorH list/strictJobactive1/noKill/DETACHED/preassign/ACKthenResume; transmit640MSI marker/newclient buffer andreadonlypipe samebytes. Buildsource/negativeinvalidMSI andordinaryrefusals first, separatelygate actualremote fault. Newnamed4096actor evidence profile/perreceipt event split preservingold96/eventcaps; outeroriginalactor-process-thread-wholeJob/SCMabsence before55pins/current305restore. Keepfailedstages/oldUNKNOWN/noanothermachinewithoutblocker; REQ267 fullMB4 open.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5717,8 +5729,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1474,
-  "event_sequence": 5396,
+  "plan_revision": 1477,
+  "event_sequence": 5409,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -10095,6 +10107,16 @@
           "REQ-267"
         ],
         "plan_revision": 1474
+      },
+      {
+        "timestamp_utc": "2026-12-18T14:42:27+00:00",
+        "event_sequence": 5398,
+        "role": "planner",
+        "evidence": "Planned TASK-321 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Complete actor build is explicitly scoped prerequisite of fullMSI producer, fiveprivateQA/two docs/frozen59-320; nativeoutput owner first, primarySYSTEM/noThread then readonlyinherited nativeH checks/actualID-SD-serviceSID and640pipebinding; originalhost wait0exit0 before relativeDELETE/ID-SD/onceclose/absence/47journal+720terminal. Strictpurecodec versusPython320 and ordinarynonSYSTEM5/buildEOF only; no actualSYSTEM-fault-delete claim. Obvious alternative wholefixture deferred until cleanup owner review; parentclient and separatelygatedactual next.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1477
       }
     ],
     "implementer": [
@@ -13550,6 +13572,16 @@
           "REQ-267"
         ],
         "plan_revision": 1474
+      },
+      {
+        "timestamp_utc": "2026-12-18T14:54:16+00:00",
+        "event_sequence": 5405,
+        "role": "implementer",
+        "evidence": "Implemented TASK-321 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1477-20261218144228 PRE_EDIT_OK_ID continuous-hardening-preedit-r1477-20261218144305. FiveprivateQA/twodocs/localbuild prerequisite/frozen59-320. Complete nativeactor primarySYSTEM/noThread beforeforeignH, eightreadonly-host-pipe inherit/exactaccess/nativeIDs-SDs/fullfixedserviceSID/640pipeEOF/originalhostEOS beforefreshrelativeDELETE-match-disposition-oncecloses-absence/47journal720terminal. PinnedW4WX/staticCRT/final10commands nine0/ordinary32936exit5EOF;804purevectors420refuse384permitted-controls;3actualoriginalfile accessquery0-56-0x120089/knownpinclose. C4389firstfailure preserved/fixedDWORD/v1goodbuild preserved/sharedqueryv2 evidence. No actualSYSTEM-fault-deletion-Job-SCM claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1477
       }
     ],
     "validator": [
@@ -16794,6 +16826,16 @@
           "REQ-267"
         ],
         "plan_revision": 1474
+      },
+      {
+        "timestamp_utc": "2026-12-18T14:54:16+00:00",
+        "event_sequence": 5406,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-321 REQ-267 source-only: nativeoutputslots precede APIs/no destructor-retry/primarySYSTEM beforeargs/actualrights-type-inherit/distinct originalH/metadataID-SD/serviceSID/bindingEOFnotsimplyempty/hostwait0exit0beforedelete/fourrelativeoriginalID-SD admissions/oncecloses/nativeabsence mapping andderivedjournal predicates explicitlydocumented/47counts/terminal-outputcloseexternal/old59-320 exact/nativeformat-Ruff. fixture-only: final qfk3vwtw10originalcommandsEOF/nine0+ordinary32936exit5empty;W4WX-staticCRT build/actor169472;independent804purepredicates420reject384permitted-controls agreement, threeactualnativequeries return0-size56-grant0x120089 and3knowninputpincloses. PriorC4389build1 andv1good receipt preserved. No actualSYSTEM protected SD-hostwait-deletion or actorJob/SCM evidence.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1477
       }
     ],
     "reviewer": [
@@ -20028,6 +20070,16 @@
           "REQ-267"
         ],
         "plan_revision": 1474
+      },
+      {
+        "timestamp_utc": "2026-12-18T14:54:17+00:00",
+        "event_sequence": 5407,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-321 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to introducing an unknown fixedState beforecleanup review is complete isolated actorbuild first, then trueproducer. Actualoriginal-handle accessquery sharedwithactor andtestedordinary; exactwrite-free inheritance andno data/SCM/MSI/writerexport; capsule bits/UID-SID commitments notauthority withoutnativeadmission andoriginalhostEOS. Beforedelete gate, fourrelativeDELETE ID-SD/onceclose/absence and47journal order/720terminal source reviewed; delete-open/absence arederivedmarkers, actualBOOL records remainnative. No claimedrecovery/Job proof from code. Firstsignedwarning fixedwithoutdisable, initialfailure/v1good/source59-320 unchanged. Accept localbuild/refusal/purecontract component only; fullMSIparentclient/nativeSYSTEM actor andoriginalJob-SCM-before55pins remainnext/unverified.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1477
       }
     ],
     "closer": []
@@ -20035,22 +20087,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5386,
+  "exploration_output_event_sequence": 5399,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5387,
+  "ready_task_output_event_sequence": 5400,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1415-20261218093634",
-      "timestamp_utc": "2026-12-18T09:36:34+00:00",
-      "plan_revision": 1415,
-      "event_sequence": 5143,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-302"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1418-20261218100805",
       "timestamp_utc": "2026-12-18T10:08:05+00:00",
@@ -20259,15 +20300,26 @@
         "TASK-320"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1477-20261218144228",
+      "timestamp_utc": "2026-12-18T14:42:28+00:00",
+      "plan_revision": 1477,
+      "event_sequence": 5400,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-321"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-320",
-  "current_task_entered_at_utc": "2026-12-18T14:17:50+00:00",
-  "current_task_event_sequence": 5388,
-  "current_task_ready_output_id": "continuous-hardening-r1474-20261218141747",
+  "current_task_id": "TASK-321",
+  "current_task_entered_at_utc": "2026-12-18T14:42:30+00:00",
+  "current_task_event_sequence": 5401,
+  "current_task_ready_output_id": "continuous-hardening-r1477-20261218144228",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-18T14:34:00+00:00",
-  "current_task_closure_event_sequence": 5396,
+  "current_task_closed_at_utc": "2026-12-18T14:54:19+00:00",
+  "current_task_closure_event_sequence": 5409,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -23508,27 +23560,36 @@
       "event_sequence": 5396,
       "entry_event_sequence": 5388,
       "ready_task_output_id": "continuous-hardening-r1474-20261218141747"
+    },
+    {
+      "task_id": "TASK-321",
+      "status": "verified",
+      "reason": "checkpoint TASK321 isolated cleanup actor local build and ordinary refusal: Complete private cleanup actor source and strict nativeaccess/immutablebinding predicate, independentlychecked localbuild/refusal component before genuineMSIproducer",
+      "next": "Commit/push321 then TASK322 build genuineMSI first-State-fault parent/client package integrating frozen319 instrumentedTU/fault31 and320640binding with321completeSYSTEMactor; original294 fixedProgramFiles imageabc3/exclusiveoriginalSvc creator borrowed sameMSI-actionthread, completeheapowner beforeoutputs; actualnoRecord-write_unknown-blockedclose-no dependencycloses/reentry1247-facts tapIDS/SD compare toseparate readonlymetadata andPFancestor. Reuse312-nativefivecaps readreceiver transfer/318 liveSCM lifetime, exact8actorH list/strictJobactive1/noKill/DETACHED/preassign/ACKthenResume; transmit640MSI marker/newclient buffer andreadonlypipe samebytes. Buildsource/negativeinvalidMSI andordinaryrefusals first, separatelygate actualremote fault. Newnamed4096actor evidence profile/perreceipt event split preservingold96/eventcaps; outeroriginalactor-process-thread-wholeJob/SCMabsence before55pins/current305restore. Keepfailedstages/oldUNKNOWN/noanothermachinewithoutblocker; REQ267 fullMB4 open.",
+      "timestamp_utc": "2026-12-18T14:54:19+00:00",
+      "event_sequence": 5409,
+      "entry_event_sequence": 5401,
+      "ready_task_output_id": "continuous-hardening-r1477-20261218144228"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1474-20261218141826",
-  "pre_edit_plan_revision": 1474,
-  "pre_edit_at_utc": "2026-12-18T14:18:26+00:00",
-  "pre_edit_event_sequence": 5391,
-  "pre_edit_task_id": "TASK-320",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1477-20261218144305",
+  "pre_edit_plan_revision": 1477,
+  "pre_edit_at_utc": "2026-12-18T14:43:05+00:00",
+  "pre_edit_event_sequence": 5404,
+  "pre_edit_task_id": "TASK-321",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task320-state-wire.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task320-layout-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task320-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task320_state_codec.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task320_state_models.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task320_state_build.py",
+    ".idea-to-code/continuous-hardening/artifacts/task321-state-actor.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task321-actor-policy.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task321-policy-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task321-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task321_actor_build.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1474-20261218141747",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1474-20261218141747",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1477-20261218144228",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1477-20261218144228",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -33894,6 +33955,26 @@
       "plan_revision": 1474,
       "event_sequence": 5391,
       "at_utc": "2026-12-18T14:18:26+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1477-20261218144305",
+      "task_id": "TASK-321",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task321-state-actor.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task321-actor-policy.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task321-policy-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task321-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task321_actor_build.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1477-20261218144228",
+      "exploration_output_id": "continuous-hardening-explore-r1477-20261218144228",
+      "visible_output_id": "continuous-hardening-visible-r1477-20261218144302",
+      "plan_revision": 1477,
+      "event_sequence": 5404,
+      "at_utc": "2026-12-18T14:43:05+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -43752,6 +43833,25 @@
       "exploration_output_id": "continuous-hardening-explore-r1474-20261218141747",
       "event_sequence": 5390,
       "acquired_at_utc": "2026-12-18T14:18:24+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1477-20261218144304",
+      "owner": "agent",
+      "task_id": "TASK-321",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task321-state-actor.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task321-actor-policy.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task321-policy-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task321-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task321_actor_build.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1477,
+      "ready_task_output_id": "continuous-hardening-r1477-20261218144228",
+      "exploration_output_id": "continuous-hardening-explore-r1477-20261218144228",
+      "event_sequence": 5403,
+      "acquired_at_utc": "2026-12-18T14:43:04+00:00"
     }
   ],
   "delegation_records": [
@@ -46925,7 +47025,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1474-20261218141823",
+  "visible_output_id": "continuous-hardening-visible-r1477-20261218144302",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -52036,6 +52136,20 @@
       "at_utc": "2026-12-18T14:18:23+00:00",
       "assistant_body_sha256": "31fec2ebab534d70208b95bb713d9c3e1c82d337bd79bd78f5d250a886577077",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1477-20261218144302",
+      "task_id": "TASK-321",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1477-20261218144228",
+      "exploration_output_id": "continuous-hardening-explore-r1477-20261218144228",
+      "plan_revision": 1477,
+      "event_sequence": 5402,
+      "at_utc": "2026-12-18T14:43:02+00:00",
+      "assistant_body_sha256": "f136755c173393f20519313f6dfc0fa6843deb4d94f26b1adab9573899023945",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -52343,9 +52457,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T14:17:44+00:00",
-  "master_backlog_plan_revision": 1474,
-  "master_backlog_event_sequence": 5384,
+  "master_backlog_synced_at_utc": "2026-12-18T14:42:25+00:00",
+  "master_backlog_plan_revision": 1477,
+  "master_backlog_event_sequence": 5397,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -57286,6 +57400,28 @@
         "REQ-267"
       ],
       "plan_revision": 1474
+    },
+    {
+      "timestamp_utc": "2026-12-18T14:42:20+00:00",
+      "id": "D-321-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ267 prerequisite of complete genuine MSI first-State fault fixture: implement complete SYSTEM cleanup actor and strict immutable binding admission as one local-build component before parent/client integration. Five privateQA/two docs; native59/319/320 and all older inputs frozen. Actor owns complete heap graph before native output, primarySYSTEM/noThread before foreignH, only originalhost read/query/sync plus private input/output pipes and five separatelyacquired readonlymetadata; exact handle access/type/inherit/distinctness, original IDs and actual SD/nativepolicy commitments and independent fixedserviceSID. Read640 boundedbinding/knowninputclose; never use five targetreceiver-local kernelcap values asactorH. Originalhost wait0/exit0 then revalidate metadata IDs/SDs/State size1, fresh relative DELETE opens per State-ownerdir-image-imagedir only, match IDs/SDs before disposition, oncecloses and relative nativeabsence2, parentclose; 47ordered40byte native intent-result receipts plus720terminal, original96host proof and rawSD/IDs/capsulehash, <=4096. No data reads/SCM/MSI/product writer export/name adoption/retry/kill. Local pinned staticCRT W4WX build, ordinarynonSYSTEM refusal before args, independently Python320/native purecapsule negative agreement; no remote or actualSYSTEM/fault/deletion authority claimed. Scope refinement: full fixture is larger; compile/review this critical cleanup owner before adding producer, do not substitute sourcechecks for actualcleanup. Fullparent/client package and actualfault follow separately; REQ267/MB4 open.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1474
+    },
+    {
+      "timestamp_utc": "2026-12-18T14:54:15+00:00",
+      "id": "D-321-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK321 isolated fault cleanup actor builds and refuses ordinary callers\n\nThis explicitly scopes the next complete genuine-MSI fixture prerequisite to its\ncleanup owner first. Five private QA files compile the complete actor, shared\noriginal-handle access query/immutable DTO predicate and independent native\npolicy probe. Native59 and all319/320/historical product and QA inputs stay exact;\nno product caller or installer is activated. Parent/client packaging and actual\nSYSTEM State-fault/cleanup remain separate next work, not replaced by this build.\n\nThe complete heap owner exists before native outputs. Real no-thread-token and\nprimary SYSTEM checks precede argument/foreign-handle access; an ordinary caller\ncloses its known query token and returns5. The proposed parent must supply\nexactly eight distinct inheritable handles: original-host query/synchronize,\nprivate input/output pipes and separately acquired metadata-only ProgramFiles\nparent/ownerdir/State/imagedir/image references. The actor queries actual granted\naccess and type, requiring exact masks and no protected-close flag; no mutable\nproduct writer, MSI or SCM context is transferred. The receiver-local five values\ninside the original128-byte capsule are validated as opaque DTO values and never\nused as actor HANDLEs.\n\nThe private pipe must yield exactly640 bytes and original-writer EOF within5000ms;\nempty available bytes alone are insufficient. The actor checks the immutable\nfault facts, original parent/four object IDs, fixed image digest/size and full\nfixed QA service SID from native LookupAccountName while the creator remains\nlive. Original metadata observations and native GetSecurityInfo descriptors\nmust match commitments and unchanged product file-security predicates. The\nnative allocation/result/free-attempt slots remain owned on any uncertainty;\nrequired-buffer output is never interpreted as success descriptor length.\n\nOriginal host PID/birth must match inherited host HANDLE, and own PID/birth must\nmatch the capsule. Only wait0/host exit0 within5000ms permits deletion. Metadata\nIDs/SDs are rechecked after host EOS, State size must be1, and deletion follows\nState/ownerdir/image/imagedir. Each fresh DELETE open is relative to the original\nheld parent, verifies actual ID/SD before disposition, then known-once deletion\nand metadata closes precede relative native object-name-not-found2. An unexpected\noutput is retained, never adopted/closed/retried to make the proof pass.\n\nThe frozen32047-record journal/720-byte terminal is produced directly with\nper-call intent/result records. Delete-open result1 is an explicitly derived\nknown-acquisition predicate over NTSTATUS/completion/information/handle, not a\nclaimed native BOOL; absence MAXDWORD is the normalized sentinel only after\nSTATUS_OBJECT_NAME_NOT_FOUND/no output/native mapping2, not a claimed raw\nNtCreateFile return. Raw status remains in the actor owner on failure.\nDisposition and CloseHandle records carry actual BOOL/error. A failed identity\ncheck emits its failed operation, then exits without a success terminal or retry.\nOther failures can leave only a strict prefix, which320 diagnoses as incomplete.\nOutput-close success remains outside terminal authority: worker must observe\nactual EOF, original actor thread/process0 and whole owned Job retirement.\nWriter host EOS and actor Job emptiness remain different gates. No protected\nState content read, service operation, path fallback, repair or termination.\n\nPinned MSVC14.36/SDK22621 C++20/staticCRT/W4WX, format/Ruff and old320 models pass.\nThe initial build xz18dpex31420exit1 exposes C4389 signed comparison, preserved\nwith EOF; explicit DWORD comparison fixes it without warning suppression.\nThe first good local build clcfo2wz is preserved separately. Review then factors\nthe exact native access query into the shared header and tests that original\ncode on ordinary pinned files in final stage qfk3vwtw. Final ten commands all\nreach original EOF: nine exit0 and expected ordinary actor32936exit5/empty\nstdout-stderr. Three original policy processes36060/36472/6264 exit0; actual\nNtQueryObject returns0/56 bytes/granted0x120089, and each original input pin\ncloses once before output. Ordinary vector files remain local; no State exists.\nMicrosoft documents [the basic object information and granted-access field](https://learn.microsoft.com/en-us/windows/win32/api/winternl/nf-winternl-ntqueryobject);\nthese scoped native observations add platform evidence, not a universal ABI claim.\n\nThe independent Python320 decoder and native predicate agree on804 inputs:\n420 refusals and384 permitted/control vectors, including opaque metadata changes\nand unchanged zero-field controls. They are not804 negative tests and are not\nnative ownership/SYSTEM authority. Three batches stay below262144 bytes, no\nimage/frame/stream/event/time/Job cap increases. Actor169472 bytes SHA\ne0484d2ba5b291c69f36e8d3cdcde6ef9e5f9bb729f62d2af68f09ba91a12c1b.\nRaw local receipts and previous sources/build failures remain private/ignored.\n\nAcceptance covers source/build, actual ordinary refusal/access query and pure\ncontract comparison only. Actual inherited handle admission, protected SD\nmatching, host wait, deletion/47 journals/terminal, actor Job/SCM cleanup and\nfull first-State fault remain unverified until producer integration and a\nseparately gated genuine-MSI run. Same-agent review, no independent review claim.\nNext compose original294 fixed image/original creator/true MSI session,319 fault\nseam and this actor through640 binding and318 worker live-SCM ownership. Preserve\nall original UNKNOWN; do not demand another machine before observing a blocker.\nREQ267 concurrency/recovery/caller and fullMB4 remain open.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1477
     }
   ],
   "pending_plan_update_sections": [],
@@ -57823,8 +57959,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "7d4aa1c72af7fe06394b645357c2bc15123aa91fc2018354bbbcc77d44e93b33",
-  "ready_task_output_plan_fingerprint": "7d4aa1c72af7fe06394b645357c2bc15123aa91fc2018354bbbcc77d44e93b33",
+  "exploration_output_plan_fingerprint": "150164fae7f189d0088231a2cb06537449d9d346b40a99bee0c5da6bd94ad315",
+  "ready_task_output_plan_fingerprint": "150164fae7f189d0088231a2cb06537449d9d346b40a99bee0c5da6bd94ad315",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

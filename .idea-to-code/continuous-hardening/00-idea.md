@@ -1278431,6 +1278431,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278483,29 +1278484,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger:319 originalmetadata/onebyte seam passes; completeMSI fault needs immutableoriginal provenance and per-cleanup-call failure receipts.
+- Trigger:320 bounded evidence contract ready; full fixture must implement native cleanup ownership before new unknown State writes.
 - Constraints:
-  - Six privateQA/two docs/frozen59-319; localABI/protocol models only, no actual cleanup or SYSTEM.
+  - Five privateQA/two docs only; frozen59-320; no remote or privileged execution this node.
 - Planned Scope:
-  - Required Now: Exactfault envelope/actorjournal/terminalproof and independentcodec/nativeABI layout.
-  - Deferred: Fullparent-client-actor packagebuild/actualSYSTEM Statefault/recovery/fullMB4.
-  - What READY Will Cover: Versionedtest-only contract, puremodels/native layout evidence, not nativeauthority or cleanup acceptance.
+  - Required Now: Complete SYSTEM actor source, strict metadata and immutablebinding admission, pinned localbuild and ordinaryrefusal/puremodel comparison.
+  - Deferred: Parent/client genuineMSI composition, actualSYSTEM protected fault/cleanup/recovery/fullMB4.
+  - What READY Will Cover: Actor source/build/purecontract and ordinaryrefusal evidence only.
 - Options Considered:
-  - Reuse old96byte helper proof unchanged for richercleanup: rejected, cannot carry originalSD-ID/fault/operation evidence.
-  - Expose mutableproduct handles or newgetter: rejected; violates currentprivateowner.
-  - Newfixedenvelope with unchangedkernel128 plus boundedactorjournal andfinalproof: chosen.
+  - Whole MSI producer and actor in one step: defer; nativecleanup owner deserves review before producing unknown fixed State.
+  - Cleanup by names or productmutable getters: rejected; no originalownership authority.
+  - Complete isolated actor using320 wire/native ID-SD and originalhost EOS: chosen.
 - Decision:
-  - Chosen option: Versioned640 capsule/40journal/720terminal in named4096 actorprofile.
-  - Decision reason: Keeps original5readonlycaps/nativeadmission while matching originalobjects and preserving the first failing cleanup operation.
-  - Rejected options: Oldframe reinterpretation/fallback, onegiant event exceeding4096, actorJob aswriterEOS, names/SIDs asownership.
-  - Unverified items: Nativeproducer/actor implementation and actualprotectedState fault/cleanup.
+  - Chosen option: Compile and review actor first within nextcomplete-fixture prerequisite.
+  - Decision reason: Binds first-delete permission to original host EOS and actual inherited native metadata instead of serialized claims.
+  - Rejected options: Name adoption, impersonation, handle-rights fallback, old96 reinterpretation, actorJob aswriterEOS.
+  - Unverified items: Genuineproducer/transfer/nativeSYSTEM deletion and outeractorJob-SCM retirement.
   - Decision adequacy:
-    - Alternatives checked:319 readonlymetadata seam,294 fixedimage/borrow,318 originalSvc-host lifetimes, original128caps/96host/5caps/47operation budget.
-    - Why selected path is better under current constraints: Additionalmetadata is explicitboundednewtype, old96profile staysfrozen and eventlog canstaywithin originalcaps.
-    - Not-proven-optimal boundary: Parsedsyntheticwire and native sizeof do not establish actualSYSTEM/borrow/object ownership.
+    - Alternatives checked:294 fixedimage/originalcreator,301 native relative cleanup,319 seam,320 layout and318 lifetime.
+    - Why selected path is better under current constraints: Small reviewable owner keeps failure slots and no retry; localbuild precedes fresh remote State write.
+    - Not-proven-optimal boundary: Source/build/models do not establish SYSTEM ownership or cleanup.
 - Verification Plan:
-  - source-only: Fieldsemantics/no secret-H export/versionednewprofile/unchangedkernelprefix/ownership-table/events-budget/frozen59-319/nativeformat/Ruff.
-  - fixture-only: Independentfacts/SD/order/truncation/partial-vs-final/provenance models and pinnednative sizeof-offset probe/originalEOF only.
+  - source-only: Exact readonlyinheritance/native SD-ID/access/hostEOS/delete ordering/no data or SCM/MSI/47journal and caps/frozen/format-Ruff.
+  - fixture-only: Python320 and native purecapsule vectors agree; pinnednativebuild and actualordinarynonSYSTEM actor exits5 beforeforeignH, no actualSYSTEM cleanup.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279890,7 +1279891,10 @@ REQ267 one fresh trueMSI retainedSCM attempt with complete staging observability
 REQ267 first-State-write instrumentation component/source-localbuild only, before complete genuineMSI fault composition. SevenprivateQA/two docs/all59-318-SDK frozen; no remote/nativeMSI/SCM/ProgramFiles/DPAPI-State/VPN action. Include byte-exact frozen storage_identity.cpp in test-onlyTU with only WriteFile injection and read-only observe_storage_object tap, headers loadedbefore macros. Native observation returnsoriginalresult and preserves LastError; copies originaldirectory-State IDs/actualboundedSD into preexistingprivateowner, no mutableHandle/nonce/ciphertext escape or newproductgetters. Explicitoncearm/originalthread gate; firstState WriteFile delegatesonebyte to originalsameH thenFALSE31 onlyifactualsuccess1, second/foreignthread/malformed requests refusewithoutnativewrite. Fullproofowner preexists outputs and retained ifunknown; native metadataquery failure cannotbe fabricated as accepted. PinnedW4WX/staticCRT/SDKbuild links actualinstrumentedcomponent; actuallocalordinaryfile tests normal-bytefault/unarmed/malformed/reentry/wrongthread, originalnativehandles-threads knownclose/typed256byteproof/independentparsernegatives. Untouched StorageIdentity commit refusal1247 linkscomponent but no fakeSYSTEM or actualinitializedState claim. Privateordinaryinputs intentionallypreserved. Sourceprojection/framing/pinnedbuild/Ruff/nativeformat/frozenreview/roles/checkpoint/commit/push. Next completeMSI-parent-metadata-cleanupactor build/gatedactual; fullREQ267-MB4 open.
 
 REQ267 fullfault evidence contract and localnative ABI component only. SixprivateQA/two docs/all59-319-SDK frozen; no remote/MSI-SYSTEM/service/State/DPAPI/cleanup execution. Define new test-only640byte envelope containing unchanged128byte kernelcap v2,40 immutablefaultfacts,4 originalIDs/SDhashes/fullSvcSID/trustedabc image3 metadata; no mutableState-SCM-MSI handles/nonce/ciphertext. Actor inherits only separately acquired readonlymeta+host/pipe kernelH, originalcreator/session staysparent; writerhostEOS distinct actorJob. New4096byte actor evidence profile carries47 ordered40byte per-call intent/result receipts and720byte terminal binding+rawSD+host96 proof (2600total), preserving old96 profile/frame8192/stream16384/events4096-131072-256/caps/time. Strictversion-size/count/mode/facts/SDpolicy/hash/originalUID matching and partialfailurediagnosis never success. Protocolmodels syntheticnot nativeauth/cleanup proof. NativepinnedW4WX/staticCRT layoutprobe verifies sizes-offsets only, originalprocessEOF; independentsemantic/framing/order/SD/final-vs-partial negatives and separatelyallowed opaque values. Docs ownership andevent budget/legacycompatibility explicit/roles/checkpoint/commit/push. FullMSI parent-client-actor build and separatelygated actualfault next/fullREQ267 open.
+
+REQ267 prerequisite of complete genuine MSI first-State fault fixture: implement complete SYSTEM cleanup actor and strict immutable binding admission as one local-build component before parent/client integration. Five privateQA/two docs; native59/319/320 and all older inputs frozen. Actor owns complete heap graph before native output, primarySYSTEM/noThread before foreignH, only originalhost read/query/sync plus private input/output pipes and five separatelyacquired readonlymetadata; exact handle access/type/inherit/distinctness, original IDs and actual SD/nativepolicy commitments and independent fixedserviceSID. Read640 boundedbinding/knowninputclose; never use five targetreceiver-local kernelcap values asactorH. Originalhost wait0/exit0 then revalidate metadata IDs/SDs/State size1, fresh relative DELETE opens per State-ownerdir-image-imagedir only, match IDs/SDs before disposition, oncecloses and relative nativeabsence2, parentclose; 47ordered40byte native intent-result receipts plus720terminal, original96host proof and rawSD/IDs/capsulehash, <=4096. No data reads/SCM/MSI/product writer export/name adoption/retry/kill. Local pinned staticCRT W4WX build, ordinarynonSYSTEM refusal before args, independently Python320/native purecapsule negative agreement; no remote or actualSYSTEM/fault/deletion authority claimed. Scope refinement: full fixture is larger; compile/review this critical cleanup owner before adding producer, do not substitute sourcechecks for actualcleanup. Fullparent/client package and actualfault follow separately; REQ267/MB4 open.
 ## Implementation Plan
+
 
 
 
@@ -1341019,3 +1341023,32 @@ Done Criteria:
 Planned Verification:
 - source-only: Exactprofile-fields/legacykernel-preservation/no secretmutableH/nativeownership/eventbudget/frozen59-319/format-Ruff.
 - fixture-only: Syntheticcodec negative vectors and permittedopaque changes separately; pinnednativeABI sizeof-offset probe/original0EOF, no realMSI-SYSTEM-State cleanup.
+
+
+### TASK-321: Build isolated first-State fault cleanup actor
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task321-state-actor.cpp
+- .idea-to-code/continuous-hardening/artifacts/task321-actor-policy.hpp
+- .idea-to-code/continuous-hardening/artifacts/task321-policy-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task321-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/qa_task321_actor_build.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267 prerequisite of complete genuine MSI first-State fault fixture: implement complete SYSTEM cleanup actor and strict immutable binding admission as one local-build component before parent/client integration. Five privateQA/two docs; native59/319/320 and all older inputs frozen. Actor owns complete heap graph before native output, primarySYSTEM/noThread before foreignH, only originalhost read/query/sync plus private input/output pipes and five separatelyacquired readonlymetadata; exact handle access/type/inherit/distinctness, original IDs and actual SD/nativepolicy commitments and independent fixedserviceSID. Read640 boundedbinding/knowninputclose; never use five targetreceiver-local kernelcap values asactorH. Originalhost wait0/exit0 then revalidate metadata IDs/SDs/State size1, fresh relative DELETE opens per State-ownerdir-image-imagedir only, match IDs/SDs before disposition, oncecloses and relative nativeabsence2, parentclose; 47ordered40byte native intent-result receipts plus720terminal, original96host proof and rawSD/IDs/capsulehash, <=4096. No data reads/SCM/MSI/product writer export/name adoption/retry/kill. Local pinned staticCRT W4WX build, ordinarynonSYSTEM refusal before args, independently Python320/native purecapsule negative agreement; no remote or actualSYSTEM/fault/deletion authority claimed. Scope refinement: full fixture is larger; compile/review this critical cleanup owner before adding producer, do not substitute sourcechecks for actualcleanup. Fullparent/client package and actualfault follow separately; REQ267/MB4 open.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify frozen301 relative open-delete-close,319 originaltap SD and320 exactwire,318 originalhost lifetime.
+- Assumption Handling: Verify DTO bits are not authority; native primarySystem/noThread, actualreadrights, originalID-SD, hostwait and exit precede delete.
+- Scope Boundary: Verify fiveprivateQA/twodocs/localbuild only/frozen59-320; parentclient package andremoteSYSTEM deferred.
+- Real Path / Mock Policy: source-only: Verify fullactor resource slots and gate ordering; fixture-only: nativepurecapsule model and actualordinary refusal only, no fakeSYSTEM.
+- Regression Surface: Test strict640 immutablefacts/legacycapstructure/ID-SD-servicebinding/readonlyrights/47journal nativeformat-Ruff/pinnedbuild/frozeninputs.
+- Security/Safety Notes: Verify every nativeoutput owner preexists and no destructorretry; no datareads/writerhandle/MSI-SCM/terminate/nameadoption; privatepipe binding and originalhostEOS.
+- Shortcut Risk Check: Verify no close-result fabrication, preserve failedoperation thennonzeroexit/no terminalsuccess; nativeabsence only relative not pathfallback.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to a large unreviewed MSI run is complete cleanupactor build and source review before producer.
+Done Criteria:
+- Completeactor builds with pinnedtoolchain; purecontract comparison and actualordinary refusal observed or boundeddiagnosis; docs/roles/checkpoint/commit/push; actualSYSTEM cleanup remains unverified.
+Planned Verification:
+- source-only: Resourceoutput slots/nativeaccess-kind-ID-SD/hostEOS-before-delete/47journal/caps/no data-SCM-MSI/frozen59-320/format-Ruff.
+- fixture-only: IndependentPython320/nativepurebinding negative agreement; originalpinnedbuild/ordinaryactor5 and EOF, not SYSTEM deletion.
