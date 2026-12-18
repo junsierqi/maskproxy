@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 trusted Windows owner integration/clean fullOS context and remaining device integration
-- Next gate: REQ266 current installed96 Linux scoped fault parity accepted
+- Current focus: Fresh bounded Windows bootstrap transport and ordinary original Job readiness
+- Next gate: REQ263 bootstrap partial; ordinary/SYSTEM notstarted
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-282 REQ-266 requirements/acceptance matrix/design/implementation quality contract after scoped281 normal7aa9a17 and Windows isolation5ca9422. Historical73 SDK41 not current96 fault proof; original exact55 audit/73 coredeath/currentsource workers inspected. Two freshQA/three docs, no product changes/current256-96-98-142-54 frozen. Exact provenance-only AST transformations and stage/core-parent adaptation; approved281 tool665/app6aad typedpreflight, two actual file-service fault targets/five installed recoveries/raw audit and original graph ownership observed. Preserve filefixture/servicepending boundary, all oldUNKNOWN, no newserver or cleanup assumption. User continuous work applies after sidequestion; no permission needed. | REQ-266 |
-| Implementer | Implemented TASK-282 REQ-266 under READY_TASK_OUTPUT_ID continuous-hardening-r1350-20261217121232 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1350-20261217121307. Two fresh privateQA/three docs. Reuse frozen73/55 fault/rawaudit and281 qualified role/context/source256; only current96/262/dev23 origins and owned/data/stage/manifest/actions/explicitruntimeparent adaptations. Typed fault outcomes reject normal acceptance from exit1 and wrong recovery outcomes. No product/runtime/accounting/cap/cleanup changes. Original09c9ed19efbf two fault targets/five installed recoveries/raw readback/finalsource and package proof complete, servicepending preserved. Previous turn interruption and reported UI banner distinguished from codefailure; no safeguard bypass or false completion. | REQ-266 |
-| Validator | Validated command/path TASK-282 REQ-266 source-only qa_task282_linux_installed_fault_models.py15methods139negatives/fullold73fault55auditAST/281roleclosurecaps/current256-96-98-142-54/frozen73-55-281/Ruffformat. fixture-only: original09c9ed19efbf qualification/capacity/setup/run0closed/local0closed stderrempty, two installed current96 coredeath clients38/38 each75sec150ms before exact pidfd injection, sole expected exit1vs130 failure; five installed recoveries with wrongcontext/dirtyfile refusal/sourcefixture restoration-finalfile recovery/serviceuncertainty pending1. Original55 independent audit raw SQL/38uniquetimestamps/zeroescrow/parentnamespace-empty/pins/host/rawmount21525/resolverPID-bus retirement/canonicalpending0/sourcebytes/runtime hashes pass; local independent copies integrity/accounts-events6012-6028/6023-6039/activecountamount0/maxRTT1.756546-1.900339ms and exact96/262 originpostchecks agree. Safe suites {"test_desktop_crash": 13, "test_desktop_installed_client": 15, "test_desktop_parent_isolation": 17, "test_desktop_routed_vpn": 18}. File restoration fixture, service notrestored, no Windows/reboot/physical/fullMB4; no test left running. | REQ-266 |
-| Reviewer | Reviewed TASK-282 REQ-266 Implementation Quality Contract in same-agent review. Existing historical41 fault result cannot establish current96; current-version origin/five workers observed with unchanged exact original fault and raw audit AST. Obvious better alternative to speculative product patches or relaxing limits is actual same-version strict acceptance; implemented. Independent raw packet-SQL recomputation and original parent/core/namespace/peer/resolver/canonical/host/source/installed checks agree; running identity metadata not retirement authority. Exact665 tool versus6aad product and256MiB/data floor justified actual stage, no unrelatedglobal writes or auth/vuln guarantee. Preserve73/55/280/281/product256-96-98-142-54/WindowsUNKNOWN. Source-model failed boundary and side-question stop/UI notice honestly recorded; no complete service restore/fullMB4 claim. Approve scoped fault parity/commit/push and continue next existing MB4, pending existing-Windows clean context facts only. | REQ-266 |
+| Planner | Planned TASK-283 REQ-263 requirements/acceptance matrix/design/quality contract after282306d226 and dependencyd2d55c8. User newWindows/OpenSSH ready/publickey verified and pinned; readonly originaladmin survey0closed/fixednamesabsent26100, SID clone noted. TwoQA/two docs only; private pinned34runtime/current7seed/bootstrap78helpers and259 exact3Jobs53pins before any newSYSTEM; no product54-28-96-98-142/oldarchives/UNKNOWN changes or globalenv install. Exact source/cap/path negative models and actual original lifecycle-poststate or boundedfailure, review/commit/push required. | REQ-263 |
+| Implementer | Implemented TASK-283 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1353-20261218025529 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1353-20261218025607. Two privateQA/two docs; exact78 helper/259 ordinary3case runner projection, pinned34runtime/current7 QAseed/279 wrongarg images, private26100 context/no global installer. Exact script-hash bounded stdin wrapper and53pin wholeJob ordering retained. Actualprivate bootstrap timedout before jobs, sources frozen and diagnostic evidence retained; no target/nativeSYSTEM or acceptedruntime claim. Readonly input probes separate original outcomes and no PID adoption. | REQ-263 |
+| Validator | Validated command/path TASK-283 REQ-263 source-only qa_task283_new_windows_models.py6methods99negatives/Ruffformat/full259runner78helpers/catalogpathcaps/PSbootstrap-wrapper parsers, unchanged54-28-96-98-142/oldarchives. fixture-only: one actual f2c49d557a4c create0closed6.943s/extract exitunknown60.007s/channelclosed/local1closed; no ordinary3Jobs53pins/SYSTEM started. Readonlydiag0closed rootpython-srcempty and fixeddirsabsent, matchedprocessmetadata only. Stagedreadprobe30s and textReadToEndprobe15s timeout/channelclosed/local1closed, remote retirementunknown; rawbyteprobe36217 exactSHA009e976b...0closed/local0closed. No fullpostguard/nativecleanup/signature/fullruntime acceptance. Preserve all original inputs/newroot UNKNOWN; no retries/cleanup or widened bounds. | REQ-263 |
+| Reviewer | Reviewed TASK-283 REQ-263 Implementation Quality Contract in same-agent review. Source gates legitimate but do not prove native readiness. Actual first failedextract and readonly transport evidence preserved; full input delivered in rawprobe while textprobe waitsReadToEnd, original OS cause not proven, no invented product/signature/Job defect. Obvious better alternative is fresh exact-length bounded transport and immutable context adapter retaining all signature/runtime/Job/pin assertions, not timeout increase, signature bypass, oldroot retry or another host demand. New fixed product paths/services remain untouched; oldroot/readers UNKNOWN not adopted. Product54-28-96-98-142/archive78/259/279 unchanged. Approve partial source/diagnosis checkpoint only, then separately gated blocking freshQA repair and actual ordinary result before SYSTEM. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26258,5 +26258,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-17T14:26:02+00:00 - record-I
 
 - Detail: I-283-1: Post282 readonly MB4 dependency exploration: service_host remains inactive identity stub; InstalledRuntime requires independently authenticated service/package/current executing image, host/MSI/IPC not implemented. service_installation only observes disabled SCM service. No current-executing-image admission implementation found by source search; do not substitute pathname/hash/component or Linux proof for authority. Next existing fixedpath SYSTEM composition actual requires clean fullWindows context under preserved278/256 UNKNOWN rule before complete caller/service activation acceptance. Primary HyperV runs with emptyVM inventory and limited C-E space; no fullOS media/template/dedicated guest storage established. Asked existing hypervisor/clean template location asynchronously while282 ran; no reply observed. No additional physicalserver mandate, host reset/feature enable/newmedia download or oldUNKNOWN cleanup authorized/inferred. Current96 Linux normal281 and fault282 accepted/pushed, not fullMB4 or MB5..9 completion. All started tests/coordinators closed; no background development claim. UI notice internalcause and which output was hidden remain unverified, no product failure or Daybreak requirement inferred; actual282 ran once after collected preflight0. Await missing isolation facts for this external validation gate; keep caller/initializer/recovery pending. First record command with two positional covers was CLI-rejected without mutation; corrected to one covered REQ263, no duplicate record.
+- Covers: REQ-263
+
+### 2026-12-18T02:55:20+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1350-20261218025520: new-related-scope TASK283 fresh new Windows QA context and ordinary Job admission
+
+### 2026-12-18T02:55:21+00:00 - record-D
+
+- Detail: D-283-1: REQ263 prerequisite: establish independently verified new Windows test context after user supplied new host and its SSH public key. Newhost SSH authenticates administrator/test; read-only survey26100/64bit/localNTFS/profiletest/fixedMaskProxy and MaskProxyOwner absent/legacy services absent/24GiB free. SID equals old backup clone and is not host/physical-device identity; independent hostkey and actual new OS context remain distinct. Two fresh privateQA/two docs, no product54/28/SDK96/package98/source142 or old78/259/279/oldUNKNOWN changes. Bootstrap one fresh private app-local UUID root using pinned old78 runtime archive34 exact files/hash/signature and current7 explicitly labeled QA source modules; no global installer/PATH/registry/association/service/network changes. Reuse inspected78 bounded PS profile/ACL/archive/source/outside checks and fresh creates; no startup-stop/PID recovery modes. Fixed candidate profile validated before target access, no reparse/foreign write, private root/runtime/source/context ACL and before-after environment/service definitions. Reuse259 exact original ordinary3case runner with namespace-only change, pinned279 actor/storage wrong-argument paths, runtime version3.13.17; no SCM/SYSTEM target invocation. Actual original3Jobs/53pins/independent accounting/EOF/once close before pin release and exact source/runtime guards must pass or retain freshUNKNOWN and stop. Bound command/output/event/runtime/archive/stage sizes unchanged, all credentials stdin and knownhostkey pinned. Source models/frozenAST/manifests/path/cap negatives before actual; record exact original exits/cleanup/poststate. Scope is QA tooling/ordinary preflight only, no installed96 or SYSTEM/production/VPN/MB4 acceptance. Scoped review/checkpoint/commit/push then fresh SYSTEM acceptance task only after known ordinary context result. Alternatives: reuse blocked oldroots, skip hostkey verification, global Python install or claim SYSTEM from login would lose authority/evidence boundaries. Choose explicit pinned private QA bootstrap plus unchanged original ordinary preflight. QA account/SYSTEM trusted; managed QA directory creation is not product native atomic-ownership proof. No new user product requirement or signing identity invented.
+- Covers: REQ-263
+
+### 2026-12-18T02:55:26+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T02:55:27+00:00 - role-planner
+
+- Detail: Planned TASK-283 REQ-263 requirements/acceptance matrix/design/quality contract after282306d226 and dependencyd2d55c8. User newWindows/OpenSSH ready/publickey verified and pinned; readonly originaladmin survey0closed/fixednamesabsent26100, SID clone noted. TwoQA/two docs only; private pinned34runtime/current7seed/bootstrap78helpers and259 exact3Jobs53pins before any newSYSTEM; no product54-28-96-98-142/oldarchives/UNKNOWN changes or globalenv install. Exact source/cap/path negative models and actual original lifecycle-poststate or boundedfailure, review/commit/push required.
+- Covers: REQ-263
+
+### 2026-12-18T02:55:29+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1353-20261218025529
+
+### 2026-12-18T02:55:31+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-283; ready_output=continuous-hardening-r1353-20261218025529
+
+### 2026-12-18T02:56:04+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1353-20261218025604 for TASK-283
+
+### 2026-12-18T02:56:06+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1353-20261218025606: agent owns TASK-283
+
+### 2026-12-18T02:56:07+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1353-20261218025607 for TASK-283
+
+### 2026-12-18T03:14:12+00:00 - record-I
+
+- Detail: I-283-2: New user host/publickey verified before credentials; readonly admin26100/fixednamesabsent, cloned SID not identity. Actual freshprivate f2c49d557a4c create0closed/extract noexit60s/channelclosed/local1closed; native ordinary3Jobs/53pins/SYSTEM notstarted. Preserve root/archive/marker/source and unknown original/probe readers. Readonlymetadata/rootdiagnosis0closed finds python-srcempty/fixeddirsabsent; metadata matchingPID not retirement/adoption. Readonly stagedprobe30s no first body marker; tiny textprobe entered then ReadToEnd15s waits. Exact raw36217bytes/SHA009e976b... original0closed proves input delivery for that probe, underlying OS/SSH reason and original extract exit remainunknown. Not signature/ZIP/Job product defect. Fresh boundedlength transport/context adapter next, same65536input/60s/34-7/3Jobs53pins/allnativeasserts and quarantineoldroot; no newserver/globalenv/oldUNKNOWN cleanup assumption.
+- Covers: REQ-263
+
+### 2026-12-18T03:14:13+00:00 - role-implementer
+
+- Detail: Implemented TASK-283 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1353-20261218025529 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1353-20261218025607. Two privateQA/two docs; exact78 helper/259 ordinary3case runner projection, pinned34runtime/current7 QAseed/279 wrongarg images, private26100 context/no global installer. Exact script-hash bounded stdin wrapper and53pin wholeJob ordering retained. Actualprivate bootstrap timedout before jobs, sources frozen and diagnostic evidence retained; no target/nativeSYSTEM or acceptedruntime claim. Readonly input probes separate original outcomes and no PID adoption.
+- Covers: REQ-263
+
+### 2026-12-18T03:14:14+00:00 - role-validator
+
+- Detail: Validated command/path TASK-283 REQ-263 source-only qa_task283_new_windows_models.py6methods99negatives/Ruffformat/full259runner78helpers/catalogpathcaps/PSbootstrap-wrapper parsers, unchanged54-28-96-98-142/oldarchives. fixture-only: one actual f2c49d557a4c create0closed6.943s/extract exitunknown60.007s/channelclosed/local1closed; no ordinary3Jobs53pins/SYSTEM started. Readonlydiag0closed rootpython-srcempty and fixeddirsabsent, matchedprocessmetadata only. Stagedreadprobe30s and textReadToEndprobe15s timeout/channelclosed/local1closed, remote retirementunknown; rawbyteprobe36217 exactSHA009e976b...0closed/local0closed. No fullpostguard/nativecleanup/signature/fullruntime acceptance. Preserve all original inputs/newroot UNKNOWN; no retries/cleanup or widened bounds.
+- Covers: REQ-263
+
+### 2026-12-18T03:14:14+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-283 REQ-263 Implementation Quality Contract in same-agent review. Source gates legitimate but do not prove native readiness. Actual first failedextract and readonly transport evidence preserved; full input delivered in rawprobe while textprobe waitsReadToEnd, original OS cause not proven, no invented product/signature/Job defect. Obvious better alternative is fresh exact-length bounded transport and immutable context adapter retaining all signature/runtime/Job/pin assertions, not timeout increase, signature bypass, oldroot retry or another host demand. New fixed product paths/services remain untouched; oldroot/readers UNKNOWN not adopted. Product54-28-96-98-142/archive78/259/279 unchanged. Approve partial source/diagnosis checkpoint only, then separately gated blocking freshQA repair and actual ordinary result before SYSTEM.
+- Covers: REQ-263
+
+## TASK283 new Windows private bootstrap stdin timeout partial (gate: partial)
+
+- Timestamp: 2026-12-18T03:14:15+00:00
+- Delivered: Fresh private QA/bootstrap/ordinary preflight source and exact bounded failure/readonly transport diagnosis; two docs
+- Verified: source-only: 6methods99negatives/old78helpers259runner/frozen34runtime7seed54-28-96-98-142/Ruff/PS parsers. fixture-only: create0closed/extract timeout60-noexit/channelclosed/local1closed, readonlyrootdiag0closed/no nativeJobs/SYSTEM/fixedroots; textReadToEnd15s waits versus raw36217hash0closed. Staged30s readerunknown, no post/nativecleanup/fullruntime acceptance.
+- Next: Commit/push honest283 partial then fresh task284 blocking QA transport repair: exactlength framed stdin within65536 and same60s bounds/script hash, ordinary runner immutable file-context adapter without changing runner bytes or3Jobs53pins/signature/ACL/manifest/guard assertions. Preserve all283/readonly UNKNOWN/private root, do not retry or clean it; use distinct new private root on same authorized clean-fixedpath host. No additional machine request. Actual SYSTEM only after ordinary lifecycle passes.
+- Covers: REQ-263
+
+### Verification - TASK283 new Windows private bootstrap stdin timeout partial (gate: partial)
+
+- Timestamp: 2026-12-18T03:14:15+00:00
+- Verified: source-only: 6methods99negatives/old78helpers259runner/frozen34runtime7seed54-28-96-98-142/Ruff/PS parsers. fixture-only: create0closed/extract timeout60-noexit/channelclosed/local1closed, readonlyrootdiag0closed/no nativeJobs/SYSTEM/fixedroots; textReadToEnd15s waits versus raw36217hash0closed. Staged30s readerunknown, no post/nativecleanup/fullruntime acceptance.
+- Covers: REQ-263
+
+### 2026-12-18T03:14:16+00:00 - checkpoint
+
+- Detail: TASK283 new Windows private bootstrap stdin timeout partial: Fresh private QA/bootstrap/ordinary preflight source and exact bounded failure/readonly transport diagnosis; two docs; verified: source-only: 6methods99negatives/old78helpers259runner/frozen34runtime7seed54-28-96-98-142/Ruff/PS parsers. fixture-only: create0closed/extract timeout60-noexit/channelclosed/local1closed, readonlyrootdiag0closed/no nativeJobs/SYSTEM/fixedroots; textReadToEnd15s waits versus raw36217hash0closed. Staged30s readerunknown, no post/nativecleanup/fullruntime acceptance.; gate: partial
 - Covers: REQ-263
 

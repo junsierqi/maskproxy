@@ -3134,3 +3134,73 @@ checkpoint. Do not clean, adopt, close-retry or run279 in backup278/primary256 f
 roots. Further actual acceptance, trusted initializer/caller, recovery/fullMB4/
 client/VPN/packaging/CI remain pending. No additional product requirement is inferred
 from the fixture error or from the unavailable test environment.
+
+
+## TASK283 fresh Windows context bootstrap remains partial
+
+User supplied a new full Windows test host and independently provided its
+Ed25519 public key. It exactly matches the presented SSH key; only then was
+that key appended to existing known_hosts and password authentication used.
+No credential was stored in an artifact or command argument. Authenticated
+original read-only survey0/channelclosed/local0closed observes Windows11Pro
+26100/64bit, token administrator/profiletest/localNTFS/about24GiB free, sshd
+Running/Auto and absent fixed MaskProxy/MaskProxyOwner directories and old
+217/256/259/278 service names. Its cloned account SID equals the old backup;
+SID is not host or physical-device identity, and this does not prove retirement
+of any old host's UNKNOWN. Actual new host/context facts remain separately bound.
+
+Fresh283 QA selects the exact historical78 runtime zip11,441,267bytes/SHA256
+9e35319bffedab8b36ad44d8f377cb4f1733bcec257a0b6d04d94f01486ddb38,
+34 runtime files and7 current explicitly labeled QA source modules. It derives
+the inspected78 profile/ACL/archive/outside helpers, excluding startup-stop or
+PID recovery modes, and retains259's exact original3case/53pin Job runner with
+only namespace change. Pinned279 actor/storage argument-refusal images are for
+ordinary preflight, not permission to execute279 SYSTEM. Product54/28/source142/
+SDK96/package98, executed78/259/279 and all historical UNKNOWN remain byte-exact.
+Six source methods/99 negatives, full runner/helper projections, catalog/path/
+type/cap checks, Ruff/format and both bootstrap/wrapper PS parsers pass. The
+small hashed-script launcher keeps command1473chars and original stdin65536
+bound; exact generated phase packets are about36KiB. Signature/full runtime/
+native readiness cannot be inferred from these source checks.
+
+One actual cohortf2c49d557a4c: create0/channelclosed in6.943seconds creates a
+new private QA root and records before/after equal environment, Python registry,
+associations and service-definition snapshots. Archive transfers complete, but
+extract has no observed exit within60.007seconds; channelclosed and original
+local coordinator1/closed. Retain its exact root, marker, archives, scripts,
+context and failure evidence as UNKNOWN. No retry/adoption/removal or original
+retirement is inferred from channel closure. Managed QA directory creation is
+not product native atomic ownership; the QA user and SYSTEM remain trusted.
+
+Separate original read-only diagnosis0/closed finds python/src still empty,
+preflight child absent and fixed product directories absent; matching-wrapper
+process metadata exists but is not original-handle retirement authority. No
+ordinary Job,53pin stage, argument child or SYSTEM service/target was started.
+No accepted283 audit/result is written; required native result/events are absent.
+No completed post-system guard or runtime signature result is claimed.
+
+A bounded read-only staged probe also times out30seconds before its first body
+marker. A tiny transport probe prints transport:entered then waits in the same
+Console.In.ReadToEnd call until its15second bound; its code never executes any
+bootstrap body. A separate raw stdin probe consumes exactly36,217bytes without
+waiting for EOF, verifies SHA256
+009e976b2a4da5dc672862d893b132ad1195922096b8f5154ef587891030013b,
+and exits0/channelclosed/local0closed. This proves full input delivery for that
+raw probe and observed ReadToEnd waiting in the text probe; it does not establish
+the underlying OpenSSH/Windows cause or fabricate an exit for the original
+extract/probe. Unknown remote readers/processes remain unresolved. There is no
+evidence for blaming runtime signature trust, ZIP verification or product Job
+logic; the native jobs were never reached.
+
+Next use a fresh namespace and bounded exact-length input framing, preserving
+the65536 total bound, exact public script hash and all original runtime/signature/
+ACL/manifest/Job/EOF/onceclose/pin/poststate assertions. Any ordinary runner adapter
+must consume its already flushed/hash-bound immutable context without depending
+on unreliable transport EOF, while keeping the original native runner bytes.
+Keep original60second bounds and quarantine this private root; do not silently
+resume it, widen timeouts, clear failures, skip signatures, use PATH/global Python
+or request another machine because this unrelated private bootstrap stalled.
+Fresh ordinary preflight must complete before a separately planned SYSTEM run.
+No production, installed96, complete REQ263, Windows VPN or fullMB4 acceptance.
+
+Private evidence fingerprints: {"bootstrap_sha256": "4680ec6af59f9d44c81fcd77df1857b30e07e1d008bc9eea02b68b27d833f491", "cohort": "task283-context-f2c49d557a4c", "coordinator_sha256": "0da237bf4abf2165753904fb68a60873a7504b89d8fd7d272eff91205c45c500", "create_exit": 0, "extract_exit": null, "extract_seconds": 60.0067362000118, "fixed_system_paths_created": false, "local_exit": 1, "old_private_root_retained_unknown": true, "ordinary_jobs_started": false, "raw_input_probe": {"bytes": 36217, "readonly": true, "sha256": "009e976b2a4da5dc672862d893b132ad1195922096b8f5154ef587891030013b"}, "runner_sha256": "2c1756189cedbab5bad8dbfdb18372eca25ba783ce7dbfc514f83bf66ee76a55"}.
