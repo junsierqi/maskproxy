@@ -1278406,6 +1278406,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278458,29 +1278459,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger:Actual295 nativeMsi0/ownedcleanup/Jobs0 but CRT CRLF violates frozenLF and original worker/pins remainfailed.
+- Trigger: Normal realMSI296 passed; REQ267 close uncertainty still lacks durable initializer-specific regression.
 - Constraints:
-  - No decoderleniency/oldbyte rewrite/oldprivatecohort reuse; exact57/294/295 reference inputs stay historical.
+  - Product source unchanged, no simulated SYSTEM/realMSI claims, no network/remote scope or oldUNKNOWN cleanup.
 - Planned Scope:
-  - Required Now: Six private QA/two docs, checked binary stdout beforeMSI, real local old-fail/new-pass no-install native writer regression then one fresh actual cohort.
-  - Deferred: OriginalREQ267 uncertainty/fault/crash recovery, productioncaller/activation/IPC/VPN/fullMB4.
-  - What READY Will Cover: Narrow emitter fix/reference projection/build/local native writer regression and one complete normal actual execution or recordedpartial failure.
+  - Required Now: Two committed test TUs, one test-only CMake target, two docs; native token close propagation under explicit public-phase fixture.
+  - Deferred: Initialized-store write/flush/early-close uncertainty, actualMSI faults/concurrency/crash/recovery/productioncaller/fullMB4.
+  - What READY Will Cover: Exact API substitution test-only, nonSYSTEM refusal and normal versus uncertain last issuer close,20native tests/review/checkpoint.
 - Options Considered:
-  - AcceptCRLF/strip whitespace/normalize captured old bytes, concealing original failed gate.
-  - Correct native stdout binary mode, retain strictLF and test the real writer rather than only Python-generated frames.
+  - Add production injection hooks or simulate successful SYSTEM/filesystem ownership.
+  - Test-only compiled include of unchanged issuer source and actual native token close with explicit fixture phase calls.
 - Decision:
-  - Chosen option: Native emitter fix and explicit live no-install emission regression; frozen core/client decoder/profile reused unchanged.
-  - Decision reason: Repairs evidenced defect at origin without weakening protocol or claiming historical execution accepted.
-  - Rejected options: Extra platform/server request, oldstage reuse/cleanup/pin adoption, new product feature/signing authority or sharedengine kill.
-  - Unverified items: New binary writer/caps/real local negative frame; new fulltarget pinclosure/receipt flow still unrun.
+  - Chosen option: Test-only substitution, committed durable regression.
+  - Decision reason: Verifies parent terminal propagation without adding production APIs or repeating remote normal MSI.
+  - Rejected options: Production hooks, fakeSYS, broader initializer lifecycle assertions unsupported by this fixture.
+  - Unverified items: Actual compiled link substitution/counters and originalprocess closure/all20 checks pending.
   - Decision adequacy:
-    - Alternatives checked:295 exact source/CRLF nativefile and diagnostic local reproduction, nativeMsi0/threephase/known resourceJobclosure and independent55outsideequal.
-    - Why selected path is better under current constraints: Minimal output-mode correction preserves native and decoder contracts, and existinghost fixednamespace retirement is positively evidenced.
-    - Not-proven-optimal boundary: Failed295privatecohort remainsfailed/protected, new normal pass is not fault/crash recovery/production authority/fullMB4.
+    - Alternatives checked: Inspected installed_initializer.cpp close chain and installer_session.cpp rejection-token-owner; existing288 private runtime token fixture and296 real normal evidence.
+    - Why selected path is better under current constraints: Small durable test for uncovered parent behavior with actual native close; no new runtime authority or target host writes.
+    - Not-proven-optimal boundary: Last issuer dependency only; product fullfault/recovery/fullMB4 remain open.
 - Verification Plan:
-  - source-only: Frozen57/294/295 sources/rawb005 intact, newmain exact mode-only delta, controller namespace/sourceprojection and strict decoder/profile unchanged, lint/PSparse/caps.
-  - fixture-only: Original native oldCRLF refusal/newLF diagnostic acceptance on developmentpath with ran0/noMsi, real originalprocess/EOF/exit; then one fresh admin->actualSYS MSI/normal nativebinding-ownedcleanup/2originalJob/54pin/55outside flow.
-- Required User Input: none; existing30.11 authorized and normalfixedresources alreadyknownretired, no new server.
+  - source-only: Two test TUs/CMake-only delta, original56 unchanged, old57/frozen294-296 preserved,clangformat/exactindex.
+  - fixture-only: Native token identity/nonSYSTEM control, explicit MSIphase fixture, actual delegated close success then false report/no retry, all20 CTests and originalprocess/outputs closed.
+- Required User Input: none; local bounded tests authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279814,7 +1279815,11 @@ Existing REQ267/MB4 realMSI acceptance prerequisite, not a new feature or defect
 Existing REQ267/MB4 actual normal initializer acceptance, not a new feature/requirement. Build a small isolated ordinary-admin native MSI client around frozen294 DLL/package (194560/217088, current57/16CPP/reference32 immutable). Reuse240 original synchronous externalUI callback/package digest/pin/product-state/restore ownership; real per-machine NoImpersonate deferred CA must itself prove SYSTEM/noThread and original disabledSCM/image before actual initialization; admin client does not pretend to be SYSTEM. Client refuses non-elevated admin rather than request RunAs/UAC; no public productinit. Do not rerun unrelated legacy isolated-store/image/runtime graph merely to launch MSI. Native callback parses exact960byte hex phases/40DWORD+commitment+IDs+SD through bounded pure byte decoding, no Win32 SD/SID calls on serialized input; compare to independently OS-derived fixed-service SID and source294 expectations. Full records remain privately compared in CA; opaque commitment not authentication/no nonce logs. Client checks exact package/hash/QA_GUID stateUnknown before/after, three causal synchronous action records/MSI0/callback+UI+package+SID allocation knownclose, outputs bounded exactproof with current runID/PID/birth and package/DLL digests. Native predicate local vectors must match independent294 Python decoder; use pure local stdin model executable, no installation locally. Current57 and original7 approvedSDK inputs stay byteexact. Add explicit QA-only derivative of the frozen process source: Job flags0 before process resume, no TerminateJobObject call, drain/close only after real original group accounting total==known/active0/terminated0/no pending members. Preserve original API/accounting/identity behavior outside these named Job policy spans, no fake WinAPI results. Never kill or claim shared Windows Installer services/CA hosts. This is a QA execution profile, not product SDK/client acceptance. Target worker uses approved285 runtime34 and source7 plus this explicit derivative; all own input pins retained until original sc.exe and client jobs naturally retired, independent raw48 accounting/membership and actual no-kill Job flags verified. On any uncertainty skip close/cleanup/retry, retain original graph/pins and record boundedUNKNOWN; no savedPID adoption. Exact pre/post55guards/outside baseline, fixedMaskProxy/Owner/newCAservice absent and source package immutability; one fresh authorized10.20.30.11 actual attempt only after native build/caps/export-model/lint/generated-worker-source validation. Keep original262144 images/assets,1MiB upload,65536 context,8192line/16384 output,4096event/131072events, finite original RPC/poll budgets; no assertion/cap weakening. Real MPI engine lives outside ownership claims; normal CA known component/SCM resource closure plus checked return precedes client success, does not establish sharedhost process retirement/crash recovery. Native build compiles only unchanged StorageObject helper plus private client; exact294 product16 DLL/package not rebuilt. Review then scoped checkpoint/commit/push with actual outcome (normal accepted only if full receipts/retirement/poststate; any failure preservedpartial). Actual write/close uncertainty/crash recovery/production caller/activation/IPC/VPN/fullMB4 remain separate pending obligations.
 
 Existing REQ267/I2951 confirmed QA CRT emitter fix and fresh complete MSI execution, not new product functionality. Freeze exact old295 source11/build/client and failedb005 rawoutput/events/context/worker result/coordinators plus294 package/16CPP/current57/source7/runtime34; never edit old captures, rerun/clean/reuse oldprivatecohort or adopt oldpins. Add six private QA/two docs. Copy old native main and set stdout binary with checked _setmode(_fileno(stdout),_O_BINARY) BEFORE execute/MSI; keep same exact3016byte protocol1/strict singleLF parser/no CRLF alias. Build new main with unmodified frozen295 client/header/predicate/QAprofile and unchanged StorageObject helper, pinnedMSVC14.36 SDK22621 C++20 staticCRT W4WX;294 DLL/package unchanged. Use prior pure predicates as references, no new product SDK/host/CLI/network authority. Real no-install old/main-new main subprocess regression on explicit DEVELOPMENT paths: actual user-admin observation predicts740 or fixedprefix87 refusal before any MsiInstall, facts.ran0; old real CRT frame isCRLF and strict parser refuses, new actual stdout isLF and strict output-record parser accepts its diagnostic shape (never claim actualMSIpositive from localnegative). Keep original PID observations/EOF/exit/outputs and byte hashes, no normalization/rewrite. New coordinator is exact295 projection only client build/newlocalcohort/audit/one-attempt guard/review paths; preserve identical target RUNNER/pure strict decoder and no-kill natural-only profile. Remote path stays approved t295-msi-NEW12hex since that is frozen client package-path protocol, not reuse of b005; new task296 localcohort and freshUUID, exclusive stage/create refusescollision. Native fixedMaskProxy/Owner/service294 namespace had original known CA cleanup beforeMsi0 and two originalJobretirement/independentabsence55outsideequal, so existing30.11 can be used; old privatepin-close uncertainty remainsprotected. Before one newactual scope, check caps/frame/sourcemodels/real native emitter regression/source projection/PSparse and source hashes. Actual adminclient->realSYS deferredgate/full native threephase/initializer-knownclose/collision183/genericreadback/ownedcleanup plus originalRootH PIDbirth, two no-killJob rawflags0/raw48total==knownactive0terminated0/member0/knownclose,54orderedinputpincloses/55outsideequal and originalRPC/client closed results all required. No sharedMSIhost ownership/killing, no oldUNKNOWN query/cleanup, no assertion/time/image/stream/event/context limit changes. Record actual outcome honestly; source or targetfailure partial preserved, complete normal execution only if full original receipts. Review/checkpoint/commit/push then remaining originalREQ267 fault/uncertainty/recovery and productioncaller/activation/IPC/VPN/fullMB4 stillpending.
+
+Existing MB4 REQ267 missing durable local issuer-close uncertainty regression after normal realMSI296 passed. No confirmed product defect/newfeature. Add two committed native test-only TUs and one CMake test target; product implementation unchanged. Test-only TU includes exact installer_session.cpp after three named API macros: MsiGetPropertyW/MsiGetMode are explicit public-phase fixtures, CloseHandle delegates actual original token Close once then reports FALSE/ERROR_GEN_FAILURE in selected case. Windows headers preincluded, no production compile flags/source change. Actual OpenThreadToken/OpenProcessToken/GetTokenInformation/SID evaluation remain native: nonSYSTEM principal must refuse ACCESS_DENIED before all FS/SCM; never simulate SYSTEM or count fixture as realMSI. Real independent token observation establishes nonSYSTEM/no thread token, closes original control once; SYSTEM environment skip77 before fixture, explicitly CTest skip, no relaxedassertion. Test normal issuer-close control and delegated-success-reported-failure case on two complete heap owners retained through exit. Compare exact noFS/SCM/image/crypto/writes statistics, one installer query, business refusal5, recordabsent. Normal closes twice idempotently with issuerclosedtokens1; uncertain parent native_unknown/closedFalse/closeerror13/no write_unknown/issuerclosedtokens0, exact one original delegated native close, no reentry/retry or additional hook calls on repeatedclose/reentry; borrowed fakeSCM never reached or closed. No real object remains opened by injection after delegated success, stale uncertainty fields not retried. This verifies last issuer dependency propagation only, not initialized-store write/flush/earlier close retention, actualMSI fault/crash/concurrency/recovery/productioncaller/fullMB4. Freeze all current57 source inputs and old294-296 private sources/builds/proofs; CMake only test addition, original56 nonCMake byteexact. New native59 snapshot, pinned MSVC14.36 SDK22621 C++20 W4WX/staticCRT all20 CTests with original1314 skips disclosed and newtest actual pass required locally. Review exact test-only linker substitution by object/link log and no production usage; scope docs/ledger/checkpoint/commit/push then next remainingREQ267.
 ## Implementation Plan
+
+
 
 
 
@@ -1340280,3 +1340285,29 @@ Done Criteria:
 Planned Verification:
 - source-only:57/294/295/rawb005 exact/newmain mode-only/strictdecoder-profile/sourceprojection/lint-PSparse/caps.
 - fixture-only:real old/new negativeprocess stdoutCRLF-fail/LF-accept/noMSIran0, original exit/EOF and onefresh actualadmin->SYS/3phases/resourceclosure/2Jobs/54pins/55outside.
+
+### TASK-297: Add durable initializer issuer-close uncertainty regression
+Covers: REQ-267
+Gate Status: READY
+Files:
+- clients/desktop/windows_service/installer_session_fault_fixture.cpp
+- clients/desktop/windows_service/installed_initializer_fault_test.cpp
+- clients/desktop/windows_service/CMakeLists.txt
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Existing MB4 REQ267 missing durable local issuer-close uncertainty regression after normal realMSI296 passed. No confirmed product defect/newfeature. Add two committed native test-only TUs and one CMake test target; product implementation unchanged. Test-only TU includes exact installer_session.cpp after three named API macros: MsiGetPropertyW/MsiGetMode are explicit public-phase fixtures, CloseHandle delegates actual original token Close once then reports FALSE/ERROR_GEN_FAILURE in selected case. Windows headers preincluded, no production compile flags/source change. Actual OpenThreadToken/OpenProcessToken/GetTokenInformation/SID evaluation remain native: nonSYSTEM principal must refuse ACCESS_DENIED before all FS/SCM; never simulate SYSTEM or count fixture as realMSI. Real independent token observation establishes nonSYSTEM/no thread token, closes original control once; SYSTEM environment skip77 before fixture, explicitly CTest skip, no relaxedassertion. Test normal issuer-close control and delegated-success-reported-failure case on two complete heap owners retained through exit. Compare exact noFS/SCM/image/crypto/writes statistics, one installer query, business refusal5, recordabsent. Normal closes twice idempotently with issuerclosedtokens1; uncertain parent native_unknown/closedFalse/closeerror13/no write_unknown/issuerclosedtokens0, exact one original delegated native close, no reentry/retry or additional hook calls on repeatedclose/reentry; borrowed fakeSCM never reached or closed. No real object remains opened by injection after delegated success, stale uncertainty fields not retried. This verifies last issuer dependency propagation only, not initialized-store write/flush/earlier close retention, actualMSI fault/crash/concurrency/recovery/productioncaller/fullMB4. Freeze all current57 source inputs and old294-296 private sources/builds/proofs; CMake only test addition, original56 nonCMake byteexact. New native59 snapshot, pinned MSVC14.36 SDK22621 C++20 W4WX/staticCRT all20 CTests with original1314 skips disclosed and newtest actual pass required locally. Review exact test-only linker substitution by object/link log and no production usage; scope docs/ledger/checkpoint/commit/push then next remainingREQ267.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source pattern in clients/desktop/windows_service/installer_session.cpp actual token admission/close, installed_initializer.cpp close chain, existing288 private tokenclose model and296normal actual proof.
+- Assumption Handling: Verify actual nonSYSTEM/noThread control token first; SYSTEM skip77 explicitly, local newtest must pass unskipped.
+- Scope Boundary: Verify two native test TUs/CMake testonly/two docs; original56 nonCMake/product behavior unchanged.
+- Real Path / Mock Policy: Verify explicit fixture only Msi phase/property, real token identity/open/Close delegatedonce; never simulate SYS/claim realMSI acceptance.
+- Regression Surface: Test command ctest --test-dir fresh-build -C Release --output-on-failure -V with pinned W4WX all20CTests and exact counters/noFS/no record/no retries, compare actual control versus uncertain close.
+- Security/Safety Notes: Verify no unknown handle adoption/retry/destructor cleanup; delegated actual close before reportingfailure, complete owners heap retained; borrowed SCM never reached.
+- Shortcut Risk Check: Verify no new productionhooks or source changes/assertionrelaxation; only last issuer dependency conclusion.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to production instrumentation is isolated compiled test TU; ensure native identity paths real and linker chooses instrumented issuer only in test.
+Done Criteria:
+- Local normal and false-reported actual token close test pass unskipped,20CTest observed, original56/frozen294-296 intact, docs/roles/checkpoint/commit/push. No fullfault/recovery claim.
+Planned Verification:
+- source-only: exact testonly delta/nativeformat/frozeninputs/link selection/index.
+- fixture-only: real nonSYSTEM token and delegated native close/control, explicit MSIphase fixtures,terminal parent invariants/all20CTest originalEOF.

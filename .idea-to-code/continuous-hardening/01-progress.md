@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 existing REQ267 initializer uncertainty evidence
-- Next gate: Scoped normal execution passes; full REQ267 fault/recovery and production caller remain pending
+- Current focus: MB4 existing REQ267 initialized-store fault and recovery evidence
+- Next gate: Scoped local lastissuer-close fixture passes, actualMSI fault/recovery remains pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-296 REQ-267 requirements/acceptance matrix current revision1395 re-reviewed after disclosed I2961 ordering failure. Original Planner1394 preceded mode-only requirements correction; task files, minimal binary emitter, strictLF, frozen57/294/295/source7/runtime34, actual noInstall native emission and fresh normal original2Jobs/54pins/55outside criteria unchanged. This current Planner record occurs after execution, never backdated. No new scope or authority. Implementation Quality Contract and deferred uncertainty/recovery/caller/fullMB4 remain identical. | REQ-267 |
-| Implementer | Implemented TASK-296 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1395-20261218075334 PRE_EDIT_OK_ID continuous-hardening-preedit-r1395-20261218075425. Six private QA/two docs only: checked binary stdout before execute/MSI, strictLF/core/profile/caps unchanged. Real old/new original native processes both740 ran0 beforeMSI, oldCRLF refuses/newLF diagnostic accepts. Exact sourceprojection plus importsort; frozen57/294/295 bytes. Fresh real985d2ae3598a normalMSI0/threephase, original twoJobs natural knownclose/54orderedpins/55outsideequal/fiveRPC-local0closed. Remaining faults/recovery/caller/fullMB4 pending. | REQ-267 |
-| Validator | Validated command/path TASK-296 REQ-267 source-only: pinned nativebuild0/W4WX, Ruff lint-format/nativeformat/PSparse/generated-worker4 tests/21event mutants; original first import-order lint failure preserved/corrected. Exact57/294/295/rawfailedcaptures/source7/runtime34 frozen; exactprojection+importsort/targetRUNNER-PS identical. fixture-only: actual local old/new original740 ran0/noMSI EOF captures show realCRT oldCRLF refusal/newLF diagnostic; actual fresh985d2ae3598a native0/6063LF/threephases/realSYS initializer fullbinding-knownclose-collision183-readback-ownedcleanup. Original liveH PID12692/birth134420546606570714;2no-killJobs actual flags0/account total==known active0terminated0/membership0/knownclose,54orderedpins,55outsideequal;fiveRPC-local0closed. No unobserved tests. Normal scoped path passes; fullREQ267 fault/recovery/productioncaller/MB4 remain pending. | REQ-267 |
-| Reviewer | Reviewed TASK-296 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to decoderleniency/normalizing historicalcaptures is checkedbinary stdout before execution plus actual original native emitter test; implemented minimaloriginfix. Exact frozen core/profile/57/294/295 inputs and failedb005/privatepinuncertainty preserved. Actual new original process/2naturalJobs/54pin/55baseline closure observed, strictLF fullMSI0 genuineSYSTEM component acceptance. No additionalhost needed, no sharedMSIhostkill/oldcohortreuse/securitylimit relaxation or fabricated productchange. Source mock cases remain namedfixture-only. Approve scoped normal acceptance, not write/close uncertainty/crash recovery/caller/activation/fullMB4. | REQ-267 |
+| Planner | Planned TASK-297 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all plan updates: Existing MB4 REQ267 missing durable local issuer-close uncertainty regression after normal realMSI296 passed. No confirmed product defect/newfeature. Add two committed native test-only TUs and one CMake test target; product implementation unchanged. Test-only TU includes exact installer_session.cpp after three named API macros: MsiGetPropertyW/MsiGetMode are explicit public-phase fixtures, CloseHandle delegates actual original token Close once then reports FALSE/ERROR_GEN_FAILURE in selected case. Windows headers preincluded, no production compile flags/source change. Actual OpenThreadToken/OpenProcessToken/GetTokenInformation/SID evaluation remain native: nonSYSTEM principal must refuse ACCESS_DENIED before all FS/SCM; never simulate SYSTEM or count fixture as realMSI. Real independent token observation establishes nonSYSTEM/no thread token, closes original control once; SYSTEM environment skip77 before fixture, explicitly CTest skip, no relaxedassertion. Test normal issuer-close control and delegated-success-reported-failure case on two complete heap owners retained through exit. Compare exact noFS/SCM/image/crypto/writes statistics, one installer query, business refusal5, recordabsent. Normal closes twice idempotently with issuerclosedtokens1; uncertain parent native_unknown/closedFalse/closeerror13/no write_unknown/issuerclosedtokens0, exact one original delegated native close, no reentry/retry or additional hook calls on repeatedclose/reentry; borrowed fakeSCM never reached or closed. No real object remains opened by injection after delegated success, stale uncertainty fields not retried. This verifies last issuer dependency propagation only, not initialized-store write/flush/earlier close retention, actualMSI fault/crash/concurrency/recovery/productioncaller/fullMB4. Freeze all current57 source inputs and old294-296 private sources/builds/proofs; CMake only test addition, original56 nonCMake byteexact. New native59 snapshot, pinned MSVC14.36 SDK22621 C++20 W4WX/staticCRT all20 CTests with original1314 skips disclosed and newtest actual pass required locally. Review exact test-only linker substitution by object/link log and no production usage; scope docs/ledger/checkpoint/commit/push then next remainingREQ267. | REQ-267 |
+| Implementer | Implemented TASK-297 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1400-20261218081210 PRE_EDIT_OK_ID continuous-hardening-preedit-r1400-20261218081302. Two committed test TUs/CMake testonly/two docs. Actual original nonSYSTEM token admission and native close remain real, three explicit phase-property-close API test substitutions only in test executable. Normal vs successful-nativeclose-reportedfalse checks parent native_unknown/no retry/no record/noFS/SCM and terminal business refusal. Product56 unchanged/native59; pinnedall20pass after preserved signed expectation warning fixed with DWORD. Full initialized-store faults/actualMSI recovery/caller/MB4 pending. | REQ-267 |
+| Validator | Validated command/path TASK-297 REQ-267 source-only: original56 unchanged/frozen57 archived/all294-296 protectedinputs exact,clangformat,isolated test target; actual imports nativeCloseHandle/no MSI DLL in fixture versus MSI DLL in originaltest. Initial inspection assumption namedMSI imports corrected to actual ordinal dependency comparison, raw logs preserved. fixture-only: final81ae5tas pinnedbuild three originalcommands0closed/all20CTestpass/newtestunskipped/two actualtokencloses/normal and injectedfalse report parentuncertainty/no retry/no record/zeroFS-SCM-crypto-writes. Existing two1314reparseskips disclosed. Firstnm0xui7d W4WX signed expectation C4389 failure preserved, corrected DWORD no relaxed assertions. No actualMSI fault/fullinitialized-store/recovery/caller acceptance. | REQ-267 |
+| Reviewer | Reviewed TASK-297 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to adding production injection hooks is testonly compiled inclusion of unchanged issuer body; actual token checks and delegated originalClose remain real. Explicit publicMSI fixture is clearly not genuineSYSTEM or MSI acceptance. Original live token/control closes/no doubleclose, complete heap graph and once-only parentuncertainty state verified. NativeLink dependencies plus runtimeACCESS_DENIED versus invalidMSI demonstrate correct substituted testobject selection, unmodified production issuer library retainsMSI dependency. All20 tests/newfixtureunskipped/original2reparse1314skip and firstbuildfailure honest. New59 snapshot/original56/history intact. Approve scoped durable lastissuer-close regression; initialized-store faults/concurrency/crash/recovery/caller/fullMB4 remain pending. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -27410,5 +27410,128 @@ trust and full MB4 CLI/UI/VPN acceptance remain pending. Same-agent review.
 ### 2026-12-18T08:07:12+00:00 - checkpoint
 
 - Detail: TASK296 strict LF normal MSI acceptance: Checked native emitter binary mode and actual old-new CRT regression; fresh real SYSTEM normal initializer full closure acceptance; verified: source-only: pinnedbuild W4WX/Ruff/nativeformat/PSparse/generated-worker4/projection/frozen57-294-295-source7-runtime34. fixture-only: actual original local740 ran0 oldCRLF refusal/newLF diagnostic; actual985d2ae3598a originalclient0/strict6063LF/threephase/System-initializer-binding-close-collision-readback-ownedcleanup;two original no-killJobs knownclose/54pins/55outsideequal/fiveRPC-local0closed.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T08:10:05+00:00 - record-D
+
+- Detail: D-297-1: Existing MB4 REQ267 missing durable local issuer-close uncertainty regression after normal realMSI296 passed. No confirmed product defect/newfeature. Add two committed native test-only TUs and one CMake test target; product implementation unchanged. Test-only TU includes exact installer_session.cpp after three named API macros: MsiGetPropertyW/MsiGetMode are explicit public-phase fixtures, CloseHandle delegates actual original token Close once then reports FALSE/ERROR_GEN_FAILURE in selected case. Windows headers preincluded, no production compile flags/source change. Actual OpenThreadToken/OpenProcessToken/GetTokenInformation/SID evaluation remain native: nonSYSTEM principal must refuse ACCESS_DENIED before all FS/SCM; never simulate SYSTEM or count fixture as realMSI. Real independent token observation establishes nonSYSTEM/no thread token, closes original control once; SYSTEM environment skip77 before fixture, explicitly CTest skip, no relaxedassertion. Test normal issuer-close control and delegated-success-reported-failure case on two complete heap owners retained through exit. Compare exact noFS/SCM/image/crypto/writes statistics, one installer query, business refusal5, recordabsent. Normal closes twice idempotently with issuerclosedtokens1; uncertain parent native_unknown/closedFalse/closeerror13/no write_unknown/issuerclosedtokens0, exact one original delegated native close, no reentry/retry or additional hook calls on repeatedclose/reentry; borrowed fakeSCM never reached or closed. No real object remains opened by injection after delegated success, stale uncertainty fields not retried. This verifies last issuer dependency propagation only, not initialized-store write/flush/earlier close retention, actualMSI fault/crash/concurrency/recovery/productioncaller/fullMB4. Freeze all current57 source inputs and old294-296 private sources/builds/proofs; CMake only test addition, original56 nonCMake byteexact. New native59 snapshot, pinned MSVC14.36 SDK22621 C++20 W4WX/staticCRT all20 CTests with original1314 skips disclosed and newtest actual pass required locally. Review exact test-only linker substitution by object/link log and no production usage; scope docs/ledger/checkpoint/commit/push then next remainingREQ267.
+- Covers: REQ-267
+
+### 2026-12-18T08:10:10+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T08:11:44+00:00 - role-planner
+
+- Detail: Planned TASK-297 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all plan updates: Existing MB4 REQ267 missing durable local issuer-close uncertainty regression after normal realMSI296 passed. No confirmed product defect/newfeature. Add two committed native test-only TUs and one CMake test target; product implementation unchanged. Test-only TU includes exact installer_session.cpp after three named API macros: MsiGetPropertyW/MsiGetMode are explicit public-phase fixtures, CloseHandle delegates actual original token Close once then reports FALSE/ERROR_GEN_FAILURE in selected case. Windows headers preincluded, no production compile flags/source change. Actual OpenThreadToken/OpenProcessToken/GetTokenInformation/SID evaluation remain native: nonSYSTEM principal must refuse ACCESS_DENIED before all FS/SCM; never simulate SYSTEM or count fixture as realMSI. Real independent token observation establishes nonSYSTEM/no thread token, closes original control once; SYSTEM environment skip77 before fixture, explicitly CTest skip, no relaxedassertion. Test normal issuer-close control and delegated-success-reported-failure case on two complete heap owners retained through exit. Compare exact noFS/SCM/image/crypto/writes statistics, one installer query, business refusal5, recordabsent. Normal closes twice idempotently with issuerclosedtokens1; uncertain parent native_unknown/closedFalse/closeerror13/no write_unknown/issuerclosedtokens0, exact one original delegated native close, no reentry/retry or additional hook calls on repeatedclose/reentry; borrowed fakeSCM never reached or closed. No real object remains opened by injection after delegated success, stale uncertainty fields not retried. This verifies last issuer dependency propagation only, not initialized-store write/flush/earlier close retention, actualMSI fault/crash/concurrency/recovery/productioncaller/fullMB4. Freeze all current57 source inputs and old294-296 private sources/builds/proofs; CMake only test addition, original56 nonCMake byteexact. New native59 snapshot, pinned MSVC14.36 SDK22621 C++20 W4WX/staticCRT all20 CTests with original1314 skips disclosed and newtest actual pass required locally. Review exact test-only linker substitution by object/link log and no production usage; scope docs/ledger/checkpoint/commit/push then next remainingREQ267.
+- Covers: REQ-267
+
+### 2026-12-18T08:12:08+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T08:12:10+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1400-20261218081210
+
+### 2026-12-18T08:12:12+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-297; ready_output=continuous-hardening-r1400-20261218081210
+
+### 2026-12-18T08:13:00+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1400-20261218081259 for TASK-297
+
+### 2026-12-18T08:13:01+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1400-20261218081301: agent owns TASK-297
+
+### 2026-12-18T08:13:03+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1400-20261218081302 for TASK-297
+
+### 2026-12-18T08:20:54+00:00 - record-D
+
+- Detail: D-297-2: ## TASK297 durable initializer issuer-close regression
+
+Added installed_initializer_fault_test and its isolated issuer fixture TU to
+standalone Windows CTest. The test compiles unchanged installer_session.cpp
+with three test-only API substitutions: public MSI property/mode responses and
+CloseHandle reporting. Actual OpenThreadToken/OpenProcessToken/user-SID checks
+and original native CloseHandle remain real. Independent actual primary-token
+observation must be nonSYSTEM/no thread token; actual SYSTEM skips77 before
+fixture execution and is explicitly registered as a CTest skip. No fake SYSTEM
+identity, real MSI fault acceptance or production injection hook is introduced.
+
+Two complete owners test known close versus uncertainty after actual nonSYSTEM
+ACCESS_DENIED refusal. The known original process-token handle closes once.
+Selected fault delegates the actual successful close once, then reports FALSE/
+ERROR_GEN_FAILURE; parent preserves business refusal5, native_unknown true,
+closed false, generic close_error13 and no published record. Repeated close and
+initialize calls do not retry the native handle or query MSI again. All SCM,
+filesystem/image, crypto/write and release-acquisition counters stay zero.
+Complete owner graphs survive through original test process exit on failure;
+there is no attempt to clean or retry an uncertain recorded handle.
+
+Pinned MSVC14.36/SDK22621 W4WX/staticCRT final snapshot81ae5tas configures/builds
+and runs all20 CTests with original command EOF/exit0 observed. New two-case
+fixture passes unskipped with two actual delegated closes. Existing two reparse
+fixtures still disclose1314 skips; they are not new platform successes. First
+snapshotnm0xui7d build refuses C4389: the new conditional expected-error value
+was signed. Explicit DWORD expected value fixes the test without relaxing the
+assertion or warnings. Original failed snapshot/log remains preserved.
+
+Native import inspection confirms the fixture test has real CloseHandle but no
+MSI DLL dependency, while original initializer test retains msi.dll. MSI imports
+use ordinals: an initial review incorrectly expected named MsiGetPropertyW in
+imports, then corrected that inspection to compare actual DLL dependencies.
+Runtime case5 versus original invalid-MSI6 also confirms the explicit phase
+fixture is selected. Only this test target compiles the substitution TU.
+
+All original56 non-CMake native inputs and historical294-296 sources/proofs
+remain byte-exact. CMake adds only the test, giving native59 and tracked535.
+The old57 manifests remain historical and correctly reject a changed source
+context; do not fall back to old runtime/source guards. Root backend build,
+product SDK/package and remote hosts are unchanged. This is last issuer-close
+propagation under an explicit fixture, not initialized-store write/flush/earlier
+close retention, actual MSI faults, concurrency, crash recovery, authenticated
+production caller, activation/IPC or full MB4/VPN acceptance. Same-agent review.
+
+Run after the documented standalone native configure/build:
+`ctest --test-dir build/windows-owner -C Release -R "^installed_initializer_fault$" --output-on-failure -V`.
+- Covers: REQ-267
+
+### 2026-12-18T08:20:55+00:00 - role-implementer
+
+- Detail: Implemented TASK-297 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1400-20261218081210 PRE_EDIT_OK_ID continuous-hardening-preedit-r1400-20261218081302. Two committed test TUs/CMake testonly/two docs. Actual original nonSYSTEM token admission and native close remain real, three explicit phase-property-close API test substitutions only in test executable. Normal vs successful-nativeclose-reportedfalse checks parent native_unknown/no retry/no record/noFS/SCM and terminal business refusal. Product56 unchanged/native59; pinnedall20pass after preserved signed expectation warning fixed with DWORD. Full initialized-store faults/actualMSI recovery/caller/MB4 pending.
+- Covers: REQ-267
+
+### 2026-12-18T08:20:56+00:00 - role-validator
+
+- Detail: Validated command/path TASK-297 REQ-267 source-only: original56 unchanged/frozen57 archived/all294-296 protectedinputs exact,clangformat,isolated test target; actual imports nativeCloseHandle/no MSI DLL in fixture versus MSI DLL in originaltest. Initial inspection assumption namedMSI imports corrected to actual ordinal dependency comparison, raw logs preserved. fixture-only: final81ae5tas pinnedbuild three originalcommands0closed/all20CTestpass/newtestunskipped/two actualtokencloses/normal and injectedfalse report parentuncertainty/no retry/no record/zeroFS-SCM-crypto-writes. Existing two1314reparseskips disclosed. Firstnm0xui7d W4WX signed expectation C4389 failure preserved, corrected DWORD no relaxed assertions. No actualMSI fault/fullinitialized-store/recovery/caller acceptance.
+- Covers: REQ-267
+
+### 2026-12-18T08:20:57+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-297 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to adding production injection hooks is testonly compiled inclusion of unchanged issuer body; actual token checks and delegated originalClose remain real. Explicit publicMSI fixture is clearly not genuineSYSTEM or MSI acceptance. Original live token/control closes/no doubleclose, complete heap graph and once-only parentuncertainty state verified. NativeLink dependencies plus runtimeACCESS_DENIED versus invalidMSI demonstrate correct substituted testobject selection, unmodified production issuer library retainsMSI dependency. All20 tests/newfixtureunskipped/original2reparse1314skip and firstbuildfailure honest. New59 snapshot/original56/history intact. Approve scoped durable lastissuer-close regression; initialized-store faults/concurrency/crash/recovery/caller/fullMB4 remain pending.
+- Covers: REQ-267
+
+## TASK297 durable initializer issuer close uncertainty regression (gate: pass)
+
+- Timestamp: 2026-12-18T08:20:58+00:00
+- Delivered: Two committed native test TUs/CMake target verify terminal parent issuer-close uncertainty without production changes
+- Verified: source-only: original56/frozen57/294-296 intact,clangformat,test-only link/native imports review. fixture-only: final81ae5tas pinnedW4WX config-build-all20CTest original0closed, new2case test unskipped/two actual closes/no retry/no record/noFS-SCM; original2reparse1314skip and firstsigned-expectation C4389 buildfailure preserved.
+- Next: Commit/push297 then inspect existingREQ267 initialized-store write/flush/early-close uncertainty and recovery obligations; choose next required coherent scope before edits. Keep59 reference distinct from old57, no oldguard fallback or remote rerun/unknown cleanup. Full productioncaller/activation/IPC/CLI/VPN/MB4 pending.
+- Covers: REQ-267
+
+### Verification - TASK297 durable initializer issuer close uncertainty regression (gate: pass)
+
+- Timestamp: 2026-12-18T08:20:58+00:00
+- Verified: source-only: original56/frozen57/294-296 intact,clangformat,test-only link/native imports review. fixture-only: final81ae5tas pinnedW4WX config-build-all20CTest original0closed, new2case test unskipped/two actual closes/no retry/no record/noFS-SCM; original2reparse1314skip and firstsigned-expectation C4389 buildfailure preserved.
+- Covers: REQ-267
+
+### 2026-12-18T08:20:58+00:00 - checkpoint
+
+- Detail: TASK297 durable initializer issuer close uncertainty regression: Two committed native test TUs/CMake target verify terminal parent issuer-close uncertainty without production changes; verified: source-only: original56/frozen57/294-296 intact,clangformat,test-only link/native imports review. fixture-only: final81ae5tas pinnedW4WX config-build-all20CTest original0closed, new2case test unskipped/two actual closes/no retry/no record/noFS-SCM; original2reparse1314skip and firstsigned-expectation C4389 buildfailure preserved.; gate: pass
 - Covers: REQ-267
 

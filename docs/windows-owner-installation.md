@@ -4136,3 +4136,52 @@ product inputs, source7/runtime34, old294/295 sources and raw failures remain
 byte-exact. Inactive production initializer still has no production caller or
 activation/IPC authority. REQ267 write/close uncertainty, crash recovery, package
 trust and full MB4 CLI/UI/VPN acceptance remain pending. Same-agent review.
+
+
+## TASK297 durable initializer issuer-close regression
+
+Added installed_initializer_fault_test and its isolated issuer fixture TU to
+standalone Windows CTest. The test compiles unchanged installer_session.cpp
+with three test-only API substitutions: public MSI property/mode responses and
+CloseHandle reporting. Actual OpenThreadToken/OpenProcessToken/user-SID checks
+and original native CloseHandle remain real. Independent actual primary-token
+observation must be nonSYSTEM/no thread token; actual SYSTEM skips77 before
+fixture execution and is explicitly registered as a CTest skip. No fake SYSTEM
+identity, real MSI fault acceptance or production injection hook is introduced.
+
+Two complete owners test known close versus uncertainty after actual nonSYSTEM
+ACCESS_DENIED refusal. The known original process-token handle closes once.
+Selected fault delegates the actual successful close once, then reports FALSE/
+ERROR_GEN_FAILURE; parent preserves business refusal5, native_unknown true,
+closed false, generic close_error13 and no published record. Repeated close and
+initialize calls do not retry the native handle or query MSI again. All SCM,
+filesystem/image, crypto/write and release-acquisition counters stay zero.
+Complete owner graphs survive through original test process exit on failure;
+there is no attempt to clean or retry an uncertain recorded handle.
+
+Pinned MSVC14.36/SDK22621 W4WX/staticCRT final snapshot81ae5tas configures/builds
+and runs all20 CTests with original command EOF/exit0 observed. New two-case
+fixture passes unskipped with two actual delegated closes. Existing two reparse
+fixtures still disclose1314 skips; they are not new platform successes. First
+snapshotnm0xui7d build refuses C4389: the new conditional expected-error value
+was signed. Explicit DWORD expected value fixes the test without relaxing the
+assertion or warnings. Original failed snapshot/log remains preserved.
+
+Native import inspection confirms the fixture test has real CloseHandle but no
+MSI DLL dependency, while original initializer test retains msi.dll. MSI imports
+use ordinals: an initial review incorrectly expected named MsiGetPropertyW in
+imports, then corrected that inspection to compare actual DLL dependencies.
+Runtime case5 versus original invalid-MSI6 also confirms the explicit phase
+fixture is selected. Only this test target compiles the substitution TU.
+
+All original56 non-CMake native inputs and historical294-296 sources/proofs
+remain byte-exact. CMake adds only the test, giving native59 and tracked535.
+The old57 manifests remain historical and correctly reject a changed source
+context; do not fall back to old runtime/source guards. Root backend build,
+product SDK/package and remote hosts are unchanged. This is last issuer-close
+propagation under an explicit fixture, not initialized-store write/flush/earlier
+close retention, actual MSI faults, concurrency, crash recovery, authenticated
+production caller, activation/IPC or full MB4/VPN acceptance. Same-agent review.
+
+Run after the documented standalone native configure/build:
+`ctest --test-dir build/windows-owner -C Release -R "^installed_initializer_fault$" --output-on-failure -V`.

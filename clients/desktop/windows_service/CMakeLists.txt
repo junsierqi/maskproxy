@@ -181,5 +181,13 @@ if(BUILD_TESTING)
     owner_warnings(installed_initializer_test)
     add_test(NAME installed_initializer COMMAND installed_initializer_test)
     set_tests_properties(installed_initializer PROPERTIES TIMEOUT 10)
+    # Explicit MSI-phase fixture; actual native principal checks/close remain real.
+    # Its issuer object substitutes only in this test, never the production host.
+    add_executable(installed_initializer_fault_test installed_initializer_fault_test.cpp
+      installer_session_fault_fixture.cpp)
+    target_link_libraries(installed_initializer_fault_test PRIVATE owner_installed_initializer)
+    owner_warnings(installed_initializer_fault_test)
+    add_test(NAME installed_initializer_fault COMMAND installed_initializer_fault_test)
+    set_tests_properties(installed_initializer_fault PROPERTIES TIMEOUT 10 SKIP_RETURN_CODE 77)
   endif()
 endif()
