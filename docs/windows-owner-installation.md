@@ -3277,3 +3277,67 @@ fresh outer run and post guard succeed, this TASK is partial. SYSTEM composition
 trusted caller/initializer/IPC/recovery/installed96/fullVPN/fullMB4 remain pending.
 
 Private evidence fingerprints: {"bootstrap_sha256": "d8209d4e742748b3b35ae32a1a5538076f35c12033887e865d62b108efe30f9d", "cohort": "task284-context-9ea7582a5119", "coordinator_sha256": "1c5ecc16b9c55d1feb39be805cea59304118a1c43c0f126aafc2e38d11ebf494", "events_sha256": "c6a321128dd2e721f155778b311a4953cf15b746849b97b082b48830fa83fa52", "full_task_not_accepted": true, "local_exit": 1, "native_jobs": 3, "native_ordinary_exit": 0, "native_pins_closed": 53, "runner_sha256": "e5136df8850c8ffb92f6031959f32275a376f5b7eaad60fe5eef50fca77b1013", "runtime_signature_verified": true, "separate_readonly_post_guard": {"guard_hashes": 55, "independent_raw_accounting_cases": 3, "native3Jobs_retired": true, "native_expected_nonzero_natural_marker_false": true, "no_original_result_relabel": true, "old_local_coordinator_failed": true, "pins_closed_after_original_jobs": 53, "post_guard_equal": true, "readonly": true}}.
+
+
+## TASK285 ordinary new Windows context accepted; SYSTEM still pending
+
+Fresh285 corrects only the new QA caller's per-exit diagnostic oracle: require
+job_empty_before_close=true for integer exit0 and false for the expected87
+argument-refusal paths. This is directly anchored to frozen product _drain_job's
+exit0-only branch and actual284 flags, not a weakened cleanup rule. The original
+259 native runner remains byte-identical except the new namespace. Every original
+closed/exitconfirmed/drained/independentempty/no-live-output/native childEOF/code/
+onceclose/53pin/signature/ACL/byte/time and poststate requirement remains.
+
+New independent raw validation requires contiguous bounded/hash-bound events,
+exactly three successful original48byte Job-accounting records, raw total==
+known==1+observedchildren and zero active/terminated before close, all three
+case closes before the first pin release,53 adjacent before/known-close pairs in
+order with the same retired graphs and a terminal no-failure receipt. Models
+directly reparse immutable284 native bytes (source-only reparse, not new runtime
+acceptance), prove old outer refusal/new per-exit semantics, inspect the actual
+source branch and reject altered API results/counts/raw bytes/flags/reordered/
+missing receipts.10 source methods/132 negatives, Ruff/format and PS bootstrap/
+wrapper parse pass. The framed decoder is byte-exact with284's8 actual local
+PowerShell vectors; that retained codec evidence is not an unrun fresh test.
+Product54/28/source142/SDK96/package98 and all executed283/284/archive inputs match.
+
+One actual fresh cohort9bc637e4389f completes create/extract/stage/ready/ordinary/
+post RPCs0/channelclosed (3.925/5.520/3.294/3.445/2.557/3.213seconds), with original
+local coordinator0/closed/stderr empty. All34 runtime/current7 QA-seed bytes and
+actual PSF signature match; private Python3.13.17 is invoked by its explicit
+approved path with isolated/-B mode, never PATH or global installation. Public
+framed script input stays within65536 total/65532 body and command8192, all phase
+deadlines60seconds unchanged. Context bytes come from the flushed size/hash-bound
+private manifest through the unchanged trusted memory-stdin adapter; no SSH EOF
+is treated as a product retirement receipt.
+
+Cases version0/actor-argument87/storage-argument87 all observe outputEOF, original
+independent Job emptiness and exact expected diagnostic flags true/false/false.
+Three original Jobs (including observed console children) fully retire before
+all53 pins close. Raw118events/62502bytes SHA256 is
+b19f8654cc0bba1f1e9ffcbe3b0350dc435b233d3ce221af9c5fe07618432bcb.
+The stricter independent event validator passes all three raw48byte records and
+53 ordered closes. Required native result/event readback hashes match stdout.
+Final55 hashes and environment/Python registry/associations/service-definition
+snapshots equal the admitted ready/baseline; no fixed product directory, SCM test
+service, driver, network policy or device authorization was created or exercised.
+
+Private task285-new-windows-context-audit.json acceptedtrue records only this
+ordinary QA context. It is not installed96, SYSTEM composition, trusted production
+service/caller/initializer/IPC/recovery or fullVPN/MB4 acceptance. Account/SYSTEM
+are trusted; managed QA root creation is not native product ownership proof;
+signature/hash/version provenance is not vulnerability clearance. The cloned
+account SID is not physical-device identity. Same-agent review only.
+
+Keep283 root/unknown readers and284's original outer1 exactly as recorded; neither
+is relabeled successful, retried or cleaned.285 uses another fresh private root on
+the same authorized host; no additional server is needed for those QA corrections.
+The ordinary prerequisite is now accepted, while parentREQ263 remains partial
+until a separately planned fresh actual SYSTEM composition run closes original
+process/Job/SCM/cleanup/postguard evidence. Next adapt native QA namespace/private
+root/independent OS SID context from this approved runtime, rebuild with pinned
+toolchain and preserve all corrected two-read/five-case/full2680/Base64/security/
+lifetime bounds before any actual SYSTEM launch. Production entry stays closed.
+
+Private accepted-audit SHA256 40d78e6c9e4c5c0290e54ce188ac38e02406dea288f58959b06b410dc415b74f; source 9ad296c623138d4496a0f4257c9ab32243c28c632d71bdc85959fc7eda1672fb; bootstrap 7c70512113d999da9b2fc386f52d72e3fd460c5166ce553e2337823b4bb2a882; runner 70f4a2dd163d754b55a990a91b82b01d2f8931302bc35e5ef7394468d59ba68e.
