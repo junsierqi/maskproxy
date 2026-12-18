@@ -5445,3 +5445,66 @@ Separate actor waits original writer-host EOS before owned ID/SD cleanup;
 its own Job retirement and service observer delete/absence precede55 input pins.
 Build/source/models must pass before separately gated actual execution.
 REQ267 concurrency/crash recovery/productioncaller/fullMB4 remain open.
+
+
+## TASK320 first State fault evidence contract and native ABI accepted
+
+This is a private test contract, not installation/cleanup authority. A640-byte
+versioned envelope contains the unchanged128-byte ABI2 five-readcap capsule,
+40 immutable fault facts, four original object IDs/SD commitments, full32-byte
+serviceSID and trusted test image binding. Code review uses the previously
+reserved24 bytes for the original admitted ProgramFiles parent ID, keeping640
+while binding the inherited ancestor explicitly. No product mutable getter,
+writer/SCM/MSI handle, DPAPI plaintext/nonce/ciphertext is added to metadata.
+The original five target-local kernel capabilities retain their original meaning.
+
+| Owner | Resources and required boundary |
+| --- | --- |
+|Genuine SYSTEM MSI parent|Original session/action thread, exclusive disabled service creator/SCM, image and uncertain initializer; retain whole graph until original host EOS, not knownclose|
+|Ordinary approved worker|Own live-overlap SCM/service reference and five target-local readcaps; real native admission before ACK, full original host/owned Job retirement and service absence before55pins|
+|Proposed SYSTEM actor|Only separately opened read-only metadata for ProgramFiles ancestor/ownerdir/State/imagedir/image, original host readH and private binding/proof pipes; no mutable writer/SCM/session transfer|
+|Serialized contract|IDs/SIDs/commitments and scalar facts only; never sufficient by itself to reopen/adopt/clean a name|
+
+The actor's future47 ordered40-byte intent/result records describe binding,
+original-host wait, host/token read-close and per-object open/ID-SD/disposition/
+delete-close/metadata-close/absence, in State/ownerdir/image/imagedir order,
+then parent close. Operation results have explicit per-kind meaning; a
+validation result is not fabricated as a direct Win32 return. A720-byte terminal
+contains original96-byte host proof, exact counts, four IDs, actual protected
+112/112-byte store and96/96-byte image descriptors, and hash of the original
+640-byte binding. It requires writer retirement/exit0 within5000ms, all metadata
+and closes, and zero protected data reads. Actor Job emptiness remains an outer
+worker observation after actor exit, never a claim while the actor is deleting.
+
+Total47*40+720=2600 bytes fits a named new4096-byte actor evidence profile;
+historical96-byte host profile remains frozen. No8192-frame/16384-stream/
+262144-image/1MiB-input/time/4096-event/131072-total/256-event-count limit is
+raised. Full actor hex5200 must not become one event: log each40-byte operation
+and the720-byte terminal separately. The141-event prior baseline plus47+two
+metadata events gives a prospective190 budget, to verify on the future producer.
+Strict complete decoding rejects any failed/missing/reordered/extra operation
+or terminal. Diagnostic decoding accepts only exact prefixes or a terminal
+failure record as incomplete, never as cleanup success.
+
+Local synthetic checks reject56 capsule/452 actor/88 SD/47 partial cases, plus
+74 unchanged legacy wire negatives. Two opaque commitment/ancestor variants
+are allowed separately, not mislabeled rejected/native-authorized. Initial
+ancestor-field fixture expectations were corrected from reserved-byte mutation
+to opaque-ID semantics before native use; duplicate/wrong-volume parents fail.
+Native stage limps0bo passes7 original commands0/outputEOF: nativeformat/Ruff/
+Pythonformat/models/configure/pinnedMSVC14.36-SDK22621-C++20-staticCRT-W4WX build
+and original layoutprobe16272exit0/empty stderr/96 rawbytes.24 sizeof/offset
+values exactly match the independent Python layout, including parentID616 and
+all640/40/720 bounds. Legacy compile-header metadata is synthetic/unexecuted;
+this probe calls no SYSTEM/MSI/file/SCM/cleanup API.
+
+All59-319 product/SDK/evidence inputs remain exact. This accepts only the
+contract/layout component. No protected State fault, metadata transfer,
+disposition, process/thread/Job cleanup or service activity is executed here.
+Next build the complete genuine-MSI parent/client/SYSTEM actor with this frozen
+contract and319 fault seam, using294 fixedimage/service borrow and318 lifetime/
+SCM observer. Carry the binding through a private read-only inherited pipe;
+validate inherited metadata rights and IDs/SDs, wait originalwriter-host EOS,
+then open owned deletion handles and emit per-call receipts without retry.
+Keep all originalfailure/UNKNOWN and build/source/model gates before actualrun.
+REQ267 recovery/concurrency/caller/fullMB4 remain open.
