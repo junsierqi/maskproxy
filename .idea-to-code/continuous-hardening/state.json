@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T12:50:00+00:00",
+  "updated_at_utc": "2026-12-18T13:00:28+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1462-20261218124347",
-  "exploration_output_plan_revision": 1462,
-  "exploration_output_at_utc": "2026-12-18T12:43:47+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1465-20261218125219",
+  "exploration_output_plan_revision": 1465,
+  "exploration_output_at_utc": "2026-12-18T12:52:19+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1462-20261218124347",
-  "ready_task_output_plan_revision": 1462,
-  "ready_task_output_at_utc": "2026-12-18T12:43:47+00:00",
-  "current_focus": "MB4 REQ267 isolate private staging directory creation primitive",
-  "next_gate": "Readonly large framing and precreation branch accepted; actual creation-write cause and SCM proof pending",
+  "ready_task_output_id": "continuous-hardening-r1465-20261218125219",
+  "ready_task_output_plan_revision": 1465,
+  "ready_task_output_at_utc": "2026-12-18T12:52:19+00:00",
+  "current_focus": "MB4 REQ267 complete staging integration observation",
+  "next_gate": "Ordinary directory primitive accepted; integrated stage cause and SCM proof pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3801,6 +3801,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK317 ordinary private staging primitive accepted",
+      "timestamp_utc": "2026-12-18T13:00:27+00:00",
+      "event_sequence": 5356,
+      "delivered": "Trace-only original directory-security and manifest-write primitive with actual ordinary ownership evidence",
+      "verified": "source-only: exactfunctions-SD-rootguards/frozen59-316/nativePSparse/Ruff; fixture-only:8namespace66trace33prefix. Actual23204exit0EOF/3childgraphs0/RPC0closed/all33APIreturns/3privatedirs77bytes manifest preserved/full30555-inventory beforeafter equal. No MSI-SCM/nativeClose receipt.",
+      "next": "Commit/push317 then inspect full integrated315 phase preparation source and scope one fresh ordinary complete-stage trace-only experiment, no nativebuild/MSI/service. Compare originalpacket/context/SID/Guard/PrivateNew order and channel driver ratherthan guessingAPIdefect; retain authcopy316 and bounded314 child, exactSD/caps/full305 beforeafter, preserve failedrunbindings/oldEOSUNKNOWN. If complete preparation passes with traceonly changes, record oldcausestillunverified and use reviewed observability in next fresh genuineSCM build/acceptance. FullREQ267/MB4 open.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5669,8 +5681,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1462,
-  "event_sequence": 5344,
+  "plan_revision": 1465,
+  "event_sequence": 5357,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -10007,6 +10019,16 @@
           "REQ-267"
         ],
         "plan_revision": 1462
+      },
+      {
+        "timestamp_utc": "2026-12-18T12:52:18+00:00",
+        "event_sequence": 5346,
+        "role": "planner",
+        "evidence": "Planned TASK-317 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after316 readonlyframe/precreation pass. Two privateQA/two docs/onefreshordinary t317-dir namespace/all59-316 fixed. Trace-only originalPrivateNew-CheckPrivate-WriteNew perAPI/securitydescriptor-Create-ACL-CreateNew-Write-Flush-Dispose; exactownerSYSTEM-userprotectedSD/profile-root-ancestry/exclusivity/noauthmanifest, inputsintentionallypreserved not productioncleanup. Source-model/nativePSparse/Ruff beforeoneactual31420s+5s originalchild/authcopy316/full305beforeafter orboundedUNKNOWN. No fakeSYSTEM/nativebuild-MSI-SCM-Statewrites/oldretry/limitrelaxation; exactcauseunproven.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1465
       }
     ],
     "implementer": [
@@ -13422,6 +13444,16 @@
           "REQ-267"
         ],
         "plan_revision": 1462
+      },
+      {
+        "timestamp_utc": "2026-12-18T13:00:25+00:00",
+        "event_sequence": 5353,
+        "role": "implementer",
+        "evidence": "Implemented TASK-317 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1465-20261218125219 PRE_EDIT_OK_ID continuous-hardening-preedit-r1465-20261218125315. Two privateQA/two docs/trace-only originalfunctions/exactSD-SID-root guards/one freshordinarynamespace/77byte manifest. Local8namespace66trace33prefix/nativePSparse/Ruff; actual23204exit0EOF/3originalchildgraphs retired/all33APImarkers/full305beforeafter55 equal. Inputs intentionallypreserved, managedDispose notnativeClose receipt; no MSI-SCM-storewrites/all59-316 unchanged.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1465
       }
     ],
     "validator": [
@@ -16626,6 +16658,16 @@
           "REQ-267"
         ],
         "plan_revision": 1462
+      },
+      {
+        "timestamp_utc": "2026-12-18T13:00:26+00:00",
+        "event_sequence": 5354,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-317 REQ-267 source-only: originalprimitive inverse/exactjoiningnewline/root-profile-SID-DACL/reparse/newnamespace/exclusivefile/manifestcommitment/frozen59-316/nativePSparse/Ruff. fixture-only:17540-33452-35744-5668exit0EOF/8namespace66stricttrace33prefix models. Actual23204exit0EOF14.936s/originalchildren26052-31156-15004exit0/3IOthreads-input-bothEOF knownclosed; directoryRPC0closed1.624s/all33SD-Create-ACL-FileWrite-Flush-Dispose-readback labels/3privatedirs77byteshash ba88eb3ff6ed7dac32a9f84441844295d9edb5182d2b1395e992ec3def8e61cc. Full305beforeafter/252inventory55 equal. No nativeClose status/SCM proof; originalstagecause unverified.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1465
       }
     ],
     "reviewer": [
@@ -19820,6 +19862,16 @@
           "REQ-267"
         ],
         "plan_revision": 1462
+      },
+      {
+        "timestamp_utc": "2026-12-18T13:00:27+00:00",
+        "event_sequence": 5355,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-317 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern trace-only originalordinaryfunctions retains exactprivateSD and rootguards; no fakeSYSTEM or productauth. Obvious better alternative to declaringAPIdefect or blindnative retry is fullscriptintegrationtrace: all33 originalprimitive calls actuallyreturn but oldintegratedstagecause remainsunknown. Newordinaryinputs intentionallyretained/no nativeCloseHandle or cleanup claim, alloriginallocalchildren/threads retired and full305beforeafter stable. All59-316 andoldUNKNOWN fixed; approve scopedordinaryprimitive only, SCM-Statefault-recovery/fullMB4 open.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1465
       }
     ],
     "closer": []
@@ -19827,22 +19879,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5334,
+  "exploration_output_event_sequence": 5347,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5335,
+  "ready_task_output_event_sequence": 5348,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1403-20261218082324",
-      "timestamp_utc": "2026-12-18T08:23:24+00:00",
-      "plan_revision": 1403,
-      "event_sequence": 5091,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-298"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1406-20261218083531",
       "timestamp_utc": "2026-12-18T08:35:31+00:00",
@@ -20051,15 +20092,26 @@
         "TASK-316"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1465-20261218125219",
+      "timestamp_utc": "2026-12-18T12:52:19+00:00",
+      "plan_revision": 1465,
+      "event_sequence": 5348,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-317"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-316",
-  "current_task_entered_at_utc": "2026-12-18T12:43:49+00:00",
-  "current_task_event_sequence": 5336,
-  "current_task_ready_output_id": "continuous-hardening-r1462-20261218124347",
+  "current_task_id": "TASK-317",
+  "current_task_entered_at_utc": "2026-12-18T12:52:21+00:00",
+  "current_task_event_sequence": 5349,
+  "current_task_ready_output_id": "continuous-hardening-r1465-20261218125219",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-18T12:50:00+00:00",
-  "current_task_closure_event_sequence": 5344,
+  "current_task_closed_at_utc": "2026-12-18T13:00:28+00:00",
+  "current_task_closure_event_sequence": 5357,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -23260,23 +23312,33 @@
       "event_sequence": 5344,
       "entry_event_sequence": 5336,
       "ready_task_output_id": "continuous-hardening-r1462-20261218124347"
+    },
+    {
+      "task_id": "TASK-317",
+      "status": "verified",
+      "reason": "checkpoint TASK317 ordinary private staging primitive accepted: Trace-only original directory-security and manifest-write primitive with actual ordinary ownership evidence",
+      "next": "Commit/push317 then inspect full integrated315 phase preparation source and scope one fresh ordinary complete-stage trace-only experiment, no nativebuild/MSI/service. Compare originalpacket/context/SID/Guard/PrivateNew order and channel driver ratherthan guessingAPIdefect; retain authcopy316 and bounded314 child, exactSD/caps/full305 beforeafter, preserve failedrunbindings/oldEOSUNKNOWN. If complete preparation passes with traceonly changes, record oldcausestillunverified and use reviewed observability in next fresh genuineSCM build/acceptance. FullREQ267/MB4 open.",
+      "timestamp_utc": "2026-12-18T13:00:28+00:00",
+      "event_sequence": 5357,
+      "entry_event_sequence": 5349,
+      "ready_task_output_id": "continuous-hardening-r1465-20261218125219"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1462-20261218124430",
-  "pre_edit_plan_revision": 1462,
-  "pre_edit_at_utc": "2026-12-18T12:44:30+00:00",
-  "pre_edit_event_sequence": 5339,
-  "pre_edit_task_id": "TASK-316",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1465-20261218125315",
+  "pre_edit_plan_revision": 1465,
+  "pre_edit_at_utc": "2026-12-18T12:53:15+00:00",
+  "pre_edit_event_sequence": 5352,
+  "pre_edit_task_id": "TASK-317",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task316_transport_probe.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task316_transport_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task317_directory_probe.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task317_directory_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1462-20261218124347",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1462-20261218124347",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1465-20261218125219",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1465-20261218125219",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -33564,6 +33626,23 @@
       "plan_revision": 1462,
       "event_sequence": 5339,
       "at_utc": "2026-12-18T12:44:30+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1465-20261218125315",
+      "task_id": "TASK-317",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task317_directory_probe.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task317_directory_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1465-20261218125219",
+      "exploration_output_id": "continuous-hardening-explore-r1465-20261218125219",
+      "visible_output_id": "continuous-hardening-visible-r1465-20261218125313",
+      "plan_revision": 1465,
+      "event_sequence": 5352,
+      "at_utc": "2026-12-18T12:53:15+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -43348,6 +43427,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1462-20261218124347",
       "event_sequence": 5338,
       "acquired_at_utc": "2026-12-18T12:44:28+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1465-20261218125314",
+      "owner": "agent",
+      "task_id": "TASK-317",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task317_directory_probe.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task317_directory_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1465,
+      "ready_task_output_id": "continuous-hardening-r1465-20261218125219",
+      "exploration_output_id": "continuous-hardening-explore-r1465-20261218125219",
+      "event_sequence": 5351,
+      "acquired_at_utc": "2026-12-18T12:53:14+00:00"
     }
   ],
   "delegation_records": [
@@ -46521,7 +46616,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1462-20261218124427",
+  "visible_output_id": "continuous-hardening-visible-r1465-20261218125313",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -51576,6 +51671,20 @@
       "at_utc": "2026-12-18T12:44:27+00:00",
       "assistant_body_sha256": "86e7ff9b6b5a65310ea081a434c453007e5bb3a62b86dfc0eec3fbcc04a5479b",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1465-20261218125313",
+      "task_id": "TASK-317",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1465-20261218125219",
+      "exploration_output_id": "continuous-hardening-explore-r1465-20261218125219",
+      "plan_revision": 1465,
+      "event_sequence": 5350,
+      "at_utc": "2026-12-18T12:53:13+00:00",
+      "assistant_body_sha256": "3b70e4e02198288f72586d19456ca9e52dedc0dcab5110f13d90b269465277ac",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -51883,9 +51992,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T12:43:44+00:00",
-  "master_backlog_plan_revision": 1462,
-  "master_backlog_event_sequence": 5332,
+  "master_backlog_synced_at_utc": "2026-12-18T12:52:16+00:00",
+  "master_backlog_plan_revision": 1465,
+  "master_backlog_event_sequence": 5345,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -56738,6 +56847,28 @@
         "REQ-267"
       ],
       "plan_revision": 1462
+    },
+    {
+      "timestamp_utc": "2026-12-18T12:52:12+00:00",
+      "id": "D-317-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ267 isolate ordinary private staging primitive after316 frame/precreation pass. Two privateQA/two docs/all59-316-SDK frozen; one newt317-dir-UUID scope under approvedprivate root, no nativebuild/MSI/SCM/ProgramFiles/State/DPAPI/VPN or oldscope action. Derive exact315 CheckPrivate/PrivateNew/WriteNew with trace-only inserts before-after TestPath/DirectorySecurity allocation/SetSD/DirectoryInfo.Create/ACL check and originalFileStream CreateNew-Write-Flush-Dispose. ExactSYSTEM+currentSID protectedDACL owner/currentprofile/root/ancestry admission and one small nonsecret manifest/readback; directory inputs/evidence intentionally retained as normalprivate QA staging, not runtime cleanup/recovery. ManagedDispose result not nativeCloseHandle receipt. Bounded314 originalchild20s+5s, authcopy316, originalcoordinator/pipegraphs and remotephase trace/full305beforeafter/55-inventory observed orboundedUNKNOWN; no retry/timeoutrelaxation/newserver/namecleanup. Source namedprojection/nativePSparse/localpredicate models/Ruff reviewed before oneactual ordinaryprimitive, result/docs/roles/checkpoint/commit/push then choose minimal evidenced fix. FullSCM/REQ267/MB4 open.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1462
+    },
+    {
+      "timestamp_utc": "2026-12-18T13:00:24+00:00",
+      "id": "D-317-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK317 ordinary private directory primitive accepted\n\nThe private probe derives original315 CheckPrivate/PrivateNew/WriteNew with\ntrace-only inserts. The inverse preserves every original function byte plus\none explicit joining newline; that separator was corrected in the initial\nmodel expectation before remote use. Exact protected owner/currentSID+SYSTEM\nDACL, approved profile/root/ancestors, reparse checks, fresh namespace and\nexclusive manifest creation remain unchanged. The .NET\n[DirectoryInfo.Create contract](https://learn.microsoft.com/en-us/dotnet/api/system.io.directoryinfo.create?view=netframework-4.8.1)\nis source context, not evidence of a target return.\n\nLocal17540/33452/35744/5668 checks exit0/outputEOF: Ruff/format, exact primitive\nprojection,8 invalid namespace identities,66 strict trace refusals and33\npartial-prefix diagnoses, two native PowerShell profiles parsed. Initial unused\nlint directive and separator-model failure are preserved, with no remote retry.\nActual coordinator23204 exits0/outputEOF/empty stderr in14.936s. Original local\nchildren26052 before,31156 probe and15004 after all exit0 with input closure/\nboth EOFs and three tracked pipe threads retired. Actual directory RPC0 closes\nin1.624s; all33 ordered trace labels occur, including SD allocation/application,\nthree original DirectoryInfo.Create returns/privateACL checks and original\nFileStream create/write/Flush(true)/Dispose/readback.\n\nFresh t317-dir-c0197502823a contains three private directories and a77-byte\nnonsecret manifest, SHA256ba88eb3ff6ed7dac32a9f84441844295d9edb5182d2b1395e992ec3def8e61cc.\nThese ordinary QA inputs are intentionally preserved like prior staging inputs;\nthere is no deletion or cleanup/recovery claim. Managed Dispose returned;\nnative CloseHandle status is not exposed and is explicitly not claimed.\nIndependent full305 snapshots/252-service inventory/original55 guards are\nexact beforeafter. All59-316 sources/builds/failures/UNKNOWN remain frozen.\nNo MSI, service, ProgramFiles/store/DPAPI/VPN action occurs.\n\nThe primitive succeeds but does not reproduce or explain the two original\nintegrated stage timeouts. No managed API defect is established. Next inspect\nthe complete original preparation-script path with trace-only instrumentation,\nfresh ordinary identity and preserved auth-copy ownership, before another native\nbuild. Keep original315/313 bindings nonreusable and their command EOSUNKNOWN.\nSCM lifetime/Statefault/recovery/caller/fullREQ267/MB4 remain open.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1465
     }
   ],
   "pending_plan_update_sections": [],
@@ -57275,8 +57406,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "835046c0013094a3516c9af956f65dd2b073f4496de92c994ff59d53e97151c3",
-  "ready_task_output_plan_fingerprint": "835046c0013094a3516c9af956f65dd2b073f4496de92c994ff59d53e97151c3",
+  "exploration_output_plan_fingerprint": "c73cc11e3d04bfec6503ae6931a288725b015509e4c471062b2ad4d047d441c8",
+  "ready_task_output_plan_fingerprint": "c73cc11e3d04bfec6503ae6931a288725b015509e4c471062b2ad4d047d441c8",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

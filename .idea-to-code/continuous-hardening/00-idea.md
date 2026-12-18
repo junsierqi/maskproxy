@@ -1278427,6 +1278427,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278478,29 +1278479,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 ## Controlled Exploration
 
 - Exploration Needed: yes
-- Exploration Mode: option-comparison
-- Trigger:315 repeats silent20s stage timeout before directories/MSI, independentcontext and3simplechannels pass; connector consumesauthdict.
+- Exploration Mode: no-fork
+- Trigger:316 proves originalframe/post/fullcontext/precreation branch; actual315 creation-write section stillsilent.
 - Constraints:
-  - Two privateQA/two docs/frozen59-315, readonlySSH only under originalchild20s+5s and approved hostkey/context.
+  - Two privateQA/two docs/frozen59-316; only freshordinary private QA directories/manifest, preserve all oldunknown.
 - Planned Scope:
-  - Required Now: Separate frame-size/read/JSON/branch evidence; copy auth before consuming connector.
-  - Deferred: Fresh nativebuild/actualSCM/Statefault/recovery/fullMB4.
-  - What READY Will Cover: Local source-model review and bounded readonly probes with original lifecycle/context evidence.
+  - Required Now: Trace each original managed creation-write call and compare originalprotectedcontext beforeafter.
+  - Deferred: NativeMSI rebuild/SCM lifecycle/Statefault/recovery/fullMB4.
+  - What READY Will Cover: Namedsource/localchecks then one freshordinary privateprimitive and bounded recordedresult.
 - Options Considered:
-  - Raise timeout/newserver/retry oldrun: rejected without cause evidence.
-  - Readonly small-vs-fullframe/explicit no-write branch traces: chosen to locate first missing execution point.
+  - Instrument original PrivateNew/WriteNew under freshprefix with exactSD and no product/source behavior changes.
 - Decision:
-  - Chosen option: Bounded readonly transport/branch diagnostics and explicit authcopy helper.
-  - Decision reason: Simple thirdchannel theory is disproven and nativeMSI has not started; isolate missing boundary before more builds.
-  - Rejected options: Reusing burnednativebinding, private directory creation, changing productauth or broad cleanup.
-  - Unverified items: Actual frame/startup/branch cause and future SCM lifecycle.
+  - Chosen option: Per-call ordinary private staging primitive.
+  - Decision reason: Locates first missing APIreturn before another nativebuild; publicmethod contract cannot establish actualhost behavior.
+  - Rejected options: More blindnative retries, broadpermissions/timeout changes, oldscope cleanup or fabricatedSYSTEM.
+  - Unverified items: Which manageddirectory/write call fails orhangs and originalremoteEOS iftimeout.
   - Decision adequacy:
-    - Alternatives checked:315 originalprimaryerror/readonly19768/directoriesabsent/3PSchannels9144/285dictclear source/314 ownership.
-    - Why selected path is better under current constraints: New evidence without service/protected data mutation or repeatednative build.
-    - Not-proven-optimal boundary: Diagnostic trace is not immutable process identity or realSCM acceptance.
+    - Alternatives checked:315 source/failedstage,316 readonlytrace/current305, Microsoft DirectoryInfo.Create DirectorySecurity contract.
+    - Why selected path is better under current constraints: Touches only one new ordinaryprivate QA namespace and leaves evidenceinputs intact.
+    - Not-proven-optimal boundary: Managed staging result not nativeCloseHandle/securityinitializer or SCM proof.
 - Verification Plan:
-  - source-only: Frozen inputs/readonlyguards/trace markers/framing commitments/authcopy/no credentialslogs/nativePSparse/Ruff.
-  - fixture-only: Independent consumption/schema/projection models then actual boundedreadonlySSH groups and full305 snapshots; no fakeMSI.
+  - source-only: Named trace-only sourceprojection/exactACL/root-path guards/manifest-noauth/frozen59-316/nativePSparse/Ruff.
+  - fixture-only: Independentframing/trace/namespace predicates then one actualordinary privateprimitive/ownedlocalchild20s+5s/full305beforeafter orboundedUNKNOWN.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279877,7 +1279877,10 @@ REQ267 repair evidenced I3131 only: private bounded SFTP batch worker and local 
 REQ267 fresh retained-SCM acceptance with bounded314 batches. Three privateQA/two docs; native59/SDK/312parent-observer/313failedrun/314helper frozen. Named312 builder metadata-only derivative creates fresh compiledrun/private stage and receipt, no service/source/API/cap change. Named313 controller derivative selects newbuild, uses314 exact12 exclusiveupload/fivecappedreadonly evidence in originalownedlocalchild20s+5s, saves primary phase error class/source lines before any diagnosis and skips download before nativecalling marker. Original305 beforeafter/55pins/privateACL/SID/hostkey/252service inventory and genuineMSI/realSYSTEM/ACK-before-resume/strict helperJob1/nativehostH/EOF/fiveoncecaps/serviceowneddelete-after-original-lifetime/1060absence/55pinclose remain required. Before one actual attempt: pinnednative build/localMSI0-helper-client negatives, independent35SCM-event/74wire19audit87context62SCMpolicy/deployment/bootstrap/controller projection/Ruff/PSparse/frozen review. No retry/failedscope reuse/sharedhostkill/nameadoption/counter-limit relaxation/State-PF-DPAPI-VPN writes. Timeout/failure preserves rawphase/primaryerror/currentcontext and unknown originalgraph; localEOS never remoteEOS. One actual scopedresult or boundedpartial, docs/roles/checkpoint/commit/push; Statefault only after prerequisiteaccepted/fullREQ267-MB4 pending.
 
 REQ267 readonly diagnosis of315 stage timeout plus I3151 authownership fix only. Two privateQA/two docs; all59-315/SDK/nativebuilder-controllers/failedbindings frozen, no MSI/nativebuild/service/directory/State writes. Newinactive connect_owned helper gives existing285 consuming connector an ephemeraldictcopy; independent harmless consuming-connector model verifies owner survives and no authlogs/files/args. Readonly framed smallpost vs fullcontext_raw post and explicitly nonmutating stage-branch boundary trace; exact frozenPS/script commitments and new diagnostic-only12hex context, never burnedbinding execution. Trace startup/header/body/JSON/verified-script/branch readiness only. Wholeoriginal local diagnostic child supervised31420s+5s retirement, source/model/nativePSparse/Ruff before realSSH readonly groups; originalphase error/trace/EOF and independentcurrent305 beforeafter/55/serviceinventory observed or boundedUNKNOWN. Pure timing/schema models not nativeSCM acceptance. No guessedcause/thirdchannel conclusion/timeout or securitylimit relaxation/namecleanup/newserver demand. Record result/roles/checkpoint/commit/push; fresh actualbinding only after cause and authintegration narrowed/fullREQ267 pending.
+
+REQ267 isolate ordinary private staging primitive after316 frame/precreation pass. Two privateQA/two docs/all59-316-SDK frozen; one newt317-dir-UUID scope under approvedprivate root, no nativebuild/MSI/SCM/ProgramFiles/State/DPAPI/VPN or oldscope action. Derive exact315 CheckPrivate/PrivateNew/WriteNew with trace-only inserts before-after TestPath/DirectorySecurity allocation/SetSD/DirectoryInfo.Create/ACL check and originalFileStream CreateNew-Write-Flush-Dispose. ExactSYSTEM+currentSID protectedDACL owner/currentprofile/root/ancestry admission and one small nonsecret manifest/readback; directory inputs/evidence intentionally retained as normalprivate QA staging, not runtime cleanup/recovery. ManagedDispose result not nativeCloseHandle receipt. Bounded314 originalchild20s+5s, authcopy316, originalcoordinator/pipegraphs and remotephase trace/full305beforeafter/55-inventory observed orboundedUNKNOWN; no retry/timeoutrelaxation/newserver/namecleanup. Source namedprojection/nativePSparse/localpredicate models/Ruff reviewed before oneactual ordinaryprimitive, result/docs/roles/checkpoint/commit/push then choose minimal evidenced fix. FullSCM/REQ267/MB4 open.
 ## Implementation Plan
+
 
 
 
@@ -1340888,3 +1340891,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Exactreadonly projections/framing/trace/authcopy/frozen59-315/nativePSparse/Ruff.
 - fixture-only: Synthetic consumption/schema predicates separately from actualreadonlySSH originalchild-coordinator receipts/context305 unchanged orboundeddiagnosis.
+
+
+### TASK-317: Isolate ordinary staging directory creation calls
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task317_directory_probe.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task317_directory_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267 isolate ordinary private staging primitive after316 frame/precreation pass. Two privateQA/two docs/all59-316-SDK frozen; one newt317-dir-UUID scope under approvedprivate root, no nativebuild/MSI/SCM/ProgramFiles/State/DPAPI/VPN or oldscope action. Derive exact315 CheckPrivate/PrivateNew/WriteNew with trace-only inserts before-after TestPath/DirectorySecurity allocation/SetSD/DirectoryInfo.Create/ACL check and originalFileStream CreateNew-Write-Flush-Dispose. ExactSYSTEM+currentSID protectedDACL owner/currentprofile/root/ancestry admission and one small nonsecret manifest/readback; directory inputs/evidence intentionally retained as normalprivate QA staging, not runtime cleanup/recovery. ManagedDispose result not nativeCloseHandle receipt. Bounded314 originalchild20s+5s, authcopy316, originalcoordinator/pipegraphs and remotephase trace/full305beforeafter/55-inventory observed orboundedUNKNOWN; no retry/timeoutrelaxation/newserver/namecleanup. Source namedprojection/nativePSparse/localpredicate models/Ruff reviewed before oneactual ordinaryprimitive, result/docs/roles/checkpoint/commit/push then choose minimal evidenced fix. FullSCM/REQ267/MB4 open.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source315 CheckPrivate/PrivateNew/WriteNew and316 readonly precreation trace/consumedauthcopy,314 originalchild supervisor/305 snapshots.
+- Assumption Handling: Verify DirectoryInfo.Create contract doesnot prove target return; managedDispose success not nativeCloseHandle receipt or productionsecurity.
+- Scope Boundary: Verify two privateQA/two docs/onefreshordinary privateQA scope with preservedinputs, all59-316 exact/noMSI-service-store-VPN-oldwrites.
+- Real Path / Mock Policy: source-only: Verify trace-only namedprojection/exactSD/guards; fixture-only: syntheticpredicates separatefrom actualordinary native-managedAPI probe, no fakeSYSTEM-MSI.
+- Regression Surface: Test sourceprojection/newnamespace/originalACL/trace ordering/manifesthash/framing/nativePSparse/Ruff/full305/frozeninputs.
+- Security/Safety Notes: Verify approvedprofile-SID-root/reparse guard, exact protectedSYSTEM+userDACL/exclusivefile/newrun/authstdin-copy/original20s+5s lifetime; preserveunknown/no namecleanup.
+- Shortcut Risk Check: Verify no actualStatefault/SCM/sharedhostkill/timeout-limit-ACL relaxation, privateinputs intentionallyretained not cleanupclaim.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to blindMSI rebuilds is per-call evidence at one newordinary private namespace.
+Done Criteria:
+- Source/nativeparse/modelreview before one newordinary primitive; observedcall returns/ownedlocalgraph/context checks orboundedUNKNOWN, docs/roles/checkpoint/commit/push, no nativeSCM acceptance.
+Planned Verification:
+- source-only: Trace-only originalfunctions/exactSD/namespace/root guards/manifest framing/frozen59-316/nativePSparse/Ruff.
+- fixture-only: Local independentpredicate models then actualordinary API calltrace/original20s+5s child receipts/full305 beforeafter orboundedUNKNOWN.

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 isolate private staging directory creation primitive
-- Next gate: Readonly large framing and precreation branch accepted; actual creation-write cause and SCM proof pending
+- Current focus: MB4 REQ267 complete staging integration observation
+- Next gate: Ordinary directory primitive accepted; integrated stage cause and SCM proof pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-316 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Source31520s stage timeout/primaryerror and285connect dictconsumption, readonly19768full305/stagesabsent plus9144simple3channels0 narrow theories. Two privateQA/two docs/frozen59-315. Source/model/nativeparse/Ruff first; readonly small/fullcontext framing and guarded no-write stagebranch trace in original31420s+5s child, ephemeralauthcopy with independentharmless consumingconnector test. Independent305beforeafter/55/inventory orboundedUNKNOWN, no nativebuild-MSI-SCM-directory-Statewrites/oldrunretry/limitrelaxation/newserver demand. | REQ-267 |
-| Implementer | Implemented TASK-316 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1462-20261218124347 PRE_EDIT_OK_ID continuous-hardening-preedit-r1462-20261218124430. Two privateQA/two docs/readonlysmall-largepost/tracedframe/sourcecommitment/nonmutatingstageprefix/newdiagnosticrun/authowner-copy helper. Localmodels/nativeparse/Ruff and actual17072exit0EOF/fiveoriginalchildren0/wholeIOgraphsretired/current305beforeafter equal. All59-315 unchanged/no remote directory-MSI-SCM-Statewrites. Evidence narrows afterprecreation boundary; actualcreationcause and originalstageEOS remainunknown/fullREQ267 open. | REQ-267 |
-| Validator | Validated command/path TASK-316 REQ-267 source-only: originalpost script exact/stageprefix no creation-write code/modeguards/framehash-caps/authcopy/frozen59-315/Ruff/sixnativePSprofiles. fixture-only: original25216-21552-31824-34336exit0EOF/6operationrefusals/fullcontextcommitment/harmless consumingconnector success-refusal ownerretained/realisolated -I labelrefusal beforeconnect. Actual17072exit0EOF25.461s/5originalchildren33184-10748-8704-17284-31176exit0/all3IOthreads/input-bothEOF knownretired. Sameconnection21612small-37745large/freshlarge/stage34454readonly allRPC0closed/start-header-body-JSON-scriptverified traces; stage precreation marker/mutationfalse. Realconnector ownercopy assertion and full305beforeafter/252serviceinventory/original55 equal. No specificcreationcause/remoteoldEOS/SCM proof. | REQ-267 |
-| Reviewer | Reviewed TASK-316 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern read-only fixedmodes/hashbound originalpost and trimmedprecreationprefix removes mutationfunctions/readybranch; authcopy preserves consumingconnector semantics without secretpersistence. Obvious better alternative to anotherblindnative build or timeoutincrease is firstmissing-boundary evidence: actuallargeframes/readJSON/scriptguard/precreation allpass, so creation-write calls need freshownedprimitive trace. Alloriginal20s+5s children/IOthreads retired, exact305 beforeafter and59-315 intact. CLIXML rawprogress preserved/no normalization. Approve scopedreadonly diagnosis only; causalclaim/oldEOS/service-Statefault/recovery/fullMB4 remainunverified. | REQ-267 |
+| Planner | Planned TASK-317 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after316 readonlyframe/precreation pass. Two privateQA/two docs/onefreshordinary t317-dir namespace/all59-316 fixed. Trace-only originalPrivateNew-CheckPrivate-WriteNew perAPI/securitydescriptor-Create-ACL-CreateNew-Write-Flush-Dispose; exactownerSYSTEM-userprotectedSD/profile-root-ancestry/exclusivity/noauthmanifest, inputsintentionallypreserved not productioncleanup. Source-model/nativePSparse/Ruff beforeoneactual31420s+5s originalchild/authcopy316/full305beforeafter orboundedUNKNOWN. No fakeSYSTEM/nativebuild-MSI-SCM-Statewrites/oldretry/limitrelaxation; exactcauseunproven. | REQ-267 |
+| Implementer | Implemented TASK-317 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1465-20261218125219 PRE_EDIT_OK_ID continuous-hardening-preedit-r1465-20261218125315. Two privateQA/two docs/trace-only originalfunctions/exactSD-SID-root guards/one freshordinarynamespace/77byte manifest. Local8namespace66trace33prefix/nativePSparse/Ruff; actual23204exit0EOF/3originalchildgraphs retired/all33APImarkers/full305beforeafter55 equal. Inputs intentionallypreserved, managedDispose notnativeClose receipt; no MSI-SCM-storewrites/all59-316 unchanged. | REQ-267 |
+| Validator | Validated command/path TASK-317 REQ-267 source-only: originalprimitive inverse/exactjoiningnewline/root-profile-SID-DACL/reparse/newnamespace/exclusivefile/manifestcommitment/frozen59-316/nativePSparse/Ruff. fixture-only:17540-33452-35744-5668exit0EOF/8namespace66stricttrace33prefix models. Actual23204exit0EOF14.936s/originalchildren26052-31156-15004exit0/3IOthreads-input-bothEOF knownclosed; directoryRPC0closed1.624s/all33SD-Create-ACL-FileWrite-Flush-Dispose-readback labels/3privatedirs77byteshash ba88eb3ff6ed7dac32a9f84441844295d9edb5182d2b1395e992ec3def8e61cc. Full305beforeafter/252inventory55 equal. No nativeClose status/SCM proof; originalstagecause unverified. | REQ-267 |
+| Reviewer | Reviewed TASK-317 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern trace-only originalordinaryfunctions retains exactprivateSD and rootguards; no fakeSYSTEM or productauth. Obvious better alternative to declaringAPIdefect or blindnative retry is fullscriptintegrationtrace: all33 originalprimitive calls actuallyreturn but oldintegratedstagecause remainsunknown. Newordinaryinputs intentionallyretained/no nativeCloseHandle or cleanup claim, alloriginallocalchildren/threads retired and full305beforeafter stable. All59-316 andoldUNKNOWN fixed; approve scopedordinaryprimitive only, SCM-Statefault-recovery/fullMB4 open. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -30050,5 +30050,114 @@ SCM lifetime, Statefault/recovery/caller and fullREQ267/MB4 remain open.
 ### 2026-12-18T12:50:00+00:00 - checkpoint
 
 - Detail: TASK316 readonly frame and precreation boundary accepted: Read-only framed-input and branch evidence plus explicit consumed-auth owner copy helper; verified: source-only: readonlyprojections/modeguards/framecommitments/authcopy/frozen59-315/nativePSparse/Ruff; fixture-only: sixkindrefusals/harmlessconnect-consumption/sixprofiles/isolatedworkerrefusal. Actual17072exit0EOF/fiveoriginalchildgraphs0/allRPC0closed/fullframe andprecreation traces/current305beforeafter55-inventory equal; no remote writes.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T12:52:12+00:00 - record-D
+
+- Detail: D-317-1: REQ267 isolate ordinary private staging primitive after316 frame/precreation pass. Two privateQA/two docs/all59-316-SDK frozen; one newt317-dir-UUID scope under approvedprivate root, no nativebuild/MSI/SCM/ProgramFiles/State/DPAPI/VPN or oldscope action. Derive exact315 CheckPrivate/PrivateNew/WriteNew with trace-only inserts before-after TestPath/DirectorySecurity allocation/SetSD/DirectoryInfo.Create/ACL check and originalFileStream CreateNew-Write-Flush-Dispose. ExactSYSTEM+currentSID protectedDACL owner/currentprofile/root/ancestry admission and one small nonsecret manifest/readback; directory inputs/evidence intentionally retained as normalprivate QA staging, not runtime cleanup/recovery. ManagedDispose result not nativeCloseHandle receipt. Bounded314 originalchild20s+5s, authcopy316, originalcoordinator/pipegraphs and remotephase trace/full305beforeafter/55-inventory observed orboundedUNKNOWN; no retry/timeoutrelaxation/newserver/namecleanup. Source namedprojection/nativePSparse/localpredicate models/Ruff reviewed before oneactual ordinaryprimitive, result/docs/roles/checkpoint/commit/push then choose minimal evidenced fix. FullSCM/REQ267/MB4 open.
+- Covers: REQ-267
+
+### 2026-12-18T12:52:17+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T12:52:18+00:00 - role-planner
+
+- Detail: Planned TASK-317 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after316 readonlyframe/precreation pass. Two privateQA/two docs/onefreshordinary t317-dir namespace/all59-316 fixed. Trace-only originalPrivateNew-CheckPrivate-WriteNew perAPI/securitydescriptor-Create-ACL-CreateNew-Write-Flush-Dispose; exactownerSYSTEM-userprotectedSD/profile-root-ancestry/exclusivity/noauthmanifest, inputsintentionallypreserved not productioncleanup. Source-model/nativePSparse/Ruff beforeoneactual31420s+5s originalchild/authcopy316/full305beforeafter orboundedUNKNOWN. No fakeSYSTEM/nativebuild-MSI-SCM-Statewrites/oldretry/limitrelaxation; exactcauseunproven.
+- Covers: REQ-267
+
+### 2026-12-18T12:52:20+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1465-20261218125219
+
+### 2026-12-18T12:52:22+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-317; ready_output=continuous-hardening-r1465-20261218125219
+
+### 2026-12-18T12:53:13+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1465-20261218125313 for TASK-317
+
+### 2026-12-18T12:53:14+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1465-20261218125314: agent owns TASK-317
+
+### 2026-12-18T12:53:16+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1465-20261218125315 for TASK-317
+
+### 2026-12-18T13:00:24+00:00 - record-D
+
+- Detail: D-317-2: ## TASK317 ordinary private directory primitive accepted
+
+The private probe derives original315 CheckPrivate/PrivateNew/WriteNew with
+trace-only inserts. The inverse preserves every original function byte plus
+one explicit joining newline; that separator was corrected in the initial
+model expectation before remote use. Exact protected owner/currentSID+SYSTEM
+DACL, approved profile/root/ancestors, reparse checks, fresh namespace and
+exclusive manifest creation remain unchanged. The .NET
+[DirectoryInfo.Create contract](https://learn.microsoft.com/en-us/dotnet/api/system.io.directoryinfo.create?view=netframework-4.8.1)
+is source context, not evidence of a target return.
+
+Local17540/33452/35744/5668 checks exit0/outputEOF: Ruff/format, exact primitive
+projection,8 invalid namespace identities,66 strict trace refusals and33
+partial-prefix diagnoses, two native PowerShell profiles parsed. Initial unused
+lint directive and separator-model failure are preserved, with no remote retry.
+Actual coordinator23204 exits0/outputEOF/empty stderr in14.936s. Original local
+children26052 before,31156 probe and15004 after all exit0 with input closure/
+both EOFs and three tracked pipe threads retired. Actual directory RPC0 closes
+in1.624s; all33 ordered trace labels occur, including SD allocation/application,
+three original DirectoryInfo.Create returns/privateACL checks and original
+FileStream create/write/Flush(true)/Dispose/readback.
+
+Fresh t317-dir-c0197502823a contains three private directories and a77-byte
+nonsecret manifest, SHA256ba88eb3ff6ed7dac32a9f84441844295d9edb5182d2b1395e992ec3def8e61cc.
+These ordinary QA inputs are intentionally preserved like prior staging inputs;
+there is no deletion or cleanup/recovery claim. Managed Dispose returned;
+native CloseHandle status is not exposed and is explicitly not claimed.
+Independent full305 snapshots/252-service inventory/original55 guards are
+exact beforeafter. All59-316 sources/builds/failures/UNKNOWN remain frozen.
+No MSI, service, ProgramFiles/store/DPAPI/VPN action occurs.
+
+The primitive succeeds but does not reproduce or explain the two original
+integrated stage timeouts. No managed API defect is established. Next inspect
+the complete original preparation-script path with trace-only instrumentation,
+fresh ordinary identity and preserved auth-copy ownership, before another native
+build. Keep original315/313 bindings nonreusable and their command EOSUNKNOWN.
+SCM lifetime/Statefault/recovery/caller/fullREQ267/MB4 remain open.
+- Covers: REQ-267
+
+### 2026-12-18T13:00:25+00:00 - role-implementer
+
+- Detail: Implemented TASK-317 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1465-20261218125219 PRE_EDIT_OK_ID continuous-hardening-preedit-r1465-20261218125315. Two privateQA/two docs/trace-only originalfunctions/exactSD-SID-root guards/one freshordinarynamespace/77byte manifest. Local8namespace66trace33prefix/nativePSparse/Ruff; actual23204exit0EOF/3originalchildgraphs retired/all33APImarkers/full305beforeafter55 equal. Inputs intentionallypreserved, managedDispose notnativeClose receipt; no MSI-SCM-storewrites/all59-316 unchanged.
+- Covers: REQ-267
+
+### 2026-12-18T13:00:26+00:00 - role-validator
+
+- Detail: Validated command/path TASK-317 REQ-267 source-only: originalprimitive inverse/exactjoiningnewline/root-profile-SID-DACL/reparse/newnamespace/exclusivefile/manifestcommitment/frozen59-316/nativePSparse/Ruff. fixture-only:17540-33452-35744-5668exit0EOF/8namespace66stricttrace33prefix models. Actual23204exit0EOF14.936s/originalchildren26052-31156-15004exit0/3IOthreads-input-bothEOF knownclosed; directoryRPC0closed1.624s/all33SD-Create-ACL-FileWrite-Flush-Dispose-readback labels/3privatedirs77byteshash ba88eb3ff6ed7dac32a9f84441844295d9edb5182d2b1395e992ec3def8e61cc. Full305beforeafter/252inventory55 equal. No nativeClose status/SCM proof; originalstagecause unverified.
+- Covers: REQ-267
+
+### 2026-12-18T13:00:27+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-317 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern trace-only originalordinaryfunctions retains exactprivateSD and rootguards; no fakeSYSTEM or productauth. Obvious better alternative to declaringAPIdefect or blindnative retry is fullscriptintegrationtrace: all33 originalprimitive calls actuallyreturn but oldintegratedstagecause remainsunknown. Newordinaryinputs intentionallyretained/no nativeCloseHandle or cleanup claim, alloriginallocalchildren/threads retired and full305beforeafter stable. All59-316 andoldUNKNOWN fixed; approve scopedordinaryprimitive only, SCM-Statefault-recovery/fullMB4 open.
+- Covers: REQ-267
+
+## TASK317 ordinary private staging primitive accepted (gate: pass)
+
+- Timestamp: 2026-12-18T13:00:27+00:00
+- Delivered: Trace-only original directory-security and manifest-write primitive with actual ordinary ownership evidence
+- Verified: source-only: exactfunctions-SD-rootguards/frozen59-316/nativePSparse/Ruff; fixture-only:8namespace66trace33prefix. Actual23204exit0EOF/3childgraphs0/RPC0closed/all33APIreturns/3privatedirs77bytes manifest preserved/full30555-inventory beforeafter equal. No MSI-SCM/nativeClose receipt.
+- Next: Commit/push317 then inspect full integrated315 phase preparation source and scope one fresh ordinary complete-stage trace-only experiment, no nativebuild/MSI/service. Compare originalpacket/context/SID/Guard/PrivateNew order and channel driver ratherthan guessingAPIdefect; retain authcopy316 and bounded314 child, exactSD/caps/full305 beforeafter, preserve failedrunbindings/oldEOSUNKNOWN. If complete preparation passes with traceonly changes, record oldcausestillunverified and use reviewed observability in next fresh genuineSCM build/acceptance. FullREQ267/MB4 open.
+- Covers: REQ-267
+
+### Verification - TASK317 ordinary private staging primitive accepted (gate: pass)
+
+- Timestamp: 2026-12-18T13:00:27+00:00
+- Verified: source-only: exactfunctions-SD-rootguards/frozen59-316/nativePSparse/Ruff; fixture-only:8namespace66trace33prefix. Actual23204exit0EOF/3childgraphs0/RPC0closed/all33APIreturns/3privatedirs77bytes manifest preserved/full30555-inventory beforeafter equal. No MSI-SCM/nativeClose receipt.
+- Covers: REQ-267
+
+### 2026-12-18T13:00:28+00:00 - checkpoint
+
+- Detail: TASK317 ordinary private staging primitive accepted: Trace-only original directory-security and manifest-write primitive with actual ordinary ownership evidence; verified: source-only: exactfunctions-SD-rootguards/frozen59-316/nativePSparse/Ruff; fixture-only:8namespace66trace33prefix. Actual23204exit0EOF/3childgraphs0/RPC0closed/all33APIreturns/3privatedirs77bytes manifest preserved/full30555-inventory beforeafter equal. No MSI-SCM/nativeClose receipt.; gate: pass
 - Covers: REQ-267
 

@@ -5275,3 +5275,42 @@ construction, directory Create, ACL verification and manifest Write/Flush,
 bounded original-child ownership and explicit original-resource cleanup or
 preserved unknown. No nativeMSI rebuild/retry until that result is understood.
 SCM lifetime, Statefault/recovery/caller and fullREQ267/MB4 remain open.
+
+
+## TASK317 ordinary private directory primitive accepted
+
+The private probe derives original315 CheckPrivate/PrivateNew/WriteNew with
+trace-only inserts. The inverse preserves every original function byte plus
+one explicit joining newline; that separator was corrected in the initial
+model expectation before remote use. Exact protected owner/currentSID+SYSTEM
+DACL, approved profile/root/ancestors, reparse checks, fresh namespace and
+exclusive manifest creation remain unchanged. The .NET
+[DirectoryInfo.Create contract](https://learn.microsoft.com/en-us/dotnet/api/system.io.directoryinfo.create?view=netframework-4.8.1)
+is source context, not evidence of a target return.
+
+Local17540/33452/35744/5668 checks exit0/outputEOF: Ruff/format, exact primitive
+projection,8 invalid namespace identities,66 strict trace refusals and33
+partial-prefix diagnoses, two native PowerShell profiles parsed. Initial unused
+lint directive and separator-model failure are preserved, with no remote retry.
+Actual coordinator23204 exits0/outputEOF/empty stderr in14.936s. Original local
+children26052 before,31156 probe and15004 after all exit0 with input closure/
+both EOFs and three tracked pipe threads retired. Actual directory RPC0 closes
+in1.624s; all33 ordered trace labels occur, including SD allocation/application,
+three original DirectoryInfo.Create returns/privateACL checks and original
+FileStream create/write/Flush(true)/Dispose/readback.
+
+Fresh t317-dir-c0197502823a contains three private directories and a77-byte
+nonsecret manifest, SHA256ba88eb3ff6ed7dac32a9f84441844295d9edb5182d2b1395e992ec3def8e61cc.
+These ordinary QA inputs are intentionally preserved like prior staging inputs;
+there is no deletion or cleanup/recovery claim. Managed Dispose returned;
+native CloseHandle status is not exposed and is explicitly not claimed.
+Independent full305 snapshots/252-service inventory/original55 guards are
+exact beforeafter. All59-316 sources/builds/failures/UNKNOWN remain frozen.
+No MSI, service, ProgramFiles/store/DPAPI/VPN action occurs.
+
+The primitive succeeds but does not reproduce or explain the two original
+integrated stage timeouts. No managed API defect is established. Next inspect
+the complete original preparation-script path with trace-only instrumentation,
+fresh ordinary identity and preserved auth-copy ownership, before another native
+build. Keep original315/313 bindings nonreusable and their command EOSUNKNOWN.
+SCM lifetime/Statefault/recovery/caller/fullREQ267/MB4 remain open.
