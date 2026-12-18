@@ -1278429,6 +1278429,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278480,28 +1278481,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 ## Controlled Exploration
 
 - Exploration Needed: yes
-- Exploration Mode: no-fork
-- Trigger:316 framing/precreation and317 actualordinary API33trace pass; full315stage stillunexplained, I3151 authcopy confirmed.
+- Exploration Mode: option-comparison
+- Trigger:318 realSCM prerequisite passes; firstStatefault requires originaldir-State metadata despite absentrecord/no publicmutablechildren.
 - Constraints:
-  - Three privateQA/two docs/newcompiledbinding/all59-317 native-SDK-observer frozen, no State/PF/DPAPI/VPN.
+  - Seven privateQA/two docs/all59-318 fixed, localordinaryfaultprimitive only, no remote or trueMSIfault yet.
 - Planned Scope:
-  - Required Now: Trace completeoriginal preparation, fix consumedauth ownership and one fresh genuineMSI-SCM lifecycle.
-  - Deferred: Statewrite fault/concurrency/crash recovery/productioncaller/fullMB4.
-  - What READY Will Cover: Source/build/model review before one actual scopedresult or boundedpartial with explicit latesttrace.
+  - Required Now: Build test-only oncearmed nativeWriteFile fault and readonlyoriginalcontext observation with localactualdelegation proof.
+  - Deferred: FullMSI parent/service-image/metadata-helper cleanup composition and actualSYSTEM writeunknown/recovery/fullMB4.
+  - What READY Will Cover: InstrumentedTU/pinnedbuild/localprimitive/parser/source evidence only; no StorageIdentity positive or SCM claim.
 - Options Considered:
-  - Trace-only fullPS derivative plus known authcopy fix and fresh frozennative source binding.
+  - Public mutablegetter/recordafterfault: rejected; breaks existingownership/data invariants.
+  - Derive parentidentity by laterpath-only open: rejected; not originalobject provenance.
+  - Test-only tap of existing readonly observe_storage_object plus originalWriteFile seam: chosen, originalresult/LastError preserved.
 - Decision:
-  - Chosen option: Full integrated observable staging then retainedSCM acceptance on freshbinding.
-  - Decision reason: Original APIs and largeframes work separately; retain semantics and observe integration instead of guessing or changinglimits.
-  - Rejected options: Oldrunreuse/blindAPIreplacement/timeout increase/newserver assumption/namecleanup or crossprocessSCM.
-  - Unverified items: Oldstage timeoutcause and newwhole staging/SCM lifecycle.
+  - Chosen option: Private instrumentedTU with readonly originalmetadata tap and one-byte realwrite failure.
+  - Decision reason: Captures originaldirectory-State identities/SDs before uncertainty without exporting mutableproducthandles or fakingSYSTEM.
+  - Rejected options: Macro fakeMSI/token/nativecreation/DPAPI success, mutableState getter, nameonlycleanup or automaticretry.
+  - Unverified items: Full genuineMSI initializer writeunknown, protectedmetadata transfer and cleanupactor/sourcecreator lifetime composition.
   - Decision adequacy:
-    - Alternatives checked:315 originalfailure/316 readonly frame-auth proof/317 exactprimitive33calls/current305/full312native observer.
-    - Why selected path is better under current constraints: One fullpath attempt can prove prerequisite or leave exactmissing boundary without productmutation.
-    - Not-proven-optimal boundary: Testservice lifetime not full initializerfault/recovery/caller acceptance.
+    - Alternatives checked: InstalledInitializer blockedclose/absentrecord, StorageIdentity context nativeobservations/commit-beforeWriteFile,294 normalimage-service,311 design and318 actualSCM.
+    - Why selected path is better under current constraints: One small injectablecomponent has actualordinarybytewrite/thread/counter evidence before protectedstate canbe uncertain.
+    - Not-proven-optimal boundary: Localordinaryhook proof not StorageIdentity positive or durableproduction recovery.
 - Verification Plan:
-  - source-only: Namedbuilder-controller/PS traceinverse/newphasehash/authcopy/frozen59-317/strictcaps/nativePSparse/Ruff.
-  - fixture-only: Pinnedbuild/localnative refusals/74-19-87-62-35 plus auth-trace models, then one actualSYS-MSI-SCM graph/context result or boundedUNKNOWN.
+  - source-only: Exact frozenproduct include/nativeobservation-result-LastError/no mutableH-wire/oncearm-threads/caps/nativeformat/Ruff/frozen59-318.
+  - fixture-only: Pinnednative build/defaultStorageIdentity commitrefusal and5realordinarycases/typed256byte independentparsernegatives/originalhandle-thread receipts, no SYSTEMmock.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279882,7 +1279885,10 @@ REQ267 readonly diagnosis of315 stage timeout plus I3151 authownership fix only.
 REQ267 isolate ordinary private staging primitive after316 frame/precreation pass. Two privateQA/two docs/all59-316-SDK frozen; one newt317-dir-UUID scope under approvedprivate root, no nativebuild/MSI/SCM/ProgramFiles/State/DPAPI/VPN or oldscope action. Derive exact315 CheckPrivate/PrivateNew/WriteNew with trace-only inserts before-after TestPath/DirectorySecurity allocation/SetSD/DirectoryInfo.Create/ACL check and originalFileStream CreateNew-Write-Flush-Dispose. ExactSYSTEM+currentSID protectedDACL owner/currentprofile/root/ancestry admission and one small nonsecret manifest/readback; directory inputs/evidence intentionally retained as normalprivate QA staging, not runtime cleanup/recovery. ManagedDispose result not nativeCloseHandle receipt. Bounded314 originalchild20s+5s, authcopy316, originalcoordinator/pipegraphs and remotephase trace/full305beforeafter/55-inventory observed orboundedUNKNOWN; no retry/timeoutrelaxation/newserver/namecleanup. Source namedprojection/nativePSparse/localpredicate models/Ruff reviewed before oneactual ordinaryprimitive, result/docs/roles/checkpoint/commit/push then choose minimal evidenced fix. FullSCM/REQ267/MB4 open.
 
 REQ267 one fresh trueMSI retainedSCM attempt with complete staging observability and confirmedauthcopy fix. Three privateQA/two docs/all59-317-SDK and312nativeparent-observer immutable. Fresh315builder metadata-only derivative/new compiledrun;315controller namedderivative passes ephemeralauthdictcopy to285 connector, retains314 boundedSFTP12paths-fivecaps, embeds317 trace-only PrivateNew-WriteNew and Guard/stage markers into otherwise byte-exact originalPS. Materialize originalphase_packet in newnamespace to bind tracedPS hash, add frame startup/header/body/JSON markers withoriginalcaps; frozen313nativeworker unchanged. No oldrunretry/timeout-ACL-counter relaxation/namecleanup/sharedhostkill. Sourceprojections/pinnednative11commands/localrefusals/74wire19audit87context62SCM35events/authconsumption/trace models/PSparse/Ruff reviewbeforeoneactual. Current305fullsnapshots55/service252 beforeafter and actualSYSTEM-MSI gate/livecreator observer-beforeACK/originalhost-helper-client-wholeJobs/fivecaps/serviceDeleteonce-observerClose-native1060absence-SCMClose/55pins required. Any failure preserves originalprimaryerror/latesttrace/rawboundeddiagnosis/unknown graph without retry. Only freshprivateinputs/test-onlydisabledneverstarted service, no State/PF/DPAPI/VPN writes. Managedstagingtrace not nativeClose receipt/oldtimeoutcause remainsunverified. Scopedresult/docs/roles/checkpoint/commit/push; fullREQ267-MB4 open.
+
+REQ267 first-State-write instrumentation component/source-localbuild only, before complete genuineMSI fault composition. SevenprivateQA/two docs/all59-318-SDK frozen; no remote/nativeMSI/SCM/ProgramFiles/DPAPI-State/VPN action. Include byte-exact frozen storage_identity.cpp in test-onlyTU with only WriteFile injection and read-only observe_storage_object tap, headers loadedbefore macros. Native observation returnsoriginalresult and preserves LastError; copies originaldirectory-State IDs/actualboundedSD into preexistingprivateowner, no mutableHandle/nonce/ciphertext escape or newproductgetters. Explicitoncearm/originalthread gate; firstState WriteFile delegatesonebyte to originalsameH thenFALSE31 onlyifactualsuccess1, second/foreignthread/malformed requests refusewithoutnativewrite. Fullproofowner preexists outputs and retained ifunknown; native metadataquery failure cannotbe fabricated as accepted. PinnedW4WX/staticCRT/SDKbuild links actualinstrumentedcomponent; actuallocalordinaryfile tests normal-bytefault/unarmed/malformed/reentry/wrongthread, originalnativehandles-threads knownclose/typed256byteproof/independentparsernegatives. Untouched StorageIdentity commit refusal1247 linkscomponent but no fakeSYSTEM or actualinitializedState claim. Privateordinaryinputs intentionallypreserved. Sourceprojection/framing/pinnedbuild/Ruff/nativeformat/frozenreview/roles/checkpoint/commit/push. Next completeMSI-parent-metadata-cleanupactor build/gatedactual; fullREQ267-MB4 open.
 ## Implementation Plan
+
 
 
 
@@ -1340948,3 +1340954,34 @@ Done Criteria:
 Planned Verification:
 - source-only: Namedderivatives/traceinverse/materializedphasehash/authcopy/frozen59-317/caps/nativePSparse/Ruff.
 - fixture-only: Freshpinnedbuild/localnative refusals/74-19-87-62-35/auth-trace models then one actualfullstage/SYSTEM-MSI-SCM lifecycle/context orboundedUNKNOWN.
+
+
+### TASK-319: Build first State write fault instrumentation
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task319-state-fault.hpp
+- .idea-to-code/continuous-hardening/artifacts/task319-state-fault.cpp
+- .idea-to-code/continuous-hardening/artifacts/task319-instrumented-state.cpp
+- .idea-to-code/continuous-hardening/artifacts/task319-fault-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task319-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/qa_task319_fault_models.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task319_fault_build.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267 first-State-write instrumentation component/source-localbuild only, before complete genuineMSI fault composition. SevenprivateQA/two docs/all59-318-SDK frozen; no remote/nativeMSI/SCM/ProgramFiles/DPAPI-State/VPN action. Include byte-exact frozen storage_identity.cpp in test-onlyTU with only WriteFile injection and read-only observe_storage_object tap, headers loadedbefore macros. Native observation returnsoriginalresult and preserves LastError; copies originaldirectory-State IDs/actualboundedSD into preexistingprivateowner, no mutableHandle/nonce/ciphertext escape or newproductgetters. Explicitoncearm/originalthread gate; firstState WriteFile delegatesonebyte to originalsameH thenFALSE31 onlyifactualsuccess1, second/foreignthread/malformed requests refusewithoutnativewrite. Fullproofowner preexists outputs and retained ifunknown; native metadataquery failure cannotbe fabricated as accepted. PinnedW4WX/staticCRT/SDKbuild links actualinstrumentedcomponent; actuallocalordinaryfile tests normal-bytefault/unarmed/malformed/reentry/wrongthread, originalnativehandles-threads knownclose/typed256byteproof/independentparsernegatives. Untouched StorageIdentity commit refusal1247 linkscomponent but no fakeSYSTEM or actualinitializedState claim. Privateordinaryinputs intentionallypreserved. Sourceprojection/framing/pinnedbuild/Ruff/nativeformat/frozenreview/roles/checkpoint/commit/push. Next completeMSI-parent-metadata-cleanupactor build/gatedactual; fullREQ267-MB4 open.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source installed_initializer.cpp record-close/write_unknown, storage_identity.cpp context-WriteFile, storage_object.hpp readonlycontract and294-311-318 evidence.
+- Assumption Handling: Verify hookprimitive has no actualState/SYSTEMauthority, nativeobservation IDs not cleanupauth; preserveLastError and realresults.
+- Scope Boundary: Verify sevenprivateQA/two docs/all59-318 unchanged/localordinarycases only, no remote-MSI-SCM-ProgramFiles-State-DPAPI-VPN writes.
+- Real Path / Mock Policy: source-only: Verify exactproductinclude/twoQAseams/readonlymetadata; fixture-only: actualordinaryoriginalWriteFile onebyte thenFALSE31 plus negativecases, no fakeSYSTEM-DPAPI or positiveStateclaim.
+- Regression Surface: Test pinnedW4WX/staticCRT nativebuild/inactivecommit1247/5nativecases/256byteparser/call-count-thread-ID-SD/format-Ruff/frozenhistory.
+- Security/Safety Notes: Verify completeprivateowner beforeoutputs/oncearm/sameoriginalH-thread/no H-nonce-ciphertext wire, unexpectedmetadata/close preserved and no retry/auto productcleanup.
+- Shortcut Risk Check: Verify only test-only WriteFile and delegatingreadonlyobservation macros, realnativeSD-ID queries/error propagation/LastError, productsource-assertions/caps unchanged.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to publicmutablegetters or unsafeprotectedwrite beforelocalproof is isolatedinstrumentedTU and nativeordinary refusal/delegation evidence.
+Done Criteria:
+- Source/pinnedbuild/local5cases/originalhandles-threads/independentparser/frozen checks observed orboundeddiagnosis; docs/roles/checkpoint/commit/push, no actualState-SYSTEM acceptance.
+Planned Verification:
+- source-only: Frozenstorage include/twoQAseams/realresult-LastError/oncearm-noHandlewire/format-Ruff/all59-318.
+- fixture-only: Pinnednativebuild/defaultcommitrefusal/5actualordinaryfile-thread cases/256byteparsernegatives/knownoriginalcloses or boundedpartial; no remote-MSI-DPAPIState.

@@ -5379,3 +5379,69 @@ one first-State-write fault fixture with unchanged trueMSI/SYSTEM authority,
 original creator borrow, retained write_unknown graph, metadata-only external
 cleanup actor and original-host/wholeJob retirement before owned cleanup.
 Build/source/model review must precede separately gated actual fault execution.
+
+
+## TASK319 first State fault seam built, ordinary primitive accepted
+
+Private test TU includes the byte-exact frozen storage_identity.cpp after all
+headers. Only two macros apply: WriteFile routes to the one-byte fault, and
+existing observe_storage_object calls route to a read-only tap. The tap returns
+the actual original observation and restores its exact LastError after copying
+original directory/State IDs and bounded actual SDs into a preexisting private
+owner. No mutable handle, nonce, plaintext or ciphertext is stored/exported by
+the proof API; no new product getter or MSI/token/DPAPI/create/close substitution.
+The original directory ID is needed because refused initializer record() is
+absent and product children must remain private. IDs/SD commitments are test
+observations, not permission to reopen/clean or installation authority.
+
+Arm is once per process, claims its global gate before binding process/thread,
+and cannot be rebound by another thread. The first valid same-thread request
+uses the same original HANDLE/output pointer for actual WriteFile of exactly
+one byte. Only actual TRUE/one-byte success permits injected FALSE/error31.
+Malformed/unarmed/reentry/foreign-thread requests make no native write. Failed
+metadata or unexpected native results cannot become accepted evidence. There
+is no hook-side handle close or destructor cleanup. The later genuine caller
+must retain this complete owner through its uncertain product graph lifetime.
+
+Pinned stage5934yqfa passes11 original command coordinators/exit0/outputEOF:
+native format/Ruff/Python format,172 independent parser refusals, configure/
+MSVC14.36 SDK22621 C++20 staticCRT W4WX build, then five actual local probes.
+The167936-byte image SHA256d918f625d6e91aa471b9e1cc2d6fb284bd5d2111fcfcac385113869594c7627f
+links the real instrumented StorageIdentity, whose untouched commit returns1247
+without write/crypto work. No fake SYSTEM success is used.
+
+| Original ordinary process | Actual result |
+| --- | --- |
+|18876 unarmed|5023, no file/native write, one known token close|
+|2828 one-byte fault|actual byte A/size1, nativeTRUE1 thenFALSE31, four known closes|
+|37852 malformed overlap|87, native writes0/file size0, four known closes|
+|33392 reentry|first real one-byte write; second1247/native writes still1, four known closes|
+|36544 wrong thread|foreign re-arm1247 preserves original binding; write5/native writes0, original thread waits/exits0 and five known closes|
+
+All five original processes exit0/outputEOF/empty stderr. Native share0 writer
+and independently opened metadata-only SHARE_ALL reference coexist while live,
+with original IDs/actual SD comparisons. Original thread/process context,
+LastError preservation and18 actual once-only CloseHandle results are captured
+in strict256-byte binary proofs, stdout set binary before execution. Ordinary
+inputs intentionally remain; this is not product rollback or recovery.
+Four altered opaque SD commitments are allowed separately, not counted among
+172 rejected semantic/framing/provenance cases and not claimed as independent
+native SD authentication. Parser constraints follow actual object identity
+relations rather than inventing a nonzero-volume requirement.
+
+All59 product/SDK/294-318 evidence remains byte-exact. Product data component
+positive commit, DPAPI State write, genuine MSI write_unknown and protected
+cleanup are unrun. The local native file is ordinary private test data, not
+the product's state store; closing its test-owned writer does not demonstrate
+that an uncertain InstalledInitializer may close.
+
+Next compose this frozen seam with the genuine deferred MSI initializer,
+original fixed image/service creator borrow and metadata-only SYSTEM cleanup
+actor. Unlike318's service-only helper command, the initializer requires the
+real fixed ProgramFiles image command/digest. Capture original directory/State
+ID+SD before fault without public mutable children; after FALSE31 assert
+refused/write_unknown/no record/no dependency closes/retry/receipt-release.
+Separate actor waits original writer-host EOS before owned ID/SD cleanup;
+its own Job retirement and service observer delete/absence precede55 input pins.
+Build/source/models must pass before separately gated actual execution.
+REQ267 concurrency/crash recovery/productioncaller/fullMB4 remain open.
