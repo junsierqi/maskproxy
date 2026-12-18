@@ -3776,3 +3776,86 @@ and fullVPN/MB4 remain separate pending work. Every old accepted/failed/UNKNOWN
 input remains immutable and no new server is required by this local correction.
 
 Private task291-image-binding-build.json SHA256 ebe83c0c9aa88223ab30415030b265a0b36f33a21c0192815f057add15100aec; actor SHA256 ba32cfb7df6dd9274510fe155ce203d2f475d6deb10c8ff77340116d5e37eba9; storage SHA256 180b136506fadbe763e7353b0837cf4742d4813081155069d93df366e5094c43.
+
+
+## TASK292 actual same-digest image identity binding accepted
+
+One fresh original actual cohort25af91309ebe uses exact final291 wuy578vz native15/
+codec/full2936-v20 and approved285 runtime34/current7/context. All14 uninstrumented
+product CPPs/reference28/current54/source142/SDK96/package98 and every historical
+accepted/failed/UNKNOWN input remain unchanged. Coordinator is the executed287
+framed/memory-manifest path with only namespace291/fullproof2936 substitution;
+four-argument codec and no raw192 fault file. Source gates6methods/264 negative
+accounting/order/pin cases, exact source/native/protocol substitutions, Ruff/
+format/PowerShell parse pass before the single actual launch. Frame36814/command
+3325 and original actor15s/outer40s/byte-image-upload limits stay unchanged.
+
+Actual original normal child/five existing-only cases pass. The extra case holds
+its original file reference, no-replace renames it and exclusively creates a
+sameabc/sameSHA256/three-byte replacement with the exact captured SD. Independently
+observed concurrent old/new file IDs differ in the same volume. The runtime image
+reader admits/hash-verifies the replacement, then the complete composition rejects
+its mismatch against the original protected release binding: error13/outcome
+refused1/native_unknown0/record0/closed1/close_error0. This reaches full context,
+not an early wrong-digest/permission rejection: thread/process/group/directory/
+imagehash each1; contextcloses2; Runtime SDqueries/frees3/3/statecrypto1/receipt
+crypto1/datahandles2; Release SDqueries/frees2/2/crypto1/free1/read2/handles2/write0.
+The original refused business result survives known close and terminal reentry.
+
+Only after that reader closes known does the original helper dispose its exact
+owned replacement, observe relative absence, restore the original object without
+overwriting a target and verify a new original-ID metadata reference. The next
+native owner admits the original producer binding with tuple0/admitted2/record1,
+then known-closes all resources. Both complete24word tuples and two actual24byte
+IDs are in the additive256 tail. Actual flags8191, forwarderror0/restoreerror0 and
+fixturecloses5 validate all defined ownership/SD/flush/rename/restore/close stages.
+Original references prove concurrent identity distinction; no arithmetic/global
+opaque-ID or PID nonreuse assumption is used. This is controlled QA namespace
+restoration, not automatic crash/writer recovery or production image provenance.
+
+All original preflight/stage/ready/run/post5RPCs exit0/channelclosed; independent
+admitted285 outside-before/outside-after2RPCs also0/channelclosed. Original local
+coordinator0/closed/stderr empty. Canonical four-frame actor output, full2936byte
+ready/done, strict actual service-SID rawSDs and independent file readback match.
+Extra image tuples/IDs/flags are identical across phases; original cases/read2/
+producer IDs and four112byte descriptor captures remain coupled. Two original
+outer Jobs have successful raw48byte accounting total==known==2/active0/
+terminated0 before known close; all54 pins close once in order afterward. Native
+SCM/process/thread/child/owned object cleanup completes and independent fixed
+image/data/protected root/service absence checks pass. Raw131events/50182bytes
+SHA256 is
+8b5df5c7f3212634ea67ef5e4b4807b8e5b9ba8dd0aee29d944361598549f503.
+All55 admitted context hashes and outside environment/Python registry/association/
+service-definition snapshots equal the original baseline. Old278/256/259/283
+UNKNOWN,284failure,289/291 failed/pre-review builds and failed local291 Win32 scope
+are untouched, not adopted, retried, cleaned or rewritten successful.
+
+Bounded REQ263 coverage review leaves its original contract unchanged: native54
+still matches276's all18 standalone CTests (including the disclosed historical
+reparse1314 skip);275/276 cover ordinary/fresh/invalidSID/self-impersonation/context
+and terminal no-files paths.287 proves actual SYSTEM positive/missingroot/wrong
+digest/live binding/concurrently held-owner sharing refusal/known-close reopen.
+288 proves ordinary process/thread token-close observation uncertainty.290 proves
+admitted composition unknown Release close/retained dependencies/no retry and
+original child/wholeJob retirement before owned cleanup.292 now supplies actual
+same-digest different-image identity refusal and original-restored admission.
+No unsupported simultaneous method calls are invented for a single trusted
+operation-thread contract, and no more speculative faults are added just to delay
+this existing-only component's closure. Original failures remain historical.
+
+REQ263 is accepted only as the inactive privately owned existing-only composition.
+The caller must still independently authenticate fixed service/package/current
+executing image/release digest. The class still has no create/initialize/repair/
+rollback/recovery authority, continuous ACL monitoring, writer-retirement proof
+for later mutations, network permission, host/MSI/IPC linkage or vulnerability
+clearance. These explicit original non-goals are not relabeled complete; REQ235/
+214/223 production owner/initializer/authority/recovery, REQ10/11 and fullVPN/MB4
+remain pending. Same-agent review only. The next existing obligation is the
+separate trusted fresh-install initialization composition: inspect exact current
+InstallerSession/disabled-service/image/state/receipt/Release caller and lifetime
+contracts, freeze current54 before any native-context change, then plan the
+smallest inactive component. Do not invent ProductCode/signing authority or a
+public init mode; real MSI/package/caller/recovery acceptance stays separately
+required. No additional test server is needed by this successful component run.
+
+Private task292-system-installed-runtime-audit.json SHA256 bf8c8cb1aa31fe259eba8b39830cb73cd3d9a300e9da30d550943e28bdac4390; coordinator SHA256 3c4fcc61c96d4cf9681982903ac94e8ed01dc1bbec0fed9412cf40b5c5672516; runner raw SHA256 cdabd9eb94f489a7c6e485bddecfe8c7484af1d75c48e82cbfdccb3c11f7fd14.

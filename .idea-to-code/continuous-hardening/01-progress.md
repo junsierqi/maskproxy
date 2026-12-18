@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Actual SYSTEM same-digest image identity mismatch and owned namespace restoration
-- Next gate: Local build/ordinary rename prerequisite accepted; actual SYSTEM image binding unrun
+- Current focus: Existing MB4 trusted fresh-install initialization composition after verified existing-only runtime component
+- Next gate: Bounded inactive existing-only REQ263 component verified; production owner MB4 remains incomplete
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-291 REQ-263 requirements/acceptance matrix/implementation plan and quality contract: new15native/builder/codec/models/two docs only, all14productCPP/reference28/native54 frozen. Actual290 closes dependency-retention gap; existing277 same-digest imageID mismatch still missing. Original file remains referenced across no-replace relative rename, independently owned sameabc replacement then full binding refusal13/known close before exact owned restoration and positive reopen. Additive256/full2936/version20/two full case tuples/2IDs/flags; strict caps and isolated ordinary local rename/collision/restore probe precede separately scoped actual292. No forged ID/hash-only authority/unknown cleanup/retry or production/recovery features. | REQ-263 |
-| Implementer | Implemented TASK-291 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1377-20261218043608 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1377-20261218043656. Added task291 native15/qa_task291_image_binding.py/task291_release_codec.py/qa_task291_image_models.py/two docs. Exact normal/fivecase baseline plus two full imageID mismatch-restored cases, QA handle-owned no-replace original-reference helper and independent ordinary native probe. Single NtSetInfo strictcompletion, no dual-call fallback; shared QA case bodies/one7ownerarray/bounded leaf loop/O1Ob1 keep original cap, product14CPP/current54 unchanged. Earlier failed stages/scopes preserved and honest cause limits recorded, actual SYSTEM stillpending. | REQ-263 |
-| Validator | Validated command/path TASK-291 REQ-263 source-only:7methods363negative case-SD-frame-ID-phase/tuples/flags,418exact compiled native predicate vectors416refusals2positive/original3commands0outputsclosed, frozen54-reference28/all14productCPP/current142-SDK96-package98 and oldcohorts/Ruff-clangformat/imports. fixture-only: final pinned configure0build0 outputsclosed actor173056/storage262144 originalcap; ordinary native original probe0 in0.075s stderr empty, no-overwrite IDs unchanged/concurrent different IDs/abc restoreEOF/5helper9probe knowncloses/privateSD/exact retained3files readback. Three oversize and onefailed ordinary collision preserved, missing old error/cause not inferred, no target/System run. Full2936/base643916/stream8562-line8053-event2415 bounds pass, parentREQ263 partial. | REQ-263 |
-| Reviewer | Reviewed TASK-291 REQ-263 Implementation Quality Contract in same-agent review. Existing requirement is actual equal-digest different-image identity coupling, not new feature. Original file stays referenced while independently owned replacement exists, creator closes before reader, mismatch reader known-close before owned deletion/no-replace restoration, restored metadata held through positive then closes. Explicit single native call and unknown-stop avoid fallback/retry/adoption; no product or14CPP flag changes. Obvious better alternative to forged IDs, global nonreuse or blind replace is exact concurrent original references and actual ordinary API probe plus strict full tuples. Earlier cap/probe failures immutable and cause limits honest; final source/build/localprobe pass only, actual292 stillrequired before acceptance. | REQ-263 |
+| Planner | Planned TASK-292 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for twoQA/two docs only, exact291 final15/all14unmodified productCPP/full2936-v20 on285 runtime/current7/55guards with executed287 framed/memory four-argument runner. Local source-negative gates before one actual SYSTEM full-context imageID refusal despite sameabc/digest, exact owned no-replace original restoration and positive; original normal-fivecase and Job-SCM-cleanup-before54pins/poststate mandatory. No raw192fault dependency, native mutation, unknown cleanup or hash-only authority; no production/recovery/fullMB4 claim, assess bounded requirement exactly after result. | REQ-263 |
+| Implementer | Implemented TASK-292 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1380-20261218050803 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1380-20261218050854. Added qa_task292_system_image_binding.py/qa_task292_system_models.py and two docs; exact executed287 framed-memory runner adapted only291 namespace/full2936, fourarg image codec/no raw192fault. Final291 native15/product14CPP/current54/old sources and failures immutable. One actual same-digest imageID fullbinding refusal/restored-positive complete. Original boundedREQ263 coverage mapped with unchanged non-goals; no production feature/authority invented. | REQ-263 |
+| Validator | Validated command/path TASK-292 REQ-263 source-only:6methods264negative accounting/pin/order/exact287 runner-namespace-full2936/no raw192/frozen15-54-reference28-14CPP/Ruff-format/PSparse/frame36814command3325. fixture-only: actual25af91309ebe SYSTEM normal-fivecase plus equalabc/hash/differentimageID full-context13/refused/no-record/knownclose, original-owned no-replace restore then0/admitted/originalbinding; exact2x24tuples/IDs/flags8191/errors0/helpercloses5/read2/full2936/canonicalSD.5+2RPC0closed/local0closed,2outer originalJobs raw48total2known2active0terminated0 before54pins/131events50182SHA8b5d.../55guards-outside equal/nativeSCM-fixednames absent. Coverage audit confirms current54 byteexact276 all18CTest with historical1314skip, plus287/288/290 actual obligations. BoundedREQ263 accepted; caller/initializer/IPC/writer-crash recovery/fullVPN/MB4 not accepted, all original coordinators observed. | REQ-263 |
+| Reviewer | Reviewed TASK-292 REQ-263 Implementation Quality Contract in same-agent review. Actual mismatch reaches full image/data/Release read2 and refuses on fileID despite equal digest/bytes, then exact owned restoration/positive proves original context; no wrongdigest/localprobe substitution, opaque-ID nonreuse, hash-only package authority or unknown cleanup. Original jobs/SCM/54pins/55guards complete and old failed contexts immutable. Obvious better alternative to fabricated IDs or extra speculative faults is this real original-reference experiment and exact original-contract coverage. Current54/276all18CTest/287positive-owner sharing/288tokenunknown/290retained-child uncertainty/292imagebinding cover bounded inactive existing-onlyREQ263; original non-goals remain pendingREQ235/214223/10/11/MB4, not weakened. Accept scoped component and continue fresh-install design; no publicinit/ProductCode/signing authority invented. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26961,5 +26961,87 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-18T05:06:54+00:00 - checkpoint
 
 - Detail: TASK291 local image identity fixture built and ordinary rename accepted; SYSTEM pending: QA-only owned image substitution helper/two full mismatch-restored cases/full2936 proof and actual ordinary rename/collision/restore prerequisite; verified: source-only:7methods363negative cases/418exact compiled predicate vectors/frozen54-reference28-14CPP/Ruff-clangformat/imports/full2936 bounds. fixture-only: final pinned configure-build0/outputsclosed/actor173056storage262144 originalcap and original ordinary probe0/5helper9control handles/privateSD/abc-abc-xyz retained readback. Earlier failed builds/probe preserved, original collision cause unobserved. No SYSTEM image binding acceptance; parentREQ263 partial.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-18T05:07:55+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1377-20261218050755: new-related-scope TASK292 actual image identity binding
+
+### 2026-12-18T05:07:56+00:00 - record-D
+
+- Detail: D-292-1: REQ-263 TASK292 actual same-digest different-image-file full binding refusal and exact owned-original restoration after committed291 local prerequisite9358764. Fresh coordinator/models/two docs only; exact task291-image-binding-build.json/15QA/codec/full2936-v20, all14unmodified CPP/current54/reference28 frozen. Reuse executed287 framed PS/memory-manifest runner with native namespace291 and full2936 bound only, four-argument codec; no raw192fault file/semantics from290. Approved285 runtime34/current7/root55guards/outside baseline and old image262144/upload1MiB/line8192-actor16384/event131072/actor15s-outer40s/outer2Jobs54pins unchanged. Source-negative guards first then one original actual SYSTEM run: normal/fivecases plus actual concurrent sameabc/digest differentfileIDs causes full-context refusal13, known close before exact parent-owned no-replace restoration and positive readmission. Original file stays referenced, no arithmetic/globalIDnonreuse or hash-only authority, unknown calls stop no retries/adoption/cleanup. Independent fullproof/IDs/tuples/phaseflags/SD/raw48Jobs/pin order/SCM-ownedcleanup/postguard or boundedUNKNOWN. Existing291 localprobe and earlier failures remainimmutable; no native/product edits or production caller/initializer/IPC/recovery/fullVPN/MB4 claim. Assess boundedREQ263 completion against exact acceptance after actual result, not speculative new faults. Alternative using old failed coordinator transport/root would repeat known defects. Use original native lifecycle with proved framed transport and admitted context; never weaken proof.
+- Covers: REQ-263
+
+### 2026-12-18T05:08:00+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T05:08:02+00:00 - role-planner
+
+- Detail: Planned TASK-292 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for twoQA/two docs only, exact291 final15/all14unmodified productCPP/full2936-v20 on285 runtime/current7/55guards with executed287 framed/memory four-argument runner. Local source-negative gates before one actual SYSTEM full-context imageID refusal despite sameabc/digest, exact owned no-replace original restoration and positive; original normal-fivecase and Job-SCM-cleanup-before54pins/poststate mandatory. No raw192fault dependency, native mutation, unknown cleanup or hash-only authority; no production/recovery/fullMB4 claim, assess bounded requirement exactly after result.
+- Covers: REQ-263
+
+### 2026-12-18T05:08:04+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1380-20261218050803
+
+### 2026-12-18T05:08:05+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-292; ready_output=continuous-hardening-r1380-20261218050803
+
+### 2026-12-18T05:08:51+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1380-20261218050851 for TASK-292
+
+### 2026-12-18T05:08:52+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1380-20261218050852: agent owns TASK-292
+
+### 2026-12-18T05:08:54+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1380-20261218050854 for TASK-292
+
+### 2026-12-18T05:19:48+00:00 - record-D
+
+- Detail: D-292-2: Exact unchanged boundedREQ263 acceptance review maps276all18CTest/frozen54 plus275ordinary context,287SYSTEM positive/wrongdigest/missingroot/livebinding/concurrent-owner sharing/reopen,288token-unknown,290admitted-retained Release-close uncertainty/originalJob retirement,292same-digest imageID full-refusal/restored-positive. Existing-only component can close; original caller-authentication/create/initializer/IPC/continuousmonitoring/writer-crash recovery/network non-goals remain outside this class and pendingREQ235/214223/10/11/MB4. No requirement/assertion changed and no speculative extra concurrent calls/faults invented. Explicit historical reparse1314skip/failures/UNKNOWN preserved. Coverage review artifact binds native54 to276; actual raw audit remains component evidence, not full production completion.
+- Covers: REQ-263
+
+### 2026-12-18T05:19:49+00:00 - record-I
+
+- Detail: I-292-1: One original actual25af91309ebe SYSTEM imageID binding accepted: final291 native15/all14productCPP/current54 unchanged, sameabc/hash/bytes replacement reachesfullcontext/error13-refused1-record0-knownclose; exact owned no-replace original restoration then0-admitted2-originalbinding-knownclose. Two actualIDs/flags8191/errors0/helpercloses5/full2936/SD/read2,5+2RPC0closed/local0closed,2outerJobs raw48total2known2active0terminated0 before54pins/131events50182SHA8b5d.../55guards-outsidebaseline equal. Old failures/UNKNOWN untouched. Bounded existing-onlyREQ263 complete peroriginal contract, production initializer/caller/IPC/writer recovery/fullMB4 stillpending; next inspect separate existing fresh-install obligation, no publicinit or invented package authority.
+- Covers: REQ-263
+
+### 2026-12-18T05:19:50+00:00 - role-implementer
+
+- Detail: Implemented TASK-292 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1380-20261218050803 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1380-20261218050854. Added qa_task292_system_image_binding.py/qa_task292_system_models.py and two docs; exact executed287 framed-memory runner adapted only291 namespace/full2936, fourarg image codec/no raw192fault. Final291 native15/product14CPP/current54/old sources and failures immutable. One actual same-digest imageID fullbinding refusal/restored-positive complete. Original boundedREQ263 coverage mapped with unchanged non-goals; no production feature/authority invented.
+- Covers: REQ-263
+
+### 2026-12-18T05:19:51+00:00 - role-validator
+
+- Detail: Validated command/path TASK-292 REQ-263 source-only:6methods264negative accounting/pin/order/exact287 runner-namespace-full2936/no raw192/frozen15-54-reference28-14CPP/Ruff-format/PSparse/frame36814command3325. fixture-only: actual25af91309ebe SYSTEM normal-fivecase plus equalabc/hash/differentimageID full-context13/refused/no-record/knownclose, original-owned no-replace restore then0/admitted/originalbinding; exact2x24tuples/IDs/flags8191/errors0/helpercloses5/read2/full2936/canonicalSD.5+2RPC0closed/local0closed,2outer originalJobs raw48total2known2active0terminated0 before54pins/131events50182SHA8b5d.../55guards-outside equal/nativeSCM-fixednames absent. Coverage audit confirms current54 byteexact276 all18CTest with historical1314skip, plus287/288/290 actual obligations. BoundedREQ263 accepted; caller/initializer/IPC/writer-crash recovery/fullVPN/MB4 not accepted, all original coordinators observed.
+- Covers: REQ-263
+
+### 2026-12-18T05:19:51+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-292 REQ-263 Implementation Quality Contract in same-agent review. Actual mismatch reaches full image/data/Release read2 and refuses on fileID despite equal digest/bytes, then exact owned restoration/positive proves original context; no wrongdigest/localprobe substitution, opaque-ID nonreuse, hash-only package authority or unknown cleanup. Original jobs/SCM/54pins/55guards complete and old failed contexts immutable. Obvious better alternative to fabricated IDs or extra speculative faults is this real original-reference experiment and exact original-contract coverage. Current54/276all18CTest/287positive-owner sharing/288tokenunknown/290retained-child uncertainty/292imagebinding cover bounded inactive existing-onlyREQ263; original non-goals remain pendingREQ235/214223/10/11/MB4, not weakened. Accept scoped component and continue fresh-install design; no publicinit/ProductCode/signing authority invented.
+- Covers: REQ-263
+
+## TASK292 actual image identity binding accepted; bounded REQ263 component verified (gate: pass)
+
+- Timestamp: 2026-12-18T05:19:52+00:00
+- Delivered: Actual same-digest different-image fullbinding refusal and original-restored admission, complete original lifetime/poststate and unchanged-contract component coverage
+- Verified: source-only:6methods264negative/exact frozen sources/Ruff-PSparse; coverage current54 exact276all18CTest/historical1314skip. fixture-only: actual5+2RPC0closed/local0closed/full-context13refusal-restored0/2IDs-flags8191-errors0-helpercloses5/full2936-read2-rawSD/2outerJobs before54pins/131events50182/55guards-outside equal. Combined275276/287/288/290/292 verifies only inactive existing-onlyREQ263; no production caller/initializer/IPC/writer-crash recovery/fullVPN/MB4.
+- Next: Commit/push292 then inspect current InstallerSession/disabled service/original image/state/receipt/Release contracts and existingREQ235 trusted fresh-install composition. Freeze byteexact current54/CMake/Git evidence before changing native context; select smallest inactive initializer composition with necessary realMSI/SYSTEM gates and trusted caller still explicitly required. Do not invent ProductCode/signing identity/public init/repair/recovery authority or link host/networking. Source/build/localnegative tests and actualMSI positive are distinct future scopes; preserve all accepted and UNKNOWN contexts, continue earliest confirmedMB4.
+- Covers: REQ-263
+
+### Verification - TASK292 actual image identity binding accepted; bounded REQ263 component verified (gate: pass)
+
+- Timestamp: 2026-12-18T05:19:52+00:00
+- Verified: source-only:6methods264negative/exact frozen sources/Ruff-PSparse; coverage current54 exact276all18CTest/historical1314skip. fixture-only: actual5+2RPC0closed/local0closed/full-context13refusal-restored0/2IDs-flags8191-errors0-helpercloses5/full2936-read2-rawSD/2outerJobs before54pins/131events50182/55guards-outside equal. Combined275276/287/288/290/292 verifies only inactive existing-onlyREQ263; no production caller/initializer/IPC/writer-crash recovery/fullVPN/MB4.
+- Covers: REQ-263
+
+### 2026-12-18T05:19:53+00:00 - checkpoint
+
+- Detail: TASK292 actual image identity binding accepted; bounded REQ263 component verified: Actual same-digest different-image fullbinding refusal and original-restored admission, complete original lifetime/poststate and unchanged-contract component coverage; verified: source-only:6methods264negative/exact frozen sources/Ruff-PSparse; coverage current54 exact276all18CTest/historical1314skip. fixture-only: actual5+2RPC0closed/local0closed/full-context13refusal-restored0/2IDs-flags8191-errors0-helpercloses5/full2936-read2-rawSD/2outerJobs before54pins/131events50182/55guards-outside equal. Combined275276/287/288/290/292 verifies only inactive existing-onlyREQ263; no production caller/initializer/IPC/writer-crash recovery/fullVPN/MB4.; gate: pass
 - Covers: REQ-263
 

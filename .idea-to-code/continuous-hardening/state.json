@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T05:06:54+00:00",
+  "updated_at_utc": "2026-12-18T05:19:53+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1377-20261218043608",
-  "exploration_output_plan_revision": 1377,
-  "exploration_output_at_utc": "2026-12-18T04:36:08+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1380-20261218050803",
+  "exploration_output_plan_revision": 1380,
+  "exploration_output_at_utc": "2026-12-18T05:08:03+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1377-20261218043608",
-  "ready_task_output_plan_revision": 1377,
-  "ready_task_output_at_utc": "2026-12-18T04:36:08+00:00",
-  "current_focus": "Actual SYSTEM same-digest image identity mismatch and owned namespace restoration",
-  "next_gate": "Local build/ordinary rename prerequisite accepted; actual SYSTEM image binding unrun",
+  "ready_task_output_id": "continuous-hardening-r1380-20261218050803",
+  "ready_task_output_plan_revision": 1380,
+  "ready_task_output_at_utc": "2026-12-18T05:08:03+00:00",
+  "current_focus": "Existing MB4 trusted fresh-install initialization composition after verified existing-only runtime component",
+  "next_gate": "Bounded inactive existing-only REQ263 component verified; production owner MB4 remains incomplete",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3501,6 +3501,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK292 actual image identity binding accepted; bounded REQ263 component verified",
+      "timestamp_utc": "2026-12-18T05:19:52+00:00",
+      "event_sequence": 5016,
+      "delivered": "Actual same-digest different-image fullbinding refusal and original-restored admission, complete original lifetime/poststate and unchanged-contract component coverage",
+      "verified": "source-only:6methods264negative/exact frozen sources/Ruff-PSparse; coverage current54 exact276all18CTest/historical1314skip. fixture-only: actual5+2RPC0closed/local0closed/full-context13refusal-restored0/2IDs-flags8191-errors0-helpercloses5/full2936-read2-rawSD/2outerJobs before54pins/131events50182/55guards-outside equal. Combined275276/287/288/290/292 verifies only inactive existing-onlyREQ263; no production caller/initializer/IPC/writer-crash recovery/fullVPN/MB4.",
+      "next": "Commit/push292 then inspect current InstallerSession/disabled service/original image/state/receipt/Release contracts and existingREQ235 trusted fresh-install composition. Freeze byteexact current54/CMake/Git evidence before changing native context; select smallest inactive initializer composition with necessary realMSI/SYSTEM gates and trusted caller still explicitly required. Do not invent ProductCode/signing identity/public init/repair/recovery authority or link host/networking. Source/build/localnegative tests and actualMSI positive are distinct future scopes; preserve all accepted and UNKNOWN contexts, continue earliest confirmedMB4.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-263"
+      ]
     }
   ],
   "blocks": [
@@ -5362,8 +5374,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1377,
-  "event_sequence": 5003,
+  "plan_revision": 1380,
+  "event_sequence": 5017,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9430,6 +9442,16 @@
           "REQ-263"
         ],
         "plan_revision": 1377
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:08:02+00:00",
+        "event_sequence": 5006,
+        "role": "planner",
+        "evidence": "Planned TASK-292 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for twoQA/two docs only, exact291 final15/all14unmodified productCPP/full2936-v20 on285 runtime/current7/55guards with executed287 framed/memory four-argument runner. Local source-negative gates before one actual SYSTEM full-context imageID refusal despite sameabc/digest, exact owned no-replace original restoration and positive; original normal-fivecase and Job-SCM-cleanup-before54pins/poststate mandatory. No raw192fault dependency, native mutation, unknown cleanup or hash-only authority; no production/recovery/fullMB4 claim, assess bounded requirement exactly after result.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1380
       }
     ],
     "implementer": [
@@ -12595,6 +12617,16 @@
           "REQ-263"
         ],
         "plan_revision": 1377
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:19:50+00:00",
+        "event_sequence": 5013,
+        "role": "implementer",
+        "evidence": "Implemented TASK-292 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1380-20261218050803 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1380-20261218050854. Added qa_task292_system_image_binding.py/qa_task292_system_models.py and two docs; exact executed287 framed-memory runner adapted only291 namespace/full2936, fourarg image codec/no raw192fault. Final291 native15/product14CPP/current54/old sources and failures immutable. One actual same-digest imageID fullbinding refusal/restored-positive complete. Original boundedREQ263 coverage mapped with unchanged non-goals; no production feature/authority invented.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1380
       }
     ],
     "validator": [
@@ -15549,6 +15581,16 @@
           "REQ-263"
         ],
         "plan_revision": 1377
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:19:51+00:00",
+        "event_sequence": 5014,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-292 REQ-263 source-only:6methods264negative accounting/pin/order/exact287 runner-namespace-full2936/no raw192/frozen15-54-reference28-14CPP/Ruff-format/PSparse/frame36814command3325. fixture-only: actual25af91309ebe SYSTEM normal-fivecase plus equalabc/hash/differentimageID full-context13/refused/no-record/knownclose, original-owned no-replace restore then0/admitted/originalbinding; exact2x24tuples/IDs/flags8191/errors0/helpercloses5/read2/full2936/canonicalSD.5+2RPC0closed/local0closed,2outer originalJobs raw48total2known2active0terminated0 before54pins/131events50182SHA8b5d.../55guards-outside equal/nativeSCM-fixednames absent. Coverage audit confirms current54 byteexact276 all18CTest with historical1314skip, plus287/288/290 actual obligations. BoundedREQ263 accepted; caller/initializer/IPC/writer-crash recovery/fullVPN/MB4 not accepted, all original coordinators observed.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1380
       }
     ],
     "reviewer": [
@@ -18493,6 +18535,16 @@
           "REQ-263"
         ],
         "plan_revision": 1377
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:19:51+00:00",
+        "event_sequence": 5015,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-292 REQ-263 Implementation Quality Contract in same-agent review. Actual mismatch reaches full image/data/Release read2 and refuses on fileID despite equal digest/bytes, then exact owned restoration/positive proves original context; no wrongdigest/localprobe substitution, opaque-ID nonreuse, hash-only package authority or unknown cleanup. Original jobs/SCM/54pins/55guards complete and old failed contexts immutable. Obvious better alternative to fabricated IDs or extra speculative faults is this real original-reference experiment and exact original-contract coverage. Current54/276all18CTest/287positive-owner sharing/288tokenunknown/290retained-child uncertainty/292imagebinding cover bounded inactive existing-onlyREQ263; original non-goals remain pendingREQ235/214223/10/11/MB4, not weakened. Accept scoped component and continue fresh-install design; no publicinit/ProductCode/signing authority invented.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1380
       }
     ],
     "closer": []
@@ -18500,22 +18552,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4993,
+  "exploration_output_event_sequence": 5007,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4994,
+  "ready_task_output_event_sequence": 5008,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1317-20261217075317",
-      "timestamp_utc": "2026-12-17T07:53:17+00:00",
-      "plan_revision": 1317,
-      "event_sequence": 4734,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-273"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1320-20261217075948",
       "timestamp_utc": "2026-12-17T07:59:48+00:00",
@@ -18724,15 +18765,26 @@
         "TASK-291"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1380-20261218050803",
+      "timestamp_utc": "2026-12-18T05:08:03+00:00",
+      "plan_revision": 1380,
+      "event_sequence": 5008,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-292"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-291",
-  "current_task_entered_at_utc": "2026-12-18T04:36:10+00:00",
-  "current_task_event_sequence": 4995,
-  "current_task_ready_output_id": "continuous-hardening-r1377-20261218043608",
-  "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T05:06:54+00:00",
-  "current_task_closure_event_sequence": 5003,
+  "current_task_id": "TASK-292",
+  "current_task_entered_at_utc": "2026-12-18T05:08:05+00:00",
+  "current_task_event_sequence": 5009,
+  "current_task_ready_output_id": "continuous-hardening-r1380-20261218050803",
+  "current_task_status": "verified",
+  "current_task_closed_at_utc": "2026-12-18T05:19:53+00:00",
+  "current_task_closure_event_sequence": 5017,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21683,39 +21735,33 @@
       "event_sequence": 5003,
       "entry_event_sequence": 4995,
       "ready_task_output_id": "continuous-hardening-r1377-20261218043608"
+    },
+    {
+      "task_id": "TASK-292",
+      "status": "verified",
+      "reason": "checkpoint TASK292 actual image identity binding accepted; bounded REQ263 component verified: Actual same-digest different-image fullbinding refusal and original-restored admission, complete original lifetime/poststate and unchanged-contract component coverage",
+      "next": "Commit/push292 then inspect current InstallerSession/disabled service/original image/state/receipt/Release contracts and existingREQ235 trusted fresh-install composition. Freeze byteexact current54/CMake/Git evidence before changing native context; select smallest inactive initializer composition with necessary realMSI/SYSTEM gates and trusted caller still explicitly required. Do not invent ProductCode/signing identity/public init/repair/recovery authority or link host/networking. Source/build/localnegative tests and actualMSI positive are distinct future scopes; preserve all accepted and UNKNOWN contexts, continue earliest confirmedMB4.",
+      "timestamp_utc": "2026-12-18T05:19:53+00:00",
+      "event_sequence": 5017,
+      "entry_event_sequence": 5009,
+      "ready_task_output_id": "continuous-hardening-r1380-20261218050803"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1377-20261218043656",
-  "pre_edit_plan_revision": 1377,
-  "pre_edit_at_utc": "2026-12-18T04:36:56+00:00",
-  "pre_edit_event_sequence": 4998,
-  "pre_edit_task_id": "TASK-291",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1380-20261218050854",
+  "pre_edit_plan_revision": 1380,
+  "pre_edit_at_utc": "2026-12-18T05:08:54+00:00",
+  "pre_edit_event_sequence": 5012,
+  "pre_edit_task_id": "TASK-292",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task291-storage-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-service-actor.c",
-    ".idea-to-code/continuous-hardening/artifacts/task291-storage-wire.h",
-    ".idea-to-code/continuous-hardening/artifacts/task291-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/task291-child-reader.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-child-reader.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-image-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-image-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-release-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-release-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-installed-cases.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-installed-cases.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-image-swap.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-image-swap.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task291-rename-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task291_image_binding.py",
-    ".idea-to-code/continuous-hardening/artifacts/task291_release_codec.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task291_image_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task292_system_image_binding.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task292_system_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1377-20261218043608",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1377-20261218043608",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1380-20261218050803",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1380-20261218050803",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -31520,6 +31566,23 @@
       "plan_revision": 1377,
       "event_sequence": 4998,
       "at_utc": "2026-12-18T04:36:56+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1380-20261218050854",
+      "task_id": "TASK-292",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task292_system_image_binding.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task292_system_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1380-20261218050803",
+      "exploration_output_id": "continuous-hardening-explore-r1380-20261218050803",
+      "visible_output_id": "continuous-hardening-visible-r1380-20261218050851",
+      "plan_revision": 1380,
+      "event_sequence": 5012,
+      "at_utc": "2026-12-18T05:08:54+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -40847,6 +40910,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1377-20261218043608",
       "event_sequence": 4997,
       "acquired_at_utc": "2026-12-18T04:36:55+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1380-20261218050852",
+      "owner": "agent",
+      "task_id": "TASK-292",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task292_system_image_binding.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task292_system_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1380,
+      "ready_task_output_id": "continuous-hardening-r1380-20261218050803",
+      "exploration_output_id": "continuous-hardening-explore-r1380-20261218050803",
+      "event_sequence": 5011,
+      "acquired_at_utc": "2026-12-18T05:08:52+00:00"
     }
   ],
   "delegation_records": [
@@ -43085,6 +43164,16 @@
       "plan_revision": 1374,
       "event_sequence": 4990,
       "recorded_at_utc": "2026-12-18T04:35:59+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1377-20261218050755",
+      "classification": "new-related-scope",
+      "summary": "TASK292 actual image identity binding",
+      "rationale": "291 strict final local build/ordinary rename/models/nativepredicates pass and9358764 pushed; actual same-digest image-file identity binding still unverified. Existing requirement, not a new feature; preserve all prior failures/UNKNOWN.",
+      "action": "REQ-263 TASK292 actual same-digest different-image-file full binding refusal and exact owned-original restoration after committed291 local prerequisite9358764. Fresh coordinator/models/two docs only; exact task291-image-binding-build.json/15QA/codec/full2936-v20, all14unmodified CPP/current54/reference28 frozen. Reuse executed287 framed PS/memory-manifest runner with native namespace291 and full2936 bound only, four-argument codec; no raw192fault file/semantics from290. Approved285 runtime34/current7/root55guards/outside baseline and old image262144/upload1MiB/line8192-actor16384/event131072/actor15s-outer40s/outer2Jobs54pins unchanged. Source-negative guards first then one original actual SYSTEM run: normal/fivecases plus actual concurrent sameabc/digest differentfileIDs causes full-context refusal13, known close before exact parent-owned no-replace restoration and positive readmission. Original file stays referenced, no arithmetic/globalIDnonreuse or hash-only authority, unknown calls stop no retries/adoption/cleanup. Independent fullproof/IDs/tuples/phaseflags/SD/raw48Jobs/pin order/SCM-ownedcleanup/postguard or boundedUNKNOWN. Existing291 localprobe and earlier failures remainimmutable; no native/product edits or production caller/initializer/IPC/recovery/fullVPN/MB4 claim. Assess boundedREQ263 completion against exact acceptance after actual result, not speculative new faults.",
+      "plan_revision": 1377,
+      "event_sequence": 5004,
+      "recorded_at_utc": "2026-12-18T05:07:55+00:00"
     }
   ],
   "scope_override_records": [
@@ -44000,7 +44089,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1377-20261218043653",
+  "visible_output_id": "continuous-hardening-visible-r1380-20261218050851",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -48691,6 +48780,20 @@
       "at_utc": "2026-12-18T04:36:53+00:00",
       "assistant_body_sha256": "a6e8a3608ba6d1110c50517775fedfd2a76682b1009be28dc42079008dd66952",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1380-20261218050851",
+      "task_id": "TASK-292",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1380-20261218050803",
+      "exploration_output_id": "continuous-hardening-explore-r1380-20261218050803",
+      "plan_revision": 1380,
+      "event_sequence": 5010,
+      "at_utc": "2026-12-18T05:08:51+00:00",
+      "assistant_body_sha256": "d42f62e1c39810e98da5d652b9d924b0f8ae7ab8c07218bc518b34794e37231e",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -48998,9 +49101,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T04:36:04+00:00",
-  "master_backlog_plan_revision": 1377,
-  "master_backlog_event_sequence": 4991,
+  "master_backlog_synced_at_utc": "2026-12-18T05:08:00+00:00",
+  "master_backlog_plan_revision": 1380,
+  "master_backlog_event_sequence": 5005,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -53138,6 +53241,39 @@
         "REQ-263"
       ],
       "plan_revision": 1377
+    },
+    {
+      "timestamp_utc": "2026-12-18T05:07:56+00:00",
+      "id": "D-292-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ-263 TASK292 actual same-digest different-image-file full binding refusal and exact owned-original restoration after committed291 local prerequisite9358764. Fresh coordinator/models/two docs only; exact task291-image-binding-build.json/15QA/codec/full2936-v20, all14unmodified CPP/current54/reference28 frozen. Reuse executed287 framed PS/memory-manifest runner with native namespace291 and full2936 bound only, four-argument codec; no raw192fault file/semantics from290. Approved285 runtime34/current7/root55guards/outside baseline and old image262144/upload1MiB/line8192-actor16384/event131072/actor15s-outer40s/outer2Jobs54pins unchanged. Source-negative guards first then one original actual SYSTEM run: normal/fivecases plus actual concurrent sameabc/digest differentfileIDs causes full-context refusal13, known close before exact parent-owned no-replace restoration and positive readmission. Original file stays referenced, no arithmetic/globalIDnonreuse or hash-only authority, unknown calls stop no retries/adoption/cleanup. Independent fullproof/IDs/tuples/phaseflags/SD/raw48Jobs/pin order/SCM-ownedcleanup/postguard or boundedUNKNOWN. Existing291 localprobe and earlier failures remainimmutable; no native/product edits or production caller/initializer/IPC/recovery/fullVPN/MB4 claim. Assess boundedREQ263 completion against exact acceptance after actual result, not speculative new faults. Alternative using old failed coordinator transport/root would repeat known defects. Use original native lifecycle with proved framed transport and admitted context; never weaken proof.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1377
+    },
+    {
+      "timestamp_utc": "2026-12-18T05:19:48+00:00",
+      "id": "D-292-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Exact unchanged boundedREQ263 acceptance review maps276all18CTest/frozen54 plus275ordinary context,287SYSTEM positive/wrongdigest/missingroot/livebinding/concurrent-owner sharing/reopen,288token-unknown,290admitted-retained Release-close uncertainty/originalJob retirement,292same-digest imageID full-refusal/restored-positive. Existing-only component can close; original caller-authentication/create/initializer/IPC/continuousmonitoring/writer-crash recovery/network non-goals remain outside this class and pendingREQ235/214223/10/11/MB4. No requirement/assertion changed and no speculative extra concurrent calls/faults invented. Explicit historical reparse1314skip/failures/UNKNOWN preserved. Coverage review artifact binds native54 to276; actual raw audit remains component evidence, not full production completion.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1380
+    },
+    {
+      "timestamp_utc": "2026-12-18T05:19:49+00:00",
+      "id": "I-292-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "One original actual25af91309ebe SYSTEM imageID binding accepted: final291 native15/all14productCPP/current54 unchanged, sameabc/hash/bytes replacement reachesfullcontext/error13-refused1-record0-knownclose; exact owned no-replace original restoration then0-admitted2-originalbinding-knownclose. Two actualIDs/flags8191/errors0/helpercloses5/full2936/SD/read2,5+2RPC0closed/local0closed,2outerJobs raw48total2known2active0terminated0 before54pins/131events50182SHA8b5d.../55guards-outsidebaseline equal. Old failures/UNKNOWN untouched. Bounded existing-onlyREQ263 complete peroriginal contract, production initializer/caller/IPC/writer recovery/fullMB4 stillpending; next inspect separate existing fresh-install obligation, no publicinit or invented package authority.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1380
     }
   ],
   "pending_plan_update_sections": [],
@@ -53675,8 +53811,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "7897acf48110c441839f24522274038b7e0985f789717b80f12c783d6e4564fe",
-  "ready_task_output_plan_fingerprint": "7897acf48110c441839f24522274038b7e0985f789717b80f12c783d6e4564fe",
+  "exploration_output_plan_fingerprint": "9dd32963fee7535da6214ad0e73f01cc9c7ec7d466ca7f6665dc8253ecb02501",
+  "ready_task_output_plan_fingerprint": "9dd32963fee7535da6214ad0e73f01cc9c7ec7d466ca7f6665dc8253ecb02501",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
