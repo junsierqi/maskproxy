@@ -3075,3 +3075,6 @@ TASK306 is [partial before target](windows-owner-installation.md#task306-pipe-pe
 
 
 TASK307 [builds the corrected readonly pipe grant](windows-owner-installation.md#task307-documented-pipe-read-access-derivative-built): one parent expression changes to GENERIC_READ, inverse byte-exact; all other native59/302-306/SDK frozen. Fresh pinnedbuild10commands0/format-Ruff/74protocol negatives and actualMSI0/nonSYS helper16280exit5/client19280exit740 EOF pass, MSI167936 and allimages<262144. No target; newrun/frozenreceipt/current305 lineage ready for separatelygated actual308. FullREQ267 remainsopen.
+
+
+TASK308 is [partial before native execution](windows-owner-installation.md#task308-upload-path-mapping-failed-before-msi): original31884exit1EOF at firstSFTPopen/missing support prefix; preflight/stage/failurepost RPC0closed/current305 fullsnapshots equal, no calling marker/MSI/helper/pins. Exact7archive->12deployment mapping and PSallowlist regression fixed locally;74/19/87 cases/Ruff pass, no rerun. Preserve createdfef stage/oldsource; fresh unchanged-native build/run binding required before newactual attempt. All59-307/305context unchanged/fullREQ267 open.

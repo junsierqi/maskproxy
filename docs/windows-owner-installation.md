@@ -4766,3 +4766,53 @@ images, unchanged303 worker/receiver, and accepted305 current context. Observe
 every original coordinator/Job/child/pipe/host/input pin or bounded partial;
 never kill the shared MSI host or turn timeout into retirement. REQ267 faults,
 concurrency/crash recovery/caller and fullMB4 remain open. Same-agent review.
+
+
+## TASK308 upload path mapping failed before MSI
+
+The current305 context and corrected307 binaries were selected with byte-exact
+303 worker/receiver. Original local pretarget processes26672/12840/37240/35408
+exit0/outputEOF: native profile parsing without execution, format/Ruff,
+controller projection,74 wire/19 event/87 context negative cases. Initial lint
+process9004 refused an unused struct import; its original source/logs are kept
+under first-lint, the import was removed before the reviewed actual attempt.
+
+Original actual coordinator31884 exits1/outputEOF. Current305 outside snapshot,
+preflight and exclusive newstage creation succeed. The first SFTP exclusive
+open then fails ENOENT, before any run/ready/calling marker/native worker/client/
+helper/MSI invocation. I-308-1 is confirmed: the archive uses maskproxy_device/
+member names, but deployed imports and native stage allowlist require
+support/maskproxy_device/. Seven files were mapped without support/. Counting
+12 entries and validating bytes alone missed this path-contract defect.
+
+Original preflight/stage/failure-post RPCs all exit0/channelclosed. Independent
+current305 full snapshots before/after failure are byte-identical. Original55
+hashes, ACL/SID/root/currentoutside/native252-service inventory/fixed namespace
+absence remain consistent with accepted305; the failure receipt explicitly
+authorizes no cleanup. No308 accepted audit/calling marker or native evidence
+files exists. Keep the newly created fef054db5ab7 private stage/manifest and all
+raw source/context/error receipts; do not reuse/delete it or reopen saved PIDs.
+The generated worker and55 native input pins never started, so there is no
+native helper/Job lifetime result to infer.
+
+Current source fixes the mapping explicitly: archive member set must equal the
+seven approved immutable maskproxy_device paths; deployment adds support/ while
+preserving every file byte/hash. An exact12-path check independently matches
+the frozen PowerShell stage allowlist. A regression with the previous bad
+12-entry set is rejected; count equality is no longer enough. The same74/19/87
+cases, new allowlist/path regression, format/Ruff and post-fix projection pass.
+Original executed source and pretarget expected projection remain immutable;
+a separate post-fix expected projection records the change. No remote rerun.
+
+All59 product/SDK/native307/302-307 history and accepted305 remain byte-exact.
+No ProgramFiles/service/store/DPAPI/VPN mutation occurs. The compiledfef stage
+is now already created and cannot meet a new untouched-stage contract. Next
+make a fresh metadata/run binding build from the unchanged307 native source,
+with only new output/stage/receipt identity, then gate a new actual controller
+using the corrected explicit inventory. Preserve failed308 and all UNKNOWN;
+no additional Windows server is needed for a new private run namespace.
+
+TASK308 is partial/upload-failed, not genuineMSI/SYSTEM transfer/host retirement
+acceptance. No source limits/retirement assertions are relaxed. Parent postgate
+diagnostics, actual handoff/host timing/cancellation, REQ267 faults/concurrency/
+crash recovery/caller and fullMB4 remain open. Same-agent review.

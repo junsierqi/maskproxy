@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T11:04:21+00:00",
+  "updated_at_utc": "2026-12-18T11:15:08+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1433-20261218105915",
-  "exploration_output_plan_revision": 1433,
-  "exploration_output_at_utc": "2026-12-18T10:59:15+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1436-20261218110618",
+  "exploration_output_plan_revision": 1436,
+  "exploration_output_at_utc": "2026-12-18T11:06:18+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1433-20261218105915",
-  "ready_task_output_plan_revision": 1433,
-  "ready_task_output_at_utc": "2026-12-18T10:59:15+00:00",
-  "current_focus": "MB4 REQ267 genuine MSI host observation with documented pipe read grant",
-  "next_gate": "Source/build/local negative evidence passes; actual SYSTEM handoff/host observation pending",
+  "ready_task_output_id": "continuous-hardening-r1436-20261218110618",
+  "ready_task_output_plan_revision": 1436,
+  "ready_task_output_at_utc": "2026-12-18T11:06:18+00:00",
+  "current_focus": "MB4 REQ267 explicit deployment inventory and fresh observer run binding",
+  "next_gate": "Partial: upload path contract failed before native execution; mapping corrected locally",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3693,6 +3693,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK308 upload mapping failure and exact inventory fix",
+      "timestamp_utc": "2026-12-18T11:15:08+00:00",
+      "event_sequence": 5237,
+      "delivered": "Corrected archive-to-deployment path contract and explicit allowlist regression; preserved actual upload failure before native execution",
+      "verified": "source-only: frozen59-307/SDK/controller-worker-images/current305/caps. fixture-only:74wire19audit87context/nativePSparse/Ruff and addedexactpath regression. Actual31884exit1EOF atfirstSFTPopen; preflight/stage/failurepost0closed/current305fullsnapshotbeforeafter equal, no nativeMSI/helper/pins/calling marker.",
+      "next": "Commit/push308 then TASK309 fresh metadata-only observer build from unchanged307 native source with new run/output/stage/receipt and strict frozen source projection; existingfefstage remainsprotected. Next actual310 controller selectsnewbuild and fixed308 exactsupport inventory/current305 snapshots. Oneattempt/no rerun/oldcleanup/newserver demand; observe originalJobs/processes/EOF/protectedstate or boundedpartial. FullREQ267 fault-recovery-caller/MB4 remainopen.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5561,8 +5573,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1433,
-  "event_sequence": 5225,
+  "plan_revision": 1436,
+  "event_sequence": 5238,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9809,6 +9821,16 @@
           "REQ-267"
         ],
         "plan_revision": 1433
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:06:17+00:00",
+        "event_sequence": 5227,
+        "role": "planner",
+        "evidence": "Planned TASK-308 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: controller-only twoprivateQA/two docs, exact307corrected images/freshfef054db5ab7, byte-exact303worker-receiver/295profile/current305 native snapshots. All59-307-SDK preserved. Namedprojection/models/nativeparse/Ruff beforeoneactual exclusiveunusedstage/newcohort; five readcaps/ACK/strictoriginalJobs-client-helper-thread-host/EOF/55pins and currentcontext beforeafter. Any failure boundedpartial/rawcapture, no hostkill/PIDaction/timeoutacceptance/oldbinary fallback/storewrite/fullREQ267 claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1436
       }
     ],
     "implementer": [
@@ -13134,6 +13156,16 @@
           "REQ-267"
         ],
         "plan_revision": 1433
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:15:05+00:00",
+        "event_sequence": 5234,
+        "role": "implementer",
+        "evidence": "Implemented TASK-308 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1436-20261218110618 PRE_EDIT_OK_ID continuous-hardening-preedit-r1436-20261218110734. TwoprivateQA/two docs/frozen307images/303worker/305context. Actual31884exit1EOF at firstSFTPopen missing support mapping, no native/calling marker. Fixed exactarchive7->support deployed12/independentPSallowlist and bad12 regression locally; no remote rerun or oldstage cleanup. All59-307-SDK/sourcecaps preserved, current305 fullsnapshotbeforeafter identical; actualMSI/host/fullREQ267 pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1436
       }
     ],
     "validator": [
@@ -16248,6 +16280,16 @@
           "REQ-267"
         ],
         "plan_revision": 1433
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:15:06+00:00",
+        "event_sequence": 5235,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-308 REQ-267 source-only: frozen59-307/SDK/307images/303worker/current305 guards and namedcontroller projection/limits. fixture-only: pretarget26672-12840-37240-35408exit0EOF Ruff/nativePSparse/74wire19audit87context negatives; earlierunused-import9004failure preserved. Actual31884exit1EOF after readonlypreflight/stageRPC0closed butfirstSFTPopenENOENT; no ready/run/calling marker/nativeclient/helper/MSI/pins. FailurepostRPC0closed/guard55equal, current305 independentfullsnapshotbytes beforeafter equal. Postfix exactarchive7/deployment12/PSallowlist and oldbad12 regression +same74/19/87/Ruff pass, originalexecutedsource kept/no rerun. Createdfef stageprotected, actualhandoff/hostretirement unknownunrun.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1436
       }
     ],
     "reviewer": [
@@ -19352,6 +19394,16 @@
           "REQ-267"
         ],
         "plan_revision": 1433
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:15:07+00:00",
+        "event_sequence": 5236,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-308 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern exact byte hashes andentrycount didnotverify deploymentnames; I3081 genuinepathcontract bug now guarded by exact7archive->support/12allowlist and independentoldbadset regression. Obvious better alternative to creatingmissingdirectories ad hoc/reusingfailedstage is correctingexplicit deployment mapping then fresh unchanged-native run binding. All59-307/current305/sourcecaps unchanged, original31884/PSh/SFTP/failure/current snapshots preserved; no nativeMSI/helper actuallyran. Approve boundedpartial only, no hostretirement or fullREQ267 claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1436
       }
     ],
     "closer": []
@@ -19359,22 +19411,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5215,
+  "exploration_output_event_sequence": 5228,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5216,
+  "ready_task_output_event_sequence": 5229,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1371-20261218040600",
-      "timestamp_utc": "2026-12-18T04:06:00+00:00",
-      "plan_revision": 1371,
-      "event_sequence": 4966,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-289"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1374-20261218042131",
       "timestamp_utc": "2026-12-18T04:21:31+00:00",
@@ -19583,15 +19624,26 @@
         "TASK-307"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1436-20261218110618",
+      "timestamp_utc": "2026-12-18T11:06:18+00:00",
+      "plan_revision": 1436,
+      "event_sequence": 5229,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-308"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-307",
-  "current_task_entered_at_utc": "2026-12-18T10:59:17+00:00",
-  "current_task_event_sequence": 5217,
-  "current_task_ready_output_id": "continuous-hardening-r1433-20261218105915",
+  "current_task_id": "TASK-308",
+  "current_task_entered_at_utc": "2026-12-18T11:06:20+00:00",
+  "current_task_event_sequence": 5230,
+  "current_task_ready_output_id": "continuous-hardening-r1436-20261218110618",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T11:04:21+00:00",
-  "current_task_closure_event_sequence": 5225,
+  "current_task_closed_at_utc": "2026-12-18T11:15:08+00:00",
+  "current_task_closure_event_sequence": 5238,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22702,23 +22754,33 @@
       "event_sequence": 5225,
       "entry_event_sequence": 5217,
       "ready_task_output_id": "continuous-hardening-r1433-20261218105915"
+    },
+    {
+      "task_id": "TASK-308",
+      "status": "partial",
+      "reason": "checkpoint TASK308 upload mapping failure and exact inventory fix: Corrected archive-to-deployment path contract and explicit allowlist regression; preserved actual upload failure before native execution",
+      "next": "Commit/push308 then TASK309 fresh metadata-only observer build from unchanged307 native source with new run/output/stage/receipt and strict frozen source projection; existingfefstage remainsprotected. Next actual310 controller selectsnewbuild and fixed308 exactsupport inventory/current305 snapshots. Oneattempt/no rerun/oldcleanup/newserver demand; observe originalJobs/processes/EOF/protectedstate or boundedpartial. FullREQ267 fault-recovery-caller/MB4 remainopen.",
+      "timestamp_utc": "2026-12-18T11:15:08+00:00",
+      "event_sequence": 5238,
+      "entry_event_sequence": 5230,
+      "ready_task_output_id": "continuous-hardening-r1436-20261218110618"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1433-20261218110001",
-  "pre_edit_plan_revision": 1433,
-  "pre_edit_at_utc": "2026-12-18T11:00:01+00:00",
-  "pre_edit_event_sequence": 5220,
-  "pre_edit_task_id": "TASK-307",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1436-20261218110734",
+  "pre_edit_plan_revision": 1436,
+  "pre_edit_at_utc": "2026-12-18T11:07:34+00:00",
+  "pre_edit_event_sequence": 5233,
+  "pre_edit_task_id": "TASK-308",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task307-host-parent.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task307_host_build.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task308_host_observer.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task308_host_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1433-20261218105915",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1433-20261218105915",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1436-20261218110618",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1436-20261218110618",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32853,6 +32915,23 @@
       "plan_revision": 1433,
       "event_sequence": 5220,
       "at_utc": "2026-12-18T11:00:01+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1436-20261218110734",
+      "task_id": "TASK-308",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task308_host_observer.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task308_host_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1436-20261218110618",
+      "exploration_output_id": "continuous-hardening-explore-r1436-20261218110618",
+      "visible_output_id": "continuous-hardening-visible-r1436-20261218110731",
+      "plan_revision": 1436,
+      "event_sequence": 5233,
+      "at_utc": "2026-12-18T11:07:34+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -42493,6 +42572,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1433-20261218105915",
       "event_sequence": 5219,
       "acquired_at_utc": "2026-12-18T10:59:59+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1436-20261218110733",
+      "owner": "agent",
+      "task_id": "TASK-308",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task308_host_observer.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task308_host_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1436,
+      "ready_task_output_id": "continuous-hardening-r1436-20261218110618",
+      "exploration_output_id": "continuous-hardening-explore-r1436-20261218110618",
+      "event_sequence": 5232,
+      "acquired_at_utc": "2026-12-18T11:07:33+00:00"
     }
   ],
   "delegation_records": [
@@ -45666,7 +45761,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1433-20261218105958",
+  "visible_output_id": "continuous-hardening-visible-r1436-20261218110731",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -50595,6 +50690,20 @@
       "at_utc": "2026-12-18T10:59:58+00:00",
       "assistant_body_sha256": "1caae5cbd7423f75a88b6a7cadadd4a5c58b425b774da88bcdccefc2beef8819",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1436-20261218110731",
+      "task_id": "TASK-308",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1436-20261218110618",
+      "exploration_output_id": "continuous-hardening-explore-r1436-20261218110618",
+      "plan_revision": 1436,
+      "event_sequence": 5231,
+      "at_utc": "2026-12-18T11:07:31+00:00",
+      "assistant_body_sha256": "a9bac535a6d11254a88943abb919c2d70c2bc0e634091c93b2db44fdfc9a18da",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -50902,9 +51011,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T10:59:12+00:00",
-  "master_backlog_plan_revision": 1433,
-  "master_backlog_event_sequence": 5213,
+  "master_backlog_synced_at_utc": "2026-12-18T11:06:15+00:00",
+  "master_backlog_plan_revision": 1436,
+  "master_backlog_event_sequence": 5226,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -55504,6 +55613,39 @@
         "REQ-267"
       ],
       "plan_revision": 1433
+    },
+    {
+      "timestamp_utc": "2026-12-18T11:06:11+00:00",
+      "id": "D-308-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Existing REQ267 actual readonly MSI-host observation, one attempt on authorized30.11/current305 context with corrected frozen307 native images/runfef054db5ab7. Two privateQA/two docs; allproduct59/SDK/302-307/history unchanged. Byte-exact303 generated worker/native receiver and295 natural-only process derivative; new controller only adapts compiled307 inputs/metadata/new308 receipts and uses full305 current profile snapshots/inventory beforeafter. No obsolete26100 acceptance, oldbinary fallback or self-learned baseline. Exact named controller projection/frozeninput/source/models/nativePSparse/Ruff review before one invocation. Verify unused compiledremote namespace absent then exclusively create newstage/newlocalcohort; upload exact12 reviewed files/55pins within1MiB. No ProgramFiles/SCM/store/DPAPI/VPN writes or historicalcleanup. Real original InstallerSession deferredSYSTEM gate precedes readonly detached helper; worker binds original selfH/birth/pinnedruntime FileID+SHA, admits five target-local read-only capabilities with native helper-thread-host identity/SYSTEMtoken/pipe/strictJob checks beforeACK. Corrected pipeGENERIC_READ0x120089 matches306 native feasibility; receiver query notremoved. Native client must finish realMSI0/UIcallback/intent/package knownclose/outputEOF/originalSDKwholeJob naturalretirement, then helper originalprocess/thread0/96-byte observation/pipeEOF/originalhost signaled, onceclose process/thread then strict helperJobtotal1-active0-term0-members0 and othercaps/55pins. No crossprocessIOCP/token-write-delete-termination/Jobset grants, rawPID adoption, sharedhostkill, unknown closeretry, expectedcount2 or timeout-as-retirement. Five-second helper/ACK, nativeworker30-second bound, frame8192/stream16384/image262144/context65536/events4096-131072-256; stage/currentcontext RPC20sec and finite progress/monitoring unchanged. Any failure yields boundedpartial originalcoordinator/channel/client/helper/Jobs/EOF/protectedgraph diagnosis and rawcaptures, never automatic rerun/cleanup/newserver demand. Current305 context full55/privateACL/hostkey/SID/outside/nativeinventory/fixednamespace checks beforeafter, all unaffected oldfields and knowncurrent service252 exact. Same-agent review/docs/ledger/checkpoint/commit/push; actual MSI context fixture only, REQ267 fault/concurrency/crash recovery/productioncaller/fullMB4 stayopen.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1433
+    },
+    {
+      "timestamp_utc": "2026-12-18T11:15:03+00:00",
+      "id": "I-308-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Confirmed controller archive/deployment path mismatch: first actual SFTP open ENOENT,7maskproxy_device members lacked support/ prefix thoughcount12 andhashes valid. Original31884exit1EOF before ready/run/native MSI/client/helper/55pins. Current source maps exact7 tosupport/, exact12 deployment set independently equals PSallowlist, priorbad12-case rejects; oldsource/captures preserved/no rerun. Createdfef scope retained; new compiledrun binding needed.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1436
+    },
+    {
+      "timestamp_utc": "2026-12-18T11:15:04+00:00",
+      "id": "D-308-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK308 upload path mapping failed before MSI\n\nThe current305 context and corrected307 binaries were selected with byte-exact\n303 worker/receiver. Original local pretarget processes26672/12840/37240/35408\nexit0/outputEOF: native profile parsing without execution, format/Ruff,\ncontroller projection,74 wire/19 event/87 context negative cases. Initial lint\nprocess9004 refused an unused struct import; its original source/logs are kept\nunder first-lint, the import was removed before the reviewed actual attempt.\n\nOriginal actual coordinator31884 exits1/outputEOF. Current305 outside snapshot,\npreflight and exclusive newstage creation succeed. The first SFTP exclusive\nopen then fails ENOENT, before any run/ready/calling marker/native worker/client/\nhelper/MSI invocation. I-308-1 is confirmed: the archive uses maskproxy_device/\nmember names, but deployed imports and native stage allowlist require\nsupport/maskproxy_device/. Seven files were mapped without support/. Counting\n12 entries and validating bytes alone missed this path-contract defect.\n\nOriginal preflight/stage/failure-post RPCs all exit0/channelclosed. Independent\ncurrent305 full snapshots before/after failure are byte-identical. Original55\nhashes, ACL/SID/root/currentoutside/native252-service inventory/fixed namespace\nabsence remain consistent with accepted305; the failure receipt explicitly\nauthorizes no cleanup. No308 accepted audit/calling marker or native evidence\nfiles exists. Keep the newly created fef054db5ab7 private stage/manifest and all\nraw source/context/error receipts; do not reuse/delete it or reopen saved PIDs.\nThe generated worker and55 native input pins never started, so there is no\nnative helper/Job lifetime result to infer.\n\nCurrent source fixes the mapping explicitly: archive member set must equal the\nseven approved immutable maskproxy_device paths; deployment adds support/ while\npreserving every file byte/hash. An exact12-path check independently matches\nthe frozen PowerShell stage allowlist. A regression with the previous bad\n12-entry set is rejected; count equality is no longer enough. The same74/19/87\ncases, new allowlist/path regression, format/Ruff and post-fix projection pass.\nOriginal executed source and pretarget expected projection remain immutable;\na separate post-fix expected projection records the change. No remote rerun.\n\nAll59 product/SDK/native307/302-307 history and accepted305 remain byte-exact.\nNo ProgramFiles/service/store/DPAPI/VPN mutation occurs. The compiledfef stage\nis now already created and cannot meet a new untouched-stage contract. Next\nmake a fresh metadata/run binding build from the unchanged307 native source,\nwith only new output/stage/receipt identity, then gate a new actual controller\nusing the corrected explicit inventory. Preserve failed308 and all UNKNOWN;\nno additional Windows server is needed for a new private run namespace.\n\nTASK308 is partial/upload-failed, not genuineMSI/SYSTEM transfer/host retirement\nacceptance. No source limits/retirement assertions are relaxed. Parent postgate\ndiagnostics, actual handoff/host timing/cancellation, REQ267 faults/concurrency/\ncrash recovery/caller and fullMB4 remain open. Same-agent review.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1436
     }
   ],
   "pending_plan_update_sections": [],
@@ -56041,8 +56183,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "d9b830f89efdeffd4b58a7d94d068691b4941c82c2ee38abe573eea9fc278f0c",
-  "ready_task_output_plan_fingerprint": "d9b830f89efdeffd4b58a7d94d068691b4941c82c2ee38abe573eea9fc278f0c",
+  "exploration_output_plan_fingerprint": "6bc4e111aed9f7d9ddc72d4d7b2dcc629071bb4f662187be79af87fe52b99bc0",
+  "ready_task_output_plan_fingerprint": "6bc4e111aed9f7d9ddc72d4d7b2dcc629071bb4f662187be79af87fe52b99bc0",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
