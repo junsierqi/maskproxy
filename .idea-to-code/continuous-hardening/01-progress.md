@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 explicit deployment inventory and fresh observer run binding
-- Next gate: Partial: upload path contract failed before native execution; mapping corrected locally
+- Current focus: MB4 REQ267 actual observer with exact deployment inventory
+- Next gate: Fresh source/build/localnegative evidence passes; actual310 required
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-308 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: controller-only twoprivateQA/two docs, exact307corrected images/freshfef054db5ab7, byte-exact303worker-receiver/295profile/current305 native snapshots. All59-307-SDK preserved. Namedprojection/models/nativeparse/Ruff beforeoneactual exclusiveunusedstage/newcohort; five readcaps/ACK/strictoriginalJobs-client-helper-thread-host/EOF/55pins and currentcontext beforeafter. Any failure boundedpartial/rawcapture, no hostkill/PIDaction/timeoutacceptance/oldbinary fallback/storewrite/fullREQ267 claim. | REQ-267 |
-| Implementer | Implemented TASK-308 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1436-20261218110618 PRE_EDIT_OK_ID continuous-hardening-preedit-r1436-20261218110734. TwoprivateQA/two docs/frozen307images/303worker/305context. Actual31884exit1EOF at firstSFTPopen missing support mapping, no native/calling marker. Fixed exactarchive7->support deployed12/independentPSallowlist and bad12 regression locally; no remote rerun or oldstage cleanup. All59-307-SDK/sourcecaps preserved, current305 fullsnapshotbeforeafter identical; actualMSI/host/fullREQ267 pending. | REQ-267 |
-| Validator | Validated command/path TASK-308 REQ-267 source-only: frozen59-307/SDK/307images/303worker/current305 guards and namedcontroller projection/limits. fixture-only: pretarget26672-12840-37240-35408exit0EOF Ruff/nativePSparse/74wire19audit87context negatives; earlierunused-import9004failure preserved. Actual31884exit1EOF after readonlypreflight/stageRPC0closed butfirstSFTPopenENOENT; no ready/run/calling marker/nativeclient/helper/MSI/pins. FailurepostRPC0closed/guard55equal, current305 independentfullsnapshotbytes beforeafter equal. Postfix exactarchive7/deployment12/PSallowlist and oldbad12 regression +same74/19/87/Ruff pass, originalexecutedsource kept/no rerun. Createdfef stageprotected, actualhandoff/hostretirement unknownunrun. | REQ-267 |
-| Reviewer | Reviewed TASK-308 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern exact byte hashes andentrycount didnotverify deploymentnames; I3081 genuinepathcontract bug now guarded by exact7archive->support/12allowlist and independentoldbadset regression. Obvious better alternative to creatingmissingdirectories ad hoc/reusingfailedstage is correctingexplicit deployment mapping then fresh unchanged-native run binding. All59-307/current305/sourcecaps unchanged, original31884/PSh/SFTP/failure/current snapshots preserved; no nativeMSI/helper actuallyran. Approve boundedpartial only, no hostretirement or fullREQ267 claim. | REQ-267 |
+| Planner | Planned TASK-309 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Metadata-only307 builder projection/new309 output-stage-receipt-self plus frozen308 checks; one privatebuilder/two docs, all native59-SDK/302-308 unchanged. Fresh random compilednamespace preserves failedfefstage; pinned10commands/localinvalidMSI0-helper-client/package74protocol evidence only. No nativeguard relaxation/oldbinary fallback/target action or fullREQ267 claim. | REQ-267 |
+| Implementer | Implemented TASK-309 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1439-20261218111651 PRE_EDIT_OK_ID continuous-hardening-preedit-r1439-20261218111744. Oneprivatebuilder/two docs, exactmetadata-only307 AST projection and frozen308 additions; no native sourcechange. Freshyu37ec_k/newcompiledrun/receipt, all59-308-SDK exact.10pinnedcommands0/localinvalidMSI0 knownfree/helper5/client740 EOF/package SDK/74protocol negatives pass. No target/fullREQ267 claim; actual310 next. | REQ-267 |
+| Validator | Validated command/path TASK-309 REQ-267 source-only: exact namedbuilder AST/freshmetadata-only binding/allnative-source59-308-SDK/history/current305 unchanged, ABI/gates/pipeGENERIC_READ/Job/lifetime/caps retained. PinnedMSVC14.36 SDK22621 W4WX staticCRT format-Ruff10commands0EOF/images152576-146944-164352/MSI167936<262144. fixture-only: actualMSI0 DLL3x1603/errors6/zeroFS-child/knownoncefree, originalhelper5/client740 EOF, SDK66/inspection50 closes/2schema variants reject/74pure protocol negatives. Newrun recordedprivatecontext, no target/runtime handoff/host acceptance. | REQ-267 |
+| Reviewer | Reviewed TASK-309 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern no nativechange/metadata-only builder AST and independentfreshcompiledrun, all59-308/preservedfailedfefstage/no fallback. Obvious better alternative to guard changes or reuse is freshbinding from identicalsources; implemented narrowly. Original commands/localrefusals/SDK/caps and current305 lineage checked, actual310 needs fixed308 exactdeploymentinventory. Approve source/build partial only, not realMSI hostretirement/fullREQ267. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -29003,5 +29003,102 @@ crash recovery/caller and fullMB4 remain open. Same-agent review.
 ### 2026-12-18T11:15:08+00:00 - checkpoint
 
 - Detail: TASK308 upload mapping failure and exact inventory fix: Corrected archive-to-deployment path contract and explicit allowlist regression; preserved actual upload failure before native execution; verified: source-only: frozen59-307/SDK/controller-worker-images/current305/caps. fixture-only:74wire19audit87context/nativePSparse/Ruff and addedexactpath regression. Actual31884exit1EOF atfirstSFTPopen; preflight/stage/failurepost0closed/current305fullsnapshotbeforeafter equal, no nativeMSI/helper/pins/calling marker.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T11:16:43+00:00 - record-D
+
+- Detail: D-309-1: REQ267 fresh compiled run binding after308 upload failure. One private builder and two docs; no native C++/header/package/codec/model/SDK/product59 changes. Project frozen307 builder using only new309 output directory, stage prefix, receipt name and self input name, plus frozen308 history checks. Existing t302-host-fef054db5ab7 stage remains protected; never overwrite/reuse it or any oldreceipt. Build a fresh random compiled run against identical307 parent/302v2 helper-client-wire and current305 lineage. Pinned MSVC14.36/SDK22621/C++20/W4WX/staticCRT, original ten checks/staged builds, package SDK schema/knownclose and negatives, actual local invalidMSI0 DLL/free/nonSYS helper5/nonadmin client740-or-path87 and74 pure protocol vectors. Keep all image/frame/time/context, ABI/gate/pipeGENERIC_READ/ACK/Job/host-retirement assertions unchanged. Exact named builder AST projection and all59/SDK/302-308 history must match. No remote connection, upload, MSI installation, service/store/DPAPI/VPN action or cleanup in309. Review/ledger/docs/scoped partialcheckpoint/commit/push then actual310 with corrected308 exact support deployment inventory and current305 snapshots; real SYSTEM handoff/host timing/cancellation and fullREQ267/MB4 remain pending.
+- Covers: REQ-267
+
+### 2026-12-18T11:16:48+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T11:16:50+00:00 - role-planner
+
+- Detail: Planned TASK-309 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Metadata-only307 builder projection/new309 output-stage-receipt-self plus frozen308 checks; one privatebuilder/two docs, all native59-SDK/302-308 unchanged. Fresh random compilednamespace preserves failedfefstage; pinned10commands/localinvalidMSI0-helper-client/package74protocol evidence only. No nativeguard relaxation/oldbinary fallback/target action or fullREQ267 claim.
+- Covers: REQ-267
+
+### 2026-12-18T11:16:51+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1439-20261218111651
+
+### 2026-12-18T11:16:53+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-309; ready_output=continuous-hardening-r1439-20261218111651
+
+### 2026-12-18T11:17:41+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1439-20261218111741 for TASK-309
+
+### 2026-12-18T11:17:43+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1439-20261218111743: agent owns TASK-309
+
+### 2026-12-18T11:17:44+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1439-20261218111744 for TASK-309
+
+### 2026-12-18T11:19:25+00:00 - record-D
+
+- Detail: D-309-2: ## TASK309 fresh compiled observer binding
+
+Fresh task309-native-yu37ec_k uses every native C++/header/package/codec/model
+input byte-exact to307, including the corrected GENERIC_READ pipe grant. Only
+builder output/stage/receipt/self-input names and frozen308 checks differ;
+the normalized AST matches its named expected projection. Failed308 stage and
+all old receipts remain protected. Fresh run identity is independently generated;
+no old namespace or binary is substituted for the new compiled binding.
+
+All ten original pinned MSVC14.36/SDK22621/C++20/W4WX/staticCRT checks/builds exit0
+with observed output closure. Native format/Ruff and74 frozen protocol negatives
+pass. Helper/DLL/client remain152576/146944/164352 bytes, MSI167936 below262144.
+Actual invalidMSI0 DLL calls return three1603/errors6 with zero file/child output,
+then original free once succeeds. Original helper and client processes return
+5 and740 with outputEOF; package SDK construction/accepted inspection close
+66/50 handles, and both invalid schema variants reject.
+
+No target connection/upload/MSI install, service/store/DPAPI/VPN mutation or
+old cleanup occurs. All59 product/SDK/302-308 source/captures remain exact.
+ABI2, real MSI gate, original bindings/ACK/Job/host/EOF/pin retirement and all
+limits are unchanged. This is only a fresh source/build checkpoint; actual
+SYSTEM handoff, callback/cancellation and sharedhost retirement remain unrun.
+Next use the fixed308 exact support deployment inventory and current305 checks
+in a new actual310 attempt, preserving every old scope. REQ267 faults/recovery/
+production caller/fullMB4 remain open. Same-agent scoped review. Private current calling/closure receipts retain exact new run and original process identities; public docs exclude private context.
+- Covers: REQ-267
+
+### 2026-12-18T11:19:26+00:00 - role-implementer
+
+- Detail: Implemented TASK-309 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1439-20261218111651 PRE_EDIT_OK_ID continuous-hardening-preedit-r1439-20261218111744. Oneprivatebuilder/two docs, exactmetadata-only307 AST projection and frozen308 additions; no native sourcechange. Freshyu37ec_k/newcompiledrun/receipt, all59-308-SDK exact.10pinnedcommands0/localinvalidMSI0 knownfree/helper5/client740 EOF/package SDK/74protocol negatives pass. No target/fullREQ267 claim; actual310 next.
+- Covers: REQ-267
+
+### 2026-12-18T11:19:27+00:00 - role-validator
+
+- Detail: Validated command/path TASK-309 REQ-267 source-only: exact namedbuilder AST/freshmetadata-only binding/allnative-source59-308-SDK/history/current305 unchanged, ABI/gates/pipeGENERIC_READ/Job/lifetime/caps retained. PinnedMSVC14.36 SDK22621 W4WX staticCRT format-Ruff10commands0EOF/images152576-146944-164352/MSI167936<262144. fixture-only: actualMSI0 DLL3x1603/errors6/zeroFS-child/knownoncefree, originalhelper5/client740 EOF, SDK66/inspection50 closes/2schema variants reject/74pure protocol negatives. Newrun recordedprivatecontext, no target/runtime handoff/host acceptance.
+- Covers: REQ-267
+
+### 2026-12-18T11:19:28+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-309 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern no nativechange/metadata-only builder AST and independentfreshcompiledrun, all59-308/preservedfailedfefstage/no fallback. Obvious better alternative to guard changes or reuse is freshbinding from identicalsources; implemented narrowly. Original commands/localrefusals/SDK/caps and current305 lineage checked, actual310 needs fixed308 exactdeploymentinventory. Approve source/build partial only, not realMSI hostretirement/fullREQ267.
+- Covers: REQ-267
+
+## TASK309 fresh observer run binding built (gate: partial)
+
+- Timestamp: 2026-12-18T11:19:29+00:00
+- Delivered: Metadata-only fresh compiled observer binding from identical307 native inputs, preserving failed308 stage
+- Verified: source-only: named AST/native-source59-308-SDK exact/current305/caps; fixture-only:10pinnedcommands0/localinvalidMSI0-free/helper5/client740EOF/package66-50closures/74protocol negatives. No target.
+- Next: Commit/push309 then TASK310 one genuineMSI readonly observation selecting new309 frozenimages/run with fixed308 exactsupport inventory/current305 fullsnapshot beforeafter. Exclusive unusedstage/newcohort, no oldscope reuse/cleanup, nativeoriginalclient-helper-thread-host/wholeJobs/EOF/55pins or boundedpartial; no sharedhostkill/counterrelaxation/timeoutasretirement. FullREQ267 faults-recovery-caller/MB4 remainopen.
+- Covers: REQ-267
+
+### Verification - TASK309 fresh observer run binding built (gate: partial)
+
+- Timestamp: 2026-12-18T11:19:29+00:00
+- Verified: source-only: named AST/native-source59-308-SDK exact/current305/caps; fixture-only:10pinnedcommands0/localinvalidMSI0-free/helper5/client740EOF/package66-50closures/74protocol negatives. No target.
+- Covers: REQ-267
+
+### 2026-12-18T11:19:29+00:00 - checkpoint
+
+- Detail: TASK309 fresh observer run binding built: Metadata-only fresh compiled observer binding from identical307 native inputs, preserving failed308 stage; verified: source-only: named AST/native-source59-308-SDK exact/current305/caps; fixture-only:10pinnedcommands0/localinvalidMSI0-free/helper5/client740EOF/package66-50closures/74protocol negatives. No target.; gate: partial
 - Covers: REQ-267
 

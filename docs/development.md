@@ -3078,3 +3078,6 @@ TASK307 [builds the corrected readonly pipe grant](windows-owner-installation.md
 
 
 TASK308 is [partial before native execution](windows-owner-installation.md#task308-upload-path-mapping-failed-before-msi): original31884exit1EOF at firstSFTPopen/missing support prefix; preflight/stage/failurepost RPC0closed/current305 fullsnapshots equal, no calling marker/MSI/helper/pins. Exact7archive->12deployment mapping and PSallowlist regression fixed locally;74/19/87 cases/Ruff pass, no rerun. Preserve createdfef stage/oldsource; fresh unchanged-native build/run binding required before newactual attempt. All59-307/305context unchanged/fullREQ267 open.
+
+
+TASK309 [fresh observer binding build](windows-owner-installation.md#task309-fresh-compiled-observer-binding) passes10 pinned commands/localMSI0-helper-client refusals/74protocol negatives/package checks; allnative source59-308 unchanged, newreceipt/compiledrun only. No target; next actual310 uses corrected exact support inventory/current305 context, old308stage preserved. FullREQ267 open.

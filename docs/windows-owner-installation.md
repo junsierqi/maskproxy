@@ -4816,3 +4816,30 @@ TASK308 is partial/upload-failed, not genuineMSI/SYSTEM transfer/host retirement
 acceptance. No source limits/retirement assertions are relaxed. Parent postgate
 diagnostics, actual handoff/host timing/cancellation, REQ267 faults/concurrency/
 crash recovery/caller and fullMB4 remain open. Same-agent review.
+
+
+## TASK309 fresh compiled observer binding
+
+Fresh task309-native-yu37ec_k uses every native C++/header/package/codec/model
+input byte-exact to307, including the corrected GENERIC_READ pipe grant. Only
+builder output/stage/receipt/self-input names and frozen308 checks differ;
+the normalized AST matches its named expected projection. Failed308 stage and
+all old receipts remain protected. Fresh run identity is independently generated;
+no old namespace or binary is substituted for the new compiled binding.
+
+All ten original pinned MSVC14.36/SDK22621/C++20/W4WX/staticCRT checks/builds exit0
+with observed output closure. Native format/Ruff and74 frozen protocol negatives
+pass. Helper/DLL/client remain152576/146944/164352 bytes, MSI167936 below262144.
+Actual invalidMSI0 DLL calls return three1603/errors6 with zero file/child output,
+then original free once succeeds. Original helper and client processes return
+5 and740 with outputEOF; package SDK construction/accepted inspection close
+66/50 handles, and both invalid schema variants reject.
+
+No target connection/upload/MSI install, service/store/DPAPI/VPN mutation or
+old cleanup occurs. All59 product/SDK/302-308 source/captures remain exact.
+ABI2, real MSI gate, original bindings/ACK/Job/host/EOF/pin retirement and all
+limits are unchanged. This is only a fresh source/build checkpoint; actual
+SYSTEM handoff, callback/cancellation and sharedhost retirement remain unrun.
+Next use the fixed308 exact support deployment inventory and current305 checks
+in a new actual310 attempt, preserving every old scope. REQ267 faults/recovery/
+production caller/fullMB4 remain open. Same-agent scoped review.

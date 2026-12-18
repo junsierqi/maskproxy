@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T11:15:08+00:00",
+  "updated_at_utc": "2026-12-18T11:19:29+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1436-20261218110618",
-  "exploration_output_plan_revision": 1436,
-  "exploration_output_at_utc": "2026-12-18T11:06:18+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1439-20261218111651",
+  "exploration_output_plan_revision": 1439,
+  "exploration_output_at_utc": "2026-12-18T11:16:51+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1436-20261218110618",
-  "ready_task_output_plan_revision": 1436,
-  "ready_task_output_at_utc": "2026-12-18T11:06:18+00:00",
-  "current_focus": "MB4 REQ267 explicit deployment inventory and fresh observer run binding",
-  "next_gate": "Partial: upload path contract failed before native execution; mapping corrected locally",
+  "ready_task_output_id": "continuous-hardening-r1439-20261218111651",
+  "ready_task_output_plan_revision": 1439,
+  "ready_task_output_at_utc": "2026-12-18T11:16:51+00:00",
+  "current_focus": "MB4 REQ267 actual observer with exact deployment inventory",
+  "next_gate": "Fresh source/build/localnegative evidence passes; actual310 required",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3705,6 +3705,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK309 fresh observer run binding built",
+      "timestamp_utc": "2026-12-18T11:19:29+00:00",
+      "event_sequence": 5250,
+      "delivered": "Metadata-only fresh compiled observer binding from identical307 native inputs, preserving failed308 stage",
+      "verified": "source-only: named AST/native-source59-308-SDK exact/current305/caps; fixture-only:10pinnedcommands0/localinvalidMSI0-free/helper5/client740EOF/package66-50closures/74protocol negatives. No target.",
+      "next": "Commit/push309 then TASK310 one genuineMSI readonly observation selecting new309 frozenimages/run with fixed308 exactsupport inventory/current305 fullsnapshot beforeafter. Exclusive unusedstage/newcohort, no oldscope reuse/cleanup, nativeoriginalclient-helper-thread-host/wholeJobs/EOF/55pins or boundedpartial; no sharedhostkill/counterrelaxation/timeoutasretirement. FullREQ267 faults-recovery-caller/MB4 remainopen.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5573,8 +5585,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1436,
-  "event_sequence": 5238,
+  "plan_revision": 1439,
+  "event_sequence": 5251,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9831,6 +9843,16 @@
           "REQ-267"
         ],
         "plan_revision": 1436
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:16:49+00:00",
+        "event_sequence": 5240,
+        "role": "planner",
+        "evidence": "Planned TASK-309 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Metadata-only307 builder projection/new309 output-stage-receipt-self plus frozen308 checks; one privatebuilder/two docs, all native59-SDK/302-308 unchanged. Fresh random compilednamespace preserves failedfefstage; pinned10commands/localinvalidMSI0-helper-client/package74protocol evidence only. No nativeguard relaxation/oldbinary fallback/target action or fullREQ267 claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1439
       }
     ],
     "implementer": [
@@ -13166,6 +13188,16 @@
           "REQ-267"
         ],
         "plan_revision": 1436
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:19:26+00:00",
+        "event_sequence": 5247,
+        "role": "implementer",
+        "evidence": "Implemented TASK-309 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1439-20261218111651 PRE_EDIT_OK_ID continuous-hardening-preedit-r1439-20261218111744. Oneprivatebuilder/two docs, exactmetadata-only307 AST projection and frozen308 additions; no native sourcechange. Freshyu37ec_k/newcompiledrun/receipt, all59-308-SDK exact.10pinnedcommands0/localinvalidMSI0 knownfree/helper5/client740 EOF/package SDK/74protocol negatives pass. No target/fullREQ267 claim; actual310 next.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1439
       }
     ],
     "validator": [
@@ -16290,6 +16322,16 @@
           "REQ-267"
         ],
         "plan_revision": 1436
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:19:27+00:00",
+        "event_sequence": 5248,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-309 REQ-267 source-only: exact namedbuilder AST/freshmetadata-only binding/allnative-source59-308-SDK/history/current305 unchanged, ABI/gates/pipeGENERIC_READ/Job/lifetime/caps retained. PinnedMSVC14.36 SDK22621 W4WX staticCRT format-Ruff10commands0EOF/images152576-146944-164352/MSI167936<262144. fixture-only: actualMSI0 DLL3x1603/errors6/zeroFS-child/knownoncefree, originalhelper5/client740 EOF, SDK66/inspection50 closes/2schema variants reject/74pure protocol negatives. Newrun recordedprivatecontext, no target/runtime handoff/host acceptance.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1439
       }
     ],
     "reviewer": [
@@ -19404,6 +19446,16 @@
           "REQ-267"
         ],
         "plan_revision": 1436
+      },
+      {
+        "timestamp_utc": "2026-12-18T11:19:28+00:00",
+        "event_sequence": 5249,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-309 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern no nativechange/metadata-only builder AST and independentfreshcompiledrun, all59-308/preservedfailedfefstage/no fallback. Obvious better alternative to guard changes or reuse is freshbinding from identicalsources; implemented narrowly. Original commands/localrefusals/SDK/caps and current305 lineage checked, actual310 needs fixed308 exactdeploymentinventory. Approve source/build partial only, not realMSI hostretirement/fullREQ267.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1439
       }
     ],
     "closer": []
@@ -19411,22 +19463,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5228,
+  "exploration_output_event_sequence": 5241,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5229,
+  "ready_task_output_event_sequence": 5242,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1374-20261218042131",
-      "timestamp_utc": "2026-12-18T04:21:31+00:00",
-      "plan_revision": 1374,
-      "event_sequence": 4980,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-290"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1377-20261218043608",
       "timestamp_utc": "2026-12-18T04:36:08+00:00",
@@ -19635,15 +19676,26 @@
         "TASK-308"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1439-20261218111651",
+      "timestamp_utc": "2026-12-18T11:16:51+00:00",
+      "plan_revision": 1439,
+      "event_sequence": 5242,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-309"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-308",
-  "current_task_entered_at_utc": "2026-12-18T11:06:20+00:00",
-  "current_task_event_sequence": 5230,
-  "current_task_ready_output_id": "continuous-hardening-r1436-20261218110618",
+  "current_task_id": "TASK-309",
+  "current_task_entered_at_utc": "2026-12-18T11:16:53+00:00",
+  "current_task_event_sequence": 5243,
+  "current_task_ready_output_id": "continuous-hardening-r1439-20261218111651",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T11:15:08+00:00",
-  "current_task_closure_event_sequence": 5238,
+  "current_task_closed_at_utc": "2026-12-18T11:19:29+00:00",
+  "current_task_closure_event_sequence": 5251,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22764,23 +22816,32 @@
       "event_sequence": 5238,
       "entry_event_sequence": 5230,
       "ready_task_output_id": "continuous-hardening-r1436-20261218110618"
+    },
+    {
+      "task_id": "TASK-309",
+      "status": "partial",
+      "reason": "checkpoint TASK309 fresh observer run binding built: Metadata-only fresh compiled observer binding from identical307 native inputs, preserving failed308 stage",
+      "next": "Commit/push309 then TASK310 one genuineMSI readonly observation selecting new309 frozenimages/run with fixed308 exactsupport inventory/current305 fullsnapshot beforeafter. Exclusive unusedstage/newcohort, no oldscope reuse/cleanup, nativeoriginalclient-helper-thread-host/wholeJobs/EOF/55pins or boundedpartial; no sharedhostkill/counterrelaxation/timeoutasretirement. FullREQ267 faults-recovery-caller/MB4 remainopen.",
+      "timestamp_utc": "2026-12-18T11:19:29+00:00",
+      "event_sequence": 5251,
+      "entry_event_sequence": 5243,
+      "ready_task_output_id": "continuous-hardening-r1439-20261218111651"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1436-20261218110734",
-  "pre_edit_plan_revision": 1436,
-  "pre_edit_at_utc": "2026-12-18T11:07:34+00:00",
-  "pre_edit_event_sequence": 5233,
-  "pre_edit_task_id": "TASK-308",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1439-20261218111744",
+  "pre_edit_plan_revision": 1439,
+  "pre_edit_at_utc": "2026-12-18T11:17:44+00:00",
+  "pre_edit_event_sequence": 5246,
+  "pre_edit_task_id": "TASK-309",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task308_host_observer.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task308_host_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task309_host_build.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1436-20261218110618",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1436-20261218110618",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1439-20261218111651",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1439-20261218111651",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32932,6 +32993,22 @@
       "plan_revision": 1436,
       "event_sequence": 5233,
       "at_utc": "2026-12-18T11:07:34+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1439-20261218111744",
+      "task_id": "TASK-309",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task309_host_build.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1439-20261218111651",
+      "exploration_output_id": "continuous-hardening-explore-r1439-20261218111651",
+      "visible_output_id": "continuous-hardening-visible-r1439-20261218111741",
+      "plan_revision": 1439,
+      "event_sequence": 5246,
+      "at_utc": "2026-12-18T11:17:44+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -42588,6 +42665,21 @@
       "exploration_output_id": "continuous-hardening-explore-r1436-20261218110618",
       "event_sequence": 5232,
       "acquired_at_utc": "2026-12-18T11:07:33+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1439-20261218111743",
+      "owner": "agent",
+      "task_id": "TASK-309",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task309_host_build.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1439,
+      "ready_task_output_id": "continuous-hardening-r1439-20261218111651",
+      "exploration_output_id": "continuous-hardening-explore-r1439-20261218111651",
+      "event_sequence": 5245,
+      "acquired_at_utc": "2026-12-18T11:17:43+00:00"
     }
   ],
   "delegation_records": [
@@ -45761,7 +45853,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1436-20261218110731",
+  "visible_output_id": "continuous-hardening-visible-r1439-20261218111741",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -50704,6 +50796,20 @@
       "at_utc": "2026-12-18T11:07:31+00:00",
       "assistant_body_sha256": "a9bac535a6d11254a88943abb919c2d70c2bc0e634091c93b2db44fdfc9a18da",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1439-20261218111741",
+      "task_id": "TASK-309",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1439-20261218111651",
+      "exploration_output_id": "continuous-hardening-explore-r1439-20261218111651",
+      "plan_revision": 1439,
+      "event_sequence": 5244,
+      "at_utc": "2026-12-18T11:17:41+00:00",
+      "assistant_body_sha256": "eb9f9158e972ad29e9ab595b6e5e8d215ba9c821e77b69dc1ef4ffaeed65bc94",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -51011,9 +51117,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T11:06:15+00:00",
-  "master_backlog_plan_revision": 1436,
-  "master_backlog_event_sequence": 5226,
+  "master_backlog_synced_at_utc": "2026-12-18T11:16:48+00:00",
+  "master_backlog_plan_revision": 1439,
+  "master_backlog_event_sequence": 5239,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -55646,6 +55752,28 @@
         "REQ-267"
       ],
       "plan_revision": 1436
+    },
+    {
+      "timestamp_utc": "2026-12-18T11:16:43+00:00",
+      "id": "D-309-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ267 fresh compiled run binding after308 upload failure. One private builder and two docs; no native C++/header/package/codec/model/SDK/product59 changes. Project frozen307 builder using only new309 output directory, stage prefix, receipt name and self input name, plus frozen308 history checks. Existing t302-host-fef054db5ab7 stage remains protected; never overwrite/reuse it or any oldreceipt. Build a fresh random compiled run against identical307 parent/302v2 helper-client-wire and current305 lineage. Pinned MSVC14.36/SDK22621/C++20/W4WX/staticCRT, original ten checks/staged builds, package SDK schema/knownclose and negatives, actual local invalidMSI0 DLL/free/nonSYS helper5/nonadmin client740-or-path87 and74 pure protocol vectors. Keep all image/frame/time/context, ABI/gate/pipeGENERIC_READ/ACK/Job/host-retirement assertions unchanged. Exact named builder AST projection and all59/SDK/302-308 history must match. No remote connection, upload, MSI installation, service/store/DPAPI/VPN action or cleanup in309. Review/ledger/docs/scoped partialcheckpoint/commit/push then actual310 with corrected308 exact support deployment inventory and current305 snapshots; real SYSTEM handoff/host timing/cancellation and fullREQ267/MB4 remain pending.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1436
+    },
+    {
+      "timestamp_utc": "2026-12-18T11:19:25+00:00",
+      "id": "D-309-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK309 fresh compiled observer binding\n\nFresh task309-native-yu37ec_k uses every native C++/header/package/codec/model\ninput byte-exact to307, including the corrected GENERIC_READ pipe grant. Only\nbuilder output/stage/receipt/self-input names and frozen308 checks differ;\nthe normalized AST matches its named expected projection. Failed308 stage and\nall old receipts remain protected. Fresh run identity is independently generated;\nno old namespace or binary is substituted for the new compiled binding.\n\nAll ten original pinned MSVC14.36/SDK22621/C++20/W4WX/staticCRT checks/builds exit0\nwith observed output closure. Native format/Ruff and74 frozen protocol negatives\npass. Helper/DLL/client remain152576/146944/164352 bytes, MSI167936 below262144.\nActual invalidMSI0 DLL calls return three1603/errors6 with zero file/child output,\nthen original free once succeeds. Original helper and client processes return\n5 and740 with outputEOF; package SDK construction/accepted inspection close\n66/50 handles, and both invalid schema variants reject.\n\nNo target connection/upload/MSI install, service/store/DPAPI/VPN mutation or\nold cleanup occurs. All59 product/SDK/302-308 source/captures remain exact.\nABI2, real MSI gate, original bindings/ACK/Job/host/EOF/pin retirement and all\nlimits are unchanged. This is only a fresh source/build checkpoint; actual\nSYSTEM handoff, callback/cancellation and sharedhost retirement remain unrun.\nNext use the fixed308 exact support deployment inventory and current305 checks\nin a new actual310 attempt, preserving every old scope. REQ267 faults/recovery/\nproduction caller/fullMB4 remain open. Same-agent scoped review. Private current calling/closure receipts retain exact new run and original process identities; public docs exclude private context.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1439
     }
   ],
   "pending_plan_update_sections": [],
@@ -56183,8 +56311,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "6bc4e111aed9f7d9ddc72d4d7b2dcc629071bb4f662187be79af87fe52b99bc0",
-  "ready_task_output_plan_fingerprint": "6bc4e111aed9f7d9ddc72d4d7b2dcc629071bb4f662187be79af87fe52b99bc0",
+  "exploration_output_plan_fingerprint": "fb6c45204e10a4894ef8f0fec7d7732265417da65361d6c6baf800f08916272d",
+  "ready_task_output_plan_fingerprint": "fb6c45204e10a4894ef8f0fec7d7732265417da65361d6c6baf800f08916272d",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
