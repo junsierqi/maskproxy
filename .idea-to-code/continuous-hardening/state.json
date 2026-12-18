@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T08:50:09+00:00",
+  "updated_at_utc": "2026-12-18T09:02:17+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1406-20261218083531",
-  "exploration_output_plan_revision": 1406,
-  "exploration_output_at_utc": "2026-12-18T08:35:31+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1409-20261218085217",
+  "exploration_output_plan_revision": 1409,
+  "exploration_output_at_utc": "2026-12-18T08:52:17+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1406-20261218083531",
-  "ready_task_output_plan_revision": 1406,
-  "ready_task_output_at_utc": "2026-12-18T08:35:31+00:00",
-  "current_focus": "MB4 REQ267 original Job accounting trace before initialized-store fault fixtures",
-  "next_gate": "Partial: metadata sharing observed but whole Job/cleanup UNKNOWN; raw diagnostic gap unresolved",
+  "ready_task_output_id": "continuous-hardening-r1409-20261218085217",
+  "ready_task_output_plan_revision": 1409,
+  "ready_task_output_at_utc": "2026-12-18T08:52:17+00:00",
+  "current_focus": "MB4 REQ267 strict detached pipe-only writer lifetime experiment",
+  "next_gate": "Partial diagnostic only: oldguardfalse and execution/cleanup remain unaccepted",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3597,6 +3597,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK300 original Job raw association diagnostics",
+      "timestamp_utc": "2026-12-18T09:02:17+00:00",
+      "event_sequence": 5125,
+      "delivered": "Beforeassignment nativeport and four complete raw snapshots identify secondmember/currenttotal2 without changing oldguard or cleanup acceptance",
+      "verified": "source-only: pinnedbuild-Ruff-format/native59-219history/childprojection/caps. fixture-only: newparent32128exit0EOF/originalchild33128/thread0; raw flags8-active1 snapshots total0-1-2-2 active0-1-2-0 term0 and fiveoriginalportnotifications;32parser negatives. Originaltotal1guardfalse/executionunaccepted/pins0-dispositions0; historicalpeerimageunknown and old299protected.",
+      "next": "Commit/push300partialdiagnostic then gate new fresh local originalprimitive fixture with only inherited pipes and explicit DETACHED_PROCESS instead of CREATE_NO_WINDOW, preserve active1/noKill/total1 and original child/Job/metadata/IDcleanup gates. OfficialAPI supports no console inheritance; no historicalpeer identity claim or counter2 workaround. If extra peers remain, independent liveJobmember readonly identity inspection with originalH checks, never savedPIDadoption. Do not change productSDK based on QA-onlylaunch. FullSYS/MSI fault/recovery/caller/MB4 pending.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5465,8 +5477,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1406,
-  "event_sequence": 5113,
+  "plan_revision": 1409,
+  "event_sequence": 5126,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9623,6 +9635,16 @@
           "REQ-267"
         ],
         "plan_revision": 1406
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:52:16+00:00",
+        "event_sequence": 5115,
+        "role": "planner",
+        "evidence": "Planned TASK-300 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates: ExistingREQ267/I2991 local QA Job diagnostic gap only, not a confirmed Windows/product/SDK defect. Three new privateQA/two docs. Freeze exact299three sources, all3 native stages/build/source/executeddrivers/originalrawfailures/calling receipts/bounded diagnoses and old294-298/native59. Newfilename/run/build fixture neveroldscope reuse/cleanup/PID adoption. Project299native and three unchanged primitives into new300 diagnostic-only probe; no product/CMake/remote/ProgramFiles mutation. Associate owned IO completionport with fresh Job BEFORE firstprocess assignment, fixed key1/no inherited port and fixed16notification entries; no user posts or numericPID opens. Keep activeprocesslimit1/noKill/normal originalchildH identity checks. Capture native raw flags144/account48/membership (bounded16PIDs/136bytes for diagnostics, not increased processlimit) at before-assignment, suspended-originalchild, live metadata and post-originalchild-thread0 knownclosure; capture ReturnLength/API success/errors BEFORE predicates. Drain native completionport bounded afterchildexit, record exact message/error/key/PID (numeric diagnostics only), limit/unknown/overflow flags. Retain original cumulativeTotal1/terminated0/member consistency guard as separately reported old_guard, do not guess1to2/drop limits or turn unexpected values into acceptedexecution. Always diagnostic execution_acceptedfalse/pins0explicit/dispositions0, retain all native graphs until originalcoordinator naturalexit; preserve newprivate root and originals even if originalJob remainsunknown. Independently recompute oldguard from savedraw rather than implementation boolean; only diagnosticcapture verified, no fullJob or cleanup acceptance. Actual parent/child noSYSTEM/native3primitive metadata/share refusals as299; child boundedack5sec, originalH-thread wait and postJob polling finite existing5sec, no termination APIs. Strict binaryLF <=4096JSON incl80proof and rawtraces/notifications<=16 (overflow explicitfailure/incomplete); nativecompiledimage<=262144 unchanged, no rawstream/time limit widening. Pythoncoordinator originalPopen30sec/EOF/exit, exactsnapshot/headerPIDbirth/publicIDs/rawtraceparser and negativecanonicalfield cases; distinguish successful diagnostic exit from failed oldguard and protected wholeJob. W4WX pinnedMSVC14.36 SDK22621 staticCRT/clangRuff/sourceprojection/current59 unchanged, docs/roles/partialcheckpoint/commit/push. No actualSYS/MSI initializer writeflush/earlyclose/crash/recovery/caller/fullMB4; new evidence decides next real remedy, no prematurecounter or SDK conclusion.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1409
       }
     ],
     "implementer": [
@@ -12868,6 +12890,16 @@
           "REQ-267"
         ],
         "plan_revision": 1406
+      },
+      {
+        "timestamp_utc": "2026-12-18T09:02:14+00:00",
+        "event_sequence": 5122,
+        "role": "implementer",
+        "evidence": "Implemented TASK-300 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1409-20261218085217 PRE_EDIT_OK_ID continuous-hardening-preedit-r1409-20261218085252. Three newprivateQA/two docs/native59 unchanged. Beforeassignment originalnativecompletionport/fourrawsnapshots/bounded16notifications and16PIDdiagnosticcapacity, no active1/nokill relaxation. Keep originaltotal1guard separatelyreportedfalse, always executionacceptedfalse/pins0/dispositions0. Actual new32128parent0EOF captures originalchild33128 plus18736 New/Exit/ActiveZero, total2active0terminated0; no historicalPID open or cleanup. Exact old299 protected/current sourceprojected child unchanged.32independentnegative frames. Next minimal explicit console-detached pipe-only fixture, not arbitrary guessedcount or productionSDK change.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1409
       }
     ],
     "validator": [
@@ -15902,6 +15934,16 @@
           "REQ-267"
         ],
         "plan_revision": 1406
+      },
+      {
+        "timestamp_utc": "2026-12-18T09:02:15+00:00",
+        "event_sequence": 5123,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-300 REQ-267 source-only: exact native59/219historical299/old294-298 intact, exact original299childbody, no OpenProcess(PID)/SetFileInformation/Terminate APIs, IOportbeforeCreateProcess/explicitinheritance, fixedrawABI360x4/80proof/maxframe4068<=4096/cap262144. Pinned W4WX build and Ruff/nativeformat0. fixture-only: nativej41hptte parent32128exit0EOF/childoriginal33128birth/image/token and thread0-Hclosed, raw3534LF/32parser negatives. Snapshot totals0/1/2/2 active0/1/2/0 term0, membership0/1/2/0; completion New33128/New18736/Exitboth/ActiveZero. Independentoldguardfalse; diagnosticcaptureonly, executionandcleanupnotaccepted/pins0/dispositions0. Historicalpeerimageunknown/no adoption. Source all12nativequeryOK/no priorerror/no portoverflow and no limitnotification; no fullSYS-MSI/fault/recovery claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1409
       }
     ],
     "reviewer": [
@@ -18926,6 +18968,16 @@
           "REQ-267"
         ],
         "plan_revision": 1406
+      },
+      {
+        "timestamp_utc": "2026-12-18T09:02:16+00:00",
+        "event_sequence": 5124,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-300 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative now is explicit DETACHED_PROCESS for inherited-pipe-only child while preserving total1/active1/noKill and complete originalretirement gates, before adding complex unknownpeer adoption. OfficialProcessCreationFlags supports launchsemantic choice but not identification of18736. Actual two NEW/EXIT records and all0membership prove diagnostic raw observations; constanttotal1 oldguardfalse not normalized2. Diagnosticparent0 nevermeans fullcomponent pass, metadata0/dispositions0/privatecontext preserved; all219old299files/59 product exact. Publicportkey1 notauth, no numericPIDopen/control/oldscopecleanup. Approve only partialdiagnostic checkpoint; newfresh strictdetached experiment and remaining SYS/MSI writeflush/recovery/caller/fullMB4 pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1409
       }
     ],
     "closer": []
@@ -18933,22 +18985,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5103,
+  "exploration_output_event_sequence": 5116,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5104,
+  "ready_task_output_event_sequence": 5117,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1343-20261217094645",
-      "timestamp_utc": "2026-12-17T09:46:45+00:00",
-      "plan_revision": 1343,
-      "event_sequence": 4840,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-280"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1346-20261217102808",
       "timestamp_utc": "2026-12-17T10:28:08+00:00",
@@ -19157,15 +19198,26 @@
         "TASK-299"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1409-20261218085217",
+      "timestamp_utc": "2026-12-18T08:52:17+00:00",
+      "plan_revision": 1409,
+      "event_sequence": 5117,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-300"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-299",
-  "current_task_entered_at_utc": "2026-12-18T08:35:33+00:00",
-  "current_task_event_sequence": 5105,
-  "current_task_ready_output_id": "continuous-hardening-r1406-20261218083531",
+  "current_task_id": "TASK-300",
+  "current_task_entered_at_utc": "2026-12-18T08:52:19+00:00",
+  "current_task_event_sequence": 5118,
+  "current_task_ready_output_id": "continuous-hardening-r1409-20261218085217",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T08:50:09+00:00",
-  "current_task_closure_event_sequence": 5113,
+  "current_task_closed_at_utc": "2026-12-18T09:02:17+00:00",
+  "current_task_closure_event_sequence": 5126,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22196,24 +22248,34 @@
       "event_sequence": 5113,
       "entry_event_sequence": 5105,
       "ready_task_output_id": "continuous-hardening-r1406-20261218083531"
+    },
+    {
+      "task_id": "TASK-300",
+      "status": "partial",
+      "reason": "checkpoint TASK300 original Job raw association diagnostics: Beforeassignment nativeport and four complete raw snapshots identify secondmember/currenttotal2 without changing oldguard or cleanup acceptance",
+      "next": "Commit/push300partialdiagnostic then gate new fresh local originalprimitive fixture with only inherited pipes and explicit DETACHED_PROCESS instead of CREATE_NO_WINDOW, preserve active1/noKill/total1 and original child/Job/metadata/IDcleanup gates. OfficialAPI supports no console inheritance; no historicalpeer identity claim or counter2 workaround. If extra peers remain, independent liveJobmember readonly identity inspection with originalH checks, never savedPIDadoption. Do not change productSDK based on QA-onlylaunch. FullSYS/MSI fault/recovery/caller/MB4 pending.",
+      "timestamp_utc": "2026-12-18T09:02:17+00:00",
+      "event_sequence": 5126,
+      "entry_event_sequence": 5118,
+      "ready_task_output_id": "continuous-hardening-r1409-20261218085217"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1406-20261218083623",
-  "pre_edit_plan_revision": 1406,
-  "pre_edit_at_utc": "2026-12-18T08:36:23+00:00",
-  "pre_edit_event_sequence": 5108,
-  "pre_edit_task_id": "TASK-299",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1409-20261218085252",
+  "pre_edit_plan_revision": 1409,
+  "pre_edit_at_utc": "2026-12-18T08:52:52+00:00",
+  "pre_edit_event_sequence": 5121,
+  "pre_edit_task_id": "TASK-300",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task299-metadata-lifetime.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task299-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task299_metadata_lifetime.py",
+    ".idea-to-code/continuous-hardening/artifacts/task300-job-diagnostic.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task300-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task300_job_diagnostic.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1406-20261218083531",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1406-20261218083531",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1409-20261218085217",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1409-20261218085217",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32178,6 +32240,24 @@
       "plan_revision": 1406,
       "event_sequence": 5108,
       "at_utc": "2026-12-18T08:36:23+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1409-20261218085252",
+      "task_id": "TASK-300",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task300-job-diagnostic.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task300-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task300_job_diagnostic.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1409-20261218085217",
+      "exploration_output_id": "continuous-hardening-explore-r1409-20261218085217",
+      "visible_output_id": "continuous-hardening-visible-r1409-20261218085249",
+      "plan_revision": 1409,
+      "event_sequence": 5121,
+      "at_utc": "2026-12-18T08:52:52+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -41657,6 +41737,23 @@
       "exploration_output_id": "continuous-hardening-explore-r1406-20261218083531",
       "event_sequence": 5107,
       "acquired_at_utc": "2026-12-18T08:36:22+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1409-20261218085251",
+      "owner": "agent",
+      "task_id": "TASK-300",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task300-job-diagnostic.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task300-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task300_job_diagnostic.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1409,
+      "ready_task_output_id": "continuous-hardening-r1409-20261218085217",
+      "exploration_output_id": "continuous-hardening-explore-r1409-20261218085217",
+      "event_sequence": 5120,
+      "acquired_at_utc": "2026-12-18T08:52:51+00:00"
     }
   ],
   "delegation_records": [
@@ -44830,7 +44927,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1406-20261218083620",
+  "visible_output_id": "continuous-hardening-visible-r1409-20261218085249",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -49633,6 +49730,20 @@
       "at_utc": "2026-12-18T08:36:20+00:00",
       "assistant_body_sha256": "543a56d0b97d44e2ed75071ecf0caf66ddc6c1c7958ffbbdf605aa082bd3d471",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1409-20261218085249",
+      "task_id": "TASK-300",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1409-20261218085217",
+      "exploration_output_id": "continuous-hardening-explore-r1409-20261218085217",
+      "plan_revision": 1409,
+      "event_sequence": 5119,
+      "at_utc": "2026-12-18T08:52:49+00:00",
+      "assistant_body_sha256": "e5f41d0dcc2de62a61ca610b59636d1d1d749ea751c90840602b1e1b5f200521",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -49940,9 +50051,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T08:35:28+00:00",
-  "master_backlog_plan_revision": 1406,
-  "master_backlog_event_sequence": 5101,
+  "master_backlog_synced_at_utc": "2026-12-18T08:52:14+00:00",
+  "master_backlog_plan_revision": 1409,
+  "master_backlog_event_sequence": 5114,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -54300,6 +54411,28 @@
         "REQ-267"
       ],
       "plan_revision": 1406
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:52:10+00:00",
+      "id": "D-300-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "ExistingREQ267/I2991 local QA Job diagnostic gap only, not a confirmed Windows/product/SDK defect. Three new privateQA/two docs. Freeze exact299three sources, all3 native stages/build/source/executeddrivers/originalrawfailures/calling receipts/bounded diagnoses and old294-298/native59. Newfilename/run/build fixture neveroldscope reuse/cleanup/PID adoption. Project299native and three unchanged primitives into new300 diagnostic-only probe; no product/CMake/remote/ProgramFiles mutation. Associate owned IO completionport with fresh Job BEFORE firstprocess assignment, fixed key1/no inherited port and fixed16notification entries; no user posts or numericPID opens. Keep activeprocesslimit1/noKill/normal originalchildH identity checks. Capture native raw flags144/account48/membership (bounded16PIDs/136bytes for diagnostics, not increased processlimit) at before-assignment, suspended-originalchild, live metadata and post-originalchild-thread0 knownclosure; capture ReturnLength/API success/errors BEFORE predicates. Drain native completionport bounded afterchildexit, record exact message/error/key/PID (numeric diagnostics only), limit/unknown/overflow flags. Retain original cumulativeTotal1/terminated0/member consistency guard as separately reported old_guard, do not guess1to2/drop limits or turn unexpected values into acceptedexecution. Always diagnostic execution_acceptedfalse/pins0explicit/dispositions0, retain all native graphs until originalcoordinator naturalexit; preserve newprivate root and originals even if originalJob remainsunknown. Independently recompute oldguard from savedraw rather than implementation boolean; only diagnosticcapture verified, no fullJob or cleanup acceptance. Actual parent/child noSYSTEM/native3primitive metadata/share refusals as299; child boundedack5sec, originalH-thread wait and postJob polling finite existing5sec, no termination APIs. Strict binaryLF <=4096JSON incl80proof and rawtraces/notifications<=16 (overflow explicitfailure/incomplete); nativecompiledimage<=262144 unchanged, no rawstream/time limit widening. Pythoncoordinator originalPopen30sec/EOF/exit, exactsnapshot/headerPIDbirth/publicIDs/rawtraceparser and negativecanonicalfield cases; distinguish successful diagnostic exit from failed oldguard and protected wholeJob. W4WX pinnedMSVC14.36 SDK22621 staticCRT/clangRuff/sourceprojection/current59 unchanged, docs/roles/partialcheckpoint/commit/push. No actualSYS/MSI initializer writeflush/earlyclose/crash/recovery/caller/fullMB4; new evidence decides next real remedy, no prematurecounter or SDK conclusion.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1406
+    },
+    {
+      "timestamp_utc": "2026-12-18T09:02:13+00:00",
+      "id": "D-300-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK300 original Job diagnostic evidence\n\nNew local diagnostic-only scopej41hptte links the same three primitives/current59.\nAll299 sources,219 historical build/source/image/raw/diagnosis files and older\n294-298 inputs remain byte-exact. Original299 scopes remain protected, with no\nreuse/cleanup or saved-PID adoption. Completion port is associated with the fresh\nunnamed Job before assignment; fixed16 records and16 diagnostic PID capacity do\nnot increase active-process limit1. No port is inherited or user-posted by the\nprobe. Public key1 is a context tag, not an authentication credential; source/\noriginal native port provenance and local same-user trust remain necessary.\n\nFour fixed360-byte snapshots retain actual API success/errors,144-byte limits,\n48-byte accounting and native membership return length/data. Zero-filled buffer\ntail is explicitly not returned PID data. A prior-query-failure bit and first\nnon-timeout port error cannot be overwritten by later successes. Preassignment,\nsuspended, live metadata and post-original-child-H-close observations occur\nbefore policy predicates. Separate explicit80-byte child proof remains unchanged\nexcept fresh magic; original child body is byte-exact to299. No numeric PID is\nopened; no SetFileInformationByHandle or termination call remains in this probe.\nIt always reports execution_accepted false, pins_closed0 and dispositions0.\n\nPinned MSVC14.36/SDK22621 W4WX/staticCRT/nativeformat/Ruff pass. New180736-byte\nimageSHA bc317c8a01f057c7c79d8c51c8475db4490015314769473f376aa9bacf656183\nfits unchanged262144 cap. Original native parent32128 exits0/output EOF in0.22s:\nthis is successful diagnostic capture, not accepted execution or cleanup. Raw\nsingle-LF frame3534 bytes has SHA256\n8fc1eec078ef2fb437595f07c876f70c513149ce70c55d642ecfdc614f9df40d.\nIndependent parser recomputes old_guard false and verifies32 canonical/type/\nlength/proof/policy/context negative vectors. Max16-record frame stays<=4096.\n\nActual snapshot rows (total,active,limit-terminated,assigned/listed) are:\n\n| Observation | Values | Native membership bytes |\n| --- | --- | --- |\n| Fresh before assignment | 0,0,0,0/0 | 8 |\n| Original child suspended | 1,1,0,1/1 | 16 |\n| Live metadata held | 2,2,0,2/2 | 24 |\n| Original child/thread0 and known H closes completed | 2,0,0,0/0 | 8 |\n\nAll12 snapshot query results succeed/error0. Flags remain8/active limit1 and no\nkill/breakaway bits. Original child PID33128 is checked through original process\nHANDLE/image/token/birth. Port notifications are NEW33128, NEW18736, EXIT33128,\nEXIT18736, ACTIVE_PROCESS_ZERO. No limit/abnormal notification is observed;\nlast poll ends WAIT_TIMEOUT258 without overflow or prior query failure. The\nsecond member's executable/creation authority is unknown: numeric18736 is only\na captured diagnostic identifier, never permission to reopen or control it.\nEXIT messages and limit-terminated0 are not universal proof against external\ntermination. Our probe calls no termination API and independently observes the\nwhole original Job empty. This cannot rewrite older299 missing raw evidence.\n\nNew raw evidence shows the old total==1 assumption fails in this cohort: it\nobserves a second associated member even with configured limit1. Do not change\nexpected count to2 or present the limit as a universal one-member guarantee.\nNo metadata/port/Job/image/root cleanup is claimed. The diagnostic intentionally\nretains its graph through original parent exit and preserves its private scope;\nold299 UNKNOWN remains separate. No real SYSTEM/MSI or production mutation.\n\nThe child uses only its explicitly inherited parent/output/ack handles. An\nobvious smaller next experiment than adding general peer-identity management is\nan explicit console-detached child, keeping strict total1/no-kill/active1 and all\noriginal lifetime/metadata/deletion gates. Microsoft distinguishes hidden console\nlaunch from DETACHED_PROCESS; that documents the launch semantics, not the\nidentity of historical18736. See [process creation flags](https://learn.microsoft.com/en-us/windows/win32/procthread/process-creation-flags).\nNext run a separately gated fresh local fixture with DETACHED_PROCESS and restore\ncleanup only after every strict original-child/Job condition passes. If peers\nremain, investigate live original Job-member identity without saved-PID adoption.\nProduct SDK/core launch policy is not changed by this QA experiment.\n\nAuditSHA 2b49c48335fbf1356f517466934b3e11ee10943f1272011252be276c655b7173.\nActual SYSTEM/MSI initializer write/flush/earlier-close faults/concurrency/crash/\nrecovery/productioncaller/fullMB4 remain pending. Same-agent partial checkpoint.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1409
     }
   ],
   "pending_plan_update_sections": [],
@@ -54837,8 +54970,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "b7b7769ddee0532fcdeef80c9808a633c8dbd64b065624734e8ea93504604127",
-  "ready_task_output_plan_fingerprint": "b7b7769ddee0532fcdeef80c9808a633c8dbd64b065624734e8ea93504604127",
+  "exploration_output_plan_fingerprint": "c7a36f695bd73fdb8bb8a757bf47285fefbcd883e22f4f58b4cc39491673f032",
+  "ready_task_output_plan_fingerprint": "c7a36f695bd73fdb8bb8a757bf47285fefbcd883e22f4f58b4cc39491673f032",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

@@ -4280,3 +4280,76 @@ those semantics do not identify this run's missing raw values. See
 [JOBOBJECT_BASIC_ACCOUNTING_INFORMATION](https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_accounting_information).
 Actual SYSTEM/MSI write/flush/early-close/concurrency/crash/recovery, production
 caller and full MB4 remain pending. Same-agent review; partial checkpoint only.
+
+
+## TASK300 original Job diagnostic evidence
+
+New local diagnostic-only scopej41hptte links the same three primitives/current59.
+All299 sources,219 historical build/source/image/raw/diagnosis files and older
+294-298 inputs remain byte-exact. Original299 scopes remain protected, with no
+reuse/cleanup or saved-PID adoption. Completion port is associated with the fresh
+unnamed Job before assignment; fixed16 records and16 diagnostic PID capacity do
+not increase active-process limit1. No port is inherited or user-posted by the
+probe. Public key1 is a context tag, not an authentication credential; source/
+original native port provenance and local same-user trust remain necessary.
+
+Four fixed360-byte snapshots retain actual API success/errors,144-byte limits,
+48-byte accounting and native membership return length/data. Zero-filled buffer
+tail is explicitly not returned PID data. A prior-query-failure bit and first
+non-timeout port error cannot be overwritten by later successes. Preassignment,
+suspended, live metadata and post-original-child-H-close observations occur
+before policy predicates. Separate explicit80-byte child proof remains unchanged
+except fresh magic; original child body is byte-exact to299. No numeric PID is
+opened; no SetFileInformationByHandle or termination call remains in this probe.
+It always reports execution_accepted false, pins_closed0 and dispositions0.
+
+Pinned MSVC14.36/SDK22621 W4WX/staticCRT/nativeformat/Ruff pass. New180736-byte
+imageSHA bc317c8a01f057c7c79d8c51c8475db4490015314769473f376aa9bacf656183
+fits unchanged262144 cap. Original native parent32128 exits0/output EOF in0.22s:
+this is successful diagnostic capture, not accepted execution or cleanup. Raw
+single-LF frame3534 bytes has SHA256
+8fc1eec078ef2fb437595f07c876f70c513149ce70c55d642ecfdc614f9df40d.
+Independent parser recomputes old_guard false and verifies32 canonical/type/
+length/proof/policy/context negative vectors. Max16-record frame stays<=4096.
+
+Actual snapshot rows (total,active,limit-terminated,assigned/listed) are:
+
+| Observation | Values | Native membership bytes |
+| --- | --- | --- |
+| Fresh before assignment | 0,0,0,0/0 | 8 |
+| Original child suspended | 1,1,0,1/1 | 16 |
+| Live metadata held | 2,2,0,2/2 | 24 |
+| Original child/thread0 and known H closes completed | 2,0,0,0/0 | 8 |
+
+All12 snapshot query results succeed/error0. Flags remain8/active limit1 and no
+kill/breakaway bits. Original child PID33128 is checked through original process
+HANDLE/image/token/birth. Port notifications are NEW33128, NEW18736, EXIT33128,
+EXIT18736, ACTIVE_PROCESS_ZERO. No limit/abnormal notification is observed;
+last poll ends WAIT_TIMEOUT258 without overflow or prior query failure. The
+second member's executable/creation authority is unknown: numeric18736 is only
+a captured diagnostic identifier, never permission to reopen or control it.
+EXIT messages and limit-terminated0 are not universal proof against external
+termination. Our probe calls no termination API and independently observes the
+whole original Job empty. This cannot rewrite older299 missing raw evidence.
+
+New raw evidence shows the old total==1 assumption fails in this cohort: it
+observes a second associated member even with configured limit1. Do not change
+expected count to2 or present the limit as a universal one-member guarantee.
+No metadata/port/Job/image/root cleanup is claimed. The diagnostic intentionally
+retains its graph through original parent exit and preserves its private scope;
+old299 UNKNOWN remains separate. No real SYSTEM/MSI or production mutation.
+
+The child uses only its explicitly inherited parent/output/ack handles. An
+obvious smaller next experiment than adding general peer-identity management is
+an explicit console-detached child, keeping strict total1/no-kill/active1 and all
+original lifetime/metadata/deletion gates. Microsoft distinguishes hidden console
+launch from DETACHED_PROCESS; that documents the launch semantics, not the
+identity of historical18736. See [process creation flags](https://learn.microsoft.com/en-us/windows/win32/procthread/process-creation-flags).
+Next run a separately gated fresh local fixture with DETACHED_PROCESS and restore
+cleanup only after every strict original-child/Job condition passes. If peers
+remain, investigate live original Job-member identity without saved-PID adoption.
+Product SDK/core launch policy is not changed by this QA experiment.
+
+AuditSHA 2b49c48335fbf1356f517466934b3e11ee10943f1272011252be276c655b7173.
+Actual SYSTEM/MSI initializer write/flush/earlier-close faults/concurrency/crash/
+recovery/productioncaller/fullMB4 remain pending. Same-agent partial checkpoint.

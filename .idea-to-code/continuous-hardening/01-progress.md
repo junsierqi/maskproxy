@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 original Job accounting trace before initialized-store fault fixtures
-- Next gate: Partial: metadata sharing observed but whole Job/cleanup UNKNOWN; raw diagnostic gap unresolved
+- Current focus: MB4 REQ267 strict detached pipe-only writer lifetime experiment
+- Next gate: Partial diagnostic only: oldguardfalse and execution/cleanup remain unaccepted
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-299 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates: ExistingREQ267 fault cleanup lifetime feasibility, no product defect/newfeature. Three privateQA/two docs only; no product/CMake/native59 changes, no remote invocation or ProgramFiles/fixedhost writes. Build small native local Windows x64 probe using unchanged StorageObject/StorageRoot/StorageCreate three productCPPs and exact59 snapshot, pinnedMSVC14.36 SDK22621 C++20 W4WX staticCRT. Fresh nonSYSTEM private temp parent only, original Nt parent handle/actualSD; owned suspended child via originalCreateProcess/H pid-birth/image/native token query, explicit inheritedHANDLElist and no-kill/active1 Job assigned beforeResume. Child calls real create_storage_owner_directory under temp originalparent then real create_storage_state share0, writes/flushesabc, captures actualIDs, retains creator handles/graph until bounded ack and natural process exit. Public fixedwire IDs/stats only no nonce/credentials; parent parses exact bytes and compares originalchild identity. While child live original parent opens separate metadata-only READ_ATTRIBUTES\|READ_CONTROL\|SYNCHRONIZE with SHARE_ALL relative original parent/owner; actualequalIDs/type/nonreparse/link1/SD native checks; dataRead and DELETE attempts must be native sharing refusals with no returnedhandle. Do not assume share0 blocks attributes; actualprobe determines; fail preserves originaloutputs and no fallback/rights-sharing relaxation. Parent holds separate metadata refs across childoriginalH exit0/thread exit0 and wholeoriginalJob raw flagsActiveProcessLimit1/noKILL/account total1-active0-terminated0/membership0. Then open DELETE through originalheldparents, compare with live metadataIDs and actualSD, setdispositiononce/closeknown/absence, state then owner then tempfixture root, alloriginalH/SD/pipe/attribute/Job/imagepins closeknown. No cleanup before originalwriterretirement; original knownlocalprocess completion is not crash recovery/realSYS/MSIauthority. Child ack/parent polling finite3-5secs, testcoordinator observes full15-30sec bound/originalEOF/exit; no TerminateProcess/Job calls or savedPID adoption. MetadataShareALL retains a separateFileObject, not DuplicateHandle of creator share0. Review source/nativeformat/proofparser negativevectors/caps/frozenhistory/actual rawlocalreceipt, docs/checkpoint/commit/push. Outcome source/localexperiment only; actualSYS initializer write-flush-earlyclose/realMSIfault/concurrency/crash/recovery/productioncaller/fullMB4 pending. | REQ-267 |
-| Implementer | Implemented TASK-299 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1406-20261218083531 PRE_EDIT_OK_ID continuous-hardening-preedit-r1406-20261218083623. Three privateQA/two docs, unchanged native3primitiveCPP/current59. Original owned suspended localchild/noKillactive1Job/tempstore/metadata ShareALL and actualSD-ID sharing-refusal experiment. Firstalignment C4324 fixed naturallyaligned4096storage; originalz29genericnative1/noOriginalJob receipts preserved, w4additionalfailurediagnostics reachescombinedJobguard withactualrawfieldsmissing. Originalparent1EOF/knownchild-thread0sourceprogress, metadata0explicitcloses/dispositions0/wholeJobUNKNOWN remainpartial, no rawresultrewrite. No targetremote/productionmutation, wiremodels notrun. Newtrace scope next. | REQ-267 |
-| Validator | Validated command/path TASK-299 REQ-267 source-only: native59/frozenhistory unchanged, pinnedMSVC14.36 SDK22621 W4WX compile/Ruff/nativeformat; old C4324 compilefail exactpreserved correcteduintptr_tarray no warningrelaxation. fixture-only: z29originalnativeparent30408exit1EOF withgenericdiagnostic/childJobUNKNOWN. w4original25404exit1EOF/sourceLine359 combinedguard, nativeoriginalchildPID16744/birth/header/live metadata opens0 and ID/SD, dataread/deleteSTATUS_SHARING_VIOLATION, originalchild-thread0 oncecloses reached beforefailure. Actual rawaccount-members missing; cannotprove whichguardfailed or wholeJobretired; pins0explicit/dispositions0, oldscopeprotected. Wiremodels notexecuted and fullprobeFAIL, no fakecleanup/forcedtermination/PIDadoption/actualSYS-MSI acceptance. | REQ-267 |
-| Reviewer | Reviewed TASK-299 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to dropping limits or guessing cumulative2 is preassignmentJobcompletionport plus rawaccount-members capture beforeassertions in freshscope. Local metadataShareALL versus share0 creator works beforechildexit, but combinedguard/rawomission prevents fullJob/cleanup acceptance. Genericfirstfailure and diagnosedsecondfailure preserved; sourcecontrolflow originalH checks are limitedprogress evidence, not substituted unknown wholeJob proof. Current59/old294-298 unchanged; no realSYS/MSI/caller/recovery claim, no adoption/deletion of failedlocal resources. Approve only partial recordedfailure checkpoint, next scoped diagnostictrace. | REQ-267 |
+| Planner | Planned TASK-300 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates: ExistingREQ267/I2991 local QA Job diagnostic gap only, not a confirmed Windows/product/SDK defect. Three new privateQA/two docs. Freeze exact299three sources, all3 native stages/build/source/executeddrivers/originalrawfailures/calling receipts/bounded diagnoses and old294-298/native59. Newfilename/run/build fixture neveroldscope reuse/cleanup/PID adoption. Project299native and three unchanged primitives into new300 diagnostic-only probe; no product/CMake/remote/ProgramFiles mutation. Associate owned IO completionport with fresh Job BEFORE firstprocess assignment, fixed key1/no inherited port and fixed16notification entries; no user posts or numericPID opens. Keep activeprocesslimit1/noKill/normal originalchildH identity checks. Capture native raw flags144/account48/membership (bounded16PIDs/136bytes for diagnostics, not increased processlimit) at before-assignment, suspended-originalchild, live metadata and post-originalchild-thread0 knownclosure; capture ReturnLength/API success/errors BEFORE predicates. Drain native completionport bounded afterchildexit, record exact message/error/key/PID (numeric diagnostics only), limit/unknown/overflow flags. Retain original cumulativeTotal1/terminated0/member consistency guard as separately reported old_guard, do not guess1to2/drop limits or turn unexpected values into acceptedexecution. Always diagnostic execution_acceptedfalse/pins0explicit/dispositions0, retain all native graphs until originalcoordinator naturalexit; preserve newprivate root and originals even if originalJob remainsunknown. Independently recompute oldguard from savedraw rather than implementation boolean; only diagnosticcapture verified, no fullJob or cleanup acceptance. Actual parent/child noSYSTEM/native3primitive metadata/share refusals as299; child boundedack5sec, originalH-thread wait and postJob polling finite existing5sec, no termination APIs. Strict binaryLF <=4096JSON incl80proof and rawtraces/notifications<=16 (overflow explicitfailure/incomplete); nativecompiledimage<=262144 unchanged, no rawstream/time limit widening. Pythoncoordinator originalPopen30sec/EOF/exit, exactsnapshot/headerPIDbirth/publicIDs/rawtraceparser and negativecanonicalfield cases; distinguish successful diagnostic exit from failed oldguard and protected wholeJob. W4WX pinnedMSVC14.36 SDK22621 staticCRT/clangRuff/sourceprojection/current59 unchanged, docs/roles/partialcheckpoint/commit/push. No actualSYS/MSI initializer writeflush/earlyclose/crash/recovery/caller/fullMB4; new evidence decides next real remedy, no prematurecounter or SDK conclusion. | REQ-267 |
+| Implementer | Implemented TASK-300 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1409-20261218085217 PRE_EDIT_OK_ID continuous-hardening-preedit-r1409-20261218085252. Three newprivateQA/two docs/native59 unchanged. Beforeassignment originalnativecompletionport/fourrawsnapshots/bounded16notifications and16PIDdiagnosticcapacity, no active1/nokill relaxation. Keep originaltotal1guard separatelyreportedfalse, always executionacceptedfalse/pins0/dispositions0. Actual new32128parent0EOF captures originalchild33128 plus18736 New/Exit/ActiveZero, total2active0terminated0; no historicalPID open or cleanup. Exact old299 protected/current sourceprojected child unchanged.32independentnegative frames. Next minimal explicit console-detached pipe-only fixture, not arbitrary guessedcount or productionSDK change. | REQ-267 |
+| Validator | Validated command/path TASK-300 REQ-267 source-only: exact native59/219historical299/old294-298 intact, exact original299childbody, no OpenProcess(PID)/SetFileInformation/Terminate APIs, IOportbeforeCreateProcess/explicitinheritance, fixedrawABI360x4/80proof/maxframe4068<=4096/cap262144. Pinned W4WX build and Ruff/nativeformat0. fixture-only: nativej41hptte parent32128exit0EOF/childoriginal33128birth/image/token and thread0-Hclosed, raw3534LF/32parser negatives. Snapshot totals0/1/2/2 active0/1/2/0 term0, membership0/1/2/0; completion New33128/New18736/Exitboth/ActiveZero. Independentoldguardfalse; diagnosticcaptureonly, executionandcleanupnotaccepted/pins0/dispositions0. Historicalpeerimageunknown/no adoption. Source all12nativequeryOK/no priorerror/no portoverflow and no limitnotification; no fullSYS-MSI/fault/recovery claim. | REQ-267 |
+| Reviewer | Reviewed TASK-300 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative now is explicit DETACHED_PROCESS for inherited-pipe-only child while preserving total1/active1/noKill and complete originalretirement gates, before adding complex unknownpeer adoption. OfficialProcessCreationFlags supports launchsemantic choice but not identification of18736. Actual two NEW/EXIT records and all0membership prove diagnostic raw observations; constanttotal1 oldguardfalse not normalized2. Diagnosticparent0 nevermeans fullcomponent pass, metadata0/dispositions0/privatecontext preserved; all219old299files/59 product exact. Publicportkey1 notauth, no numericPIDopen/control/oldscopecleanup. Approve only partialdiagnostic checkpoint; newfresh strictdetached experiment and remaining SYS/MSI writeflush/recovery/caller/fullMB4 pending. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -27773,5 +27773,148 @@ caller and full MB4 remain pending. Same-agent review; partial checkpoint only.
 ### 2026-12-18T08:50:09+00:00 - checkpoint
 
 - Detail: TASK299 partial metadata lifetime experiment: Local actual metadata share admission/refusals and original child progress; Job guard failure/unknown cleanup and missing rawdiagnostics preserved; verified: source-only: pinnedbuild/Ruff/nativeformat/native59/history. fixture-only: actualmetadataShareALL/share0/dataDelete sharingrefusals/nativeID-SD/originalchild-thread0 checks reached; originalparents1EOF, combinedJobguardFAIL/rawfieldsunknown/pins0explicit/dispositions0, twooldlocalscopesprotected. Wiremodels notrun; nofullJob/cleanup/System/MSI acceptance.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T08:52:10+00:00 - record-D
+
+- Detail: D-300-1: ExistingREQ267/I2991 local QA Job diagnostic gap only, not a confirmed Windows/product/SDK defect. Three new privateQA/two docs. Freeze exact299three sources, all3 native stages/build/source/executeddrivers/originalrawfailures/calling receipts/bounded diagnoses and old294-298/native59. Newfilename/run/build fixture neveroldscope reuse/cleanup/PID adoption. Project299native and three unchanged primitives into new300 diagnostic-only probe; no product/CMake/remote/ProgramFiles mutation. Associate owned IO completionport with fresh Job BEFORE firstprocess assignment, fixed key1/no inherited port and fixed16notification entries; no user posts or numericPID opens. Keep activeprocesslimit1/noKill/normal originalchildH identity checks. Capture native raw flags144/account48/membership (bounded16PIDs/136bytes for diagnostics, not increased processlimit) at before-assignment, suspended-originalchild, live metadata and post-originalchild-thread0 knownclosure; capture ReturnLength/API success/errors BEFORE predicates. Drain native completionport bounded afterchildexit, record exact message/error/key/PID (numeric diagnostics only), limit/unknown/overflow flags. Retain original cumulativeTotal1/terminated0/member consistency guard as separately reported old_guard, do not guess1to2/drop limits or turn unexpected values into acceptedexecution. Always diagnostic execution_acceptedfalse/pins0explicit/dispositions0, retain all native graphs until originalcoordinator naturalexit; preserve newprivate root and originals even if originalJob remainsunknown. Independently recompute oldguard from savedraw rather than implementation boolean; only diagnosticcapture verified, no fullJob or cleanup acceptance. Actual parent/child noSYSTEM/native3primitive metadata/share refusals as299; child boundedack5sec, originalH-thread wait and postJob polling finite existing5sec, no termination APIs. Strict binaryLF <=4096JSON incl80proof and rawtraces/notifications<=16 (overflow explicitfailure/incomplete); nativecompiledimage<=262144 unchanged, no rawstream/time limit widening. Pythoncoordinator originalPopen30sec/EOF/exit, exactsnapshot/headerPIDbirth/publicIDs/rawtraceparser and negativecanonicalfield cases; distinguish successful diagnostic exit from failed oldguard and protected wholeJob. W4WX pinnedMSVC14.36 SDK22621 staticCRT/clangRuff/sourceprojection/current59 unchanged, docs/roles/partialcheckpoint/commit/push. No actualSYS/MSI initializer writeflush/earlyclose/crash/recovery/caller/fullMB4; new evidence decides next real remedy, no prematurecounter or SDK conclusion.
+- Covers: REQ-267
+
+### 2026-12-18T08:52:14+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T08:52:16+00:00 - role-planner
+
+- Detail: Planned TASK-300 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates: ExistingREQ267/I2991 local QA Job diagnostic gap only, not a confirmed Windows/product/SDK defect. Three new privateQA/two docs. Freeze exact299three sources, all3 native stages/build/source/executeddrivers/originalrawfailures/calling receipts/bounded diagnoses and old294-298/native59. Newfilename/run/build fixture neveroldscope reuse/cleanup/PID adoption. Project299native and three unchanged primitives into new300 diagnostic-only probe; no product/CMake/remote/ProgramFiles mutation. Associate owned IO completionport with fresh Job BEFORE firstprocess assignment, fixed key1/no inherited port and fixed16notification entries; no user posts or numericPID opens. Keep activeprocesslimit1/noKill/normal originalchildH identity checks. Capture native raw flags144/account48/membership (bounded16PIDs/136bytes for diagnostics, not increased processlimit) at before-assignment, suspended-originalchild, live metadata and post-originalchild-thread0 knownclosure; capture ReturnLength/API success/errors BEFORE predicates. Drain native completionport bounded afterchildexit, record exact message/error/key/PID (numeric diagnostics only), limit/unknown/overflow flags. Retain original cumulativeTotal1/terminated0/member consistency guard as separately reported old_guard, do not guess1to2/drop limits or turn unexpected values into acceptedexecution. Always diagnostic execution_acceptedfalse/pins0explicit/dispositions0, retain all native graphs until originalcoordinator naturalexit; preserve newprivate root and originals even if originalJob remainsunknown. Independently recompute oldguard from savedraw rather than implementation boolean; only diagnosticcapture verified, no fullJob or cleanup acceptance. Actual parent/child noSYSTEM/native3primitive metadata/share refusals as299; child boundedack5sec, originalH-thread wait and postJob polling finite existing5sec, no termination APIs. Strict binaryLF <=4096JSON incl80proof and rawtraces/notifications<=16 (overflow explicitfailure/incomplete); nativecompiledimage<=262144 unchanged, no rawstream/time limit widening. Pythoncoordinator originalPopen30sec/EOF/exit, exactsnapshot/headerPIDbirth/publicIDs/rawtraceparser and negativecanonicalfield cases; distinguish successful diagnostic exit from failed oldguard and protected wholeJob. W4WX pinnedMSVC14.36 SDK22621 staticCRT/clangRuff/sourceprojection/current59 unchanged, docs/roles/partialcheckpoint/commit/push. No actualSYS/MSI initializer writeflush/earlyclose/crash/recovery/caller/fullMB4; new evidence decides next real remedy, no prematurecounter or SDK conclusion.
+- Covers: REQ-267
+
+### 2026-12-18T08:52:18+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1409-20261218085217
+
+### 2026-12-18T08:52:19+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-300; ready_output=continuous-hardening-r1409-20261218085217
+
+### 2026-12-18T08:52:49+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1409-20261218085249 for TASK-300
+
+### 2026-12-18T08:52:51+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1409-20261218085251: agent owns TASK-300
+
+### 2026-12-18T08:52:52+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1409-20261218085252 for TASK-300
+
+### 2026-12-18T09:02:13+00:00 - record-D
+
+- Detail: D-300-2: ## TASK300 original Job diagnostic evidence
+
+New local diagnostic-only scopej41hptte links the same three primitives/current59.
+All299 sources,219 historical build/source/image/raw/diagnosis files and older
+294-298 inputs remain byte-exact. Original299 scopes remain protected, with no
+reuse/cleanup or saved-PID adoption. Completion port is associated with the fresh
+unnamed Job before assignment; fixed16 records and16 diagnostic PID capacity do
+not increase active-process limit1. No port is inherited or user-posted by the
+probe. Public key1 is a context tag, not an authentication credential; source/
+original native port provenance and local same-user trust remain necessary.
+
+Four fixed360-byte snapshots retain actual API success/errors,144-byte limits,
+48-byte accounting and native membership return length/data. Zero-filled buffer
+tail is explicitly not returned PID data. A prior-query-failure bit and first
+non-timeout port error cannot be overwritten by later successes. Preassignment,
+suspended, live metadata and post-original-child-H-close observations occur
+before policy predicates. Separate explicit80-byte child proof remains unchanged
+except fresh magic; original child body is byte-exact to299. No numeric PID is
+opened; no SetFileInformationByHandle or termination call remains in this probe.
+It always reports execution_accepted false, pins_closed0 and dispositions0.
+
+Pinned MSVC14.36/SDK22621 W4WX/staticCRT/nativeformat/Ruff pass. New180736-byte
+imageSHA bc317c8a01f057c7c79d8c51c8475db4490015314769473f376aa9bacf656183
+fits unchanged262144 cap. Original native parent32128 exits0/output EOF in0.22s:
+this is successful diagnostic capture, not accepted execution or cleanup. Raw
+single-LF frame3534 bytes has SHA256
+8fc1eec078ef2fb437595f07c876f70c513149ce70c55d642ecfdc614f9df40d.
+Independent parser recomputes old_guard false and verifies32 canonical/type/
+length/proof/policy/context negative vectors. Max16-record frame stays<=4096.
+
+Actual snapshot rows (total,active,limit-terminated,assigned/listed) are:
+
+| Observation | Values | Native membership bytes |
+| --- | --- | --- |
+| Fresh before assignment | 0,0,0,0/0 | 8 |
+| Original child suspended | 1,1,0,1/1 | 16 |
+| Live metadata held | 2,2,0,2/2 | 24 |
+| Original child/thread0 and known H closes completed | 2,0,0,0/0 | 8 |
+
+All12 snapshot query results succeed/error0. Flags remain8/active limit1 and no
+kill/breakaway bits. Original child PID33128 is checked through original process
+HANDLE/image/token/birth. Port notifications are NEW33128, NEW18736, EXIT33128,
+EXIT18736, ACTIVE_PROCESS_ZERO. No limit/abnormal notification is observed;
+last poll ends WAIT_TIMEOUT258 without overflow or prior query failure. The
+second member's executable/creation authority is unknown: numeric18736 is only
+a captured diagnostic identifier, never permission to reopen or control it.
+EXIT messages and limit-terminated0 are not universal proof against external
+termination. Our probe calls no termination API and independently observes the
+whole original Job empty. This cannot rewrite older299 missing raw evidence.
+
+New raw evidence shows the old total==1 assumption fails in this cohort: it
+observes a second associated member even with configured limit1. Do not change
+expected count to2 or present the limit as a universal one-member guarantee.
+No metadata/port/Job/image/root cleanup is claimed. The diagnostic intentionally
+retains its graph through original parent exit and preserves its private scope;
+old299 UNKNOWN remains separate. No real SYSTEM/MSI or production mutation.
+
+The child uses only its explicitly inherited parent/output/ack handles. An
+obvious smaller next experiment than adding general peer-identity management is
+an explicit console-detached child, keeping strict total1/no-kill/active1 and all
+original lifetime/metadata/deletion gates. Microsoft distinguishes hidden console
+launch from DETACHED_PROCESS; that documents the launch semantics, not the
+identity of historical18736. See [process creation flags](https://learn.microsoft.com/en-us/windows/win32/procthread/process-creation-flags).
+Next run a separately gated fresh local fixture with DETACHED_PROCESS and restore
+cleanup only after every strict original-child/Job condition passes. If peers
+remain, investigate live original Job-member identity without saved-PID adoption.
+Product SDK/core launch policy is not changed by this QA experiment.
+
+AuditSHA 2b49c48335fbf1356f517466934b3e11ee10943f1272011252be276c655b7173.
+Actual SYSTEM/MSI initializer write/flush/earlier-close faults/concurrency/crash/
+recovery/productioncaller/fullMB4 remain pending. Same-agent partial checkpoint.
+- Covers: REQ-267
+
+### 2026-12-18T09:02:14+00:00 - role-implementer
+
+- Detail: Implemented TASK-300 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1409-20261218085217 PRE_EDIT_OK_ID continuous-hardening-preedit-r1409-20261218085252. Three newprivateQA/two docs/native59 unchanged. Beforeassignment originalnativecompletionport/fourrawsnapshots/bounded16notifications and16PIDdiagnosticcapacity, no active1/nokill relaxation. Keep originaltotal1guard separatelyreportedfalse, always executionacceptedfalse/pins0/dispositions0. Actual new32128parent0EOF captures originalchild33128 plus18736 New/Exit/ActiveZero, total2active0terminated0; no historicalPID open or cleanup. Exact old299 protected/current sourceprojected child unchanged.32independentnegative frames. Next minimal explicit console-detached pipe-only fixture, not arbitrary guessedcount or productionSDK change.
+- Covers: REQ-267
+
+### 2026-12-18T09:02:15+00:00 - role-validator
+
+- Detail: Validated command/path TASK-300 REQ-267 source-only: exact native59/219historical299/old294-298 intact, exact original299childbody, no OpenProcess(PID)/SetFileInformation/Terminate APIs, IOportbeforeCreateProcess/explicitinheritance, fixedrawABI360x4/80proof/maxframe4068<=4096/cap262144. Pinned W4WX build and Ruff/nativeformat0. fixture-only: nativej41hptte parent32128exit0EOF/childoriginal33128birth/image/token and thread0-Hclosed, raw3534LF/32parser negatives. Snapshot totals0/1/2/2 active0/1/2/0 term0, membership0/1/2/0; completion New33128/New18736/Exitboth/ActiveZero. Independentoldguardfalse; diagnosticcaptureonly, executionandcleanupnotaccepted/pins0/dispositions0. Historicalpeerimageunknown/no adoption. Source all12nativequeryOK/no priorerror/no portoverflow and no limitnotification; no fullSYS-MSI/fault/recovery claim.
+- Covers: REQ-267
+
+### 2026-12-18T09:02:16+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-300 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative now is explicit DETACHED_PROCESS for inherited-pipe-only child while preserving total1/active1/noKill and complete originalretirement gates, before adding complex unknownpeer adoption. OfficialProcessCreationFlags supports launchsemantic choice but not identification of18736. Actual two NEW/EXIT records and all0membership prove diagnostic raw observations; constanttotal1 oldguardfalse not normalized2. Diagnosticparent0 nevermeans fullcomponent pass, metadata0/dispositions0/privatecontext preserved; all219old299files/59 product exact. Publicportkey1 notauth, no numericPIDopen/control/oldscopecleanup. Approve only partialdiagnostic checkpoint; newfresh strictdetached experiment and remaining SYS/MSI writeflush/recovery/caller/fullMB4 pending.
+- Covers: REQ-267
+
+## TASK300 original Job raw association diagnostics (gate: partial)
+
+- Timestamp: 2026-12-18T09:02:17+00:00
+- Delivered: Beforeassignment nativeport and four complete raw snapshots identify secondmember/currenttotal2 without changing oldguard or cleanup acceptance
+- Verified: source-only: pinnedbuild-Ruff-format/native59-219history/childprojection/caps. fixture-only: newparent32128exit0EOF/originalchild33128/thread0; raw flags8-active1 snapshots total0-1-2-2 active0-1-2-0 term0 and fiveoriginalportnotifications;32parser negatives. Originaltotal1guardfalse/executionunaccepted/pins0-dispositions0; historicalpeerimageunknown and old299protected.
+- Next: Commit/push300partialdiagnostic then gate new fresh local originalprimitive fixture with only inherited pipes and explicit DETACHED_PROCESS instead of CREATE_NO_WINDOW, preserve active1/noKill/total1 and original child/Job/metadata/IDcleanup gates. OfficialAPI supports no console inheritance; no historicalpeer identity claim or counter2 workaround. If extra peers remain, independent liveJobmember readonly identity inspection with originalH checks, never savedPIDadoption. Do not change productSDK based on QA-onlylaunch. FullSYS/MSI fault/recovery/caller/MB4 pending.
+- Covers: REQ-267
+
+### Verification - TASK300 original Job raw association diagnostics (gate: partial)
+
+- Timestamp: 2026-12-18T09:02:17+00:00
+- Verified: source-only: pinnedbuild-Ruff-format/native59-219history/childprojection/caps. fixture-only: newparent32128exit0EOF/originalchild33128/thread0; raw flags8-active1 snapshots total0-1-2-2 active0-1-2-0 term0 and fiveoriginalportnotifications;32parser negatives. Originaltotal1guardfalse/executionunaccepted/pins0-dispositions0; historicalpeerimageunknown and old299protected.
+- Covers: REQ-267
+
+### 2026-12-18T09:02:18+00:00 - checkpoint
+
+- Detail: TASK300 original Job raw association diagnostics: Beforeassignment nativeport and four complete raw snapshots identify secondmember/currenttotal2 without changing oldguard or cleanup acceptance; verified: source-only: pinnedbuild-Ruff-format/native59-219history/childprojection/caps. fixture-only: newparent32128exit0EOF/originalchild33128/thread0; raw flags8-active1 snapshots total0-1-2-2 active0-1-2-0 term0 and fiveoriginalportnotifications;32parser negatives. Originaltotal1guardfalse/executionunaccepted/pins0-dispositions0; historicalpeerimageunknown and old299protected.; gate: partial
 - Covers: REQ-267
 
