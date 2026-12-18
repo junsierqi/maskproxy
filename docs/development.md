@@ -3084,3 +3084,6 @@ TASK309 [fresh observer binding build](windows-owner-installation.md#task309-fre
 
 
 TASK310 [accepts trueMSI readonly lifetime](windows-owner-installation.md#task310-genuine-msi-readonly-host-lifetime-accepted): original9876exit0EOF/5RPC0closed, actualclient5480MSI0/callback-UI-intent-package knownclose, SYSTEMhelper4468/originalMSIhost4824 naturalWait0exit0 in109ms. HelperJob strictly1-active0-term0/member0 after process/thread0; fivecaps onceclose then55pins.135events/current305fullsnapshots beforeafter equal/all59-309 frozen. No sharedhostkill/store mutation; failedhandoff/cancel and REQ267 writeflush/concurrency/crash/recovery/caller/fullMB4 remainopen.
+
+
+TASK311 records [real MSI fault ownership design](windows-owner-installation.md#task311-real-msi-fault-ownership-design), source/API review only. Keep original creator SC_HANDLE and real MSI thread; external observer opens a distinct live reference before ACK/creator exit. First separately build/run retained-SCM lifecycle proof, then first-State-write injection and SYSTEM metadata cleanup design. No code/test/remote mutation or acceptance claim; all59-310/SDK unchanged/fullREQ267 pending.

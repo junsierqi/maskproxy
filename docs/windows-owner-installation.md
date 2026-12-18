@@ -4918,3 +4918,78 @@ REQ267/MB4. Next inspect actual initializer ownership and stable external
 metadata/service creator lifetimes before designing one fault fixture. Keep
 unknown graph retention and distinguish OS retirement from native knownclose.
 Same-agent review, scoped fixture acceptance only.
+
+
+## TASK311 real MSI fault ownership design
+
+This is a source/API review and design decision, not a new native acceptance.
+[InstalledInitializer](../clients/desktop/windows_service/installed_initializer.hpp)
+requires the original genuine MSI action thread and trusted exclusively created
+disabled service handle; it never closes either borrowed context. Its failure
+and close code retains the whole graph on write/native uncertainty, suppresses
+record and prevents retry. [StorageIdentity](../clients/desktop/windows_service/storage_identity.cpp)
+sets write_unknown before WriteFile and retains that outcome on short/failed
+write, flush or readback. No product API or mutable-child exposure changes.
+
+SC_HANDLE is a process-local SCM context, not a DuplicateHandle capability;
+[OpenService](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-openservicew)
+returns a handle valid only in its caller. The initializer must keep using its
+real creator handle. An external test observer may independently OpenService
+while that creator remains alive, but this is a different QA-owned reference,
+not an initializer authority substitute. Successful exclusive creation and
+overlapping live references are required; service name/SID alone is not object
+ownership. [DeleteService](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-deleteservice)
+marks deletion; final removal requires no running service and all open refs gone.
+
+| Owner | Original resources | Required lifetime boundary |
+| --- | --- | --- |
+| Genuine SYSTEM MSI host | Exclusive disabled QA service creator/SCM, real session, initializer and uncertain native outputs | Retain original graph without retry until original host process retirement; OS retirement is separate from application knownclose |
+| Approved ordinary-admin observer | Its own SCM/service reference, native config/SID/SD observations, original client/helper/host capabilities and input pins | Acquire service reference while creator is live and blocked on USER ACK; retain through host retirement; never reopen a saved name after losing ownership |
+| Owned SYSTEM cleanup helper, proposed | Only separately acquired read-only metadata/ancestor handles plus original host read handle and proof pipe | Wait original writer host signal before ID/SD-matched owned QA cleanup; no product mutable writer handle or crossprocess SCM context |
+
+First build/verify a dedicated retained-service-reference prerequisite, then
+run it separately on the admitted305 host. Genuine parent creates a fresh
+never-started disabled QA service after the real gate, sets exact SYSTEM/Admin
+service policy, and intentionally retains original service/SCM references
+through host exit. During its bounded USER handoff, observer opens only
+QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE, verifies the expected native
+configuration/SID/SD and still-live original host, then ACKs. No service starts,
+stops, production file or state store is involved. Original creator remains
+the only handle the later initializer may borrow.
+
+Require actual original MSI host retirement with those retained references,
+original client/helper/thread/wholeJob/EOF gates, then one owned DeleteService,
+one observer/manager close and bounded native service absence. All current305
+outside/service definitions must restore exactly. Native source must record
+intentional retention instead of reporting a successful CloseServiceHandle.
+If observer admission, creator retirement, delete or any close is uncertain,
+retain the complete original owner and evidence; no retry/adoption/old cleanup.
+TASK310's109ms readonly sample does not prove this new retained-SCM scenario.
+
+Only after that prerequisite consider one first-State-write fixture. A test-
+only storage_identity translation unit may delegate exactly one byte to the
+original WriteFile, then report FALSE/error31 on that same original handle and
+thread. Every other product source/native API remains real. Expected outcome
+is refused/write_unknown, no record, blocked parent close, no dependency closes
+or retry, receipt/release untouched. Keep DPAPI plaintext/nonce out of the wire.
+This is fault injection with genuine MSI authority, not a fabricated phase.
+
+Separate metadata-only opens while share0 writer lives must match original
+native file/directory IDs and actual SDs; acquire via admitted original ancestors,
+not path-only adoption or new public getters. TASK301 establishes ordinary
+sharing mechanics, not this unrun SYSTEM transfer. Proposed helper inherits
+only explicit read-only metadata, never mutable writer handles. After original
+writer host retirement it must revalidate IDs/SDs and obtain owned deletion
+handles, close every resource once, then retire its own original process/thread/
+wholeJob before observer releases input pins. A cleanup actor's active Job is
+not the writer's retirement proof. Shared MSI host is never assigned/killed.
+
+Any later file deletion is external cleanup of newly exclusive QA objects after
+writer retirement, not initializer rollback, store adoption or production crash
+recovery. The captured product outcome stays write_unknown even after OS exit.
+Financial/device invariants, genuine creator borrow, time/frame/rights limits
+and all historical UNKNOWN remain unchanged. Current design is unverified for
+SCM rundown/namespace lifetime, metadata handoff and fault cleanup; source/build
+and actual runs need their own gates. All59 product/SDK/302-310 evidence remains
+byte-exact. No test or remote mutation occurs in311. Same-agent design review;
+REQ267 concurrency/crash recovery/caller/fullMB4 remain open.

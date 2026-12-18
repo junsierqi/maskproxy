@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 genuine MSI initializer write uncertainty and ownership design
-- Next gate: Scoped genuineMSI readonly lifetime accepted; initializer faults/recovery/caller still pending
+- Current focus: MB4 REQ267 retained SCM reference prerequisite for genuine MSI write fault
+- Next gate: Source-only ownership design reviewed; all native SCM/fault evidence deferred
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-310 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: controller-only twoprivateQA/two docs/309fresh798517f5123b/308exact support inventory+PSallowlist/303worker-receiver/305currentnative snapshot. All59-309-SDK fixed. Namedprojection/models/nativeparse/Ruff then one actual freshstage/receipt; originalreadcaps/ACK/strictJobs/client-helper-thread-host/EOF/55pins and fullcurrentcontext beforeafter, unknown boundedpartial. No failedstage reuse/sharedhostkill/PIDaction/limitrelaxation/storewrite or fullREQ267 claim. | REQ-267 |
-| Implementer | Implemented TASK-310 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1442-20261218112109 PRE_EDIT_OK_ID continuous-hardening-preedit-r1442-20261218112215. TwoprivateQA/two docs/named309input-310receipt projection/exact support inventory; all59-309-SDK/303worker fixed. Actual9876exit0EOF/5RPC0closed/client5480MSI0/SYSTEMhelper4468-host4824/nativecapabilityACK/originalhostWait0exit0-109ms/process-thread0/pipeEOF. OriginalSDKJob natural total2known2 empty; helperJob stricttotal1-active0-term0-member0 then5caps onceclose/55pins. Current305fullsnapshots equal/no protectedstore writes. Scopedlifetime only; fault-recovery-caller/fullMB4 open. | REQ-267 |
-| Validator | Validated command/path TASK-310 REQ-267 source-only: namedcontroller/frozen309images/303worker/305currentprofile/exact12paths-PSallowlist/all59-309-SDK/caps. fixture-only: local36084-23252-32708-13256exit0EOF Ruff/nativePSparse/74wire19audit87context+badpath regression. Actualoriginal9876exit0EOF/empty stderr,5originalRPC0closed/current305 fullsnapshot bytes beforeafter equal. Nativeclient5480MSI0/productUNKNOWN/callback0-restoredUI-intent-package, receiver4820 originalselfbirth/runtimeID, realSYSTEM querytoken handles knownclose/helper4468+host4824 nativebindings, helperJob beforeACKtotal1active1term0 only4468. SDKclientJob flags0/total2known2-active0-term0/members0 naturalknownclose. OriginalhostH wait0/error0/exit0/109ms, actualhelper96/pipeEOF/helper-thread0 exits0/0; originalthread-process closes then helperJob1-active0-term0-member0, pipe-host-Job onceclose/55pins aftergraph.135events23020 SHA3149a77f82654b1ff211d9cd78cae90aa54a6cef5da4aaa0ac78103571c2edad. No forcedsharedhost/unknownretry; not fault/cancel/recovery/fullMB4 proof. | REQ-267 |
-| Reviewer | Reviewed TASK-310 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern no native/source/limits change, exact deployment avoids308 bug and current305 checks preserve knownvariance. Obvious better alternative to mockedMSI authority/uncertainstore writes is actual readonly originalhost observation; now observed0/109ms with realSYSTEM helper/native originalcapability admission/ACK/strict separateJobs and wholegraph closure before55pins. Source and independent capsule-96/event/context checks agree. SDKknown2 is originaltrackedpeer policy, helperJob remainsstrict1; no countworkaround/sharedhostkill/PIDadoption. Oldscopes/failures intact, no productionauth/securityclearance/fault-recovery/fullMB4 extrapolation. Approve scoped genuineMSI lifetime prerequisite only. | REQ-267 |
+| Planner | Planned TASK-311 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Design-only two docs/ledger, original exclusivelycreated SCM borrow and realMSI thread contract unchanged; official process-local OpenService/DeleteService, current initializer/identity source and294-301-310 ownership evidence inspected. Planned overlapping independent QAobserver before creatorEOS, distinct cleanupactor afterwriter, separate312build/313actual SCM proof before state fault. source-only review/no fixture execution claimed; no crossprocessSCM/name-only authority/mockedMSI/OSexit-as-knownclose. All59-310/SDK frozen. | REQ-267 |
+| Implementer | Implemented TASK-311 REQ-267 design documentation under READY_TASK_OUTPUT_ID continuous-hardening-r1446-20261218113633 PRE_EDIT_OK_ID continuous-hardening-preedit-r1446-20261218113710. Two docs/ledger only; originalcreator/MSI action-thread/no mutablechildren/writeunknown contract unchanged. Documented distinct overlapping live QAobserver SC_HANDLE, process-local API constraints, retained-SCM prerequisite then future actualpartialWriteFile fault/metadata cleanupactor afterwriterEOS; OSretirement notnativeknownclose/recovery. No tests/nativecode/target mutation; all59-310-SDK exact. | REQ-267 |
+| Validator | Validated command/path TASK-311 REQ-267 source-only: read installed_initializer.hpp initialize_fresh/close, storage_identity.cpp create/commit WriteFile-before-flush/writeunknown, service_installation creator-borrow policy,294 serviceSD/metadata and301/310 evidence. Official OpenService caller-local and DeleteService allrefs/nonrunning rules support distinct observer, not crossprocessSCM or name-only ownership. Ownership table separates creator/writer from QAobserver/cleanupactor and OSretirement from knownclose; all59/SDK/frozen302-310 byte-exact. fixture-only: none executed;312sourcebuild/313actual retained-SCM and laterstatefault remain required. Documentation diff/secret/index checks only; no product behavior acceptance. | REQ-267 |
+| Reviewer | Reviewed TASK-311 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern originalinitializer borrow not replaced/opened byname, independent process-local observer acquiredwhilecreatorlive and heldthrough retirement; no opaqueSCM transfer or SID-as-objectID. Obvious better alternative to altering productAPI or using mockedMSI authority is explicit ownership roles plus separate retained-SCM prerequisite. No writefault/metadata handoff claimedrun; helper-vs-writer Jobs/strict IDs-SDs/no mutableexports/no knownclose fromOSexit preserved. Approve scoped source-only design, all59-310 unchanged/fullREQ267 recovery-caller-MB4 open. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -29245,5 +29245,154 @@ Same-agent review, scoped fixture acceptance only.
 ### 2026-12-18T11:27:52+00:00 - checkpoint
 
 - Detail: TASK310 genuine MSI readonly host lifetime accepted: Actual genuine deferredSYSTEM MSI host/helper/handle handoff and natural original lifetime/wholeJob closure on current Windows context; verified: source-only: exact309images/303worker/12pathcontract/305profile/frozen59-309/caps; fixture-only: local74-19-87+path/nativeparse/Ruff; actual9876exit0EOF/5RPC0closed/client5480MSI0/helper4468-host4824/SYSTEM/readcapsACK/host0-109ms/helper-thread0-EOF/stricthelperJob1-active0-term0-member0/5caps onceclose then55pins/current305fullsnapshot equal.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T11:35:39+00:00 - record-D
+
+- Detail: D-311-1: REQ267 design-only ownership milestone after310 trueMSI host lifetime. Two docs/ledger only, all535 tracked bytes except selecteddocs-ledger/product59/SDK/302-310 evidence frozen. Preserve InstalledInitializer original realMSI action-thread/original exclusively-created disabledSCM handle/trustedSID/image-digest contract and no mutablechildren. Do not pass SC_HANDLE crossprocess or replace initializer borrowedcreator with open-by-name. Plan stable external observer: genuineSYSTEM parent exclusively creates neverstarted disabled QAservice and retains originalSCM/service graph; while creator is alive and blocked on real USER ACK, approved worker opens its own QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE service reference and validates config/SID/security, then keeps that reference through originalhost retirement. This observer is only QA cleanup authority anchored by exclusive creation plus overlapping live references, not productionauth/SID-as-objectID. Service removal waits no runningservice/allrefs closed; no same-name adoption afterfailure. First require separate source/build and actual proof of SCM observer reference surviving intentional creator-handle retention until originalMSIhostEOS, then ownedDelete/onceclose/absence/current305 restoration; no state-store fault yet. Later state first-write fixture must retain unchanged product owner/native outputs on write_unknown, suppressrecord/retry/close; use actual original WriteFile partial1 then FALSE31 in one test-only storage_identity TU, allother product bytes unchanged. Read-only metadata opened separately while original share0 writer lives, IDs/SDs anchored, no mutable product handle export; SYSTEM cleanup actor waits originalhostH0 before own ID/SD-matched QA cleanup, originalwriter vs cleanupactor Jobs distinguished. OS retirement never relabelled native knownclose or product recovery. Design distinguishes existing310 proof, proposed/unverified SCM/file handoff, publicphase mocks rejected, inheritedproduct handles noninheritable/explicit metadata-only list. No code edits/tests/remote mutation in311, no asserted servicecause or physicaldevice/security clearance. Source/API review and role/docs checkpoint/commit/push, then bounded312build/313actual SCM reference prerequisite before fault fixture. All time/frame/rights/financial/device/UNKNOWN boundaries unchanged; fullREQ267/MB4 pending.
+- Covers: REQ-267
+
+### 2026-12-18T11:35:44+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T11:36:30+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T11:36:31+00:00 - role-planner
+
+- Detail: Planned TASK-311 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Design-only two docs/ledger, original exclusivelycreated SCM borrow and realMSI thread contract unchanged; official process-local OpenService/DeleteService, current initializer/identity source and294-301-310 ownership evidence inspected. Planned overlapping independent QAobserver before creatorEOS, distinct cleanupactor afterwriter, separate312build/313actual SCM proof before state fault. source-only review/no fixture execution claimed; no crossprocessSCM/name-only authority/mockedMSI/OSexit-as-knownclose. All59-310/SDK frozen.
+- Covers: REQ-267
+
+### 2026-12-18T11:36:33+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1446-20261218113633
+
+### 2026-12-18T11:36:35+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-311; ready_output=continuous-hardening-r1446-20261218113633
+
+### 2026-12-18T11:37:07+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1446-20261218113707 for TASK-311
+
+### 2026-12-18T11:37:08+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1446-20261218113708: agent owns TASK-311
+
+### 2026-12-18T11:37:10+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1446-20261218113710 for TASK-311
+
+### 2026-12-18T11:38:50+00:00 - record-D
+
+- Detail: D-311-2: ## TASK311 real MSI fault ownership design
+
+This is a source/API review and design decision, not a new native acceptance.
+[InstalledInitializer](../clients/desktop/windows_service/installed_initializer.hpp)
+requires the original genuine MSI action thread and trusted exclusively created
+disabled service handle; it never closes either borrowed context. Its failure
+and close code retains the whole graph on write/native uncertainty, suppresses
+record and prevents retry. [StorageIdentity](../clients/desktop/windows_service/storage_identity.cpp)
+sets write_unknown before WriteFile and retains that outcome on short/failed
+write, flush or readback. No product API or mutable-child exposure changes.
+
+SC_HANDLE is a process-local SCM context, not a DuplicateHandle capability;
+[OpenService](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-openservicew)
+returns a handle valid only in its caller. The initializer must keep using its
+real creator handle. An external test observer may independently OpenService
+while that creator remains alive, but this is a different QA-owned reference,
+not an initializer authority substitute. Successful exclusive creation and
+overlapping live references are required; service name/SID alone is not object
+ownership. [DeleteService](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-deleteservice)
+marks deletion; final removal requires no running service and all open refs gone.
+
+| Owner | Original resources | Required lifetime boundary |
+| --- | --- | --- |
+| Genuine SYSTEM MSI host | Exclusive disabled QA service creator/SCM, real session, initializer and uncertain native outputs | Retain original graph without retry until original host process retirement; OS retirement is separate from application knownclose |
+| Approved ordinary-admin observer | Its own SCM/service reference, native config/SID/SD observations, original client/helper/host capabilities and input pins | Acquire service reference while creator is live and blocked on USER ACK; retain through host retirement; never reopen a saved name after losing ownership |
+| Owned SYSTEM cleanup helper, proposed | Only separately acquired read-only metadata/ancestor handles plus original host read handle and proof pipe | Wait original writer host signal before ID/SD-matched owned QA cleanup; no product mutable writer handle or crossprocess SCM context |
+
+First build/verify a dedicated retained-service-reference prerequisite, then
+run it separately on the admitted305 host. Genuine parent creates a fresh
+never-started disabled QA service after the real gate, sets exact SYSTEM/Admin
+service policy, and intentionally retains original service/SCM references
+through host exit. During its bounded USER handoff, observer opens only
+QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE, verifies the expected native
+configuration/SID/SD and still-live original host, then ACKs. No service starts,
+stops, production file or state store is involved. Original creator remains
+the only handle the later initializer may borrow.
+
+Require actual original MSI host retirement with those retained references,
+original client/helper/thread/wholeJob/EOF gates, then one owned DeleteService,
+one observer/manager close and bounded native service absence. All current305
+outside/service definitions must restore exactly. Native source must record
+intentional retention instead of reporting a successful CloseServiceHandle.
+If observer admission, creator retirement, delete or any close is uncertain,
+retain the complete original owner and evidence; no retry/adoption/old cleanup.
+TASK310's109ms readonly sample does not prove this new retained-SCM scenario.
+
+Only after that prerequisite consider one first-State-write fixture. A test-
+only storage_identity translation unit may delegate exactly one byte to the
+original WriteFile, then report FALSE/error31 on that same original handle and
+thread. Every other product source/native API remains real. Expected outcome
+is refused/write_unknown, no record, blocked parent close, no dependency closes
+or retry, receipt/release untouched. Keep DPAPI plaintext/nonce out of the wire.
+This is fault injection with genuine MSI authority, not a fabricated phase.
+
+Separate metadata-only opens while share0 writer lives must match original
+native file/directory IDs and actual SDs; acquire via admitted original ancestors,
+not path-only adoption or new public getters. TASK301 establishes ordinary
+sharing mechanics, not this unrun SYSTEM transfer. Proposed helper inherits
+only explicit read-only metadata, never mutable writer handles. After original
+writer host retirement it must revalidate IDs/SDs and obtain owned deletion
+handles, close every resource once, then retire its own original process/thread/
+wholeJob before observer releases input pins. A cleanup actor's active Job is
+not the writer's retirement proof. Shared MSI host is never assigned/killed.
+
+Any later file deletion is external cleanup of newly exclusive QA objects after
+writer retirement, not initializer rollback, store adoption or production crash
+recovery. The captured product outcome stays write_unknown even after OS exit.
+Financial/device invariants, genuine creator borrow, time/frame/rights limits
+and all historical UNKNOWN remain unchanged. Current design is unverified for
+SCM rundown/namespace lifetime, metadata handoff and fault cleanup; source/build
+and actual runs need their own gates. All59 product/SDK/302-310 evidence remains
+byte-exact. No test or remote mutation occurs in311. Same-agent design review;
+REQ267 concurrency/crash recovery/caller/fullMB4 remain open.
+- Covers: REQ-267
+
+### 2026-12-18T11:38:51+00:00 - role-implementer
+
+- Detail: Implemented TASK-311 REQ-267 design documentation under READY_TASK_OUTPUT_ID continuous-hardening-r1446-20261218113633 PRE_EDIT_OK_ID continuous-hardening-preedit-r1446-20261218113710. Two docs/ledger only; originalcreator/MSI action-thread/no mutablechildren/writeunknown contract unchanged. Documented distinct overlapping live QAobserver SC_HANDLE, process-local API constraints, retained-SCM prerequisite then future actualpartialWriteFile fault/metadata cleanupactor afterwriterEOS; OSretirement notnativeknownclose/recovery. No tests/nativecode/target mutation; all59-310-SDK exact.
+- Covers: REQ-267
+
+### 2026-12-18T11:38:52+00:00 - role-validator
+
+- Detail: Validated command/path TASK-311 REQ-267 source-only: read installed_initializer.hpp initialize_fresh/close, storage_identity.cpp create/commit WriteFile-before-flush/writeunknown, service_installation creator-borrow policy,294 serviceSD/metadata and301/310 evidence. Official OpenService caller-local and DeleteService allrefs/nonrunning rules support distinct observer, not crossprocessSCM or name-only ownership. Ownership table separates creator/writer from QAobserver/cleanupactor and OSretirement from knownclose; all59/SDK/frozen302-310 byte-exact. fixture-only: none executed;312sourcebuild/313actual retained-SCM and laterstatefault remain required. Documentation diff/secret/index checks only; no product behavior acceptance.
+- Covers: REQ-267
+
+### 2026-12-18T11:38:53+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-311 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern originalinitializer borrow not replaced/opened byname, independent process-local observer acquiredwhilecreatorlive and heldthrough retirement; no opaqueSCM transfer or SID-as-objectID. Obvious better alternative to altering productAPI or using mockedMSI authority is explicit ownership roles plus separate retained-SCM prerequisite. No writefault/metadata handoff claimedrun; helper-vs-writer Jobs/strict IDs-SDs/no mutableexports/no knownclose fromOSexit preserved. Approve scoped source-only design, all59-310 unchanged/fullREQ267 recovery-caller-MB4 open.
+- Covers: REQ-267
+
+## TASK311 genuine MSI fault ownership design (gate: pass)
+
+- Timestamp: 2026-12-18T11:38:54+00:00
+- Delivered: Source/API-backed original creator/observer/cleanup ownership boundaries and staged retained-SCM prerequisite before real write fault
+- Verified: source-only: original initializer/service/identity contracts, official SCM process-local/deletion lifetime,294-301-310 evidence and unchanged59-310-SDK/documentdiff. fixture-only: none executed; no test or target mutation.
+- Next: Commit/push311 then TASK312 source/build dedicated genuineMSI retained-SCM observer fixture: originalSYSTEM creator retained untilhostEOS, externalworker opens validated query-read-control-delete observer whilecreatorlive beforeACK, helper/client/host/strictJobs closure then ownedservice delete/onceclose/absence/current305 restore. No State/ProgramFiles/DPAPI yet. Pinbuild/localnegatives/pureSCM descriptor/config/protocol models, review before separate313 actual. Preserve originalSCM borrow contract/no rawPID-name adoption/unknownretry/oldcleanup; then actualStateWrite uncertainty design after prerequisite. FullREQ267/MB4 open.
+- Covers: REQ-267
+
+### Verification - TASK311 genuine MSI fault ownership design (gate: pass)
+
+- Timestamp: 2026-12-18T11:38:54+00:00
+- Verified: source-only: original initializer/service/identity contracts, official SCM process-local/deletion lifetime,294-301-310 evidence and unchanged59-310-SDK/documentdiff. fixture-only: none executed; no test or target mutation.
+- Covers: REQ-267
+
+### 2026-12-18T11:38:54+00:00 - checkpoint
+
+- Detail: TASK311 genuine MSI fault ownership design: Source/API-backed original creator/observer/cleanup ownership boundaries and staged retained-SCM prerequisite before real write fault; verified: source-only: original initializer/service/identity contracts, official SCM process-local/deletion lifetime,294-301-310 evidence and unchanged59-310-SDK/documentdiff. fixture-only: none executed; no test or target mutation.; gate: pass
 - Covers: REQ-267
 
