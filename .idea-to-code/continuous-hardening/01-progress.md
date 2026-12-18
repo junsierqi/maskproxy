@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 existing REQ267 isolated SYSTEM initializer write uncertainty evidence
-- Next gate: Scoped ordinary primitive writer lifetime/ownedcleanup passes; privilegedfault/recovery pending
+- Current focus: MB4 REQ267 genuine MSI host lifetime prerequisite
+- Next gate: Source/build and actual local refusals pass; real target handoff/host retirement pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-301 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates. Three newprivateQA/two docs/frozen59/history; use explicit DETACHED_PROCESS for inheritedpipe-only child, maintain active1/noKill/total1 and originalH/Job-root-only events/metadata-ID-SD/knownclose-disposition-absence acceptance. Expected new ordinarylocal native run and strictpureparser negatives, no remoteSYS-MSI faults/SDK changes or historicalpeer adoption. If anything fails preserve newcontext, no relaxation; next privilegedfaultfixture remains separate. | REQ-267 |
-| Implementer | Implemented TASK-301 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1412-20261218090509 PRE_EDIT_OK_ID continuous-hardening-preedit-r1412-20261218090555. Three newprivateQA/two docs/native59 unchanged. Explicit detachedpipe-only child instead hiddenconsole, originalactive1/noKill/total1/nativeprocess-H and wholeJob guards unchanged, source300Child exact/299afterretirement cleanup restored with IOport knownclose. Newactual25512-only events/metadataId-SD/sharingrefusals/child-thread0/completeJob gates then2pins14slots4SDs/3owneddispositions/absence; parent21252exit0EOF,46independent negatives. All299-300 preserved/no savedPID or productSDK change. FullSYS-MSI initializer faults/caller/recovery/MB4 pending. | REQ-267 |
-| Validator | Validated command/path TASK-301 REQ-267 source-only: exact59/219historical299/75historical300 unchanged, childbody300 exact, isolated DETACHED flags0x8000c/direct3primitives/currentcounterconstraints; sourceJobportbeforeassignment and no SetDisposition before strictwholeJob gate. PinnedMSVC14.36 SDK22621 W4WX/staticCRT/nativeformat/Ruff0; image185344<262144/raw3520LF<4096/46semanticnegative vectors. fixture-only: nativeujtxgm2q parent21252exit0EOF/child25512 originalH PID-birth-image-token/thread0knownclose, raw flags8-active1 total0-1-1-1/active0-1-1-0/term0/membership0-1-1-0; exactroot NEW-EXIT-ACTIVEZERO; oldguardtrue. ActualmetadataID-SD equal pre-post/readDelete sharingrefusals,14parentSlot4SD2pin closes and3dispositionsafterretirement/absence. No historicalcleanup or actualSYS-MSI fault/recovery/fullMB4 claim. | REQ-267 |
-| Reviewer | Reviewed TASK-301 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to generalpeer adoption or changing expectedcount2 is explicit DETACHED_PROCESS matching existing pipe-only child; implemented justQA launchpolicy, productSDK unchanged. Actual originalroot-only trace under unchanged active1/noKill/total1 allstrict predicates succeeds; all nativeownedcleanup waits wholeoriginalJob and verifies IDs/SDs. Exact46negative parser cases/inputpins/frozen59-299-300/provenance/caps reviewed. Oldcohorts unchanged/protected, historicalpeer18736 not identifiedbyguess. Precision correction300errorframeworst4076 still<=4096 transparent. Approve scoped ordinary primitive lifetime/cleanup acceptance, not SYSTEM writeflush/earlierclose fault/genuineMSI/crash/recovery/caller/fullMB4. | REQ-267 |
+| Planner | Planned revised TASK-302 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after I3021 authoritative API finding. Five readonlycapsule-v2 handles/process-thread-JobQUERY-pipe-host/no IOCP crossprocess; same128 ABI zero spare/rejectv1, strict original helperH/thread0+Jobtotal1-active0-limitTerm0-members0/EOF and sourceACK gates unchanged. Preservev1 source-build-local evidence/newv2receipt; buildonly/localMSI0-nonSYS/purecontextnegatives, no realtarget before303. No extra permissions/token/terminate grants or counter2 workaround, no product59 changes. | REQ-267 |
+| Implementer | Implemented TASK-302 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1418-20261218100805 PRE_EDIT_OK_ID continuous-hardening-preedit-r1418-20261218101336. Nine private QA/two docs only; product59 unchanged. Removed unsupported IOCP crossprocess transfer after I3021 before any target run;112 v1 files frozen. Capsulev2 five readonly capabilities/zero spare, real InstallerSession before outputs, exact receiver binding/ACK-before-resume and source 0/0 then1/1 Job accounting. Build/local-refusal evidence only; remote SYSTEM/MSI host retirement and fullREQ267 pending. | REQ-267 |
+| Validator | Validated command/path TASK-302 REQ-267 source-only: exact native59/frozen299-301/112v1 files, original InstallerSession 2CPP/package AST projection; no IOCP creation/duplication/target-local H use; source minimum rights/ACK before Resume/active1-noKill-noBreakaway/0-1 accounting. Pinned builder qa_task302_host_build.py ten commands0 EOF, W4WX staticCRT/format/Ruff, images152576-146944-164352/MSI167936 under262144, SDK build66/acceptedinspection50 knownclosed. fixture-only: original DLL load/3 invalidMSI0 returns1603 gate6 no FS/child then knownfree; helper14864exit5/client34936exit740 EOF noMSI/intent;74 negative and5 positive synthetic records not nativeSYSTEM proof. Actualtarget/transfer/cancel/host retirement unrun; postgate parent error diagnostic incomplete before future303. No store/recovery/fullMB4 claim. | REQ-267 |
+| Reviewer | Reviewed TASK-302 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern genuine gate-before-output, five target-local read-onlycaps/no token-terminate-write grant, bound receiver and ACK-before-resume, unknown graph retention and sharedhost never killed. Obvious better alternative to unsupported crossprocess completionport is query-only original Job with unchanged total1-active0-term0-members0 plus originalprocess-thread/EOF; implemented v2 without counter2 workaround and froze112 v1 files. Actual10command build/localnegative74 models do not prove realMSI/SYSTEM transfer, cancellation or latency. Parent postgate error detail remains future diagnostic work. Approve source/build partial checkpoint only; actual303 then writefault/concurrency/recovery/caller/fullMB4 pending; product59 unchanged. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -28045,5 +28045,177 @@ explicit public-phase fixture. Same-agent review, scoped component acceptance.
 ### 2026-12-18T09:12:54+00:00 - checkpoint
 
 - Detail: TASK301 strict detached writer lifetime and metadata cleanup: Pipe-only detached child preserves strictsingle-root Job policy and establishes originalmetadata lifetime/known ownedcleanup in ordinarylocal fixture; verified: source-only: exact59/219old299/75old300/childprojection/nativeformat-Ruff/pinnedW4WX-build. fixture-only: newparent21252exit0EOF/originalchild25512-thread0/root-only NEW-EXIT-ZERO/rawtotal1-active0-term0 atretirement;2metadataID-SD/readDelete refusals,14slots4SD2pins closes/3dispositions/absence;46negativeframes/capsunchanged.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T09:36:26+00:00 - record-D
+
+- Detail: D-302-1: ExistingREQ267 genuine MSI fault-writer lifetime prerequisite; build-only readonly realMSI-host observer, not productfeature or fakeMSI phase. Nine privateQA/two docs, unchanged native59/SDK/old294-301; no remote execution/ProgramFiles/SCM/data/DPAPI/VPN mutation in302. Parent DLL uses exact original InstallerSession realdeferred scheduled/nonrollback/noncommit/primarySYSTEM/noThread gate before helper creation; immediate/commit and actualMSI0 reject beforeoutputs. NativeSYSTEM detached readonly helper inherits original currentMSIhost read-query/synchronize HANDLE and outputpipe, waits bounded5000ms for that originalhost tosignal, reports typed96byte actualwait/error/exit/time/ownquery-token closure/EOF, no state-store or services and neverkills/stops sharedhost. PrivateJob active1/noKill/noBreakaway/port-beforeassignment; originalhelper CreateProcessH pid-birth-image/token/membership checks beforeResume. ReceiverWorker context fixed128bytes from originalSDK stdin includes selfPIDbirth/approved285runtime FileID+SHA/publicnewRun; nativeadminClient writes exclusive flushed/pinned worker-intent, Parent verifies receiver liveH/birth/exactapprovedRuntime path-hash-ID/nativeUserSID, not PIDaspermission. A freshcompiledpublicrun/privatecohort pins helperhash/path and packagehash; no secrets/MSICAD extension. Parent duplicates only read-query/sync process-thread-host, Jobquery, portdequeue and piperead capabilities directly into verified receiver; no token/terminate/write/process-DUP grant to receiver. Versioned128byte capsule carries receiver/caller-host/helper identities and six receiver-localHvalues, never used/closed by Client or parent as localhandles. USER MsiRecord with explicitformat and externalUI/InternalUINONE: client forwards capsule, bounded originalstdin ACK after futureWorker read-only nativecapability admission; only IDOK resumes helper, then knownsource references retire by explicit ownershiphandoff (no DUPLICATE_CLOSE_SOURCE). Pre-resume failure may cancel only the fully verified original still-suspended ownedhelper, recordingforcedfailure/oncewait-close; unknown outputs retained, never kills sharedMSIhost or a PIDhint. Client exits after realMsi0/productUNKNOWN/UI-callback-package-intent knownclosure so MSIhost may retire; futureWorker remains to observe admittedoriginalhelper/host H/wholeJob/port/EOF, not savedPID reopen. Unobservedhost timeout is diagnosticpartial, never retirement;5000/30sec/frame8192-stream16384/image262144/context1MiB caps stay, no timeincrease. Build helper->SHA-boundparentDLL->SDKMSI->package-boundclient pinnedMSVC14.36 SDK22621 C++20 W4WX/staticCRT with actualsingleoriginalDLL load/threeinvalidMSI0gate-query/knownfree, actualnonSYS helper5/client740-or-prefix87 noMSI/noFS localnegatives, strictpurecodec synthetic/negative vectors explicitlyfixture-only. Build package is QA GUID/metadata not authorization, no RegisterProduct/Publish/files; actualremoteMSI/SYSTEM/transfer/hostlatency/cancellation remainunrun until separatelygated303 fresh30.11. Design chooses genuineMSI-host readonlyobservation instead publicphase-mocked initializerchild or uncertainstorewritebeforehostretirement; preserves fullREQ267 fault/concurrency/crash/recovery/caller/MB4 pending. Review/docs/roles/partialcheckpoint/commit/push then realreadonlyhost observation before writefault.
+- Covers: REQ-267
+
+### 2026-12-18T09:36:31+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T09:36:32+00:00 - role-planner
+
+- Detail: Planned TASK-302 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: nineprivateQA/two docs/buildonly/unchanged59-history; genuine originalMSIgate before readonlyhostobserver, no mockphase/store-SCMwrites. Plannedminimumreadcaps with actualtargetcontext, USER externalUI ACK before ownedhelperResume, no sharedhostkill/token grants/PIDadoption, private active1noKillJob. Stagedpinnedbuild/localactualMSI0-nonSYSrefusal/purecodecsyntheticnegative evidence, explicitactualremote303hand-off-lifetime stillunverified and fullfault-recovery-MB4 pending.
+- Covers: REQ-267
+
+### 2026-12-18T09:36:34+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1415-20261218093634
+
+### 2026-12-18T09:36:36+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-302; ready_output=continuous-hardening-r1415-20261218093634
+
+### 2026-12-18T09:37:41+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1415-20261218093740 for TASK-302
+
+### 2026-12-18T09:37:42+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1415-20261218093742: agent owns TASK-302
+
+### 2026-12-18T09:37:43+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1415-20261218093743 for TASK-302
+
+### 2026-12-18T10:07:58+00:00 - record-I
+
+- Detail: I-302-1: Confirmed QA design defect I3021 discovered in source review before any realtarget: Microsoft DuplicateHandle and IOCompletionPorts docs explicitly say completion ports cannot be shared crossprocess; callmayreturnsuccess with unusable handle. Preserve compiled302v1/actuallocalnegative72vectors but do not execute it remotely or claimactualhandoff. Replace six-capability v1 with five-capability capsuleversion2: process/thread/read-only Job/pipe/originalhost; retain128-byte ABI with zero unused8byte slot, rejectoldversion/nonzero spare. Remove IOcompletionport creation/association/duplication altogether in this particular readonlyobserver; originalSDK controllerport remainsinitsownprocess. OriginalSyshelperJob staysunnamed/active1/noKill/noBreakaway/assignedbeforeResume; receiver obtainsQUERYonlyJobH. Source+receiver requirebefore0/suspended1/aftertotal1-active0-limitTerm0-members0 plus originalprocess-thread0/pipeEOF, so retirement/counter/assertion gates are unchanged, no expected2/untrackedpeers allowed. Unsupportednotificationmechanismremoved, not acceptinglooserlifetime. No SYS token/write/terminate/JobSET rights transferred. Future303 mustindependentlyqueryoriginalnative JobH beforeACK andafterretirement. Updatebuilderv2receiptname neveroverwritev1, freezeall121v1-source-build-capture provenance (actualcount computed), samecaps/budgets and localMSI0/nonSYS checks, actualMSI/SYStransferstillunrun. Primary references https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle and https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports .
+- Covers: REQ-267
+
+### 2026-12-18T10:08:02+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T10:08:04+00:00 - role-planner
+
+- Detail: Planned revised TASK-302 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after I3021 authoritative API finding. Five readonlycapsule-v2 handles/process-thread-JobQUERY-pipe-host/no IOCP crossprocess; same128 ABI zero spare/rejectv1, strict original helperH/thread0+Jobtotal1-active0-limitTerm0-members0/EOF and sourceACK gates unchanged. Preservev1 source-build-local evidence/newv2receipt; buildonly/localMSI0-nonSYS/purecontextnegatives, no realtarget before303. No extra permissions/token/terminate grants or counter2 workaround, no product59 changes.
+- Covers: REQ-267
+
+### 2026-12-18T10:08:05+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1418-20261218100805
+
+### 2026-12-18T10:08:07+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-302; ready_output=continuous-hardening-r1418-20261218100805
+
+### 2026-12-18T10:13:33+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1418-20261218101333 for TASK-302
+
+### 2026-12-18T10:13:34+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1418-20261218101334: agent owns TASK-302
+
+### 2026-12-18T10:13:36+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1418-20261218101336 for TASK-302
+
+### 2026-12-18T10:16:31+00:00 - record-D
+
+- Detail: D-302-2: ## TASK302 MSI host observer build and local refusals
+
+This private QA prerequisite observes the lifetime of an original genuine MSI
+host before an uncertain initializer write is attempted. It changes no product
+source. The DLL uses the unchanged InstallerSession gate before any file or
+child output. A proposed detached SYSTEM helper receives only an original host
+read/query/synchronize handle and an output pipe, with a bounded five-second
+wait. The native client must exit before the outer worker can establish host
+retirement. Actual remote invocation has not run in this task.
+
+Source review found I-302-1: the first design tried to duplicate an I/O completion
+port into another process. Microsoft explicitly says this is unsupported, even
+when DuplicateHandle appears to succeed; see
+[DuplicateHandle](https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle)
+and [I/O completion ports](https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports).
+All 112 frozen v1 source/build/capture files remain unchanged. No target ran v1.
+Version 2 removes this mechanism and transfers five read-only capabilities:
+process, thread, Job query, pipe read and original host query/synchronize.
+The capsule remains 128 bytes, with version 2 and an eight-byte zero spare;
+old version and nonzero spare values are rejected.
+
+The unnamed Job retains active-process limit 1 without kill-on-close or
+breakaway. Source checks require initial total/active 0/0 and suspended 1/1,
+with zero limit terminations and the exact original child membership. Future
+receiver acceptance must independently query these native facts before ACK,
+then observe original process/thread signaling, total 1/active 0/terminated 0,
+empty membership and pipe EOF. There is no expected-count-2 exception. The
+original SDK completion port stays within its creating process.
+
+The sender verifies the live receiver's birth, approved Python path/hash/file
+identity and native user SID before duplication. Target-local integers are
+never used as local handles by the sender/client. No token, termination,
+write or Job-set capabilities are transferred. A bounded client USER-message
+ACK must follow receiver admission before ResumeThread. Pre-resume failure
+may cancel only the original fully verified, still-suspended owned helper;
+the shared MSI host is never terminated. Unknown outputs/close results retain
+their graph. This cancellation and all actual cross-process handoff remain
+unrun. The current parent diagnostic does not expose every post-gate failure;
+review this before real-target diagnostics are claimed complete.
+
+Fresh build task302-native-2urcy5u8 passes ten original build/check commands,
+including pinned MSVC 14.36/SDK 22621, C++20/static CRT/W4WX, native format and
+Ruff. Helper/DLL/client sizes are 152576/146944/164352 bytes; MSI is 167936,
+all below the unchanged 262144-byte cap. Package construction closes 66 SDK
+handles; the accepted inspection closes 50. Missing-no-impersonate and
+publication variants are rejected. Package tables are the frozen TASK294 AST
+projection with QA302 metadata, without RegisterProduct/Publish/file payloads.
+The formatting-only failed stage task302-native-4v_mv89i is preserved.
+
+Actual local DLL load calls three invalid MSI-zero exports: each returns 1603,
+with observed gate errors 6/6/6 and zero file/child calls; the original DLL is
+freed once successfully. Original helper PID14864 exits 5 and native client
+PID34936 exits 740, with observed output EOF; neither reaches MSI or intent
+creation in this ordinary non-SYSTEM/non-admin environment. The five synthetic
+positive records and 74 wire/context negative vectors are fixture-only,
+including old version, spare, receiver binding and timeout-not-retirement.
+They do not establish native SYSTEM or successful handoff.
+
+All 59 product inputs and historical 299/300/301/v1 evidence remain byte-exact.
+No remote host, Program Files, service, state store, DPAPI, VPN or SDK change.
+Time/frame/image/context limits are unchanged. This is a source/build checkpoint
+with actual local refusal evidence, not real MSI-host retirement acceptance.
+Next gate a fresh read-only run on the already authorized Windows test host;
+keep ACK/handoff/cancellation/host timing failures bounded and protected.
+REQ267 write/flush/earlier-close faults, concurrency/crash recovery, production
+caller/activation/IPC and full MB4 remain open. Same-agent review only.
+- Covers: REQ-267
+
+### 2026-12-18T10:16:32+00:00 - role-implementer
+
+- Detail: Implemented TASK-302 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1418-20261218100805 PRE_EDIT_OK_ID continuous-hardening-preedit-r1418-20261218101336. Nine private QA/two docs only; product59 unchanged. Removed unsupported IOCP crossprocess transfer after I3021 before any target run;112 v1 files frozen. Capsulev2 five readonly capabilities/zero spare, real InstallerSession before outputs, exact receiver binding/ACK-before-resume and source 0/0 then1/1 Job accounting. Build/local-refusal evidence only; remote SYSTEM/MSI host retirement and fullREQ267 pending.
+- Covers: REQ-267
+
+### 2026-12-18T10:16:33+00:00 - role-validator
+
+- Detail: Validated command/path TASK-302 REQ-267 source-only: exact native59/frozen299-301/112v1 files, original InstallerSession 2CPP/package AST projection; no IOCP creation/duplication/target-local H use; source minimum rights/ACK before Resume/active1-noKill-noBreakaway/0-1 accounting. Pinned builder qa_task302_host_build.py ten commands0 EOF, W4WX staticCRT/format/Ruff, images152576-146944-164352/MSI167936 under262144, SDK build66/acceptedinspection50 knownclosed. fixture-only: original DLL load/3 invalidMSI0 returns1603 gate6 no FS/child then knownfree; helper14864exit5/client34936exit740 EOF noMSI/intent;74 negative and5 positive synthetic records not nativeSYSTEM proof. Actualtarget/transfer/cancel/host retirement unrun; postgate parent error diagnostic incomplete before future303. No store/recovery/fullMB4 claim.
+- Covers: REQ-267
+
+### 2026-12-18T10:16:33+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-302 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern genuine gate-before-output, five target-local read-onlycaps/no token-terminate-write grant, bound receiver and ACK-before-resume, unknown graph retention and sharedhost never killed. Obvious better alternative to unsupported crossprocess completionport is query-only original Job with unchanged total1-active0-term0-members0 plus originalprocess-thread/EOF; implemented v2 without counter2 workaround and froze112 v1 files. Actual10command build/localnegative74 models do not prove realMSI/SYSTEM transfer, cancellation or latency. Parent postgate error detail remains future diagnostic work. Approve source/build partial checkpoint only; actual303 then writefault/concurrency/recovery/caller/fullMB4 pending; product59 unchanged.
+- Covers: REQ-267
+
+## TASK302 genuine MSI host observer build (gate: partial)
+
+- Timestamp: 2026-12-18T10:16:34+00:00
+- Delivered: Private readonly realMSI-gated host observer with corrected five-capability v2 source and pinned build/local refusals
+- Verified: source-only: unchanged59/history/112v1, minimum rights/realgate/ACK/sourceJob checks, pinned native W4WX format-Ruff ten commands0. fixture-only: actual invalidMSI0 DLL/noFS-child/knownfree, helper5/client740 EOF,74 synthetic negative vectors. Actualtarget host retirement not run.
+- Next: Commit/push302 then separately plan TASK303 fresh30.11 read-only trueMSI host observation using frozen v2 images and approved runtime. Implement native receiver admission and original Job query before ACK, preserve all original coordinators/process-thread-Job/pipe closure and guards, bounded unknown on any host timeout; review parent diagnostics before claim. No fixedstore mutations. Continue REQ267 faults/recovery/caller only after lifetime evidence.
+- Covers: REQ-267
+
+### Verification - TASK302 genuine MSI host observer build (gate: partial)
+
+- Timestamp: 2026-12-18T10:16:34+00:00
+- Verified: source-only: unchanged59/history/112v1, minimum rights/realgate/ACK/sourceJob checks, pinned native W4WX format-Ruff ten commands0. fixture-only: actual invalidMSI0 DLL/noFS-child/knownfree, helper5/client740 EOF,74 synthetic negative vectors. Actualtarget host retirement not run.
+- Covers: REQ-267
+
+### 2026-12-18T10:16:35+00:00 - checkpoint
+
+- Detail: TASK302 genuine MSI host observer build: Private readonly realMSI-gated host observer with corrected five-capability v2 source and pinned build/local refusals; verified: source-only: unchanged59/history/112v1, minimum rights/realgate/ACK/sourceJob checks, pinned native W4WX format-Ruff ten commands0. fixture-only: actual invalidMSI0 DLL/noFS-child/knownfree, helper5/client740 EOF,74 synthetic negative vectors. Actualtarget host retirement not run.; gate: partial
 - Covers: REQ-267
 

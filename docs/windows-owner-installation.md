@@ -4412,3 +4412,71 @@ fault/concurrency/crash recovery or production caller/activation/IPC/fullMB4.
 Next use this verified lifecycle when designing the separately scoped owned
 SYSTEM initializer fault producer; keep real MSI authority distinct from any
 explicit public-phase fixture. Same-agent review, scoped component acceptance.
+
+
+## TASK302 MSI host observer build and local refusals
+
+This private QA prerequisite observes the lifetime of an original genuine MSI
+host before an uncertain initializer write is attempted. It changes no product
+source. The DLL uses the unchanged InstallerSession gate before any file or
+child output. A proposed detached SYSTEM helper receives only an original host
+read/query/synchronize handle and an output pipe, with a bounded five-second
+wait. The native client must exit before the outer worker can establish host
+retirement. Actual remote invocation has not run in this task.
+
+Source review found I-302-1: the first design tried to duplicate an I/O completion
+port into another process. Microsoft explicitly says this is unsupported, even
+when DuplicateHandle appears to succeed; see
+[DuplicateHandle](https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle)
+and [I/O completion ports](https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports).
+All 112 frozen v1 source/build/capture files remain unchanged. No target ran v1.
+Version 2 removes this mechanism and transfers five read-only capabilities:
+process, thread, Job query, pipe read and original host query/synchronize.
+The capsule remains 128 bytes, with version 2 and an eight-byte zero spare;
+old version and nonzero spare values are rejected.
+
+The unnamed Job retains active-process limit 1 without kill-on-close or
+breakaway. Source checks require initial total/active 0/0 and suspended 1/1,
+with zero limit terminations and the exact original child membership. Future
+receiver acceptance must independently query these native facts before ACK,
+then observe original process/thread signaling, total 1/active 0/terminated 0,
+empty membership and pipe EOF. There is no expected-count-2 exception. The
+original SDK completion port stays within its creating process.
+
+The sender verifies the live receiver's birth, approved Python path/hash/file
+identity and native user SID before duplication. Target-local integers are
+never used as local handles by the sender/client. No token, termination,
+write or Job-set capabilities are transferred. A bounded client USER-message
+ACK must follow receiver admission before ResumeThread. Pre-resume failure
+may cancel only the original fully verified, still-suspended owned helper;
+the shared MSI host is never terminated. Unknown outputs/close results retain
+their graph. This cancellation and all actual cross-process handoff remain
+unrun. The current parent diagnostic does not expose every post-gate failure;
+review this before real-target diagnostics are claimed complete.
+
+Fresh build task302-native-2urcy5u8 passes ten original build/check commands,
+including pinned MSVC 14.36/SDK 22621, C++20/static CRT/W4WX, native format and
+Ruff. Helper/DLL/client sizes are 152576/146944/164352 bytes; MSI is 167936,
+all below the unchanged 262144-byte cap. Package construction closes 66 SDK
+handles; the accepted inspection closes 50. Missing-no-impersonate and
+publication variants are rejected. Package tables are the frozen TASK294 AST
+projection with QA302 metadata, without RegisterProduct/Publish/file payloads.
+The formatting-only failed stage task302-native-4v_mv89i is preserved.
+
+Actual local DLL load calls three invalid MSI-zero exports: each returns 1603,
+with observed gate errors 6/6/6 and zero file/child calls; the original DLL is
+freed once successfully. Original helper PID14864 exits 5 and native client
+PID34936 exits 740, with observed output EOF; neither reaches MSI or intent
+creation in this ordinary non-SYSTEM/non-admin environment. The five synthetic
+positive records and 74 wire/context negative vectors are fixture-only,
+including old version, spare, receiver binding and timeout-not-retirement.
+They do not establish native SYSTEM or successful handoff.
+
+All 59 product inputs and historical 299/300/301/v1 evidence remain byte-exact.
+No remote host, Program Files, service, state store, DPAPI, VPN or SDK change.
+Time/frame/image/context limits are unchanged. This is a source/build checkpoint
+with actual local refusal evidence, not real MSI-host retirement acceptance.
+Next gate a fresh read-only run on the already authorized Windows test host;
+keep ACK/handoff/cancellation/host timing failures bounded and protected.
+REQ267 write/flush/earlier-close faults, concurrency/crash recovery, production
+caller/activation/IPC and full MB4 remain open. Same-agent review only.

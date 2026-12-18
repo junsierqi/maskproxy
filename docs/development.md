@@ -3051,3 +3051,12 @@ TASK300 local diagnostic-only originalparent32128/child33128 exits0EOF: preassig
 
 
 TASK301 ordinary local strict lifetime accepted: explicit DETACHED_PROCESS/pipe-only child, unchanged nativeactive1-nokill-total1; originalchild25512-only NEW/EXIT/ZERO, snapshot totals0-1-1-1/active0-1-1-0/term0, oldguardtrue. After originalH/thread0/wholeJob gate, actualSD-ID matching/14slots-4SDs-2pins close/3owneddispositions and scopeabsence pass. Parent21252exit0EOF/build-format/46negative frames. Product59/219old299/75old300 exact; no oldcleanup/peeridentity or SYS-MSI fault/recovery/fullMB4 claim. See [detached writer lifetime](windows-owner-installation.md#task301-strict-detached-writer-lifetime-and-cleanup).
+
+
+TASK302 builds the private genuine-MSI host observer only: five read-only
+capabilities, capsule v2, strict single-child Job query and ACK-before-resume.
+Unsupported cross-process IOCP design I3021 was removed before any target run;
+112 v1 files remain frozen. Pinned native build/format/Ruff, 74 synthetic
+negative vectors and actual local MSI-zero/non-SYSTEM/non-admin refusals pass.
+No remote or store mutation; genuine handoff/host retirement and REQ267 remain
+pending. See [observer evidence](windows-owner-installation.md#task302-msi-host-observer-build-and-local-refusals).

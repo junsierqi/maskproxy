@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T09:12:54+00:00",
+  "updated_at_utc": "2026-12-18T10:16:35+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1412-20261218090509",
-  "exploration_output_plan_revision": 1412,
-  "exploration_output_at_utc": "2026-12-18T09:05:09+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1418-20261218100805",
+  "exploration_output_plan_revision": 1418,
+  "exploration_output_at_utc": "2026-12-18T10:08:05+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1412-20261218090509",
-  "ready_task_output_plan_revision": 1412,
-  "ready_task_output_at_utc": "2026-12-18T09:05:09+00:00",
-  "current_focus": "MB4 existing REQ267 isolated SYSTEM initializer write uncertainty evidence",
-  "next_gate": "Scoped ordinary primitive writer lifetime/ownedcleanup passes; privilegedfault/recovery pending",
+  "ready_task_output_id": "continuous-hardening-r1418-20261218100805",
+  "ready_task_output_plan_revision": 1418,
+  "ready_task_output_at_utc": "2026-12-18T10:08:05+00:00",
+  "current_focus": "MB4 REQ267 genuine MSI host lifetime prerequisite",
+  "next_gate": "Source/build and actual local refusals pass; real target handoff/host retirement pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3621,6 +3621,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK302 genuine MSI host observer build",
+      "timestamp_utc": "2026-12-18T10:16:34+00:00",
+      "event_sequence": 5159,
+      "delivered": "Private readonly realMSI-gated host observer with corrected five-capability v2 source and pinned build/local refusals",
+      "verified": "source-only: unchanged59/history/112v1, minimum rights/realgate/ACK/sourceJob checks, pinned native W4WX format-Ruff ten commands0. fixture-only: actual invalidMSI0 DLL/noFS-child/knownfree, helper5/client740 EOF,74 synthetic negative vectors. Actualtarget host retirement not run.",
+      "next": "Commit/push302 then separately plan TASK303 fresh30.11 read-only trueMSI host observation using frozen v2 images and approved runtime. Implement native receiver admission and original Job query before ACK, preserve all original coordinators/process-thread-Job/pipe closure and guards, bounded unknown on any host timeout; review parent diagnostics before claim. No fixedstore mutations. Continue REQ267 faults/recovery/caller only after lifetime evidence.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5489,8 +5501,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1412,
-  "event_sequence": 5139,
+  "plan_revision": 1418,
+  "event_sequence": 5160,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9667,6 +9679,26 @@
           "REQ-267"
         ],
         "plan_revision": 1412
+      },
+      {
+        "timestamp_utc": "2026-12-18T09:36:32+00:00",
+        "event_sequence": 5141,
+        "role": "planner",
+        "evidence": "Planned TASK-302 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: nineprivateQA/two docs/buildonly/unchanged59-history; genuine originalMSIgate before readonlyhostobserver, no mockphase/store-SCMwrites. Plannedminimumreadcaps with actualtargetcontext, USER externalUI ACK before ownedhelperResume, no sharedhostkill/token grants/PIDadoption, private active1noKillJob. Stagedpinnedbuild/localactualMSI0-nonSYSrefusal/purecodecsyntheticnegative evidence, explicitactualremote303hand-off-lifetime stillunverified and fullfault-recovery-MB4 pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1415
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:08:04+00:00",
+        "event_sequence": 5149,
+        "role": "planner",
+        "evidence": "Planned revised TASK-302 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after I3021 authoritative API finding. Five readonlycapsule-v2 handles/process-thread-JobQUERY-pipe-host/no IOCP crossprocess; same128 ABI zero spare/rejectv1, strict original helperH/thread0+Jobtotal1-active0-limitTerm0-members0/EOF and sourceACK gates unchanged. Preservev1 source-build-local evidence/newv2receipt; buildonly/localMSI0-nonSYS/purecontextnegatives, no realtarget before303. No extra permissions/token/terminate grants or counter2 workaround, no product59 changes.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1418
       }
     ],
     "implementer": [
@@ -12932,6 +12964,16 @@
           "REQ-267"
         ],
         "plan_revision": 1412
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:16:32+00:00",
+        "event_sequence": 5156,
+        "role": "implementer",
+        "evidence": "Implemented TASK-302 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1418-20261218100805 PRE_EDIT_OK_ID continuous-hardening-preedit-r1418-20261218101336. Nine private QA/two docs only; product59 unchanged. Removed unsupported IOCP crossprocess transfer after I3021 before any target run;112 v1 files frozen. Capsulev2 five readonly capabilities/zero spare, real InstallerSession before outputs, exact receiver binding/ACK-before-resume and source 0/0 then1/1 Job accounting. Build/local-refusal evidence only; remote SYSTEM/MSI host retirement and fullREQ267 pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1418
       }
     ],
     "validator": [
@@ -15986,6 +16028,16 @@
           "REQ-267"
         ],
         "plan_revision": 1412
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:16:33+00:00",
+        "event_sequence": 5157,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-302 REQ-267 source-only: exact native59/frozen299-301/112v1 files, original InstallerSession 2CPP/package AST projection; no IOCP creation/duplication/target-local H use; source minimum rights/ACK before Resume/active1-noKill-noBreakaway/0-1 accounting. Pinned builder qa_task302_host_build.py ten commands0 EOF, W4WX staticCRT/format/Ruff, images152576-146944-164352/MSI167936 under262144, SDK build66/acceptedinspection50 knownclosed. fixture-only: original DLL load/3 invalidMSI0 returns1603 gate6 no FS/child then knownfree; helper14864exit5/client34936exit740 EOF noMSI/intent;74 negative and5 positive synthetic records not nativeSYSTEM proof. Actualtarget/transfer/cancel/host retirement unrun; postgate parent error diagnostic incomplete before future303. No store/recovery/fullMB4 claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1418
       }
     ],
     "reviewer": [
@@ -19030,6 +19082,16 @@
           "REQ-267"
         ],
         "plan_revision": 1412
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:16:33+00:00",
+        "event_sequence": 5158,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-302 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern genuine gate-before-output, five target-local read-onlycaps/no token-terminate-write grant, bound receiver and ACK-before-resume, unknown graph retention and sharedhost never killed. Obvious better alternative to unsupported crossprocess completionport is query-only original Job with unchanged total1-active0-term0-members0 plus originalprocess-thread/EOF; implemented v2 without counter2 workaround and froze112 v1 files. Actual10command build/localnegative74 models do not prove realMSI/SYSTEM transfer, cancellation or latency. Parent postgate error detail remains future diagnostic work. Approve source/build partial checkpoint only; actual303 then writefault/concurrency/recovery/caller/fullMB4 pending; product59 unchanged.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1418
       }
     ],
     "closer": []
@@ -19037,33 +19099,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5129,
+  "exploration_output_event_sequence": 5150,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5130,
+  "ready_task_output_event_sequence": 5151,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1350-20261217121232",
-      "timestamp_utc": "2026-12-17T12:12:32+00:00",
-      "plan_revision": 1350,
-      "event_sequence": 4868,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-282"
-      ],
-      "full_plan": false
-    },
-    {
-      "id": "continuous-hardening-r1353-20261218025529",
-      "timestamp_utc": "2026-12-18T02:55:29+00:00",
-      "plan_revision": 1353,
-      "event_sequence": 4882,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-283"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1356-20261218031641",
       "timestamp_utc": "2026-12-18T03:16:41+00:00",
@@ -19261,15 +19301,37 @@
         "TASK-301"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1415-20261218093634",
+      "timestamp_utc": "2026-12-18T09:36:34+00:00",
+      "plan_revision": 1415,
+      "event_sequence": 5143,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-302"
+      ],
+      "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1418-20261218100805",
+      "timestamp_utc": "2026-12-18T10:08:05+00:00",
+      "plan_revision": 1418,
+      "event_sequence": 5151,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-302"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-301",
-  "current_task_entered_at_utc": "2026-12-18T09:05:11+00:00",
-  "current_task_event_sequence": 5131,
-  "current_task_ready_output_id": "continuous-hardening-r1412-20261218090509",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-18T09:12:54+00:00",
-  "current_task_closure_event_sequence": 5139,
+  "current_task_id": "TASK-302",
+  "current_task_entered_at_utc": "2026-12-18T10:08:07+00:00",
+  "current_task_event_sequence": 5152,
+  "current_task_ready_output_id": "continuous-hardening-r1418-20261218100805",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-18T10:16:35+00:00",
+  "current_task_closure_event_sequence": 5160,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22320,24 +22382,40 @@
       "event_sequence": 5139,
       "entry_event_sequence": 5131,
       "ready_task_output_id": "continuous-hardening-r1412-20261218090509"
+    },
+    {
+      "task_id": "TASK-302",
+      "status": "partial",
+      "reason": "checkpoint TASK302 genuine MSI host observer build: Private readonly realMSI-gated host observer with corrected five-capability v2 source and pinned build/local refusals",
+      "next": "Commit/push302 then separately plan TASK303 fresh30.11 read-only trueMSI host observation using frozen v2 images and approved runtime. Implement native receiver admission and original Job query before ACK, preserve all original coordinators/process-thread-Job/pipe closure and guards, bounded unknown on any host timeout; review parent diagnostics before claim. No fixedstore mutations. Continue REQ267 faults/recovery/caller only after lifetime evidence.",
+      "timestamp_utc": "2026-12-18T10:16:35+00:00",
+      "event_sequence": 5160,
+      "entry_event_sequence": 5152,
+      "ready_task_output_id": "continuous-hardening-r1418-20261218100805"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1412-20261218090555",
-  "pre_edit_plan_revision": 1412,
-  "pre_edit_at_utc": "2026-12-18T09:05:55+00:00",
-  "pre_edit_event_sequence": 5134,
-  "pre_edit_task_id": "TASK-301",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1418-20261218101336",
+  "pre_edit_plan_revision": 1418,
+  "pre_edit_at_utc": "2026-12-18T10:13:36+00:00",
+  "pre_edit_event_sequence": 5155,
+  "pre_edit_task_id": "TASK-302",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task301-metadata-lifetime.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task301-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task301_metadata_lifetime.py",
+    ".idea-to-code/continuous-hardening/artifacts/task302-host-wire.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task302-host-parent.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task302-host-helper.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task302-host-client.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task302-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task302-host-package.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_build.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_codec.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1412-20261218090509",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1412-20261218090509",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1418-20261218100805",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1418-20261218100805",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32338,6 +32416,54 @@
       "plan_revision": 1412,
       "event_sequence": 5134,
       "at_utc": "2026-12-18T09:05:55+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1415-20261218093743",
+      "task_id": "TASK-302",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-wire.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-parent.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-helper.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-package.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_codec.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1415-20261218093634",
+      "exploration_output_id": "continuous-hardening-explore-r1415-20261218093634",
+      "visible_output_id": "continuous-hardening-visible-r1415-20261218093740",
+      "plan_revision": 1415,
+      "event_sequence": 5147,
+      "at_utc": "2026-12-18T09:37:43+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1418-20261218101336",
+      "task_id": "TASK-302",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-wire.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-parent.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-helper.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-package.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_codec.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1418-20261218100805",
+      "exploration_output_id": "continuous-hardening-explore-r1418-20261218100805",
+      "visible_output_id": "continuous-hardening-visible-r1418-20261218101333",
+      "plan_revision": 1418,
+      "event_sequence": 5155,
+      "at_utc": "2026-12-18T10:13:36+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -41851,6 +41977,52 @@
       "exploration_output_id": "continuous-hardening-explore-r1412-20261218090509",
       "event_sequence": 5133,
       "acquired_at_utc": "2026-12-18T09:05:54+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1415-20261218093742",
+      "owner": "agent",
+      "task_id": "TASK-302",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-wire.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-parent.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-helper.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-package.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_codec.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1415,
+      "ready_task_output_id": "continuous-hardening-r1415-20261218093634",
+      "exploration_output_id": "continuous-hardening-explore-r1415-20261218093634",
+      "event_sequence": 5146,
+      "acquired_at_utc": "2026-12-18T09:37:42+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1418-20261218101334",
+      "owner": "agent",
+      "task_id": "TASK-302",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-wire.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-parent.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-helper.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task302-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task302-host-package.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_codec.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task302_host_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1418,
+      "ready_task_output_id": "continuous-hardening-r1418-20261218100805",
+      "exploration_output_id": "continuous-hardening-explore-r1418-20261218100805",
+      "event_sequence": 5154,
+      "acquired_at_utc": "2026-12-18T10:13:34+00:00"
     }
   ],
   "delegation_records": [
@@ -45024,7 +45196,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1412-20261218090552",
+  "visible_output_id": "continuous-hardening-visible-r1418-20261218101333",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -49855,6 +50027,34 @@
       "at_utc": "2026-12-18T09:05:52+00:00",
       "assistant_body_sha256": "6c1351ce4f7058364d772eeceffd1071ebe4df52c743f8bdd7872fc98398df3b",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1415-20261218093740",
+      "task_id": "TASK-302",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1415-20261218093634",
+      "exploration_output_id": "continuous-hardening-explore-r1415-20261218093634",
+      "plan_revision": 1415,
+      "event_sequence": 5145,
+      "at_utc": "2026-12-18T09:37:40+00:00",
+      "assistant_body_sha256": "c2f3eb671e2a211df664c48fca1593737d375722def5263022c18dac94326640",
+      "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1418-20261218101333",
+      "task_id": "TASK-302",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1418-20261218100805",
+      "exploration_output_id": "continuous-hardening-explore-r1418-20261218100805",
+      "plan_revision": 1418,
+      "event_sequence": 5153,
+      "at_utc": "2026-12-18T10:13:33+00:00",
+      "assistant_body_sha256": "c2a8757378c13493a426ade34d1ae6dd55c28d35f12fe99242fcb8b8092dbef0",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -50162,9 +50362,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T09:04:51+00:00",
-  "master_backlog_plan_revision": 1412,
-  "master_backlog_event_sequence": 5127,
+  "master_backlog_synced_at_utc": "2026-12-18T10:08:02+00:00",
+  "master_backlog_plan_revision": 1418,
+  "master_backlog_event_sequence": 5148,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -54566,6 +54766,39 @@
         "REQ-267"
       ],
       "plan_revision": 1412
+    },
+    {
+      "timestamp_utc": "2026-12-18T09:36:26+00:00",
+      "id": "D-302-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "ExistingREQ267 genuine MSI fault-writer lifetime prerequisite; build-only readonly realMSI-host observer, not productfeature or fakeMSI phase. Nine privateQA/two docs, unchanged native59/SDK/old294-301; no remote execution/ProgramFiles/SCM/data/DPAPI/VPN mutation in302. Parent DLL uses exact original InstallerSession realdeferred scheduled/nonrollback/noncommit/primarySYSTEM/noThread gate before helper creation; immediate/commit and actualMSI0 reject beforeoutputs. NativeSYSTEM detached readonly helper inherits original currentMSIhost read-query/synchronize HANDLE and outputpipe, waits bounded5000ms for that originalhost tosignal, reports typed96byte actualwait/error/exit/time/ownquery-token closure/EOF, no state-store or services and neverkills/stops sharedhost. PrivateJob active1/noKill/noBreakaway/port-beforeassignment; originalhelper CreateProcessH pid-birth-image/token/membership checks beforeResume. ReceiverWorker context fixed128bytes from originalSDK stdin includes selfPIDbirth/approved285runtime FileID+SHA/publicnewRun; nativeadminClient writes exclusive flushed/pinned worker-intent, Parent verifies receiver liveH/birth/exactapprovedRuntime path-hash-ID/nativeUserSID, not PIDaspermission. A freshcompiledpublicrun/privatecohort pins helperhash/path and packagehash; no secrets/MSICAD extension. Parent duplicates only read-query/sync process-thread-host, Jobquery, portdequeue and piperead capabilities directly into verified receiver; no token/terminate/write/process-DUP grant to receiver. Versioned128byte capsule carries receiver/caller-host/helper identities and six receiver-localHvalues, never used/closed by Client or parent as localhandles. USER MsiRecord with explicitformat and externalUI/InternalUINONE: client forwards capsule, bounded originalstdin ACK after futureWorker read-only nativecapability admission; only IDOK resumes helper, then knownsource references retire by explicit ownershiphandoff (no DUPLICATE_CLOSE_SOURCE). Pre-resume failure may cancel only the fully verified original still-suspended ownedhelper, recordingforcedfailure/oncewait-close; unknown outputs retained, never kills sharedMSIhost or a PIDhint. Client exits after realMsi0/productUNKNOWN/UI-callback-package-intent knownclosure so MSIhost may retire; futureWorker remains to observe admittedoriginalhelper/host H/wholeJob/port/EOF, not savedPID reopen. Unobservedhost timeout is diagnosticpartial, never retirement;5000/30sec/frame8192-stream16384/image262144/context1MiB caps stay, no timeincrease. Build helper->SHA-boundparentDLL->SDKMSI->package-boundclient pinnedMSVC14.36 SDK22621 C++20 W4WX/staticCRT with actualsingleoriginalDLL load/threeinvalidMSI0gate-query/knownfree, actualnonSYS helper5/client740-or-prefix87 noMSI/noFS localnegatives, strictpurecodec synthetic/negative vectors explicitlyfixture-only. Build package is QA GUID/metadata not authorization, no RegisterProduct/Publish/files; actualremoteMSI/SYSTEM/transfer/hostlatency/cancellation remainunrun until separatelygated303 fresh30.11. Design chooses genuineMSI-host readonlyobservation instead publicphase-mocked initializerchild or uncertainstorewritebeforehostretirement; preserves fullREQ267 fault/concurrency/crash/recovery/caller/MB4 pending. Review/docs/roles/partialcheckpoint/commit/push then realreadonlyhost observation before writefault.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1412
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:07:57+00:00",
+      "id": "I-302-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Confirmed QA design defect I3021 discovered in source review before any realtarget: Microsoft DuplicateHandle and IOCompletionPorts docs explicitly say completion ports cannot be shared crossprocess; callmayreturnsuccess with unusable handle. Preserve compiled302v1/actuallocalnegative72vectors but do not execute it remotely or claimactualhandoff. Replace six-capability v1 with five-capability capsuleversion2: process/thread/read-only Job/pipe/originalhost; retain128-byte ABI with zero unused8byte slot, rejectoldversion/nonzero spare. Remove IOcompletionport creation/association/duplication altogether in this particular readonlyobserver; originalSDK controllerport remainsinitsownprocess. OriginalSyshelperJob staysunnamed/active1/noKill/noBreakaway/assignedbeforeResume; receiver obtainsQUERYonlyJobH. Source+receiver requirebefore0/suspended1/aftertotal1-active0-limitTerm0-members0 plus originalprocess-thread0/pipeEOF, so retirement/counter/assertion gates are unchanged, no expected2/untrackedpeers allowed. Unsupportednotificationmechanismremoved, not acceptinglooserlifetime. No SYS token/write/terminate/JobSET rights transferred. Future303 mustindependentlyqueryoriginalnative JobH beforeACK andafterretirement. Updatebuilderv2receiptname neveroverwritev1, freezeall121v1-source-build-capture provenance (actualcount computed), samecaps/budgets and localMSI0/nonSYS checks, actualMSI/SYStransferstillunrun. Primary references https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle and https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports .",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1415
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:16:31+00:00",
+      "id": "D-302-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK302 MSI host observer build and local refusals\n\nThis private QA prerequisite observes the lifetime of an original genuine MSI\nhost before an uncertain initializer write is attempted. It changes no product\nsource. The DLL uses the unchanged InstallerSession gate before any file or\nchild output. A proposed detached SYSTEM helper receives only an original host\nread/query/synchronize handle and an output pipe, with a bounded five-second\nwait. The native client must exit before the outer worker can establish host\nretirement. Actual remote invocation has not run in this task.\n\nSource review found I-302-1: the first design tried to duplicate an I/O completion\nport into another process. Microsoft explicitly says this is unsupported, even\nwhen DuplicateHandle appears to succeed; see\n[DuplicateHandle](https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle)\nand [I/O completion ports](https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports).\nAll 112 frozen v1 source/build/capture files remain unchanged. No target ran v1.\nVersion 2 removes this mechanism and transfers five read-only capabilities:\nprocess, thread, Job query, pipe read and original host query/synchronize.\nThe capsule remains 128 bytes, with version 2 and an eight-byte zero spare;\nold version and nonzero spare values are rejected.\n\nThe unnamed Job retains active-process limit 1 without kill-on-close or\nbreakaway. Source checks require initial total/active 0/0 and suspended 1/1,\nwith zero limit terminations and the exact original child membership. Future\nreceiver acceptance must independently query these native facts before ACK,\nthen observe original process/thread signaling, total 1/active 0/terminated 0,\nempty membership and pipe EOF. There is no expected-count-2 exception. The\noriginal SDK completion port stays within its creating process.\n\nThe sender verifies the live receiver's birth, approved Python path/hash/file\nidentity and native user SID before duplication. Target-local integers are\nnever used as local handles by the sender/client. No token, termination,\nwrite or Job-set capabilities are transferred. A bounded client USER-message\nACK must follow receiver admission before ResumeThread. Pre-resume failure\nmay cancel only the original fully verified, still-suspended owned helper;\nthe shared MSI host is never terminated. Unknown outputs/close results retain\ntheir graph. This cancellation and all actual cross-process handoff remain\nunrun. The current parent diagnostic does not expose every post-gate failure;\nreview this before real-target diagnostics are claimed complete.\n\nFresh build task302-native-2urcy5u8 passes ten original build/check commands,\nincluding pinned MSVC 14.36/SDK 22621, C++20/static CRT/W4WX, native format and\nRuff. Helper/DLL/client sizes are 152576/146944/164352 bytes; MSI is 167936,\nall below the unchanged 262144-byte cap. Package construction closes 66 SDK\nhandles; the accepted inspection closes 50. Missing-no-impersonate and\npublication variants are rejected. Package tables are the frozen TASK294 AST\nprojection with QA302 metadata, without RegisterProduct/Publish/file payloads.\nThe formatting-only failed stage task302-native-4v_mv89i is preserved.\n\nActual local DLL load calls three invalid MSI-zero exports: each returns 1603,\nwith observed gate errors 6/6/6 and zero file/child calls; the original DLL is\nfreed once successfully. Original helper PID14864 exits 5 and native client\nPID34936 exits 740, with observed output EOF; neither reaches MSI or intent\ncreation in this ordinary non-SYSTEM/non-admin environment. The five synthetic\npositive records and 74 wire/context negative vectors are fixture-only,\nincluding old version, spare, receiver binding and timeout-not-retirement.\nThey do not establish native SYSTEM or successful handoff.\n\nAll 59 product inputs and historical 299/300/301/v1 evidence remain byte-exact.\nNo remote host, Program Files, service, state store, DPAPI, VPN or SDK change.\nTime/frame/image/context limits are unchanged. This is a source/build checkpoint\nwith actual local refusal evidence, not real MSI-host retirement acceptance.\nNext gate a fresh read-only run on the already authorized Windows test host;\nkeep ACK/handoff/cancellation/host timing failures bounded and protected.\nREQ267 write/flush/earlier-close faults, concurrency/crash recovery, production\ncaller/activation/IPC and full MB4 remain open. Same-agent review only.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1418
     }
   ],
   "pending_plan_update_sections": [],
@@ -55103,8 +55336,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "3f78c75e3a3537d36a704c57ee2b2bbf93584867ffe8f2a3c633423c6b5e7bef",
-  "ready_task_output_plan_fingerprint": "3f78c75e3a3537d36a704c57ee2b2bbf93584867ffe8f2a3c633423c6b5e7bef",
+  "exploration_output_plan_fingerprint": "2f23b520576928bfcdf2072298dc0e83f8fe6719685abbaae98c280fe0c584e3",
+  "ready_task_output_plan_fingerprint": "2f23b520576928bfcdf2072298dc0e83f8fe6719685abbaae98c280fe0c584e3",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
