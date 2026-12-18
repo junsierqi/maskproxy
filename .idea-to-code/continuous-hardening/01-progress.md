@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 complete staging integration observation
-- Next gate: Ordinary directory primitive accepted; integrated stage cause and SCM proof pending
+- Current focus: MB4 REQ267 first State write uncertainty fixture build
+- Next gate: Genuine retained SCM lifetime prerequisite accepted; initializer faults/recovery/caller still pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-317 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after316 readonlyframe/precreation pass. Two privateQA/two docs/onefreshordinary t317-dir namespace/all59-316 fixed. Trace-only originalPrivateNew-CheckPrivate-WriteNew perAPI/securitydescriptor-Create-ACL-CreateNew-Write-Flush-Dispose; exactownerSYSTEM-userprotectedSD/profile-root-ancestry/exclusivity/noauthmanifest, inputsintentionallypreserved not productioncleanup. Source-model/nativePSparse/Ruff beforeoneactual31420s+5s originalchild/authcopy316/full305beforeafter orboundedUNKNOWN. No fakeSYSTEM/nativebuild-MSI-SCM-Statewrites/oldretry/limitrelaxation; exactcauseunproven. | REQ-267 |
-| Implementer | Implemented TASK-317 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1465-20261218125219 PRE_EDIT_OK_ID continuous-hardening-preedit-r1465-20261218125315. Two privateQA/two docs/trace-only originalfunctions/exactSD-SID-root guards/one freshordinarynamespace/77byte manifest. Local8namespace66trace33prefix/nativePSparse/Ruff; actual23204exit0EOF/3originalchildgraphs retired/all33APImarkers/full305beforeafter55 equal. Inputs intentionallypreserved, managedDispose notnativeClose receipt; no MSI-SCM-storewrites/all59-316 unchanged. | REQ-267 |
-| Validator | Validated command/path TASK-317 REQ-267 source-only: originalprimitive inverse/exactjoiningnewline/root-profile-SID-DACL/reparse/newnamespace/exclusivefile/manifestcommitment/frozen59-316/nativePSparse/Ruff. fixture-only:17540-33452-35744-5668exit0EOF/8namespace66stricttrace33prefix models. Actual23204exit0EOF14.936s/originalchildren26052-31156-15004exit0/3IOthreads-input-bothEOF knownclosed; directoryRPC0closed1.624s/all33SD-Create-ACL-FileWrite-Flush-Dispose-readback labels/3privatedirs77byteshash ba88eb3ff6ed7dac32a9f84441844295d9edb5182d2b1395e992ec3def8e61cc. Full305beforeafter/252inventory55 equal. No nativeClose status/SCM proof; originalstagecause unverified. | REQ-267 |
-| Reviewer | Reviewed TASK-317 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern trace-only originalordinaryfunctions retains exactprivateSD and rootguards; no fakeSYSTEM or productauth. Obvious better alternative to declaringAPIdefect or blindnative retry is fullscriptintegrationtrace: all33 originalprimitive calls actuallyreturn but oldintegratedstagecause remainsunknown. Newordinaryinputs intentionallyretained/no nativeCloseHandle or cleanup claim, alloriginallocalchildren/threads retired and full305beforeafter stable. All59-316 andoldUNKNOWN fixed; approve scopedordinaryprimitive only, SCM-Statefault-recovery/fullMB4 open. | REQ-267 |
+| Planner | Planned TASK-318 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. ThreeprivateQA/two docs/fresh315builder derivative/all59-317-SDK-native312observer fixed. CompletePS trace-only inverse from317+Guard/framemarkers, materializedphase_packet binds newPS hash; ephemeralconnectorauthcopy fixesI3151/314boundedbatch and primaryerror skip retained. Pinnedbuild/localnegative/pure74-19-87-62-35/auth-trace/PSparse/Ruff beforeoneactual trueMSI-SYSTEM livecreatorobserver-beforeACK/originalhost-client-helper-wholeJobs/onceSvcdelete-native1060absence/55pins/full305restore orboundedlatesttrace. No oldreuse/limitrelaxation/guessedtimeoutcause/Statewrite/fullREQ267 claim. | REQ-267 |
+| Implementer | Implemented TASK-318 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1468-20261218130253 PRE_EDIT_OK_ID continuous-hardening-preedit-r1468-20261218130346. ThreeprivateQA/two docs/freshbinding/authcopy/fullPS trace-only inverse/materializedphase hash/314boundedbatches, native59-312observer-313worker/all59-317 frozen. Actual27324exit0EOF/5RPC0closed/40stage labels/2boundedtransfergraphs0, genuineMSI1376MSI0/receiver3180/host2820natural0-109ms/helper1916strictJob1/5caps closed. Livecreator independentSvc ref beforeACK then originalhost-Jobs retirement/unchangedSD-SID-snapshot/Deleteonce/observerClose/1060firstpoll/SCMClose/55pins/full305equal. ScopedSCM only/Statefault-fullREQ267 open. | REQ-267 |
+| Validator | Validated command/path TASK-318 REQ-267 source-only: namedbuilder-controller/fullPSinverse/authcopy/newphasehash/frozen59-317/nativePSparse/Ruff. fixture-only:11pinnedbuildcommands/localDLL3MSI0-noSvc-knownfree/helper19180exit5-client25020exit740EOF/74wire19audit87context62SCM35events andauthhash models. Actual27324exit0EOF25.492s/5originalRPC0closed/40stage traces; originalboundedupload36352-download9460exit0/complete3IOthreads. Native1376MSI0/callback-UI-intent-package knownclose, receiver3180 livehost2820/helper1916 originalH birth-SYS admission, independentSvc0x30005/nativeSD96-fullSID32 beforeACK. ClientJobtotal2known2-active0-term0-member0, helperJob strict1 beforeafteractive0-term0-member0/pipeEOF-thread-process0/hostH0exit0-109ms/fivecaponceclose. SameSvc snapshot afterhost-Jobs/Delete24-Close25-native1060poll1event26-SCMClose27-before55pins.141events24071SHAa8d0437523af668345d4a8b88681864ccc6961c69161e3a5710888316cb8d24e/full305252inventory55equal. CreatorOSrundown notknownClose; no Statefault/fullMB4. | REQ-267 |
+| Reviewer | Reviewed TASK-318 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern fulltraces inverse byteexact/authcopy confirmed/newphaseglobals hash avoid oldalias; allcaps-ACL-genuineMSI-SYSTEM/helperJob1 preserved. Obvious better alternative to guessedAPI fix or unsafeStatefault is nowobserved realSCM originalcreator/independentliveobserver lifetime. ActualDelete-afterhost-wholeJobs/oncecloses/native1060absence/55pins/full305 agree acrossrawcapsule-helper-events-SD checks. OSrundown explicitlynot nativeknownClose, SDKknown2 distinctstricthelper1, no nameadoption/hostkill/oldreuse. Oldtimeoutcauseunverified/failures protected. Approve scoped genuineSCM prerequisite only; Statewrite-recovery-caller/fullREQ267-MB4 remainopen. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -30159,5 +30159,140 @@ SCM lifetime/Statefault/recovery/caller/fullREQ267/MB4 remain open.
 ### 2026-12-18T13:00:28+00:00 - checkpoint
 
 - Detail: TASK317 ordinary private staging primitive accepted: Trace-only original directory-security and manifest-write primitive with actual ordinary ownership evidence; verified: source-only: exactfunctions-SD-rootguards/frozen59-316/nativePSparse/Ruff; fixture-only:8namespace66trace33prefix. Actual23204exit0EOF/3childgraphs0/RPC0closed/all33APIreturns/3privatedirs77bytes manifest preserved/full30555-inventory beforeafter equal. No MSI-SCM/nativeClose receipt.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T13:02:45+00:00 - record-D
+
+- Detail: D-318-1: REQ267 one fresh trueMSI retainedSCM attempt with complete staging observability and confirmedauthcopy fix. Three privateQA/two docs/all59-317-SDK and312nativeparent-observer immutable. Fresh315builder metadata-only derivative/new compiledrun;315controller namedderivative passes ephemeralauthdictcopy to285 connector, retains314 boundedSFTP12paths-fivecaps, embeds317 trace-only PrivateNew-WriteNew and Guard/stage markers into otherwise byte-exact originalPS. Materialize originalphase_packet in newnamespace to bind tracedPS hash, add frame startup/header/body/JSON markers withoriginalcaps; frozen313nativeworker unchanged. No oldrunretry/timeout-ACL-counter relaxation/namecleanup/sharedhostkill. Sourceprojections/pinnednative11commands/localrefusals/74wire19audit87context62SCM35events/authconsumption/trace models/PSparse/Ruff reviewbeforeoneactual. Current305fullsnapshots55/service252 beforeafter and actualSYSTEM-MSI gate/livecreator observer-beforeACK/originalhost-helper-client-wholeJobs/fivecaps/serviceDeleteonce-observerClose-native1060absence-SCMClose/55pins required. Any failure preserves originalprimaryerror/latesttrace/rawboundeddiagnosis/unknown graph without retry. Only freshprivateinputs/test-onlydisabledneverstarted service, no State/PF/DPAPI/VPN writes. Managedstagingtrace not nativeClose receipt/oldtimeoutcause remainsunverified. Scopedresult/docs/roles/checkpoint/commit/push; fullREQ267-MB4 open.
+- Covers: REQ-267
+
+### 2026-12-18T13:02:50+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T13:02:51+00:00 - role-planner
+
+- Detail: Planned TASK-318 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. ThreeprivateQA/two docs/fresh315builder derivative/all59-317-SDK-native312observer fixed. CompletePS trace-only inverse from317+Guard/framemarkers, materializedphase_packet binds newPS hash; ephemeralconnectorauthcopy fixesI3151/314boundedbatch and primaryerror skip retained. Pinnedbuild/localnegative/pure74-19-87-62-35/auth-trace/PSparse/Ruff beforeoneactual trueMSI-SYSTEM livecreatorobserver-beforeACK/originalhost-client-helper-wholeJobs/onceSvcdelete-native1060absence/55pins/full305restore orboundedlatesttrace. No oldreuse/limitrelaxation/guessedtimeoutcause/Statewrite/fullREQ267 claim.
+- Covers: REQ-267
+
+### 2026-12-18T13:02:53+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1468-20261218130253
+
+### 2026-12-18T13:02:55+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-318; ready_output=continuous-hardening-r1468-20261218130253
+
+### 2026-12-18T13:03:43+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1468-20261218130343 for TASK-318
+
+### 2026-12-18T13:03:45+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1468-20261218130345: agent owns TASK-318
+
+### 2026-12-18T13:03:46+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1468-20261218130346 for TASK-318
+
+### 2026-12-18T13:11:46+00:00 - record-D
+
+- Detail: D-318-2: ## TASK318 genuine MSI retained SCM lifetime accepted
+
+Fresh f3e6f397727d pinned build passes11 commands, genuine local invalidMSI0
+refusals/known DLL free, helper19180exit5 and client25020exit740/outputEOF.
+Native59/SDK/312 parent-observer and313 worker remain exact. Controller fixes
+I3151 by copying owner auth into the consuming connector and retaining the
+owner only until final clear. Full preparation gets trace-only inserts with
+an exact byte inverse; materialized phase_packet binds the traced script's
+own hash instead of the old function's globals. No API/ACL/time/counter limit
+changes. Local29480/22004/28144/18016 plus wrapper28528 exit0/outputEOF:
+named projections/new hash/auth consumption/fullPS inverse,74 protocol19audit
+87context62SCMpolicy35service-event refusals, Ruff and nativePS parse.
+
+Actual original coordinator27324 exits0/outputEOF/empty stderr in25.492s.
+Five original preflight/stage/ready/run/post RPCs exit0/channelclosed. Full
+staging captures40 ordered guard/directory/ownership-file/manifest call labels,
+plus frame startup/header/body/JSON markers. New source changes establish
+observability and correct auth ownership; they do not establish the cause of
+old313/315 timeouts. All original failures and unknown command lifetimes remain
+preserved. Bounded transfer children36352 upload/2.040s and9460 download/1.807s
+exit0 with input/both EOF/three pipe-thread retirement; exact12 exclusive
+uploads/five evidence caps hold. Their localEOS is not a remoteSFTP EOS claim.
+
+Actual original native client1376 invokes genuine deferredSYSTEM/noThread MSI,
+returnsMSI0/one capsule/callbackerror0 and restores UI/callback with known
+intent/package closure; product state staysUNKNOWN. Receiver3180 binds original
+self birth/runtime identity. Source exclusively creates disabled never-started
+MaskProxyMsiReference312 under the real MSI gate and intentionally retains
+original creator/SCM refs in its heap graph until the original host exits.
+The worker acquires its distinct process-local0x30005 reference while original
+host2820 is live, checks pinned helper command/disabledLocalSystem/SIDtype1/
+stoppedPID0/actual96-byte protected SYSTEM/AdminSD and full32-byte serviceSID.
+Admission event11 precedes ACK12; no SC_HANDLE crosses the capsule or substitutes
+for the initializer's original borrowed creator reference.
+
+Original client SDKJob flags0/total2=known2/active0/terminated0/empty membership
+retires naturally. Separate helper1916 Job retains strict total1/active1 before
+ACK and total1/active0/terminated0/empty8-byte membership after original helper/
+thread exits0 and pipeEOF. Original hostH signals naturally/Wait0/error0/exit0
+in109ms. Receiver once-closes thread/process then pipe/host/Job; the fivecap
+closures precede service cleanup. The same held service snapshot is unchanged
+after original host and whole owned Jobs retire. Delete occurs once at event24,
+observer close once25, native OpenService absence1060 on first poll26, and
+SCM close once27. Original creator contexts were OS-rundown, not application
+known CloseServiceHandle; actual absence after the independent observer closes
+establishes this test's retained-context prerequisite without name-only adoption.
+
+All55 pins close only after native/service graph retirement.141events/24071bytes
+SHA256a8d0437523af668345d4a8b88681864ccc6961c69161e3a5710888316cb8d24e
+pass independent capture/event/SD review. Full305 native snapshots/252-service
+inventory are exactly equal beforeafter; protected55/privateACL/SID/key/root/
+fixednamespace checks hold and the temporary service is absent. Private staging
+inputs/evidence intentionally remain. No State/ProgramFiles/store/DPAPI/VPN
+mutation occurs, and no shared installer host is killed.
+
+This accepts the scoped real-MSI retained-SCM reference prerequisite. It does
+not accept first-State-write uncertainty, failed handoff/cancel, production
+initializer caller, recovery/concurrency/crash or fullREQ267/MB4. Next inspect
+the original initializer/storage source and311 ownership design, then build
+one first-State-write fault fixture with unchanged trueMSI/SYSTEM authority,
+original creator borrow, retained write_unknown graph, metadata-only external
+cleanup actor and original-host/wholeJob retirement before owned cleanup.
+Build/source/model review must precede separately gated actual fault execution.
+- Covers: REQ-267
+
+### 2026-12-18T13:11:47+00:00 - role-implementer
+
+- Detail: Implemented TASK-318 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1468-20261218130253 PRE_EDIT_OK_ID continuous-hardening-preedit-r1468-20261218130346. ThreeprivateQA/two docs/freshbinding/authcopy/fullPS trace-only inverse/materializedphase hash/314boundedbatches, native59-312observer-313worker/all59-317 frozen. Actual27324exit0EOF/5RPC0closed/40stage labels/2boundedtransfergraphs0, genuineMSI1376MSI0/receiver3180/host2820natural0-109ms/helper1916strictJob1/5caps closed. Livecreator independentSvc ref beforeACK then originalhost-Jobs retirement/unchangedSD-SID-snapshot/Deleteonce/observerClose/1060firstpoll/SCMClose/55pins/full305equal. ScopedSCM only/Statefault-fullREQ267 open.
+- Covers: REQ-267
+
+### 2026-12-18T13:11:48+00:00 - role-validator
+
+- Detail: Validated command/path TASK-318 REQ-267 source-only: namedbuilder-controller/fullPSinverse/authcopy/newphasehash/frozen59-317/nativePSparse/Ruff. fixture-only:11pinnedbuildcommands/localDLL3MSI0-noSvc-knownfree/helper19180exit5-client25020exit740EOF/74wire19audit87context62SCM35events andauthhash models. Actual27324exit0EOF25.492s/5originalRPC0closed/40stage traces; originalboundedupload36352-download9460exit0/complete3IOthreads. Native1376MSI0/callback-UI-intent-package knownclose, receiver3180 livehost2820/helper1916 originalH birth-SYS admission, independentSvc0x30005/nativeSD96-fullSID32 beforeACK. ClientJobtotal2known2-active0-term0-member0, helperJob strict1 beforeafteractive0-term0-member0/pipeEOF-thread-process0/hostH0exit0-109ms/fivecaponceclose. SameSvc snapshot afterhost-Jobs/Delete24-Close25-native1060poll1event26-SCMClose27-before55pins.141events24071SHAa8d0437523af668345d4a8b88681864ccc6961c69161e3a5710888316cb8d24e/full305252inventory55equal. CreatorOSrundown notknownClose; no Statefault/fullMB4.
+- Covers: REQ-267
+
+### 2026-12-18T13:11:48+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-318 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern fulltraces inverse byteexact/authcopy confirmed/newphaseglobals hash avoid oldalias; allcaps-ACL-genuineMSI-SYSTEM/helperJob1 preserved. Obvious better alternative to guessedAPI fix or unsafeStatefault is nowobserved realSCM originalcreator/independentliveobserver lifetime. ActualDelete-afterhost-wholeJobs/oncecloses/native1060absence/55pins/full305 agree acrossrawcapsule-helper-events-SD checks. OSrundown explicitlynot nativeknownClose, SDKknown2 distinctstricthelper1, no nameadoption/hostkill/oldreuse. Oldtimeoutcauseunverified/failures protected. Approve scoped genuineSCM prerequisite only; Statewrite-recovery-caller/fullREQ267-MB4 remainopen.
+- Covers: REQ-267
+
+## TASK318 genuine MSI retained SCM lifetime accepted (gate: pass)
+
+- Timestamp: 2026-12-18T13:11:49+00:00
+- Delivered: Actual original creator and independent service observer lifetime/owned deletion/native absence with complete staging and bounded transfer evidence
+- Verified: source-only: namedprojections/PSinverse/authcopy/newphasehash/frozen59-317/caps; fixture-only:11pinnedbuild/localnegative/74-19-87-62-35/Ruff-nativeparse. Actual27324exit0EOF/5RPC0closed/2transfergraphs0/trueMSI-SYS/nativehost0/helperJob1/independentSvc-livebeforeACK/host-wholeJobs-beforeDelete-Close-1060poll1-SCMClose/55pins/full30555-inventoryequal;141events24071 a8d04375...
+- Next: Commit/push318 then inspect current InstalledInitializer/storage_identity and311 originalownership design; plan/build one firstStatewrite fault fixture with realMSIgate and originalcreatorborrow retained. Test-only originalWriteFile delegatesonebyte thenFALSE31 on firstState commit, captures write_unknown/noRecord/no close retry, fullgraph retaineduntiloriginalhostEOS. Externalmetadata-only originalIDs-SDs admitted beforefault, separateSYSTEMcleanupactor waits originalwriterhostH/wholeownedJobs and ownedservice observer deletesonlyaftercreatorEOS. No publicmutablehandle or fakeSYSTEM; source/build/models first, separatelygated actualfault afterreview. All59-318/oldfailures protected/fullREQ267-MB4 open.
+- Covers: REQ-267
+
+### Verification - TASK318 genuine MSI retained SCM lifetime accepted (gate: pass)
+
+- Timestamp: 2026-12-18T13:11:49+00:00
+- Verified: source-only: namedprojections/PSinverse/authcopy/newphasehash/frozen59-317/caps; fixture-only:11pinnedbuild/localnegative/74-19-87-62-35/Ruff-nativeparse. Actual27324exit0EOF/5RPC0closed/2transfergraphs0/trueMSI-SYS/nativehost0/helperJob1/independentSvc-livebeforeACK/host-wholeJobs-beforeDelete-Close-1060poll1-SCMClose/55pins/full30555-inventoryequal;141events24071 a8d04375...
+- Covers: REQ-267
+
+### 2026-12-18T13:11:50+00:00 - checkpoint
+
+- Detail: TASK318 genuine MSI retained SCM lifetime accepted: Actual original creator and independent service observer lifetime/owned deletion/native absence with complete staging and bounded transfer evidence; verified: source-only: namedprojections/PSinverse/authcopy/newphasehash/frozen59-317/caps; fixture-only:11pinnedbuild/localnegative/74-19-87-62-35/Ruff-nativeparse. Actual27324exit0EOF/5RPC0closed/2transfergraphs0/trueMSI-SYS/nativehost0/helperJob1/independentSvc-livebeforeACK/host-wholeJobs-beforeDelete-Close-1060poll1-SCMClose/55pins/full30555-inventoryequal;141events24071 a8d04375...; gate: pass
 - Covers: REQ-267
 

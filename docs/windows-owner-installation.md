@@ -5314,3 +5314,68 @@ the complete original preparation-script path with trace-only instrumentation,
 fresh ordinary identity and preserved auth-copy ownership, before another native
 build. Keep original315/313 bindings nonreusable and their command EOSUNKNOWN.
 SCM lifetime/Statefault/recovery/caller/fullREQ267/MB4 remain open.
+
+
+## TASK318 genuine MSI retained SCM lifetime accepted
+
+Fresh f3e6f397727d pinned build passes11 commands, genuine local invalidMSI0
+refusals/known DLL free, helper19180exit5 and client25020exit740/outputEOF.
+Native59/SDK/312 parent-observer and313 worker remain exact. Controller fixes
+I3151 by copying owner auth into the consuming connector and retaining the
+owner only until final clear. Full preparation gets trace-only inserts with
+an exact byte inverse; materialized phase_packet binds the traced script's
+own hash instead of the old function's globals. No API/ACL/time/counter limit
+changes. Local29480/22004/28144/18016 plus wrapper28528 exit0/outputEOF:
+named projections/new hash/auth consumption/fullPS inverse,74 protocol19audit
+87context62SCMpolicy35service-event refusals, Ruff and nativePS parse.
+
+Actual original coordinator27324 exits0/outputEOF/empty stderr in25.492s.
+Five original preflight/stage/ready/run/post RPCs exit0/channelclosed. Full
+staging captures40 ordered guard/directory/ownership-file/manifest call labels,
+plus frame startup/header/body/JSON markers. New source changes establish
+observability and correct auth ownership; they do not establish the cause of
+old313/315 timeouts. All original failures and unknown command lifetimes remain
+preserved. Bounded transfer children36352 upload/2.040s and9460 download/1.807s
+exit0 with input/both EOF/three pipe-thread retirement; exact12 exclusive
+uploads/five evidence caps hold. Their localEOS is not a remoteSFTP EOS claim.
+
+Actual original native client1376 invokes genuine deferredSYSTEM/noThread MSI,
+returnsMSI0/one capsule/callbackerror0 and restores UI/callback with known
+intent/package closure; product state staysUNKNOWN. Receiver3180 binds original
+self birth/runtime identity. Source exclusively creates disabled never-started
+MaskProxyMsiReference312 under the real MSI gate and intentionally retains
+original creator/SCM refs in its heap graph until the original host exits.
+The worker acquires its distinct process-local0x30005 reference while original
+host2820 is live, checks pinned helper command/disabledLocalSystem/SIDtype1/
+stoppedPID0/actual96-byte protected SYSTEM/AdminSD and full32-byte serviceSID.
+Admission event11 precedes ACK12; no SC_HANDLE crosses the capsule or substitutes
+for the initializer's original borrowed creator reference.
+
+Original client SDKJob flags0/total2=known2/active0/terminated0/empty membership
+retires naturally. Separate helper1916 Job retains strict total1/active1 before
+ACK and total1/active0/terminated0/empty8-byte membership after original helper/
+thread exits0 and pipeEOF. Original hostH signals naturally/Wait0/error0/exit0
+in109ms. Receiver once-closes thread/process then pipe/host/Job; the fivecap
+closures precede service cleanup. The same held service snapshot is unchanged
+after original host and whole owned Jobs retire. Delete occurs once at event24,
+observer close once25, native OpenService absence1060 on first poll26, and
+SCM close once27. Original creator contexts were OS-rundown, not application
+known CloseServiceHandle; actual absence after the independent observer closes
+establishes this test's retained-context prerequisite without name-only adoption.
+
+All55 pins close only after native/service graph retirement.141events/24071bytes
+SHA256a8d0437523af668345d4a8b88681864ccc6961c69161e3a5710888316cb8d24e
+pass independent capture/event/SD review. Full305 native snapshots/252-service
+inventory are exactly equal beforeafter; protected55/privateACL/SID/key/root/
+fixednamespace checks hold and the temporary service is absent. Private staging
+inputs/evidence intentionally remain. No State/ProgramFiles/store/DPAPI/VPN
+mutation occurs, and no shared installer host is killed.
+
+This accepts the scoped real-MSI retained-SCM reference prerequisite. It does
+not accept first-State-write uncertainty, failed handoff/cancel, production
+initializer caller, recovery/concurrency/crash or fullREQ267/MB4. Next inspect
+the original initializer/storage source and311 ownership design, then build
+one first-State-write fault fixture with unchanged trueMSI/SYSTEM authority,
+original creator borrow, retained write_unknown graph, metadata-only external
+cleanup actor and original-host/wholeJob retirement before owned cleanup.
+Build/source/model review must precede separately gated actual fault execution.

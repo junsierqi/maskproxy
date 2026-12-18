@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T13:00:28+00:00",
+  "updated_at_utc": "2026-12-18T13:11:50+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1465-20261218125219",
-  "exploration_output_plan_revision": 1465,
-  "exploration_output_at_utc": "2026-12-18T12:52:19+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1468-20261218130253",
+  "exploration_output_plan_revision": 1468,
+  "exploration_output_at_utc": "2026-12-18T13:02:53+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1465-20261218125219",
-  "ready_task_output_plan_revision": 1465,
-  "ready_task_output_at_utc": "2026-12-18T12:52:19+00:00",
-  "current_focus": "MB4 REQ267 complete staging integration observation",
-  "next_gate": "Ordinary directory primitive accepted; integrated stage cause and SCM proof pending",
+  "ready_task_output_id": "continuous-hardening-r1468-20261218130253",
+  "ready_task_output_plan_revision": 1468,
+  "ready_task_output_at_utc": "2026-12-18T13:02:53+00:00",
+  "current_focus": "MB4 REQ267 first State write uncertainty fixture build",
+  "next_gate": "Genuine retained SCM lifetime prerequisite accepted; initializer faults/recovery/caller still pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3813,6 +3813,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK318 genuine MSI retained SCM lifetime accepted",
+      "timestamp_utc": "2026-12-18T13:11:49+00:00",
+      "event_sequence": 5369,
+      "delivered": "Actual original creator and independent service observer lifetime/owned deletion/native absence with complete staging and bounded transfer evidence",
+      "verified": "source-only: namedprojections/PSinverse/authcopy/newphasehash/frozen59-317/caps; fixture-only:11pinnedbuild/localnegative/74-19-87-62-35/Ruff-nativeparse. Actual27324exit0EOF/5RPC0closed/2transfergraphs0/trueMSI-SYS/nativehost0/helperJob1/independentSvc-livebeforeACK/host-wholeJobs-beforeDelete-Close-1060poll1-SCMClose/55pins/full30555-inventoryequal;141events24071 a8d04375...",
+      "next": "Commit/push318 then inspect current InstalledInitializer/storage_identity and311 originalownership design; plan/build one firstStatewrite fault fixture with realMSIgate and originalcreatorborrow retained. Test-only originalWriteFile delegatesonebyte thenFALSE31 on firstState commit, captures write_unknown/noRecord/no close retry, fullgraph retaineduntiloriginalhostEOS. Externalmetadata-only originalIDs-SDs admitted beforefault, separateSYSTEMcleanupactor waits originalwriterhostH/wholeownedJobs and ownedservice observer deletesonlyaftercreatorEOS. No publicmutablehandle or fakeSYSTEM; source/build/models first, separatelygated actualfault afterreview. All59-318/oldfailures protected/fullREQ267-MB4 open.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5681,8 +5693,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1465,
-  "event_sequence": 5357,
+  "plan_revision": 1468,
+  "event_sequence": 5370,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -10029,6 +10041,16 @@
           "REQ-267"
         ],
         "plan_revision": 1465
+      },
+      {
+        "timestamp_utc": "2026-12-18T13:02:51+00:00",
+        "event_sequence": 5359,
+        "role": "planner",
+        "evidence": "Planned TASK-318 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. ThreeprivateQA/two docs/fresh315builder derivative/all59-317-SDK-native312observer fixed. CompletePS trace-only inverse from317+Guard/framemarkers, materializedphase_packet binds newPS hash; ephemeralconnectorauthcopy fixesI3151/314boundedbatch and primaryerror skip retained. Pinnedbuild/localnegative/pure74-19-87-62-35/auth-trace/PSparse/Ruff beforeoneactual trueMSI-SYSTEM livecreatorobserver-beforeACK/originalhost-client-helper-wholeJobs/onceSvcdelete-native1060absence/55pins/full305restore orboundedlatesttrace. No oldreuse/limitrelaxation/guessedtimeoutcause/Statewrite/fullREQ267 claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1468
       }
     ],
     "implementer": [
@@ -13454,6 +13476,16 @@
           "REQ-267"
         ],
         "plan_revision": 1465
+      },
+      {
+        "timestamp_utc": "2026-12-18T13:11:47+00:00",
+        "event_sequence": 5366,
+        "role": "implementer",
+        "evidence": "Implemented TASK-318 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1468-20261218130253 PRE_EDIT_OK_ID continuous-hardening-preedit-r1468-20261218130346. ThreeprivateQA/two docs/freshbinding/authcopy/fullPS trace-only inverse/materializedphase hash/314boundedbatches, native59-312observer-313worker/all59-317 frozen. Actual27324exit0EOF/5RPC0closed/40stage labels/2boundedtransfergraphs0, genuineMSI1376MSI0/receiver3180/host2820natural0-109ms/helper1916strictJob1/5caps closed. Livecreator independentSvc ref beforeACK then originalhost-Jobs retirement/unchangedSD-SID-snapshot/Deleteonce/observerClose/1060firstpoll/SCMClose/55pins/full305equal. ScopedSCM only/Statefault-fullREQ267 open.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1468
       }
     ],
     "validator": [
@@ -16668,6 +16700,16 @@
           "REQ-267"
         ],
         "plan_revision": 1465
+      },
+      {
+        "timestamp_utc": "2026-12-18T13:11:48+00:00",
+        "event_sequence": 5367,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-318 REQ-267 source-only: namedbuilder-controller/fullPSinverse/authcopy/newphasehash/frozen59-317/nativePSparse/Ruff. fixture-only:11pinnedbuildcommands/localDLL3MSI0-noSvc-knownfree/helper19180exit5-client25020exit740EOF/74wire19audit87context62SCM35events andauthhash models. Actual27324exit0EOF25.492s/5originalRPC0closed/40stage traces; originalboundedupload36352-download9460exit0/complete3IOthreads. Native1376MSI0/callback-UI-intent-package knownclose, receiver3180 livehost2820/helper1916 originalH birth-SYS admission, independentSvc0x30005/nativeSD96-fullSID32 beforeACK. ClientJobtotal2known2-active0-term0-member0, helperJob strict1 beforeafteractive0-term0-member0/pipeEOF-thread-process0/hostH0exit0-109ms/fivecaponceclose. SameSvc snapshot afterhost-Jobs/Delete24-Close25-native1060poll1event26-SCMClose27-before55pins.141events24071SHAa8d0437523af668345d4a8b88681864ccc6961c69161e3a5710888316cb8d24e/full305252inventory55equal. CreatorOSrundown notknownClose; no Statefault/fullMB4.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1468
       }
     ],
     "reviewer": [
@@ -19872,6 +19914,16 @@
           "REQ-267"
         ],
         "plan_revision": 1465
+      },
+      {
+        "timestamp_utc": "2026-12-18T13:11:48+00:00",
+        "event_sequence": 5368,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-318 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern fulltraces inverse byteexact/authcopy confirmed/newphaseglobals hash avoid oldalias; allcaps-ACL-genuineMSI-SYSTEM/helperJob1 preserved. Obvious better alternative to guessedAPI fix or unsafeStatefault is nowobserved realSCM originalcreator/independentliveobserver lifetime. ActualDelete-afterhost-wholeJobs/oncecloses/native1060absence/55pins/full305 agree acrossrawcapsule-helper-events-SD checks. OSrundown explicitlynot nativeknownClose, SDKknown2 distinctstricthelper1, no nameadoption/hostkill/oldreuse. Oldtimeoutcauseunverified/failures protected. Approve scoped genuineSCM prerequisite only; Statewrite-recovery-caller/fullREQ267-MB4 remainopen.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1468
       }
     ],
     "closer": []
@@ -19879,22 +19931,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5347,
+  "exploration_output_event_sequence": 5360,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5348,
+  "ready_task_output_event_sequence": 5361,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1406-20261218083531",
-      "timestamp_utc": "2026-12-18T08:35:31+00:00",
-      "plan_revision": 1406,
-      "event_sequence": 5104,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-299"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1409-20261218085217",
       "timestamp_utc": "2026-12-18T08:52:17+00:00",
@@ -20103,15 +20144,26 @@
         "TASK-317"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1468-20261218130253",
+      "timestamp_utc": "2026-12-18T13:02:53+00:00",
+      "plan_revision": 1468,
+      "event_sequence": 5361,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-318"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-317",
-  "current_task_entered_at_utc": "2026-12-18T12:52:21+00:00",
-  "current_task_event_sequence": 5349,
-  "current_task_ready_output_id": "continuous-hardening-r1465-20261218125219",
+  "current_task_id": "TASK-318",
+  "current_task_entered_at_utc": "2026-12-18T13:02:55+00:00",
+  "current_task_event_sequence": 5362,
+  "current_task_ready_output_id": "continuous-hardening-r1468-20261218130253",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-18T13:00:28+00:00",
-  "current_task_closure_event_sequence": 5357,
+  "current_task_closed_at_utc": "2026-12-18T13:11:50+00:00",
+  "current_task_closure_event_sequence": 5370,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -23322,23 +23374,34 @@
       "event_sequence": 5357,
       "entry_event_sequence": 5349,
       "ready_task_output_id": "continuous-hardening-r1465-20261218125219"
+    },
+    {
+      "task_id": "TASK-318",
+      "status": "verified",
+      "reason": "checkpoint TASK318 genuine MSI retained SCM lifetime accepted: Actual original creator and independent service observer lifetime/owned deletion/native absence with complete staging and bounded transfer evidence",
+      "next": "Commit/push318 then inspect current InstalledInitializer/storage_identity and311 originalownership design; plan/build one firstStatewrite fault fixture with realMSIgate and originalcreatorborrow retained. Test-only originalWriteFile delegatesonebyte thenFALSE31 on firstState commit, captures write_unknown/noRecord/no close retry, fullgraph retaineduntiloriginalhostEOS. Externalmetadata-only originalIDs-SDs admitted beforefault, separateSYSTEMcleanupactor waits originalwriterhostH/wholeownedJobs and ownedservice observer deletesonlyaftercreatorEOS. No publicmutablehandle or fakeSYSTEM; source/build/models first, separatelygated actualfault afterreview. All59-318/oldfailures protected/fullREQ267-MB4 open.",
+      "timestamp_utc": "2026-12-18T13:11:50+00:00",
+      "event_sequence": 5370,
+      "entry_event_sequence": 5362,
+      "ready_task_output_id": "continuous-hardening-r1468-20261218130253"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1465-20261218125315",
-  "pre_edit_plan_revision": 1465,
-  "pre_edit_at_utc": "2026-12-18T12:53:15+00:00",
-  "pre_edit_event_sequence": 5352,
-  "pre_edit_task_id": "TASK-317",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1468-20261218130346",
+  "pre_edit_plan_revision": 1468,
+  "pre_edit_at_utc": "2026-12-18T13:03:46+00:00",
+  "pre_edit_event_sequence": 5365,
+  "pre_edit_task_id": "TASK-318",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task317_directory_probe.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task317_directory_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_build.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_lifetime.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1465-20261218125219",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1465-20261218125219",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1468-20261218130253",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1468-20261218130253",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -33643,6 +33706,24 @@
       "plan_revision": 1465,
       "event_sequence": 5352,
       "at_utc": "2026-12-18T12:53:15+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1468-20261218130346",
+      "task_id": "TASK-318",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_lifetime.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1468-20261218130253",
+      "exploration_output_id": "continuous-hardening-explore-r1468-20261218130253",
+      "visible_output_id": "continuous-hardening-visible-r1468-20261218130343",
+      "plan_revision": 1468,
+      "event_sequence": 5365,
+      "at_utc": "2026-12-18T13:03:46+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -43443,6 +43524,23 @@
       "exploration_output_id": "continuous-hardening-explore-r1465-20261218125219",
       "event_sequence": 5351,
       "acquired_at_utc": "2026-12-18T12:53:14+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1468-20261218130345",
+      "owner": "agent",
+      "task_id": "TASK-318",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_lifetime.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task318_scm_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1468,
+      "ready_task_output_id": "continuous-hardening-r1468-20261218130253",
+      "exploration_output_id": "continuous-hardening-explore-r1468-20261218130253",
+      "event_sequence": 5364,
+      "acquired_at_utc": "2026-12-18T13:03:45+00:00"
     }
   ],
   "delegation_records": [
@@ -46616,7 +46714,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1465-20261218125313",
+  "visible_output_id": "continuous-hardening-visible-r1468-20261218130343",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -51685,6 +51783,20 @@
       "at_utc": "2026-12-18T12:53:13+00:00",
       "assistant_body_sha256": "3b70e4e02198288f72586d19456ca9e52dedc0dcab5110f13d90b269465277ac",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1468-20261218130343",
+      "task_id": "TASK-318",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1468-20261218130253",
+      "exploration_output_id": "continuous-hardening-explore-r1468-20261218130253",
+      "plan_revision": 1468,
+      "event_sequence": 5363,
+      "at_utc": "2026-12-18T13:03:43+00:00",
+      "assistant_body_sha256": "a345620af0830de945935fec94ae5e6cbe8e96b419faf5af5810a3f459c58ba0",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -51992,9 +52104,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T12:52:16+00:00",
-  "master_backlog_plan_revision": 1465,
-  "master_backlog_event_sequence": 5345,
+  "master_backlog_synced_at_utc": "2026-12-18T13:02:50+00:00",
+  "master_backlog_plan_revision": 1468,
+  "master_backlog_event_sequence": 5358,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -56869,6 +56981,28 @@
         "REQ-267"
       ],
       "plan_revision": 1465
+    },
+    {
+      "timestamp_utc": "2026-12-18T13:02:45+00:00",
+      "id": "D-318-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ267 one fresh trueMSI retainedSCM attempt with complete staging observability and confirmedauthcopy fix. Three privateQA/two docs/all59-317-SDK and312nativeparent-observer immutable. Fresh315builder metadata-only derivative/new compiledrun;315controller namedderivative passes ephemeralauthdictcopy to285 connector, retains314 boundedSFTP12paths-fivecaps, embeds317 trace-only PrivateNew-WriteNew and Guard/stage markers into otherwise byte-exact originalPS. Materialize originalphase_packet in newnamespace to bind tracedPS hash, add frame startup/header/body/JSON markers withoriginalcaps; frozen313nativeworker unchanged. No oldrunretry/timeout-ACL-counter relaxation/namecleanup/sharedhostkill. Sourceprojections/pinnednative11commands/localrefusals/74wire19audit87context62SCM35events/authconsumption/trace models/PSparse/Ruff reviewbeforeoneactual. Current305fullsnapshots55/service252 beforeafter and actualSYSTEM-MSI gate/livecreator observer-beforeACK/originalhost-helper-client-wholeJobs/fivecaps/serviceDeleteonce-observerClose-native1060absence-SCMClose/55pins required. Any failure preserves originalprimaryerror/latesttrace/rawboundeddiagnosis/unknown graph without retry. Only freshprivateinputs/test-onlydisabledneverstarted service, no State/PF/DPAPI/VPN writes. Managedstagingtrace not nativeClose receipt/oldtimeoutcause remainsunverified. Scopedresult/docs/roles/checkpoint/commit/push; fullREQ267-MB4 open.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1465
+    },
+    {
+      "timestamp_utc": "2026-12-18T13:11:46+00:00",
+      "id": "D-318-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK318 genuine MSI retained SCM lifetime accepted\n\nFresh f3e6f397727d pinned build passes11 commands, genuine local invalidMSI0\nrefusals/known DLL free, helper19180exit5 and client25020exit740/outputEOF.\nNative59/SDK/312 parent-observer and313 worker remain exact. Controller fixes\nI3151 by copying owner auth into the consuming connector and retaining the\nowner only until final clear. Full preparation gets trace-only inserts with\nan exact byte inverse; materialized phase_packet binds the traced script's\nown hash instead of the old function's globals. No API/ACL/time/counter limit\nchanges. Local29480/22004/28144/18016 plus wrapper28528 exit0/outputEOF:\nnamed projections/new hash/auth consumption/fullPS inverse,74 protocol19audit\n87context62SCMpolicy35service-event refusals, Ruff and nativePS parse.\n\nActual original coordinator27324 exits0/outputEOF/empty stderr in25.492s.\nFive original preflight/stage/ready/run/post RPCs exit0/channelclosed. Full\nstaging captures40 ordered guard/directory/ownership-file/manifest call labels,\nplus frame startup/header/body/JSON markers. New source changes establish\nobservability and correct auth ownership; they do not establish the cause of\nold313/315 timeouts. All original failures and unknown command lifetimes remain\npreserved. Bounded transfer children36352 upload/2.040s and9460 download/1.807s\nexit0 with input/both EOF/three pipe-thread retirement; exact12 exclusive\nuploads/five evidence caps hold. Their localEOS is not a remoteSFTP EOS claim.\n\nActual original native client1376 invokes genuine deferredSYSTEM/noThread MSI,\nreturnsMSI0/one capsule/callbackerror0 and restores UI/callback with known\nintent/package closure; product state staysUNKNOWN. Receiver3180 binds original\nself birth/runtime identity. Source exclusively creates disabled never-started\nMaskProxyMsiReference312 under the real MSI gate and intentionally retains\noriginal creator/SCM refs in its heap graph until the original host exits.\nThe worker acquires its distinct process-local0x30005 reference while original\nhost2820 is live, checks pinned helper command/disabledLocalSystem/SIDtype1/\nstoppedPID0/actual96-byte protected SYSTEM/AdminSD and full32-byte serviceSID.\nAdmission event11 precedes ACK12; no SC_HANDLE crosses the capsule or substitutes\nfor the initializer's original borrowed creator reference.\n\nOriginal client SDKJob flags0/total2=known2/active0/terminated0/empty membership\nretires naturally. Separate helper1916 Job retains strict total1/active1 before\nACK and total1/active0/terminated0/empty8-byte membership after original helper/\nthread exits0 and pipeEOF. Original hostH signals naturally/Wait0/error0/exit0\nin109ms. Receiver once-closes thread/process then pipe/host/Job; the fivecap\nclosures precede service cleanup. The same held service snapshot is unchanged\nafter original host and whole owned Jobs retire. Delete occurs once at event24,\nobserver close once25, native OpenService absence1060 on first poll26, and\nSCM close once27. Original creator contexts were OS-rundown, not application\nknown CloseServiceHandle; actual absence after the independent observer closes\nestablishes this test's retained-context prerequisite without name-only adoption.\n\nAll55 pins close only after native/service graph retirement.141events/24071bytes\nSHA256a8d0437523af668345d4a8b88681864ccc6961c69161e3a5710888316cb8d24e\npass independent capture/event/SD review. Full305 native snapshots/252-service\ninventory are exactly equal beforeafter; protected55/privateACL/SID/key/root/\nfixednamespace checks hold and the temporary service is absent. Private staging\ninputs/evidence intentionally remain. No State/ProgramFiles/store/DPAPI/VPN\nmutation occurs, and no shared installer host is killed.\n\nThis accepts the scoped real-MSI retained-SCM reference prerequisite. It does\nnot accept first-State-write uncertainty, failed handoff/cancel, production\ninitializer caller, recovery/concurrency/crash or fullREQ267/MB4. Next inspect\nthe original initializer/storage source and311 ownership design, then build\none first-State-write fault fixture with unchanged trueMSI/SYSTEM authority,\noriginal creator borrow, retained write_unknown graph, metadata-only external\ncleanup actor and original-host/wholeJob retirement before owned cleanup.\nBuild/source/model review must precede separately gated actual fault execution.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1468
     }
   ],
   "pending_plan_update_sections": [],
@@ -57406,8 +57540,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "c73cc11e3d04bfec6503ae6931a288725b015509e4c471062b2ad4d047d441c8",
-  "ready_task_output_plan_fingerprint": "c73cc11e3d04bfec6503ae6931a288725b015509e4c471062b2ad4d047d441c8",
+  "exploration_output_plan_fingerprint": "ef8fc81ea96c95389b7200b76d6565b881cd8dc7e5497902e002906d48294f87",
+  "ready_task_output_plan_fingerprint": "ef8fc81ea96c95389b7200b76d6565b881cd8dc7e5497902e002906d48294f87",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
