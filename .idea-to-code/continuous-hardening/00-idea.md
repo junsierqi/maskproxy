@@ -1278408,6 +1278408,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278460,29 +1278461,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: ExistingREQ267 unexpected native acquisition output lacks parent-specific durable evidence after297closefault passes.
+- Trigger: REQ267 future initialized-store fault cleanup needs originalmetadata references across writer retirement; state share0 admission must be observed.
 - Constraints:
-  - Two test TUs/two docs only; product/CMake unchanged, no remote or unknown cleanup.
+  - Three privateQA/two docs only, no product or remote/fixednamespace changes.
 - Planned Scope:
-  - Required Now: Test-only original token allocation followed by false acquisition report, parent uncertainty/no retries/live originalhandle before process exit.
-  - Deferred: Initialized-store write/flush/earlyclose faults, realMSI faults/concurrency/crash/recovery/caller/fullMB4.
-  - What READY Will Cover: One final unexpected-output case in existing native test, actual originalHANDLE live/read-only observation and all20 tests.
+  - Required Now: Ordinary local isolatedchild/native noKillJob/temp originalprimitives, separate readonlymetadata pins and known afterwriter cleanup.
+  - Deferred: ActualSYS/MSI initializer faults, initialized-store write/flush/earlyclose/crash/recovery/caller/fullMB4.
+  - What READY Will Cover: Build and one bounded actual local kernel sharing/lifetime experiment or recordedfailed/UNKNOWN scope.
 - Options Considered:
-  - Test only pure boolean models or close unexpected native output to hide uncertainty.
-  - Delegate real original token acquisition then report failure preserving output in isolated test process.
+  - Assume share0 blocks all opens or relax product sharing for convenient cleanup.
+  - Observe actual metadata-only ShareALL refs while real primitive creator lives, then original child/Job retirement before identity-bound cleanup.
 - Decision:
-  - Chosen option: Real native allocation with explicit test-only contradictory status injection.
-  - Decision reason: Tests parent propagation and lifetime retention without altering production APIs or pretending MSI/SYSTEM acceptance.
-  - Rejected options: FakeHANDLE integers as ownership evidence, closing/adopting unknown output, production hooks and remote writes.
-  - Unverified items: New compiled threecase process/counters/terminal liveHANDLE retention until exit.
+  - Chosen option: Local actual kernel admission/lifetime experiment using unchanged primitives.
+  - Decision reason: Resolves necessary fixture cleanup design without remote contamination or product weakening.
+  - Rejected options: DuplicateHandle with originalshare0 as substitute separateFileObject, closingunknown writer, sharedMSIhost killing, guessed platform semantics.
+  - Unverified items: Actual metadata-only admission and deletion refusal while child live, exact originalJob retirement and cleanup receipts.
   - Decision adequacy:
-    - Alternatives checked: Read installer_session.cpp opened-error nonnull guard and installed_initializer.cpp unknown close barrier;297actual native close fixture.
-    - Why selected path is better under current constraints: Minimal durable regression with genuine token object and explicit fixture status, no new native writer authority.
-    - Not-proven-optimal boundary: No actual native API bug or full lifecycle recovery claim.
+    - Alternatives checked: Read storage_create.cpp share0, storage_root.cpp ShareRW, storage_object.cpp nativeIDs and289 metadata/removal ordering.
+    - Why selected path is better under current constraints: Real ordinary local filesystem proves boundedmechanics before attempting privileged uncertainty.
+    - Not-proven-optimal boundary: No fullsecurity/actualSYS/MSI/fault/recovery claim.
 - Verification Plan:
-  - source-only: Exact two test changes, original57 other native/CMake/product and294-297history intact,format/linkreview/index535.
-  - fixture-only: Original process native token output/liveHandle before-after no retries, threecase native test unskipped/all20CTest observed exit/EOF.
-- Required User Input: none.
+  - source-only: unchangednative59/history, product3CPP link/onlynewQA, format/build/caps/pure wire negative vectors.
+  - fixture-only: Real originalchild in noKillJob/live metadata/refused dataDelete, natural child-thread-wholeJob exit before owned ID cleanup/EOF receipts.
+- Required User Input: none; local private fixture only.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279820,6 +1279821,8 @@ Existing REQ267/I2951 confirmed QA CRT emitter fix and fresh complete MSI execut
 Existing MB4 REQ267 missing durable local issuer-close uncertainty regression after normal realMSI296 passed. No confirmed product defect/newfeature. Add two committed native test-only TUs and one CMake test target; product implementation unchanged. Test-only TU includes exact installer_session.cpp after three named API macros: MsiGetPropertyW/MsiGetMode are explicit public-phase fixtures, CloseHandle delegates actual original token Close once then reports FALSE/ERROR_GEN_FAILURE in selected case. Windows headers preincluded, no production compile flags/source change. Actual OpenThreadToken/OpenProcessToken/GetTokenInformation/SID evaluation remain native: nonSYSTEM principal must refuse ACCESS_DENIED before all FS/SCM; never simulate SYSTEM or count fixture as realMSI. Real independent token observation establishes nonSYSTEM/no thread token, closes original control once; SYSTEM environment skip77 before fixture, explicitly CTest skip, no relaxedassertion. Test normal issuer-close control and delegated-success-reported-failure case on two complete heap owners retained through exit. Compare exact noFS/SCM/image/crypto/writes statistics, one installer query, business refusal5, recordabsent. Normal closes twice idempotently with issuerclosedtokens1; uncertain parent native_unknown/closedFalse/closeerror13/no write_unknown/issuerclosedtokens0, exact one original delegated native close, no reentry/retry or additional hook calls on repeatedclose/reentry; borrowed fakeSCM never reached or closed. No real object remains opened by injection after delegated success, stale uncertainty fields not retried. This verifies last issuer dependency propagation only, not initialized-store write/flush/earlier close retention, actualMSI fault/crash/concurrency/recovery/productioncaller/fullMB4. Freeze all current57 source inputs and old294-296 private sources/builds/proofs; CMake only test addition, original56 nonCMake byteexact. New native59 snapshot, pinned MSVC14.36 SDK22621 C++20 W4WX/staticCRT all20 CTests with original1314 skips disclosed and newtest actual pass required locally. Review exact test-only linker substitution by object/link log and no production usage; scope docs/ledger/checkpoint/commit/push then next remainingREQ267.
 
 Existing MB4 REQ267 unexpected native acquisition output propagation; no confirmed product defect/new feature. Extend only the two committed297 test TUs and two docs, CMake/product implementation unchanged. Add one test-only OpenProcessToken substitution: delegate actual native allocation once, then for selected final case report FALSE/ERROR_GEN_FAILURE while preserving its non-null original token output. Existing explicit public MSIphase fixture remains mock-only; real thread/nonSYSTEM identity control and original normal/closefault cases remain native. New case must refuse31 before FS/SCM/image/crypto, set parent native_unknown true/write_unknown false/notclosed/recordabsent, issuerclose0 and closeerrorMAXDWORD, reject repeatedclose/reentry with zero closehookcalls and exactlyone property/three mode queries/one native token allocation. Observe original newly returned HANDLE read-only via GetHandleInformation before and after repeatedclose; never reopen by PID/name, close/adopt/retry unknown output, or reset fault state after final case. Complete owners and original handle remain referenced through original test process exit; finite CTest wait/EOF/exit demonstrates process lifetime ends and OS handles retire, not application knownclose. Existing normal and delegated-close-false cases retain their assertions. New three-case test must pass unskipped on actual nonSYSTEM, actualSYSTEM skip77 unchanged. Freeze old native59 baseline/native297 snapshot and294-296 privatecaptures; only two test sources change, original57 other native inputs/CMake/product behavior unchanged, tracker535. Pinned W4WX/staticCRT/all20 CTests/new3case output plus format/sourceprojection/linkreview/frozenhistory/index535. No remote write, actualMSI fault/initialized-store write-flush-earlier close/crash recovery/productioncaller/fullMB4 claim. Review/checkpoint/commit/push then next existingREQ267 obligations.
+
+ExistingREQ267 fault cleanup lifetime feasibility, no product defect/newfeature. Three privateQA/two docs only; no product/CMake/native59 changes, no remote invocation or ProgramFiles/fixedhost writes. Build small native local Windows x64 probe using unchanged StorageObject/StorageRoot/StorageCreate three productCPPs and exact59 snapshot, pinnedMSVC14.36 SDK22621 C++20 W4WX staticCRT. Fresh nonSYSTEM private temp parent only, original Nt parent handle/actualSD; owned suspended child via originalCreateProcess/H pid-birth/image/native token query, explicit inheritedHANDLElist and no-kill/active1 Job assigned beforeResume. Child calls real create_storage_owner_directory under temp originalparent then real create_storage_state share0, writes/flushesabc, captures actualIDs, retains creator handles/graph until bounded ack and natural process exit. Public fixedwire IDs/stats only no nonce/credentials; parent parses exact bytes and compares originalchild identity. While child live original parent opens separate metadata-only READ_ATTRIBUTES|READ_CONTROL|SYNCHRONIZE with SHARE_ALL relative original parent/owner; actualequalIDs/type/nonreparse/link1/SD native checks; dataRead and DELETE attempts must be native sharing refusals with no returnedhandle. Do not assume share0 blocks attributes; actualprobe determines; fail preserves originaloutputs and no fallback/rights-sharing relaxation. Parent holds separate metadata refs across childoriginalH exit0/thread exit0 and wholeoriginalJob raw flagsActiveProcessLimit1/noKILL/account total1-active0-terminated0/membership0. Then open DELETE through originalheldparents, compare with live metadataIDs and actualSD, setdispositiononce/closeknown/absence, state then owner then tempfixture root, alloriginalH/SD/pipe/attribute/Job/imagepins closeknown. No cleanup before originalwriterretirement; original knownlocalprocess completion is not crash recovery/realSYS/MSIauthority. Child ack/parent polling finite3-5secs, testcoordinator observes full15-30sec bound/originalEOF/exit; no TerminateProcess/Job calls or savedPID adoption. MetadataShareALL retains a separateFileObject, not DuplicateHandle of creator share0. Review source/nativeformat/proofparser negativevectors/caps/frozenhistory/actual rawlocalreceipt, docs/checkpoint/commit/push. Outcome source/localexperiment only; actualSYS initializer write-flush-earlyclose/realMSIfault/concurrency/crash/recovery/productioncaller/fullMB4 pending.
 ## Implementation Plan
 
 
@@ -1340339,3 +1340342,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact two-test delta,unchanged57/CMake/format/link/history/index535.
 - fixture-only: Real original token allocation/statusfault/liveHANDLE/no retry and originaltestprocess exit,all20CTest.
+
+### TASK-299: Verify metadata pins across original writer retirement
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task299-metadata-lifetime.cpp
+- .idea-to-code/continuous-hardening/artifacts/task299-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/qa_task299_metadata_lifetime.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- ExistingREQ267 fault cleanup lifetime feasibility, no product defect/newfeature. Three privateQA/two docs only; no product/CMake/native59 changes, no remote invocation or ProgramFiles/fixedhost writes. Build small native local Windows x64 probe using unchanged StorageObject/StorageRoot/StorageCreate three productCPPs and exact59 snapshot, pinnedMSVC14.36 SDK22621 C++20 W4WX staticCRT. Fresh nonSYSTEM private temp parent only, original Nt parent handle/actualSD; owned suspended child via originalCreateProcess/H pid-birth/image/native token query, explicit inheritedHANDLElist and no-kill/active1 Job assigned beforeResume. Child calls real create_storage_owner_directory under temp originalparent then real create_storage_state share0, writes/flushesabc, captures actualIDs, retains creator handles/graph until bounded ack and natural process exit. Public fixedwire IDs/stats only no nonce/credentials; parent parses exact bytes and compares originalchild identity. While child live original parent opens separate metadata-only READ_ATTRIBUTES|READ_CONTROL|SYNCHRONIZE with SHARE_ALL relative original parent/owner; actualequalIDs/type/nonreparse/link1/SD native checks; dataRead and DELETE attempts must be native sharing refusals with no returnedhandle. Do not assume share0 blocks attributes; actualprobe determines; fail preserves originaloutputs and no fallback/rights-sharing relaxation. Parent holds separate metadata refs across childoriginalH exit0/thread exit0 and wholeoriginalJob raw flagsActiveProcessLimit1/noKILL/account total1-active0-terminated0/membership0. Then open DELETE through originalheldparents, compare with live metadataIDs and actualSD, setdispositiononce/closeknown/absence, state then owner then tempfixture root, alloriginalH/SD/pipe/attribute/Job/imagepins closeknown. No cleanup before originalwriterretirement; original knownlocalprocess completion is not crash recovery/realSYS/MSIauthority. Child ack/parent polling finite3-5secs, testcoordinator observes full15-30sec bound/originalEOF/exit; no TerminateProcess/Job calls or savedPID adoption. MetadataShareALL retains a separateFileObject, not DuplicateHandle of creator share0. Review source/nativeformat/proofparser negativevectors/caps/frozenhistory/actual rawlocalreceipt, docs/checkpoint/commit/push. Outcome source/localexperiment only; actualSYS initializer write-flush-earlyclose/realMSIfault/concurrency/crash/recovery/productioncaller/fullMB4 pending.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected source pattern storage_create.cpp NtCreateFile share0,storage_root.cpp ownerdirectoryShareRW,storage_object.cpp IDobservations and task289 metadata cleanup ordering.
+- Assumption Handling: Test actual metadataShareALL/native0 or preservefail; no guessed semantics, no share or assertion relaxation.
+- Scope Boundary: Verify three private QA/two docs only/native59 unchanged, fresh ordinary tempdir no remote/System ProgramFiles mutation.
+- Real Path / Mock Policy: Test real native primitive objects/CreateProcess/originalH/Job/accounting/SD/sharing, no boolean or fake PID fixtures as actual proof.
+- Regression Surface: Test pinned nativebuild-W4WX/format/caps/wire negatives plus one actual local child-lifetime experiment with original receipts and cleanup order.
+- Security/Safety Notes: Verify bounded noKill original Job and child retirement before identitybound delete, no unknown cleanup/retry/savedPID adoption, all original refs observed.
+- Shortcut Risk Check: Verify metadata is separate nativeFileObject with attributes-only access/shareALL, dataDELETE refuses while writerlive, not an altered creator or mock sharing result.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to assuming sharing or relaxing product policy is real bounded local probe; conclusions limited to ordinary local kernel mechanics.
+Done Criteria:
+- Unchanged59/history, exact newfixture build/wire models and actual originalchild-Job-retirement/metadata/IDcleanup receipts or preservedpartialfail; docs/checkpoint/commit/push; no fullMSI/fault/recovery claim.
+Planned Verification:
+- source-only: frozen59/history/3CPP/buildformat/caps/wire parser negatives.
+- fixture-only: ordinary actual native sharing/pid-birth/child-thread-wholeJob/knownowned cleanup/EOF.

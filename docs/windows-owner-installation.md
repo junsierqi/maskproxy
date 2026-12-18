@@ -4221,3 +4221,62 @@ faults/concurrency/crash recovery, production caller/package trust/activation/
 IPC/CLI/VPN or full MB4. Source fixtures are not substituted for those remaining
 acceptance obligations. Same-agent review. The existing documented
 `installed_initializer_fault` CTest command now runs all three local cases.
+
+
+## TASK299 partial metadata lifetime experiment
+
+A local ordinary-user probe links only unchanged StorageRoot/StorageObject/
+StorageCreate primitives from current native59. A fresh private directory lies
+under its new local build, not Program Files or a remote host. Its original
+suspended child is assigned an active1/no-kill Job before resume, with explicit
+three-handle inheritance and original image/token/PID/birth checks. Child uses
+real owner-directory and share0 State creation, writes/flushesabc and retains
+creator handles through natural process exit. No SYSTEM/MSI identity is faked.
+
+First build3cat9xlp refuses C4324 due explicit alignment padding. A naturally
+aligned uintptr_t array preserves4096-byte attribute storage without disabling
+W4WX. Next built probez29aiqxw returns1 but has only generic native diagnostics;
+original Python coordinator records native PID30408/exit1/output EOF. Local
+owned-812bd2786b74 remains protected with missing original-child/Job receipts.
+Do not infer retirement or cleanup from elapsed time, saved PID or absence.
+
+Added source-location and original-HANDLE-only bounded failure diagnostics,
+preserving old sources/images/captures and never reusing the old scope. Fresh
+w4utohkc native build succeeds; original parent25404 exits1/output EOF in3.13s.
+Failure is line359 in the archived executed source: the combined guard checks
+TotalProcesses1/TotalTerminatedProcesses0 and membership consistency. Actual
+raw field values were not saved before the assertion. We cannot identify which
+clause failed, claim a specific counter value, change1 to2, drop limits or claim
+whole-Job retirement. Last Win32 error87 is stale diagnostic state, not a proven
+cause. SDK counters or another previously accepted fixture do not fill this gap.
+
+The original execution reached and passed live child PID16744/birth checks,
+metadata-only SHARE_ALL opens for owner/state, actual original IDs and two
+native SD observations/frees. Data-read and DELETE requests both return exact
+STATUS_SHARING_VIOLATION with no handle. The child then acknowledges and original
+process/thread exit0/once-close checks succeed before the failing Job guard.
+Thus separate metadata-only FileObjects can be held while this real share0
+creator lives. That is bounded local sharing evidence, not full lifetime or
+cleanup acceptance. Both metadata pins have0 explicit closes and dispositions0;
+whole Job remains UNKNOWN and owned-5b04dbd48494 is protected. No old context
+is adopted, deleted or reused; no termination API or remote operation occurs.
+
+Protocol negative-vector replay is NOT executed: native failure correctly stops
+before positive-frame decoding. Lint/native formatting/pinned compilation pass;
+full normal local lifetime/Job/cleanup acceptance does not. All59 product inputs
+and old294-298 evidence remain unchanged. Original active tests have exited or
+have bounded recorded UNKNOWN; no PID-based process takeover is authorized.
+
+Next use a new scope with completion-port association before any process joins,
+record complete raw flags/accounting/membership and native notification IDs
+before assertions, then derive known-process counts from actual owned Job
+observations. Keep active1/no-kill policy and strict retirement/cleanup gates;
+limit/unknown events must remain failures. Numeric notification IDs are not
+permission to reopen or control a process. No further privileged initializer
+fault run until this diagnostic gap is resolved.
+
+Microsoft documents cumulative associations and limit-related accounting;
+those semantics do not identify this run's missing raw values. See
+[JOBOBJECT_BASIC_ACCOUNTING_INFORMATION](https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_accounting_information).
+Actual SYSTEM/MSI write/flush/early-close/concurrency/crash/recovery, production
+caller and full MB4 remain pending. Same-agent review; partial checkpoint only.

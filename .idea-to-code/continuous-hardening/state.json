@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T08:28:12+00:00",
+  "updated_at_utc": "2026-12-18T08:50:09+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1403-20261218082324",
-  "exploration_output_plan_revision": 1403,
-  "exploration_output_at_utc": "2026-12-18T08:23:24+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1406-20261218083531",
+  "exploration_output_plan_revision": 1406,
+  "exploration_output_at_utc": "2026-12-18T08:35:31+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1403-20261218082324",
-  "ready_task_output_plan_revision": 1403,
-  "ready_task_output_at_utc": "2026-12-18T08:23:24+00:00",
-  "current_focus": "MB4 existing REQ267 initialized-store fault lifetime and recovery",
-  "next_gate": "Scoped unexpected issuer-output regression passes; initialized-store and actualMSI fault/recovery remain pending",
+  "ready_task_output_id": "continuous-hardening-r1406-20261218083531",
+  "ready_task_output_plan_revision": 1406,
+  "ready_task_output_at_utc": "2026-12-18T08:35:31+00:00",
+  "current_focus": "MB4 REQ267 original Job accounting trace before initialized-store fault fixtures",
+  "next_gate": "Partial: metadata sharing observed but whole Job/cleanup UNKNOWN; raw diagnostic gap unresolved",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3585,6 +3585,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK299 partial metadata lifetime experiment",
+      "timestamp_utc": "2026-12-18T08:50:08+00:00",
+      "event_sequence": 5112,
+      "delivered": "Local actual metadata share admission/refusals and original child progress; Job guard failure/unknown cleanup and missing rawdiagnostics preserved",
+      "verified": "source-only: pinnedbuild/Ruff/nativeformat/native59/history. fixture-only: actualmetadataShareALL/share0/dataDelete sharingrefusals/nativeID-SD/originalchild-thread0 checks reached; originalparents1EOF, combinedJobguardFAIL/rawfieldsunknown/pins0explicit/dispositions0, twooldlocalscopesprotected. Wiremodels notrun; nofullJob/cleanup/System/MSI acceptance.",
+      "next": "Commit/push299partial then plan newsource/privatecohort with completionport associated BEFORE process assignment, complete native raw flags-accounting-membership and notification trace beforeassertions, derive knownassociation counts onlyfromactualJob evidence. Preserve active1/noKill/strict child-H/wholeJob/pin cleanup gates; no1to2guess or limit relaxation, no oldscope cleanup/adoption/reuse. Keep59 current/productbytes. ActualSYS/MSI initializer writeflush-earlierclose/concurrency/crashrecovery/productioncaller/fullMB4 pending.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5453,8 +5465,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1403,
-  "event_sequence": 5100,
+  "plan_revision": 1406,
+  "event_sequence": 5113,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9601,6 +9613,16 @@
           "REQ-267"
         ],
         "plan_revision": 1403
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:35:29+00:00",
+        "event_sequence": 5102,
+        "role": "planner",
+        "evidence": "Planned TASK-299 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates: ExistingREQ267 fault cleanup lifetime feasibility, no product defect/newfeature. Three privateQA/two docs only; no product/CMake/native59 changes, no remote invocation or ProgramFiles/fixedhost writes. Build small native local Windows x64 probe using unchanged StorageObject/StorageRoot/StorageCreate three productCPPs and exact59 snapshot, pinnedMSVC14.36 SDK22621 C++20 W4WX staticCRT. Fresh nonSYSTEM private temp parent only, original Nt parent handle/actualSD; owned suspended child via originalCreateProcess/H pid-birth/image/native token query, explicit inheritedHANDLElist and no-kill/active1 Job assigned beforeResume. Child calls real create_storage_owner_directory under temp originalparent then real create_storage_state share0, writes/flushesabc, captures actualIDs, retains creator handles/graph until bounded ack and natural process exit. Public fixedwire IDs/stats only no nonce/credentials; parent parses exact bytes and compares originalchild identity. While child live original parent opens separate metadata-only READ_ATTRIBUTES|READ_CONTROL|SYNCHRONIZE with SHARE_ALL relative original parent/owner; actualequalIDs/type/nonreparse/link1/SD native checks; dataRead and DELETE attempts must be native sharing refusals with no returnedhandle. Do not assume share0 blocks attributes; actualprobe determines; fail preserves originaloutputs and no fallback/rights-sharing relaxation. Parent holds separate metadata refs across childoriginalH exit0/thread exit0 and wholeoriginalJob raw flagsActiveProcessLimit1/noKILL/account total1-active0-terminated0/membership0. Then open DELETE through originalheldparents, compare with live metadataIDs and actualSD, setdispositiononce/closeknown/absence, state then owner then tempfixture root, alloriginalH/SD/pipe/attribute/Job/imagepins closeknown. No cleanup before originalwriterretirement; original knownlocalprocess completion is not crash recovery/realSYS/MSIauthority. Child ack/parent polling finite3-5secs, testcoordinator observes full15-30sec bound/originalEOF/exit; no TerminateProcess/Job calls or savedPID adoption. MetadataShareALL retains a separateFileObject, not DuplicateHandle of creator share0. Review source/nativeformat/proofparser negativevectors/caps/frozenhistory/actual rawlocalreceipt, docs/checkpoint/commit/push. Outcome source/localexperiment only; actualSYS initializer write-flush-earlyclose/realMSIfault/concurrency/crash/recovery/productioncaller/fullMB4 pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1406
       }
     ],
     "implementer": [
@@ -12836,6 +12858,16 @@
           "REQ-267"
         ],
         "plan_revision": 1403
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:50:06+00:00",
+        "event_sequence": 5109,
+        "role": "implementer",
+        "evidence": "Implemented TASK-299 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1406-20261218083531 PRE_EDIT_OK_ID continuous-hardening-preedit-r1406-20261218083623. Three privateQA/two docs, unchanged native3primitiveCPP/current59. Original owned suspended localchild/noKillactive1Job/tempstore/metadata ShareALL and actualSD-ID sharing-refusal experiment. Firstalignment C4324 fixed naturallyaligned4096storage; originalz29genericnative1/noOriginalJob receipts preserved, w4additionalfailurediagnostics reachescombinedJobguard withactualrawfieldsmissing. Originalparent1EOF/knownchild-thread0sourceprogress, metadata0explicitcloses/dispositions0/wholeJobUNKNOWN remainpartial, no rawresultrewrite. No targetremote/productionmutation, wiremodels notrun. Newtrace scope next.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1406
       }
     ],
     "validator": [
@@ -15860,6 +15892,16 @@
           "REQ-267"
         ],
         "plan_revision": 1403
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:50:06+00:00",
+        "event_sequence": 5110,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-299 REQ-267 source-only: native59/frozenhistory unchanged, pinnedMSVC14.36 SDK22621 W4WX compile/Ruff/nativeformat; old C4324 compilefail exactpreserved correcteduintptr_tarray no warningrelaxation. fixture-only: z29originalnativeparent30408exit1EOF withgenericdiagnostic/childJobUNKNOWN. w4original25404exit1EOF/sourceLine359 combinedguard, nativeoriginalchildPID16744/birth/header/live metadata opens0 and ID/SD, dataread/deleteSTATUS_SHARING_VIOLATION, originalchild-thread0 oncecloses reached beforefailure. Actual rawaccount-members missing; cannotprove whichguardfailed or wholeJobretired; pins0explicit/dispositions0, oldscopeprotected. Wiremodels notexecuted and fullprobeFAIL, no fakecleanup/forcedtermination/PIDadoption/actualSYS-MSI acceptance.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1406
       }
     ],
     "reviewer": [
@@ -18874,6 +18916,16 @@
           "REQ-267"
         ],
         "plan_revision": 1403
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:50:07+00:00",
+        "event_sequence": 5111,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-299 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to dropping limits or guessing cumulative2 is preassignmentJobcompletionport plus rawaccount-members capture beforeassertions in freshscope. Local metadataShareALL versus share0 creator works beforechildexit, but combinedguard/rawomission prevents fullJob/cleanup acceptance. Genericfirstfailure and diagnosedsecondfailure preserved; sourcecontrolflow originalH checks are limitedprogress evidence, not substituted unknown wholeJob proof. Current59/old294-298 unchanged; no realSYS/MSI/caller/recovery claim, no adoption/deletion of failedlocal resources. Approve only partial recordedfailure checkpoint, next scoped diagnostictrace.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1406
       }
     ],
     "closer": []
@@ -18881,22 +18933,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5090,
+  "exploration_output_event_sequence": 5103,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5091,
+  "ready_task_output_event_sequence": 5104,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1339-20261217092820",
-      "timestamp_utc": "2026-12-17T09:28:20+00:00",
-      "plan_revision": 1339,
-      "event_sequence": 4826,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-279"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1343-20261217094645",
       "timestamp_utc": "2026-12-17T09:46:45+00:00",
@@ -19105,15 +19146,26 @@
         "TASK-298"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1406-20261218083531",
+      "timestamp_utc": "2026-12-18T08:35:31+00:00",
+      "plan_revision": 1406,
+      "event_sequence": 5104,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-299"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-298",
-  "current_task_entered_at_utc": "2026-12-18T08:23:26+00:00",
-  "current_task_event_sequence": 5092,
-  "current_task_ready_output_id": "continuous-hardening-r1403-20261218082324",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-18T08:28:12+00:00",
-  "current_task_closure_event_sequence": 5100,
+  "current_task_id": "TASK-299",
+  "current_task_entered_at_utc": "2026-12-18T08:35:33+00:00",
+  "current_task_event_sequence": 5105,
+  "current_task_ready_output_id": "continuous-hardening-r1406-20261218083531",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-18T08:50:09+00:00",
+  "current_task_closure_event_sequence": 5113,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22134,23 +22186,34 @@
       "event_sequence": 5100,
       "entry_event_sequence": 5092,
       "ready_task_output_id": "continuous-hardening-r1403-20261218082324"
+    },
+    {
+      "task_id": "TASK-299",
+      "status": "partial",
+      "reason": "checkpoint TASK299 partial metadata lifetime experiment: Local actual metadata share admission/refusals and original child progress; Job guard failure/unknown cleanup and missing rawdiagnostics preserved",
+      "next": "Commit/push299partial then plan newsource/privatecohort with completionport associated BEFORE process assignment, complete native raw flags-accounting-membership and notification trace beforeassertions, derive knownassociation counts onlyfromactualJob evidence. Preserve active1/noKill/strict child-H/wholeJob/pin cleanup gates; no1to2guess or limit relaxation, no oldscope cleanup/adoption/reuse. Keep59 current/productbytes. ActualSYS/MSI initializer writeflush-earlierclose/concurrency/crashrecovery/productioncaller/fullMB4 pending.",
+      "timestamp_utc": "2026-12-18T08:50:09+00:00",
+      "event_sequence": 5113,
+      "entry_event_sequence": 5105,
+      "ready_task_output_id": "continuous-hardening-r1406-20261218083531"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1403-20261218082409",
-  "pre_edit_plan_revision": 1403,
-  "pre_edit_at_utc": "2026-12-18T08:24:09+00:00",
-  "pre_edit_event_sequence": 5095,
-  "pre_edit_task_id": "TASK-298",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1406-20261218083623",
+  "pre_edit_plan_revision": 1406,
+  "pre_edit_at_utc": "2026-12-18T08:36:23+00:00",
+  "pre_edit_event_sequence": 5108,
+  "pre_edit_task_id": "TASK-299",
   "pre_edit_files": [
-    "clients/desktop/windows_service/installer_session_fault_fixture.cpp",
-    "clients/desktop/windows_service/installed_initializer_fault_test.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task299-metadata-lifetime.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task299-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task299_metadata_lifetime.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1403-20261218082324",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1403-20261218082324",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1406-20261218083531",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1406-20261218083531",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32097,6 +32160,24 @@
       "plan_revision": 1403,
       "event_sequence": 5095,
       "at_utc": "2026-12-18T08:24:09+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1406-20261218083623",
+      "task_id": "TASK-299",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task299-metadata-lifetime.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task299-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task299_metadata_lifetime.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1406-20261218083531",
+      "exploration_output_id": "continuous-hardening-explore-r1406-20261218083531",
+      "visible_output_id": "continuous-hardening-visible-r1406-20261218083620",
+      "plan_revision": 1406,
+      "event_sequence": 5108,
+      "at_utc": "2026-12-18T08:36:23+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -41559,6 +41640,23 @@
       "exploration_output_id": "continuous-hardening-explore-r1403-20261218082324",
       "event_sequence": 5094,
       "acquired_at_utc": "2026-12-18T08:24:08+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1406-20261218083622",
+      "owner": "agent",
+      "task_id": "TASK-299",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task299-metadata-lifetime.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task299-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task299_metadata_lifetime.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1406,
+      "ready_task_output_id": "continuous-hardening-r1406-20261218083531",
+      "exploration_output_id": "continuous-hardening-explore-r1406-20261218083531",
+      "event_sequence": 5107,
+      "acquired_at_utc": "2026-12-18T08:36:22+00:00"
     }
   ],
   "delegation_records": [
@@ -44732,7 +44830,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1403-20261218082407",
+  "visible_output_id": "continuous-hardening-visible-r1406-20261218083620",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -49521,6 +49619,20 @@
       "at_utc": "2026-12-18T08:24:07+00:00",
       "assistant_body_sha256": "c2357ef90e55307b336c5b0b02addc1b9c92254d6e6e945aee4517d09a459644",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1406-20261218083620",
+      "task_id": "TASK-299",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1406-20261218083531",
+      "exploration_output_id": "continuous-hardening-explore-r1406-20261218083531",
+      "plan_revision": 1406,
+      "event_sequence": 5106,
+      "at_utc": "2026-12-18T08:36:20+00:00",
+      "assistant_body_sha256": "543a56d0b97d44e2ed75071ecf0caf66ddc6c1c7958ffbbdf605aa082bd3d471",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -49828,9 +49940,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T08:23:21+00:00",
-  "master_backlog_plan_revision": 1403,
-  "master_backlog_event_sequence": 5088,
+  "master_backlog_synced_at_utc": "2026-12-18T08:35:28+00:00",
+  "master_backlog_plan_revision": 1406,
+  "master_backlog_event_sequence": 5101,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -54155,6 +54267,39 @@
         "REQ-267"
       ],
       "plan_revision": 1403
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:35:23+00:00",
+      "id": "D-299-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "ExistingREQ267 fault cleanup lifetime feasibility, no product defect/newfeature. Three privateQA/two docs only; no product/CMake/native59 changes, no remote invocation or ProgramFiles/fixedhost writes. Build small native local Windows x64 probe using unchanged StorageObject/StorageRoot/StorageCreate three productCPPs and exact59 snapshot, pinnedMSVC14.36 SDK22621 C++20 W4WX staticCRT. Fresh nonSYSTEM private temp parent only, original Nt parent handle/actualSD; owned suspended child via originalCreateProcess/H pid-birth/image/native token query, explicit inheritedHANDLElist and no-kill/active1 Job assigned beforeResume. Child calls real create_storage_owner_directory under temp originalparent then real create_storage_state share0, writes/flushesabc, captures actualIDs, retains creator handles/graph until bounded ack and natural process exit. Public fixedwire IDs/stats only no nonce/credentials; parent parses exact bytes and compares originalchild identity. While child live original parent opens separate metadata-only READ_ATTRIBUTES|READ_CONTROL|SYNCHRONIZE with SHARE_ALL relative original parent/owner; actualequalIDs/type/nonreparse/link1/SD native checks; dataRead and DELETE attempts must be native sharing refusals with no returnedhandle. Do not assume share0 blocks attributes; actualprobe determines; fail preserves originaloutputs and no fallback/rights-sharing relaxation. Parent holds separate metadata refs across childoriginalH exit0/thread exit0 and wholeoriginalJob raw flagsActiveProcessLimit1/noKILL/account total1-active0-terminated0/membership0. Then open DELETE through originalheldparents, compare with live metadataIDs and actualSD, setdispositiononce/closeknown/absence, state then owner then tempfixture root, alloriginalH/SD/pipe/attribute/Job/imagepins closeknown. No cleanup before originalwriterretirement; original knownlocalprocess completion is not crash recovery/realSYS/MSIauthority. Child ack/parent polling finite3-5secs, testcoordinator observes full15-30sec bound/originalEOF/exit; no TerminateProcess/Job calls or savedPID adoption. MetadataShareALL retains a separateFileObject, not DuplicateHandle of creator share0. Review source/nativeformat/proofparser negativevectors/caps/frozenhistory/actual rawlocalreceipt, docs/checkpoint/commit/push. Outcome source/localexperiment only; actualSYS initializer write-flush-earlyclose/realMSIfault/concurrency/crash/recovery/productioncaller/fullMB4 pending.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1403
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:50:04+00:00",
+      "id": "D-299-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK299 partial metadata lifetime experiment\n\nA local ordinary-user probe links only unchanged StorageRoot/StorageObject/\nStorageCreate primitives from current native59. A fresh private directory lies\nunder its new local build, not Program Files or a remote host. Its original\nsuspended child is assigned an active1/no-kill Job before resume, with explicit\nthree-handle inheritance and original image/token/PID/birth checks. Child uses\nreal owner-directory and share0 State creation, writes/flushesabc and retains\ncreator handles through natural process exit. No SYSTEM/MSI identity is faked.\n\nFirst build3cat9xlp refuses C4324 due explicit alignment padding. A naturally\naligned uintptr_t array preserves4096-byte attribute storage without disabling\nW4WX. Next built probez29aiqxw returns1 but has only generic native diagnostics;\noriginal Python coordinator records native PID30408/exit1/output EOF. Local\nowned-812bd2786b74 remains protected with missing original-child/Job receipts.\nDo not infer retirement or cleanup from elapsed time, saved PID or absence.\n\nAdded source-location and original-HANDLE-only bounded failure diagnostics,\npreserving old sources/images/captures and never reusing the old scope. Fresh\nw4utohkc native build succeeds; original parent25404 exits1/output EOF in3.13s.\nFailure is line359 in the archived executed source: the combined guard checks\nTotalProcesses1/TotalTerminatedProcesses0 and membership consistency. Actual\nraw field values were not saved before the assertion. We cannot identify which\nclause failed, claim a specific counter value, change1 to2, drop limits or claim\nwhole-Job retirement. Last Win32 error87 is stale diagnostic state, not a proven\ncause. SDK counters or another previously accepted fixture do not fill this gap.\n\nThe original execution reached and passed live child PID16744/birth checks,\nmetadata-only SHARE_ALL opens for owner/state, actual original IDs and two\nnative SD observations/frees. Data-read and DELETE requests both return exact\nSTATUS_SHARING_VIOLATION with no handle. The child then acknowledges and original\nprocess/thread exit0/once-close checks succeed before the failing Job guard.\nThus separate metadata-only FileObjects can be held while this real share0\ncreator lives. That is bounded local sharing evidence, not full lifetime or\ncleanup acceptance. Both metadata pins have0 explicit closes and dispositions0;\nwhole Job remains UNKNOWN and owned-5b04dbd48494 is protected. No old context\nis adopted, deleted or reused; no termination API or remote operation occurs.\n\nProtocol negative-vector replay is NOT executed: native failure correctly stops\nbefore positive-frame decoding. Lint/native formatting/pinned compilation pass;\nfull normal local lifetime/Job/cleanup acceptance does not. All59 product inputs\nand old294-298 evidence remain unchanged. Original active tests have exited or\nhave bounded recorded UNKNOWN; no PID-based process takeover is authorized.\n\nNext use a new scope with completion-port association before any process joins,\nrecord complete raw flags/accounting/membership and native notification IDs\nbefore assertions, then derive known-process counts from actual owned Job\nobservations. Keep active1/no-kill policy and strict retirement/cleanup gates;\nlimit/unknown events must remain failures. Numeric notification IDs are not\npermission to reopen or control a process. No further privileged initializer\nfault run until this diagnostic gap is resolved.\n\nMicrosoft documents cumulative associations and limit-related accounting;\nthose semantics do not identify this run's missing raw values. See\n[JOBOBJECT_BASIC_ACCOUNTING_INFORMATION](https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_accounting_information).\nActual SYSTEM/MSI write/flush/early-close/concurrency/crash/recovery, production\ncaller and full MB4 remain pending. Same-agent review; partial checkpoint only.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1406
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:50:05+00:00",
+      "id": "I-299-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Confirmed local QA diagnostic defect, not productbug: originalz29 nativefailure had genericoutput/no childH-or-Job receipt; neww4 reached sourceLine359 combined Jobguard but failed to save rawaccount/member fields beforeassertion. Bothfailedscopes protected; no cleanup/oldPIDadoption. Newsource needs preassignmentcompletionport and complete raw captures before evaluatingguard. Whichcombinedclause failed and cumulativeTotal actualvalue remainunknown; do not replace1with2 or relaxlimits merelytopass. Local actual sharing observations are partial, not fullJob/nativecleanup/System/MSIfault acceptance.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1406
     }
   ],
   "pending_plan_update_sections": [],
@@ -54692,8 +54837,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "8b03bf4e2dfa7e1f576290b89d93128ba321bb68655af426b88e4f8e0c78cef6",
-  "ready_task_output_plan_fingerprint": "8b03bf4e2dfa7e1f576290b89d93128ba321bb68655af426b88e4f8e0c78cef6",
+  "exploration_output_plan_fingerprint": "b7b7769ddee0532fcdeef80c9808a633c8dbd64b065624734e8ea93504604127",
+  "ready_task_output_plan_fingerprint": "b7b7769ddee0532fcdeef80c9808a633c8dbd64b065624734e8ea93504604127",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
