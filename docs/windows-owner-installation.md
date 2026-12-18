@@ -3507,3 +3507,86 @@ scope and all historical failures/UNKNOWN immutable; never use its synthetic
 return as permission to clean or activate production resources.
 
 Private task288-token-fault-build.json SHA256 afad08298b56b868a9654665a53a508a05509ac812de9362ebefa70e02719317; native test image SHA256 5a6c87e599c750d05233080f5c4d30f4cc72b8d8f41f8ed97bb96c7768a15561.
+
+
+## TASK289 retained-child composition closefault build; actual pending
+
+Fresh289 adds the missing positive composition uncertainty experiment after287
+positive/refusal/binding/sharing/reopen and288 ordinary token-close evidence.
+The normal child and five installed cases remain. A second original native child
+runs only after the fixed producer and all five known-close cases are ready.
+It opens InstalledRuntime with the actual SYSTEM/enabled service SID and trusted
+fixture abc-image digest, verifies its live binding and inherited-directory ID,
+then arms the explicit historical no-delegation Release close hook for the exact
+original release ID. The hook observes a valid original file/ID, delegates zero
+native closes and reports false31. This is controlled QA instrumentation, not
+natural OSfailure or an unmodified production executable.
+
+The child requires admitted business outcome/error0 to survive while composition
+native_unknown/closed0/close_error31 suppress publication and reopening. Two close
+calls produce exactly one hook call; Runtime descriptor frees/data closes and
+composition context closes stay0, image hash/context observations stay fixed,
+and the original release HANDLE/file ID plus inherited directory remain valid.
+The complete owner stays heap-referenced through natural process exit, with no
+destructor cleanup, parent close or retry. The exact source-derived ancestor
+attempt count is4 (two data plus two image ancestors); no guessed6 is used.
+The independent control token and pipe close, while inherited directory remains
+until original exit. NoKillOnJobClose is set for the fault Job. Parent requires
+original process/thread retirement, successful wholeJob accounting/membership,
+zero active/terminated/member list and known original references before marking
+the child graph known or permitting owned fixed-store cleanup. Unknown child
+state also blocks final SCM status publication; failed results remain protected.
+This is not automatic persistent-state recovery or permission to adopt old PID.
+
+Complete outer proof becomes2936/version19 with original2680 bytes/offsets and an
+additive256: actual120byte child telemetry,24 diagnostic words, raw192child SHA,
+exact length/reserved. Parent checks the private nonce against its original
+producer before storing/wiping a separately flushed private raw192 capture.
+Native actor checks the whole fixed tail and before/after equality; strict
+canonical Base64 codec independently binds full ready/done and downloaded raw192
+bytes/context/diagnostics. Opaque nonce has no external semantic oracle/all-zero
+ban;32 model changes with matching new hashes remain structurally possible but
+fail captured-hash provenance, not invented semantic rejection. Raw files/private
+contexts remain ignored and unstaged; no nonce plaintext enters public docs/logs.
+
+Only13 original product CPPs plus an explicitly instrumented Release derivative
+are compiled; all14 original CPP/14header references and current54 remain frozen.
+The wrapper includes exact unchanged storage_release.cpp under a QA macro; it is
+never misrepresented as14 uninstrumented TUs. Four image/release positive helpers
+remain exact286 namespace projections. Builder checks the actual new header
+against the admitted285 context/hostkey and preserves old286/287/288/273 evidence,
+archived51 inputs, source142/SDK96/package98 and every historicalUNKNOWN.
+
+First strict build configure0/build1 reports C4456 for a new hash-loop index
+shadowing an existing predicate index; only that index was renamed, W4WX stayed.
+Original failed source/logs/output closure remain in sac91juc. The following local
+l7z45ity build succeeded but review caught an unsupported cross-lifetime PID
+nonreuse predicate. Normal and fault child identities are proven by their own
+original capabilities/birth/Job evidence; old numeric PID may be reused after
+retirement. The predicate was removed, an explicit allowed-PID-reuse model added,
+and only concurrently live actor/producer PID comparisons remain. Original
+pre-review build receipt task289-installed-runtime-build.json and its complete
+stage/executed source remain unchanged. Final builder uses a distinct exclusive
+task289-installed-close-fault-build.json receipt, never overwriting that history.
+
+Final qsdpafrh pinned MSVC14.36.32532/SDK22621/C++20/staticCRT/W4WX configure0/build0
+completes with original outputs closed. Actor173568/storage260608 fit unchanged
+262144 each; imports preserve authority/termination restrictions. Nine source
+methods/394 semantic-framing negatives and32 separate opaque-nonce provenance
+cases pass. Exact compiled native installed_matches/proof_matches functions pass
+390 local vectors:386 fixed-word refusals and4 positives including PID reuse;
+all original configure/build/predicate-test0/outputsclosed. These pure predicates
+are source-only evidence, not target SCM/filesystem execution. Complete synthetic
+stream8562/maxline8053/event2280/Base643916 fit original16384/8192/4096 bounds.
+Ruff/format and clang-format dry-run pass. Same-agent review only.
+
+No actor/storage target or remote SYSTEM run occurs in289. Next separately scope
+one actual coordinator on admitted285 runtime/source7/55guards, using this exact
+final build/codec, original54pins/framed manifest input and old15s/40s/caps. Read
+full2936 proofs plus raw192 independently; retain native/process/thread/wholeJob/
+SCM/owned-cleanup/postguard evidence or boundedUNKNOWN before checkpoint/push.
+REQ263's bounded existing-only component remains partial until that run; trusted
+production caller/package/current-image authority, initializer/IPC/durable recovery
+and fullVPN/MB4 remain separate pending work, not newly invented class features.
+
+Final private build-record SHA256 c1e35f040c541dde3c087cdad5766fef95d8bfa99d6951911c37da025be43cf6; actor SHA256 b1857ae1368a738d6d651f693988b1d5d820f7284bb65d5735c2cee9a5340827; storage SHA256 073249400ec3f2faa3b27f519ef2873736698c6aae8101e1bf1a6475734b361a.
