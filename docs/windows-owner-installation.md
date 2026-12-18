@@ -4185,3 +4185,39 @@ production caller, activation/IPC or full MB4/VPN acceptance. Same-agent review.
 
 Run after the documented standalone native configure/build:
 `ctest --test-dir build/windows-owner -C Release -R "^installed_initializer_fault$" --output-on-failure -V`.
+
+
+## TASK298 unexpected token output stays retained
+
+Extended only the two297 test TUs. A fourth explicit test-only substitution
+calls real OpenProcessToken once, then reports FALSE/ERROR_GEN_FAILURE while
+preserving its actual non-null original token output. This is a contradictory
+status injection, not an observed Windows API defect or real MSI/SYSTEM fault.
+Actual primary nonSYSTEM/no-thread-token prerequisite, native allocations and
+identity checks, original normal and delegated-close-failure cases remain.
+
+Third/final owner refuses31 before any SCM/filesystem/image/crypto/write. Parent
+native_unknown is true, write_unknown false, closed false, close_error MAXDWORD,
+record absent and issuer closed tokens0. Repeated close/initialize do not call
+native CloseHandle, allocate again or query phase/property again. Read-only
+GetHandleInformation on the same actual original output succeeds before and
+after these refusals. No PID/name reopen or unknown-output adoption/close/reset
+occurs. Complete owner graphs and original output remain referenced through
+original test process exit. CTest observes natural test exit0/EOF; kernel process
+lifetime retirement is distinct from application-level known close.
+
+Pinned MSVC14.36/SDK22621 W4WX/staticCRT snapshotz8zqje0v configures/builds and
+passes all20 native CTests with three original commands exit0/output closed.
+New three-case fixture passes unskipped: two delegated actual token closes plus
+one retained live unknown output before/after refusal. Existing two reparse
+1314 fixture skips stay disclosed. Native format/import inspection and exact
+source/history checks pass. Product implementation, CMake and57 other native
+inputs remain byte-exact; native59/tracked535 remain the current context.
+Old297/294-296 snapshots/proofs/failures stay historical/protected.
+
+This closes only the durable unexpected issuer-output propagation case. It does
+not prove initialized-store write/flush/earlier-close uncertainty, actual MSI
+faults/concurrency/crash recovery, production caller/package trust/activation/
+IPC/CLI/VPN or full MB4. Source fixtures are not substituted for those remaining
+acceptance obligations. Same-agent review. The existing documented
+`installed_initializer_fault` CTest command now runs all three local cases.

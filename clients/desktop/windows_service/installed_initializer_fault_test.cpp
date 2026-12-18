@@ -5,11 +5,14 @@
 #include <iostream>
 #include <stdexcept>
 
-void initializer_fault_configure(bool fail);
+void initializer_fault_configure(bool fail, bool failed_output = false);
 unsigned initializer_fault_close_calls();
 unsigned initializer_fault_native_closes();
 unsigned initializer_fault_property_calls();
 unsigned initializer_fault_mode_calls();
+unsigned initializer_fault_open_calls();
+unsigned initializer_fault_native_opens();
+HANDLE initializer_fault_retained_output();
 
 namespace {
 using namespace maskproxy::owner;
@@ -18,7 +21,7 @@ void check(bool value, const char* message) {
     throw std::runtime_error(message);
 }
 struct Fixture {
-  std::array<InstalledInitializer, 2> owners;
+  std::array<InstalledInitializer, 3> owners;
   alignas(SID) std::array<BYTE, SECURITY_MAX_SID_SIZE> service{};
   HANDLE control = nullptr;
   bool control_close_attempted = false;
@@ -75,7 +78,7 @@ struct Fixture {
     *GetSidSubAuthority(service.data(), 0) = SECURITY_SERVICE_ID_BASE_RID;
     for (BYTE i = 1; i < 6; ++i)
       *GetSidSubAuthority(service.data(), i) = i;
-    for (unsigned i = 0; i < owners.size(); ++i) {
+    for (unsigned i = 0; i < 2; ++i) {
       const bool fault = i == 1;
       const DWORD expected_close_error = fault ? ERROR_INVALID_DATA : ERROR_SUCCESS;
       initializer_fault_configure(fault);
@@ -89,6 +92,7 @@ struct Fixture {
             "Real nonSYSTEM identity refuses explicit MSI-phase fixture");
       no_files(owner);
       check(initializer_fault_property_calls() == 1 && initializer_fault_mode_calls() == 3 &&
+                initializer_fault_open_calls() == 1 && initializer_fault_native_opens() == 1 &&
                 initializer_fault_close_calls() == 0,
             "Only explicit property/phase fixtures precede native token refusal");
       check(owner.close() == !fault && initializer_fault_close_calls() == 1 &&
@@ -108,6 +112,34 @@ struct Fixture {
             "Terminal close and reentry never retry the uncertain native handle");
       no_files(owner);
     }
+    // Final case: never reset, adopt or close an uncertain original output.
+    initializer_fault_configure(false, true);
+    auto& unknown = owners[2];
+    check(unknown.initialize_fresh(0, reinterpret_cast<SC_HANDLE>(1), service.data(), {}) ==
+                  ERROR_GEN_FAILURE &&
+              unknown.outcome() == InitializationOutcome::refused &&
+              unknown.error() == ERROR_GEN_FAILURE && unknown.native_unknown() &&
+              !unknown.write_unknown() && !unknown.closed() && unknown.close_error() == MAXDWORD &&
+              unknown.statistics().issuer_token_closes == 0,
+          "Failure with native token output propagates parent uncertainty before filesystem");
+    no_files(unknown);
+    const HANDLE original = initializer_fault_retained_output();
+    DWORD flags = 0;
+    check(original && original != INVALID_HANDLE_VALUE && GetHandleInformation(original, &flags),
+          "Actual original returned token handle remains live before refused close");
+    check(!unknown.close() && !unknown.close() &&
+              unknown.initialize_fresh(0, nullptr, service.data(), {}) ==
+                  ERROR_ALREADY_INITIALIZED &&
+              initializer_fault_close_calls() == 0 && initializer_fault_native_closes() == 0 &&
+              initializer_fault_open_calls() == 1 && initializer_fault_native_opens() == 1 &&
+              initializer_fault_property_calls() == 1 && initializer_fault_mode_calls() == 3 &&
+              unknown.native_unknown() && !unknown.closed() && !unknown.write_unknown() &&
+              unknown.close_error() == MAXDWORD && unknown.error() == ERROR_GEN_FAILURE &&
+              unknown.statistics().issuer_token_closes == 0,
+          "Uncertain acquisition blocks all close/reentry and keeps original error and counters");
+    check(initializer_fault_retained_output() == original && GetHandleInformation(original, &flags),
+          "Same original token output remains live after refusal; retained until process exit");
+    no_files(unknown);
   }
 };
 } // namespace
@@ -121,8 +153,10 @@ int main() {
       return 77;
     }
     fixture->run();
-    std::cout << "initializer-issuer-close cases=2 actual_native_closes=2 no_files=1 "
-                 "explicit_msi_phase_fixture=1 not_real_msi_acceptance=1\n";
+    std::cout
+        << "initializer-issuer-close cases=3 actual_native_closes=2 retained_unknown_outputs=1 "
+           "original_output_live_before_after=1 no_files=1 "
+           "explicit_msi_phase_fixture=1 not_real_msi_acceptance=1\n";
     return 0;
   } catch (const std::exception& error) {
     std::cerr << error.what() << "; retain owners; no native close retry\n";

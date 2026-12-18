@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T08:20:58+00:00",
+  "updated_at_utc": "2026-12-18T08:28:12+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1400-20261218081210",
-  "exploration_output_plan_revision": 1400,
-  "exploration_output_at_utc": "2026-12-18T08:12:10+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1403-20261218082324",
+  "exploration_output_plan_revision": 1403,
+  "exploration_output_at_utc": "2026-12-18T08:23:24+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1400-20261218081210",
-  "ready_task_output_plan_revision": 1400,
-  "ready_task_output_at_utc": "2026-12-18T08:12:10+00:00",
-  "current_focus": "MB4 existing REQ267 initialized-store fault and recovery evidence",
-  "next_gate": "Scoped local lastissuer-close fixture passes, actualMSI fault/recovery remains pending",
+  "ready_task_output_id": "continuous-hardening-r1403-20261218082324",
+  "ready_task_output_plan_revision": 1403,
+  "ready_task_output_at_utc": "2026-12-18T08:23:24+00:00",
+  "current_focus": "MB4 existing REQ267 initialized-store fault lifetime and recovery",
+  "next_gate": "Scoped unexpected issuer-output regression passes; initialized-store and actualMSI fault/recovery remain pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3573,6 +3573,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK298 unexpected native token output retention",
+      "timestamp_utc": "2026-12-18T08:28:11+00:00",
+      "event_sequence": 5099,
+      "delivered": "Durable third native issuer fixture case verifies failure plus nonnull original output propagates terminal uncertainty, no retry or publication",
+      "verified": "source-only: two-test delta/product-CMake-other57 exact/frozen59-294-297/imports-format. fixture-only: originalz8zqje0v config-build-all20CTest0closed/3caseunskipped/two delegated closes/one retainedoriginal token output livebeforeafter/noClose retry/norecord-zeroFS-SCM;original2reparse1314skip.",
+      "next": "Commit/push298 then independently inspect remaining REQ267 initialized-store write/flush/earlier-close and genuine MSI failure lifetimes. Select coherent next scope and real owned-process/native writer retirement design; never use these phase fixtures as genuineMSI/productioncaller/recovery acceptance. Keep59source context/frozenhistory/oldUNKNOWN; no extra machine request without evidenced environmental need. Full MB4 remains pending.",
+      "gate_status": "pass",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5441,8 +5453,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1400,
-  "event_sequence": 5087,
+  "plan_revision": 1403,
+  "event_sequence": 5100,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9579,6 +9591,16 @@
           "REQ-267"
         ],
         "plan_revision": 1400
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:23:23+00:00",
+        "event_sequence": 5089,
+        "role": "planner",
+        "evidence": "Planned TASK-298 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates: Existing MB4 REQ267 unexpected native acquisition output propagation; no confirmed product defect/new feature. Extend only the two committed297 test TUs and two docs, CMake/product implementation unchanged. Add one test-only OpenProcessToken substitution: delegate actual native allocation once, then for selected final case report FALSE/ERROR_GEN_FAILURE while preserving its non-null original token output. Existing explicit public MSIphase fixture remains mock-only; real thread/nonSYSTEM identity control and original normal/closefault cases remain native. New case must refuse31 before FS/SCM/image/crypto, set parent native_unknown true/write_unknown false/notclosed/recordabsent, issuerclose0 and closeerrorMAXDWORD, reject repeatedclose/reentry with zero closehookcalls and exactlyone property/three mode queries/one native token allocation. Observe original newly returned HANDLE read-only via GetHandleInformation before and after repeatedclose; never reopen by PID/name, close/adopt/retry unknown output, or reset fault state after final case. Complete owners and original handle remain referenced through original test process exit; finite CTest wait/EOF/exit demonstrates process lifetime ends and OS handles retire, not application knownclose. Existing normal and delegated-close-false cases retain their assertions. New three-case test must pass unskipped on actual nonSYSTEM, actualSYSTEM skip77 unchanged. Freeze old native59 baseline/native297 snapshot and294-296 privatecaptures; only two test sources change, original57 other native inputs/CMake/product behavior unchanged, tracker535. Pinned W4WX/staticCRT/all20 CTests/new3case output plus format/sourceprojection/linkreview/frozenhistory/index535. No remote write, actualMSI fault/initialized-store write-flush-earlier close/crash recovery/productioncaller/fullMB4 claim. Review/checkpoint/commit/push then next existingREQ267 obligations.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1403
       }
     ],
     "implementer": [
@@ -12804,6 +12826,16 @@
           "REQ-267"
         ],
         "plan_revision": 1400
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:28:09+00:00",
+        "event_sequence": 5096,
+        "role": "implementer",
+        "evidence": "Implemented TASK-298 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1403-20261218082324 PRE_EDIT_OK_ID continuous-hardening-preedit-r1403-20261218082409. Only two committed test TUs/two docs. Actual native process token allocation then explicit false/error31 report with original nonnull output; parentunknown/zeroFS-SCM-writes/no record/terminal no retry, readonly sameoriginalH live before-after, retained until originaltestprocess exit. Existing297normal/actualclose-false assertions retained. Product/CMake/57othernative unchanged/current59/tracked535, no remoteexecution or actualMSI faults/caller/recovery authority.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1403
       }
     ],
     "validator": [
@@ -15818,6 +15850,16 @@
           "REQ-267"
         ],
         "plan_revision": 1400
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:28:09+00:00",
+        "event_sequence": 5097,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-298 REQ-267 source-only: exact two test source changes/unchanged CMake and other57 native, old59/294-297 frozenhistory, nativeformat/importdeps originalMSI versus testfixture noMSIDLL. fixture-only: finalz8zqje0v pinnedMSVC14.36 SDK22621 W4WX/staticCRT configure-build-all20CTest originalexit0 EOF, threecase test unskipped/two realdelegated closes/one realnon-null process token output with injectederror31. Exact property1/mode3/open1/nativeallocation1/close0/issuercloses0/nativeunknown/norecord/no FS-SCM counters and same originalGetHandleInformation livebeforeafter repeatedclose/reentry. Originaltest naturalprocess exit observed, not fake applicationclose receipt. Existing2reparse1314skips preserved. No backgroundtests unobserved; initialized-store/MSIfault/concurrency/recovery/fullMB4 stillpending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1403
       }
     ],
     "reviewer": [
@@ -18822,6 +18864,16 @@
           "REQ-267"
         ],
         "plan_revision": 1400
+      },
+      {
+        "timestamp_utc": "2026-12-18T08:28:10+00:00",
+        "event_sequence": 5098,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-298 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to fakeHANDLE or bool-only model is real nativeallocation with explicit contradictory status injection and readonly originalH checks. Actual nonSYSTEM token/noThread observation and genuineClose/nativeOpen body remain, product/CMake unchanged; finalcase never resets/adopts/closes unknownH. Product retains entire owner and suppressespublication/close/reentry, originaltestprocess exit retires OS lifetime only. Existingnormal/closefault assertions retained, all20tests/3caseunskipped,2reparse1314skips/history/indexhonest. Approve scoped issuer-output coverage; full initialized-store write/flush/earlyclose/concurrency/crash/recovery/productioncaller/fullMB4 stillopen.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1403
       }
     ],
     "closer": []
@@ -18829,22 +18881,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5077,
+  "exploration_output_event_sequence": 5090,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5078,
+  "ready_task_output_event_sequence": 5091,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1336-20261217091113",
-      "timestamp_utc": "2026-12-17T09:11:13+00:00",
-      "plan_revision": 1336,
-      "event_sequence": 4812,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-278"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1339-20261217092820",
       "timestamp_utc": "2026-12-17T09:28:20+00:00",
@@ -19053,15 +19094,26 @@
         "TASK-297"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1403-20261218082324",
+      "timestamp_utc": "2026-12-18T08:23:24+00:00",
+      "plan_revision": 1403,
+      "event_sequence": 5091,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-298"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-297",
-  "current_task_entered_at_utc": "2026-12-18T08:12:12+00:00",
-  "current_task_event_sequence": 5079,
-  "current_task_ready_output_id": "continuous-hardening-r1400-20261218081210",
+  "current_task_id": "TASK-298",
+  "current_task_entered_at_utc": "2026-12-18T08:23:26+00:00",
+  "current_task_event_sequence": 5092,
+  "current_task_ready_output_id": "continuous-hardening-r1403-20261218082324",
   "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-18T08:20:58+00:00",
-  "current_task_closure_event_sequence": 5087,
+  "current_task_closed_at_utc": "2026-12-18T08:28:12+00:00",
+  "current_task_closure_event_sequence": 5100,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22072,24 +22124,33 @@
       "event_sequence": 5087,
       "entry_event_sequence": 5079,
       "ready_task_output_id": "continuous-hardening-r1400-20261218081210"
+    },
+    {
+      "task_id": "TASK-298",
+      "status": "verified",
+      "reason": "checkpoint TASK298 unexpected native token output retention: Durable third native issuer fixture case verifies failure plus nonnull original output propagates terminal uncertainty, no retry or publication",
+      "next": "Commit/push298 then independently inspect remaining REQ267 initialized-store write/flush/earlier-close and genuine MSI failure lifetimes. Select coherent next scope and real owned-process/native writer retirement design; never use these phase fixtures as genuineMSI/productioncaller/recovery acceptance. Keep59source context/frozenhistory/oldUNKNOWN; no extra machine request without evidenced environmental need. Full MB4 remains pending.",
+      "timestamp_utc": "2026-12-18T08:28:12+00:00",
+      "event_sequence": 5100,
+      "entry_event_sequence": 5092,
+      "ready_task_output_id": "continuous-hardening-r1403-20261218082324"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1400-20261218081302",
-  "pre_edit_plan_revision": 1400,
-  "pre_edit_at_utc": "2026-12-18T08:13:02+00:00",
-  "pre_edit_event_sequence": 5082,
-  "pre_edit_task_id": "TASK-297",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1403-20261218082409",
+  "pre_edit_plan_revision": 1403,
+  "pre_edit_at_utc": "2026-12-18T08:24:09+00:00",
+  "pre_edit_event_sequence": 5095,
+  "pre_edit_task_id": "TASK-298",
   "pre_edit_files": [
     "clients/desktop/windows_service/installer_session_fault_fixture.cpp",
     "clients/desktop/windows_service/installed_initializer_fault_test.cpp",
-    "clients/desktop/windows_service/CMakeLists.txt",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1400-20261218081210",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1400-20261218081210",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1403-20261218082324",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1403-20261218082324",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32019,6 +32080,23 @@
       "plan_revision": 1400,
       "event_sequence": 5082,
       "at_utc": "2026-12-18T08:13:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1403-20261218082409",
+      "task_id": "TASK-298",
+      "owner": "agent",
+      "files": [
+        "clients/desktop/windows_service/installer_session_fault_fixture.cpp",
+        "clients/desktop/windows_service/installed_initializer_fault_test.cpp",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1403-20261218082324",
+      "exploration_output_id": "continuous-hardening-explore-r1403-20261218082324",
+      "visible_output_id": "continuous-hardening-visible-r1403-20261218082407",
+      "plan_revision": 1403,
+      "event_sequence": 5095,
+      "at_utc": "2026-12-18T08:24:09+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -41465,6 +41543,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1400-20261218081210",
       "event_sequence": 5081,
       "acquired_at_utc": "2026-12-18T08:13:01+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1403-20261218082408",
+      "owner": "agent",
+      "task_id": "TASK-298",
+      "files": [
+        "clients/desktop/windows_service/installer_session_fault_fixture.cpp",
+        "clients/desktop/windows_service/installed_initializer_fault_test.cpp",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1403,
+      "ready_task_output_id": "continuous-hardening-r1403-20261218082324",
+      "exploration_output_id": "continuous-hardening-explore-r1403-20261218082324",
+      "event_sequence": 5094,
+      "acquired_at_utc": "2026-12-18T08:24:08+00:00"
     }
   ],
   "delegation_records": [
@@ -44638,7 +44732,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1400-20261218081259",
+  "visible_output_id": "continuous-hardening-visible-r1403-20261218082407",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -49413,6 +49507,20 @@
       "at_utc": "2026-12-18T08:12:59+00:00",
       "assistant_body_sha256": "68beba6faeaf52c501bf59045836cd8ddbb833aa65f62bf3cdaff8f44bdd1010",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1403-20261218082407",
+      "task_id": "TASK-298",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1403-20261218082324",
+      "exploration_output_id": "continuous-hardening-explore-r1403-20261218082324",
+      "plan_revision": 1403,
+      "event_sequence": 5093,
+      "at_utc": "2026-12-18T08:24:07+00:00",
+      "assistant_body_sha256": "c2357ef90e55307b336c5b0b02addc1b9c92254d6e6e945aee4517d09a459644",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -49720,9 +49828,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T08:12:08+00:00",
-  "master_backlog_plan_revision": 1400,
-  "master_backlog_event_sequence": 5076,
+  "master_backlog_synced_at_utc": "2026-12-18T08:23:21+00:00",
+  "master_backlog_plan_revision": 1403,
+  "master_backlog_event_sequence": 5088,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -54025,6 +54133,28 @@
         "REQ-267"
       ],
       "plan_revision": 1400
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:23:16+00:00",
+      "id": "D-298-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Existing MB4 REQ267 unexpected native acquisition output propagation; no confirmed product defect/new feature. Extend only the two committed297 test TUs and two docs, CMake/product implementation unchanged. Add one test-only OpenProcessToken substitution: delegate actual native allocation once, then for selected final case report FALSE/ERROR_GEN_FAILURE while preserving its non-null original token output. Existing explicit public MSIphase fixture remains mock-only; real thread/nonSYSTEM identity control and original normal/closefault cases remain native. New case must refuse31 before FS/SCM/image/crypto, set parent native_unknown true/write_unknown false/notclosed/recordabsent, issuerclose0 and closeerrorMAXDWORD, reject repeatedclose/reentry with zero closehookcalls and exactlyone property/three mode queries/one native token allocation. Observe original newly returned HANDLE read-only via GetHandleInformation before and after repeatedclose; never reopen by PID/name, close/adopt/retry unknown output, or reset fault state after final case. Complete owners and original handle remain referenced through original test process exit; finite CTest wait/EOF/exit demonstrates process lifetime ends and OS handles retire, not application knownclose. Existing normal and delegated-close-false cases retain their assertions. New three-case test must pass unskipped on actual nonSYSTEM, actualSYSTEM skip77 unchanged. Freeze old native59 baseline/native297 snapshot and294-296 privatecaptures; only two test sources change, original57 other native inputs/CMake/product behavior unchanged, tracker535. Pinned W4WX/staticCRT/all20 CTests/new3case output plus format/sourceprojection/linkreview/frozenhistory/index535. No remote write, actualMSI fault/initialized-store write-flush-earlier close/crash recovery/productioncaller/fullMB4 claim. Review/checkpoint/commit/push then next existingREQ267 obligations.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1400
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:28:08+00:00",
+      "id": "D-298-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK298 unexpected token output stays retained\n\nExtended only the two297 test TUs. A fourth explicit test-only substitution\ncalls real OpenProcessToken once, then reports FALSE/ERROR_GEN_FAILURE while\npreserving its actual non-null original token output. This is a contradictory\nstatus injection, not an observed Windows API defect or real MSI/SYSTEM fault.\nActual primary nonSYSTEM/no-thread-token prerequisite, native allocations and\nidentity checks, original normal and delegated-close-failure cases remain.\n\nThird/final owner refuses31 before any SCM/filesystem/image/crypto/write. Parent\nnative_unknown is true, write_unknown false, closed false, close_error MAXDWORD,\nrecord absent and issuer closed tokens0. Repeated close/initialize do not call\nnative CloseHandle, allocate again or query phase/property again. Read-only\nGetHandleInformation on the same actual original output succeeds before and\nafter these refusals. No PID/name reopen or unknown-output adoption/close/reset\noccurs. Complete owner graphs and original output remain referenced through\noriginal test process exit. CTest observes natural test exit0/EOF; kernel process\nlifetime retirement is distinct from application-level known close.\n\nPinned MSVC14.36/SDK22621 W4WX/staticCRT snapshotz8zqje0v configures/builds and\npasses all20 native CTests with three original commands exit0/output closed.\nNew three-case fixture passes unskipped: two delegated actual token closes plus\none retained live unknown output before/after refusal. Existing two reparse\n1314 fixture skips stay disclosed. Native format/import inspection and exact\nsource/history checks pass. Product implementation, CMake and57 other native\ninputs remain byte-exact; native59/tracked535 remain the current context.\nOld297/294-296 snapshots/proofs/failures stay historical/protected.\n\nThis closes only the durable unexpected issuer-output propagation case. It does\nnot prove initialized-store write/flush/earlier-close uncertainty, actual MSI\nfaults/concurrency/crash recovery, production caller/package trust/activation/\nIPC/CLI/VPN or full MB4. Source fixtures are not substituted for those remaining\nacceptance obligations. Same-agent review. The existing documented\n`installed_initializer_fault` CTest command now runs all three local cases.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1403
     }
   ],
   "pending_plan_update_sections": [],
@@ -54562,8 +54692,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "de87e17e7b32ea45c7aa035d517cf713d466463fefd24dde892395201d9b6ec1",
-  "ready_task_output_plan_fingerprint": "de87e17e7b32ea45c7aa035d517cf713d466463fefd24dde892395201d9b6ec1",
+  "exploration_output_plan_fingerprint": "8b03bf4e2dfa7e1f576290b89d93128ba321bb68655af426b88e4f8e0c78cef6",
+  "ready_task_output_plan_fingerprint": "8b03bf4e2dfa7e1f576290b89d93128ba321bb68655af426b88e4f8e0c78cef6",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

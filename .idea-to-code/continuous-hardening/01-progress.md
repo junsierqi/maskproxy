@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 existing REQ267 initialized-store fault and recovery evidence
-- Next gate: Scoped local lastissuer-close fixture passes, actualMSI fault/recovery remains pending
+- Current focus: MB4 existing REQ267 initialized-store fault lifetime and recovery
+- Next gate: Scoped unexpected issuer-output regression passes; initialized-store and actualMSI fault/recovery remain pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-297 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all plan updates: Existing MB4 REQ267 missing durable local issuer-close uncertainty regression after normal realMSI296 passed. No confirmed product defect/newfeature. Add two committed native test-only TUs and one CMake test target; product implementation unchanged. Test-only TU includes exact installer_session.cpp after three named API macros: MsiGetPropertyW/MsiGetMode are explicit public-phase fixtures, CloseHandle delegates actual original token Close once then reports FALSE/ERROR_GEN_FAILURE in selected case. Windows headers preincluded, no production compile flags/source change. Actual OpenThreadToken/OpenProcessToken/GetTokenInformation/SID evaluation remain native: nonSYSTEM principal must refuse ACCESS_DENIED before all FS/SCM; never simulate SYSTEM or count fixture as realMSI. Real independent token observation establishes nonSYSTEM/no thread token, closes original control once; SYSTEM environment skip77 before fixture, explicitly CTest skip, no relaxedassertion. Test normal issuer-close control and delegated-success-reported-failure case on two complete heap owners retained through exit. Compare exact noFS/SCM/image/crypto/writes statistics, one installer query, business refusal5, recordabsent. Normal closes twice idempotently with issuerclosedtokens1; uncertain parent native_unknown/closedFalse/closeerror13/no write_unknown/issuerclosedtokens0, exact one original delegated native close, no reentry/retry or additional hook calls on repeatedclose/reentry; borrowed fakeSCM never reached or closed. No real object remains opened by injection after delegated success, stale uncertainty fields not retried. This verifies last issuer dependency propagation only, not initialized-store write/flush/earlier close retention, actualMSI fault/crash/concurrency/recovery/productioncaller/fullMB4. Freeze all current57 source inputs and old294-296 private sources/builds/proofs; CMake only test addition, original56 nonCMake byteexact. New native59 snapshot, pinned MSVC14.36 SDK22621 C++20 W4WX/staticCRT all20 CTests with original1314 skips disclosed and newtest actual pass required locally. Review exact test-only linker substitution by object/link log and no production usage; scope docs/ledger/checkpoint/commit/push then next remainingREQ267. | REQ-267 |
-| Implementer | Implemented TASK-297 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1400-20261218081210 PRE_EDIT_OK_ID continuous-hardening-preedit-r1400-20261218081302. Two committed test TUs/CMake testonly/two docs. Actual original nonSYSTEM token admission and native close remain real, three explicit phase-property-close API test substitutions only in test executable. Normal vs successful-nativeclose-reportedfalse checks parent native_unknown/no retry/no record/noFS/SCM and terminal business refusal. Product56 unchanged/native59; pinnedall20pass after preserved signed expectation warning fixed with DWORD. Full initialized-store faults/actualMSI recovery/caller/MB4 pending. | REQ-267 |
-| Validator | Validated command/path TASK-297 REQ-267 source-only: original56 unchanged/frozen57 archived/all294-296 protectedinputs exact,clangformat,isolated test target; actual imports nativeCloseHandle/no MSI DLL in fixture versus MSI DLL in originaltest. Initial inspection assumption namedMSI imports corrected to actual ordinal dependency comparison, raw logs preserved. fixture-only: final81ae5tas pinnedbuild three originalcommands0closed/all20CTestpass/newtestunskipped/two actualtokencloses/normal and injectedfalse report parentuncertainty/no retry/no record/zeroFS-SCM-crypto-writes. Existing two1314reparseskips disclosed. Firstnm0xui7d W4WX signed expectation C4389 failure preserved, corrected DWORD no relaxed assertions. No actualMSI fault/fullinitialized-store/recovery/caller acceptance. | REQ-267 |
-| Reviewer | Reviewed TASK-297 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to adding production injection hooks is testonly compiled inclusion of unchanged issuer body; actual token checks and delegated originalClose remain real. Explicit publicMSI fixture is clearly not genuineSYSTEM or MSI acceptance. Original live token/control closes/no doubleclose, complete heap graph and once-only parentuncertainty state verified. NativeLink dependencies plus runtimeACCESS_DENIED versus invalidMSI demonstrate correct substituted testobject selection, unmodified production issuer library retainsMSI dependency. All20 tests/newfixtureunskipped/original2reparse1314skip and firstbuildfailure honest. New59 snapshot/original56/history intact. Approve scoped durable lastissuer-close regression; initialized-store faults/concurrency/crash/recovery/caller/fullMB4 remain pending. | REQ-267 |
+| Planner | Planned TASK-298 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates: Existing MB4 REQ267 unexpected native acquisition output propagation; no confirmed product defect/new feature. Extend only the two committed297 test TUs and two docs, CMake/product implementation unchanged. Add one test-only OpenProcessToken substitution: delegate actual native allocation once, then for selected final case report FALSE/ERROR_GEN_FAILURE while preserving its non-null original token output. Existing explicit public MSIphase fixture remains mock-only; real thread/nonSYSTEM identity control and original normal/closefault cases remain native. New case must refuse31 before FS/SCM/image/crypto, set parent native_unknown true/write_unknown false/notclosed/recordabsent, issuerclose0 and closeerrorMAXDWORD, reject repeatedclose/reentry with zero closehookcalls and exactlyone property/three mode queries/one native token allocation. Observe original newly returned HANDLE read-only via GetHandleInformation before and after repeatedclose; never reopen by PID/name, close/adopt/retry unknown output, or reset fault state after final case. Complete owners and original handle remain referenced through original test process exit; finite CTest wait/EOF/exit demonstrates process lifetime ends and OS handles retire, not application knownclose. Existing normal and delegated-close-false cases retain their assertions. New three-case test must pass unskipped on actual nonSYSTEM, actualSYSTEM skip77 unchanged. Freeze old native59 baseline/native297 snapshot and294-296 privatecaptures; only two test sources change, original57 other native inputs/CMake/product behavior unchanged, tracker535. Pinned W4WX/staticCRT/all20 CTests/new3case output plus format/sourceprojection/linkreview/frozenhistory/index535. No remote write, actualMSI fault/initialized-store write-flush-earlier close/crash recovery/productioncaller/fullMB4 claim. Review/checkpoint/commit/push then next existingREQ267 obligations. | REQ-267 |
+| Implementer | Implemented TASK-298 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1403-20261218082324 PRE_EDIT_OK_ID continuous-hardening-preedit-r1403-20261218082409. Only two committed test TUs/two docs. Actual native process token allocation then explicit false/error31 report with original nonnull output; parentunknown/zeroFS-SCM-writes/no record/terminal no retry, readonly sameoriginalH live before-after, retained until originaltestprocess exit. Existing297normal/actualclose-false assertions retained. Product/CMake/57othernative unchanged/current59/tracked535, no remoteexecution or actualMSI faults/caller/recovery authority. | REQ-267 |
+| Validator | Validated command/path TASK-298 REQ-267 source-only: exact two test source changes/unchanged CMake and other57 native, old59/294-297 frozenhistory, nativeformat/importdeps originalMSI versus testfixture noMSIDLL. fixture-only: finalz8zqje0v pinnedMSVC14.36 SDK22621 W4WX/staticCRT configure-build-all20CTest originalexit0 EOF, threecase test unskipped/two realdelegated closes/one realnon-null process token output with injectederror31. Exact property1/mode3/open1/nativeallocation1/close0/issuercloses0/nativeunknown/norecord/no FS-SCM counters and same originalGetHandleInformation livebeforeafter repeatedclose/reentry. Originaltest naturalprocess exit observed, not fake applicationclose receipt. Existing2reparse1314skips preserved. No backgroundtests unobserved; initialized-store/MSIfault/concurrency/recovery/fullMB4 stillpending. | REQ-267 |
+| Reviewer | Reviewed TASK-298 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to fakeHANDLE or bool-only model is real nativeallocation with explicit contradictory status injection and readonly originalH checks. Actual nonSYSTEM token/noThread observation and genuineClose/nativeOpen body remain, product/CMake unchanged; finalcase never resets/adopts/closes unknownH. Product retains entire owner and suppressespublication/close/reentry, originaltestprocess exit retires OS lifetime only. Existingnormal/closefault assertions retained, all20tests/3caseunskipped,2reparse1314skips/history/indexhonest. Approve scoped issuer-output coverage; full initialized-store write/flush/earlyclose/concurrency/crash/recovery/productioncaller/fullMB4 stillopen. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -27533,5 +27533,111 @@ Run after the documented standalone native configure/build:
 ### 2026-12-18T08:20:58+00:00 - checkpoint
 
 - Detail: TASK297 durable initializer issuer close uncertainty regression: Two committed native test TUs/CMake target verify terminal parent issuer-close uncertainty without production changes; verified: source-only: original56/frozen57/294-296 intact,clangformat,test-only link/native imports review. fixture-only: final81ae5tas pinnedW4WX config-build-all20CTest original0closed, new2case test unskipped/two actual closes/no retry/no record/noFS-SCM; original2reparse1314skip and firstsigned-expectation C4389 buildfailure preserved.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T08:23:16+00:00 - record-D
+
+- Detail: D-298-1: Existing MB4 REQ267 unexpected native acquisition output propagation; no confirmed product defect/new feature. Extend only the two committed297 test TUs and two docs, CMake/product implementation unchanged. Add one test-only OpenProcessToken substitution: delegate actual native allocation once, then for selected final case report FALSE/ERROR_GEN_FAILURE while preserving its non-null original token output. Existing explicit public MSIphase fixture remains mock-only; real thread/nonSYSTEM identity control and original normal/closefault cases remain native. New case must refuse31 before FS/SCM/image/crypto, set parent native_unknown true/write_unknown false/notclosed/recordabsent, issuerclose0 and closeerrorMAXDWORD, reject repeatedclose/reentry with zero closehookcalls and exactlyone property/three mode queries/one native token allocation. Observe original newly returned HANDLE read-only via GetHandleInformation before and after repeatedclose; never reopen by PID/name, close/adopt/retry unknown output, or reset fault state after final case. Complete owners and original handle remain referenced through original test process exit; finite CTest wait/EOF/exit demonstrates process lifetime ends and OS handles retire, not application knownclose. Existing normal and delegated-close-false cases retain their assertions. New three-case test must pass unskipped on actual nonSYSTEM, actualSYSTEM skip77 unchanged. Freeze old native59 baseline/native297 snapshot and294-296 privatecaptures; only two test sources change, original57 other native inputs/CMake/product behavior unchanged, tracker535. Pinned W4WX/staticCRT/all20 CTests/new3case output plus format/sourceprojection/linkreview/frozenhistory/index535. No remote write, actualMSI fault/initialized-store write-flush-earlier close/crash recovery/productioncaller/fullMB4 claim. Review/checkpoint/commit/push then next existingREQ267 obligations.
+- Covers: REQ-267
+
+### 2026-12-18T08:23:21+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T08:23:23+00:00 - role-planner
+
+- Detail: Planned TASK-298 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after all updates: Existing MB4 REQ267 unexpected native acquisition output propagation; no confirmed product defect/new feature. Extend only the two committed297 test TUs and two docs, CMake/product implementation unchanged. Add one test-only OpenProcessToken substitution: delegate actual native allocation once, then for selected final case report FALSE/ERROR_GEN_FAILURE while preserving its non-null original token output. Existing explicit public MSIphase fixture remains mock-only; real thread/nonSYSTEM identity control and original normal/closefault cases remain native. New case must refuse31 before FS/SCM/image/crypto, set parent native_unknown true/write_unknown false/notclosed/recordabsent, issuerclose0 and closeerrorMAXDWORD, reject repeatedclose/reentry with zero closehookcalls and exactlyone property/three mode queries/one native token allocation. Observe original newly returned HANDLE read-only via GetHandleInformation before and after repeatedclose; never reopen by PID/name, close/adopt/retry unknown output, or reset fault state after final case. Complete owners and original handle remain referenced through original test process exit; finite CTest wait/EOF/exit demonstrates process lifetime ends and OS handles retire, not application knownclose. Existing normal and delegated-close-false cases retain their assertions. New three-case test must pass unskipped on actual nonSYSTEM, actualSYSTEM skip77 unchanged. Freeze old native59 baseline/native297 snapshot and294-296 privatecaptures; only two test sources change, original57 other native inputs/CMake/product behavior unchanged, tracker535. Pinned W4WX/staticCRT/all20 CTests/new3case output plus format/sourceprojection/linkreview/frozenhistory/index535. No remote write, actualMSI fault/initialized-store write-flush-earlier close/crash recovery/productioncaller/fullMB4 claim. Review/checkpoint/commit/push then next existingREQ267 obligations.
+- Covers: REQ-267
+
+### 2026-12-18T08:23:24+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1403-20261218082324
+
+### 2026-12-18T08:23:26+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-298; ready_output=continuous-hardening-r1403-20261218082324
+
+### 2026-12-18T08:24:07+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1403-20261218082407 for TASK-298
+
+### 2026-12-18T08:24:08+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1403-20261218082408: agent owns TASK-298
+
+### 2026-12-18T08:24:09+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1403-20261218082409 for TASK-298
+
+### 2026-12-18T08:28:08+00:00 - record-D
+
+- Detail: D-298-2: ## TASK298 unexpected token output stays retained
+
+Extended only the two297 test TUs. A fourth explicit test-only substitution
+calls real OpenProcessToken once, then reports FALSE/ERROR_GEN_FAILURE while
+preserving its actual non-null original token output. This is a contradictory
+status injection, not an observed Windows API defect or real MSI/SYSTEM fault.
+Actual primary nonSYSTEM/no-thread-token prerequisite, native allocations and
+identity checks, original normal and delegated-close-failure cases remain.
+
+Third/final owner refuses31 before any SCM/filesystem/image/crypto/write. Parent
+native_unknown is true, write_unknown false, closed false, close_error MAXDWORD,
+record absent and issuer closed tokens0. Repeated close/initialize do not call
+native CloseHandle, allocate again or query phase/property again. Read-only
+GetHandleInformation on the same actual original output succeeds before and
+after these refusals. No PID/name reopen or unknown-output adoption/close/reset
+occurs. Complete owner graphs and original output remain referenced through
+original test process exit. CTest observes natural test exit0/EOF; kernel process
+lifetime retirement is distinct from application-level known close.
+
+Pinned MSVC14.36/SDK22621 W4WX/staticCRT snapshotz8zqje0v configures/builds and
+passes all20 native CTests with three original commands exit0/output closed.
+New three-case fixture passes unskipped: two delegated actual token closes plus
+one retained live unknown output before/after refusal. Existing two reparse
+1314 fixture skips stay disclosed. Native format/import inspection and exact
+source/history checks pass. Product implementation, CMake and57 other native
+inputs remain byte-exact; native59/tracked535 remain the current context.
+Old297/294-296 snapshots/proofs/failures stay historical/protected.
+
+This closes only the durable unexpected issuer-output propagation case. It does
+not prove initialized-store write/flush/earlier-close uncertainty, actual MSI
+faults/concurrency/crash recovery, production caller/package trust/activation/
+IPC/CLI/VPN or full MB4. Source fixtures are not substituted for those remaining
+acceptance obligations. Same-agent review. The existing documented
+`installed_initializer_fault` CTest command now runs all three local cases.
+- Covers: REQ-267
+
+### 2026-12-18T08:28:09+00:00 - role-implementer
+
+- Detail: Implemented TASK-298 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1403-20261218082324 PRE_EDIT_OK_ID continuous-hardening-preedit-r1403-20261218082409. Only two committed test TUs/two docs. Actual native process token allocation then explicit false/error31 report with original nonnull output; parentunknown/zeroFS-SCM-writes/no record/terminal no retry, readonly sameoriginalH live before-after, retained until originaltestprocess exit. Existing297normal/actualclose-false assertions retained. Product/CMake/57othernative unchanged/current59/tracked535, no remoteexecution or actualMSI faults/caller/recovery authority.
+- Covers: REQ-267
+
+### 2026-12-18T08:28:09+00:00 - role-validator
+
+- Detail: Validated command/path TASK-298 REQ-267 source-only: exact two test source changes/unchanged CMake and other57 native, old59/294-297 frozenhistory, nativeformat/importdeps originalMSI versus testfixture noMSIDLL. fixture-only: finalz8zqje0v pinnedMSVC14.36 SDK22621 W4WX/staticCRT configure-build-all20CTest originalexit0 EOF, threecase test unskipped/two realdelegated closes/one realnon-null process token output with injectederror31. Exact property1/mode3/open1/nativeallocation1/close0/issuercloses0/nativeunknown/norecord/no FS-SCM counters and same originalGetHandleInformation livebeforeafter repeatedclose/reentry. Originaltest naturalprocess exit observed, not fake applicationclose receipt. Existing2reparse1314skips preserved. No backgroundtests unobserved; initialized-store/MSIfault/concurrency/recovery/fullMB4 stillpending.
+- Covers: REQ-267
+
+### 2026-12-18T08:28:10+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-298 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to fakeHANDLE or bool-only model is real nativeallocation with explicit contradictory status injection and readonly originalH checks. Actual nonSYSTEM token/noThread observation and genuineClose/nativeOpen body remain, product/CMake unchanged; finalcase never resets/adopts/closes unknownH. Product retains entire owner and suppressespublication/close/reentry, originaltestprocess exit retires OS lifetime only. Existingnormal/closefault assertions retained, all20tests/3caseunskipped,2reparse1314skips/history/indexhonest. Approve scoped issuer-output coverage; full initialized-store write/flush/earlyclose/concurrency/crash/recovery/productioncaller/fullMB4 stillopen.
+- Covers: REQ-267
+
+## TASK298 unexpected native token output retention (gate: pass)
+
+- Timestamp: 2026-12-18T08:28:11+00:00
+- Delivered: Durable third native issuer fixture case verifies failure plus nonnull original output propagates terminal uncertainty, no retry or publication
+- Verified: source-only: two-test delta/product-CMake-other57 exact/frozen59-294-297/imports-format. fixture-only: originalz8zqje0v config-build-all20CTest0closed/3caseunskipped/two delegated closes/one retainedoriginal token output livebeforeafter/noClose retry/norecord-zeroFS-SCM;original2reparse1314skip.
+- Next: Commit/push298 then independently inspect remaining REQ267 initialized-store write/flush/earlier-close and genuine MSI failure lifetimes. Select coherent next scope and real owned-process/native writer retirement design; never use these phase fixtures as genuineMSI/productioncaller/recovery acceptance. Keep59source context/frozenhistory/oldUNKNOWN; no extra machine request without evidenced environmental need. Full MB4 remains pending.
+- Covers: REQ-267
+
+### Verification - TASK298 unexpected native token output retention (gate: pass)
+
+- Timestamp: 2026-12-18T08:28:11+00:00
+- Verified: source-only: two-test delta/product-CMake-other57 exact/frozen59-294-297/imports-format. fixture-only: originalz8zqje0v config-build-all20CTest0closed/3caseunskipped/two delegated closes/one retainedoriginal token output livebeforeafter/noClose retry/norecord-zeroFS-SCM;original2reparse1314skip.
+- Covers: REQ-267
+
+### 2026-12-18T08:28:12+00:00 - checkpoint
+
+- Detail: TASK298 unexpected native token output retention: Durable third native issuer fixture case verifies failure plus nonnull original output propagates terminal uncertainty, no retry or publication; verified: source-only: two-test delta/product-CMake-other57 exact/frozen59-294-297/imports-format. fixture-only: originalz8zqje0v config-build-all20CTest0closed/3caseunskipped/two delegated closes/one retainedoriginal token output livebeforeafter/noClose retry/norecord-zeroFS-SCM;original2reparse1314skip.; gate: pass
 - Covers: REQ-267
 
