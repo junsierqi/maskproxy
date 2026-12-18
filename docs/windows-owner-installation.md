@@ -3341,3 +3341,53 @@ toolchain and preserve all corrected two-read/five-case/full2680/Base64/security
 lifetime bounds before any actual SYSTEM launch. Production entry stays closed.
 
 Private accepted-audit SHA256 40d78e6c9e4c5c0290e54ce188ac38e02406dea288f58959b06b410dc415b74f; source 9ad296c623138d4496a0f4257c9ab32243c28c632d71bdc85959fc7eda1672fb; bootstrap 7c70512113d999da9b2fc386f52d72e3fd460c5166ce553e2337823b4bb2a882; runner 70f4a2dd163d754b55a990a91b82b01d2f8931302bc35e5ef7394468d59ba68e.
+
+
+## TASK286 new-context native fixture build; actual SYSTEM pending
+
+After285 ordinary admission, fresh286 preserves all corrected279 native behavior
+and adapts only the fresh task/service/account/protected-prefix names, admitted
+private-root constant, magic and outer wire version18. Each of12 native inputs
+has an exact reversible substitution projection; codec differs only namespace,
+magic/version/encoding label. Two-read expectations, five cases, complete2680
+proofs, canonical Base64, raw service-SID SD semantics and all original lifetime,
+EOF, close, cleanup, byte/time/security limits remain unchanged. Product54 and
+actual14 product translation units/28CPP-HPP match276/279 exactly; source142,
+SDK96/package98 and every old failed/cohort/UNKNOWN artifact remain unchanged.
+
+The local guard hash-binds the exact accepted285 ordinary audit and coordinator,
+executed runner/bootstrap, private root/runtime34/55guard equality and independent
+hostkey record, then checks exact actual header root/actor/service/account/
+protected prefix/magic. It grants no production authentication or physical-device
+identity; the cloned account SID is QA context only. Managed QA root creation,
+private ACLs and runtime signature/version are not native product ownership or
+vulnerability clearance. No remote command/SCM/filesystem target was invoked.
+
+Initial admission refused before compiler because session-summary hashes described
+normalized LF constants, while original executed files were saved by Windows
+write_text with CRLF. Frozen files were not changed. The guard now binds their
+actual raw bytes; a regression separately proves normalized text equals the
+frozen coordinator constants and the distinct byte hashes must not be confused.
+This was an execution-context transcription mistake, not evidence of corrupted
+remote files or permission to normalize any accepted input.
+
+Pinned MSVC14.36.32532/compiler9fcd0c.../linke41113.../SDK10.0.22621.0/C++20/static
+CRT/W4WX local configure0 and build0 complete, original output streams closed.
+Actor172544 and storage258048 stay within262144 each; import checks retain all
+forbidden broad-authority/forced-thread limits. No target executable was run.
+13 source-model methods pass, including372 codec/framing/case/SD negatives plus
+wrong/duplicate context macros and six corrupt frozen-admission inputs, exact
+12native/codec/product28 projections and explicit LF-versus-CRLF provenance.
+Model stream7881/maxline7373 remains within original16384/8192 limits. Ruff check,
+format check and clang-format dry-run pass. Same-agent review only; local build
+and synthetic/historical-ready reparse do not establish actual SYSTEM cleanup.
+
+REQ263 remains partial. Next separately scope a framed SYSTEM coordinator using
+this exact build and admitted285 runtime/context, retaining source7/34runtime/
+55oldguard/baseline and original Jobs/SCM/fixed-root cleanup before54pins close.
+Use memory-backed bounded manifest input instead of waiting for SSH stdin EOF.
+Only one fresh monitored actual run may establish that component; trusted caller,
+installer/initializer/IPC/recovery/fullVPN and MB4 remain pending. Preserve old278/
+256/259/283UNKNOWN and original284failure; no oldroot adoption/cleanup/retry.
+
+Private task286-installed-runtime-build.json SHA256 c386b0b70590abf49bed047a4542bfcb7727cfd8a053defa65a34b838b5314e0; actor SHA256 6e49bc9ee07d295f6459b24033e2536e2d46c2808b29aeb1bf2146a86e7fcfa3; storage SHA256 b042bb323eedc432c788be0c1615bd8e3b8e513b6f91a11665a9ecd26f2ffa8c.

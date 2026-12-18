@@ -1278394,6 +1278394,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278446,29 +1278447,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger:284 actual bootstrap/signature/native3Jobs53pins pass, outer newly added all-exit marker check contradicts exact exit0-only product source and actual0/87 flags.
+- Trigger:285 admitted new private QA context;279 native binaries encode old backup path.
 - Constraints:
-  - No product cleanup/EOF/limit/permission changes, preserve executed284failure/separatepost and283UNKNOWN; no old success rewrite.
+  - Preserve product/frozen archives and all UNKNOWN. Local build only, no target mutation.
 - Planned Scope:
-  - Required Now: Two freshQA/two docs; source-actual anchored per-exit marker oracle, stronger raw event/order gate and fresh full ordinary cohort.
-  - Deferred: Actual SYSTEM composition, trusted caller/initializer/IPC/recovery/fullVPN/MB4.
-  - What READY Will Cover: Exact source-backed ordinary report semantics and complete original native/pin/poststate evidence.
+  - Required Now: Fresh286 twelve native inputs/builder/codec/context models/two docs; exact admitted context binding and pinned build.
+  - Deferred: Fresh remote SYSTEM coordinator/run and production service/caller/recovery/fullMB4.
+  - What READY Will Cover: Source-preserving fresh namespace/path/version and fail-closed context admission/build.
 - Options Considered:
-  - Change product to manufacture a marker for87 or drop the marker/independent accounting: unjustified.
-  - Explicit true0/false87 semantics plus mandatory raw original accounting and53pin order, fresh run.
+  - Reuse old279 binary or edit old sources: wrong context or lost provenance.
+  - Rebuild fresh286 from byte-exact corrected279 with explicit reversible projections and admitted285 guard.
 - Decision:
-  - Chosen option: Correct fresh per-exit oracle and strengthen independent raw proof validation without changing native runner or product.
-  - Decision reason: Actual source branch explains observed flags; original lifecycle proof remains required and stronger.
-  - Rejected options: Ignore diagnostics, weaken native EOF/Job/close limits, rewrite old local1 as accepted, request another host.
-  - Unverified items: Fresh full ordinary coordinator/post result; SYSTEM and fullMB4 still unrun.
+  - Chosen option: Fresh source-only adaptation and pinned local build, followed by separately scoped actual SYSTEM run.
+  - Decision reason: New runtime context requires different native path constants while every security and proof bound remains identical.
+  - Rejected options: Old root reuse, path fallback, assertion weakening, global install, UNKNOWN cleanup.
+  - Unverified items: Fresh local build/models and subsequent actual SYSTEM composition.
   - Decision adequacy:
-    - Alternatives checked: Actual284118events/raw3x48 accounting/53pins/separatepost55guard and exact frozen _drain_job exit0 branch versus original259retired predicate.
-    - Why selected path is better under current constraints: Scope fixes an evidenced QA assumption while requiring exact native facts and preserving all failed sources.
-    - Not-proven-optimal boundary: Version-specific diagnostic, QA account/root trusted, same-agent review; ordinary preflight not native service authentication or installed96 proof.
+    - Alternatives checked: Prior279 source and accepted285 audit/runtime/hostkey, original278 failed provenance.
+    - Why selected path is better under current constraints: Minimal deterministic namespace/context substitutions preserve native product behavior and failed evidence.
+    - Not-proven-optimal boundary: QA account/SYSTEM trusted; local build cannot prove service/Job/filesystem cleanup.
 - Verification Plan:
-  - source-only: Historical actual284 direct oracle reparse/product branch, raw-count/API/flag/order/cap negatives, exact runner/helpers/frame/codec/frozen product, Ruff/PS parse.
-  - fixture-only: Fresh full bootstrap/signature/original3Jobs53pins/independentraw events/nativeEOF/onceclose/55guard and original coordinators observed or boundedUNKNOWN.
-- Required User Input: none; existing supplied host/context sufficient.
+  - source-only: Exact reversible old279 projection/current54-product28/frozen archive/strict header context mutation cases/Ruff/format.
+  - fixture-only: Pinned local C++20 W4WX build and image/import bounds, no target invocation.
+- Required User Input: none.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279407,6 +1279408,8 @@ REQ-263 TASK283 prerequisite: independently verified new host/private pinned QA 
 REQ-263 TASK284 blocking QA repair: exact-length bounded transport and immutable context stdin adapter, fresh root while283UNKNOWN retained; same limits/signature/ACL/3Jobs53pins/native child EOF/poststate, no product change or newmachine.
 
 REQ-263 TASK285 QA oracle: exact product/actual true0-false87 marker with stronger raw Job-count and53pin ordering, new fullordinary run; preserve executed284/283UNKNOWN/product/limits.
+
+REQ-263 TASK286 fresh context-bound local native build; actualSYSTEM remains next.
 ## Design
 
 
@@ -1279764,6 +1279767,8 @@ REQ263 prerequisite: establish independently verified new Windows test context a
 REQ263 blocking QA transport repair after283 private bootstrap timeout2132568. Preserve executed283/source/context/private-root UNKNOWN and all product54-28-96-98-142/old78-259-279. Read-only raw probe consumes exact36217bytes/hash0closed while text ReadToEnd waits15s; underlying OS/SSH EOF reason remains unverified. Fresh two privateQA/two docs on same verified new Windows26100 host, distinct private UUID root; no newmachine request. Replace EOF-dependent bootstrap read with explicit4byte little-endian length and exact byte reads/strictUTF8/JSON, total frame<=65536 (body<=65532), exact public-script hash and command<=8192. Preserve60s phase and all existing runtime34/source7/hash/signature/ACL/namespace/cap/before-after assertions; add bounded stage markers only. Run unchanged original259 ordinary3case/53pin code with namespace-only change, using a small trusted QA entry that reads the already flushed/hash-bound private manifest into memory-backed stdin and verifies exact runner bytes before exec; no reliance on SSH EOF for context, no native child EOF assertion removed. Bound SFTP socket/whole-transfer time explicitly; no global install/PATH/service/network changes or oldroot retries. Source models preserve original runner/helper/PS predicates, frame/provenance/type/cap negatives and local native PS codec checks before actual. Original bootstrap/signature/fullguard plus original3Jobs independent accounting/EOF/once close then53pin release/poststate must pass or retain freshUNKNOWN and record bounded diagnosis. Credentials stdin only/verifiedhostkey, preserve all old failures; no SYSTEM target or installed96/fullMB4 claim. Review/checkpoint/commit/push scoped ordinary readiness then next SYSTEM task.
 
 REQ263 fresh QA oracle correction after284 transport/bootstrap/native3Jobs53pins worked but outer caller failed an invented all-exit natural-marker expectation2c2becc. Preserve executed284/failure/native evidence/separate readonlypost55guard and283UNKNOWN, no product54-28-96-98-142/old78-259-279 changes. Product _drain_job only sets job_empty_before_close for integer exit0; actual284 true0/false87 and independent raw48byte accounting total2known2active0terminated0 prove correct expected behavior. Fresh2QA/2docs on same verifiedWindows26100 host/new private root. Require marker true for0 and false for expected87, never ignore it; retain every original closed/exitconfirmed/drained/independentempty/nooutputs/nativeEOF/code/signature/ACL/byte/time guard. Add strict raw event validation: contiguous indices/eventhash/count/caps, three exact original48byte Job records/counts tied to observedchildren, zero active/terminated before close, cases before first pin, all53 known closes in order and no live graphs. Source models directly compare actual284 and exact product exit0-only branch, reject altered counts/API/flags/reordered or missing receipts. Reuse unchanged framed transport/private context entry/original259 runner with namespace-only change, all runtime34/source7/60s/65536caps and55post guards. Execute one fresh full ordinary cohort and monitor originals to terminal result or boundedUNKNOWN; do not relabel oldouter1 or clear/retry oldresources. Credentials stdin/knownhostkey only; no SCM/SYSTEM target/globalenv or more-server request. Review/checkpoint/commit/push exact finite ordinary context readiness, then actual SYSTEM composition remains next separate task.
+
+REQ-263 TASK286 local build prerequisite for fresh actual SYSTEM InstalledRuntime on independently verified new Windows host. Approved ordinary285 audit binds private runtime34/source7/root and55 unchanged guards. Adapt frozen corrected279 twelve native inputs, builder and codec only fresh286 identifiers/magic/version18 and exact285 root; preserve two-read oracle, full2680 canonicalBase64/fivecases/rawSD/security/all byte-time-lifetime assertions. New guard derives context from exact accepted285 audit and coordinator/runner/bootstrap and independent public hostkey record, rejects oldroot/account/prefix/magic/version mismatch. Preserve all old inputs/builds/images/failures/UNKNOWN, native54/product28/source142/SDK96/package98 unchanged. Pinned MSVC14.36/SDK22621 C++20 W4WX static build, current frozen projections and adversarial context cases, no SCM/remote invocation in286. Record local evidence as partial prerequisite, commit/push then separately implement framed original SYSTEM coordinator and one actual monitored run on same approved context. No production caller/initializer/IPC/recovery/fullVPN/MB4 claim.
 ## Implementation Plan
 
 
@@ -1339886,3 +1339891,41 @@ Done Criteria:
 Planned Verification:
 - source-only: Frozen78/259/279/archive34/current7/product54-28-96-98-142/path-cap models/exact runner/Ruff.
 - fixture-only: Actual private context, original3Jobs/53pins/EOF/onceclose/poststate and all coordinators observed.
+
+### TASK-286: Build context-bound fresh SYSTEM fixture
+Covers: REQ-263
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task286-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task286-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task286-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task286-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task286-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task286-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task286-image-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task286-image-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task286-release-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task286-release-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task286-installed-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task286-installed-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/qa_task286_installed_runtime.py
+- .idea-to-code/continuous-hardening/artifacts/task286_release_codec.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task286_context_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ-263 TASK286 local build prerequisite for fresh actual SYSTEM InstalledRuntime on independently verified new Windows host. Approved ordinary285 audit binds private runtime34/source7/root and55 unchanged guards. Adapt frozen corrected279 twelve native inputs, builder and codec only fresh286 identifiers/magic/version18 and exact285 root; preserve two-read oracle, full2680 canonicalBase64/fivecases/rawSD/security/all byte-time-lifetime assertions. New guard derives context from exact accepted285 audit and coordinator/runner/bootstrap and independent public hostkey record, rejects oldroot/account/prefix/magic/version mismatch. Preserve all old inputs/builds/images/failures/UNKNOWN, native54/product28/source142/SDK96/package98 unchanged. Pinned MSVC14.36/SDK22621 C++20 W4WX static build, current frozen projections and adversarial context cases, no SCM/remote invocation in286. Record local evidence as partial prerequisite, commit/push then separately implement framed original SYSTEM coordinator and one actual monitored run on same approved context. No production caller/initializer/IPC/recovery/fullVPN/MB4 claim.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify corrected279 frozen12/builder/codec and approved285 ordinary provenance.
+- Assumption Handling: Verify context root/SID is QA identity only; public hostkey not device identity; native54 unchanged.
+- Scope Boundary: Verify only fresh15 QA paths and two docs; no remote/coordinator/SCM/network/product change.
+- Real Path / Mock Policy: Test pinned actual local compiler on exact28 product inputs; runtime SYSTEM is deferred.
+- Regression Surface: Test reversible native/codec projections, wrong root/SID/service/account/version/magic and stale audit/coordinator guards.
+- Security/Safety Notes: Verify two reads/full2680/Base64/byte/time/Job/cleanup bounds unchanged; no UNKNOWN adoption.
+- Shortcut Risk Check: Verify no old binary/path reuse, no assertion relaxation or build-as-runtime acceptance.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract, actual build, hashes, alternatives. Obvious better alternative to old binary reuse is this exact context-only rebuild.
+Done Criteria:
+- Strict local build and context/source models observed or failure retained; checkpoint/commit/push truthful partial before actual SYSTEM task.
+Planned Verification:
+- source-only: Reversible projections, admitted context/negative mutations and frozen bytes/Ruff.
+- fixture-only: Pinned local actual native build/import/size checks; no remote execution.

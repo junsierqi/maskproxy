@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T03:38:39+00:00",
+  "updated_at_utc": "2026-12-18T03:44:47+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1359-20261218032829",
-  "exploration_output_plan_revision": 1359,
-  "exploration_output_at_utc": "2026-12-18T03:28:29+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1362-20261218034011",
+  "exploration_output_plan_revision": 1362,
+  "exploration_output_at_utc": "2026-12-18T03:40:11+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1359-20261218032829",
-  "ready_task_output_plan_revision": 1359,
-  "ready_task_output_at_utc": "2026-12-18T03:28:29+00:00",
-  "current_focus": "Fresh actual SYSTEM InstalledRuntime composition from verified new Windows QA context",
-  "next_gate": "Ordinary prerequisite accepted; parentREQ263 SYSTEM still pending",
+  "ready_task_output_id": "continuous-hardening-r1362-20261218034011",
+  "ready_task_output_plan_revision": 1362,
+  "ready_task_output_at_utc": "2026-12-18T03:40:11+00:00",
+  "current_focus": "Fresh actual SYSTEM InstalledRuntime acceptance on verified new Windows context",
+  "next_gate": "Local build prerequisite passes; actual SYSTEM unrun",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3429,6 +3429,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK286 fresh native fixture built; actual SYSTEM pending",
+      "timestamp_utc": "2026-12-18T03:44:47+00:00",
+      "event_sequence": 4932,
+      "delivered": "Fresh exact-context native12/builder/codec/source models and actual pinned build",
+      "verified": "source-only:13model methods372codec negatives plus context/admission cases and exact frozen projections/Ruff/clang-format. fixture-only: pinned configure0/build0/imports/caps and original output closure, no native target execution. ParentREQ263 partial.",
+      "next": "Commit/push286 then separately scope fresh actual SYSTEM coordinator using286 exactbuild and approved285 runtime/root34/source7/55guard/outside baseline; use framed PS input and bounded memory manifest adapter. Retain all original full2680/fivecase/read2/SD/Job/SCM/cleanup-before54pins constraints. Actual once with finite original monitoring, preserve all UNKNOWN/failed contexts. Trusted production caller/initializer/IPC/recovery/fullMB4 still pending.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-263"
+      ]
     }
   ],
   "blocks": [
@@ -5290,8 +5302,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1359,
-  "event_sequence": 4919,
+  "plan_revision": 1362,
+  "event_sequence": 4933,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9298,6 +9310,16 @@
           "REQ-263"
         ],
         "plan_revision": 1359
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:40:09+00:00",
+        "event_sequence": 4922,
+        "role": "planner",
+        "evidence": "Planned TASK-286 REQ-263 requirements/acceptance matrix/implementation plan and quality contract. Fresh12 native inputs/builder/codec/models/two docs only; reversible namespace/root/version changes from279 and exact accepted285 provenance guard. Local pinned build and negative cases before separately scoped actualSYSTEM; oldUNKNOWN/failures/product/native54 unchanged.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1362
       }
     ],
     "implementer": [
@@ -12403,6 +12425,16 @@
           "REQ-263"
         ],
         "plan_revision": 1359
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:44:44+00:00",
+        "event_sequence": 4929,
+        "role": "implementer",
+        "evidence": "Implemented TASK-286 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1362-20261218034011 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1362-20261218034055. Added fresh task286 native12 QA sources, qa_task286_installed_runtime.py, task286_release_codec.py, qa_task286_context_models.py and two docs. Changed only namespace/root/magic/version18 from corrected279, bound actual285 audit/raw executed files/public hostkey/header. Kept all product54/28 and old inputs/UNKNOWN, no remote invocation. Initial raw-hash transcription refused and corrected before build; explicit newline proof added.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1362
       }
     ],
     "validator": [
@@ -15297,6 +15329,16 @@
           "REQ-263"
         ],
         "plan_revision": 1359
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:44:45+00:00",
+        "event_sequence": 4930,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-286 REQ-263 source-only:13methods372codec-framing-case-SD negatives plus wrong/duplicate macro and six frozen corruption cases; exact12native/codec substitutions/product28 frozen copies/current54/archive/source142-SDK96-package98; rawCRLF versus normalizedLF explicit proof, Ruffcheck-format/clang-format pass. fixture-only: pinned MSVC14.36/SDK22621 C++20 W4WX static actual configure0/build0 original outputs closed, actor172544/storage258048 imports/caps pass. No remote or native SYSTEM execution; initial local admission failure retained and fixed, parentREQ263 partial.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1362
       }
     ],
     "reviewer": [
@@ -18181,6 +18223,16 @@
           "REQ-263"
         ],
         "plan_revision": 1359
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:44:46+00:00",
+        "event_sequence": 4931,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-286 REQ-263 Implementation Quality Contract in same-agent review. Exact context-only projections preserve corrected two-read full2680/fivecase/SD/Base64/limits; original product54/28 and all failed/UNKNOWN provenance unchanged. Obvious better alternative to reusing old-context binaries or normalizing frozen bytes is a fresh pinned rebuild with exact raw executable-context binding and separate text projection. Local configure/build/models pass; this is prerequisite only, not SYSTEM/production authentication/recovery/fullMB4. Next actual coordinator remains separately scoped.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1362
       }
     ],
     "closer": []
@@ -18188,22 +18240,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4909,
+  "exploration_output_event_sequence": 4923,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4910,
+  "ready_task_output_event_sequence": 4924,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1300-20261217070855",
-      "timestamp_utc": "2026-12-17T07:08:55+00:00",
-      "plan_revision": 1300,
-      "event_sequence": 4667,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-269"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1303-20261217071428",
       "timestamp_utc": "2026-12-17T07:14:28+00:00",
@@ -18412,15 +18453,26 @@
         "TASK-285"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1362-20261218034011",
+      "timestamp_utc": "2026-12-18T03:40:11+00:00",
+      "plan_revision": 1362,
+      "event_sequence": 4924,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-286"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-285",
-  "current_task_entered_at_utc": "2026-12-18T03:28:31+00:00",
-  "current_task_event_sequence": 4911,
-  "current_task_ready_output_id": "continuous-hardening-r1359-20261218032829",
+  "current_task_id": "TASK-286",
+  "current_task_entered_at_utc": "2026-12-18T03:40:13+00:00",
+  "current_task_event_sequence": 4925,
+  "current_task_ready_output_id": "continuous-hardening-r1362-20261218034011",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T03:38:39+00:00",
-  "current_task_closure_event_sequence": 4919,
+  "current_task_closed_at_utc": "2026-12-18T03:44:47+00:00",
+  "current_task_closure_event_sequence": 4933,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21311,23 +21363,46 @@
       "event_sequence": 4919,
       "entry_event_sequence": 4911,
       "ready_task_output_id": "continuous-hardening-r1359-20261218032829"
+    },
+    {
+      "task_id": "TASK-286",
+      "status": "partial",
+      "reason": "checkpoint TASK286 fresh native fixture built; actual SYSTEM pending: Fresh exact-context native12/builder/codec/source models and actual pinned build",
+      "next": "Commit/push286 then separately scope fresh actual SYSTEM coordinator using286 exactbuild and approved285 runtime/root34/source7/55guard/outside baseline; use framed PS input and bounded memory manifest adapter. Retain all original full2680/fivecase/read2/SD/Job/SCM/cleanup-before54pins constraints. Actual once with finite original monitoring, preserve all UNKNOWN/failed contexts. Trusted production caller/initializer/IPC/recovery/fullMB4 still pending.",
+      "timestamp_utc": "2026-12-18T03:44:47+00:00",
+      "event_sequence": 4933,
+      "entry_event_sequence": 4925,
+      "ready_task_output_id": "continuous-hardening-r1362-20261218034011"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1359-20261218032904",
-  "pre_edit_plan_revision": 1359,
-  "pre_edit_at_utc": "2026-12-18T03:29:04+00:00",
-  "pre_edit_event_sequence": 4914,
-  "pre_edit_task_id": "TASK-285",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1362-20261218034055",
+  "pre_edit_plan_revision": 1362,
+  "pre_edit_at_utc": "2026-12-18T03:40:55+00:00",
+  "pre_edit_event_sequence": 4928,
+  "pre_edit_task_id": "TASK-286",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task285_new_windows_context.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task285_new_windows_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/task286-storage-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task286-service-actor.c",
+    ".idea-to-code/continuous-hardening/artifacts/task286-storage-wire.h",
+    ".idea-to-code/continuous-hardening/artifacts/task286-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task286-child-reader.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task286-child-reader.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task286-image-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task286-image-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task286-release-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task286-release-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task286-installed-cases.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task286-installed-cases.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task286_installed_runtime.py",
+    ".idea-to-code/continuous-hardening/artifacts/task286_release_codec.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task286_context_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1359-20261218032829",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1359-20261218032829",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1362-20261218034011",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1362-20261218034011",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -30984,6 +31059,36 @@
       "plan_revision": 1359,
       "event_sequence": 4914,
       "at_utc": "2026-12-18T03:29:04+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1362-20261218034055",
+      "task_id": "TASK-286",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task286-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task286-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task286-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task286-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-installed-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-installed-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task286_installed_runtime.py",
+        ".idea-to-code/continuous-hardening/artifacts/task286_release_codec.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task286_context_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1362-20261218034011",
+      "exploration_output_id": "continuous-hardening-explore-r1362-20261218034011",
+      "visible_output_id": "continuous-hardening-visible-r1362-20261218034052",
+      "plan_revision": 1362,
+      "event_sequence": 4928,
+      "at_utc": "2026-12-18T03:40:55+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -40169,6 +40274,35 @@
       "exploration_output_id": "continuous-hardening-explore-r1359-20261218032829",
       "event_sequence": 4913,
       "acquired_at_utc": "2026-12-18T03:29:02+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1362-20261218034053",
+      "owner": "agent",
+      "task_id": "TASK-286",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task286-storage-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-service-actor.c",
+        ".idea-to-code/continuous-hardening/artifacts/task286-storage-wire.h",
+        ".idea-to-code/continuous-hardening/artifacts/task286-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task286-child-reader.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-child-reader.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-image-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-image-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-release-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-release-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-installed-cases.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task286-installed-cases.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task286_installed_runtime.py",
+        ".idea-to-code/continuous-hardening/artifacts/task286_release_codec.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task286_context_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1362,
+      "ready_task_output_id": "continuous-hardening-r1362-20261218034011",
+      "exploration_output_id": "continuous-hardening-explore-r1362-20261218034011",
+      "event_sequence": 4927,
+      "acquired_at_utc": "2026-12-18T03:40:53+00:00"
     }
   ],
   "delegation_records": [
@@ -42347,6 +42481,16 @@
       "plan_revision": 1356,
       "event_sequence": 4906,
       "recorded_at_utc": "2026-12-18T03:28:20+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1359-20261218034002",
+      "classification": "new-related-scope",
+      "summary": "TASK286 fresh context-bound native build",
+      "rationale": "285 ordinary context now accepted and pushed49e0d80; prior279 correction only built against old reference. New target must have fresh namespace and actual approvedroot guard before actualSYSTEM.",
+      "action": "REQ-263 TASK286 local build prerequisite for fresh actual SYSTEM InstalledRuntime on independently verified new Windows host. Approved ordinary285 audit binds private runtime34/source7/root and55 unchanged guards. Adapt frozen corrected279 twelve native inputs, builder and codec only fresh286 identifiers/magic/version18 and exact285 root; preserve two-read oracle, full2680 canonicalBase64/fivecases/rawSD/security/all byte-time-lifetime assertions. New guard derives context from exact accepted285 audit and coordinator/runner/bootstrap and independent public hostkey record, rejects oldroot/account/prefix/magic/version mismatch. Preserve all old inputs/builds/images/failures/UNKNOWN, native54/product28/source142/SDK96/package98 unchanged. Pinned MSVC14.36/SDK22621 C++20 W4WX static build, current frozen projections and adversarial context cases, no SCM/remote invocation in286. Record local evidence as partial prerequisite, commit/push then separately implement framed original SYSTEM coordinator and one actual monitored run on same approved context. No production caller/initializer/IPC/recovery/fullVPN/MB4 claim.",
+      "plan_revision": 1359,
+      "event_sequence": 4920,
+      "recorded_at_utc": "2026-12-18T03:40:02+00:00"
     }
   ],
   "scope_override_records": [
@@ -43262,7 +43406,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1359-20261218032901",
+  "visible_output_id": "continuous-hardening-visible-r1362-20261218034052",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -47869,6 +48013,20 @@
       "at_utc": "2026-12-18T03:29:01+00:00",
       "assistant_body_sha256": "95abcb94dee810f2a339a9e2978d4c59977320d715c3207897193a88f67c78c5",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1362-20261218034052",
+      "task_id": "TASK-286",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1362-20261218034011",
+      "exploration_output_id": "continuous-hardening-explore-r1362-20261218034011",
+      "plan_revision": 1362,
+      "event_sequence": 4926,
+      "at_utc": "2026-12-18T03:40:52+00:00",
+      "assistant_body_sha256": "eea08786a8caf93da3b48acaaa0edd20528a8b5057009bdecaed724393f4919b",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -48176,9 +48334,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T03:28:26+00:00",
-  "master_backlog_plan_revision": 1359,
-  "master_backlog_event_sequence": 4907,
+  "master_backlog_synced_at_utc": "2026-12-18T03:40:08+00:00",
+  "master_backlog_plan_revision": 1362,
+  "master_backlog_event_sequence": 4921,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -52162,6 +52320,28 @@
         "REQ-263"
       ],
       "plan_revision": 1359
+    },
+    {
+      "timestamp_utc": "2026-12-18T03:40:03+00:00",
+      "id": "D-286-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ-263 TASK286 local build prerequisite for fresh actual SYSTEM InstalledRuntime on independently verified new Windows host. Approved ordinary285 audit binds private runtime34/source7/root and55 unchanged guards. Adapt frozen corrected279 twelve native inputs, builder and codec only fresh286 identifiers/magic/version18 and exact285 root; preserve two-read oracle, full2680 canonicalBase64/fivecases/rawSD/security/all byte-time-lifetime assertions. New guard derives context from exact accepted285 audit and coordinator/runner/bootstrap and independent public hostkey record, rejects oldroot/account/prefix/magic/version mismatch. Preserve all old inputs/builds/images/failures/UNKNOWN, native54/product28/source142/SDK96/package98 unchanged. Pinned MSVC14.36/SDK22621 C++20 W4WX static build, current frozen projections and adversarial context cases, no SCM/remote invocation in286. Record local evidence as partial prerequisite, commit/push then separately implement framed original SYSTEM coordinator and one actual monitored run on same approved context. No production caller/initializer/IPC/recovery/fullVPN/MB4 claim. Alternative using old279 binaries would encode old private root, and changing executed sources destroys provenance. Fresh build avoids both; same-agent review and QA-only trust remain explicit.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1359
+    },
+    {
+      "timestamp_utc": "2026-12-18T03:44:43+00:00",
+      "id": "I-286-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Local initial guard refused session-summary normalized-LF hashes versus actual frozen CRLF bytes before compiler; corrected actualraw binding and explicit constant-text/raw-byte distinction model without touching frozen inputs. Pinned native configure0/build0 and13models/372codec negatives plus context/frozen-corruption gates pass; original build outputs closed. Product54/28/frozen/archive/UNKNOWN unchanged. Build prerequisite only, actualSYSTEM next. Workflow lesson: derive executable provenance from original bytes and distinguish normalized text; no skill change proposed.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1362
     }
   ],
   "pending_plan_update_sections": [],
@@ -52699,8 +52879,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "e646b4b43b1d02afc9f3238f23e865ad99d73068a19fa00833db68ec7c9c90df",
-  "ready_task_output_plan_fingerprint": "e646b4b43b1d02afc9f3238f23e865ad99d73068a19fa00833db68ec7c9c90df",
+  "exploration_output_plan_fingerprint": "89f963122ebd5fc8f573689f86e4b43bed0f5bb11f0558302554c58c42d8718b",
+  "ready_task_output_plan_fingerprint": "89f963122ebd5fc8f573689f86e4b43bed0f5bb11f0558302554c58c42d8718b",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

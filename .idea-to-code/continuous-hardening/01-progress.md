@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Fresh actual SYSTEM InstalledRuntime composition from verified new Windows QA context
-- Next gate: Ordinary prerequisite accepted; parentREQ263 SYSTEM still pending
+- Current focus: Fresh actual SYSTEM InstalledRuntime acceptance on verified new Windows context
+- Next gate: Local build prerequisite passes; actual SYSTEM unrun
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-285 REQ-263 requirements/acceptance matrix/design/quality contract after284partial2c2becc. Source _drain_job exit0-only and actualtrue0/false87, originalraw48byte accounting/53pin/separatepost55guard establish newQA assumption error. Fresh2QA/2docs, per-exit marker plus stronger rawAPI-count-event-order-hash negatives and direct historicalactual reparse, no product/native runner/limit/signature/ACL change. Same authorizedhost/newprivate root; fresh full original ordinary run/post needed before SYSTEM. Preserve oldouter1 and283UNKNOWN, no more-server ask. | REQ-263 |
-| Implementer | Implemented TASK-285 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1359-20261218032829 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1359-20261218032904. Two freshQA/two docs, true0-false87 marker rather than all-exit predicate, strict independent raw-event/accounting/order checks. Framed bootstrap/context entry/native originalrunner all prior constraints preserved. Actual one complete cohort acceptedordinary audit, no product54-28-96-98-142/nativeSYSTEM/service/network changes. Old283UNKNOWN/284failure preserved. ParentReq263 partial until SYSTEM separately accepted. | REQ-263 |
-| Validator | Validated command/path TASK-285 REQ-263 source-only10methods132negatives/directactual284/native exit0-only AST/raw API-count-flag-order-hash negatives/exactoriginalrunner78helpers/frozen54-28-96-98-142/old283-284/Ruff/PSparsers; exact same frameddecoder bytehash binds retained8nativePS vectors, not fresh rerun. fixture-only new9bc637e4389f create-extract-stage-ready-ordinary-postRPC0closed/local0closed, nativePSFValid/34runtime7seed explicitprivatePython3.13.17; original3cases0-87-87 EOF/3Jobs independenttotal==known active0terminated0 beforeclose,53orderedpins then55posthash/environment equal. Raw118events62502SHA b19f... readback/native matches, exactflags true-false-false and new validator allpass. No nativeSYSTEM/installed96/fullMB4; all started coordinators observed. | REQ-263 |
-| Reviewer | Reviewed TASK-285 REQ-263 Implementation Quality Contract in same-agent review. Per-exit correction follows actual product branch and immutable284 native facts, not relaxed assertions; raw accounting/event-order requirements strengthen proof. Obvious better alternative to manufacturing natural-marker for87 or ignoring it is explicit true0/false87 plus complete original Job/pin evidence; actual fresh full coordinator/post success observed. Runtime signature/ACL/caps/EOF/trust preserved, no pathfallback/globalinstall/newmachine or oldUNKNOWN cleanup. Product and all failed artifacts unchanged. Accept ordinary prerequisite only, parentREQ263 partial; checkpoint/commit/push then fresh SYSTEM acceptance remains mandatory. | REQ-263 |
+| Planner | Planned TASK-286 REQ-263 requirements/acceptance matrix/implementation plan and quality contract. Fresh12 native inputs/builder/codec/models/two docs only; reversible namespace/root/version changes from279 and exact accepted285 provenance guard. Local pinned build and negative cases before separately scoped actualSYSTEM; oldUNKNOWN/failures/product/native54 unchanged. | REQ-263 |
+| Implementer | Implemented TASK-286 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1362-20261218034011 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1362-20261218034055. Added fresh task286 native12 QA sources, qa_task286_installed_runtime.py, task286_release_codec.py, qa_task286_context_models.py and two docs. Changed only namespace/root/magic/version18 from corrected279, bound actual285 audit/raw executed files/public hostkey/header. Kept all product54/28 and old inputs/UNKNOWN, no remote invocation. Initial raw-hash transcription refused and corrected before build; explicit newline proof added. | REQ-263 |
+| Validator | Validated command/path TASK-286 REQ-263 source-only:13methods372codec-framing-case-SD negatives plus wrong/duplicate macro and six frozen corruption cases; exact12native/codec substitutions/product28 frozen copies/current54/archive/source142-SDK96-package98; rawCRLF versus normalizedLF explicit proof, Ruffcheck-format/clang-format pass. fixture-only: pinned MSVC14.36/SDK22621 C++20 W4WX static actual configure0/build0 original outputs closed, actor172544/storage258048 imports/caps pass. No remote or native SYSTEM execution; initial local admission failure retained and fixed, parentREQ263 partial. | REQ-263 |
+| Reviewer | Reviewed TASK-286 REQ-263 Implementation Quality Contract in same-agent review. Exact context-only projections preserve corrected two-read full2680/fivecase/SD/Base64/limits; original product54/28 and all failed/UNKNOWN provenance unchanged. Obvious better alternative to reusing old-context binaries or normalizing frozen bytes is a fresh pinned rebuild with exact raw executable-context binding and separate text projection. Local configure/build/models pass; this is prerequisite only, not SYSTEM/production authentication/recovery/fullMB4. Next actual coordinator remains separately scoped. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26489,5 +26489,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-18T03:38:39+00:00 - checkpoint
 
 - Detail: TASK285 ordinary Windows prerequisite verified; parent SYSTEM partial: Fresh source-backed per-exit oracle and stronger raw Job/event/pin proof; complete ordinary QA context accepted; verified: source-only: 10methods132negatives/exact frozen inputs/Ruff/PSparsers/currentdecoder retained8vector byteexact proof. fixture-only: all6RPC0closed/local0closed/signature34runtime7seed/3cases3Jobs53pins/118events62502raw-accounting-order/55post guards pass. Only ordinary prerequisite accepted, no SYSTEM/installed96/fullMB4; parentREQ263 partial.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-18T03:40:02+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1359-20261218034002: new-related-scope TASK286 fresh context-bound native build
+
+### 2026-12-18T03:40:03+00:00 - record-D
+
+- Detail: D-286-1: REQ-263 TASK286 local build prerequisite for fresh actual SYSTEM InstalledRuntime on independently verified new Windows host. Approved ordinary285 audit binds private runtime34/source7/root and55 unchanged guards. Adapt frozen corrected279 twelve native inputs, builder and codec only fresh286 identifiers/magic/version18 and exact285 root; preserve two-read oracle, full2680 canonicalBase64/fivecases/rawSD/security/all byte-time-lifetime assertions. New guard derives context from exact accepted285 audit and coordinator/runner/bootstrap and independent public hostkey record, rejects oldroot/account/prefix/magic/version mismatch. Preserve all old inputs/builds/images/failures/UNKNOWN, native54/product28/source142/SDK96/package98 unchanged. Pinned MSVC14.36/SDK22621 C++20 W4WX static build, current frozen projections and adversarial context cases, no SCM/remote invocation in286. Record local evidence as partial prerequisite, commit/push then separately implement framed original SYSTEM coordinator and one actual monitored run on same approved context. No production caller/initializer/IPC/recovery/fullVPN/MB4 claim. Alternative using old279 binaries would encode old private root, and changing executed sources destroys provenance. Fresh build avoids both; same-agent review and QA-only trust remain explicit.
+- Covers: REQ-263
+
+### 2026-12-18T03:40:08+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T03:40:09+00:00 - role-planner
+
+- Detail: Planned TASK-286 REQ-263 requirements/acceptance matrix/implementation plan and quality contract. Fresh12 native inputs/builder/codec/models/two docs only; reversible namespace/root/version changes from279 and exact accepted285 provenance guard. Local pinned build and negative cases before separately scoped actualSYSTEM; oldUNKNOWN/failures/product/native54 unchanged.
+- Covers: REQ-263
+
+### 2026-12-18T03:40:11+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1362-20261218034011
+
+### 2026-12-18T03:40:13+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-286; ready_output=continuous-hardening-r1362-20261218034011
+
+### 2026-12-18T03:40:52+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1362-20261218034052 for TASK-286
+
+### 2026-12-18T03:40:53+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1362-20261218034053: agent owns TASK-286
+
+### 2026-12-18T03:40:55+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1362-20261218034055 for TASK-286
+
+### 2026-12-18T03:44:43+00:00 - record-I
+
+- Detail: I-286-1: Local initial guard refused session-summary normalized-LF hashes versus actual frozen CRLF bytes before compiler; corrected actualraw binding and explicit constant-text/raw-byte distinction model without touching frozen inputs. Pinned native configure0/build0 and13models/372codec negatives plus context/frozen-corruption gates pass; original build outputs closed. Product54/28/frozen/archive/UNKNOWN unchanged. Build prerequisite only, actualSYSTEM next. Workflow lesson: derive executable provenance from original bytes and distinguish normalized text; no skill change proposed.
+- Covers: REQ-263
+
+### 2026-12-18T03:44:44+00:00 - role-implementer
+
+- Detail: Implemented TASK-286 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1362-20261218034011 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1362-20261218034055. Added fresh task286 native12 QA sources, qa_task286_installed_runtime.py, task286_release_codec.py, qa_task286_context_models.py and two docs. Changed only namespace/root/magic/version18 from corrected279, bound actual285 audit/raw executed files/public hostkey/header. Kept all product54/28 and old inputs/UNKNOWN, no remote invocation. Initial raw-hash transcription refused and corrected before build; explicit newline proof added.
+- Covers: REQ-263
+
+### 2026-12-18T03:44:45+00:00 - role-validator
+
+- Detail: Validated command/path TASK-286 REQ-263 source-only:13methods372codec-framing-case-SD negatives plus wrong/duplicate macro and six frozen corruption cases; exact12native/codec substitutions/product28 frozen copies/current54/archive/source142-SDK96-package98; rawCRLF versus normalizedLF explicit proof, Ruffcheck-format/clang-format pass. fixture-only: pinned MSVC14.36/SDK22621 C++20 W4WX static actual configure0/build0 original outputs closed, actor172544/storage258048 imports/caps pass. No remote or native SYSTEM execution; initial local admission failure retained and fixed, parentREQ263 partial.
+- Covers: REQ-263
+
+### 2026-12-18T03:44:46+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-286 REQ-263 Implementation Quality Contract in same-agent review. Exact context-only projections preserve corrected two-read full2680/fivecase/SD/Base64/limits; original product54/28 and all failed/UNKNOWN provenance unchanged. Obvious better alternative to reusing old-context binaries or normalizing frozen bytes is a fresh pinned rebuild with exact raw executable-context binding and separate text projection. Local configure/build/models pass; this is prerequisite only, not SYSTEM/production authentication/recovery/fullMB4. Next actual coordinator remains separately scoped.
+- Covers: REQ-263
+
+## TASK286 fresh native fixture built; actual SYSTEM pending (gate: partial)
+
+- Timestamp: 2026-12-18T03:44:47+00:00
+- Delivered: Fresh exact-context native12/builder/codec/source models and actual pinned build
+- Verified: source-only:13model methods372codec negatives plus context/admission cases and exact frozen projections/Ruff/clang-format. fixture-only: pinned configure0/build0/imports/caps and original output closure, no native target execution. ParentREQ263 partial.
+- Next: Commit/push286 then separately scope fresh actual SYSTEM coordinator using286 exactbuild and approved285 runtime/root34/source7/55guard/outside baseline; use framed PS input and bounded memory manifest adapter. Retain all original full2680/fivecase/read2/SD/Job/SCM/cleanup-before54pins constraints. Actual once with finite original monitoring, preserve all UNKNOWN/failed contexts. Trusted production caller/initializer/IPC/recovery/fullMB4 still pending.
+- Covers: REQ-263
+
+### Verification - TASK286 fresh native fixture built; actual SYSTEM pending (gate: partial)
+
+- Timestamp: 2026-12-18T03:44:47+00:00
+- Verified: source-only:13model methods372codec negatives plus context/admission cases and exact frozen projections/Ruff/clang-format. fixture-only: pinned configure0/build0/imports/caps and original output closure, no native target execution. ParentREQ263 partial.
+- Covers: REQ-263
+
+### 2026-12-18T03:44:47+00:00 - checkpoint
+
+- Detail: TASK286 fresh native fixture built; actual SYSTEM pending: Fresh exact-context native12/builder/codec/source models and actual pinned build; verified: source-only:13model methods372codec negatives plus context/admission cases and exact frozen projections/Ruff/clang-format. fixture-only: pinned configure0/build0/imports/caps and original output closure, no native target execution. ParentREQ263 partial.; gate: partial
 - Covers: REQ-263
 
