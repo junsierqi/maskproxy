@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 retained SCM reference prerequisite for genuine MSI write fault
-- Next gate: Source-only ownership design reviewed; all native SCM/fault evidence deferred
+- Current focus: MB4 REQ267 actual retained SCM reference lifecycle prerequisite
+- Next gate: Source/build/localnegative and purepolicy evidence passes; native SCM rundown/cleanup unrun
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-311 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Design-only two docs/ledger, original exclusivelycreated SCM borrow and realMSI thread contract unchanged; official process-local OpenService/DeleteService, current initializer/identity source and294-301-310 ownership evidence inspected. Planned overlapping independent QAobserver before creatorEOS, distinct cleanupactor afterwriter, separate312build/313actual SCM proof before state fault. source-only review/no fixture execution claimed; no crossprocessSCM/name-only authority/mockedMSI/OSexit-as-knownclose. All59-310/SDK frozen. | REQ-267 |
-| Implementer | Implemented TASK-311 REQ-267 design documentation under READY_TASK_OUTPUT_ID continuous-hardening-r1446-20261218113633 PRE_EDIT_OK_ID continuous-hardening-preedit-r1446-20261218113710. Two docs/ledger only; originalcreator/MSI action-thread/no mutablechildren/writeunknown contract unchanged. Documented distinct overlapping live QAobserver SC_HANDLE, process-local API constraints, retained-SCM prerequisite then future actualpartialWriteFile fault/metadata cleanupactor afterwriterEOS; OSretirement notnativeknownclose/recovery. No tests/nativecode/target mutation; all59-310-SDK exact. | REQ-267 |
-| Validator | Validated command/path TASK-311 REQ-267 source-only: read installed_initializer.hpp initialize_fresh/close, storage_identity.cpp create/commit WriteFile-before-flush/writeunknown, service_installation creator-borrow policy,294 serviceSD/metadata and301/310 evidence. Official OpenService caller-local and DeleteService allrefs/nonrunning rules support distinct observer, not crossprocessSCM or name-only ownership. Ownership table separates creator/writer from QAobserver/cleanupactor and OSretirement from knownclose; all59/SDK/frozen302-310 byte-exact. fixture-only: none executed;312sourcebuild/313actual retained-SCM and laterstatefault remain required. Documentation diff/secret/index checks only; no product behavior acceptance. | REQ-267 |
-| Reviewer | Reviewed TASK-311 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern originalinitializer borrow not replaced/opened byname, independent process-local observer acquiredwhilecreatorlive and heldthrough retirement; no opaqueSCM transfer or SID-as-objectID. Obvious better alternative to altering productAPI or using mockedMSI authority is explicit ownership roles plus separate retained-SCM prerequisite. No writefault/metadata handoff claimedrun; helper-vs-writer Jobs/strict IDs-SDs/no mutableexports/no knownclose fromOSexit preserved. Approve scoped source-only design, all59-310 unchanged/fullREQ267 recovery-caller-MB4 open. | REQ-267 |
+| Planner | Planned TASK-312 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. FourprivateQA/two docs/build-only/all59-311-SDK fixed. GenuineMSI originalcreator service retained untilhostEOS, distinct process-local observer QUERY-config-status/readcontrol/delete acquiredlive beforeACK, config-SID-SD/STOPPEDPID0, cleanup only afteroriginalhost+Jobs. Source parent/build namedprojection, nativeformat/Ruff/pinnedlocalinvalidMSI0-noservice/helper-client/package74wire and pureSCMpolicy negatives only; no actualSCM until313. Originalinitializerborrow unchanged/no SC_HANDLE transfer/name-only adoption/start/stop/sharedhostkill/unknownretry or Statefault/fullREQ267 claim. | REQ-267 |
+| Implementer | Implemented TASK-312 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1449-20261218114234 PRE_EDIT_OK_ID continuous-hardening-preedit-r1449-20261218114334. FourprivateQA/two docs/service-only parent named additions/independent process-local observer/purepolicy models/namedbuilder/newfrozenv2 receipt. Realgate beforeSvc creation, originalSCM graph retainedtohostEOS/no sourceStartDeleteClose, observer live-beforeACK and retirement/delete-once/absence gates. Corrected API success-size assumption beforetarget,116v1files and C4324 compilefailure preserved.11pinnedcommands0/localnegative/pure74+62 models; all59-311-SDK unchanged, no actualSCM or target/fullREQ267 claim. | REQ-267 |
+| Validator | Validated command/path TASK-312 REQ-267 source-only: parent namedexpected bytes/builder AST exact, realoriginalMSI gate before outputs/retainedoriginalSCM no close-delete-start, originalservice_installation.cpp linked unchanged, boundedobserver config-SID-SD/readquery-delete ownership/SIGINT/acquisition and originalhost-Jobs cleanup gates. All59-311-SDK/v1 frozen116 exact; failureonlypcbBytesNeeded fixed to nativeallocation/SDlength, original C4324 failure retained/naturalDWORD8 fix. fixture-only: v2dloi43we11commands0EOF pinnedW4WX/staticCRT/format-Ruff/74wire+34SD19snapshot4earlydelete5pointer negatives; actual DLL3invalidMSI0 errors6/zeroFS-child-Svc/knownfree/helper16944exit5/client29568exit740EOF/package66-50closes/2schema variants. No actualSCM/localservice creation or target; actual313 required. | REQ-267 |
+| Reviewer | Reviewed TASK-312 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern genuinecreator retained/process-local observer is separateQAref not originalborrow replacement; no SC_HANDLE duplication/name-only adoption/start/stop/hostkill/unknownretry. Obvious better alternative to unsafeStatefault beforeownership proof is service-only prerequisite with explicit delete-after-original-lifetime, same-held snapshot/oncecloses/nativeabsence. Nativevalidity/length contract fixed beforetarget, masks serviceALL vs fileALL tested; naturallyalignedSID avoidsW4WX suppression. All59-311/v1/failures/caps preserved. Approve source/build partial only, actual313SCM rundown/current305 restoration and laterStatefault/recovery/caller/fullMB4 open. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -29394,5 +29394,144 @@ REQ267 concurrency/crash recovery/caller/fullMB4 remain open.
 ### 2026-12-18T11:38:54+00:00 - checkpoint
 
 - Detail: TASK311 genuine MSI fault ownership design: Source/API-backed original creator/observer/cleanup ownership boundaries and staged retained-SCM prerequisite before real write fault; verified: source-only: original initializer/service/identity contracts, official SCM process-local/deletion lifetime,294-301-310 evidence and unchanged59-310-SDK/documentdiff. fixture-only: none executed; no test or target mutation.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T11:42:24+00:00 - record-D
+
+- Detail: D-312-1: REQ267/TASK311 source-build-only retained SCM reference prerequisite, four privateQA/two docs, allproduct59/SDK/302-311 history unchanged. Derive parent from frozen307: after real original deferredSYSTEM/noThread MSI gate and receiver/helper image binding, exclusively create fixed dedicated disabled neverstarted MaskProxyMsiReference312 service pointing only to pinned helper, set strict actualSYSTEM/Admin serviceSD/unrestrictedSID, inspect exact config-SD-SID/status using original service_installation.cpp. Retain original creator/SCM handles in preexisting heap Call graph through natural MSIhostEOS; never CloseServiceHandle/DeleteService/StartService in DLL, record intentional retention distinct from knownclose. Preserve entire existing five-readcap ABI2/GENERIC_READ/USER ACK/suspended helper/active1-noKill Job/host109ms priorproof only/unknown graph rules; no ProgramFiles/store/DPAPI/VPN writes. Build futureworker observer class: independently OpenSCMConnect/OpenService QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE while originalcreatorhost live beforeACK, validate bounded native config/SIDtype/SID96byte serviceSD and stoppedPID0, retain own process-local reference across hostEOS. This is QAobserver ref, never initializer originalborrow or name-only authority; no SC_HANDLE/MSIHANDLE transfer. After originalhost/helper/client/wholeJobs/EOF knownretired, compare same observer ref snapshot, ownedDelete once/CloseService once/bounded1060absence/managerClose once; any failed native output/delete/close retains graph with no retries/adoption/oldcleanup. Separate pure bounded service descriptor/config-context/model negatives and build-only native actualMSI0/noServicecalls/knownDLLfree/helper5/client740-or87/package schema/74wire evidence, no local service creation or target. Newbuilder named309 projection/freshrun/packageboundclient includes newparent, observer+models inputs, original service_installation.cpp CMake adapter and frozen311. PinnedMSVC14.36 SDK22621 C++20/W4WX/staticCRT, image262144/frame8192-stream16384/context1MiB/5sec/30sec limits unchanged. Native source aliases/diff reviewed, local descriptor models not claimed actualSCM, source-only ownership/cleanup preconditions and current305 lineage. Docs/roles/partialcheckpoint/commit/push then separatelygated313 trueMSI service-reference observation. No State writefault yet; allREQ267 fault/concurrency/crash recovery/caller/fullMB4 pending.
+- Covers: REQ-267
+
+### 2026-12-18T11:42:30+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T11:42:32+00:00 - role-planner
+
+- Detail: Planned TASK-312 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. FourprivateQA/two docs/build-only/all59-311-SDK fixed. GenuineMSI originalcreator service retained untilhostEOS, distinct process-local observer QUERY-config-status/readcontrol/delete acquiredlive beforeACK, config-SID-SD/STOPPEDPID0, cleanup only afteroriginalhost+Jobs. Source parent/build namedprojection, nativeformat/Ruff/pinnedlocalinvalidMSI0-noservice/helper-client/package74wire and pureSCMpolicy negatives only; no actualSCM until313. Originalinitializerborrow unchanged/no SC_HANDLE transfer/name-only adoption/start/stop/sharedhostkill/unknownretry or Statefault/fullREQ267 claim.
+- Covers: REQ-267
+
+### 2026-12-18T11:42:34+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1449-20261218114234
+
+### 2026-12-18T11:42:36+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-312; ready_output=continuous-hardening-r1449-20261218114234
+
+### 2026-12-18T11:43:31+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1449-20261218114331 for TASK-312
+
+### 2026-12-18T11:43:33+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1449-20261218114333: agent owns TASK-312
+
+### 2026-12-18T11:43:34+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1449-20261218114334 for TASK-312
+
+### 2026-12-18T11:58:39+00:00 - record-I
+
+- Detail: I-312-1: Source/API review found v1 observer assumed pcbBytesNeeded success length; docs guarantee it only for insufficient-buffer failure. v2 uses bounded original8192 allocation/native SD validity-length like unchanged product source;5 pointer refusals. Preserve116v1files/receipt, no target/localSCM execution. W4WX C4324 sourcefailure retained/fixed naturalDWORD8 SID32 without suppression.
+- Covers: REQ-267
+
+### 2026-12-18T11:58:39+00:00 - record-D
+
+- Detail: D-312-2: ## TASK312 retained SCM observer fixture built
+
+The private parent derives from307 with named service-only additions. After the
+unchanged real deferredSYSTEM/noThread gate and receiver/helper binding, it
+exclusively creates a dedicated disabled never-started QA service pointing to
+the pinned helper, applies exact SYSTEM/Admin serviceSD/unrestrictedSID and
+checks the native configuration/SD/stoppedPID0 using unchanged product
+service_installation.cpp. Original SCM/creator contexts intentionally remain
+in the heap Call graph through hostEOS; source contains no start/delete/SCM-close
+calls. This is not an initializer borrow substitution or knownclose claim.
+
+Future worker observer owns its separate process-local reference, requested
+QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE only while creator host is live.
+Native configuration pointers stay inside the original bounded allocation;
+serviceSID/type/status and protected96-byte SYSTEM/Admin descriptor are checked.
+SIGINT is deferred with the approved existing runtime ownership critical
+section around handle acquisition/mutation/close. Deletion requires explicit
+original host and whole-job retirement, same live observer snapshot, one delete,
+one service close, bounded native1060 absence and one SCM close. Unknown or
+unexpected outputs remain in the full owner without retry/adoption/destructor
+cleanup. These actual SCM branches remain unrun.
+
+I-312-1 was found during source/API review before target use: successful
+QueryServiceConfig/QueryServiceObjectSecurity do not promise pcbBytesNeeded as
+output length. See
+[configuration query](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-queryserviceconfigw)
+and [service security query](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-queryserviceobjectsecurity).
+The v2 observer follows original product policy: bound pointers by supplied
+8192-byte allocation and obtain descriptor length from native validity/length
+APIs, without using failure-only output on success. Five explicit synthetic
+pointer/header/alignment/string refusals cover the added parser boundary.
+All116 frozen v1 source/build/capture files and its receipt remain unchanged;
+v1 was never connected to a target or treated as actual SCM acceptance.
+
+Initial f93n_h7e native build stopped on W4/WX C4324 for explicit SID alignment.
+Its source/logs remain preserved. Naturally aligned eightDWORD storage keeps
+the complete SID32 and avoids padding suppression; no warning level changed.
+Fresh v2 stage dloi43we passes eleven pinned MSVC14.36/SDK22621/C++20/staticCRT/
+W4WX build/check commands, native format/Ruff,74 frozen wire negatives and
+34 descriptor/19 service-snapshot/4 premature-delete/5 pointer refusals.
+These are fixture-only policy checks, not actual native SCM observations.
+
+Actual local DLL zero-session calls each return1603/error6, with no file/child/
+service request or creator output; originalDLL free once succeeds. Original
+helper16944 exits5 and client29568 exits740/outputEOF. No actual service is
+created locally. Helper152576/DLL154112/client164352/MSI176128 bytes remain
+below262144; package SDK construction66/acceptedinspection50 knowncloses and
+two invalid schema variants reject. Fresh compiled run and service identity
+are private calling metadata; new receipt does not overwrite v1.
+
+All59 product/SDK/302-311 evidence remains byte-exact. Original five-readcap
+ABI2/GENERIC_READ/USER ACK/suspendedhelper/active1-noKill Job, host/process/thread/
+EOF/pin retirement and all time/frame/context limits remain unchanged. No target
+connection/upload/MSI install/ProgramFiles/store/DPAPI/VPN action occurs.
+
+Next separately gate one actual313 retained-SCM scenario on current305: external
+observer opens while original creator blocks on ACK, source creator intentionally
+retains references until originalhostEOS, then original client/helper/Jobs/pipe
+retire before owned service deletion/knowncloses/absence/full305 restoration.
+Actual rundown, deletion timing and current context restoration are unverified.
+No State writefault/recovery/caller/fullMB4 acceptance follows from this build.
+Same-agent source/build review; all old UNKNOWN remains protected.
+- Covers: REQ-267
+
+### 2026-12-18T11:58:40+00:00 - role-implementer
+
+- Detail: Implemented TASK-312 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1449-20261218114234 PRE_EDIT_OK_ID continuous-hardening-preedit-r1449-20261218114334. FourprivateQA/two docs/service-only parent named additions/independent process-local observer/purepolicy models/namedbuilder/newfrozenv2 receipt. Realgate beforeSvc creation, originalSCM graph retainedtohostEOS/no sourceStartDeleteClose, observer live-beforeACK and retirement/delete-once/absence gates. Corrected API success-size assumption beforetarget,116v1files and C4324 compilefailure preserved.11pinnedcommands0/localnegative/pure74+62 models; all59-311-SDK unchanged, no actualSCM or target/fullREQ267 claim.
+- Covers: REQ-267
+
+### 2026-12-18T11:58:41+00:00 - role-validator
+
+- Detail: Validated command/path TASK-312 REQ-267 source-only: parent namedexpected bytes/builder AST exact, realoriginalMSI gate before outputs/retainedoriginalSCM no close-delete-start, originalservice_installation.cpp linked unchanged, boundedobserver config-SID-SD/readquery-delete ownership/SIGINT/acquisition and originalhost-Jobs cleanup gates. All59-311-SDK/v1 frozen116 exact; failureonlypcbBytesNeeded fixed to nativeallocation/SDlength, original C4324 failure retained/naturalDWORD8 fix. fixture-only: v2dloi43we11commands0EOF pinnedW4WX/staticCRT/format-Ruff/74wire+34SD19snapshot4earlydelete5pointer negatives; actual DLL3invalidMSI0 errors6/zeroFS-child-Svc/knownfree/helper16944exit5/client29568exit740EOF/package66-50closes/2schema variants. No actualSCM/localservice creation or target; actual313 required.
+- Covers: REQ-267
+
+### 2026-12-18T11:58:42+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-312 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern genuinecreator retained/process-local observer is separateQAref not originalborrow replacement; no SC_HANDLE duplication/name-only adoption/start/stop/hostkill/unknownretry. Obvious better alternative to unsafeStatefault beforeownership proof is service-only prerequisite with explicit delete-after-original-lifetime, same-held snapshot/oncecloses/nativeabsence. Nativevalidity/length contract fixed beforetarget, masks serviceALL vs fileALL tested; naturallyalignedSID avoidsW4WX suppression. All59-311/v1/failures/caps preserved. Approve source/build partial only, actual313SCM rundown/current305 restoration and laterStatefault/recovery/caller/fullMB4 open.
+- Covers: REQ-267
+
+## TASK312 retained SCM observer fixture built (gate: partial)
+
+- Timestamp: 2026-12-18T11:58:43+00:00
+- Delivered: GenuineMSI service-only retained creator source, independent observer/deferred owneddelete and fresh pinned v2 build with policy/API contract evidence
+- Verified: source-only: namedparent/builder/originalgate-SCMretention/observerboundedownership/frozen59-311/116v1/caps. fixture-only:11pinnedcommands0/localinvalidMSI0-noSvc/knownfree/helper16944exit5/client29568exit740EOF/package/74wire+62SCMpolicy vectors. No actualSCM or target.
+- Next: Commit/push312 then TASK313 separately gate current305 genuineMSI retained-SCM observation using v2images/runaae63873b13f and compiled MaskProxyMsiReference312. Embed frozenobserver into generatedworker; exact12support inventory, acquire independentquery-status-readcontrol-delete ref whileoriginalcreatorhost live beforeACK, originalhost/client/helper/wholeJobs/EOF then sameobserver unchanged/oneDelete/knownclose/native1060absence/managerclose/55pins and full305restore. Originalcreator intentionalOSretirement not knownClose, unknowns retaingraph/no retry/oldcleanup. No Statefault until this prerequisite; fullREQ267/MB4 open.
+- Covers: REQ-267
+
+### Verification - TASK312 retained SCM observer fixture built (gate: partial)
+
+- Timestamp: 2026-12-18T11:58:43+00:00
+- Verified: source-only: namedparent/builder/originalgate-SCMretention/observerboundedownership/frozen59-311/116v1/caps. fixture-only:11pinnedcommands0/localinvalidMSI0-noSvc/knownfree/helper16944exit5/client29568exit740EOF/package/74wire+62SCMpolicy vectors. No actualSCM or target.
+- Covers: REQ-267
+
+### 2026-12-18T11:58:43+00:00 - checkpoint
+
+- Detail: TASK312 retained SCM observer fixture built: GenuineMSI service-only retained creator source, independent observer/deferred owneddelete and fresh pinned v2 build with policy/API contract evidence; verified: source-only: namedparent/builder/originalgate-SCMretention/observerboundedownership/frozen59-311/116v1/caps. fixture-only:11pinnedcommands0/localinvalidMSI0-noSvc/knownfree/helper16944exit5/client29568exit740EOF/package/74wire+62SCMpolicy vectors. No actualSCM or target.; gate: partial
 - Covers: REQ-267
 

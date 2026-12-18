@@ -3087,3 +3087,6 @@ TASK310 [accepts trueMSI readonly lifetime](windows-owner-installation.md#task31
 
 
 TASK311 records [real MSI fault ownership design](windows-owner-installation.md#task311-real-msi-fault-ownership-design), source/API review only. Keep original creator SC_HANDLE and real MSI thread; external observer opens a distinct live reference before ACK/creator exit. First separately build/run retained-SCM lifecycle proof, then first-State-write injection and SYSTEM metadata cleanup design. No code/test/remote mutation or acceptance claim; all59-310/SDK unchanged/fullREQ267 pending.
+
+
+TASK312 [builds retained-SCM observer prerequisite](windows-owner-installation.md#task312-retained-scm-observer-fixture-built): realMSI-gated service-only parent, distinct live observer/deferred owneddelete, no crossprocessSCM. v2 fixes failure-only pcbBytesNeeded assumption;116v1files and C4324 failure preserved.11 pinnedcommands0/localMSI0-noService/DLLfree/helper16944exit5/client29568exit740EOF/74wire+62SCM-policy refusals pass; all59-311 frozen. No actualSCM creation/target;313 must establish rundown/delete/absence/305restoration before Statefault/fullREQ267.

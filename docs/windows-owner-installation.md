@@ -4993,3 +4993,67 @@ SCM rundown/namespace lifetime, metadata handoff and fault cleanup; source/build
 and actual runs need their own gates. All59 product/SDK/302-310 evidence remains
 byte-exact. No test or remote mutation occurs in311. Same-agent design review;
 REQ267 concurrency/crash recovery/caller/fullMB4 remain open.
+
+
+## TASK312 retained SCM observer fixture built
+
+The private parent derives from307 with named service-only additions. After the
+unchanged real deferredSYSTEM/noThread gate and receiver/helper binding, it
+exclusively creates a dedicated disabled never-started QA service pointing to
+the pinned helper, applies exact SYSTEM/Admin serviceSD/unrestrictedSID and
+checks the native configuration/SD/stoppedPID0 using unchanged product
+service_installation.cpp. Original SCM/creator contexts intentionally remain
+in the heap Call graph through hostEOS; source contains no start/delete/SCM-close
+calls. This is not an initializer borrow substitution or knownclose claim.
+
+Future worker observer owns its separate process-local reference, requested
+QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE only while creator host is live.
+Native configuration pointers stay inside the original bounded allocation;
+serviceSID/type/status and protected96-byte SYSTEM/Admin descriptor are checked.
+SIGINT is deferred with the approved existing runtime ownership critical
+section around handle acquisition/mutation/close. Deletion requires explicit
+original host and whole-job retirement, same live observer snapshot, one delete,
+one service close, bounded native1060 absence and one SCM close. Unknown or
+unexpected outputs remain in the full owner without retry/adoption/destructor
+cleanup. These actual SCM branches remain unrun.
+
+I-312-1 was found during source/API review before target use: successful
+QueryServiceConfig/QueryServiceObjectSecurity do not promise pcbBytesNeeded as
+output length. See
+[configuration query](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-queryserviceconfigw)
+and [service security query](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-queryserviceobjectsecurity).
+The v2 observer follows original product policy: bound pointers by supplied
+8192-byte allocation and obtain descriptor length from native validity/length
+APIs, without using failure-only output on success. Five explicit synthetic
+pointer/header/alignment/string refusals cover the added parser boundary.
+All116 frozen v1 source/build/capture files and its receipt remain unchanged;
+v1 was never connected to a target or treated as actual SCM acceptance.
+
+Initial f93n_h7e native build stopped on W4/WX C4324 for explicit SID alignment.
+Its source/logs remain preserved. Naturally aligned eightDWORD storage keeps
+the complete SID32 and avoids padding suppression; no warning level changed.
+Fresh v2 stage dloi43we passes eleven pinned MSVC14.36/SDK22621/C++20/staticCRT/
+W4WX build/check commands, native format/Ruff,74 frozen wire negatives and
+34 descriptor/19 service-snapshot/4 premature-delete/5 pointer refusals.
+These are fixture-only policy checks, not actual native SCM observations.
+
+Actual local DLL zero-session calls each return1603/error6, with no file/child/
+service request or creator output; originalDLL free once succeeds. Original
+helper16944 exits5 and client29568 exits740/outputEOF. No actual service is
+created locally. Helper152576/DLL154112/client164352/MSI176128 bytes remain
+below262144; package SDK construction66/acceptedinspection50 knowncloses and
+two invalid schema variants reject. Fresh compiled run and service identity
+are private calling metadata; new receipt does not overwrite v1.
+
+All59 product/SDK/302-311 evidence remains byte-exact. Original five-readcap
+ABI2/GENERIC_READ/USER ACK/suspendedhelper/active1-noKill Job, host/process/thread/
+EOF/pin retirement and all time/frame/context limits remain unchanged. No target
+connection/upload/MSI install/ProgramFiles/store/DPAPI/VPN action occurs.
+
+Next separately gate one actual313 retained-SCM scenario on current305: external
+observer opens while original creator blocks on ACK, source creator intentionally
+retains references until originalhostEOS, then original client/helper/Jobs/pipe
+retire before owned service deletion/knowncloses/absence/full305 restoration.
+Actual rundown, deletion timing and current context restoration are unverified.
+No State writefault/recovery/caller/fullMB4 acceptance follows from this build.
+Same-agent source/build review; all old UNKNOWN remains protected.
