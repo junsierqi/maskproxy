@@ -3452,3 +3452,58 @@ native tests and existing fault evidence, select the smallest missing required
 component, then plan/build/validate it before production linking or activation.
 
 Private task287-system-installed-runtime-audit.json SHA256 5e2e5d2c51d6f133c0c38e6e5a260f844aa79ba56964bf8c1bfe6ef151de223d; executed coordinator SHA256 072f68b284013ba58a431167c2cefbc53c5a40144eaa15ca79d277e38d1e32a7; runner raw SHA256 d1106d1effdd53d65ec1602216ed6014bac1157e8ac2b62e7e500977fda0fff6.
+
+
+## TASK288 ordinary token-close uncertainty boundary accepted
+
+Source inspection after287 found no token-close failure case in the eight native
+InstalledRuntime context/refusal tests. A private QA copy replaces exactly the
+single token-loop CloseHandle call. Its wrapper calls the actual original OS
+CloseHandle once; only after success does it increment the real-close receipt,
+set ERROR_GEN_FAILURE31 and return FALSE. No production test flag/seam/API or
+product byte changed. The complete original54 snapshot remains frozen, including
+original CMake and tests; only the isolated QA build graph selects the explicit
+instrumented translation unit and new test executable. Canonical formatting is
+used in memory to compare code projections, never to rewrite accepted files.
+
+The derived native test preserves all original fake-service-SID absence checks,
+no-file/root/image/data/crypto observations, control-token close, fresh/invalid
+cases and original own-thread restoration. Only the two token-owning refused
+owners take the injected branch: ordinary principal refusal with its actual
+process token, and self-impersonation refusal with its actual thread token.
+Each observes one real native close followed by false31, native_unknown true,
+closed false/close_error31, no published record, unchanged refused business
+outcome/original error and zero acknowledged context closes. A second close
+returns false without another hook/native close; reopening is terminal without
+new token queries. Unknown owner objects remain referenced through original test
+process exit, with no destructor cleanup, stale-HANDLE retry or PID adoption.
+The operation thread explicitly returns to the original no-token state.
+
+Pinned MSVC14.36.32532/SDK22621/C++20/staticCRT/W4WX configure0/build0/test0 complete
+in fresh local stage, all original stdout/stderr streams closed. Native output
+reports eight context cases, two real original token closes/two injected31
+observations, two unknown owners/no retry, independent control close and restored
+no-token identity; group_queries0 is the observed local ordinary context.
+Test runtime0.071seconds; original test stderr empty. Seven negative in-memory
+projection/admission models reject changed hook/reentry/fake-SID/no-files/owner
+retention/native-header/accepted287 bytes. Exact native54/frozen inputs/current
+source142/SDK96/package98/old UNKNOWN remain unchanged. Ruff/format and native
+clang-format dry-run pass; imports exclude child/service creation, privilege
+adjustment and forced-thread termination. No remote, SCM, root or network test
+was launched, and the actual fixture creates no subprocess or Job of its own.
+
+This is an actual native token lifecycle with an explicitly injected failed
+observation, not evidence that OS CloseHandle itself failed. The physically
+closed token is not retried even though the composition cannot acknowledge it.
+It verifies the bounded refused-owner unknown latch/business-result/once-close
+contract only; it does not prove positive SYSTEM data/image-parent retention,
+partial native acquisition, crash recovery or production caller authentication.
+The unchanged original unit-test suffix says SYSTEM positive is unexecuted in
+this local fixture; actual positive287 remains separate accepted evidence.
+Same-agent review only; wholeREQ263/fullVPN/MB4 remain partial. Next choose the
+missing positive composition dependency-retention fault after reviewing287 and
+historical274 original-child exit/Job/independent-cleanup proof. Keep this local
+scope and all historical failures/UNKNOWN immutable; never use its synthetic
+return as permission to clean or activate production resources.
+
+Private task288-token-fault-build.json SHA256 afad08298b56b868a9654665a53a508a05509ac812de9362ebefa70e02719317; native test image SHA256 5a6c87e599c750d05233080f5c4d30f4cc72b8d8f41f8ed97bb96c7768a15561.

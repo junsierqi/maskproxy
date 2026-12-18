@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T03:52:43+00:00",
+  "updated_at_utc": "2026-12-18T04:00:22+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1365-20261218034615",
-  "exploration_output_plan_revision": 1365,
-  "exploration_output_at_utc": "2026-12-18T03:46:15+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1368-20261218035504",
+  "exploration_output_plan_revision": 1368,
+  "exploration_output_at_utc": "2026-12-18T03:55:04+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1365-20261218034615",
-  "ready_task_output_plan_revision": 1365,
-  "ready_task_output_at_utc": "2026-12-18T03:46:15+00:00",
-  "current_focus": "REQ263 composition uncertainty/failure/concurrency/recovery after actual positive component",
-  "next_gate": "Actual fivecase component accepted; parent failure/recovery scope remains",
+  "ready_task_output_id": "continuous-hardening-r1368-20261218035504",
+  "ready_task_output_plan_revision": 1368,
+  "ready_task_output_at_utc": "2026-12-18T03:55:04+00:00",
+  "current_focus": "Positive SYSTEM composition dependency retention under close uncertainty",
+  "next_gate": "Ordinary token boundary accepted; positive composition uncertainty/recovery pending",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3453,6 +3453,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK288 ordinary token-close observation uncertainty accepted; parent partial",
+      "timestamp_utc": "2026-12-18T04:00:21+00:00",
+      "event_sequence": 4960,
+      "delivered": "Private one-site instrumentation and actual process/thread refused-owner unknown/no-retry/business-state evidence",
+      "verified": "source-only: exact frozen54/accepted287/projections/7negative models/Ruff-clang-format/imports. fixture-only: pinned configure0/build0/test0 outputsclosed,8contexts/two actual token closes then injectedfalse31/no retry/no record/unchanged business errors/control token/ownthread restored. Bounded local component only, positiveSYSTEM dependency retention and recovery/fullREQ263/MB4 pending.",
+      "next": "Commit/push288 then review actual287 full composition and historical274 original-child closefault. Plan smallest missing positiveSYSTEM dependency-retention uncertainty proof using original child lifetime and independent wholeJob-empty before any fixture cleanup; do not retry unknown owner/close or alter product/accepted inputs. Preserve all historical UNKNOWN. Trusted production caller/initializer/IPC/recovery/fullVPN remains unimplemented.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-263"
+      ]
     }
   ],
   "blocks": [
@@ -5314,8 +5326,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1365,
-  "event_sequence": 4947,
+  "plan_revision": 1368,
+  "event_sequence": 4961,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9342,6 +9354,16 @@
           "REQ-263"
         ],
         "plan_revision": 1365
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:55:03+00:00",
+        "event_sequence": 4950,
+        "role": "planner",
+        "evidence": "Planned TASK-288 REQ-263 requirements/acceptance matrix/implementation plan and quality contract: exact private one-token-close-site instrumentation and original eight-context-test derivative; two refused token owners must latch unknown/31 without business-state change/retry or filesystem access. Frozen54/28/current runtime/accepted287 unchanged. Source projections and pinned actual local build/test, original outputs observed; positive SYSTEM dependency uncertainty/recovery and production caller/fullMB4 deferred.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1368
       }
     ],
     "implementer": [
@@ -12467,6 +12489,16 @@
           "REQ-263"
         ],
         "plan_revision": 1365
+      },
+      {
+        "timestamp_utc": "2026-12-18T04:00:19+00:00",
+        "event_sequence": 4957,
+        "role": "implementer",
+        "evidence": "Implemented TASK-288 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1368-20261218035504 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1368-20261218035532. Added task288-instrumented-runtime.cpp/task288-token-fault-test.cpp/qa_task288_token_fault.py and two docs. Exactly one token-loop call in private copy, actual OSclose once then injectedfalse31, derived eight-context test adds two refused-owner unknown/no-retry/no-record/unchanged business-state assertions. Original54 and accepted native builds/cohorts unchanged; owners retained until process exit, no production seam/remote/files/service/network change.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1368
       }
     ],
     "validator": [
@@ -15381,6 +15413,16 @@
           "REQ-263"
         ],
         "plan_revision": 1365
+      },
+      {
+        "timestamp_utc": "2026-12-18T04:00:20+00:00",
+        "event_sequence": 4958,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-288 REQ-263 source-only: exact one-site and original-test-outside-branch projections/current54/accepted287/frozen sources,7negative models/hooks/reentry/fakeSID/no-files/retention/corrupt bytes, Ruff-format/clang-format/import checks. fixture-only: pinned MSVC14.36 SDK22621 C++20 W4WX configure0/build0/test0 all original outputsclosed; actual8cases/two process-thread token closes followedfalse31, unknown2/no retry/no record/reopen/no acknowledgedclose/business error retained, original fakeSID absence/no-files/controlclose/ownthread no-token restoration, test0.071s stderr empty. No remote or actual OSfailure or positiveSYSTEM parent-retention/recovery claim; parentREQ263 partial, all original coordinators observed.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1368
       }
     ],
     "reviewer": [
@@ -18285,6 +18327,16 @@
           "REQ-263"
         ],
         "plan_revision": 1365
+      },
+      {
+        "timestamp_utc": "2026-12-18T04:00:20+00:00",
+        "event_sequence": 4959,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-288 REQ-263 Implementation Quality Contract in same-agent review. One explicit private hook after real original close tests composition false31 latch and terminal once-only state; it does not fabricate actual OSfailure or positive parent-retention evidence. Original token handles never retried/adopted, unknown objects stay alive through original process exit, original no-files and thread restoration preserved. Obvious better alternative to adding a production fault knob or forcing invalid HANDLE reuse is exact private instrumentation with real-close receipt and independent source projection. Native54/accepted287/frozen UNKNOWN unchanged; actual local tests and7negative cases pass. Accept bounded component only, next positive dependency-retention/original-child lifetime remains pending.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1368
       }
     ],
     "closer": []
@@ -18292,22 +18344,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4937,
+  "exploration_output_event_sequence": 4951,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4938,
+  "ready_task_output_event_sequence": 4952,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1305-20261217071511",
-      "timestamp_utc": "2026-12-17T07:15:11+00:00",
-      "plan_revision": 1305,
-      "event_sequence": 4686,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-270"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1309-20261217072449",
       "timestamp_utc": "2026-12-17T07:24:49+00:00",
@@ -18516,15 +18557,26 @@
         "TASK-287"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1368-20261218035504",
+      "timestamp_utc": "2026-12-18T03:55:04+00:00",
+      "plan_revision": 1368,
+      "event_sequence": 4952,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-288"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-287",
-  "current_task_entered_at_utc": "2026-12-18T03:46:17+00:00",
-  "current_task_event_sequence": 4939,
-  "current_task_ready_output_id": "continuous-hardening-r1365-20261218034615",
+  "current_task_id": "TASK-288",
+  "current_task_entered_at_utc": "2026-12-18T03:55:06+00:00",
+  "current_task_event_sequence": 4953,
+  "current_task_ready_output_id": "continuous-hardening-r1368-20261218035504",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T03:52:43+00:00",
-  "current_task_closure_event_sequence": 4947,
+  "current_task_closed_at_utc": "2026-12-18T04:00:22+00:00",
+  "current_task_closure_event_sequence": 4961,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21435,23 +21487,34 @@
       "event_sequence": 4947,
       "entry_event_sequence": 4939,
       "ready_task_output_id": "continuous-hardening-r1365-20261218034615"
+    },
+    {
+      "task_id": "TASK-288",
+      "status": "partial",
+      "reason": "checkpoint TASK288 ordinary token-close observation uncertainty accepted; parent partial: Private one-site instrumentation and actual process/thread refused-owner unknown/no-retry/business-state evidence",
+      "next": "Commit/push288 then review actual287 full composition and historical274 original-child closefault. Plan smallest missing positiveSYSTEM dependency-retention uncertainty proof using original child lifetime and independent wholeJob-empty before any fixture cleanup; do not retry unknown owner/close or alter product/accepted inputs. Preserve all historical UNKNOWN. Trusted production caller/initializer/IPC/recovery/fullVPN remains unimplemented.",
+      "timestamp_utc": "2026-12-18T04:00:22+00:00",
+      "event_sequence": 4961,
+      "entry_event_sequence": 4953,
+      "ready_task_output_id": "continuous-hardening-r1368-20261218035504"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1365-20261218034643",
-  "pre_edit_plan_revision": 1365,
-  "pre_edit_at_utc": "2026-12-18T03:46:43+00:00",
-  "pre_edit_event_sequence": 4942,
-  "pre_edit_task_id": "TASK-287",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1368-20261218035532",
+  "pre_edit_plan_revision": 1368,
+  "pre_edit_at_utc": "2026-12-18T03:55:32+00:00",
+  "pre_edit_event_sequence": 4956,
+  "pre_edit_task_id": "TASK-288",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task287_system_installed_runtime.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task287_system_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/task288-instrumented-runtime.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task288-token-fault-test.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task288_token_fault.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1365-20261218034615",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1365-20261218034615",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1368-20261218035504",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1368-20261218035504",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -31155,6 +31218,24 @@
       "plan_revision": 1365,
       "event_sequence": 4942,
       "at_utc": "2026-12-18T03:46:43+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1368-20261218035532",
+      "task_id": "TASK-288",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task288-instrumented-runtime.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task288-token-fault-test.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task288_token_fault.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1368-20261218035504",
+      "exploration_output_id": "continuous-hardening-explore-r1368-20261218035504",
+      "visible_output_id": "continuous-hardening-visible-r1368-20261218035529",
+      "plan_revision": 1368,
+      "event_sequence": 4956,
+      "at_utc": "2026-12-18T03:55:32+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -40385,6 +40466,23 @@
       "exploration_output_id": "continuous-hardening-explore-r1365-20261218034615",
       "event_sequence": 4941,
       "acquired_at_utc": "2026-12-18T03:46:42+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1368-20261218035530",
+      "owner": "agent",
+      "task_id": "TASK-288",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task288-instrumented-runtime.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task288-token-fault-test.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task288_token_fault.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1368,
+      "ready_task_output_id": "continuous-hardening-r1368-20261218035504",
+      "exploration_output_id": "continuous-hardening-explore-r1368-20261218035504",
+      "event_sequence": 4955,
+      "acquired_at_utc": "2026-12-18T03:55:30+00:00"
     }
   ],
   "delegation_records": [
@@ -42583,6 +42681,16 @@
       "plan_revision": 1362,
       "event_sequence": 4934,
       "recorded_at_utc": "2026-12-18T03:46:06+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1365-20261218035456",
+      "classification": "new-related-scope",
+      "summary": "TASK288 token close uncertainty",
+      "rationale": "287 positive SYSTEM component passed and pushedbacb7e5. Existing installed_runtime_test covers only known close and ordinary refusals; process/thread token close uncertainty is a missing bounded composition boundary.",
+      "action": "REQ-263 TASK288 close-uncertainty boundary for actual ordinary process/thread tokens, required but absent from installed_runtime_test. Fresh private QA instrumented copy replaces exactly one token-loop CloseHandle call with wrapper: actual original CloseHandle must succeed, then inject FALSE/ERROR_GEN_FAILURE31 once. Original product54/28 and accepted286/287 unchanged; no production API/seam or behavior change. Derived native test retains original fake-SID absence, no-files precondition, eight context cases/control-token/own-thread restore; only two token-owning refused owners change to assert unknown/native-notclosed/error31, unchanged business outcome/error, no-record/reopen refusal, counters unchanged and second close no extra native calls. Owners remain alive through original process exit; no token/PID adoption/retry or filesystem/service/network target. Exact source projections and formatting/imports before pinned isolated MSVC/SDK build and one bounded actual local test. This injects observation failure after real close, not actual OS close failure or positive SYSTEM parent-retention/recovery; those remain separate. Review/partial checkpoint/commit/push truthful scope, no fullREQ263/MB4 claim.",
+      "plan_revision": 1365,
+      "event_sequence": 4948,
+      "recorded_at_utc": "2026-12-18T03:54:56+00:00"
     }
   ],
   "scope_override_records": [
@@ -43498,7 +43606,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1365-20261218034640",
+  "visible_output_id": "continuous-hardening-visible-r1368-20261218035529",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -48133,6 +48241,20 @@
       "at_utc": "2026-12-18T03:46:40+00:00",
       "assistant_body_sha256": "d7f4b33617ec2411b510b410346bce88f9c6a5883e04612dbfc03a938d7099e9",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1368-20261218035529",
+      "task_id": "TASK-288",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1368-20261218035504",
+      "exploration_output_id": "continuous-hardening-explore-r1368-20261218035504",
+      "plan_revision": 1368,
+      "event_sequence": 4954,
+      "at_utc": "2026-12-18T03:55:29+00:00",
+      "assistant_body_sha256": "28238f054f4c44066c67999eebc69a6b955212631256a21741c403ed1c0967dc",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -48440,9 +48562,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T03:46:12+00:00",
-  "master_backlog_plan_revision": 1365,
-  "master_backlog_event_sequence": 4935,
+  "master_backlog_synced_at_utc": "2026-12-18T03:55:01+00:00",
+  "master_backlog_plan_revision": 1368,
+  "master_backlog_event_sequence": 4949,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -52470,6 +52592,28 @@
         "REQ-263"
       ],
       "plan_revision": 1365
+    },
+    {
+      "timestamp_utc": "2026-12-18T03:54:57+00:00",
+      "id": "D-288-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ-263 TASK288 close-uncertainty boundary for actual ordinary process/thread tokens, required but absent from installed_runtime_test. Fresh private QA instrumented copy replaces exactly one token-loop CloseHandle call with wrapper: actual original CloseHandle must succeed, then inject FALSE/ERROR_GEN_FAILURE31 once. Original product54/28 and accepted286/287 unchanged; no production API/seam or behavior change. Derived native test retains original fake-SID absence, no-files precondition, eight context cases/control-token/own-thread restore; only two token-owning refused owners change to assert unknown/native-notclosed/error31, unchanged business outcome/error, no-record/reopen refusal, counters unchanged and second close no extra native calls. Owners remain alive through original process exit; no token/PID adoption/retry or filesystem/service/network target. Exact source projections and formatting/imports before pinned isolated MSVC/SDK build and one bounded actual local test. This injects observation failure after real close, not actual OS close failure or positive SYSTEM parent-retention/recovery; those remain separate. Review/partial checkpoint/commit/push truthful scope, no fullREQ263/MB4 claim. Alternative using old failed coordinator transport/root would repeat known defects. Use original native lifecycle with proved framed transport and admitted context; never weaken proof.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1365
+    },
+    {
+      "timestamp_utc": "2026-12-18T04:00:18+00:00",
+      "id": "I-288-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Fresh local288 pinned configure0/build0/test0 outputsclosed; actual8contexts/two original token closes then explicitly injectedfalse31, unknown latch/no repeated close/no record/reopen/business-result preservation/ownthread restore/control close pass.7negative projection/admission models and imports/format pass. Instrumented QA copy only, native54 and accepted287/286/285/oldUNKNOWN unchanged. This is after-real-close observation fault, not OS close failure or positiveSYSTEM dependency-retention/recovery proof. ParentREQ263 partial; no new product requirement or skill change needed.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1368
     }
   ],
   "pending_plan_update_sections": [],
@@ -53007,8 +53151,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "f532184bfb4926d98da2cf10f601fcce6b70e0a3133bf0ad56c2f51dccadb3e0",
-  "ready_task_output_plan_fingerprint": "f532184bfb4926d98da2cf10f601fcce6b70e0a3133bf0ad56c2f51dccadb3e0",
+  "exploration_output_plan_fingerprint": "f6211069ee7be075de828337ca62afb1688e59766ec341b69af6d1b7acea2aba",
+  "ready_task_output_plan_fingerprint": "f6211069ee7be075de828337ca62afb1688e59766ec341b69af6d1b7acea2aba",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

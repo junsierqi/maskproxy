@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: REQ263 composition uncertainty/failure/concurrency/recovery after actual positive component
-- Next gate: Actual fivecase component accepted; parent failure/recovery scope remains
+- Current focus: Positive SYSTEM composition dependency retention under close uncertainty
+- Next gate: Ordinary token boundary accepted; positive composition uncertainty/recovery pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-287 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for coordinator/models/two docs. Exact285 runtime/framed transport and286 native build, original278 runner only namespace change. Source gates precede one actual monitored SYSTEM component; all oldUNKNOWN/product/frozen sources preserved, complete raw Job/pin/SCM/postguard proofs mandatory, production caller/recovery/fullMB4 deferred. | REQ-263 |
-| Implementer | Implemented TASK-287 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1365-20261218034615 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1365-20261218034643. Added qa_task287_system_installed_runtime.py and qa_task287_system_models.py plus two docs. Reused exact285 framed decoder and memory manifest adapter, exact286 build/current root/34runtime7seed/55guard, original278 runner namespace-only. Added independent raw Job/event/pin checks and local codec readback; no product/native binary/old failed changes. One fresh actual coordinator complete; scoped positive component recorded, whole requirement remainspartial. | REQ-263 |
-| Validator | Validated command/path TASK-287 REQ-263 source-only:5methods264negative raw Job/result/order/pin cases, exact oldrunner namespace/current54-28/native286/codec/runtime/archive/failure projections, frame36814-command3325 originalcaps, Ruff-format/PSparse. fixture-only: oneactual b42943a1f0b8 fivecase SYSTEM positive/missingroot/wrongdigest/sharingcollision/reopen, full2680 canonicalBase64/read2/four112SD ready-done exact independent readback.5RPC+2outsideRPC0closed/local0closed, original2Jobs raw48 total2known2active0terminated0/EOF/exit0 before54pins,131events49759hash6ea41f.../55guards/outside baseline equal and fixed native names absent. No saved PID adoption/cleanup retry; all started coordinators observed. Scoped component only; wholeREQ263 uncertainty/recovery/trusted caller/fullMB4 pending. | REQ-263 |
-| Reviewer | Reviewed TASK-287 REQ-263 Implementation Quality Contract in same-agent review. Fresh actual positive/refusal/binding/collision/reopen accepts corrected two-read native proof with no source/bound weakening. Independent native raw Job/pin/codec/fixed-name/outside evidence complete; all original coordinators known0closed, no historical failure relabel or UNKNOWN cleanup. Obvious better alternative to accepting only synthetic/build/login results is this original actual native run and full independent readback. QA trusted setup remains bounded component evidence; parent requirement stayspartial for uncertainty/concurrency/recovery and production authority/initializer/IPC/fullVPN/fullMB4. Next inspect actual composition failure ownership before linking. | REQ-263 |
+| Planner | Planned TASK-288 REQ-263 requirements/acceptance matrix/implementation plan and quality contract: exact private one-token-close-site instrumentation and original eight-context-test derivative; two refused token owners must latch unknown/31 without business-state change/retry or filesystem access. Frozen54/28/current runtime/accepted287 unchanged. Source projections and pinned actual local build/test, original outputs observed; positive SYSTEM dependency uncertainty/recovery and production caller/fullMB4 deferred. | REQ-263 |
+| Implementer | Implemented TASK-288 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1368-20261218035504 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1368-20261218035532. Added task288-instrumented-runtime.cpp/task288-token-fault-test.cpp/qa_task288_token_fault.py and two docs. Exactly one token-loop call in private copy, actual OSclose once then injectedfalse31, derived eight-context test adds two refused-owner unknown/no-retry/no-record/unchanged business-state assertions. Original54 and accepted native builds/cohorts unchanged; owners retained until process exit, no production seam/remote/files/service/network change. | REQ-263 |
+| Validator | Validated command/path TASK-288 REQ-263 source-only: exact one-site and original-test-outside-branch projections/current54/accepted287/frozen sources,7negative models/hooks/reentry/fakeSID/no-files/retention/corrupt bytes, Ruff-format/clang-format/import checks. fixture-only: pinned MSVC14.36 SDK22621 C++20 W4WX configure0/build0/test0 all original outputsclosed; actual8cases/two process-thread token closes followedfalse31, unknown2/no retry/no record/reopen/no acknowledgedclose/business error retained, original fakeSID absence/no-files/controlclose/ownthread no-token restoration, test0.071s stderr empty. No remote or actual OSfailure or positiveSYSTEM parent-retention/recovery claim; parentREQ263 partial, all original coordinators observed. | REQ-263 |
+| Reviewer | Reviewed TASK-288 REQ-263 Implementation Quality Contract in same-agent review. One explicit private hook after real original close tests composition false31 latch and terminal once-only state; it does not fabricate actual OSfailure or positive parent-retention evidence. Original token handles never retried/adopted, unknown objects stay alive through original process exit, original no-files and thread restoration preserved. Obvious better alternative to adding a production fault knob or forcing invalid HANDLE reuse is exact private instrumentation with real-close receipt and independent source projection. Native54/accepted287/frozen UNKNOWN unchanged; actual local tests and7negative cases pass. Accept bounded component only, next positive dependency-retention/original-child lifetime remains pending. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26643,5 +26643,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-18T03:52:43+00:00 - checkpoint
 
 - Detail: TASK287 actual SYSTEM existing-only component accepted; parent partial: Fresh actual fivecase SYSTEM admission/refusal/binding/collision/reopen and independent full lifetime/poststate proof; verified: source-only:5methods264negative proofs/exact frozen inputs/Ruff/PSparse. fixture-only: actual5+2RPC0closed/local0closed/full2680-read2-rawSD/2originalJobs-before54pins/131events49759/55guards and outsidebaseline equal. Actual positive component accepted; wholeREQ263 partial, no production activation/fullMB4.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-18T03:54:56+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1365-20261218035456: new-related-scope TASK288 token close uncertainty
+
+### 2026-12-18T03:54:57+00:00 - record-D
+
+- Detail: D-288-1: REQ-263 TASK288 close-uncertainty boundary for actual ordinary process/thread tokens, required but absent from installed_runtime_test. Fresh private QA instrumented copy replaces exactly one token-loop CloseHandle call with wrapper: actual original CloseHandle must succeed, then inject FALSE/ERROR_GEN_FAILURE31 once. Original product54/28 and accepted286/287 unchanged; no production API/seam or behavior change. Derived native test retains original fake-SID absence, no-files precondition, eight context cases/control-token/own-thread restore; only two token-owning refused owners change to assert unknown/native-notclosed/error31, unchanged business outcome/error, no-record/reopen refusal, counters unchanged and second close no extra native calls. Owners remain alive through original process exit; no token/PID adoption/retry or filesystem/service/network target. Exact source projections and formatting/imports before pinned isolated MSVC/SDK build and one bounded actual local test. This injects observation failure after real close, not actual OS close failure or positive SYSTEM parent-retention/recovery; those remain separate. Review/partial checkpoint/commit/push truthful scope, no fullREQ263/MB4 claim. Alternative using old failed coordinator transport/root would repeat known defects. Use original native lifecycle with proved framed transport and admitted context; never weaken proof.
+- Covers: REQ-263
+
+### 2026-12-18T03:55:01+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T03:55:03+00:00 - role-planner
+
+- Detail: Planned TASK-288 REQ-263 requirements/acceptance matrix/implementation plan and quality contract: exact private one-token-close-site instrumentation and original eight-context-test derivative; two refused token owners must latch unknown/31 without business-state change/retry or filesystem access. Frozen54/28/current runtime/accepted287 unchanged. Source projections and pinned actual local build/test, original outputs observed; positive SYSTEM dependency uncertainty/recovery and production caller/fullMB4 deferred.
+- Covers: REQ-263
+
+### 2026-12-18T03:55:04+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1368-20261218035504
+
+### 2026-12-18T03:55:06+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-288; ready_output=continuous-hardening-r1368-20261218035504
+
+### 2026-12-18T03:55:29+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1368-20261218035529 for TASK-288
+
+### 2026-12-18T03:55:31+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1368-20261218035530: agent owns TASK-288
+
+### 2026-12-18T03:55:32+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1368-20261218035532 for TASK-288
+
+### 2026-12-18T04:00:18+00:00 - record-I
+
+- Detail: I-288-1: Fresh local288 pinned configure0/build0/test0 outputsclosed; actual8contexts/two original token closes then explicitly injectedfalse31, unknown latch/no repeated close/no record/reopen/business-result preservation/ownthread restore/control close pass.7negative projection/admission models and imports/format pass. Instrumented QA copy only, native54 and accepted287/286/285/oldUNKNOWN unchanged. This is after-real-close observation fault, not OS close failure or positiveSYSTEM dependency-retention/recovery proof. ParentREQ263 partial; no new product requirement or skill change needed.
+- Covers: REQ-263
+
+### 2026-12-18T04:00:19+00:00 - role-implementer
+
+- Detail: Implemented TASK-288 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1368-20261218035504 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1368-20261218035532. Added task288-instrumented-runtime.cpp/task288-token-fault-test.cpp/qa_task288_token_fault.py and two docs. Exactly one token-loop call in private copy, actual OSclose once then injectedfalse31, derived eight-context test adds two refused-owner unknown/no-retry/no-record/unchanged business-state assertions. Original54 and accepted native builds/cohorts unchanged; owners retained until process exit, no production seam/remote/files/service/network change.
+- Covers: REQ-263
+
+### 2026-12-18T04:00:20+00:00 - role-validator
+
+- Detail: Validated command/path TASK-288 REQ-263 source-only: exact one-site and original-test-outside-branch projections/current54/accepted287/frozen sources,7negative models/hooks/reentry/fakeSID/no-files/retention/corrupt bytes, Ruff-format/clang-format/import checks. fixture-only: pinned MSVC14.36 SDK22621 C++20 W4WX configure0/build0/test0 all original outputsclosed; actual8cases/two process-thread token closes followedfalse31, unknown2/no retry/no record/reopen/no acknowledgedclose/business error retained, original fakeSID absence/no-files/controlclose/ownthread no-token restoration, test0.071s stderr empty. No remote or actual OSfailure or positiveSYSTEM parent-retention/recovery claim; parentREQ263 partial, all original coordinators observed.
+- Covers: REQ-263
+
+### 2026-12-18T04:00:21+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-288 REQ-263 Implementation Quality Contract in same-agent review. One explicit private hook after real original close tests composition false31 latch and terminal once-only state; it does not fabricate actual OSfailure or positive parent-retention evidence. Original token handles never retried/adopted, unknown objects stay alive through original process exit, original no-files and thread restoration preserved. Obvious better alternative to adding a production fault knob or forcing invalid HANDLE reuse is exact private instrumentation with real-close receipt and independent source projection. Native54/accepted287/frozen UNKNOWN unchanged; actual local tests and7negative cases pass. Accept bounded component only, next positive dependency-retention/original-child lifetime remains pending.
+- Covers: REQ-263
+
+## TASK288 ordinary token-close observation uncertainty accepted; parent partial (gate: partial)
+
+- Timestamp: 2026-12-18T04:00:21+00:00
+- Delivered: Private one-site instrumentation and actual process/thread refused-owner unknown/no-retry/business-state evidence
+- Verified: source-only: exact frozen54/accepted287/projections/7negative models/Ruff-clang-format/imports. fixture-only: pinned configure0/build0/test0 outputsclosed,8contexts/two actual token closes then injectedfalse31/no retry/no record/unchanged business errors/control token/ownthread restored. Bounded local component only, positiveSYSTEM dependency retention and recovery/fullREQ263/MB4 pending.
+- Next: Commit/push288 then review actual287 full composition and historical274 original-child closefault. Plan smallest missing positiveSYSTEM dependency-retention uncertainty proof using original child lifetime and independent wholeJob-empty before any fixture cleanup; do not retry unknown owner/close or alter product/accepted inputs. Preserve all historical UNKNOWN. Trusted production caller/initializer/IPC/recovery/fullVPN remains unimplemented.
+- Covers: REQ-263
+
+### Verification - TASK288 ordinary token-close observation uncertainty accepted; parent partial (gate: partial)
+
+- Timestamp: 2026-12-18T04:00:21+00:00
+- Verified: source-only: exact frozen54/accepted287/projections/7negative models/Ruff-clang-format/imports. fixture-only: pinned configure0/build0/test0 outputsclosed,8contexts/two actual token closes then injectedfalse31/no retry/no record/unchanged business errors/control token/ownthread restored. Bounded local component only, positiveSYSTEM dependency retention and recovery/fullREQ263/MB4 pending.
+- Covers: REQ-263
+
+### 2026-12-18T04:00:22+00:00 - checkpoint
+
+- Detail: TASK288 ordinary token-close observation uncertainty accepted; parent partial: Private one-site instrumentation and actual process/thread refused-owner unknown/no-retry/business-state evidence; verified: source-only: exact frozen54/accepted287/projections/7negative models/Ruff-clang-format/imports. fixture-only: pinned configure0/build0/test0 outputsclosed,8contexts/two actual token closes then injectedfalse31/no retry/no record/unchanged business errors/control token/ownthread restored. Bounded local component only, positiveSYSTEM dependency retention and recovery/fullREQ263/MB4 pending.; gate: partial
 - Covers: REQ-263
 

@@ -1278396,6 +1278396,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278448,28 +1278449,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger:285 ordinary admission and286 native build passed; actual SYSTEM composition still pending.
+- Trigger:287 positive composition accepted, current native test lacks token-close uncertainty coverage.
 - Constraints:
-  - Preserve frozen286 inputs and all oldUNKNOWN; no production activation or product edit.
+  - Product54 unchanged, no test seam in production, no roots/service/network or unknown adoption.
 - Planned Scope:
-  - Required Now: Fresh coordinator/models/two docs; exact286 build on285 runtime, source gates then one actual monitored component run.
-  - Deferred: Trusted production caller/installer/initializer/IPC/recovery/fullVPN/MB4.
-  - What READY Will Cover: Exact native fixture lifecycle, framed context transport and original raw process/Job/SCM/files cleanup proof.
+  - Required Now: Fresh instrumented QA copy/test/builder/two docs; local original token close followed by injected false31 and exact owner-state assertions.
+  - Deferred: Positive SYSTEM dependency retention/unknown acquisition/crash recovery/trusted production caller/fullMB4.
+  - What READY Will Cover: Process/thread token uncertainty preserves business state, disables record/reentry and never retries close.
 - Options Considered:
-  - Reuse old278 stdin/path assumptions or weaken proof: repeats known defects.
-  - Fresh coordinator with exact285 framed input/memory manifest adapter and frozen286 native build.
+  - Add a production fault flag or manufacture actual stale HANDLE reuse: unnecessary public surface or unsafe evidence.
+  - Exact isolated QA substitution after real original CloseHandle plus retained owner and no-files precondition.
 - Decision:
-  - Chosen option: Fresh bounded coordinator, source-negative gates then original actual run.
-  - Decision reason: Preserves native semantics and uses observed transport/context prerequisites.
-  - Rejected options: Assertion relaxation, oldROOT reuse, saved PID adoption, cleanup retries or fabricated service authority.
-  - Unverified items: Fresh SYSTEM fixture and original native/process/SCM/postguard closure.
+  - Chosen option: Two bounded native refused-owner fault cases from original context test, separate pinned QA build.
+  - Decision reason: Exercises actual composition unknown latch and once-only native call without production changes or fixed filesystem activity.
+  - Rejected options: Retry close, weaken errors, destroy unknown owner, extend component evidence to positive SYSTEM recovery.
+  - Unverified items: Fresh local compile/native fault cases; positive SYSTEM dependency unknown remains subsequent work.
   - Decision adequacy:
-    - Alternatives checked: Old278 lifecycle and failures, corrected279/286 source, accepted285 transport/runtime/hostkey.
-    - Why selected path is better under current constraints: Minimal coordinator-only adaptation with independent raw readback and unchanged native bounds.
-    - Not-proven-optimal boundary: QA account/SYSTEM trusted; this component is not production service authentication or complete VPN.
+    - Alternatives checked: Current InstalledRuntime token loop and eight native context tests, actual287 positive and historical274 release-close fixture.
+    - Why selected path is better under current constraints: Small exact hook plus actual OS token lifecycle isolates the missing contract with explicit synthetic return semantics.
+    - Not-proven-optimal boundary: Injected observation failure follows successful real close; no claim of actual OS CloseHandle failure or SYSTEM data-parent retention.
 - Verification Plan:
-  - source-only: Exact runner/native/codec/frozen projections, framing/memory input/Job-event negative models/Ruff/PS parse.
-  - fixture-only: One actual SYSTEM fivecase/2680/SD/read2/original Jobs/SCM/54pins/55postguard/outside-definitions run, finite original monitoring or bounded retainedUNKNOWN.
+  - source-only: Exact current54/28 and old frozen contexts; one-site instrumentation/test projection/no-files/format/import checks.
+  - fixture-only: Pinned native build and actual two ordinary token-close observations, output closure and once-only counters, own thread restored.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279413,6 +1279414,8 @@ REQ-263 TASK285 QA oracle: exact product/actual true0-false87 marker with strong
 REQ-263 TASK286 fresh context-bound local native build; actualSYSTEM remains next.
 
 REQ-263 TASK287 fresh actualSYSTEM composition coordinator; no production activation.
+
+REQ-263 TASK288 actual ordinary token-close observation-fault boundary; no production change.
 ## Design
 
 
@@ -1279774,6 +1279777,8 @@ REQ263 fresh QA oracle correction after284 transport/bootstrap/native3Jobs53pins
 REQ-263 TASK286 local build prerequisite for fresh actual SYSTEM InstalledRuntime on independently verified new Windows host. Approved ordinary285 audit binds private runtime34/source7/root and55 unchanged guards. Adapt frozen corrected279 twelve native inputs, builder and codec only fresh286 identifiers/magic/version18 and exact285 root; preserve two-read oracle, full2680 canonicalBase64/fivecases/rawSD/security/all byte-time-lifetime assertions. New guard derives context from exact accepted285 audit and coordinator/runner/bootstrap and independent public hostkey record, rejects oldroot/account/prefix/magic/version mismatch. Preserve all old inputs/builds/images/failures/UNKNOWN, native54/product28/source142/SDK96/package98 unchanged. Pinned MSVC14.36/SDK22621 C++20 W4WX static build, current frozen projections and adversarial context cases, no SCM/remote invocation in286. Record local evidence as partial prerequisite, commit/push then separately implement framed original SYSTEM coordinator and one actual monitored run on same approved context. No production caller/initializer/IPC/recovery/fullVPN/MB4 claim.
 
 REQ-263 TASK287 fresh actual SYSTEM existing-only InstalledRuntime component on approved285 context with exact286 build. Preserve frozen286 native12/builder/codec/images and54product/28inputs; no product edits. Adapt old278 coordinator only actual admitted285 root/runtime34/source7/55guard and independent hostkey, exact286 service namespace/version18/read2, fresh cohort. Use exact285 length-framed PowerShell transport and memory manifest adapter (no EOF wait); original RUNNER only namespace286 substitution. Retain full2680/Base64/fivecases/OSserviceSID/rawSD/all actor15s-outer40s/byte caps/54pins/original2Jobs/SCM-fixedroot cleanup-beforepins. Add independent raw accounting/order validator and direct codec readback. Existing55guards and outside definitions checked pre/post via exact285 post bootstrap, no prior failed root adoption or cleanup. Local source models/projections/PS parse/Ruff before one actual finite monitored run; record bounded failure or honest component result. Trusted production service/caller/initializer/IPC/recovery/fullVPN/MB4 remain pending. Credentials memory/stdin only; explicit user authorization covers host and commit/push.
+
+REQ-263 TASK288 close-uncertainty boundary for actual ordinary process/thread tokens, required but absent from installed_runtime_test. Fresh private QA instrumented copy replaces exactly one token-loop CloseHandle call with wrapper: actual original CloseHandle must succeed, then inject FALSE/ERROR_GEN_FAILURE31 once. Original product54/28 and accepted286/287 unchanged; no production API/seam or behavior change. Derived native test retains original fake-SID absence, no-files precondition, eight context cases/control-token/own-thread restore; only two token-owning refused owners change to assert unknown/native-notclosed/error31, unchanged business outcome/error, no-record/reopen refusal, counters unchanged and second close no extra native calls. Owners remain alive through original process exit; no token/PID adoption/retry or filesystem/service/network target. Exact source projections and formatting/imports before pinned isolated MSVC/SDK build and one bounded actual local test. This injects observation failure after real close, not actual OS close failure or positive SYSTEM parent-retention/recovery; those remain separate. Review/partial checkpoint/commit/push truthful scope, no fullREQ263/MB4 claim.
 ## Implementation Plan
 
 
@@ -1339959,3 +1339964,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Frozen source/context/framing/proof and Job-event negative models/Ruff/PS parse.
 - fixture-only: Actual SYSTEM native fivecase/SD/read2/2originalJobs/54pins/SCM/55postguard/outside proofs or boundedUNKNOWN.
+
+### TASK-288: Verify token-close uncertainty in refused composition
+Covers: REQ-263
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task288-instrumented-runtime.cpp
+- .idea-to-code/continuous-hardening/artifacts/task288-token-fault-test.cpp
+- .idea-to-code/continuous-hardening/artifacts/qa_task288_token_fault.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ-263 TASK288 close-uncertainty boundary for actual ordinary process/thread tokens, required but absent from installed_runtime_test. Fresh private QA instrumented copy replaces exactly one token-loop CloseHandle call with wrapper: actual original CloseHandle must succeed, then inject FALSE/ERROR_GEN_FAILURE31 once. Original product54/28 and accepted286/287 unchanged; no production API/seam or behavior change. Derived native test retains original fake-SID absence, no-files precondition, eight context cases/control-token/own-thread restore; only two token-owning refused owners change to assert unknown/native-notclosed/error31, unchanged business outcome/error, no-record/reopen refusal, counters unchanged and second close no extra native calls. Owners remain alive through original process exit; no token/PID adoption/retry or filesystem/service/network target. Exact source projections and formatting/imports before pinned isolated MSVC/SDK build and one bounded actual local test. This injects observation failure after real close, not actual OS close failure or positive SYSTEM parent-retention/recovery; those remain separate. Review/partial checkpoint/commit/push truthful scope, no fullREQ263/MB4 claim.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify current installed_runtime close token loop and original eight context/refusal tests.
+- Assumption Handling: Verify actual real-close success precedes injected FALSE31; this is observation uncertainty only, no OS failure claim.
+- Scope Boundary: Verify three private QA/two docs, no product54/28 or accepted native/context changes.
+- Real Path / Mock Policy: Test actual ordinary token HANDLEs and composition state with one explicit injected return; no positive SYSTEM claim.
+- Regression Surface: Test process/thread refusal unknown/no-record/terminal-open/unchanged business error/no extra close and original no-files/control/restore proofs.
+- Security/Safety Notes: Verify fakeSID absent before call, no files/service/network, retain unknown owners until original process exit; no stale HANDLE retry.
+- Shortcut Risk Check: Verify hook calls real CloseHandle exactlyonce before reporting false, no product seam or relaxed predicate.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract and exact one-site instrumented projection. Obvious better alternative to production flag/unsafe invalidhandle fabrication is the private after-close return hook.
+Done Criteria:
+- Exact frozen and instrumented projections, pinned build and two native fault cases observed or bounded failure retained; truthful partial checkpoint/commit/push.
+Planned Verification:
+- source-only: Frozen54/projection/format/import/no-files guards.
+- fixture-only: Actual token close followed by injected false31, exact unknown onceclose/no-reentry/business-state counters and own-thread restoration.
