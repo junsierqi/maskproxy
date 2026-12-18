@@ -1278402,6 +1278402,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278454,29 +1278455,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger:292 completes bounded existing-only runtime;235 explicitly requires distinct trusted fresh-install initializer.
+- Trigger:293 source/local negatives complete, actual scheduledMSI positive remains unverified for existingREQ267.
 - Constraints:
-  - Native54 frozen beforeCMake; no publicinit/host-link/serviceStart/packageauthority or oldUNKNOWN reuse.
+  - Native57 unchanged; six private QA inputs/two docs, no target execution or production caller authority.
 - Planned Scope:
-  - Required Now: Three nativefiles/CMake/five docs; private create-only initialization composition and real invalid-context local negatives/all19CTest.
-  - Deferred: Actual MSI positive/fault/ownership validation, package-current-image caller authentication, enable-start/IPC/recovery/fullMB4.
-  - What READY Will Cover: Inactive native source/build/local refusal semantics only, not production installation.
+  - Required Now: Actual-context MSI QA DLL/package/source guards/SDK negative and schema/export build models.
+  - Deferred: Actual SYSTEM MSI run/coordinator/SCM/process retirement, uncertainty/recovery and fullMB4.
+  - What READY Will Cover: Build-only QA fixture plus harmless native zero-session calls, no MSI installation.
 - Options Considered:
-  - Add CLI initializer or reuse runtime enabled-serviceSID gate insideMSI: violates separate selected paths/disabled-before-start.
-  - Compose actual InstallerSession and readonly original disabled-service/image with private exclusive writer/SD/resource owners.
+  - Reuse running actor service or impersonate its SID insideMSI: contradicts disabled-service/noThread requirements.
+  - Original distinct neverstarted QA service, real MSI gates, private initializer and generic readback/ID-SD original cleanup.
 - Decision:
-  - Chosen option: Inactive InstalledInitializer with necessary native context and explicit trusted caller duty, no public authority factory.
-  - Decision reason: Implements existing fresh-install obligation without exposing mutable children or inventing package/signing/ProductCode trust.
-  - Rejected options: Marker as credential, create-on-missing runtime fallback, rollback cleanup, destructor retries, copied certificate/device proof.
-  - Unverified items: Native57/local19CTest; actualMSI positive/uncertainty and trusted production authority remain subsequent acceptance.
+  - Chosen option: Small self-contained synchronous QA custom-action fixture, exact57/unmodified16CPP and bounded native receipts.
+  - Decision reason: Preserves actual initializer token/service separation and explicit resource provenance/retirement.
+  - Rejected options: Marker/ProductCode authority, publicinit, runtime fallback, guessed original-writer retirement and sharedMSI host kill/ownership.
+  - Unverified items: Build/caps/SDK source models; actual MSI positive/fault/crash recovery remains nextscope.
   - Decision adequacy:
-    - Alternatives checked: Current239 InstallerSession,241 disabled-SCM,252image,225/233/254writers and235 documented initialization-retirement boundaries.
-    - Why selected path is better under current constraints: Original native contexts precede all store operations, children stay privately coupled and incomplete roots never auto-repair/delete.
-    - Not-proven-optimal boundary: Necessary MSI/SYSTEM/status observations are not package/service ownership or old-writer retirement; same-agent review/source-only checkpoint.
+    - Alternatives checked: Existing240 real MSI package/client and293 private composition plus286 original-ID/SD metadata cleanup pattern.
+    - Why selected path is better under current constraints: Actual synchronous CA can retain original disabledSCM/image authority through private writer retirement before controlled own-resource cleanup.
+    - Not-proven-optimal boundary: QA package/hash proves only this controlled fixture, no production signing/package trust or service start/network/recovery.
 - Verification Plan:
-  - source-only: Frozen54 archive/Git/53unchanged/new57, strict private existing-pattern API/no public paths/SD-before-data/ordered resource logic/native format.
-  - fixture-only: Pinned all19nativeCTest including actual harmless invalidMSI context/zeroFS-service-crypto/terminal onceclose and original eight-runtime cases; actualMSIpositive not substituted.
-- Required User Input: none for inactive component; production package/signing/activation remains separate unproven caller duty.
+  - source-only: Exact57/unmodified16CPP/reference32/frozen54/old240; bounded wire/source/format-lint/export/package schema.
+  - fixture-only: Native local invalid MSI0 calls/no FS-SCM/pinned DLL export table/SDK handles close, codec models including malformed bounds/binding/SD/phase/lifetime.
+- Required User Input: none for build-only fixture.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279804,7 +1279805,10 @@ REQ-263 TASK291 local source/build prerequisite for already-documented same-dige
 REQ-263 TASK292 actual same-digest different-image-file full binding refusal and exact owned-original restoration after committed291 local prerequisite9358764. Fresh coordinator/models/two docs only; exact task291-image-binding-build.json/15QA/codec/full2936-v20, all14unmodified CPP/current54/reference28 frozen. Reuse executed287 framed PS/memory-manifest runner with native namespace291 and full2936 bound only, four-argument codec; no raw192fault file/semantics from290. Approved285 runtime34/current7/root55guards/outside baseline and old image262144/upload1MiB/line8192-actor16384/event131072/actor15s-outer40s/outer2Jobs54pins unchanged. Source-negative guards first then one original actual SYSTEM run: normal/fivecases plus actual concurrent sameabc/digest differentfileIDs causes full-context refusal13, known close before exact parent-owned no-replace restoration and positive readmission. Original file stays referenced, no arithmetic/globalIDnonreuse or hash-only authority, unknown calls stop no retries/adoption/cleanup. Independent fullproof/IDs/tuples/phaseflags/SD/raw48Jobs/pin order/SCM-ownedcleanup/postguard or boundedUNKNOWN. Existing291 localprobe and earlier failures remainimmutable; no native/product edits or production caller/initializer/IPC/recovery/fullVPN/MB4 claim. Assess boundedREQ263 completion against exact acceptance after actual result, not speculative new faults.
 
 MB4 existingREQ235 fresh-install composition after verified existing-onlyREQ263; newREQ267 is a narrow implementation child of existing235/239/241/252/254, not a new feature or defect. Add inactive InstalledInitializer three native files/one standalone CMake target-test/five docs only. Own InstallerSession, image root, StorageRoot bootstrap parent, exclusive fixedowner-directory result, private State/InstallationReceipt/Release writers, bounded actualSD outputs and nativeSID/descriptor buffers. API takes borrowed realMSI session, trusted caller original exclusively-created fixed disabledSCM handle, complete stable native serviceSID and independently authenticated release digest; caller still proves package/code/service-image ownership, no ProductCode/signing identity or authority from public CAD marker invented. Actual nativeMSI scheduled/nonrollback/noncommit/SYSTEM/noimpersonation gate before SCM/image/root operations; readonly exact disabled-service config-SD plus STOPPED/PID0 necessary snapshot (not writer-retirement proof), no serviceStart. Constructor privately makes strict SYS/serviceSID selfrelative SD in fixedbuffers/no allocations; actual directory-state-receipt descriptors/kinds before childcreate or commit. Create-only fixed MaskProxyOwner/state/installation/release, complete knowncoupled commit/readback/image binding before publication; no existing fallback, repair, delete, rollback or publicCLI/host/MSI/network linkage. Record rechecks live coupling and suppressed after refusal/close/uncertainty; business outcome/error distinct native_unknown/write_unknown/closed/closeerror. Failed write/flush/readback attempt blocks parentretirement, unexpected outputs/close stop dependencychain with no retry/destructor cleanup; knownrefusal may close original known resources but never authorizes cleanup of protected incomplete store. Close release->receipt->state->fileSDs->directory->directorySD->dataancestors->image->MSI token owner, preserve original borrowed SCM/MSI. Freeze exact currentnative54/CMake/Git to293frozen54 BEFORE CMake edit; context becomes57, original53 nonCMake unchanged, actualinitializer compile16 original/new productCPPs/reference32, old54-only QA remains historical and must notfallbackcurrent. Single trusted operationthread/no context mutation, no exposed mutable child. Local native fresh/invalidSID/null-invalidborrowedSCM/realinvalidMSI context/terminal-reentry/zeroFS-SCM-crypto/no borrowedclose tests plus static noncopy/nonmove; actualMsi positive/uncertainty/concurrency/recovery remains separate required validation, mocks not acceptance. Pinned MSVC14.36 SDK22621 C++20 staticCRT W4WX all19 standaloneCTests/nativeclang-format, preserve historical1314skip/failures/UNKNOWN; rootCMake backend aggregator/source142-SDK96-package98 unchanged. Source-only partial checkpoint/commit/push then actual MSI acceptance planned separately; no complete production/fullVPN/MB4 claim.
+
+Existing REQ267/MB4 realMSI acceptance prerequisite, not a new feature or defect: build-only QA DLL/package fixture for current inactive InstalledInitializer. Exact native57/old54archive,16 unmodified productCPP/reference32, pinnedMSVC14.36 SDK22621 staticCRT C++20 W4WX. Real scheduledSYSTEM/nonrollback/noncommit/noThread QA gate precedes any fixture mutations; immediate/commit call product with format-valid knownnativeSID/dummy borrowedSCM only because real productMSI gate must refuse before SCM/FS. Deferred QA creates exclusively owned fixed image dir/abc image and its own disabled never-started QA service, strict actualnative service/image SDs, independently knownfixture abcSHA, original serviceSID from fixedname/exclusiveSCM creator; no ProductCode/signing authority or publicCAD credential. Component creates protected fixedowner/state/receipt/Release and exports no mutablehandles. Capture original live ReleaseBinding and metadata/SDs through separately held ID-matched QA handles; require known component onceclose/noRecord/noReentry, then real second create-only owner collision183/noRecord/knownclose (no fallback), independent generic StorageRuntime/StorageRelease readback compares exact live binding with no enabled-serviceSID requirement in MSI. These readers are not full InstalledRuntime/service execution. Cleanup only after original components/reads knownclosed: ID/SD-matched ownmetadata->DELETE transition, each original native known close/absence; ownneverstarted SCM DeleteService/Close once/absence, image originals/ancestors/gates/descriptors knownretirement. Any unexpected output/write/close retains complete static owner graph, no retry/rollback cleanup/kill sharedMSI host. MSI phase callbacks carry bounded exact rawfacts/binding/SDs; no asynchronous CA or enginehost ownership claim. Package QA GUID is isolation metadata only. Build/local SDK package-schema/export/original zero-session native-call negatives/codec mutation/format-lint; no target/MSIinstall/local protected-store mutation this task. Actual SYSTEM MSI invocation and uncertainty/recovery/fullMB4 remain separate required nextscope; source partial checkpoint/commit/push then actualrun planning, preserve all failures/UNKNOWN and current57 product unchanged.
 ## Implementation Plan
+
 
 
 
@@ -1340177,3 +1340181,32 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact54 archive/53unchanged/new57/gated private source/format/independent review.
 - fixture-only: Actual local invalidMSI/noFS/terminal/onceclose and all19CTest; no mocked context as acceptance.
+
+### TASK-294: Build real MSI initializer acceptance fixture
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task294-msi-wire.hpp
+- .idea-to-code/continuous-hardening/artifacts/task294-msi-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task294-msi-package.py
+- .idea-to-code/continuous-hardening/artifacts/task294-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_msi.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Existing REQ267/MB4 realMSI acceptance prerequisite, not a new feature or defect: build-only QA DLL/package fixture for current inactive InstalledInitializer. Exact native57/old54archive,16 unmodified productCPP/reference32, pinnedMSVC14.36 SDK22621 staticCRT C++20 W4WX. Real scheduledSYSTEM/nonrollback/noncommit/noThread QA gate precedes any fixture mutations; immediate/commit call product with format-valid knownnativeSID/dummy borrowedSCM only because real productMSI gate must refuse before SCM/FS. Deferred QA creates exclusively owned fixed image dir/abc image and its own disabled never-started QA service, strict actualnative service/image SDs, independently knownfixture abcSHA, original serviceSID from fixedname/exclusiveSCM creator; no ProductCode/signing authority or publicCAD credential. Component creates protected fixedowner/state/receipt/Release and exports no mutablehandles. Capture original live ReleaseBinding and metadata/SDs through separately held ID-matched QA handles; require known component onceclose/noRecord/noReentry, then real second create-only owner collision183/noRecord/knownclose (no fallback), independent generic StorageRuntime/StorageRelease readback compares exact live binding with no enabled-serviceSID requirement in MSI. These readers are not full InstalledRuntime/service execution. Cleanup only after original components/reads knownclosed: ID/SD-matched ownmetadata->DELETE transition, each original native known close/absence; ownneverstarted SCM DeleteService/Close once/absence, image originals/ancestors/gates/descriptors knownretirement. Any unexpected output/write/close retains complete static owner graph, no retry/rollback cleanup/kill sharedMSI host. MSI phase callbacks carry bounded exact rawfacts/binding/SDs; no asynchronous CA or enginehost ownership claim. Package QA GUID is isolation metadata only. Build/local SDK package-schema/export/original zero-session native-call negatives/codec mutation/format-lint; no target/MSIinstall/local protected-store mutation this task. Actual SYSTEM MSI invocation and uncertainty/recovery/fullMB4 remain separate required nextscope; source partial checkpoint/commit/push then actualrun planning, preserve all failures/UNKNOWN and current57 product unchanged.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Inspected files artifacts/task240-msi-package.py, task240-msi-probe.c, task240-msi-client.cpp, task286-installed-cases.cpp, clients/desktop/windows_service/installed_initializer.cpp and storage_runtime.hpp using Get-Content/rg; verify their actual context/callback/liveID-SD patterns, current57/16CPP with unchanged private component.
+- Assumption Handling: Verify QA packageGUID is metadata, never publicmarker authority; deferred first gate and no enabledserviceSID shortcut.
+- Scope Boundary: Verify six private QA/two docs only, current57 product unchanged, no target or install execution.
+- Real Path / Mock Policy: Test actual SDK package authoring/inspection and real zero-session DLL calls; no forged scheduledSYSTEM positive.
+- Regression Surface: Test wire/bounds/phase/SD/binding/lifetime mutants, current57 hashes and old frozen contexts unchanged; no rerun product19 without changes.
+- Security/Safety Notes: Verify own exclusive service/image and originalmetadata-ID/SD chain, explicit dependency retirement before DELETE, unknown retains graph/no retry/sharedhostkill.
+- Shortcut Risk Check: Verify no publicinit or inferred originalwriter retirement, no changed image/package/RPC limits or assertion weakening.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to disabling actor or mocked MSI is distinct disabled service plus actual native context and bounded readback fixture, actualrun separately required.
+Done Criteria:
+- Build-only fixture/SDK negative/model/source guard outcomes recorded, current57 unchanged, actualMSI positive explicitly unrun; review/partialcheckpoint/commit/push then actualrun scope.
+Planned Verification:
+- source-only: frozen57/16CPP/reference32/old54-240/export/format/lint.
+- fixture-only: actual harmless MSI0 DLL calls/native SDK package schema/knownhandles and codec mutations, no install.

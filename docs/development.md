@@ -3027,3 +3027,6 @@ MSI positive/fault/collision and production caller/activation/recovery/fullMB4
 remain pending. Two snapshots and the second coordinator's bounded summary-name
 collision are retained; no test remains running. See [initializer scope and
 evidence](windows-owner-installation.md#task293-inactive-fresh-install-composition-source-checkpoint).
+
+
+TASK294 build-only real-MSI initializer fixture: exact native57/16 unmodified productCPP/32references; pinned strict native build/4 C exports/local three MSI0 negatives and original DLL close,194560-byte DLL/217088-byte package within unchanged caps. Six methods506 model refusals/32 separately allowed opaque commitment variants/two invalid SDK schemas209 handles/format-lint pass. Original1651200-byte static-graph build refused before execution and retained; full graphs now allocated before native outputs, no product/cap change. No MSI installation or target execution yet; actual scheduledSYSTEM positive/collision/generic readback/known cleanup and original coordinator/process/Job retirement remain nextscope, fullMB4 unverified. See [MSI fixture scope/evidence](windows-owner-installation.md#task294-real-msi-initializer-fixture-built-target-acceptance-pending).

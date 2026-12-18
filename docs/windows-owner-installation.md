@@ -3931,3 +3931,80 @@ and old failure/UNKNOWN contexts are unchanged. Same-agent review only.
 Private build stage: windows-owner-task293-1ilsvbyi; original three configure/build/CTest command receipts exit0/outputs closed; final review SHA256 9d91351e3738806a32a3c6195a704ee1ebb83dabab1b2d15d31182422506e333.
 
 The first byte-frozen build passed all19 tests. A comment-only CMake clarification triggered a second fresh snapshot; its three commands also passed, but its coordinator ended1 while exclusively creating an already-existing summary filename. The source/tests did not fail. The original records and both snapshots are preserved; the bounded artifact-name diagnosis is recorded separately. The future helper now writes stage-local summaries; no test was left running or unknown.
+
+
+## TASK294 real MSI initializer fixture built; target acceptance pending
+
+REQ267 now has a private build-only synchronous MSI custom-action fixture,
+compiled against exact current native57 and16 unmodified product C++ translation
+units/32 corresponding reference files. It is not a product package or public
+initializer. A distinct exclusively created never-started QA service supplies
+the original disabled SCM handle and OS-resolved service SID; the running actor
+service cannot substitute. A separate actual InstallerSession gate precedes all
+deferred fixture mutations. Immediate/commit branches require the actual product
+MSI-context refusal before any SCM/image/root access. A format-only placeholder
+SID is used only on these pre-MSI refusal paths; deferred initialization replaces
+it with the actual fixed-name LookupAccountName result after exclusive service
+creation. Neither public CustomActionData nor the QA package GUID is authority.
+
+The deferred branch is built to create its own protected inert abc image, strict
+disabled service and then invoke the real private InstalledInitializer. It must
+capture the live full binding and original metadata IDs/actual SDs, observe known
+component close/no-record/no-reentry, reject a second exclusive initializer with
+183/no-fallback, and independently read back through generic StorageRuntime and
+StorageRelease. Those readers are not full InstalledRuntime/service execution.
+Original writer/reader known closure precedes exact ID/SD-matched metadata-to-
+DELETE transitions, fixed owned object absence, bounded original SCM/query
+reference closure/absence, image/ancestors/context/descriptor retirement. No
+service start, asynchronous CA, rollback cleanup, close retry, external-host
+ownership or killing shared Windows Installer services/CA hosts is implemented.
+Unexpected outputs or failures preserve the whole original graph; a failed MSI
+action without a complete receipt must remain UNKNOWN rather than imply cleanup.
+
+The private phase is exactly960 bytes:40 DWORD observations,352 bytes containing
+an opaque SHA256 commitment to the private canonical binding plus six original
+IDs/known image digest+size/zero reservations, and four112-byte captured QA SDs.
+The plaintext installation nonce is never sent to MSI messages/logs. Native code
+compares complete original live records internally before hashing and wipes the
+private encoded copy after known cleanup. The commitment is not authentication;
+its32 nonzero one-byte variants deliberately remain structurally acceptable in
+models, separate from506 actual model refusals. The112-byte projection is a
+fixture capture expectation, not a new product SD policy. Current native57 and
+old54/240 inputs remain byte-exact; prior guards cannot fall back silently.
+
+Pinned MSVC14.36.32532/linker and SDK10.0.22621.0, C++20/staticCRT/W4WX build,
+export inspection and local SDK package authoring/inspection pass. DLL194560
+bytes and MSI217088 bytes fit the unchanged262144 caps. Four exact C exports are
+checked. Three original zero-session calls return1603 while observations show
+native error6/no SCM/files/data/crypto/publication, with the deferred QA gate
+stopping before the product owner. Original DLL reference closes once after
+these synchronous zero-resource calls. No local MSI installation or protected
+store/service creation occurred. The valid package has no product publication
+actions; all SDK authoring/inspection handles close. Six model methods pass,
+refusing506 phase/lifetime/bounds/alias/reservation/SD/message/schema mutations;
+two invalid SDK package variants account for209 explicitly closed handles in the
+final model run. Formatting/lint pass after explicit import/check=False/regex-
+name corrections; normalized AST review proves these post-build driver edits
+are equivalent. Exact executed builder and native inputs remain archived.
+
+The first build's three native commands passed but its1651200-byte DLL was
+refused before loading, package generation or target use. Eight statically
+embedded nonzero-initialized complete graphs caused the size overhead. The new
+fixture preallocates its complete heap graph before native outputs and retains
+it, preserving the same ownership/no-retry contract and all product code/caps.
+The first stage remains untouched; the second original coordinator exits0 with
+all three commands0/outputs closed. Initial weak plan-evidence text and four lint
+findings were corrected before acceptance; no policy/assertion was weakened.
+
+This is a partial source/build/SDK-negative checkpoint only. Actual SYSTEM
+scheduled MSI positive/collision/readback/cleanup, causal callback completion,
+original client/SCM/process/Job retirement and outside-state checks still require
+a separately reviewed fresh target coordinator. Write/close uncertainty,
+crash/recovery, production caller/package/current-image authority, activation,
+IPC, CLI/VPN and full MB4 remain pending. Previous failures/UNKNOWN and the19
+product CTests (including disclosed1314 skips) remain historical unchanged
+evidence; product tests were not rerun for this QA-only source task. Same-agent
+review only. The existing new Windows context is available; no new test server
+is required for the next preparation step.
+
+Private task294-initializer-msi-build.json SHA256 e7c0218e29aaa30122e03bde7184870d056cbec77357cab35e9e03d8db47b7d5; DLL SHA256 58c1800a06fe3fed6ea44a7f3d4aacc26f4caeaf05c19f036c0dbd9f27d32688; MSI SHA256 437a86c80e0c9918a6684742363bf2d041730ff81114743c4c9d8b828c4e7fed; final review SHA256 60b6536acb46bcb8d19b6c05d35638e89990ffd85dd7db985565878398313fd7.

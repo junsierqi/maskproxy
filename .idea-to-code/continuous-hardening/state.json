@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T05:47:54+00:00",
+  "updated_at_utc": "2026-12-18T06:21:16+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1384-20261218053226",
-  "exploration_output_plan_revision": 1384,
-  "exploration_output_at_utc": "2026-12-18T05:32:26+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1388-20261218055635",
+  "exploration_output_plan_revision": 1388,
+  "exploration_output_at_utc": "2026-12-18T05:56:35+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1384-20261218053226",
-  "ready_task_output_plan_revision": 1384,
-  "ready_task_output_at_utc": "2026-12-18T05:32:26+00:00",
-  "current_focus": "Existing MB4 real MSI fresh-install composition acceptance",
-  "next_gate": "Inactive initializer source/local component only; actualMSI acceptance pending",
+  "ready_task_output_id": "continuous-hardening-r1388-20261218055635",
+  "ready_task_output_plan_revision": 1388,
+  "ready_task_output_at_utc": "2026-12-18T05:56:35+00:00",
+  "current_focus": "Existing MB4 actual scheduled SYSTEM MSI initializer acceptance coordinator",
+  "next_gate": "Build-only source fixture accepted; real MSI/production caller/fullMB4 unverified",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3525,6 +3525,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK294 real MSI initializer fixture build checkpoint",
+      "timestamp_utc": "2026-12-18T06:21:16+00:00",
+      "event_sequence": 5044,
+      "delivered": "Six private QA sources: strict current57/16CPP actual-context MSI fixture with original disabled service/image, private initializer/collision/readback and known-ID-SD cleanup design; source models/docs",
+      "verified": "source-only: exact57/16CPP/reference32/old54-240, native4 untouched, original executedbuilder/current lint-only normalizedAST, format/lint0/same-agent review. fixture-only: three native commands0/coordinator0/outputsclosed, four exports,194560DLL/217088MSI within262144, three real MSI0 refusals/no acquisitions/module close, native SDK schema handlesclosed, six methods506 refusal/32 separately allowed opaquehash cases and209 variant handlesclosed. First1651200 static-graph cap refusal preserved, no target/install executed.",
+      "next": "Commit/push294 partial checkpoint; plan fresh actualSYSTEM MSI invocation with exact final native DLL/package/current57 and existing admitted285 Windows runtime/transport. Reuse actual240 synchronous callback/client and original SCM/process/wholeJob evidence where applicable, no shared MSIhost kill/ownership or savedPID adoption. Need complete causal MsiInstall result/phase receipts/product-before-afterUnknown, positive initializer/collision/generic readback/original known cleanup, original client/processJob/SCM retirement and55 guards/outside baseline. Keep failures/UNKNOWN immutable; actualwrite-close uncertainty/recovery and production authority/activation/IPC/fullMB4 remain pending. No new test server is needed for preparation.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5393,8 +5405,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1384,
-  "event_sequence": 5031,
+  "plan_revision": 1388,
+  "event_sequence": 5045,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9481,6 +9493,16 @@
           "REQ-267"
         ],
         "plan_revision": 1384
+      },
+      {
+        "timestamp_utc": "2026-12-18T05:56:33+00:00",
+        "event_sequence": 5034,
+        "role": "planner",
+        "evidence": "Planned TASK-294 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after correcting explicit inspected-file pattern evidence. Six private QA/two docs: exact native57/unmodified16CPP real deferredMSI fixture, distinct original disabledQAservice/image, initializer durablebinding/collision/generic-readback and knownID-SD ownership cleanup; actual SDK package/export/invalidsession and codec/source models, no install/target this scope. Actualrun/uncertainty/recovery/fullMB4 remain next.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1388
       }
     ],
     "implementer": [
@@ -12666,6 +12688,16 @@
           "REQ-267"
         ],
         "plan_revision": 1384
+      },
+      {
+        "timestamp_utc": "2026-12-18T06:21:14+00:00",
+        "event_sequence": 5041,
+        "role": "implementer",
+        "evidence": "Implemented TASK-294 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1388-20261218055635 PRE_EDIT_OK_ID continuous-hardening-preedit-r1388-20261218055717. Six private QA/two docs build-only actual-context initializer MSI fixture, necessary gate before deferred mutations, distinct original disabledservice/OS SID/inert image, private create-only initializer/live full binding, terminal collision and generic readback, ID-SD owncleanup only after known graph close; no publicinit/host/network/sharedMSIhost ownership. Native57/16CPP unchanged and plaintextnonce excluded from messages. Both original stages preserved, current driver lint-only equivalent to archived executed build, actualMSI installation unrun.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1388
       }
     ],
     "validator": [
@@ -15640,6 +15672,16 @@
           "REQ-267"
         ],
         "plan_revision": 1384
+      },
+      {
+        "timestamp_utc": "2026-12-18T06:21:14+00:00",
+        "event_sequence": 5042,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-294 REQ-267 source-only: explicit native57/frozen54/old240 and unmodified16CPP/reference32, raw native4/executedbuilder archiving, normalizedAST lint-only correction, clangformat/Ruffformat-check and lint0. fixture-only: pinned three build/export commands0/outputsclosed/coordinator0, DLL194560/MSI217088 unchanged caps/4 C exports, actual three MSI0 calls1603 native6/noSCM-FS-crypto and original module onceclosed, SDK package authoring-inspection handlesclosed, six methods506 negative cases/two native schema variants209 original handle closes;32 opaquehash cases structurallyaccepted separately. First1651200 build rejected before load/package/target, preserved. No target/MSIinstall/productTest rerun; actualscheduledpositive/collision/readback/cleanup/retirement and production/MB4 unverified.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1388
       }
     ],
     "reviewer": [
@@ -18604,6 +18646,16 @@
           "REQ-267"
         ],
         "plan_revision": 1384
+      },
+      {
+        "timestamp_utc": "2026-12-18T06:21:15+00:00",
+        "event_sequence": 5043,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-294 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to reusing running actor service or forged MSI positivity is distinct exclusive disabled QAservice/actual OS SID and real scheduled gate with privately coupled initializer. Original live records and SDs precede publication, known original writer/reader closure precedes IDmatched owned DELETE; uncertain graphs retained without retry/rollback or sharedhostkill. Publicmarker/QAGUID/opaquehash are not authority and no nonce is logged. Native57/16CPP unchanged, caps/source export/native invalidsession and 506models/209SDKhandles evidence agree;32 hashvariants explicitlynotsemanticrefusals.1651200 staticdata failure preserved and heap graph correction did not weaken limits/product assertions. Scope build-only partial; actualcausalMSI/client/SCM/processJob/outside-state validation and fault/recovery/caller/fullMB4 remain required.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1388
       }
     ],
     "closer": []
@@ -18611,22 +18663,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5021,
+  "exploration_output_event_sequence": 5035,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5022,
+  "ready_task_output_event_sequence": 5036,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1324-20261217082744",
-      "timestamp_utc": "2026-12-17T08:27:44+00:00",
-      "plan_revision": 1324,
-      "event_sequence": 4762,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-275"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1328-20261217084627",
       "timestamp_utc": "2026-12-17T08:46:27+00:00",
@@ -18835,15 +18876,26 @@
         "TASK-293"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1388-20261218055635",
+      "timestamp_utc": "2026-12-18T05:56:35+00:00",
+      "plan_revision": 1388,
+      "event_sequence": 5036,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-294"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-293",
-  "current_task_entered_at_utc": "2026-12-18T05:32:28+00:00",
-  "current_task_event_sequence": 5023,
-  "current_task_ready_output_id": "continuous-hardening-r1384-20261218053226",
+  "current_task_id": "TASK-294",
+  "current_task_entered_at_utc": "2026-12-18T05:56:37+00:00",
+  "current_task_event_sequence": 5037,
+  "current_task_ready_output_id": "continuous-hardening-r1388-20261218055635",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T05:47:54+00:00",
-  "current_task_closure_event_sequence": 5031,
+  "current_task_closed_at_utc": "2026-12-18T06:21:16+00:00",
+  "current_task_closure_event_sequence": 5045,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21814,28 +21866,37 @@
       "event_sequence": 5031,
       "entry_event_sequence": 5023,
       "ready_task_output_id": "continuous-hardening-r1384-20261218053226"
+    },
+    {
+      "task_id": "TASK-294",
+      "status": "partial",
+      "reason": "checkpoint TASK294 real MSI initializer fixture build checkpoint: Six private QA sources: strict current57/16CPP actual-context MSI fixture with original disabled service/image, private initializer/collision/readback and known-ID-SD cleanup design; source models/docs",
+      "next": "Commit/push294 partial checkpoint; plan fresh actualSYSTEM MSI invocation with exact final native DLL/package/current57 and existing admitted285 Windows runtime/transport. Reuse actual240 synchronous callback/client and original SCM/process/wholeJob evidence where applicable, no shared MSIhost kill/ownership or savedPID adoption. Need complete causal MsiInstall result/phase receipts/product-before-afterUnknown, positive initializer/collision/generic readback/original known cleanup, original client/processJob/SCM retirement and55 guards/outside baseline. Keep failures/UNKNOWN immutable; actualwrite-close uncertainty/recovery and production authority/activation/IPC/fullMB4 remain pending. No new test server is needed for preparation.",
+      "timestamp_utc": "2026-12-18T06:21:16+00:00",
+      "event_sequence": 5045,
+      "entry_event_sequence": 5037,
+      "ready_task_output_id": "continuous-hardening-r1388-20261218055635"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1384-20261218053401",
-  "pre_edit_plan_revision": 1384,
-  "pre_edit_at_utc": "2026-12-18T05:34:01+00:00",
-  "pre_edit_event_sequence": 5026,
-  "pre_edit_task_id": "TASK-293",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1388-20261218055717",
+  "pre_edit_plan_revision": 1388,
+  "pre_edit_at_utc": "2026-12-18T05:57:17+00:00",
+  "pre_edit_event_sequence": 5040,
+  "pre_edit_task_id": "TASK-294",
   "pre_edit_files": [
-    "clients/desktop/windows_service/installed_initializer.hpp",
-    "clients/desktop/windows_service/installed_initializer.cpp",
-    "clients/desktop/windows_service/installed_initializer_test.cpp",
-    "clients/desktop/windows_service/CMakeLists.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task294-msi-wire.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task294-msi-probe.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task294-msi-package.py",
+    ".idea-to-code/continuous-hardening/artifacts/task294-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_msi.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_models.py",
     "docs/windows-owner-installation.md",
-    "docs/windows-persistent-owner.md",
-    "docs/device-client.md",
-    "docs/development.md",
-    "docs/security.md"
+    "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1384-20261218053226",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1384-20261218053226",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1388-20261218055635",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1388-20261218055635",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -31679,6 +31740,27 @@
       "plan_revision": 1384,
       "event_sequence": 5026,
       "at_utc": "2026-12-18T05:34:01+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1388-20261218055717",
+      "task_id": "TASK-294",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task294-msi-wire.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task294-msi-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task294-msi-package.py",
+        ".idea-to-code/continuous-hardening/artifacts/task294-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_msi.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1388-20261218055635",
+      "exploration_output_id": "continuous-hardening-explore-r1388-20261218055635",
+      "visible_output_id": "continuous-hardening-visible-r1388-20261218055715",
+      "plan_revision": 1388,
+      "event_sequence": 5040,
+      "at_utc": "2026-12-18T05:57:17+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -41043,6 +41125,26 @@
       "exploration_output_id": "continuous-hardening-explore-r1384-20261218053226",
       "event_sequence": 5025,
       "acquired_at_utc": "2026-12-18T05:34:00+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1388-20261218055716",
+      "owner": "agent",
+      "task_id": "TASK-294",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task294-msi-wire.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task294-msi-probe.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task294-msi-package.py",
+        ".idea-to-code/continuous-hardening/artifacts/task294-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_msi.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1388,
+      "ready_task_output_id": "continuous-hardening-r1388-20261218055635",
+      "exploration_output_id": "continuous-hardening-explore-r1388-20261218055635",
+      "event_sequence": 5039,
+      "acquired_at_utc": "2026-12-18T05:57:16+00:00"
     }
   ],
   "delegation_records": [
@@ -44216,7 +44318,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1384-20261218053358",
+  "visible_output_id": "continuous-hardening-visible-r1388-20261218055715",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -48935,6 +49037,20 @@
       "at_utc": "2026-12-18T05:33:58+00:00",
       "assistant_body_sha256": "6a6593bf0b40bf73d13480ad93c5e3785685160a6f97bdb813016a69632104ea",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1388-20261218055715",
+      "task_id": "TASK-294",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1388-20261218055635",
+      "exploration_output_id": "continuous-hardening-explore-r1388-20261218055635",
+      "plan_revision": 1388,
+      "event_sequence": 5038,
+      "at_utc": "2026-12-18T05:57:15+00:00",
+      "assistant_body_sha256": "a1c91d75cc8261c9dc85d16f05ff898c06d0641b6e958a53f857b3c6801f3f80",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -49242,9 +49358,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T05:32:23+00:00",
-  "master_backlog_plan_revision": 1384,
-  "master_backlog_event_sequence": 5019,
+  "master_backlog_synced_at_utc": "2026-12-18T05:56:32+00:00",
+  "master_backlog_plan_revision": 1388,
+  "master_backlog_event_sequence": 5033,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -53437,6 +53553,28 @@
         "REQ-267"
       ],
       "plan_revision": 1384
+    },
+    {
+      "timestamp_utc": "2026-12-18T05:55:25+00:00",
+      "id": "D-294-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Existing REQ267/MB4 realMSI acceptance prerequisite, not a new feature or defect: build-only QA DLL/package fixture for current inactive InstalledInitializer. Exact native57/old54archive,16 unmodified productCPP/reference32, pinnedMSVC14.36 SDK22621 staticCRT C++20 W4WX. Real scheduledSYSTEM/nonrollback/noncommit/noThread QA gate precedes any fixture mutations; immediate/commit call product with format-valid knownnativeSID/dummy borrowedSCM only because real productMSI gate must refuse before SCM/FS. Deferred QA creates exclusively owned fixed image dir/abc image and its own disabled never-started QA service, strict actualnative service/image SDs, independently knownfixture abcSHA, original serviceSID from fixedname/exclusiveSCM creator; no ProductCode/signing authority or publicCAD credential. Component creates protected fixedowner/state/receipt/Release and exports no mutablehandles. Capture original live ReleaseBinding and metadata/SDs through separately held ID-matched QA handles; require known component onceclose/noRecord/noReentry, then real second create-only owner collision183/noRecord/knownclose (no fallback), independent generic StorageRuntime/StorageRelease readback compares exact live binding with no enabled-serviceSID requirement in MSI. These readers are not full InstalledRuntime/service execution. Cleanup only after original components/reads knownclosed: ID/SD-matched ownmetadata->DELETE transition, each original native known close/absence; ownneverstarted SCM DeleteService/Close once/absence, image originals/ancestors/gates/descriptors knownretirement. Any unexpected output/write/close retains complete static owner graph, no retry/rollback cleanup/kill sharedMSI host. MSI phase callbacks carry bounded exact rawfacts/binding/SDs; no asynchronous CA or enginehost ownership claim. Package QA GUID is isolation metadata only. Build/local SDK package-schema/export/original zero-session native-call negatives/codec mutation/format-lint; no target/MSIinstall/local protected-store mutation this task. Actual SYSTEM MSI invocation and uncertainty/recovery/fullMB4 remain separate required nextscope; source partial checkpoint/commit/push then actualrun planning, preserve all failures/UNKNOWN and current57 product unchanged. Alternatives: disable/adopt currentlyrunning actor service or require its enabledSID in MSI would conflate disabled initializer and service contexts. A distinct exclusively created neverstarted QA service plus generic readback avoids that. This does not prove production package caller authority or oldwriter crash recovery.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1384
+    },
+    {
+      "timestamp_utc": "2026-12-18T06:21:13+00:00",
+      "id": "D-294-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Fixture uses documented native LookupAccountName on exclusive original fixedQAservice for deferred actualSID; pre-MSI negative uses explicitly format-only placeholder SID, never authority or enabled-service proof. Full original records compared privately; MSI message carries SHA256 commitment/public IDs/image context and actualSD, never plaintext installation nonce.32 opaque hash variants structurally accepted are distinct from506 genuine schema refusals. Exact current57/16CPP/32references and old contexts unchanged. First build1651200 rejected before DLL load/SDKpackage/target; complete graph heap allocation before native outputs yields194560 DLL/217088 MSI under unchanged caps. Initial plan quality missing explicit inspected-file text fixed via refreshed READY/preedit, lint4 corrected; current driver differs from exact executed builder only imports/defaultcheckFalse/re.M fullname, normalizedASTequivalent; no native rebuild falsely attributed. Actualrun/uncertainty/recovery/production caller/MB4 still pending.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1388
     }
   ],
   "pending_plan_update_sections": [],
@@ -53974,8 +54112,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "3865582e4bfa87ec6acf3e080c1235b8d246f9567844fd7330e7d581e3b53c7d",
-  "ready_task_output_plan_fingerprint": "3865582e4bfa87ec6acf3e080c1235b8d246f9567844fd7330e7d581e3b53c7d",
+  "exploration_output_plan_fingerprint": "8c2502145e4795c650d3f06d6d178e820de0559f7ea409ff252fe45ee6ddb210",
+  "ready_task_output_plan_fingerprint": "8c2502145e4795c650d3f06d6d178e820de0559f7ea409ff252fe45ee6ddb210",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",
