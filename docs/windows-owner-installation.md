@@ -5162,3 +5162,61 @@ phase exception before evidence acquisition, skip evidence download before
 the native calling marker, and use a fresh compiled run/private scope. Review
 all projections/models before one separately gated actual SCM attempt.
 State-write faults and REQ267 recovery/caller/fullMB4 remain pending.
+
+
+## TASK315 partial stage timeout with bounded failure result
+
+Fresh pinned stage gqo8tvig/new compiled81d0f3ad0326 passes11 build/check commands
+and exact source projection. Native59/SDK/312 parent-observer remain unchanged.
+Local DLL three genuine invalidMSI0 calls return1603/error6 with zero service/
+child/file requests; original DLL free succeeds once. Original helper17096
+exits5 and client13552 exits740/outputEOF. Helper152576/DLL154112/client164352/
+MSI176128 bytes remain within original caps. This is local refusal/build proof.
+
+The new controller selects fresh images, retains the exact313 worker, and uses
+314 bounded exclusive12-file upload/five capped evidence batches. Original phase
+error class/source lines are saved before failure evidence. Native calling
+marker absence now skips download entirely. Pretarget32700/36136/18500/26088
+all exit0/outputEOF: named builder/controller AST, unchanged worker/PowerShell,
+new bootstrap binding/exact inventory/frozen59-314,74 protocol19 audit87 context
+62 service-policy35 service-event refusals/Ruff/native PowerShell parse.
+
+Actual original coordinator36172 exits1 naturally/outputEOF in33.799s. Before
+snapshot and preflight pass, but stage produces no stdout/stderr or exitstatus
+within20s; original channel closes. Primary RuntimeError/stage/source lines are
+durably recorded. Failure-post on the same transport cannot open a new channel
+within5s; its SSHException is recorded separately and the original phase error
+is re-raised. No upload, calling marker, worker, MSI, service creation or bounded
+SFTP worker is reached. The bounded SFTP component is not claimed as remotely
+exercised, but the pre-calling evidence skip actually prevents the313 hang.
+
+Fresh independent read-only coordinator19768 exits0/outputEOF/empty stderr:
+full305 context and252-service inventory equal accepted305 and originalbefore,
+then native read-only directory checks find both aae63873b13f and81d0f3ad0326
+stage names absent at that observation. Both RPCs exit0/channelclosed. No native
+service/fixednamespace residue or protected55 change is observed. This absence
+is not proof that either timed-out original stage command has retired; those
+command lifetimes remainUNKNOWN and their bindings stay protected/nonreusable.
+
+Initial readonly cmd probe20104 exits1/knownRPC1 because the nested cmd command
+syntax was rejected, not a connection diagnosis; preserve its receipts. Explicit
+PowerShell probe9144 exits0/outputEOF: three simple read-only commands on one
+fresh SSH connection all return0/channelclosed/identical output commitments.
+Thus a generic third-channel failure is not established. Large framed input,
+stage branch and original transport state still need a targeted read-only
+comparison; no newserver or blanket timeout increase follows from this result.
+
+Post-failure source review finds I3151: unchanged285 connect clears its supplied
+authentication dict in finally. New315 passed the owner dict directly, so later
+bounded transfer would receive an empty dict. That branch was not reached in
+the actual run; record this confirmed source defect rather than a runtime
+failure. Next pass an explicit ephemeral copy to each consuming connector and
+test ownership after connector return with harmless synthetic values. Credentials
+remain memory/stdin only. This observation exposes an integration coverage gap;
+passing source projections/pure schemas did not prove connect-consumption fit.
+
+All59-314/old failures/UNKNOWN remain exact. TASK315 is partial, with no SCM
+rundown/Statefault/DPAPI/VPN or fullREQ267/MB4 acceptance. Next separately scope
+read-only framed-input/branch diagnostics and auth-copy integration, before
+another fresh native binding. Do not rerun either burned stage or perform
+cleanup by name; do not infer a cause from the two stage timeouts alone.

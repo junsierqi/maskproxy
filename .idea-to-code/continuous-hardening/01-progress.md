@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 integrate bounded evidence and fresh retained SCM acceptance
-- Next gate: Scoped local SFTP ownership component accepted; remote integration and SCM proof pending
+- Current focus: MB4 REQ267 readonly stage transport diagnosis and credential ownership fit
+- Next gate: Actual stage fails before native execution; precise primaryerror and independent protection evidence recorded
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-314 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after I3131. Verify original313 download open_sftp and285 pinnedtransport against installedParamiko5 subsystem unbounded event and officialAPI. Originalowned localbatch subprocess covers20s completebatch plus5s retirement, exactpath-caps/EOF/credentialsstdin. Two privateQA/two docs/frozen59-313; actual localnormal-nonzero-blocked and synthetic schema tests only, no remoteSCM-MSI-nativebuild-Statewrites or failedrunreuse. Fresh binding/controller integration then actualSCM remainsnext. | REQ-267 |
-| Implementer | Implemented TASK-314 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1456-20261218122227 PRE_EDIT_OK_ID continuous-hardening-preedit-r1456-20261218122255. Two privateQA/two docs/wholeSFTP localchild20s plus5s retirement/3originalnon-daemon IOthreads/blockedinput coverage/strict12paths-fivecaps/ENOENT-only missing/authstdin/pinned285/primaryfailure separated from onceclose errors. Final3checks0EOF/six actuallocalchildren allretired/30schema4deadline-overwrite refusals/Ruff pass. Current59/frozen88/history299-313 unchanged, historical57 summaryselection mistake correctedwithout sourcechanges. No remoteSSH/MSI/SCM/build/fullREQ267 claim. | REQ-267 |
-| Validator | Validated command/path TASK-314 REQ-267 source-only: qa_task314_bounded_sftp.py exact12 priorcontroller paths/5evidence caps/pinned285 transport/authstdin/20s wholebatch/5s originalchild-pipethread closure/primary and close failure distinction/ENOENT-only missing/frozen59-313. fixture-only: build/task314-plan/review.json coordinators2260-14540-16660exit0EOF/Ruff-format/30schema4deadline-overwrite refusals; originalchildren3280exit0/11780exit7/10748blockedbefore1MiBinput and12800blockedafterinput timeout1s/37480stdoutcap8332stderrcap refuse, alloriginalprocesses and3threads retired/inputclose/EOF, RETAINED empty. No actualSSH-SCM-MSI, localEOS never remoteEOS, no frozeninput rewrite. | REQ-267 |
-| Reviewer | Reviewed TASK-314 REQ-267 Implementation Quality Contract in same-agent review. Source pattern originalPopen+explicit three non-daemon IOthreads bounds credentialsstdin too, no library negotiation daemon. Obvious better alternative to sharedtransport timer/channeltimeout-only is whole originalchild boundary with finite retirement and retainedunknown graph. Exact12 exclusivepaths/fivecaps/ENOENT-only missing/primaryerror-class and oncecloseerrors avoid silentauth or failuremasking; no remotePIDcontrol/namecleanup/failedrunreuse. Local actualblockedinput demonstrates previoushang containment ratherthan fakeSCM acceptance. All59-313/535otherpaths unchanged; summaryhistorical57 selection correctedhonestly. Approve scopedlocalcomponent, controllerintegration/freshbuild/remoteSCM and fullREQ267 remainunverified. | REQ-267 |
+| Planner | Planned TASK-315 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. ThreeprivateQA/two docs/named312freshmetadata-builder/313controller-to314boundedbatches, all59-314 fixed. Primaryphase errorclass-lines savedbeforediagnosis, nodownloadbeforecalling, exact12exclusiveuploads/fivecaps/credentialsstdin/originalchild20s+5s. Pinnedbuild-localnegatives/74-19-87-62-35/PSparse/Ruff/projection thenoneactual trueMSI-SYSTEM/creator-live observer/ACK/originalhost-helper-Job retirement/delete-once/1060absence/55pins/full305restore orboundedpartial. No oldreuse/nameadoption/sharedhostkill/Statewrite/fullREQ267 claim. | REQ-267 |
+| Implementer | Implemented TASK-315 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1459-20261218123127 PRE_EDIT_OK_ID continuous-hardening-preedit-r1459-20261218123206. ThreeprivateQA/two docs/namedfresh312builder and313controller/314boundedbatches/primaryphase error-beforediagnosis/precallingdownloadskip. Fresh81d build11commands0/localnegative/pure74-19-87-62-35 checks. Actual36172exit1EOF33.799s stage20s nooutput/noMSI-Svc-upload, failurepostopen5s timeout retainedwithoutmaskingprimary. Readonly19768exit0/full305-55 equal/twofailedstage namesabsent; PS3channels9144exit0. Disclose I3151 connector consumesauthdict beforefuturetransfer, actualbranchunreached; all59-314 exact/fullREQ267 open. | REQ-267 |
+| Validator | Validated command/path TASK-315 REQ-267 source-only: namedbuilder-controller AST/worker313 and312parent-observer unchanged/314exactpaths-caps/bootstrap/frozen59-314/nativePSparse/Ruff. fixture-only: pretarget32700-36136-18500-26088exit0EOF/74wire19audit87context62SCM35events; buildgqo8tvig11commands0/localDLL3MSI0error6-zeroSvc-child-FS-knownfree/helper17096exit5-client13552exit740EOF. Actual36172exit1EOF/stage20s NULLstatus-channelclosed/no callingmarker/noSFTPworker and primaryRuntimeError preservedbeforefailedpostSSHException5s. Readonly19768exit0/full305 acceptedbeforeafter equal/55/fixednamespace/noSvc; twofailedstage pathsabsent atobservation, originalstageEOSUNKNOWN. Initialcmdsyntax20104known1 preserved, PS9144threeRPC0closed. Sourceauthdictconsumption defectI3151 unexercisedactualneedsfix; noSCM acceptance. | REQ-267 |
+| Reviewer | Reviewed TASK-315 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern retains trueMSI/SYSTEM/ACK/helperJob1/hostEOS/ownedSvc-delete/55pins andallcaps. Obvious better alternative to rerunningburnedbindings or increasingtimeouts is readonly framedinput-vs-stage diagnosis plus explicit consumedauthcopy test. Actual primaryerror and precallingdownloadskip nowobserved, not remoteSFTP orSCM proof. Source-only projection missedconnect mutationfit; discloseI3151 and fixbeforefutureupload, no claimedruntimefailure. Simple3channels pass, so no thirdchannel conclusion; failedcmdsyntax separate. Current305/55 unchanged andstagepathsabsent doesnotproveoriginalremoteEOS. Approve partialonly, no namecleanup/oldreuse/fullREQ267 extrapolation. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -29792,5 +29792,138 @@ State-write faults and REQ267 recovery/caller/fullMB4 remain pending.
 ### 2026-12-18T12:29:29+00:00 - record-D
 
 - Detail: D-314-3: Prestage secrets scan correctly refused a synthetic run label sharing a password-shaped prefix. Replace fixture label only with ad12bc34ef56; no actual secret in source. Supervisor-worker bytes and six originalchild lifecycle evidence unchanged; Ruff and formatcheck pass. Preserve previous review hash and update final model source commitment; resume exact staging after existing314 checkpoint without duplicate append/close.
+- Covers: REQ-267
+
+### 2026-12-18T12:31:19+00:00 - record-D
+
+- Detail: D-315-1: REQ267 fresh retained-SCM acceptance with bounded314 batches. Three privateQA/two docs; native59/SDK/312parent-observer/313failedrun/314helper frozen. Named312 builder metadata-only derivative creates fresh compiledrun/private stage and receipt, no service/source/API/cap change. Named313 controller derivative selects newbuild, uses314 exact12 exclusiveupload/fivecappedreadonly evidence in originalownedlocalchild20s+5s, saves primary phase error class/source lines before any diagnosis and skips download before nativecalling marker. Original305 beforeafter/55pins/privateACL/SID/hostkey/252service inventory and genuineMSI/realSYSTEM/ACK-before-resume/strict helperJob1/nativehostH/EOF/fiveoncecaps/serviceowneddelete-after-original-lifetime/1060absence/55pinclose remain required. Before one actual attempt: pinnednative build/localMSI0-helper-client negatives, independent35SCM-event/74wire19audit87context62SCMpolicy/deployment/bootstrap/controller projection/Ruff/PSparse/frozen review. No retry/failedscope reuse/sharedhostkill/nameadoption/counter-limit relaxation/State-PF-DPAPI-VPN writes. Timeout/failure preserves rawphase/primaryerror/currentcontext and unknown originalgraph; localEOS never remoteEOS. One actual scopedresult or boundedpartial, docs/roles/checkpoint/commit/push; Statefault only after prerequisiteaccepted/fullREQ267-MB4 pending.
+- Covers: REQ-267
+
+### 2026-12-18T12:31:23+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T12:31:25+00:00 - role-planner
+
+- Detail: Planned TASK-315 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. ThreeprivateQA/two docs/named312freshmetadata-builder/313controller-to314boundedbatches, all59-314 fixed. Primaryphase errorclass-lines savedbeforediagnosis, nodownloadbeforecalling, exact12exclusiveuploads/fivecaps/credentialsstdin/originalchild20s+5s. Pinnedbuild-localnegatives/74-19-87-62-35/PSparse/Ruff/projection thenoneactual trueMSI-SYSTEM/creator-live observer/ACK/originalhost-helper-Job retirement/delete-once/1060absence/55pins/full305restore orboundedpartial. No oldreuse/nameadoption/sharedhostkill/Statewrite/fullREQ267 claim.
+- Covers: REQ-267
+
+### 2026-12-18T12:31:27+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1459-20261218123127
+
+### 2026-12-18T12:31:29+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-315; ready_output=continuous-hardening-r1459-20261218123127
+
+### 2026-12-18T12:32:03+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1459-20261218123203 for TASK-315
+
+### 2026-12-18T12:32:04+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1459-20261218123204: agent owns TASK-315
+
+### 2026-12-18T12:32:06+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1459-20261218123206 for TASK-315
+
+### 2026-12-18T12:41:28+00:00 - record-I
+
+- Detail: I-315-1: Source review after actualprestage failure: qa_task285_new_windows_context.connect clears supplied dict in finally, but315 passes owner credentials directly and laterbounded.transfer would receiveempty dict. Actualneverreachedtransfer; confirmedsource integrationdefect, not runtime failure. Use ephemeral connectorcopy and independent consumption test; rawcredentials remainstdin-memory only. Also stage20s nooutput repeats but simple3channels pass; targeted readonlyframe/branch evidence required, no guessedcause.
+- Covers: REQ-267
+
+### 2026-12-18T12:41:29+00:00 - record-D
+
+- Detail: D-315-2: ## TASK315 partial stage timeout with bounded failure result
+
+Fresh pinned stage gqo8tvig/new compiled81d0f3ad0326 passes11 build/check commands
+and exact source projection. Native59/SDK/312 parent-observer remain unchanged.
+Local DLL three genuine invalidMSI0 calls return1603/error6 with zero service/
+child/file requests; original DLL free succeeds once. Original helper17096
+exits5 and client13552 exits740/outputEOF. Helper152576/DLL154112/client164352/
+MSI176128 bytes remain within original caps. This is local refusal/build proof.
+
+The new controller selects fresh images, retains the exact313 worker, and uses
+314 bounded exclusive12-file upload/five capped evidence batches. Original phase
+error class/source lines are saved before failure evidence. Native calling
+marker absence now skips download entirely. Pretarget32700/36136/18500/26088
+all exit0/outputEOF: named builder/controller AST, unchanged worker/PowerShell,
+new bootstrap binding/exact inventory/frozen59-314,74 protocol19 audit87 context
+62 service-policy35 service-event refusals/Ruff/native PowerShell parse.
+
+Actual original coordinator36172 exits1 naturally/outputEOF in33.799s. Before
+snapshot and preflight pass, but stage produces no stdout/stderr or exitstatus
+within20s; original channel closes. Primary RuntimeError/stage/source lines are
+durably recorded. Failure-post on the same transport cannot open a new channel
+within5s; its SSHException is recorded separately and the original phase error
+is re-raised. No upload, calling marker, worker, MSI, service creation or bounded
+SFTP worker is reached. The bounded SFTP component is not claimed as remotely
+exercised, but the pre-calling evidence skip actually prevents the313 hang.
+
+Fresh independent read-only coordinator19768 exits0/outputEOF/empty stderr:
+full305 context and252-service inventory equal accepted305 and originalbefore,
+then native read-only directory checks find both aae63873b13f and81d0f3ad0326
+stage names absent at that observation. Both RPCs exit0/channelclosed. No native
+service/fixednamespace residue or protected55 change is observed. This absence
+is not proof that either timed-out original stage command has retired; those
+command lifetimes remainUNKNOWN and their bindings stay protected/nonreusable.
+
+Initial readonly cmd probe20104 exits1/knownRPC1 because the nested cmd command
+syntax was rejected, not a connection diagnosis; preserve its receipts. Explicit
+PowerShell probe9144 exits0/outputEOF: three simple read-only commands on one
+fresh SSH connection all return0/channelclosed/identical output commitments.
+Thus a generic third-channel failure is not established. Large framed input,
+stage branch and original transport state still need a targeted read-only
+comparison; no newserver or blanket timeout increase follows from this result.
+
+Post-failure source review finds I3151: unchanged285 connect clears its supplied
+authentication dict in finally. New315 passed the owner dict directly, so later
+bounded transfer would receive an empty dict. That branch was not reached in
+the actual run; record this confirmed source defect rather than a runtime
+failure. Next pass an explicit ephemeral copy to each consuming connector and
+test ownership after connector return with harmless synthetic values. Credentials
+remain memory/stdin only. This observation exposes an integration coverage gap;
+passing source projections/pure schemas did not prove connect-consumption fit.
+
+All59-314/old failures/UNKNOWN remain exact. TASK315 is partial, with no SCM
+rundown/Statefault/DPAPI/VPN or fullREQ267/MB4 acceptance. Next separately scope
+read-only framed-input/branch diagnostics and auth-copy integration, before
+another fresh native binding. Do not rerun either burned stage or perform
+cleanup by name; do not infer a cause from the two stage timeouts alone.
+- Covers: REQ-267
+
+### 2026-12-18T12:41:30+00:00 - role-implementer
+
+- Detail: Implemented TASK-315 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1459-20261218123127 PRE_EDIT_OK_ID continuous-hardening-preedit-r1459-20261218123206. ThreeprivateQA/two docs/namedfresh312builder and313controller/314boundedbatches/primaryphase error-beforediagnosis/precallingdownloadskip. Fresh81d build11commands0/localnegative/pure74-19-87-62-35 checks. Actual36172exit1EOF33.799s stage20s nooutput/noMSI-Svc-upload, failurepostopen5s timeout retainedwithoutmaskingprimary. Readonly19768exit0/full305-55 equal/twofailedstage namesabsent; PS3channels9144exit0. Disclose I3151 connector consumesauthdict beforefuturetransfer, actualbranchunreached; all59-314 exact/fullREQ267 open.
+- Covers: REQ-267
+
+### 2026-12-18T12:41:31+00:00 - role-validator
+
+- Detail: Validated command/path TASK-315 REQ-267 source-only: namedbuilder-controller AST/worker313 and312parent-observer unchanged/314exactpaths-caps/bootstrap/frozen59-314/nativePSparse/Ruff. fixture-only: pretarget32700-36136-18500-26088exit0EOF/74wire19audit87context62SCM35events; buildgqo8tvig11commands0/localDLL3MSI0error6-zeroSvc-child-FS-knownfree/helper17096exit5-client13552exit740EOF. Actual36172exit1EOF/stage20s NULLstatus-channelclosed/no callingmarker/noSFTPworker and primaryRuntimeError preservedbeforefailedpostSSHException5s. Readonly19768exit0/full305 acceptedbeforeafter equal/55/fixednamespace/noSvc; twofailedstage pathsabsent atobservation, originalstageEOSUNKNOWN. Initialcmdsyntax20104known1 preserved, PS9144threeRPC0closed. Sourceauthdictconsumption defectI3151 unexercisedactualneedsfix; noSCM acceptance.
+- Covers: REQ-267
+
+### 2026-12-18T12:41:31+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-315 REQ-267 Implementation Quality Contract in same-agent review. Sourcepattern retains trueMSI/SYSTEM/ACK/helperJob1/hostEOS/ownedSvc-delete/55pins andallcaps. Obvious better alternative to rerunningburnedbindings or increasingtimeouts is readonly framedinput-vs-stage diagnosis plus explicit consumedauthcopy test. Actual primaryerror and precallingdownloadskip nowobserved, not remoteSFTP orSCM proof. Source-only projection missedconnect mutationfit; discloseI3151 and fixbeforefutureupload, no claimedruntimefailure. Simple3channels pass, so no thirdchannel conclusion; failedcmdsyntax separate. Current305/55 unchanged andstagepathsabsent doesnotproveoriginalremoteEOS. Approve partialonly, no namecleanup/oldreuse/fullREQ267 extrapolation.
+- Covers: REQ-267
+
+## TASK315 partial stage timeout with preserved primary error (gate: partial)
+
+- Timestamp: 2026-12-18T12:41:32+00:00
+- Delivered: Fresh compiled retained-SCM binding and bounded-batch integration; actual pre-MSI primaryerror retained and evidence skip observed
+- Verified: source-only: namedbuilder-controller/worker/native sources/frozen59-314/PSparse/Ruff; fixture-only:11buildcommands/localDLL-helper-client/74-19-87-62-35. Actual36172exit1EOF33.799s stage20s/noMSI-Svc-upload, failurepost5s secondary. Readonly19768exit0/full305-55 equal/bothfailednamesabsent/3simplePSchannels9144pass; sourceI3151 authdictconsumption confirmed.
+- Next: Commit/push315 partial then TASK316 diagnose stage without writes: readonly framed post payloads with andwithout fullcontext_raw/trace framing vs branch, compare original sameconnection and freshconnection only as evidence warrants. Fix connector ownerauth consumption by ephemeraldictcopy and testharmless values, preserve original315source/attempts/all59-315. No nativeMSI rerun/newbinding until cause narrowed and integrationreview passes; no authfiles/oldcleanup/timeout-limit relaxation/newserver demand. FullSCM/Statefault/REQ267-MB4 remainopen.
+- Covers: REQ-267
+
+### Verification - TASK315 partial stage timeout with preserved primary error (gate: partial)
+
+- Timestamp: 2026-12-18T12:41:32+00:00
+- Verified: source-only: namedbuilder-controller/worker/native sources/frozen59-314/PSparse/Ruff; fixture-only:11buildcommands/localDLL-helper-client/74-19-87-62-35. Actual36172exit1EOF33.799s stage20s/noMSI-Svc-upload, failurepost5s secondary. Readonly19768exit0/full305-55 equal/bothfailednamesabsent/3simplePSchannels9144pass; sourceI3151 authdictconsumption confirmed.
+- Covers: REQ-267
+
+### 2026-12-18T12:41:33+00:00 - checkpoint
+
+- Detail: TASK315 partial stage timeout with preserved primary error: Fresh compiled retained-SCM binding and bounded-batch integration; actual pre-MSI primaryerror retained and evidence skip observed; verified: source-only: namedbuilder-controller/worker/native sources/frozen59-314/PSparse/Ruff; fixture-only:11buildcommands/localDLL-helper-client/74-19-87-62-35. Actual36172exit1EOF33.799s stage20s/noMSI-Svc-upload, failurepost5s secondary. Readonly19768exit0/full305-55 equal/bothfailednamesabsent/3simplePSchannels9144pass; sourceI3151 authdictconsumption confirmed.; gate: partial
 - Covers: REQ-267
 
