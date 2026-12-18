@@ -4480,3 +4480,59 @@ Next gate a fresh read-only run on the already authorized Windows test host;
 keep ACK/handoff/cancellation/host timing failures bounded and protected.
 REQ267 write/flush/earlier-close faults, concurrency/crash recovery, production
 caller/activation/IPC and full MB4 remain open. Same-agent review only.
+
+
+## TASK303 preflight refused changed OS context
+
+The private controller/receiver for the frozen TASK302v2 images was implemented
+and locally checked. The generated worker performs native original-handle
+process/thread/host binding and SYSTEM token queries, pipe/Job queries, ACK
+before resume, original-H waits, typed 96-byte observation and strict Job
+retirement before input pins. These receiver branches remain source-only:
+the actual remote run never reached upload, worker or native MSI execution.
+
+Local Ruff/format/generated-worker compile pass. There are 74 frozen protocol
+negative vectors and 19 independent event-audit counterexamples. The original
+local self-process native query and unadmitted-close-before-API refusal pass;
+neither is SYSTEM or MSI proof. Explicit12-file payload is631790 bytes, below
+unchanged1MiB; the additional file is helper.exe and expected input pins55.
+Pretarget original command PIDs28536/784/35740 each exit0/outputEOF. Product59,
+SDK and all302v1/v2/299-301 inputs remain byte-exact.
+
+Original controller7744 exits1/outputEOF. Its first original protected-context
+RPC exits1/channelclosed in7.30s: the frozen admission requires Windows build
+26100 and throws Explicit new OS context. No calling marker/audit exists, no
+upload or native helper/MSI starts. The attempted cohort is preserved locally.
+The failure-post read-only RPC exits0/channelclosed and its55 original protected
+hashes exactly equal the accepted285 baseline. The independent full outside
+definitions check did not complete, so this is not an accepted environment.
+
+I-303-1 is a confirmed controller diagnostic bug: failure before baseline
+assignment referenced before and raised UnboundLocalError, while preserving the
+original preflight error as the cause. The current source initializes the
+baseline explicitly; failure_guard records unavailable baseline as unknown,
+compares equal baselines, and rejects changed inputs. All three regression
+branches pass. Original executed source, traceback and pretarget receipt are
+unchanged. The corrected controller was not rerun remotely, and the original
+cohort cannot be reused.
+
+Separate read-only OS diagnosis33160 exits0/outputEOF; its original RPC exits0
+with channel closed. It observes Windows11 Pro64, build26300/version10.0.26300,
+64-bit PowerShell, the same accepted account SID digest and absent new remote
+stage. The prior diagnosis37596 exits1/outputEOF because its generated path was
+incorrectly escaped; those original script/error receipts are preserved, and
+the corrected diagnostic uses forward slashes. Nothing is inferred about the
+reason for the OS-version change or physical machine identity.
+
+I-303-2 records that current26300 does not match historical26100 acceptance.
+Do not replace that historical version assertion or rename it a pass. The same
+authorized host can undergo a new explicit26300 context admission with original
+host key/SID/runtime/source55/privateACL/outside checks. No additional server is
+needed for that step; no old UNKNOWN directory is cleaned, reused or retired.
+Only after that scoped evidence can a fresh gated trueMSI observation run.
+
+TASK303 is partial/preflight-refused, not host-retirement acceptance. Actual
+USER handoff/receiver admission/SYSTEM helper/host timeout/cancellation remain
+unrun. No ProgramFiles, service, data store, DPAPI or VPN operation occurred.
+REQ267 faults/concurrency/crash recovery/production caller/fullMB4 remain open.
+Same-agent review; all time/frame/image/process limits are retained.

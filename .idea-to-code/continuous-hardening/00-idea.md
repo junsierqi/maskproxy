@@ -1278413,6 +1278413,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278464,31 +1278465,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 ## Controlled Exploration
 
 - Exploration Needed: yes
-- Exploration Mode: option-comparison
-- Trigger: REQ267 actualMSI writeuncertainty needs genuine originalsharedhost retirement; ordinary301lifetime passes but doesnottransferMSIsession to child.
+- Exploration Mode: no-fork
+- Trigger: TASK302 built/local-refused observer leaves realMSI host retirement unrun.
 - Constraints:
-  - Nine privateQA/two docs/buildonly/native59unchanged; no realtarget or protectedstore/service writes, no sharedhost kill/token grant/PIDadoption.
+  - Three privateQA/two docs, readonly target, frozen59/302/SDK/history and existing caps; no new machine or fixedstore changes.
 - Planned Scope:
-  - Required Now: Build readonly genuine deferredMSI-gated host observer with originalhost-readH, detached ownedhelper/Job and minimum-capability receiver handoff; localnegative/source/purecodec evidence.
-  - Deferred: ActualremoteMSI host latency/handoff/cancel proof, writeflush/earlierclose/concurrency/crashrecovery/productioncaller/fullMB4.
-  - What READY Will Cover: Build and negative-context validation only; no actualSYS/MSI transfer/lifetime acceptance claim.
+  - Required Now: One fresh genuineMSI readonly host observation with native five-capability admission/ACK/original-H retirement and protected-state checks.
+  - Deferred: Store writeflush/close/concurrency/crash/recovery, productioncaller and fullMB4.
+  - What READY Will Cover: Implement/review controller then one actual authorized30.11 invocation; record boundedpartial on any failure.
 - Options Considered:
-  - Crossprocess completionport duplication is rejected by authoritative API docs even when DuplicateHandle returns success.
-  - Mock publicMSIphase inside SYSTEM initializer child then claim genuineMSIfault, or inject uncertainstore writes before knowing host lifetime.
-  - Observe original actualMSIhost with readonly inheritedhandle and detached helper first, retaining real originalInstallerSession gate.
+  - Reuse frozen302v2 genuineMSI readonly observer with strict originalJob proof.
 - Decision:
-  - Chosen option: GenuineMSI readonly host observer with bounded original-handle custody and source/build-only checkpoint, with v2 five-capabilities and strict query-only Job proof; IOCP duplication rejected by API contract.
-  - Decision reason: Preserves actual required context and avoids tainting fixedstore namespaces while resolving naturalhostretirement prerequisite.
-  - Rejected options: Sharedmsiexec stop/kill, rawPIDadoption, crossprocessMSIHANDLE/public marker asauthority, production signing identity invention, timeoutasretirement.
-  - Unverified items: ActualUSER MsiProcessMessage externalUI ACK and context-bound five-handle v2 handoff/strict JobQUERY facts, host lifetime after nativeclient exit, realSYSTEM cancellation remain303 obligations.
+  - Chosen option: Minimum controller for frozen genuineMSI observer, native admission beforeACK, one bounded actual attempt.
+  - Decision reason: Tests required lifetime without consuming protected store namespaces or changing accepted product components.
+  - Rejected options: Unsupported IOCP duplication, fakeMSI authority, sharedhost kill, savedPID adoption, timeout asretirement, counter2 workaround.
+  - Unverified items: Actual USER-message handoff, receiver privileges and sharedhost timing; failed source postgate diagnostic is generic and cannot establish retirement.
   - Decision adequacy:
-    - Alternatives checked: OriginalInstallerSession source realMSI/thread/SYS checks;294package and296actualnativeMsi;300-301Job-port/detachedlifetime; officialDuplicateHandle and MsiProcessMessage API semantics.
-    - Why selected path is better under current constraints: Realhost can be observed without data/service sideeffects or fakeMSIsession, so timeout leaves only private diagnostics and avoids unnecessary servers.
-    - Not-proven-optimal boundary: Build/localrefusals do not prove actualhandoff or realMSIhostretirement and cannot closeREQ267.
+    - Alternatives checked: Verify302v2 source/build/refusals,296 trueMSI transport,295 natural-only process derivative and301 originalJob proof.
+    - Why selected path is better under current constraints: Keeps actual gate and minimum read-only references without installer store effects.
+    - Not-proven-optimal boundary: Does not prove storefault/recovery or productioncaller; any actual failure stays partial.
 - Verification Plan:
-  - source-only: Exact59/history/originalgate/package lineage, minimumHrights/no token grants/sourcecustody/caps/pinnedbuild-format-Ruff.
-  - fixture-only: ActualDLL invalidMSI0/knownload-free and actualnonSYS helper/client nooperation refusals; synthetic128/96byte protocol-context negatives labelledpurefixtures, not nativeSYS proof.
-- Required User Input: none for build; existing30.11 authorized for later separatelygated readonlyscope.
+  - source-only: Verify all frozen byte inputs/runner projection/native API signatures/minimum rights/caps and Ruff.
+  - fixture-only: Pure context/wire negatives and one realWindows SYSTEM/MSI original-H/Job/EOF/protected-state observation, clearly separated.
+- Required User Input: none; existing testhost and credentials already authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279836,7 +1279835,10 @@ Existing REQ267/I2991 followup after diagnostic300: pipe-only native child needs
 ExistingREQ267 genuine MSI fault-writer lifetime prerequisite; build-only readonly realMSI-host observer, not productfeature or fakeMSI phase. Nine privateQA/two docs, unchanged native59/SDK/old294-301; no remote execution/ProgramFiles/SCM/data/DPAPI/VPN mutation in302. Parent DLL uses exact original InstallerSession realdeferred scheduled/nonrollback/noncommit/primarySYSTEM/noThread gate before helper creation; immediate/commit and actualMSI0 reject beforeoutputs. NativeSYSTEM detached readonly helper inherits original currentMSIhost read-query/synchronize HANDLE and outputpipe, waits bounded5000ms for that originalhost tosignal, reports typed96byte actualwait/error/exit/time/ownquery-token closure/EOF, no state-store or services and neverkills/stops sharedhost. PrivateJob active1/noKill/noBreakaway/port-beforeassignment; originalhelper CreateProcessH pid-birth-image/token/membership checks beforeResume. ReceiverWorker context fixed128bytes from originalSDK stdin includes selfPIDbirth/approved285runtime FileID+SHA/publicnewRun; nativeadminClient writes exclusive flushed/pinned worker-intent, Parent verifies receiver liveH/birth/exactapprovedRuntime path-hash-ID/nativeUserSID, not PIDaspermission. A freshcompiledpublicrun/privatecohort pins helperhash/path and packagehash; no secrets/MSICAD extension. Parent duplicates only read-query/sync process-thread-host, Jobquery, portdequeue and piperead capabilities directly into verified receiver; no token/terminate/write/process-DUP grant to receiver. Versioned128byte capsule carries receiver/caller-host/helper identities and six receiver-localHvalues, never used/closed by Client or parent as localhandles. USER MsiRecord with explicitformat and externalUI/InternalUINONE: client forwards capsule, bounded originalstdin ACK after futureWorker read-only nativecapability admission; only IDOK resumes helper, then knownsource references retire by explicit ownershiphandoff (no DUPLICATE_CLOSE_SOURCE). Pre-resume failure may cancel only the fully verified original still-suspended ownedhelper, recordingforcedfailure/oncewait-close; unknown outputs retained, never kills sharedMSIhost or a PIDhint. Client exits after realMsi0/productUNKNOWN/UI-callback-package-intent knownclosure so MSIhost may retire; futureWorker remains to observe admittedoriginalhelper/host H/wholeJob/port/EOF, not savedPID reopen. Unobservedhost timeout is diagnosticpartial, never retirement;5000/30sec/frame8192-stream16384/image262144/context1MiB caps stay, no timeincrease. Build helper->SHA-boundparentDLL->SDKMSI->package-boundclient pinnedMSVC14.36 SDK22621 C++20 W4WX/staticCRT with actualsingleoriginalDLL load/threeinvalidMSI0gate-query/knownfree, actualnonSYS helper5/client740-or-prefix87 noMSI/noFS localnegatives, strictpurecodec synthetic/negative vectors explicitlyfixture-only. Build package is QA GUID/metadata not authorization, no RegisterProduct/Publish/files; actualremoteMSI/SYSTEM/transfer/hostlatency/cancellation remainunrun until separatelygated303 fresh30.11. Design chooses genuineMSI-host readonlyobservation instead publicphase-mocked initializerchild or uncertainstorewritebeforehostretirement; preserves fullREQ267 fault/concurrency/crash/recovery/caller/MB4 pending. Review/docs/roles/partialcheckpoint/commit/push then realreadonlyhost observation before writefault.
 
 Confirmed QA design defect I3021 discovered in source review before any realtarget: Microsoft DuplicateHandle and IOCompletionPorts docs explicitly say completion ports cannot be shared crossprocess; callmayreturnsuccess with unusable handle. Preserve compiled302v1/actuallocalnegative72vectors but do not execute it remotely or claimactualhandoff. Replace six-capability v1 with five-capability capsuleversion2: process/thread/read-only Job/pipe/originalhost; retain128-byte ABI with zero unused8byte slot, rejectoldversion/nonzero spare. Remove IOcompletionport creation/association/duplication altogether in this particular readonlyobserver; originalSDK controllerport remainsinitsownprocess. OriginalSyshelperJob staysunnamed/active1/noKill/noBreakaway/assignedbeforeResume; receiver obtainsQUERYonlyJobH. Source+receiver requirebefore0/suspended1/aftertotal1-active0-limitTerm0-members0 plus originalprocess-thread0/pipeEOF, so retirement/counter/assertion gates are unchanged, no expected2/untrackedpeers allowed. Unsupportednotificationmechanismremoved, not acceptinglooserlifetime. No SYS token/write/terminate/JobSET rights transferred. Future303 mustindependentlyqueryoriginalnative JobH beforeACK andafterretirement. Updatebuilderv2receiptname neveroverwritev1, freezeall121v1-source-build-capture provenance (actualcount computed), samecaps/budgets and localMSI0/nonSYS checks, actualMSI/SYStransferstillunrun. Primary references https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle and https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports .
+
+Existing REQ267 lifetime prerequisite after partial302: one fresh readonly trueMSI observation on authorized test@10.20.30.11, using immutable302v2 helper/DLL/client/MSI and approved285 Python/source7 plus frozen295 natural-only QA process derivative. Three private QA files/two docs; no product59/SDK/302 or old evidence changes. Add only helper.exe to explicit12-file stage and55 input pins within unchanged1MiB/262144-image/8192line/16384stream/65536context/4096event/131072events/256events caps. Before target, compile/Ruff/source projection/pure negative models and exact source-hash pretarget review. Receiver creates Worker128 from original selfH birth/pinned runtime FileID128+SHA and fixed compiled run76aeb928c9ee; keep original client stdin open for context then ACK. Client capsule128v2 decoded against receiver/run, then actual native process-thread-host identities/birth/exacthelper and System32 MSI paths, nativeSYSTEM token queries/knownclose, noninherited pipe type/read-only Job query/flags8-active1/noKill-noBreakaway/total1-active1-term0/member originalhelper must all pass before ACK1. No savedPID adoption, unknown capability close or token/terminate/write/Job-set grants. Observe original client process/wholeSDK Job natural retirement/outputEOF, then helper originalprocess-thread signaled and96byte observation/pipeEOF; host signaled with typed wait/error/exittime, timeout stays diagnosticpartial. Close admitted original helper process/thread once before strict wholehelperJob total1-active0-term0-members0; only then pipe/host/Job knownclose and55pins. Never stop/kill sharedMSIhost or cleanup/reuse historicalUNKNOWN. Pre-resume source cancellation belongs only frozen302 fullyverified suspendedhelper; unknown source failure or timeout retains graph, boundeddiagnosis and private captures. Parent302 generic postgate errors lack full details: failedhandoff can only be partial, never inferred successful or silently retried. Original coordinator30sec invocation,5sec helper wait/ACK, finite polling<=30sec/progress<=60sec; originalRPC/coordinator/Jobs/peers/55guard/outside comparisons observed or boundedrecord. No ProgramFiles/SCM/data/DPAPI/VPN mutation. Same-agent review/ledger scoped acceptance or partial/checkpoint/commit/push; fullREQ267 writeflush-close/concurrency/crash/recovery/caller/fullMB4 stayopen.
 ## Implementation Plan
+
 
 
 
@@ -1340466,3 +1340468,30 @@ Done Criteria:
 Planned Verification:
 - source-only: originalgate2CPP/package/sourceprojection/custody-rights/pinnedbuild-format/caps/frozenhistory.
 - fixture-only: actuallocalDLL invalidMSI0/free/helpernonSYS5/client740-or87/noFS, pure128/96byte syntheticprotocol/handle/ACK/contextnegatives.
+
+
+### TASK-303: Observe genuine MSI host lifetime on Windows
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task303_host_observer.py
+- .idea-to-code/continuous-hardening/artifacts/task303-host-receiver.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task303_host_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Existing REQ267 lifetime prerequisite after partial302: one fresh readonly trueMSI observation on authorized test@10.20.30.11, using immutable302v2 helper/DLL/client/MSI and approved285 Python/source7 plus frozen295 natural-only QA process derivative. Three private QA files/two docs; no product59/SDK/302 or old evidence changes. Add only helper.exe to explicit12-file stage and55 input pins within unchanged1MiB/262144-image/8192line/16384stream/65536context/4096event/131072events/256events caps. Before target, compile/Ruff/source projection/pure negative models and exact source-hash pretarget review. Receiver creates Worker128 from original selfH birth/pinned runtime FileID128+SHA and fixed compiled run76aeb928c9ee; keep original client stdin open for context then ACK. Client capsule128v2 decoded against receiver/run, then actual native process-thread-host identities/birth/exacthelper and System32 MSI paths, nativeSYSTEM token queries/knownclose, noninherited pipe type/read-only Job query/flags8-active1/noKill-noBreakaway/total1-active1-term0/member originalhelper must all pass before ACK1. No savedPID adoption, unknown capability close or token/terminate/write/Job-set grants. Observe original client process/wholeSDK Job natural retirement/outputEOF, then helper originalprocess-thread signaled and96byte observation/pipeEOF; host signaled with typed wait/error/exittime, timeout stays diagnosticpartial. Close admitted original helper process/thread once before strict wholehelperJob total1-active0-term0-members0; only then pipe/host/Job knownclose and55pins. Never stop/kill sharedMSIhost or cleanup/reuse historicalUNKNOWN. Pre-resume source cancellation belongs only frozen302 fullyverified suspendedhelper; unknown source failure or timeout retains graph, boundeddiagnosis and private captures. Parent302 generic postgate errors lack full details: failedhandoff can only be partial, never inferred successful or silently retried. Original coordinator30sec invocation,5sec helper wait/ACK, finite polling<=30sec/progress<=60sec; originalRPC/coordinator/Jobs/peers/55guard/outside comparisons observed or boundedrecord. No ProgramFiles/SCM/data/DPAPI/VPN mutation. Same-agent review/ledger scoped acceptance or partial/checkpoint/commit/push; fullREQ267 writeflush-close/concurrency/crash/recovery/caller/fullMB4 stayopen.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source302 originalgate/receiver-local protocol and296 transport/295 natural-only process pattern; no copied public phase as authority.
+- Assumption Handling: Verify source302 generic postgate failure stays partial; actual host timing and native capability admission unproven until target.
+- Scope Boundary: Verify threeprivateQA/two docs/readonly onefresh30.11; frozen59/302/SDK/history, no protectedstore/service mutation.
+- Real Path / Mock Policy: Test native actualMSI/SYSTEM observation separately from pure synthetic wire models; no fakeMSI/SYSTEM or PID action.
+- Regression Surface: Test frozen hashes/pinnedimages/pure byte-type-context-job-proof negatives/Ruff/generatedrunner compile and independent actual event review.
+- Security/Safety Notes: Verify native typed original-H identities/minimum rights/Job counters beforeACK; unknown graphs retained, no sharedhostkill or savedPID or close retry.
+- Shortcut Risk Check: Verify originalhelper process-thread0/EOF then knownclose/strict wholeJob total1-active0-term0-members0 before pins; timeout cannot pass.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative is frozen readonly observer before uncertainstore writes; keep caps and accepted59 unchanged.
+Done Criteria:
+- Reviewed nativecapability/source/model checks then one originalactual observation and boundedfull-lifecycle/protected-state result; ledger/docs/checkpoint/commit/push, partial if any unknown.
+Planned Verification:
+- source-only: Frozen59/SDK/302/history, exact minimum readrights/sourcecustody/runner caps/Ruff.
+- fixture-only: Synthetic negative vectors separately; actual SYSTEM genuineMSI handoff/originalprocess-thread-host/wholeJob/EOF/55pins/protected55/outside proof or boundedpartial.

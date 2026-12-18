@@ -3060,3 +3060,6 @@ Unsupported cross-process IOCP design I3021 was removed before any target run;
 negative vectors and actual local MSI-zero/non-SYSTEM/non-admin refusals pass.
 No remote or store mutation; genuine handoff/host retirement and REQ267 remain
 pending. See [observer evidence](windows-owner-installation.md#task302-msi-host-observer-build-and-local-refusals).
+
+
+TASK303 is [partial: OS preflight refused](windows-owner-installation.md#task303-preflight-refused-changed-os-context). Current Windows26300 differs from frozen26100; controller7744exit1EOF before upload/MSI,55 protected hashes equal but fulloutside admission incomplete. Readonly33160exit0EOF confirms26300/sameSID/newstageabsent. Missing-baseline diagnostic bug fixed with three regressions; failed original captures preserved, no remote rerun. Next explicitly admit26300 on the same authorized host, then fresh realMSI readonly observation. No new server/protected cleanup or fullREQ267 acceptance.
