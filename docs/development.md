@@ -3063,3 +3063,6 @@ pending. See [observer evidence](windows-owner-installation.md#task302-msi-host-
 
 
 TASK303 is [partial: OS preflight refused](windows-owner-installation.md#task303-preflight-refused-changed-os-context). Current Windows26300 differs from frozen26100; controller7744exit1EOF before upload/MSI,55 protected hashes equal but fulloutside admission incomplete. Readonly33160exit0EOF confirms26300/sameSID/newstageabsent. Missing-baseline diagnostic bug fixed with three regressions; failed original captures preserved, no remote rerun. Next explicitly admit26300 on the same authorized host, then fresh realMSI readonly observation. No new server/protected cleanup or fullREQ267 acceptance.
+
+
+TASK304 is [partial: current context differs](windows-owner-installation.md#task304-current-context-admission-remains-partial). Original8696exit1EOF/beforeRPC1closed; no after/audit/MSI. Readonly15332exit0EOF identifies exactly OSbuild/servicecount/serviceDefs-digest variance; current252 vs old274, identities/reason unknown. Entry-only version migration and inconsistent synthetic OS/outside model corrected with cross-field refusal regression;72existing negatives pass. Preserve oldbaseline/all59-303/failedlong-command31352. Next inspect current services and separately decide explicitcurrentcontext, no blanket rebaseline or newserver requirement.

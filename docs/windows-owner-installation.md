@@ -4536,3 +4536,58 @@ USER handoff/receiver admission/SYSTEM helper/host timeout/cancellation remain
 unrun. No ProgramFiles, service, data store, DPAPI or VPN operation occurred.
 REQ267 faults/concurrency/crash recovery/production caller/fullMB4 remain open.
 Same-agent review; all time/frame/image/process limits are retained.
+
+
+## TASK304 current context admission remains partial
+
+An explicit26300 profile preserves the original26100 script and changes only
+its one entry-version literal, adding current OS/SID metadata. Other predicates
+remain byte-exact. The controller frames only readonly post mode; no bootstrap,
+extract, upload, native worker/helper/MSI, SCM or store operation is performed.
+Ruff/format, exact projection,72 context negative vectors and bounded framing
+pass. Original local check PIDs36788/35976/20980 exit0/outputEOF.
+
+Original admission coordinator8696 exits1/outputEOF. Its before RPC exits1 with
+channel closed in5.955s at Outside system definitions changed; no after snapshot
+runs and no accepted304 audit exists. Original source/calling/profile/frame/error
+receipts remain preserved. Source control reaches this check after the readonly
+file/ACL/hash checks, but there is no accepted native304 hash/outside receipt.
+The separately observed303 failure-post55 equality remains historical evidence.
+
+I-304-1 identifies a planning/model omission: outside itself contains
+windows_build. Changing only the entry version leaves a necessarily different
+historical outside baseline. Initial synthetic positive data also combined new
+26300 metadata with old26100 outside. Current validation now requires these
+native fields to agree; an explicit old26100/new26300 counterexample is rejected.
+The positive model is now a consistent synthetic current baseline, not an
+admission or rewrite of the real historical snapshot. Format/Ruff and all72
+existing negative vectors plus that added regression pass after the fix.
+The fixed controller is not rerun remotely and cannot manufacture a pass.
+
+Bounded diagnostic15332 exits0/outputEOF, original readonly RPC0/channelclosed
+in3.866s. It executes only original Hash/Registry/Outside function projections,
+with stdin framing and unchanged command8192/frame65536 bounds. Compared with
+the old baseline, exactly three summary keys differ: windows_build26100 to26300,
+service_count274 to252 and service_definitions_sha256. All other outside summary
+fields match, including account, PATH/PATHEXT, Python registry/uninstall,
+associations, OpenVPN process count, TAP image and coordination existence.
+This does not identify which services changed or prove why. Old snapshots hold
+a digest/count, not the old raw service list, so do not infer a22-service diff.
+The first diagnostic31352 exits1/outputEOF with command line too long before
+PowerShell execution; preserve its receipts. The framed successor is a separate
+readonly diagnosis, never a second context admission or native test.
+
+I-304-2 records the actual service-summary variance. Current26300 cannot be
+accepted as equal to historical26100. No old assertion, baseline file, protected
+directory or service is changed or cleaned. All59 product inputs, SDK and frozen
+299-303 source/captures remain byte-exact. OS metadata/digest equality is not
+vulnerability clearance, physical-device proof or client acceptance.
+
+Next inspect the bounded current native service inventory read-only and form a
+separate explicit current-context decision with its variance documented. Keep
+the old baseline immutable, require exact current snapshots to remain stable,
+and compare every unaffected field; do not silently ignore the service digest.
+No new server is required merely to inspect this already authorized host.
+Only a separately gated accepted current context may run the genuine MSI
+observer. Actual SYSTEM handoff/host retirement, REQ267 fault/concurrency/crash
+recovery/production caller and fullMB4 remain open. Same-agent partial review.

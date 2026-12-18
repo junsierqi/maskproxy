@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T10:32:07+00:00",
+  "updated_at_utc": "2026-12-18T10:41:12+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1421-20261218101907",
-  "exploration_output_plan_revision": 1421,
-  "exploration_output_at_utc": "2026-12-18T10:19:07+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1424-20261218103334",
+  "exploration_output_plan_revision": 1424,
+  "exploration_output_at_utc": "2026-12-18T10:33:34+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1421-20261218101907",
-  "ready_task_output_plan_revision": 1421,
-  "ready_task_output_at_utc": "2026-12-18T10:19:07+00:00",
-  "current_focus": "MB4 REQ267 current Windows context admission prerequisite",
-  "next_gate": "Partial: external OS context mismatch before native execution; fulloutside not accepted",
+  "ready_task_output_id": "continuous-hardening-r1424-20261218103334",
+  "ready_task_output_plan_revision": 1424,
+  "ready_task_output_at_utc": "2026-12-18T10:33:34+00:00",
+  "current_focus": "MB4 REQ267 explicit current host context and service variance",
+  "next_gate": "Partial: current outside service/OS summaries differ; no current admission or native MSI test",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3645,6 +3645,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK304 current context remains partial",
+      "timestamp_utc": "2026-12-18T10:41:12+00:00",
+      "event_sequence": 5185,
+      "delivered": "Explicit currentOS profile and model cross-field refusal; preserved originaloutside failure and boundedreadonly difference diagnosis",
+      "verified": "source-only: originalprofile/frozen59-303/caps/postonly; fixture-only:72negative plusOS-outside regression/Ruff. Actual8696exit1EOF/beforeRPC1closed5.955 noafter/audit/MSI. Readonly15332exit0EOF/RPC0closed onlyOSbuild/servicecount/digest variance; current252 old274 identities/reasonunknown.",
+      "next": "Commit/push304 then inspect current native service inventory and separately gate explicit current26300 context admission with immutable historicalbaseline/knownvariance, exactcurrent repeated snapshots and all unaffected fields/55/privateACL/nativefixednamespace checks retained. Do not silently ignore servicedigest or infer oldlist; no newmachine/cleanup. Then fresh genuineMSI observer, preserving allUNKNOWN/fault-recovery-caller/fullMB4 open.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5513,8 +5525,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1421,
-  "event_sequence": 5173,
+  "plan_revision": 1424,
+  "event_sequence": 5186,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9721,6 +9733,16 @@
           "REQ-267"
         ],
         "plan_revision": 1421
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:33:33+00:00",
+        "event_sequence": 5175,
+        "role": "planner",
+        "evidence": "Planned TASK-304 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: twoprivateQA/two docs/current26300only/readonly. Frozen285 original26100 plus59-302-303-SDK/history remainexact; newprofileoneversionliteral only plus OSreceiptmetadata, all55/privateACL/fulloutside/SID/hostkey gates retained. Two actualbounded snapshots one originalcoordinator afterpuremodels/source/Ruff, no upload/nativeclient/MSI/SCM/store mutations or newserver. OSmetadata notproduct/security-clearance; actualobserver/fault-recovery-caller-MB4 deferred.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1424
       }
     ],
     "implementer": [
@@ -13006,6 +13028,16 @@
           "REQ-267"
         ],
         "plan_revision": 1421
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:41:09+00:00",
+        "event_sequence": 5182,
+        "role": "implementer",
+        "evidence": "Implemented TASK-304 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1424-20261218103334 PRE_EDIT_OK_ID continuous-hardening-preedit-r1424-20261218103415. Two privateQA/two docs/frozen59-303-SDK unchanged, exactone entryversion projection+metadata/postonly framing. Local72negative vectors; actual8696exit1EOF beforeRPC1closed outsidevariance, noafter/MSI. Fixed OS/outside modelconsistency with added regression, no remote rerun. Readonly15332exit0EOF observes onlybuild/servicecount/servicedigest variance; old274 current252 identitiesunknown. Partial/currentadmissionnotaccepted.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1424
       }
     ],
     "validator": [
@@ -16080,6 +16112,16 @@
           "REQ-267"
         ],
         "plan_revision": 1421
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:41:10+00:00",
+        "event_sequence": 5183,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-304 REQ-267 source-only: exactnewprofileoneversionliteral/allother oldguards/55/privateACL/outsidechecks/onlypost framed/caps/frozen59-303-SDK. fixture-only: original36788/35976/20980exit0EOF format-Ruff/72negative context vectors; afterfix nativeOS-outside mismatch regression and72pass. Actual8696exit1EOF originalbeforeRPC1closed5.955sec noafter/audit; no nativeclient/MSI/helper. Firstreadonlydiagnosis31352exit1EOF commandlength beforePS preserved; framed15332exit0EOF RPC0closed3.866sec exacthash-registry-outside functions, only3summary keysdiffer build26300/servicecount252/servicedigest, allothers equal. No oldrawservice identities or explanation, no acceptedcurrentcontext/fullREQ267.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1424
       }
     ],
     "reviewer": [
@@ -19144,6 +19186,16 @@
           "REQ-267"
         ],
         "plan_revision": 1421
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:41:11+00:00",
+        "event_sequence": 5184,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-304 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern preserves historical26100/oldguards/frozen59-303, postonly readonly actualRPC and explicit no accepted audit. Obvious better alternative to silently acceptingservice-digest variance or requesting replacementhost is read-only current inventory plus separatelyrecorded currentcontext decision. Entry-only migration missed outsideOS field; current model now rejects cross-field inconsistent metadata, oldtest evidence notrewritten. Exactthree-key difference doesnot identify22services or establishcause. Approve boundedpartial only; inspectcurrentservices then newcontext, actualMSI/fault-recovery-caller/fullMB4 pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1424
       }
     ],
     "closer": []
@@ -19151,22 +19203,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5163,
+  "exploration_output_event_sequence": 5176,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5164,
+  "ready_task_output_event_sequence": 5177,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1359-20261218032829",
-      "timestamp_utc": "2026-12-18T03:28:29+00:00",
-      "plan_revision": 1359,
-      "event_sequence": 4910,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-285"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1362-20261218034011",
       "timestamp_utc": "2026-12-18T03:40:11+00:00",
@@ -19375,15 +19416,26 @@
         "TASK-303"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1424-20261218103334",
+      "timestamp_utc": "2026-12-18T10:33:34+00:00",
+      "plan_revision": 1424,
+      "event_sequence": 5177,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-304"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-303",
-  "current_task_entered_at_utc": "2026-12-18T10:19:09+00:00",
-  "current_task_event_sequence": 5165,
-  "current_task_ready_output_id": "continuous-hardening-r1421-20261218101907",
+  "current_task_id": "TASK-304",
+  "current_task_entered_at_utc": "2026-12-18T10:33:36+00:00",
+  "current_task_event_sequence": 5178,
+  "current_task_ready_output_id": "continuous-hardening-r1424-20261218103334",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T10:32:07+00:00",
-  "current_task_closure_event_sequence": 5173,
+  "current_task_closed_at_utc": "2026-12-18T10:41:12+00:00",
+  "current_task_closure_event_sequence": 5186,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22454,24 +22506,33 @@
       "event_sequence": 5173,
       "entry_event_sequence": 5165,
       "ready_task_output_id": "continuous-hardening-r1421-20261218101907"
+    },
+    {
+      "task_id": "TASK-304",
+      "status": "partial",
+      "reason": "checkpoint TASK304 current context remains partial: Explicit currentOS profile and model cross-field refusal; preserved originaloutside failure and boundedreadonly difference diagnosis",
+      "next": "Commit/push304 then inspect current native service inventory and separately gate explicit current26300 context admission with immutable historicalbaseline/knownvariance, exactcurrent repeated snapshots and all unaffected fields/55/privateACL/nativefixednamespace checks retained. Do not silently ignore servicedigest or infer oldlist; no newmachine/cleanup. Then fresh genuineMSI observer, preserving allUNKNOWN/fault-recovery-caller/fullMB4 open.",
+      "timestamp_utc": "2026-12-18T10:41:12+00:00",
+      "event_sequence": 5186,
+      "entry_event_sequence": 5178,
+      "ready_task_output_id": "continuous-hardening-r1424-20261218103334"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1421-20261218101942",
-  "pre_edit_plan_revision": 1421,
-  "pre_edit_at_utc": "2026-12-18T10:19:42+00:00",
-  "pre_edit_event_sequence": 5168,
-  "pre_edit_task_id": "TASK-303",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1424-20261218103415",
+  "pre_edit_plan_revision": 1424,
+  "pre_edit_at_utc": "2026-12-18T10:34:15+00:00",
+  "pre_edit_event_sequence": 5181,
+  "pre_edit_task_id": "TASK-304",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task303_host_observer.py",
-    ".idea-to-code/continuous-hardening/artifacts/task303-host-receiver.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task303_host_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task304_windows_context.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task304_context_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1421-20261218101907",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1421-20261218101907",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1424-20261218103334",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1424-20261218103334",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32538,6 +32599,23 @@
       "plan_revision": 1421,
       "event_sequence": 5168,
       "at_utc": "2026-12-18T10:19:42+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1424-20261218103415",
+      "task_id": "TASK-304",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task304_windows_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task304_context_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1424-20261218103334",
+      "exploration_output_id": "continuous-hardening-explore-r1424-20261218103334",
+      "visible_output_id": "continuous-hardening-visible-r1424-20261218103412",
+      "plan_revision": 1424,
+      "event_sequence": 5181,
+      "at_utc": "2026-12-18T10:34:15+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -42114,6 +42192,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1421-20261218101907",
       "event_sequence": 5167,
       "acquired_at_utc": "2026-12-18T10:19:41+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1424-20261218103413",
+      "owner": "agent",
+      "task_id": "TASK-304",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task304_windows_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task304_context_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1424,
+      "ready_task_output_id": "continuous-hardening-r1424-20261218103334",
+      "exploration_output_id": "continuous-hardening-explore-r1424-20261218103334",
+      "event_sequence": 5180,
+      "acquired_at_utc": "2026-12-18T10:34:13+00:00"
     }
   ],
   "delegation_records": [
@@ -45287,7 +45381,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1421-20261218101939",
+  "visible_output_id": "continuous-hardening-visible-r1424-20261218103412",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -50160,6 +50254,20 @@
       "at_utc": "2026-12-18T10:19:39+00:00",
       "assistant_body_sha256": "806d3faf8c837954bf8c459f456e394797a602c4b3691dacfdf164f84a71c7f1",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1424-20261218103412",
+      "task_id": "TASK-304",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1424-20261218103334",
+      "exploration_output_id": "continuous-hardening-explore-r1424-20261218103334",
+      "plan_revision": 1424,
+      "event_sequence": 5179,
+      "at_utc": "2026-12-18T10:34:12+00:00",
+      "assistant_body_sha256": "24374533749047dea0f2e15948ba07e1ffd79bc81283cc99a5518d836b553043",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -50467,9 +50575,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T10:19:04+00:00",
-  "master_backlog_plan_revision": 1421,
-  "master_backlog_event_sequence": 5161,
+  "master_backlog_synced_at_utc": "2026-12-18T10:33:31+00:00",
+  "master_backlog_plan_revision": 1424,
+  "master_backlog_event_sequence": 5174,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -54948,6 +55056,50 @@
         "REQ-267"
       ],
       "plan_revision": 1421
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:33:27+00:00",
+      "id": "D-304-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ267/I3032 explicit current Windows context prerequisite: one read-only admission on same authorized test@10.20.30.11 for independently observed Windows11Pro64 Build26300, not rewrite/relax historical26100. Two privateQA/two docs; product59/SDK/302/303/oldfailures frozen. Use pinned SSHhostkey and current nativeSID, exact approved285 runtime34/source7/archive-sidecars/oldordinary10/manifest original55 hashes and strict private-directory/file ACL/reparse/link guards, full outside env/registry/association/service definitions equality against originalbaseline. New explicit26300 profile is exact frozen285 PowerShell with only one old26100 version literal substituted and new metadata appended for current OSbuild/version/64-bit; retain all other source bytes/predicates, supportedcontext26300 only, reject26100/otherOS in newprofile. Observe same readonly post twice via original boundedRPC to establish stable fullsnapshot before/after, no create/extract/stage/upload/runtime/nativeclient/MSI/helper/SCM/store/DPAPI/VPN mutation or cleanup. Keep original55 baseline and oldadmission historical, new304 receipt identifies actual26300 lineage/currentcomparison; OSversion is not signing/device/VPN/security-clearance evidence. Build pure context/mutation/old-vs-new profile regression plus exactsource/projection/credentials scan before one originalcoordinator invocation; finite20sec RPC/poll<=30/progress<=60, originalcommands/channel/EOF observed or boundedrecord. Record actualpass only if both snapshots nativeOS26300/64bit/SID/root/profile/all55/outside equal; otherwise partial and preserve privatecaptures, no retry or guess. Same-agent review/docs/ledger/checkpoint/commit/push then fresh separatelygated trueMSI readonlyobserver; parent302 diagnostic/handoff/host latency and REQ267fault/recovery/caller/fullMB4 remainopen.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1421
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:41:07+00:00",
+      "id": "I-304-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Confirmed entry-only context migration/model omission: Outside includes26100, new metadata26300 was inconsistent in synthetic positive. Current validation explicitly rejects OS/outside mismatch; model now consistent synthetic currentbaseline, added old/new counterexample plus72 negatives pass. Original failed remote source/captures preserved, no rerun/pass.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1424
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:41:07+00:00",
+      "id": "I-304-2",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Bounded actual readonly15332exit0EOF/3.866secRPC0closed compares outside summaries: onlywindows_build26100->26300, service_count274->252, service_definitions_sha256 differ. Rawoldservices notrecorded; identities/reasonunknown, no22service inference. Need inspect current native inventory and explicitcurrent baseline decision; no oldbaseline rewrite or ignored digest.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1424
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:41:08+00:00",
+      "id": "D-304-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK304 current context admission remains partial\n\nAn explicit26300 profile preserves the original26100 script and changes only\nits one entry-version literal, adding current OS/SID metadata. Other predicates\nremain byte-exact. The controller frames only readonly post mode; no bootstrap,\nextract, upload, native worker/helper/MSI, SCM or store operation is performed.\nRuff/format, exact projection,72 context negative vectors and bounded framing\npass. Original local check PIDs36788/35976/20980 exit0/outputEOF.\n\nOriginal admission coordinator8696 exits1/outputEOF. Its before RPC exits1 with\nchannel closed in5.955s at Outside system definitions changed; no after snapshot\nruns and no accepted304 audit exists. Original source/calling/profile/frame/error\nreceipts remain preserved. Source control reaches this check after the readonly\nfile/ACL/hash checks, but there is no accepted native304 hash/outside receipt.\nThe separately observed303 failure-post55 equality remains historical evidence.\n\nI-304-1 identifies a planning/model omission: outside itself contains\nwindows_build. Changing only the entry version leaves a necessarily different\nhistorical outside baseline. Initial synthetic positive data also combined new\n26300 metadata with old26100 outside. Current validation now requires these\nnative fields to agree; an explicit old26100/new26300 counterexample is rejected.\nThe positive model is now a consistent synthetic current baseline, not an\nadmission or rewrite of the real historical snapshot. Format/Ruff and all72\nexisting negative vectors plus that added regression pass after the fix.\nThe fixed controller is not rerun remotely and cannot manufacture a pass.\n\nBounded diagnostic15332 exits0/outputEOF, original readonly RPC0/channelclosed\nin3.866s. It executes only original Hash/Registry/Outside function projections,\nwith stdin framing and unchanged command8192/frame65536 bounds. Compared with\nthe old baseline, exactly three summary keys differ: windows_build26100 to26300,\nservice_count274 to252 and service_definitions_sha256. All other outside summary\nfields match, including account, PATH/PATHEXT, Python registry/uninstall,\nassociations, OpenVPN process count, TAP image and coordination existence.\nThis does not identify which services changed or prove why. Old snapshots hold\na digest/count, not the old raw service list, so do not infer a22-service diff.\nThe first diagnostic31352 exits1/outputEOF with command line too long before\nPowerShell execution; preserve its receipts. The framed successor is a separate\nreadonly diagnosis, never a second context admission or native test.\n\nI-304-2 records the actual service-summary variance. Current26300 cannot be\naccepted as equal to historical26100. No old assertion, baseline file, protected\ndirectory or service is changed or cleaned. All59 product inputs, SDK and frozen\n299-303 source/captures remain byte-exact. OS metadata/digest equality is not\nvulnerability clearance, physical-device proof or client acceptance.\n\nNext inspect the bounded current native service inventory read-only and form a\nseparate explicit current-context decision with its variance documented. Keep\nthe old baseline immutable, require exact current snapshots to remain stable,\nand compare every unaffected field; do not silently ignore the service digest.\nNo new server is required merely to inspect this already authorized host.\nOnly a separately gated accepted current context may run the genuine MSI\nobserver. Actual SYSTEM handoff/host retirement, REQ267 fault/concurrency/crash\nrecovery/production caller and fullMB4 remain open. Same-agent partial review.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1424
     }
   ],
   "pending_plan_update_sections": [],
@@ -55485,8 +55637,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "a73c1c2cb9adc763609b6258ede28efc1eb88bbe8624025bad8d0338ddcbe5c1",
-  "ready_task_output_plan_fingerprint": "a73c1c2cb9adc763609b6258ede28efc1eb88bbe8624025bad8d0338ddcbe5c1",
+  "exploration_output_plan_fingerprint": "daae139811e46f615e4ee44fe7d84c6041e55d62c6608eae4876fe74144affef",
+  "ready_task_output_plan_fingerprint": "daae139811e46f615e4ee44fe7d84c6041e55d62c6608eae4876fe74144affef",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 current Windows context admission prerequisite
-- Next gate: Partial: external OS context mismatch before native execution; fulloutside not accepted
+- Current focus: MB4 REQ267 explicit current host context and service variance
+- Next gate: Partial: current outside service/OS summaries differ; no current admission or native MSI test
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-303 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: three privateQA/two docs, frozen59/302v2/SDK/history. One readonly actual30.11 after native receiver admission/ACK/source review and pure negatives. Exact5caps/Jobtotal1-active0-term0-member0/originalH-thread-host/EOF/55pins/55protected/outside checks, no counter2/tokenwritekill grant or fixedstoremutation. Parent genericpostgate error yields boundedpartial; no savedPID/unknowncleanup/retry. Fullfault-recovery-caller-MB4 pending. | REQ-267 |
-| Implementer | Implemented TASK-303 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1421-20261218101907 PRE_EDIT_OK_ID continuous-hardening-preedit-r1421-20261218101942. ThreeprivateQA/two docs/frozen59-302-SDK unchanged. Native fivecap receiver/sourceACK/strictJob/currentcaps and explicit12files55pins prepared; local74wire19event negatives and selfnative query/unadmitted close guard pass. Actual7744exit1EOF OS preflight before upload/worker/MSI. Missingbaseline diagnostic fixed/3branch regressions; executedsource kept/no rerun. Readonly33160 confirms26300 vs historical26100,55hashesequal/fulloutsideunknown. Partial, next explicitnewcontext admission. | REQ-267 |
-| Validator | Validated command/path TASK-303 REQ-267 source-only: frozen59/302v1-v2/299-301/SDK, generatedrunner compile, minimum readonlycaps/originaltyped binding/ACK-before-resume/strictJob and55pins source gates; no control/write/token grants or sharedhostkill. fixture-only: original local28536-784-35740 exit0EOF Ruff/format/74wire19audit negatives and ownnative query/no unadmitted close; posttarget3baseline regressions pass. Real original7744exit1EOF: firstRPC exit1closed frozen26100 context, no calling marker/newstage/upload/worker/MSI. FailurepostRPC0closed55equal, fulloutside NOT validated. Originaldiagnostic37596exit1badescapedpath preserved; corrected33160exit0EOF/RPC0closed nativeCIM26300/64bit/SIDmatch/newstageabsent. Correctedcontroller notrerun, actualMSI/SYSTEM/handoff/hostretirement remainunrun. | REQ-267 |
-| Reviewer | Reviewed TASK-303 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern native original-H bindings/uncertain retention/minimumrights/strictJob/pins and frozen59-302-SDK. Obvious better alternative to silently allowing26300 or requesting newserver is explicit currentcontext admission on same alreadyauthorized host; historical26100 notrewritten. Honest firstRPC preflight failure/no nativeexecution;55hashes equal doesnotprove independent fulloutside. Corrected missingbaseline diagnosis tested3branches, oldactualsource/error and incorrectlyescaped diagnostic preserved. Approve boundedpartial checkpoint only, not genuineMSI host retirement or fullfault-recovery-caller-MB4. | REQ-267 |
+| Planner | Planned TASK-304 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: twoprivateQA/two docs/current26300only/readonly. Frozen285 original26100 plus59-302-303-SDK/history remainexact; newprofileoneversionliteral only plus OSreceiptmetadata, all55/privateACL/fulloutside/SID/hostkey gates retained. Two actualbounded snapshots one originalcoordinator afterpuremodels/source/Ruff, no upload/nativeclient/MSI/SCM/store mutations or newserver. OSmetadata notproduct/security-clearance; actualobserver/fault-recovery-caller-MB4 deferred. | REQ-267 |
+| Implementer | Implemented TASK-304 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1424-20261218103334 PRE_EDIT_OK_ID continuous-hardening-preedit-r1424-20261218103415. Two privateQA/two docs/frozen59-303-SDK unchanged, exactone entryversion projection+metadata/postonly framing. Local72negative vectors; actual8696exit1EOF beforeRPC1closed outsidevariance, noafter/MSI. Fixed OS/outside modelconsistency with added regression, no remote rerun. Readonly15332exit0EOF observes onlybuild/servicecount/servicedigest variance; old274 current252 identitiesunknown. Partial/currentadmissionnotaccepted. | REQ-267 |
+| Validator | Validated command/path TASK-304 REQ-267 source-only: exactnewprofileoneversionliteral/allother oldguards/55/privateACL/outsidechecks/onlypost framed/caps/frozen59-303-SDK. fixture-only: original36788/35976/20980exit0EOF format-Ruff/72negative context vectors; afterfix nativeOS-outside mismatch regression and72pass. Actual8696exit1EOF originalbeforeRPC1closed5.955sec noafter/audit; no nativeclient/MSI/helper. Firstreadonlydiagnosis31352exit1EOF commandlength beforePS preserved; framed15332exit0EOF RPC0closed3.866sec exacthash-registry-outside functions, only3summary keysdiffer build26300/servicecount252/servicedigest, allothers equal. No oldrawservice identities or explanation, no acceptedcurrentcontext/fullREQ267. | REQ-267 |
+| Reviewer | Reviewed TASK-304 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern preserves historical26100/oldguards/frozen59-303, postonly readonly actualRPC and explicit no accepted audit. Obvious better alternative to silently acceptingservice-digest variance or requesting replacementhost is read-only current inventory plus separatelyrecorded currentcontext decision. Entry-only migration missed outsideOS field; current model now rejects cross-field inconsistent metadata, oldtest evidence notrewritten. Exactthree-key difference doesnot identify22services or establishcause. Approve boundedpartial only; inspectcurrentservices then newcontext, actualMSI/fault-recovery-caller/fullMB4 pending. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -28353,5 +28353,140 @@ Same-agent review; all time/frame/image/process limits are retained.
 ### 2026-12-18T10:32:07+00:00 - checkpoint
 
 - Detail: TASK303 readonly observer preflight refused: Prepared readonly genuineMSI observer controller/native receiver and fixed missing-baseline diagnostic; preserved OS-context refusal; verified: source-only: frozen59-302-SDK/history/Ruff/runner compile/minimumrights/Job/ACK. fixture-only:74wire19audit negatives/selfnative query/unadmitted close/3baseline branches. Original7744exit1EOF before upload/worker/MSI;55hashesequal. Separate33160exit0EOF confirms26300 vs historical26100/SIDmatch/newstageabsent; fulloutside admission incomplete.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T10:33:27+00:00 - record-D
+
+- Detail: D-304-1: REQ267/I3032 explicit current Windows context prerequisite: one read-only admission on same authorized test@10.20.30.11 for independently observed Windows11Pro64 Build26300, not rewrite/relax historical26100. Two privateQA/two docs; product59/SDK/302/303/oldfailures frozen. Use pinned SSHhostkey and current nativeSID, exact approved285 runtime34/source7/archive-sidecars/oldordinary10/manifest original55 hashes and strict private-directory/file ACL/reparse/link guards, full outside env/registry/association/service definitions equality against originalbaseline. New explicit26300 profile is exact frozen285 PowerShell with only one old26100 version literal substituted and new metadata appended for current OSbuild/version/64-bit; retain all other source bytes/predicates, supportedcontext26300 only, reject26100/otherOS in newprofile. Observe same readonly post twice via original boundedRPC to establish stable fullsnapshot before/after, no create/extract/stage/upload/runtime/nativeclient/MSI/helper/SCM/store/DPAPI/VPN mutation or cleanup. Keep original55 baseline and oldadmission historical, new304 receipt identifies actual26300 lineage/currentcomparison; OSversion is not signing/device/VPN/security-clearance evidence. Build pure context/mutation/old-vs-new profile regression plus exactsource/projection/credentials scan before one originalcoordinator invocation; finite20sec RPC/poll<=30/progress<=60, originalcommands/channel/EOF observed or boundedrecord. Record actualpass only if both snapshots nativeOS26300/64bit/SID/root/profile/all55/outside equal; otherwise partial and preserve privatecaptures, no retry or guess. Same-agent review/docs/ledger/checkpoint/commit/push then fresh separatelygated trueMSI readonlyobserver; parent302 diagnostic/handoff/host latency and REQ267fault/recovery/caller/fullMB4 remainopen.
+- Covers: REQ-267
+
+### 2026-12-18T10:33:31+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T10:33:33+00:00 - role-planner
+
+- Detail: Planned TASK-304 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: twoprivateQA/two docs/current26300only/readonly. Frozen285 original26100 plus59-302-303-SDK/history remainexact; newprofileoneversionliteral only plus OSreceiptmetadata, all55/privateACL/fulloutside/SID/hostkey gates retained. Two actualbounded snapshots one originalcoordinator afterpuremodels/source/Ruff, no upload/nativeclient/MSI/SCM/store mutations or newserver. OSmetadata notproduct/security-clearance; actualobserver/fault-recovery-caller-MB4 deferred.
+- Covers: REQ-267
+
+### 2026-12-18T10:33:34+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1424-20261218103334
+
+### 2026-12-18T10:33:36+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-304; ready_output=continuous-hardening-r1424-20261218103334
+
+### 2026-12-18T10:34:12+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1424-20261218103412 for TASK-304
+
+### 2026-12-18T10:34:13+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1424-20261218103413: agent owns TASK-304
+
+### 2026-12-18T10:34:15+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1424-20261218103415 for TASK-304
+
+### 2026-12-18T10:41:07+00:00 - record-I
+
+- Detail: I-304-1: Confirmed entry-only context migration/model omission: Outside includes26100, new metadata26300 was inconsistent in synthetic positive. Current validation explicitly rejects OS/outside mismatch; model now consistent synthetic currentbaseline, added old/new counterexample plus72 negatives pass. Original failed remote source/captures preserved, no rerun/pass.
+- Covers: REQ-267
+
+### 2026-12-18T10:41:07+00:00 - record-I
+
+- Detail: I-304-2: Bounded actual readonly15332exit0EOF/3.866secRPC0closed compares outside summaries: onlywindows_build26100->26300, service_count274->252, service_definitions_sha256 differ. Rawoldservices notrecorded; identities/reasonunknown, no22service inference. Need inspect current native inventory and explicitcurrent baseline decision; no oldbaseline rewrite or ignored digest.
+- Covers: REQ-267
+
+### 2026-12-18T10:41:08+00:00 - record-D
+
+- Detail: D-304-2: ## TASK304 current context admission remains partial
+
+An explicit26300 profile preserves the original26100 script and changes only
+its one entry-version literal, adding current OS/SID metadata. Other predicates
+remain byte-exact. The controller frames only readonly post mode; no bootstrap,
+extract, upload, native worker/helper/MSI, SCM or store operation is performed.
+Ruff/format, exact projection,72 context negative vectors and bounded framing
+pass. Original local check PIDs36788/35976/20980 exit0/outputEOF.
+
+Original admission coordinator8696 exits1/outputEOF. Its before RPC exits1 with
+channel closed in5.955s at Outside system definitions changed; no after snapshot
+runs and no accepted304 audit exists. Original source/calling/profile/frame/error
+receipts remain preserved. Source control reaches this check after the readonly
+file/ACL/hash checks, but there is no accepted native304 hash/outside receipt.
+The separately observed303 failure-post55 equality remains historical evidence.
+
+I-304-1 identifies a planning/model omission: outside itself contains
+windows_build. Changing only the entry version leaves a necessarily different
+historical outside baseline. Initial synthetic positive data also combined new
+26300 metadata with old26100 outside. Current validation now requires these
+native fields to agree; an explicit old26100/new26300 counterexample is rejected.
+The positive model is now a consistent synthetic current baseline, not an
+admission or rewrite of the real historical snapshot. Format/Ruff and all72
+existing negative vectors plus that added regression pass after the fix.
+The fixed controller is not rerun remotely and cannot manufacture a pass.
+
+Bounded diagnostic15332 exits0/outputEOF, original readonly RPC0/channelclosed
+in3.866s. It executes only original Hash/Registry/Outside function projections,
+with stdin framing and unchanged command8192/frame65536 bounds. Compared with
+the old baseline, exactly three summary keys differ: windows_build26100 to26300,
+service_count274 to252 and service_definitions_sha256. All other outside summary
+fields match, including account, PATH/PATHEXT, Python registry/uninstall,
+associations, OpenVPN process count, TAP image and coordination existence.
+This does not identify which services changed or prove why. Old snapshots hold
+a digest/count, not the old raw service list, so do not infer a22-service diff.
+The first diagnostic31352 exits1/outputEOF with command line too long before
+PowerShell execution; preserve its receipts. The framed successor is a separate
+readonly diagnosis, never a second context admission or native test.
+
+I-304-2 records the actual service-summary variance. Current26300 cannot be
+accepted as equal to historical26100. No old assertion, baseline file, protected
+directory or service is changed or cleaned. All59 product inputs, SDK and frozen
+299-303 source/captures remain byte-exact. OS metadata/digest equality is not
+vulnerability clearance, physical-device proof or client acceptance.
+
+Next inspect the bounded current native service inventory read-only and form a
+separate explicit current-context decision with its variance documented. Keep
+the old baseline immutable, require exact current snapshots to remain stable,
+and compare every unaffected field; do not silently ignore the service digest.
+No new server is required merely to inspect this already authorized host.
+Only a separately gated accepted current context may run the genuine MSI
+observer. Actual SYSTEM handoff/host retirement, REQ267 fault/concurrency/crash
+recovery/production caller and fullMB4 remain open. Same-agent partial review.
+- Covers: REQ-267
+
+### 2026-12-18T10:41:09+00:00 - role-implementer
+
+- Detail: Implemented TASK-304 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1424-20261218103334 PRE_EDIT_OK_ID continuous-hardening-preedit-r1424-20261218103415. Two privateQA/two docs/frozen59-303-SDK unchanged, exactone entryversion projection+metadata/postonly framing. Local72negative vectors; actual8696exit1EOF beforeRPC1closed outsidevariance, noafter/MSI. Fixed OS/outside modelconsistency with added regression, no remote rerun. Readonly15332exit0EOF observes onlybuild/servicecount/servicedigest variance; old274 current252 identitiesunknown. Partial/currentadmissionnotaccepted.
+- Covers: REQ-267
+
+### 2026-12-18T10:41:10+00:00 - role-validator
+
+- Detail: Validated command/path TASK-304 REQ-267 source-only: exactnewprofileoneversionliteral/allother oldguards/55/privateACL/outsidechecks/onlypost framed/caps/frozen59-303-SDK. fixture-only: original36788/35976/20980exit0EOF format-Ruff/72negative context vectors; afterfix nativeOS-outside mismatch regression and72pass. Actual8696exit1EOF originalbeforeRPC1closed5.955sec noafter/audit; no nativeclient/MSI/helper. Firstreadonlydiagnosis31352exit1EOF commandlength beforePS preserved; framed15332exit0EOF RPC0closed3.866sec exacthash-registry-outside functions, only3summary keysdiffer build26300/servicecount252/servicedigest, allothers equal. No oldrawservice identities or explanation, no acceptedcurrentcontext/fullREQ267.
+- Covers: REQ-267
+
+### 2026-12-18T10:41:11+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-304 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern preserves historical26100/oldguards/frozen59-303, postonly readonly actualRPC and explicit no accepted audit. Obvious better alternative to silently acceptingservice-digest variance or requesting replacementhost is read-only current inventory plus separatelyrecorded currentcontext decision. Entry-only migration missed outsideOS field; current model now rejects cross-field inconsistent metadata, oldtest evidence notrewritten. Exactthree-key difference doesnot identify22services or establishcause. Approve boundedpartial only; inspectcurrentservices then newcontext, actualMSI/fault-recovery-caller/fullMB4 pending.
+- Covers: REQ-267
+
+## TASK304 current context remains partial (gate: partial)
+
+- Timestamp: 2026-12-18T10:41:12+00:00
+- Delivered: Explicit currentOS profile and model cross-field refusal; preserved originaloutside failure and boundedreadonly difference diagnosis
+- Verified: source-only: originalprofile/frozen59-303/caps/postonly; fixture-only:72negative plusOS-outside regression/Ruff. Actual8696exit1EOF/beforeRPC1closed5.955 noafter/audit/MSI. Readonly15332exit0EOF/RPC0closed onlyOSbuild/servicecount/digest variance; current252 old274 identities/reasonunknown.
+- Next: Commit/push304 then inspect current native service inventory and separately gate explicit current26300 context admission with immutable historicalbaseline/knownvariance, exactcurrent repeated snapshots and all unaffected fields/55/privateACL/nativefixednamespace checks retained. Do not silently ignore servicedigest or infer oldlist; no newmachine/cleanup. Then fresh genuineMSI observer, preserving allUNKNOWN/fault-recovery-caller/fullMB4 open.
+- Covers: REQ-267
+
+### Verification - TASK304 current context remains partial (gate: partial)
+
+- Timestamp: 2026-12-18T10:41:12+00:00
+- Verified: source-only: originalprofile/frozen59-303/caps/postonly; fixture-only:72negative plusOS-outside regression/Ruff. Actual8696exit1EOF/beforeRPC1closed5.955 noafter/audit/MSI. Readonly15332exit0EOF/RPC0closed onlyOSbuild/servicecount/digest variance; current252 old274 identities/reasonunknown.
+- Covers: REQ-267
+
+### 2026-12-18T10:41:12+00:00 - checkpoint
+
+- Detail: TASK304 current context remains partial: Explicit currentOS profile and model cross-field refusal; preserved originaloutside failure and boundedreadonly difference diagnosis; verified: source-only: originalprofile/frozen59-303/caps/postonly; fixture-only:72negative plusOS-outside regression/Ruff. Actual8696exit1EOF/beforeRPC1closed5.955 noafter/audit/MSI. Readonly15332exit0EOF/RPC0closed onlyOSbuild/servicecount/digest variance; current252 old274 identities/reasonunknown.; gate: partial
 - Covers: REQ-267
 

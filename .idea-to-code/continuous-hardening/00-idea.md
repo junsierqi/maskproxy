@@ -1278414,6 +1278414,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278466,28 +1278467,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger: TASK302 built/local-refused observer leaves realMSI host retirement unrun.
+- Trigger: Actual303 preflight refused26100; readonly diagnosis confirms current26300, sameSID and newstage absent.
 - Constraints:
-  - Three privateQA/two docs, readonly target, frozen59/302/SDK/history and existing caps; no new machine or fixedstore changes.
+  - Two privateQA/two docs; all59/SDK/302/303/history frozen. Readonly only, no oldcleanup or product/native test execution.
 - Planned Scope:
-  - Required Now: One fresh genuineMSI readonly host observation with native five-capability admission/ACK/original-H retirement and protected-state checks.
-  - Deferred: Store writeflush/close/concurrency/crash/recovery, productioncaller and fullMB4.
-  - What READY Will Cover: Implement/review controller then one actual authorized30.11 invocation; record boundedpartial on any failure.
+  - Required Now: Explicit current26300 admission using pinnedhostkey/SID/privateACL/all55/fulloutside equal twice with exact newprofile source projection.
+  - Deferred: Fresh genuineMSI observer invocation, writefault/recovery/caller and fullMB4.
+  - What READY Will Cover: Profile/models/review and one readonly actual coordinator with two bounded snapshots; no MSI/client/helper upload or launch.
 - Options Considered:
-  - Reuse frozen302v2 genuineMSI readonly observer with strict originalJob proof.
+  - Explicit exact26300 profile with historical26100 bytes retained and allother guards unchanged.
 - Decision:
-  - Chosen option: Minimum controller for frozen genuineMSI observer, native admission beforeACK, one bounded actual attempt.
-  - Decision reason: Tests required lifetime without consuming protected store namespaces or changing accepted product components.
-  - Rejected options: Unsupported IOCP duplication, fakeMSI authority, sharedhost kill, savedPID adoption, timeout asretirement, counter2 workaround.
-  - Unverified items: Actual USER-message handoff, receiver privileges and sharedhost timing; failed source postgate diagnostic is generic and cannot establish retirement.
+  - Chosen option: Re-admit current26300 on the already authorized host through a separate readonly profile and receipt.
+  - Decision reason: Source drift is known; existing55 hashes match but oldOS gate prevented fulloutside validation.
+  - Rejected options: Relabel historical26100 ascurrent, wildcardOS acceptance, replacing server or retrying failed303, cleaningunknown scopes.
+  - Unverified items: Current fulloutside/privateACL stability; OSversion/signature metadata is not vulnerability or product acceptance.
   - Decision adequacy:
-    - Alternatives checked: Verify302v2 source/build/refusals,296 trueMSI transport,295 natural-only process derivative and301 originalJob proof.
-    - Why selected path is better under current constraints: Keeps actual gate and minimum read-only references without installer store effects.
-    - Not-proven-optimal boundary: Does not prove storefault/recovery or productioncaller; any actual failure stays partial.
+    - Alternatives checked: Verify original285 post/profile/fulloutside/guard and303 actualCIM/version/55hash result plus frozen source.
+    - Why selected path is better under current constraints: Independently records exact newcontext with allother assertions retained, no protectedwrites.
+    - Not-proven-optimal boundary: Doesnot prove runtime client/host retirement, storefault/recovery or productioncaller.
 - Verification Plan:
-  - source-only: Verify all frozen byte inputs/runner projection/native API signatures/minimum rights/caps and Ruff.
-  - fixture-only: Pure context/wire negatives and one realWindows SYSTEM/MSI original-H/Job/EOF/protected-state observation, clearly separated.
-- Required User Input: none; existing testhost and credentials already authorized.
+  - source-only: Exact one version-literal profile projection/all59-history/oldassertions preserved/Ruff/context models and bounded read-only protocol.
+  - fixture-only: Separate synthetic mutation cases and two actual readonly OS/SID/55/privateACL/outside snapshots via one originalcoordinator.
+- Required User Input: none; samehost alreadyauthorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279837,7 +1279838,10 @@ ExistingREQ267 genuine MSI fault-writer lifetime prerequisite; build-only readon
 Confirmed QA design defect I3021 discovered in source review before any realtarget: Microsoft DuplicateHandle and IOCompletionPorts docs explicitly say completion ports cannot be shared crossprocess; callmayreturnsuccess with unusable handle. Preserve compiled302v1/actuallocalnegative72vectors but do not execute it remotely or claimactualhandoff. Replace six-capability v1 with five-capability capsuleversion2: process/thread/read-only Job/pipe/originalhost; retain128-byte ABI with zero unused8byte slot, rejectoldversion/nonzero spare. Remove IOcompletionport creation/association/duplication altogether in this particular readonlyobserver; originalSDK controllerport remainsinitsownprocess. OriginalSyshelperJob staysunnamed/active1/noKill/noBreakaway/assignedbeforeResume; receiver obtainsQUERYonlyJobH. Source+receiver requirebefore0/suspended1/aftertotal1-active0-limitTerm0-members0 plus originalprocess-thread0/pipeEOF, so retirement/counter/assertion gates are unchanged, no expected2/untrackedpeers allowed. Unsupportednotificationmechanismremoved, not acceptinglooserlifetime. No SYS token/write/terminate/JobSET rights transferred. Future303 mustindependentlyqueryoriginalnative JobH beforeACK andafterretirement. Updatebuilderv2receiptname neveroverwritev1, freezeall121v1-source-build-capture provenance (actualcount computed), samecaps/budgets and localMSI0/nonSYS checks, actualMSI/SYStransferstillunrun. Primary references https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle and https://learn.microsoft.com/en-us/windows/win32/fileio/i-o-completion-ports .
 
 Existing REQ267 lifetime prerequisite after partial302: one fresh readonly trueMSI observation on authorized test@10.20.30.11, using immutable302v2 helper/DLL/client/MSI and approved285 Python/source7 plus frozen295 natural-only QA process derivative. Three private QA files/two docs; no product59/SDK/302 or old evidence changes. Add only helper.exe to explicit12-file stage and55 input pins within unchanged1MiB/262144-image/8192line/16384stream/65536context/4096event/131072events/256events caps. Before target, compile/Ruff/source projection/pure negative models and exact source-hash pretarget review. Receiver creates Worker128 from original selfH birth/pinned runtime FileID128+SHA and fixed compiled run76aeb928c9ee; keep original client stdin open for context then ACK. Client capsule128v2 decoded against receiver/run, then actual native process-thread-host identities/birth/exacthelper and System32 MSI paths, nativeSYSTEM token queries/knownclose, noninherited pipe type/read-only Job query/flags8-active1/noKill-noBreakaway/total1-active1-term0/member originalhelper must all pass before ACK1. No savedPID adoption, unknown capability close or token/terminate/write/Job-set grants. Observe original client process/wholeSDK Job natural retirement/outputEOF, then helper originalprocess-thread signaled and96byte observation/pipeEOF; host signaled with typed wait/error/exittime, timeout stays diagnosticpartial. Close admitted original helper process/thread once before strict wholehelperJob total1-active0-term0-members0; only then pipe/host/Job knownclose and55pins. Never stop/kill sharedMSIhost or cleanup/reuse historicalUNKNOWN. Pre-resume source cancellation belongs only frozen302 fullyverified suspendedhelper; unknown source failure or timeout retains graph, boundeddiagnosis and private captures. Parent302 generic postgate errors lack full details: failedhandoff can only be partial, never inferred successful or silently retried. Original coordinator30sec invocation,5sec helper wait/ACK, finite polling<=30sec/progress<=60sec; originalRPC/coordinator/Jobs/peers/55guard/outside comparisons observed or boundedrecord. No ProgramFiles/SCM/data/DPAPI/VPN mutation. Same-agent review/ledger scoped acceptance or partial/checkpoint/commit/push; fullREQ267 writeflush-close/concurrency/crash/recovery/caller/fullMB4 stayopen.
+
+REQ267/I3032 explicit current Windows context prerequisite: one read-only admission on same authorized test@10.20.30.11 for independently observed Windows11Pro64 Build26300, not rewrite/relax historical26100. Two privateQA/two docs; product59/SDK/302/303/oldfailures frozen. Use pinned SSHhostkey and current nativeSID, exact approved285 runtime34/source7/archive-sidecars/oldordinary10/manifest original55 hashes and strict private-directory/file ACL/reparse/link guards, full outside env/registry/association/service definitions equality against originalbaseline. New explicit26300 profile is exact frozen285 PowerShell with only one old26100 version literal substituted and new metadata appended for current OSbuild/version/64-bit; retain all other source bytes/predicates, supportedcontext26300 only, reject26100/otherOS in newprofile. Observe same readonly post twice via original boundedRPC to establish stable fullsnapshot before/after, no create/extract/stage/upload/runtime/nativeclient/MSI/helper/SCM/store/DPAPI/VPN mutation or cleanup. Keep original55 baseline and oldadmission historical, new304 receipt identifies actual26300 lineage/currentcomparison; OSversion is not signing/device/VPN/security-clearance evidence. Build pure context/mutation/old-vs-new profile regression plus exactsource/projection/credentials scan before one originalcoordinator invocation; finite20sec RPC/poll<=30/progress<=60, originalcommands/channel/EOF observed or boundedrecord. Record actualpass only if both snapshots nativeOS26300/64bit/SID/root/profile/all55/outside equal; otherwise partial and preserve privatecaptures, no retry or guess. Same-agent review/docs/ledger/checkpoint/commit/push then fresh separatelygated trueMSI readonlyobserver; parent302 diagnostic/handoff/host latency and REQ267fault/recovery/caller/fullMB4 remainopen.
 ## Implementation Plan
+
 
 
 
@@ -1340495,3 +1340499,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Frozen59/SDK/302/history, exact minimum readrights/sourcecustody/runner caps/Ruff.
 - fixture-only: Synthetic negative vectors separately; actual SYSTEM genuineMSI handoff/originalprocess-thread-host/wholeJob/EOF/55pins/protected55/outside proof or boundedpartial.
+
+
+### TASK-304: Admit explicit current Windows 26300 context
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task304_windows_context.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task304_context_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267/I3032 explicit current Windows context prerequisite: one read-only admission on same authorized test@10.20.30.11 for independently observed Windows11Pro64 Build26300, not rewrite/relax historical26100. Two privateQA/two docs; product59/SDK/302/303/oldfailures frozen. Use pinned SSHhostkey and current nativeSID, exact approved285 runtime34/source7/archive-sidecars/oldordinary10/manifest original55 hashes and strict private-directory/file ACL/reparse/link guards, full outside env/registry/association/service definitions equality against originalbaseline. New explicit26300 profile is exact frozen285 PowerShell with only one old26100 version literal substituted and new metadata appended for current OSbuild/version/64-bit; retain all other source bytes/predicates, supportedcontext26300 only, reject26100/otherOS in newprofile. Observe same readonly post twice via original boundedRPC to establish stable fullsnapshot before/after, no create/extract/stage/upload/runtime/nativeclient/MSI/helper/SCM/store/DPAPI/VPN mutation or cleanup. Keep original55 baseline and oldadmission historical, new304 receipt identifies actual26300 lineage/currentcomparison; OSversion is not signing/device/VPN/security-clearance evidence. Build pure context/mutation/old-vs-new profile regression plus exactsource/projection/credentials scan before one originalcoordinator invocation; finite20sec RPC/poll<=30/progress<=60, originalcommands/channel/EOF observed or boundedrecord. Record actualpass only if both snapshots nativeOS26300/64bit/SID/root/profile/all55/outside equal; otherwise partial and preserve privatecaptures, no retry or guess. Same-agent review/docs/ledger/checkpoint/commit/push then fresh separatelygated trueMSI readonlyobserver; parent302 diagnostic/handoff/host latency and REQ267fault/recovery/caller/fullMB4 remainopen.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source285 exact post/privateACL/all55/fulloutside pattern and303 currentCIM26300/known OSmismatch.
+- Assumption Handling: Verify OS26300 is current context metadata only, not physicaldevice/signing/vulnerability/client acceptance; historical26100 stayshistorical.
+- Scope Boundary: Verify twoprivateQA/two docs/readonly snapshots; frozen59-302-303-SDK and allUNKNOWN, no writes/upload/nativeMSI execution.
+- Real Path / Mock Policy: Test actual nativeCIM/ACL/hash/outside via pinnedSSH and separate purefixture mutations; no fabricated context pass.
+- Regression Surface: Test exactone-literal newprofile/oldsourceunchanged/55 andfulloutside/SID/OS/root/mode/byte-type mutations/Ruff.
+- Security/Safety Notes: Verify originalhostkey/nativeSID/privateACL/no reparse and exactreadonly55, no credentials in files/logs/args, no oldcleanup.
+- Shortcut Risk Check: Verify no wildcard version or relaxedassertion, bothactual snapshots required; mismatch remains partial.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to replacingserver or weakeningoldgate is explicit separatelyrecorded26300 admission.
+Done Criteria:
+- Exactprofile/frozen/source/models/Ruff then two actualreadonly snapshots/all55/fulloutside equal or boundedpartial; docs/roles/checkpoint/commit/push; no trueMSI acceptance.
+Planned Verification:
+- source-only: Exact newprofile literal projection/history/caps/minimumreadonly transport.
+- fixture-only: Pure context negatives separately, actual originalRPC OS26300/SID/privateACL/all55/fulloutside stable twice and EOF.
