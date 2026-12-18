@@ -3672,3 +3672,107 @@ independently owned image-identity replacement/refusal/restoration experiment;
 no product change or test is justified merely to force a passing oracle.
 
 Private executed task290-system-installed-runtime-audit.json SHA256 07051bb9dc91db44bd1599643c1596d69843c8146cc1e54fbf6bef8356650ee2; coordinator SHA256 06e2fc5e00cedfcfbc29ef6f42f15e8aa43085bdbb14f6fc846536e18144bf96; runner raw SHA256 3a6af5dd2f0f2041af46f701625e13b0a036916457c2c8b523cd0522c558c62b.
+
+
+## TASK291 local image-identity build and ordinary rename probe
+
+After290 actual retained-owner close uncertainty, the already documented missing
+REQ263 experiment is equal-digest/bytes but different actual image-file identity.
+Fresh291 keeps the normal child, all five existing-only cases and14 uninstrumented
+product CPPs/reference28/current54 unchanged. Two extra private QA owners use the
+same open/close/capture functions as the original cases. The mismatch case must
+reach complete image/data/Release verification yet return13/refused1/no-record,
+then known-close all resources; wrong digest earlier in287 is not equivalent.
+After exact owned original namespace restoration, the second extra owner must
+admit and match the original producer binding, then close known. All seven native
+owners are preallocated in one homogeneous array; original five indices remain.
+The controlled namespace experiment is not automatic crash/writer recovery.
+
+The QA-only swap helper receives the original image-directory owner through its
+original QA module and checks the actual old image ID against the original release
+binding. It holds the original file across a no-replace handle-relative rename,
+exclusively creates another abc file with the captured original SD, checks exact
+new SD bytes and distinct IDs while both file references coexist, flushes exactly
+three bytes and closes the write/delete creator before product read. Only after
+known mismatch-owner close may it dispose the exact owned replacement, observe
+relative name-not-found, rename the original back without overwriting any target,
+check a new metadata reference against the original ID, and release its DELETE
+reference so the restored positive reader can open. Restored metadata stays held
+through the positive case. Any uncertain output, rename or close stops later
+operations and retains the whole helper; no destructor cleanup/retry/adoption.
+Five original helper handles and both SD allocations have once-only receipts.
+
+The chosen primitive is one NtSetInformationFile FileRenameInformation10 call,
+original file/RootDirectory capability, ReplaceIfExistsFALSE, bounded struct-plus-
+name buffer, and exact return0/completion0. Pending/informational/incomplete output
+is uncertainty; no Win32-then-native fallback or repeated operation exists. No
+POSIX replacement, existing ACL change, privilege adjustment or path fallback is
+used. The fixed simple leaf stays bounded; a direct character loop preserves the
+old slash/colon rejection without a general lookup template. Microsoft describes
+[the native rename structure](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntifs/ns-ntifs-_file_rename_information)
+and [the native set-information call](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/content/ntifs/nf-ntifs-ntsetinformationfile).
+These references informed design; actual local behavior is separately observed.
+
+Complete proof2936/version20 keeps all original2680 offsets and adds256: full24word
+mismatch and restored tuples, two actual24byte file IDs, phase flags8191, forward/
+restore errors0 and fixture-closes5. Native actor and independent canonical Base64
+codec check every case word/phase flag, same-volume concurrent distinct IDs and
+full before/after equality. No global opaque-ID/PID nonreuse or all-zero-ID ban is
+invented. Native caller checks original-image identity against its own live
+producer; external decoder is not a substitute production image authenticator.
+Full modeled stream8562/maxline8053/event2415/Base643916 stay within original
+16384/8192/4096 bounds. Both additional tuples require image hash1, RuntimeSD3 and
+full crypto/read2/known retirement, preventing an early unrelated13 from passing.
+
+Three earlier local strict builds configure0/build0 but fail the unchanged remote
+actor/storage262144-byte cap before the builder's ordinary probe: yrbpey2f263680,
+id2nzegh263168 and oimkw2j5262656. Original sources/logs/coordinator closures remain.
+Sharing QA open/close/capture bodies with explicit noinline, one7-owner array,
+bounded leaf loop and QA-only O1/Ob1 reduce size without removing assertions;
+all14 original product CPPs keep Release defaults/bytes. Final wuy578vz actor173056
+and storage262144 meet the original cap exactly; source/model changes must be
+rebuilt and rechecked because there is no spare storage-image size margin.
+No cap, warning level, product code or full-proof requirement was increased.
+
+A separate local probe coordinator first refused before launch because its helper
+mistakenly imposed the remote upload-image cap on the separate local-only test
+executable. Only the helper was corrected; the probe is never in the remote11file
+catalog. Its subsequent original id2nzegh ordinary Win32 probe exits1/outputsclosed
+at the collision assertion before swap.begin, leaving its private root preserved.
+The exact original collision return was not captured, so its cause remains
+unverified; read-only observation finds collision-source abc and collision-target
+xyz intact. No failed scope is retried, cleaned or relabeled successful. Buffer
+minimums and diagnostics were corrected and the direct native implementation was
+chosen before a new fresh cohort; later success does not prove the old cause.
+
+Final original ordinary probe exits0 in0.075seconds, stderr empty/outputclosed.
+It proves no-overwrite collision with independent source/target IDs unchanged,
+two live distinct same-content files, original namespace/ID/abc/EOF restored,
+five helper and nine control/probe handles closed once, and private SD freed.
+Independent readback finds only the three intended retained files with original
+abc/abc/xyz bytes. Those are deliberately retained local fixtures, not leftovers
+claimed deleted. No probe-owned child/Job, remote SCM, fixed ProgramFiles root,
+network or product InstalledRuntime path is executed by this ordinary test.
+The earlier failed private scope remains separate; process exit is not rewritten
+as native-close success or permission to adopt its namespace.
+
+Seven source methods/363 negative models pass for original cases/SDs/counters,
+all new tuple words/flags/volume-ID/before-after/frame/file/version boundaries.
+Exact compiled installed_matches/proof_matches functions pass418 local vectors:
+416fixed-field refusals/two positives, original configure/build/test0/outputsclosed.
+These are source-only predicates, not actual SYSTEM acceptance. Pinned
+MSVC14.36.32532/SDK22621/C++20/staticCRT/W4WX final configure0/build0, imports,
+Ruff/format/clang-format and frozen54/28/current142-SDK96-package98 checks pass.
+Same-agent review only. No remote actor/storage image is run in291.
+
+Next292 must use these exact final native15/builder/codec bytes, approved285
+runtime34/current7/55guards and original framed/memory-stdin coordinator, full2936
+proof/54pins/outer2Jobs/nativeSCM-cleanup/poststate and old byte/time limits. No
+raw192 fault-file dependency belongs to this image-substitution protocol; do not
+copy290's fault adapter blindly. Actual SYSTEM full-binding refusal and restored
+positive are still unverified. ParentREQ263 stayspartial; trusted production
+caller/package/current-executing-image authority, initializer/IPC/durable recovery
+and fullVPN/MB4 remain separate pending work. Every old accepted/failed/UNKNOWN
+input remains immutable and no new server is required by this local correction.
+
+Private task291-image-binding-build.json SHA256 ebe83c0c9aa88223ab30415030b265a0b36f33a21c0192815f057add15100aec; actor SHA256 ba32cfb7df6dd9274510fe155ce203d2f475d6deb10c8ff77340116d5e37eba9; storage SHA256 180b136506fadbe763e7353b0837cf4742d4813081155069d93df366e5094c43.

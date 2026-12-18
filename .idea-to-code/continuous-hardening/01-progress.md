@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Actual same-digest image-file identity replacement mismatch in existing-only composition
-- Next gate: Actual positive/close-uncertainty components accepted; imageID binding mismatch pending
+- Current focus: Actual SYSTEM same-digest image identity mismatch and owned namespace restoration
+- Next gate: Local build/ordinary rename prerequisite accepted; actual SYSTEM image binding unrun
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-290 REQ-263 requirements/acceptance matrix/implementation plan and quality contract for fresh coordinator/models/two docs, exact final289 native15/codec/full2936/raw192 on285 approved runtime/55guards with original287 framed transport. Source-negative gates before one actual retained-child SYSTEM run; original natural childprocess-thread-wholeJob empty/terminated0 before owned cleanup and outer2Jobs54pins/poststate mandatory. No native/product mutation, PIDnonreuse or nonce oracle; oldUNKNOWN/failed scopes immutable. Bounded composition completion separate from production caller/recovery/fullMB4. | REQ-263 |
-| Implementer | Implemented TASK-290 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1374-20261218042131 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1374-20261218042216. Added qa_task290_system_installed_close_fault.py/qa_task290_system_models.py and two docs. Exact287 coordinator/runner adapted only289 namespace/full2936/raw192 binding, final289 images/15inputs and285 runtime/current7/55guards; native/product/frozen old unchanged. One actual retained-child SYSTEM run complete. Corrected only read-only review helper audit filename assumption and289 count-label prose, preserving executed sources/results. | REQ-263 |
-| Validator | Validated command/path TASK-290 REQ-263 source-only:6methods264negative accounting/pin/order cases/exact frozen runner-native inputs/full2936/raw192/Ruff-format/PSparse/frame36814command3325. fixture-only: oneactual4bdf55d3fcec5+2RPC0closed/local0closed; normal/fivecases/read2 and admitted SYSTEM false31/onehook/no-delegation/recordoff/reopen1247/business2error0/retained dependencies/raw192SHA17a4... full2936 canonicalSD pass. Both original native childJobs rawtotal2active0terminated0members0/queries2 before parent-owned cleanup;2outer originalJobs raw48total2known2active0terminated0 before54pins/131events50052SHA d6db.../55guards-outside baseline equal/fixed native names absent. All original tests/coordinators observed; no oldUNKNOWN adoption. ParentREQ263 same-digest imageID mismatch pending; no production/recovery/fullMB4. | REQ-263 |
-| Reviewer | Reviewed TASK-290 REQ-263 Implementation Quality Contract in same-agent review. Actual retained-composition fault matches compiled assertions and independent full2936/raw192 readback; original natural childprocess-thread-wholeJob terminated0 precedes parent-owned cleanup, no native-close retry or unknown success rewrite. Original2outerJobs54pins/nativeSCM/postguard complete, all prior sources/failed/UNKNOWN immutable. Obvious better alternative to build-only acceptance, PIDnonreuse or synthetic nonce oracle is exact original capability/lifetime and provenance evidence. Actual audit filename/helper correction and394total=362semantic+32provenance counter correction are explicit. Accept this component only; existing image replacement binding mismatch remains next before boundedREQ263 closure, production authority/recovery/fullMB4 separate. | REQ-263 |
+| Planner | Planned TASK-291 REQ-263 requirements/acceptance matrix/implementation plan and quality contract: new15native/builder/codec/models/two docs only, all14productCPP/reference28/native54 frozen. Actual290 closes dependency-retention gap; existing277 same-digest imageID mismatch still missing. Original file remains referenced across no-replace relative rename, independently owned sameabc replacement then full binding refusal13/known close before exact owned restoration and positive reopen. Additive256/full2936/version20/two full case tuples/2IDs/flags; strict caps and isolated ordinary local rename/collision/restore probe precede separately scoped actual292. No forged ID/hash-only authority/unknown cleanup/retry or production/recovery features. | REQ-263 |
+| Implementer | Implemented TASK-291 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1377-20261218043608 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1377-20261218043656. Added task291 native15/qa_task291_image_binding.py/task291_release_codec.py/qa_task291_image_models.py/two docs. Exact normal/fivecase baseline plus two full imageID mismatch-restored cases, QA handle-owned no-replace original-reference helper and independent ordinary native probe. Single NtSetInfo strictcompletion, no dual-call fallback; shared QA case bodies/one7ownerarray/bounded leaf loop/O1Ob1 keep original cap, product14CPP/current54 unchanged. Earlier failed stages/scopes preserved and honest cause limits recorded, actual SYSTEM stillpending. | REQ-263 |
+| Validator | Validated command/path TASK-291 REQ-263 source-only:7methods363negative case-SD-frame-ID-phase/tuples/flags,418exact compiled native predicate vectors416refusals2positive/original3commands0outputsclosed, frozen54-reference28/all14productCPP/current142-SDK96-package98 and oldcohorts/Ruff-clangformat/imports. fixture-only: final pinned configure0build0 outputsclosed actor173056/storage262144 originalcap; ordinary native original probe0 in0.075s stderr empty, no-overwrite IDs unchanged/concurrent different IDs/abc restoreEOF/5helper9probe knowncloses/privateSD/exact retained3files readback. Three oversize and onefailed ordinary collision preserved, missing old error/cause not inferred, no target/System run. Full2936/base643916/stream8562-line8053-event2415 bounds pass, parentREQ263 partial. | REQ-263 |
+| Reviewer | Reviewed TASK-291 REQ-263 Implementation Quality Contract in same-agent review. Existing requirement is actual equal-digest different-image identity coupling, not new feature. Original file stays referenced while independently owned replacement exists, creator closes before reader, mismatch reader known-close before owned deletion/no-replace restoration, restored metadata held through positive then closes. Explicit single native call and unknown-stop avoid fallback/retry/adoption; no product or14CPP flag changes. Obvious better alternative to forged IDs, global nonreuse or blind replace is exact concurrent original references and actual ordinary API probe plus strict full tuples. Earlier cap/probe failures immutable and cause limits honest; final source/build/localprobe pass only, actual292 stillrequired before acceptance. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26879,5 +26879,87 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-18T04:28:18+00:00 - checkpoint
 
 - Detail: TASK290 actual retained-child composition uncertainty accepted; image binding pending: Actual SYSTEM admitted-composition unknown retention and original-child wholeJob retirement before owned cleanup, full independent proof/poststate; verified: source-only:6methods264negative cases/exact frozen source/Ruff-PSparse. fixture-only: actual5+2RPC0closed/local0closed/normal-fivecase-read2/false31-onehook-retainedowner/full2936raw192/2native childJobs total2active0terminated0members0 before ownedcleanup/2outerJobs before54pins/131events50052/55guards-outside equal. ParentREQ263 partial for alreadydocumented imageID replacement mismatch; no production/recovery/fullMB4.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-18T04:35:59+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1374-20261218043559: new-related-scope TASK291 same-digest image identity build
+
+### 2026-12-18T04:35:59+00:00 - record-D
+
+- Detail: D-291-1: REQ-263 TASK291 local source/build prerequisite for already-documented same-digest different-image-file identity mismatch, after actual retained-owner290 bf09646. Fresh291 native15/builder/codec/models/two docs; baseline286 normalchild/fivecases unchanged, original14productCPP/reference28/native54 unchanged and uninstrumented. Add QA-only handle-owned image substitution helper, ordinary isolated rename/collision/restore probe, two extra InstalledRuntime cases (same bytes/digest different concurrent fileID -> full binding refusal13, originalfile restored -> positive). Keep original file referenced across forward no-replace handle-relative rename; create new abc file exclusively with original captured SD, independently observe distinct IDs while both live, close write/delete creators before product read. Known mismatch-close required before exact owned replacement disposition/absence and no-replace original namespace restore; hold restored metadata through positive reopen then known close. Any uncertain native output/rename/close blocks subsequent operations and cleanup, no retries or oldroot adoption. Additive256 tail contains two full24word case tuples/two actual24byte fileIDs/flags-forwarderror-restoreerror-fixturecloses, full2936/version20/canonicalBase64. Local actual ordinary API probe on a fresh workspace child validates relative RootDirectory/ReplaceIfExistsFALSE collisions and restored bytes/IDs with original handles closed; not production/SYSTEM acceptance. Preserve all image262144/upload1MiB/8192line-16384actor/time limits, no POSIX/replace-existing/globalACL/privilege/path fallback. Exact source/model/pinned strict build and local probe before separately scoped actual SYSTEM run292. No product feature/recovery/caller/initializer/IPC/fullMB4 claim; preserve every old accepted/failed/UNKNOWN input and all raw private files. Alternative using old279 binaries would encode old private root, and changing executed sources destroys provenance. Fresh build avoids both; same-agent review and QA-only trust remain explicit.
+- Covers: REQ-263
+
+### 2026-12-18T04:36:05+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T04:36:06+00:00 - role-planner
+
+- Detail: Planned TASK-291 REQ-263 requirements/acceptance matrix/implementation plan and quality contract: new15native/builder/codec/models/two docs only, all14productCPP/reference28/native54 frozen. Actual290 closes dependency-retention gap; existing277 same-digest imageID mismatch still missing. Original file remains referenced across no-replace relative rename, independently owned sameabc replacement then full binding refusal13/known close before exact owned restoration and positive reopen. Additive256/full2936/version20/two full case tuples/2IDs/flags; strict caps and isolated ordinary local rename/collision/restore probe precede separately scoped actual292. No forged ID/hash-only authority/unknown cleanup/retry or production/recovery features.
+- Covers: REQ-263
+
+### 2026-12-18T04:36:08+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1377-20261218043608
+
+### 2026-12-18T04:36:10+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-291; ready_output=continuous-hardening-r1377-20261218043608
+
+### 2026-12-18T04:36:53+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1377-20261218043653 for TASK-291
+
+### 2026-12-18T04:36:55+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1377-20261218043655: agent owns TASK-291
+
+### 2026-12-18T04:36:56+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1377-20261218043656 for TASK-291
+
+### 2026-12-18T04:59:15+00:00 - record-D
+
+- Detail: D-291-2: Ordinary independent Win32 rename probe fails collision assertion before swap.begin; first native collision return code missing, current exact cause remains unverified and failed private scope is preserved. Microsoft NativeNtSetInformationFile FileRenameInformation10 explicitly supports original HANDLE/RootDirectory; select this single native call with exact0/completion0 and no-replace, not a Win32-to-native retry/fallback. Minimum struct-plus-name buffer contract retained, exact error diagnostics added. Simplify homogeneous reader ownership to one7-element array (old5indices unchanged, extra5/6) and bounded leaf-character loop to avoid unnecessary generic lookup; QA Ob1 only. Remote actor/storage cap262144, all assertions/product14O2/current54 remain unchanged. No target/SYSTEM run. References: https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/content/ntifs/nf-ntifs-ntsetinformationfile and https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntifs/ns-ntifs-_file_rename_information .
+- Covers: REQ-263
+
+### 2026-12-18T05:06:49+00:00 - record-I
+
+- Detail: I-291-1: Local291 final wuy578vz configure0/build0 and ordinary rename/collision/restore probe0 outputsclosed,5helper9control handles/privateSD/exactabc-abc-xyz readback pass; actor173056/storage262144 original cap,7models363negative/418native predicate vectors(416refusals2positive)/frozen54-reference28-14CPP/format/imports pass. Earlier3oversize builds0-0 butcaprefused preserved; separate helper prelaunch cap misuse corrected onlylocalprobe before launch, remote image caps unchanged; independent oldWin32 probe1 collision code unrecorded/cause unknown, private scope preserved. Direct single native NtSetInfo/strictcompletion/no-replace and minimum buffer plus QA-only shared bodies/one7-owner array/Ob1 satisfy bounds without assertion/product change. No remote/System image binding yet; next292 exactfinal15/codec/full2936 no raw192fault dependency, all oldUNKNOWN untouched.
+- Covers: REQ-263
+
+### 2026-12-18T05:06:50+00:00 - role-implementer
+
+- Detail: Implemented TASK-291 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1377-20261218043608 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1377-20261218043656. Added task291 native15/qa_task291_image_binding.py/task291_release_codec.py/qa_task291_image_models.py/two docs. Exact normal/fivecase baseline plus two full imageID mismatch-restored cases, QA handle-owned no-replace original-reference helper and independent ordinary native probe. Single NtSetInfo strictcompletion, no dual-call fallback; shared QA case bodies/one7ownerarray/bounded leaf loop/O1Ob1 keep original cap, product14CPP/current54 unchanged. Earlier failed stages/scopes preserved and honest cause limits recorded, actual SYSTEM stillpending.
+- Covers: REQ-263
+
+### 2026-12-18T05:06:51+00:00 - role-validator
+
+- Detail: Validated command/path TASK-291 REQ-263 source-only:7methods363negative case-SD-frame-ID-phase/tuples/flags,418exact compiled native predicate vectors416refusals2positive/original3commands0outputsclosed, frozen54-reference28/all14productCPP/current142-SDK96-package98 and oldcohorts/Ruff-clangformat/imports. fixture-only: final pinned configure0build0 outputsclosed actor173056/storage262144 originalcap; ordinary native original probe0 in0.075s stderr empty, no-overwrite IDs unchanged/concurrent different IDs/abc restoreEOF/5helper9probe knowncloses/privateSD/exact retained3files readback. Three oversize and onefailed ordinary collision preserved, missing old error/cause not inferred, no target/System run. Full2936/base643916/stream8562-line8053-event2415 bounds pass, parentREQ263 partial.
+- Covers: REQ-263
+
+### 2026-12-18T05:06:52+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-291 REQ-263 Implementation Quality Contract in same-agent review. Existing requirement is actual equal-digest different-image identity coupling, not new feature. Original file stays referenced while independently owned replacement exists, creator closes before reader, mismatch reader known-close before owned deletion/no-replace restoration, restored metadata held through positive then closes. Explicit single native call and unknown-stop avoid fallback/retry/adoption; no product or14CPP flag changes. Obvious better alternative to forged IDs, global nonreuse or blind replace is exact concurrent original references and actual ordinary API probe plus strict full tuples. Earlier cap/probe failures immutable and cause limits honest; final source/build/localprobe pass only, actual292 stillrequired before acceptance.
+- Covers: REQ-263
+
+## TASK291 local image identity fixture built and ordinary rename accepted; SYSTEM pending (gate: partial)
+
+- Timestamp: 2026-12-18T05:06:53+00:00
+- Delivered: QA-only owned image substitution helper/two full mismatch-restored cases/full2936 proof and actual ordinary rename/collision/restore prerequisite
+- Verified: source-only:7methods363negative cases/418exact compiled predicate vectors/frozen54-reference28-14CPP/Ruff-clangformat/imports/full2936 bounds. fixture-only: final pinned configure-build0/outputsclosed/actor173056storage262144 originalcap and original ordinary probe0/5helper9control handles/privateSD/abc-abc-xyz retained readback. Earlier failed builds/probe preserved, original collision cause unobserved. No SYSTEM image binding acceptance; parentREQ263 partial.
+- Next: Commit/push291 then separately plan292 actual image binding coordinator from executed287 (not raw192fault290), namespace291/full2936/version20/exact task291-image-binding-build.json/15inputs/codec; approved285 private runtime34/current7/55guard/outside and original framed memory-manifest/2outerJobs54pins/nativeSCM cleanup/15s40s and bytecaps unchanged. One actual original run or boundedUNKNOWN; exact same-digest different-file full-refusal/restored-positive evidence required. No oldscope retries/cleanup/adoption or source/limit changes. Then assess boundedREQ263 closure separately from production caller/initializer/IPC/durable recovery/fullVPN/MB4.
+- Covers: REQ-263
+
+### Verification - TASK291 local image identity fixture built and ordinary rename accepted; SYSTEM pending (gate: partial)
+
+- Timestamp: 2026-12-18T05:06:53+00:00
+- Verified: source-only:7methods363negative cases/418exact compiled predicate vectors/frozen54-reference28-14CPP/Ruff-clangformat/imports/full2936 bounds. fixture-only: final pinned configure-build0/outputsclosed/actor173056storage262144 originalcap and original ordinary probe0/5helper9control handles/privateSD/abc-abc-xyz retained readback. Earlier failed builds/probe preserved, original collision cause unobserved. No SYSTEM image binding acceptance; parentREQ263 partial.
+- Covers: REQ-263
+
+### 2026-12-18T05:06:54+00:00 - checkpoint
+
+- Detail: TASK291 local image identity fixture built and ordinary rename accepted; SYSTEM pending: QA-only owned image substitution helper/two full mismatch-restored cases/full2936 proof and actual ordinary rename/collision/restore prerequisite; verified: source-only:7methods363negative cases/418exact compiled predicate vectors/frozen54-reference28-14CPP/Ruff-clangformat/imports/full2936 bounds. fixture-only: final pinned configure-build0/outputsclosed/actor173056storage262144 originalcap and original ordinary probe0/5helper9control handles/privateSD/abc-abc-xyz retained readback. Earlier failed builds/probe preserved, original collision cause unobserved. No SYSTEM image binding acceptance; parentREQ263 partial.; gate: partial
 - Covers: REQ-263
 

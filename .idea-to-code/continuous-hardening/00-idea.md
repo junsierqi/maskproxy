@@ -1278399,6 +1278399,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278451,28 +1278452,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger:289 final strict build/models/predicate checks pass; admitted SYSTEM dependency-retention actual run pending.
+- Trigger:Actual290 dependency retention accepted; existing requirement still lacks same-digest different-file-image mismatch evidence.
 - Constraints:
-  - Frozen289/current54/reference28/accepted285-288/oldUNKNOWN unchanged; all original caps/lifetime rules.
+  - Preserve all native54/reference28 and accepted/UNKNOWN; no product edit, overwrite, ID-nonreuse assumptions or cap relaxation.
 - Planned Scope:
-  - Required Now: Fresh coordinator/models/two docs, full2936/raw192 and exact289 build; local gates then one actual original SYSTEM run.
-  - Deferred: Trusted production service/package/current-image caller, installer/initializer/IPC/durable crash recovery/fullVPN/MB4.
-  - What READY Will Cover: Original actual normal/fivecase/faultchild/wholeJob-retirement/owned-cleanup/54pin/55guard proof or boundedUNKNOWN.
+  - Required Now: Fresh15native/builder/codec/models/two docs; handle-owned image substitution/refusal/known restoration and isolated ordinary native API probe.
+  - Deferred: Actual SYSTEM run/coordinator292, trusted production caller/package/installer/initializer/IPC/durable recovery/fullMB4.
+  - What READY Will Cover: Exact ownership/proof/source/pinned build and actual local rename API behavior under unchanged limits.
 - Options Considered:
-  - Claim target acceptance from build/model or retry unknown owner close: unjustified.
-  - Reuse proved287 framed transport/285 runtime and exact289 native child/proof in a new cohort.
+  - Forge binding IDs or change digest: does not exercise actual same-content different-file identity.
+  - Preserve original reference, no-replace rename, independently owned same-content replacement then exact owned restoration after known reader close.
 - Decision:
-  - Chosen option: Minimal coordinator-only namespace/full-proof/raw-file adaptation and original monitored actual run.
-  - Decision reason: Native semantics/failure ownership are already source-built; actual retirement/poststate must be observed.
-  - Rejected options: Cap relaxation, oldroot adoption, saved PID reuse assumptions, external nonce oracle, global activation.
-  - Unverified items: Fresh actual retained-child SYSTEM run and all original cleanup/guard receipts.
+  - Chosen option: QA-only original-handle substitution with two extra full case tuples and ordinary API probe first.
+  - Decision reason: Tests current_record identity coupling without product changes or unsafe replacement of foreign files.
+  - Rejected options: ReplaceIfExistsTRUE/POSIX replacement, unknown cleanup/retry, copied certificate as device proof, native image equality from hash alone.
+  - Unverified items: Local RootDirectory rename/collision/restore semantics and strict build/proof size; actual SYSTEM mismatch/restore remains separate.
   - Decision adequacy:
-    - Alternatives checked:287 actual transport/normal component,288 token boundary,289 final native/predicate/codec source evidence.
-    - Why selected path is better under current constraints: Preserves exact built images and established context; independently captures the missing actual fault lifecycle.
-    - Not-proven-optimal boundary: Explicit QA no-delegation hook, same-agent review; no natural OSfailure or production recovery/caller proof.
+    - Alternatives checked: Actual286/287 producer/image handles/SDs and current InstalledRuntime same_image; Microsoft FILE_RENAME_INFO RootDirectory/no-replace docs;290 known fixed-root absence.
+    - Why selected path is better under current constraints: Both files coexist with original references and exact owned cleanup; no global opaque-ID nonreuse assumption.
+    - Not-proven-optimal boundary: Controlled QA namespace restoration is not automatic writer/crash recovery or production caller authentication.
 - Verification Plan:
-  - source-only: Exact runner/coordinator substitutions/frozen inputs/fullproof/raw codec/negative accounting/order models/PSparse/Ruff.
-  - fixture-only: One original SYSTEM normal/fivecase/retainedfaultchild full2936/raw192/Job-SCM-ownedcleanup-before54pins/55guard-outside run or boundedUNKNOWN.
+  - source-only: Frozen54/28/projections/two full case tuples/ID-native flags/canonical2936/SD/counter negatives and formatting/import bounds.
+  - fixture-only: Pinned strict local build and original ordinary isolated rename/no-overwrite/restore bytes-ID/known-HANDLE probe, no SYSTEM target.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279422,6 +1279423,8 @@ REQ-263 TASK288 actual ordinary token-close observation-fault boundary; no produ
 REQ-263 TASK289 local positive composition retained-child closefault build; actualSYSTEM remains separate.
 
 REQ-263 TASK290 actual retained-child composition failure lifetime proof; no production activation.
+
+REQ-263 TASK291 local same-digest image identity substitution/refusal/restore build; actualSYSTEM remains separate.
 ## Design
 
 
@@ -1279789,6 +1279792,8 @@ REQ-263 TASK288 close-uncertainty boundary for actual ordinary process/thread to
 REQ-263 TASK289 local build prerequisite for positive SYSTEM InstalledRuntime dependency-retention closefault. Preserve accepted287 positive and288 ordinary token boundary/current54/frozen product28. Fresh289 native15 plus builder/codec/models/two docs; exact286 positive baseline12 adapted namespace/version19 and additive256-byte fault tail yields full2936, still original image262144/upload1MiB/frame8192line-16384actor/15s-40s caps. Keep normal child and five existing-only cases unchanged; add second original native child after fixed producer/fivecases ready. Child opens actual InstalledRuntime, checks live expected binding, arms explicit QA Release close hook with original releaseID, delegates zero native closes and returns FALSE31. Composition must latch unknown, preserve admitted business outcome/error, suppress record/reopen/retry; Runtime/directory/image/token closure counters remainzero while original file HANDLE/ID staysvalid. Child retains entire owner and inherited directory through natural exit; parent verifies original process/thread/wholeJob empty and terminated0 before releasing its original child references or allowing owned fixed-store cleanup. Add complete120-byte child telemetry,24 diagnostic words, raw192-child SHA/length/reserved tail, separately flushed private raw file. Native actor/strict canonical codec/models validate every fixed fact and raw-file equality plus actual nonce checked only by native parent, never invented external nonce oracle. Exact current13 unmodified CPPs plus explicit instrumented Release derivative, all14 original product reference TUs/28 files frozen; never call obsolete51 guard. Pinned strict local build and negative models only in289; actual remote coordinator/run separately scoped next. No production caller/initializer/IPC/recovery/fullMB4 claim or oldUNKNOWN adoption.
 
 REQ-263 TASK290 actual retained-child SYSTEM composition close-uncertainty acceptance after committed289 local build59edebc. Fresh coordinator/models/two docs only, exact final task289-installed-close-fault-build.json/15QA/codec/2936proof/raw192, no native/product edits. Use admitted285 runtime34/source7/root55guards/outside baseline and original287 framed PS/memory-manifest transport, runner namespace289 plus explicit full2936/raw192 codec/readback only. Keep normal child/fivecase and independent faultchild natural originalprocess-thread-wholeJob/terminated0 gates; no-delegation false31 retains composition dependencies/no nativeclose retry, then only parent-owned cleanup after original retirement. Strict actor proof and independent fullraw/codec/event/accounting/pin validation. Original54pins/outer2Jobs/actor15s/outer40s/byte-image-upload/frame caps unchanged, no cross-lifetimePIDnonreuse assumption or external nonce semantic oracle. Local exact projections/negative models/PSparse/Ruff before one fresh actual finite monitored run or boundedUNKNOWN; no old failure adoption/cleanup/retry or production activation. Assess boundedREQ263 composition completion separately from trusted production caller/installer/initializer/IPC/durable recovery/fullVPN/MB4.
+
+REQ-263 TASK291 local source/build prerequisite for already-documented same-digest different-image-file identity mismatch, after actual retained-owner290 bf09646. Fresh291 native15/builder/codec/models/two docs; baseline286 normalchild/fivecases unchanged, original14productCPP/reference28/native54 unchanged and uninstrumented. Add QA-only handle-owned image substitution helper, ordinary isolated rename/collision/restore probe, two extra InstalledRuntime cases (same bytes/digest different concurrent fileID -> full binding refusal13, originalfile restored -> positive). Keep original file referenced across forward no-replace handle-relative rename; create new abc file exclusively with original captured SD, independently observe distinct IDs while both live, close write/delete creators before product read. Known mismatch-close required before exact owned replacement disposition/absence and no-replace original namespace restore; hold restored metadata through positive reopen then known close. Any uncertain native output/rename/close blocks subsequent operations and cleanup, no retries or oldroot adoption. Additive256 tail contains two full24word case tuples/two actual24byte fileIDs/flags-forwarderror-restoreerror-fixturecloses, full2936/version20/canonicalBase64. Local actual ordinary API probe on a fresh workspace child validates relative RootDirectory/ReplaceIfExistsFALSE collisions and restored bytes/IDs with original handles closed; not production/SYSTEM acceptance. Preserve all image262144/upload1MiB/8192line-16384actor/time limits, no POSIX/replace-existing/globalACL/privilege/path fallback. Exact source/model/pinned strict build and local probe before separately scoped actual SYSTEM run292. No product feature/recovery/caller/initializer/IPC/fullMB4 claim; preserve every old accepted/failed/UNKNOWN input and all raw private files.
 ## Implementation Plan
 
 
@@ -1340066,3 +1340071,44 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact frozen/source/full2936/raw192/negative graph-order gates/PSparse/Ruff.
 - fixture-only: Actual normal/fivecase/faultchild/no-retry/retired originalJob-SCM-ownedcleanup-before54pins/55guard/outside or boundedUNKNOWN.
+
+### TASK-291: Build same-digest image identity substitution fixture
+Covers: REQ-263
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task291-storage-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/task291-service-actor.c
+- .idea-to-code/continuous-hardening/artifacts/task291-storage-wire.h
+- .idea-to-code/continuous-hardening/artifacts/task291-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/task291-child-reader.hpp
+- .idea-to-code/continuous-hardening/artifacts/task291-child-reader.cpp
+- .idea-to-code/continuous-hardening/artifacts/task291-image-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task291-image-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task291-release-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task291-release-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task291-installed-cases.hpp
+- .idea-to-code/continuous-hardening/artifacts/task291-installed-cases.cpp
+- .idea-to-code/continuous-hardening/artifacts/task291-image-swap.hpp
+- .idea-to-code/continuous-hardening/artifacts/task291-image-swap.cpp
+- .idea-to-code/continuous-hardening/artifacts/task291-rename-probe.cpp
+- .idea-to-code/continuous-hardening/artifacts/qa_task291_image_binding.py
+- .idea-to-code/continuous-hardening/artifacts/task291_release_codec.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task291_image_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ-263 TASK291 local source/build prerequisite for already-documented same-digest different-image-file identity mismatch, after actual retained-owner290 bf09646. Fresh291 native15/builder/codec/models/two docs; baseline286 normalchild/fivecases unchanged, original14productCPP/reference28/native54 unchanged and uninstrumented. Add QA-only handle-owned image substitution helper, ordinary isolated rename/collision/restore probe, two extra InstalledRuntime cases (same bytes/digest different concurrent fileID -> full binding refusal13, originalfile restored -> positive). Keep original file referenced across forward no-replace handle-relative rename; create new abc file exclusively with original captured SD, independently observe distinct IDs while both live, close write/delete creators before product read. Known mismatch-close required before exact owned replacement disposition/absence and no-replace original namespace restore; hold restored metadata through positive reopen then known close. Any uncertain native output/rename/close blocks subsequent operations and cleanup, no retries or oldroot adoption. Additive256 tail contains two full24word case tuples/two actual24byte fileIDs/flags-forwarderror-restoreerror-fixturecloses, full2936/version20/canonicalBase64. Local actual ordinary API probe on a fresh workspace child validates relative RootDirectory/ReplaceIfExistsFALSE collisions and restored bytes/IDs with original handles closed; not production/SYSTEM acceptance. Preserve all image262144/upload1MiB/8192line-16384actor/time limits, no POSIX/replace-existing/globalACL/privilege/path fallback. Exact source/model/pinned strict build and local probe before separately scoped actual SYSTEM run292. No product feature/recovery/caller/initializer/IPC/fullMB4 claim; preserve every old accepted/failed/UNKNOWN input and all raw private files.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify current same_image/current_record and frozen286 producer/image creator/metadata/cleanup ownership; actual290 fixed native names absent.
+- Assumption Handling: Verify actual two concurrent fileIDs under original references; equal abc/hash/bytes does not establish image identity. API docs are design only until local actual probe.
+- Scope Boundary: Verify new15native/builder/codec/models/two docs only; all14productCPP/28reference/native54 and oldcohorts unchanged.
+- Real Path / Mock Policy: Test actual ordinary handle-relative rename primitive before target; actual SYSTEM composition deferred292, synthetic records not acceptance.
+- Regression Surface: Test full mismatch/refused and restored/admitted24word tuples/two IDs/explicit native flags, original normal-fivecase/SD/counters and all frame/image caps.
+- Security/Safety Notes: Verify exclusive create/no-replace forward-restore, originalSD and handles, close creator before product read; uncertain calls stop without retry/cleanup or namespace adoption.
+- Shortcut Risk Check: Verify no fabricated record IDs/hash-only authority/ReplaceIfExistsTRUE/globalACL/privilege change/unsupported concurrent API calls or oldUNKNOWN reuse.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract and exact ownership/order/proof bounds/local probe. Obvious better alternative to forged binding or blind replace is concurrent original references and independently owned no-overwrite namespace operations.
+Done Criteria:
+- Exact frozen ownership/proof projections, strict pinned build and ordinary local rename/collision/restore probe observed or bounded failure retained; truthful partial checkpoint/commit/push before actual292.
+Planned Verification:
+- source-only: Frozen54/28/source/proof tuples/IDs/flags/canonical frames/negative cases/Ruff-format-imports.
+- fixture-only: Pinned local build and isolated actual ordinary rename/no-overwrite/restore bytes-ID/HANDLE closure; no SYSTEM target run.
