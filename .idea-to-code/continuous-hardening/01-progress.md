@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 actual observer with exact deployment inventory
-- Next gate: Fresh source/build/localnegative evidence passes; actual310 required
+- Current focus: MB4 REQ267 genuine MSI initializer write uncertainty and ownership design
+- Next gate: Scoped genuineMSI readonly lifetime accepted; initializer faults/recovery/caller still pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-309 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Metadata-only307 builder projection/new309 output-stage-receipt-self plus frozen308 checks; one privatebuilder/two docs, all native59-SDK/302-308 unchanged. Fresh random compilednamespace preserves failedfefstage; pinned10commands/localinvalidMSI0-helper-client/package74protocol evidence only. No nativeguard relaxation/oldbinary fallback/target action or fullREQ267 claim. | REQ-267 |
-| Implementer | Implemented TASK-309 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1439-20261218111651 PRE_EDIT_OK_ID continuous-hardening-preedit-r1439-20261218111744. Oneprivatebuilder/two docs, exactmetadata-only307 AST projection and frozen308 additions; no native sourcechange. Freshyu37ec_k/newcompiledrun/receipt, all59-308-SDK exact.10pinnedcommands0/localinvalidMSI0 knownfree/helper5/client740 EOF/package SDK/74protocol negatives pass. No target/fullREQ267 claim; actual310 next. | REQ-267 |
-| Validator | Validated command/path TASK-309 REQ-267 source-only: exact namedbuilder AST/freshmetadata-only binding/allnative-source59-308-SDK/history/current305 unchanged, ABI/gates/pipeGENERIC_READ/Job/lifetime/caps retained. PinnedMSVC14.36 SDK22621 W4WX staticCRT format-Ruff10commands0EOF/images152576-146944-164352/MSI167936<262144. fixture-only: actualMSI0 DLL3x1603/errors6/zeroFS-child/knownoncefree, originalhelper5/client740 EOF, SDK66/inspection50 closes/2schema variants reject/74pure protocol negatives. Newrun recordedprivatecontext, no target/runtime handoff/host acceptance. | REQ-267 |
-| Reviewer | Reviewed TASK-309 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern no nativechange/metadata-only builder AST and independentfreshcompiledrun, all59-308/preservedfailedfefstage/no fallback. Obvious better alternative to guard changes or reuse is freshbinding from identicalsources; implemented narrowly. Original commands/localrefusals/SDK/caps and current305 lineage checked, actual310 needs fixed308 exactdeploymentinventory. Approve source/build partial only, not realMSI hostretirement/fullREQ267. | REQ-267 |
+| Planner | Planned TASK-310 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: controller-only twoprivateQA/two docs/309fresh798517f5123b/308exact support inventory+PSallowlist/303worker-receiver/305currentnative snapshot. All59-309-SDK fixed. Namedprojection/models/nativeparse/Ruff then one actual freshstage/receipt; originalreadcaps/ACK/strictJobs/client-helper-thread-host/EOF/55pins and fullcurrentcontext beforeafter, unknown boundedpartial. No failedstage reuse/sharedhostkill/PIDaction/limitrelaxation/storewrite or fullREQ267 claim. | REQ-267 |
+| Implementer | Implemented TASK-310 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1442-20261218112109 PRE_EDIT_OK_ID continuous-hardening-preedit-r1442-20261218112215. TwoprivateQA/two docs/named309input-310receipt projection/exact support inventory; all59-309-SDK/303worker fixed. Actual9876exit0EOF/5RPC0closed/client5480MSI0/SYSTEMhelper4468-host4824/nativecapabilityACK/originalhostWait0exit0-109ms/process-thread0/pipeEOF. OriginalSDKJob natural total2known2 empty; helperJob stricttotal1-active0-term0-member0 then5caps onceclose/55pins. Current305fullsnapshots equal/no protectedstore writes. Scopedlifetime only; fault-recovery-caller/fullMB4 open. | REQ-267 |
+| Validator | Validated command/path TASK-310 REQ-267 source-only: namedcontroller/frozen309images/303worker/305currentprofile/exact12paths-PSallowlist/all59-309-SDK/caps. fixture-only: local36084-23252-32708-13256exit0EOF Ruff/nativePSparse/74wire19audit87context+badpath regression. Actualoriginal9876exit0EOF/empty stderr,5originalRPC0closed/current305 fullsnapshot bytes beforeafter equal. Nativeclient5480MSI0/productUNKNOWN/callback0-restoredUI-intent-package, receiver4820 originalselfbirth/runtimeID, realSYSTEM querytoken handles knownclose/helper4468+host4824 nativebindings, helperJob beforeACKtotal1active1term0 only4468. SDKclientJob flags0/total2known2-active0-term0/members0 naturalknownclose. OriginalhostH wait0/error0/exit0/109ms, actualhelper96/pipeEOF/helper-thread0 exits0/0; originalthread-process closes then helperJob1-active0-term0-member0, pipe-host-Job onceclose/55pins aftergraph.135events23020 SHA3149a77f82654b1ff211d9cd78cae90aa54a6cef5da4aaa0ac78103571c2edad. No forcedsharedhost/unknownretry; not fault/cancel/recovery/fullMB4 proof. | REQ-267 |
+| Reviewer | Reviewed TASK-310 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern no native/source/limits change, exact deployment avoids308 bug and current305 checks preserve knownvariance. Obvious better alternative to mockedMSI authority/uncertainstore writes is actual readonly originalhost observation; now observed0/109ms with realSYSTEM helper/native originalcapability admission/ACK/strict separateJobs and wholegraph closure before55pins. Source and independent capsule-96/event/context checks agree. SDKknown2 is originaltrackedpeer policy, helperJob remainsstrict1; no countworkaround/sharedhostkill/PIDadoption. Oldscopes/failures intact, no productionauth/securityclearance/fault-recovery/fullMB4 extrapolation. Approve scoped genuineMSI lifetime prerequisite only. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -29100,5 +29100,150 @@ production caller/fullMB4 remain open. Same-agent scoped review. Private current
 ### 2026-12-18T11:19:29+00:00 - checkpoint
 
 - Detail: TASK309 fresh observer run binding built: Metadata-only fresh compiled observer binding from identical307 native inputs, preserving failed308 stage; verified: source-only: named AST/native-source59-308-SDK exact/current305/caps; fixture-only:10pinnedcommands0/localinvalidMSI0-free/helper5/client740EOF/package66-50closures/74protocol negatives. No target.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T11:21:01+00:00 - record-D
+
+- Detail: D-310-1: REQ267 one actual readonly MSI host observation using fresh309 images/run798517f5123b, corrected308 exact7 archive-to-support/12-file deployment mapping, byte-exact303 worker/receiver/295 natural-only process profile and admitted305 current context. Two privateQA/two docs, controller-only named projection selecting newbuild/cohort/receipts; all59/SDK/302-309/history unchanged. Exact deployed paths must independently equal frozen PowerShell allowlist before upload; every file hash/12files/55pins/1MiB bound retained. Verify newstage absent/exclusivecreate, preserve failed308 fef stage. Current305 full55/ACL/SID/hostkey/outside/native252 inventory/fixednamespace absence beforeafter. Real deferredSYSTEM MSI gate, native worker128 context/five readcaps/typed original bindings/SYSTEM query tokens/pipeGENERIC_READ and strictJob admission beforeACK; no token/write/delete/processcontrol/Jobset or crossprocessIOCP grant. Require client realMSI0/UIcallback/intent/package knownclose/originalSDKJob naturalretirement/EOF, then helper process-thread0/96byte observation/pipeEOF/originalsharedhost signaled, onceclose process-thread then helperJobtotal1-active0-term0-members0 before remainingcaps/55pins. Five-second helper/ACK, nativeworker30sec, frame8192/stream16384/image262144/context65536/event4096-131072-256, RPC20sec and finite progress/monitoring unchanged. Any failure/timeout yields boundedpartial with originalcoordinator/channel/process/Jobs/peer/protectedgraph/rawcaptures; no rerun/sharedhostkill/PIDadoption/unknownclose retry/counter2 workaround/oldcleanup. No ProgramFiles/SCM/store/DPAPI/VPN mutation. Namedprojection/frozen hashes/models/nativePSparse/Ruff review before one actual invocation; docs/roles/checkpoint/commit/push after observed result. Actualfixture only, fullREQ267 faults/concurrency/crash recovery/caller/MB4 remain open.
+- Covers: REQ-267
+
+### 2026-12-18T11:21:06+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T11:21:07+00:00 - role-planner
+
+- Detail: Planned TASK-310 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: controller-only twoprivateQA/two docs/309fresh798517f5123b/308exact support inventory+PSallowlist/303worker-receiver/305currentnative snapshot. All59-309-SDK fixed. Namedprojection/models/nativeparse/Ruff then one actual freshstage/receipt; originalreadcaps/ACK/strictJobs/client-helper-thread-host/EOF/55pins and fullcurrentcontext beforeafter, unknown boundedpartial. No failedstage reuse/sharedhostkill/PIDaction/limitrelaxation/storewrite or fullREQ267 claim.
+- Covers: REQ-267
+
+### 2026-12-18T11:21:09+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1442-20261218112109
+
+### 2026-12-18T11:21:11+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-310; ready_output=continuous-hardening-r1442-20261218112109
+
+### 2026-12-18T11:22:12+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1442-20261218112212 for TASK-310
+
+### 2026-12-18T11:22:14+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1442-20261218112214: agent owns TASK-310
+
+### 2026-12-18T11:22:15+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1442-20261218112215 for TASK-310
+
+### 2026-12-18T11:27:48+00:00 - record-D
+
+- Detail: D-310-2: ## TASK310 genuine MSI readonly host lifetime accepted
+
+The corrected exact support deployment contract and fresh309 images pass one
+actual Windows26300 test on the admitted305 context. Source/worker/native images
+remain frozen: only the controller selects309 inputs and310 receipts. Original
+local pretarget processes36084/23252/32708/13256 exit0/outputEOF: format/Ruff,
+named projection,74 protocol/19 audit/87 context negatives plus exact12-path
+allowlist/old-bad-path refusal, and both native PowerShell profiles parsed
+without execution. No receiver query, native gate or limit was weakened.
+
+Original coordinator9876 exits0/outputEOF with empty stderr. All five original
+preflight/stage/ready/run/post RPCs exit0/channelclosed. Both independent full
+305 native snapshots and252-service inventories are byte-identical before/
+after. Original55 hashes/privateACL/SID/root/profile/currentoutside and fixed
+service/file namespace absence remain equal. Historical26100 baseline and
+all failed/private scopes remain unchanged.
+
+Actual ordinary-admin native client5480 (birth134420666187632053) invokes the
+real MSI package and completesMSI0, one capsule, callbackerror0, restored
+callback/UI and known intent/package closes. Product state remainsUNKNOWN
+before/after. The unchanged DLL requires its genuine scheduled deferred,
+nonrollback/noncommit, primarySYSTEM/no-thread-token InstallerSession gate
+before child/file outputs. This is not a mocked public MSI phase.
+
+Receiver4820 binds its original self handle/birth and pinned approved runtime
+FileID/SHA. It admits exactly five target-local capabilities after native image/
+birth/thread/SYSTEM query-token/pipe/Job checks. Both original helper and MSI
+host SYSTEM query-token handles close known. Native helper Job snapshot before
+ACK is total1/active1/limit-terminated0 with only originalhelper4468; flags8,
+active limit1/noKill/noBreakaway. ACK follows native admission while the original
+helper is still suspended; only then does the DLL resume it and close sender
+references through the explicit ownership handoff.
+
+The original native client exits0/outputEOF. Its original SDK Job policy flags0
+is natural-only; the strict accounting/member gate sees total2 equal known2
+(root plus one actually observed SDK peer), active0/limit-terminated0, empty
+membership. This is the original known-member predicate, not a count2 exception
+for the separate helper Job. Original client/peer/port/Job/streams/identity
+allocations are retired known, without forced Job termination, while55 pins
+are held.
+
+Original host4824 (birth134420666196194860) signals naturally, observed through
+its original read/query/synchronize handle. Helper4468 (birth134420666197425050)
+reports typed96-byte proof: SYSTEM/noThread, Wait0/error0/hostexit0 in109ms,
+own host-read/query-token closures. PipeEOF and original helper process/thread
+signals and exitcodes0/0 are observed. Application pipe-close is not fabricated
+inside the wire; actual EOF plus original process/thread retirement follows.
+This measures this one original MSI host, not every shared Windows Installer
+process or future host latency.
+
+Receiver closes admitted original thread then process once. Native helper Job
+afterward is total1/active0/limit-terminated0, membership0/0 and8-byte empty
+header. Only then do pipe/host/Job handles close once. All55 input pins close
+explicitly after complete original graph proof. All135 bounded events23020
+bytes haveSHA3149a77f82654b1ff211d9cd78cae90aa54a6cef5da4aaa0ac78103571c2edad.
+Independent native frame/capsule/context/capture/event review recomputes the
+result. No savedPID adoption, sharedhost kill or unknown-close retry occurs.
+
+All59 product/SDK/302-309 source and historical evidence remain byte-exact.
+No ProgramFiles/service/store/DPAPI/VPN mutation or historicalcleanup occurs;
+only owned private test inputs/intent/evidence are created and retained. No
+frame/image/context/time/process limit increased. Accepted305 remains a context
+observation, not device proof or vulnerability clearance. Full desktop packaging,
+VPN, installer production caller and installed96 acceptance remain unproved.
+
+This closes the scoped genuineMSI readonly lifetime prerequisite, enabling
+design of real MSI initializer write/flush uncertainty with original host
+retirement evidence. It does not test failed handoff/cancellation, arbitrary
+host retention, write/close uncertainty, concurrency, crash recovery or complete
+REQ267/MB4. Next inspect actual initializer ownership and stable external
+metadata/service creator lifetimes before designing one fault fixture. Keep
+unknown graph retention and distinguish OS retirement from native knownclose.
+Same-agent review, scoped fixture acceptance only.
+- Covers: REQ-267
+
+### 2026-12-18T11:27:49+00:00 - role-implementer
+
+- Detail: Implemented TASK-310 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1442-20261218112109 PRE_EDIT_OK_ID continuous-hardening-preedit-r1442-20261218112215. TwoprivateQA/two docs/named309input-310receipt projection/exact support inventory; all59-309-SDK/303worker fixed. Actual9876exit0EOF/5RPC0closed/client5480MSI0/SYSTEMhelper4468-host4824/nativecapabilityACK/originalhostWait0exit0-109ms/process-thread0/pipeEOF. OriginalSDKJob natural total2known2 empty; helperJob stricttotal1-active0-term0-member0 then5caps onceclose/55pins. Current305fullsnapshots equal/no protectedstore writes. Scopedlifetime only; fault-recovery-caller/fullMB4 open.
+- Covers: REQ-267
+
+### 2026-12-18T11:27:50+00:00 - role-validator
+
+- Detail: Validated command/path TASK-310 REQ-267 source-only: namedcontroller/frozen309images/303worker/305currentprofile/exact12paths-PSallowlist/all59-309-SDK/caps. fixture-only: local36084-23252-32708-13256exit0EOF Ruff/nativePSparse/74wire19audit87context+badpath regression. Actualoriginal9876exit0EOF/empty stderr,5originalRPC0closed/current305 fullsnapshot bytes beforeafter equal. Nativeclient5480MSI0/productUNKNOWN/callback0-restoredUI-intent-package, receiver4820 originalselfbirth/runtimeID, realSYSTEM querytoken handles knownclose/helper4468+host4824 nativebindings, helperJob beforeACKtotal1active1term0 only4468. SDKclientJob flags0/total2known2-active0-term0/members0 naturalknownclose. OriginalhostH wait0/error0/exit0/109ms, actualhelper96/pipeEOF/helper-thread0 exits0/0; originalthread-process closes then helperJob1-active0-term0-member0, pipe-host-Job onceclose/55pins aftergraph.135events23020 SHA3149a77f82654b1ff211d9cd78cae90aa54a6cef5da4aaa0ac78103571c2edad. No forcedsharedhost/unknownretry; not fault/cancel/recovery/fullMB4 proof.
+- Covers: REQ-267
+
+### 2026-12-18T11:27:50+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-310 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern no native/source/limits change, exact deployment avoids308 bug and current305 checks preserve knownvariance. Obvious better alternative to mockedMSI authority/uncertainstore writes is actual readonly originalhost observation; now observed0/109ms with realSYSTEM helper/native originalcapability admission/ACK/strict separateJobs and wholegraph closure before55pins. Source and independent capsule-96/event/context checks agree. SDKknown2 is originaltrackedpeer policy, helperJob remainsstrict1; no countworkaround/sharedhostkill/PIDadoption. Oldscopes/failures intact, no productionauth/securityclearance/fault-recovery/fullMB4 extrapolation. Approve scoped genuineMSI lifetime prerequisite only.
+- Covers: REQ-267
+
+## TASK310 genuine MSI readonly host lifetime accepted (gate: pass)
+
+- Timestamp: 2026-12-18T11:27:51+00:00
+- Delivered: Actual genuine deferredSYSTEM MSI host/helper/handle handoff and natural original lifetime/wholeJob closure on current Windows context
+- Verified: source-only: exact309images/303worker/12pathcontract/305profile/frozen59-309/caps; fixture-only: local74-19-87+path/nativeparse/Ruff; actual9876exit0EOF/5RPC0closed/client5480MSI0/helper4468-host4824/SYSTEM/readcapsACK/host0-109ms/helper-thread0-EOF/stricthelperJob1-active0-term0-member0/5caps onceclose then55pins/current305fullsnapshot equal.
+- Next: Commit/push310 then inspect REQ267 initializer source/service/file ownership and design one realMSI write/flush uncertainty fixture using now-observed originalhost retirement. Preserve sourceunknown graphs until hostEOS, stable external metadata pins and originalindependentservice creator before any fault; do not mockMSI or exportproduction mutablehandles. Analyze caller-SCM provenance/cleanupactor-vs-writer Jobs and originalIDs/SDs before implementing; build/review before separatelygated actualrun, allold scopes/limits/invariants retained. FullREQ267 fault-concurrency-crash-recovery-caller/fullMB4 remainopen.
+- Covers: REQ-267
+
+### Verification - TASK310 genuine MSI readonly host lifetime accepted (gate: pass)
+
+- Timestamp: 2026-12-18T11:27:51+00:00
+- Verified: source-only: exact309images/303worker/12pathcontract/305profile/frozen59-309/caps; fixture-only: local74-19-87+path/nativeparse/Ruff; actual9876exit0EOF/5RPC0closed/client5480MSI0/helper4468-host4824/SYSTEM/readcapsACK/host0-109ms/helper-thread0-EOF/stricthelperJob1-active0-term0-member0/5caps onceclose then55pins/current305fullsnapshot equal.
+- Covers: REQ-267
+
+### 2026-12-18T11:27:52+00:00 - checkpoint
+
+- Detail: TASK310 genuine MSI readonly host lifetime accepted: Actual genuine deferredSYSTEM MSI host/helper/handle handoff and natural original lifetime/wholeJob closure on current Windows context; verified: source-only: exact309images/303worker/12pathcontract/305profile/frozen59-309/caps; fixture-only: local74-19-87+path/nativeparse/Ruff; actual9876exit0EOF/5RPC0closed/client5480MSI0/helper4468-host4824/SYSTEM/readcapsACK/host0-109ms/helper-thread0-EOF/stricthelperJob1-active0-term0-member0/5caps onceclose then55pins/current305fullsnapshot equal.; gate: pass
 - Covers: REQ-267
 

@@ -3081,3 +3081,6 @@ TASK308 is [partial before native execution](windows-owner-installation.md#task3
 
 
 TASK309 [fresh observer binding build](windows-owner-installation.md#task309-fresh-compiled-observer-binding) passes10 pinned commands/localMSI0-helper-client refusals/74protocol negatives/package checks; allnative source59-308 unchanged, newreceipt/compiledrun only. No target; next actual310 uses corrected exact support inventory/current305 context, old308stage preserved. FullREQ267 open.
+
+
+TASK310 [accepts trueMSI readonly lifetime](windows-owner-installation.md#task310-genuine-msi-readonly-host-lifetime-accepted): original9876exit0EOF/5RPC0closed, actualclient5480MSI0/callback-UI-intent-package knownclose, SYSTEMhelper4468/originalMSIhost4824 naturalWait0exit0 in109ms. HelperJob strictly1-active0-term0/member0 after process/thread0; fivecaps onceclose then55pins.135events/current305fullsnapshots beforeafter equal/all59-309 frozen. No sharedhostkill/store mutation; failedhandoff/cancel and REQ267 writeflush/concurrency/crash/recovery/caller/fullMB4 remainopen.

@@ -4843,3 +4843,78 @@ SYSTEM handoff, callback/cancellation and sharedhost retirement remain unrun.
 Next use the fixed308 exact support deployment inventory and current305 checks
 in a new actual310 attempt, preserving every old scope. REQ267 faults/recovery/
 production caller/fullMB4 remain open. Same-agent scoped review.
+
+
+## TASK310 genuine MSI readonly host lifetime accepted
+
+The corrected exact support deployment contract and fresh309 images pass one
+actual Windows26300 test on the admitted305 context. Source/worker/native images
+remain frozen: only the controller selects309 inputs and310 receipts. Original
+local pretarget processes36084/23252/32708/13256 exit0/outputEOF: format/Ruff,
+named projection,74 protocol/19 audit/87 context negatives plus exact12-path
+allowlist/old-bad-path refusal, and both native PowerShell profiles parsed
+without execution. No receiver query, native gate or limit was weakened.
+
+Original coordinator9876 exits0/outputEOF with empty stderr. All five original
+preflight/stage/ready/run/post RPCs exit0/channelclosed. Both independent full
+305 native snapshots and252-service inventories are byte-identical before/
+after. Original55 hashes/privateACL/SID/root/profile/currentoutside and fixed
+service/file namespace absence remain equal. Historical26100 baseline and
+all failed/private scopes remain unchanged.
+
+Actual ordinary-admin native client5480 (birth134420666187632053) invokes the
+real MSI package and completesMSI0, one capsule, callbackerror0, restored
+callback/UI and known intent/package closes. Product state remainsUNKNOWN
+before/after. The unchanged DLL requires its genuine scheduled deferred,
+nonrollback/noncommit, primarySYSTEM/no-thread-token InstallerSession gate
+before child/file outputs. This is not a mocked public MSI phase.
+
+Receiver4820 binds its original self handle/birth and pinned approved runtime
+FileID/SHA. It admits exactly five target-local capabilities after native image/
+birth/thread/SYSTEM query-token/pipe/Job checks. Both original helper and MSI
+host SYSTEM query-token handles close known. Native helper Job snapshot before
+ACK is total1/active1/limit-terminated0 with only originalhelper4468; flags8,
+active limit1/noKill/noBreakaway. ACK follows native admission while the original
+helper is still suspended; only then does the DLL resume it and close sender
+references through the explicit ownership handoff.
+
+The original native client exits0/outputEOF. Its original SDK Job policy flags0
+is natural-only; the strict accounting/member gate sees total2 equal known2
+(root plus one actually observed SDK peer), active0/limit-terminated0, empty
+membership. This is the original known-member predicate, not a count2 exception
+for the separate helper Job. Original client/peer/port/Job/streams/identity
+allocations are retired known, without forced Job termination, while55 pins
+are held.
+
+Original host4824 (birth134420666196194860) signals naturally, observed through
+its original read/query/synchronize handle. Helper4468 (birth134420666197425050)
+reports typed96-byte proof: SYSTEM/noThread, Wait0/error0/hostexit0 in109ms,
+own host-read/query-token closures. PipeEOF and original helper process/thread
+signals and exitcodes0/0 are observed. Application pipe-close is not fabricated
+inside the wire; actual EOF plus original process/thread retirement follows.
+This measures this one original MSI host, not every shared Windows Installer
+process or future host latency.
+
+Receiver closes admitted original thread then process once. Native helper Job
+afterward is total1/active0/limit-terminated0, membership0/0 and8-byte empty
+header. Only then do pipe/host/Job handles close once. All55 input pins close
+explicitly after complete original graph proof. All135 bounded events23020
+bytes haveSHA3149a77f82654b1ff211d9cd78cae90aa54a6cef5da4aaa0ac78103571c2edad.
+Independent native frame/capsule/context/capture/event review recomputes the
+result. No savedPID adoption, sharedhost kill or unknown-close retry occurs.
+
+All59 product/SDK/302-309 source and historical evidence remain byte-exact.
+No ProgramFiles/service/store/DPAPI/VPN mutation or historicalcleanup occurs;
+only owned private test inputs/intent/evidence are created and retained. No
+frame/image/context/time/process limit increased. Accepted305 remains a context
+observation, not device proof or vulnerability clearance. Full desktop packaging,
+VPN, installer production caller and installed96 acceptance remain unproved.
+
+This closes the scoped genuineMSI readonly lifetime prerequisite, enabling
+design of real MSI initializer write/flush uncertainty with original host
+retirement evidence. It does not test failed handoff/cancellation, arbitrary
+host retention, write/close uncertainty, concurrency, crash recovery or complete
+REQ267/MB4. Next inspect actual initializer ownership and stable external
+metadata/service creator lifetimes before designing one fault fixture. Keep
+unknown graph retention and distinguish OS retirement from native knownclose.
+Same-agent review, scoped fixture acceptance only.

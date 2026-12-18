@@ -1278420,6 +1278420,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278472,27 +1278473,27 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: no-fork
-- Trigger:308 created its compiled namespace before upload-path failure; corrected inventory cannot reuse that protected stage.
+- Trigger:309 provides unused fresh compiled binding;308 exact support path contract is fixed and checked against native stage allowlist.
 - Constraints:
-  - One privatebuilder/two docs/build-only; every native source/SDK/59/302-308/history unchanged.
+  - Two privateQA/two docs/controller-only; all59-SDK-302-309/history fixed, unchanged303 worker/receiver, one readonly current305 host attempt.
 - Planned Scope:
-  - Required Now: Exact metadata-only307 builder projection and fresh compiled run/receipt with original local checks.
-  - Deferred: Actual310 trueMSI host observation and REQ267 faults/recovery/caller/fullMB4.
-  - What READY Will Cover: Fresh source-preserving build/local negative evidence only; no target action.
+  - Required Now: Named309-input/310-receipt controller projection with exact support inventory, one genuineMSI readonly original-H/Job/host/currentcontext observation.
+  - Deferred: Initializer faults/concurrency/crash recovery/caller/fullMB4.
+  - What READY Will Cover: Review/models/nativeparse then one newstage actual attempt, boundedpartial on any unknown; no store writes.
 - Options Considered:
-  - New compiled run binding from identical native inputs, retaining failed308 stage and receipt.
+  - Reuse corrected308 controller with only fresh309 input and310 receipt selection.
 - Decision:
-  - Chosen option: Fresh metadata-only build projection.
-  - Decision reason: Native path binding requires an untouched fresh namespace; no product/native behavior change is needed.
-  - Rejected options: Reuse/delete failedstage, alter native path guard, overwrite307 receipt or loosen deployment inventory.
-  - Unverified items: Actual SYSTEM handoff/host retirement/cancellation remain unrun.
+  - Chosen option: One actual corrected observer attempt with unused309 namespace and explicit deployment contract.
+  - Decision reason: Fresh binding and exact path checks remove the evidenced upload prerequisite failure without changing native behavior.
+  - Rejected options: Failedstage reuse, barearchive paths/count-only validation, stalebinaries, sharedhostkill, fakeMSI or timeout-as-retirement.
+  - Unverified items: Actual handoff/ACK/helper cancellation and sharedhost timing, generic parent postgate failure remains partial.
   - Decision adequacy:
-    - Alternatives checked: Verify307 exact source/build and308 mapping failure/fix/createdstage/current305 postchecks.
-    - Why selected path is better under current constraints: Maintains source immutability and original stage-exclusivity proof with minimal metadata plumbing.
-    - Not-proven-optimal boundary: Build is not actual MSI/host acceptance.
+    - Alternatives checked: Verify308 failed source/postfix exactinventory/PSallowlist,309 pinned freshbuild and305 acceptedcurrent snapshots.
+    - Why selected path is better under current constraints: Minimal controller-only selection, exact byte-frozen native components and no protectedstore mutation.
+    - Not-proven-optimal boundary: Lifetime context fixture does not close REQ267 faults/recovery/caller/fullMB4.
 - Verification Plan:
-  - source-only: Named builder AST/frozen59-308/no native changes/pinned build/format/Ruff/limits.
-  - fixture-only: Actual DLL invalidMSI0/free/helper5/client740-or87/package variants and74 protocol models, no target.
+  - source-only: Namedprojection/309images/303worker/exactdeployment paths/frozenhistory/305profile/caps/Ruff/nativePSparse.
+  - fixture-only: Protocol/audit/context/path counterexamples separately, then one actual trueMSI/SYSTEM original-H/Job/EOF/55pin/currentcontext result or boundedpartial.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279855,7 +1279856,10 @@ REQ267/I3061 source/build correction only. Create one new private parent-DLL sou
 Existing REQ267 actual readonly MSI-host observation, one attempt on authorized30.11/current305 context with corrected frozen307 native images/runfef054db5ab7. Two privateQA/two docs; allproduct59/SDK/302-307/history unchanged. Byte-exact303 generated worker/native receiver and295 natural-only process derivative; new controller only adapts compiled307 inputs/metadata/new308 receipts and uses full305 current profile snapshots/inventory beforeafter. No obsolete26100 acceptance, oldbinary fallback or self-learned baseline. Exact named controller projection/frozeninput/source/models/nativePSparse/Ruff review before one invocation. Verify unused compiledremote namespace absent then exclusively create newstage/newlocalcohort; upload exact12 reviewed files/55pins within1MiB. No ProgramFiles/SCM/store/DPAPI/VPN writes or historicalcleanup. Real original InstallerSession deferredSYSTEM gate precedes readonly detached helper; worker binds original selfH/birth/pinnedruntime FileID+SHA, admits five target-local read-only capabilities with native helper-thread-host identity/SYSTEMtoken/pipe/strictJob checks beforeACK. Corrected pipeGENERIC_READ0x120089 matches306 native feasibility; receiver query notremoved. Native client must finish realMSI0/UIcallback/intent/package knownclose/outputEOF/originalSDKwholeJob naturalretirement, then helper originalprocess/thread0/96-byte observation/pipeEOF/originalhost signaled, onceclose process/thread then strict helperJobtotal1-active0-term0-members0 and othercaps/55pins. No crossprocessIOCP/token-write-delete-termination/Jobset grants, rawPID adoption, sharedhostkill, unknown closeretry, expectedcount2 or timeout-as-retirement. Five-second helper/ACK, nativeworker30-second bound, frame8192/stream16384/image262144/context65536/events4096-131072-256; stage/currentcontext RPC20sec and finite progress/monitoring unchanged. Any failure yields boundedpartial originalcoordinator/channel/client/helper/Jobs/EOF/protectedgraph diagnosis and rawcaptures, never automatic rerun/cleanup/newserver demand. Current305 context full55/privateACL/hostkey/SID/outside/nativeinventory/fixednamespace checks beforeafter, all unaffected oldfields and knowncurrent service252 exact. Same-agent review/docs/ledger/checkpoint/commit/push; actual MSI context fixture only, REQ267 fault/concurrency/crash recovery/productioncaller/fullMB4 stayopen.
 
 REQ267 fresh compiled run binding after308 upload failure. One private builder and two docs; no native C++/header/package/codec/model/SDK/product59 changes. Project frozen307 builder using only new309 output directory, stage prefix, receipt name and self input name, plus frozen308 history checks. Existing t302-host-fef054db5ab7 stage remains protected; never overwrite/reuse it or any oldreceipt. Build a fresh random compiled run against identical307 parent/302v2 helper-client-wire and current305 lineage. Pinned MSVC14.36/SDK22621/C++20/W4WX/staticCRT, original ten checks/staged builds, package SDK schema/knownclose and negatives, actual local invalidMSI0 DLL/free/nonSYS helper5/nonadmin client740-or-path87 and74 pure protocol vectors. Keep all image/frame/time/context, ABI/gate/pipeGENERIC_READ/ACK/Job/host-retirement assertions unchanged. Exact named builder AST projection and all59/SDK/302-308 history must match. No remote connection, upload, MSI installation, service/store/DPAPI/VPN action or cleanup in309. Review/ledger/docs/scoped partialcheckpoint/commit/push then actual310 with corrected308 exact support deployment inventory and current305 snapshots; real SYSTEM handoff/host timing/cancellation and fullREQ267/MB4 remain pending.
+
+REQ267 one actual readonly MSI host observation using fresh309 images/run798517f5123b, corrected308 exact7 archive-to-support/12-file deployment mapping, byte-exact303 worker/receiver/295 natural-only process profile and admitted305 current context. Two privateQA/two docs, controller-only named projection selecting newbuild/cohort/receipts; all59/SDK/302-309/history unchanged. Exact deployed paths must independently equal frozen PowerShell allowlist before upload; every file hash/12files/55pins/1MiB bound retained. Verify newstage absent/exclusivecreate, preserve failed308 fef stage. Current305 full55/ACL/SID/hostkey/outside/native252 inventory/fixednamespace absence beforeafter. Real deferredSYSTEM MSI gate, native worker128 context/five readcaps/typed original bindings/SYSTEM query tokens/pipeGENERIC_READ and strictJob admission beforeACK; no token/write/delete/processcontrol/Jobset or crossprocessIOCP grant. Require client realMSI0/UIcallback/intent/package knownclose/originalSDKJob naturalretirement/EOF, then helper process-thread0/96byte observation/pipeEOF/originalsharedhost signaled, onceclose process-thread then helperJobtotal1-active0-term0-members0 before remainingcaps/55pins. Five-second helper/ACK, nativeworker30sec, frame8192/stream16384/image262144/context65536/event4096-131072-256, RPC20sec and finite progress/monitoring unchanged. Any failure/timeout yields boundedpartial with originalcoordinator/channel/process/Jobs/peer/protectedgraph/rawcaptures; no rerun/sharedhostkill/PIDadoption/unknownclose retry/counter2 workaround/oldcleanup. No ProgramFiles/SCM/store/DPAPI/VPN mutation. Namedprojection/frozen hashes/models/nativePSparse/Ruff review before one actual invocation; docs/roles/checkpoint/commit/push after observed result. Actualfixture only, fullREQ267 faults/concurrency/crash recovery/caller/MB4 remain open.
 ## Implementation Plan
+
 
 
 
@@ -1340674,3 +1340678,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Exact builder projection/frozen59-308/no nativechange/build-format-limits.
 - fixture-only: Native local invalidMSI0/free/helper-client refusals/package variants/74 pure protocol vectors, no target.
+
+
+### TASK-310: Run observer with exact deployment inventory
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task310_host_observer.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task310_host_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267 one actual readonly MSI host observation using fresh309 images/run798517f5123b, corrected308 exact7 archive-to-support/12-file deployment mapping, byte-exact303 worker/receiver/295 natural-only process profile and admitted305 current context. Two privateQA/two docs, controller-only named projection selecting newbuild/cohort/receipts; all59/SDK/302-309/history unchanged. Exact deployed paths must independently equal frozen PowerShell allowlist before upload; every file hash/12files/55pins/1MiB bound retained. Verify newstage absent/exclusivecreate, preserve failed308 fef stage. Current305 full55/ACL/SID/hostkey/outside/native252 inventory/fixednamespace absence beforeafter. Real deferredSYSTEM MSI gate, native worker128 context/five readcaps/typed original bindings/SYSTEM query tokens/pipeGENERIC_READ and strictJob admission beforeACK; no token/write/delete/processcontrol/Jobset or crossprocessIOCP grant. Require client realMSI0/UIcallback/intent/package knownclose/originalSDKJob naturalretirement/EOF, then helper process-thread0/96byte observation/pipeEOF/originalsharedhost signaled, onceclose process-thread then helperJobtotal1-active0-term0-members0 before remainingcaps/55pins. Five-second helper/ACK, nativeworker30sec, frame8192/stream16384/image262144/context65536/event4096-131072-256, RPC20sec and finite progress/monitoring unchanged. Any failure/timeout yields boundedpartial with originalcoordinator/channel/process/Jobs/peer/protectedgraph/rawcaptures; no rerun/sharedhostkill/PIDadoption/unknownclose retry/counter2 workaround/oldcleanup. No ProgramFiles/SCM/store/DPAPI/VPN mutation. Namedprojection/frozen hashes/models/nativePSparse/Ruff review before one actual invocation; docs/roles/checkpoint/commit/push after observed result. Actualfixture only, fullREQ267 faults/concurrency/crash recovery/caller/MB4 remain open.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source308 exactdeployment/PSallowlist fix,309 freshbuild,303 originalreceiver/worker and305 currentnative snapshots.
+- Assumption Handling: Verify actualMSI transfer/host lifetime/cancel unproven; generic sourcefailure cannot imply retirement.
+- Scope Boundary: Verify twoprivateQA/two docs/controller-only/all59-309-SDK fixed, no store-service mutations or oldcleanup.
+- Real Path / Mock Policy: Test real nativeMSI/SYSTEM observation separately from pure protocol-context-path fixtures; no phase mock asauthority.
+- Regression Surface: Test namedprojection/309images/exactpaths/PSallowlist/workerbytes/frozen source/models/Ruff/nativePSparse/caps.
+- Security/Safety Notes: Verify nativeoriginalreadcaps/ACK-beforeResume/strictwholeJobs/host/EOF before55pins; no sharedhostkill/PIDaction/unknown retries or token-write-control grants.
+- Shortcut Risk Check: Verify exact12paths not justcount, freshnamespace andcurrent305 beforeafter, timeoutpartial and unchanged counters/limits.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to nativeguard edits or failedstage reuse is correctedcontroller with freshfrozen binding.
+Done Criteria:
+- Projection/frozen/models/nativeparse review then one complete actual native/context result or boundedpartial; docs/roles/checkpoint/commit/push, no fullREQ267 claim.
+Planned Verification:
+- source-only: Exactcontroller/309images/303worker/305profile/pathcontract/all59-309-SDK/caps.
+- fixture-only: Protocol-audit-context-path negatives separately; actual trueMSI/SYSTEM originalprocess-thread-host/wholeJobs/EOF/55pins/currentcontext or boundedpartial.
