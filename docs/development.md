@@ -3048,3 +3048,6 @@ TASK299 PARTIAL local primitive metadata probe: live share0 State admits separat
 
 
 TASK300 local diagnostic-only originalparent32128/child33128 exits0EOF: preassignmentport records secondmember18736; snapshots total-active 0-0/1-1/2-2/2-0, limit-terminated0, membership8/16/24/8, nativeflags8-activeLimit1 unchanged. OLD guardtotal1 FALSE; capture does not accept execution/pins/cleanup (all0). Raw3534LF/32parsernegative vectors/build-format pass; native59/219old299files/history exact. No savedPID open/control or oldcleanup. Next separately gate pipe-only DETACHED_PROCESS fixture with same strict counts/limits; historicalpeer image unknown. See [Job diagnostics](windows-owner-installation.md#task300-original-job-diagnostic-evidence).
+
+
+TASK301 ordinary local strict lifetime accepted: explicit DETACHED_PROCESS/pipe-only child, unchanged nativeactive1-nokill-total1; originalchild25512-only NEW/EXIT/ZERO, snapshot totals0-1-1-1/active0-1-1-0/term0, oldguardtrue. After originalH/thread0/wholeJob gate, actualSD-ID matching/14slots-4SDs-2pins close/3owneddispositions and scopeabsence pass. Parent21252exit0EOF/build-format/46negative frames. Product59/219old299/75old300 exact; no oldcleanup/peeridentity or SYS-MSI fault/recovery/fullMB4 claim. See [detached writer lifetime](windows-owner-installation.md#task301-strict-detached-writer-lifetime-and-cleanup).

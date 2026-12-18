@@ -4353,3 +4353,62 @@ Product SDK/core launch policy is not changed by this QA experiment.
 AuditSHA 2b49c48335fbf1356f517466934b3e11ee10943f1272011252be276c655b7173.
 Actual SYSTEM/MSI initializer write/flush/earlier-close faults/concurrency/crash/
 recovery/productioncaller/fullMB4 remain pending. Same-agent partial checkpoint.
+
+
+## TASK301 strict detached writer lifetime and cleanup
+
+Fresh ordinary local scopeujtxgm2q removes only the child console dependency:
+CreateProcessW receives EXTENDED_STARTUPINFO_PRESENT|CREATE_SUSPENDED|
+DETACHED_PROCESS (reported524300/0x8000c), with the same explicit three inherited
+root/output/ack handles and preassignment Job. The child uses no console APIs;
+its body is byte-exact to300, apart from the fresh outer proof magic. No product
+SDK launch policy changes and no identity claim about historical18736 follows.
+Microsoft documents [the console-detached flag](https://learn.microsoft.com/en-us/windows/win32/procthread/process-creation-flags);
+this experiment additionally observes the actual resulting native Job.
+
+Active-process limit1, flags8/no-kill/no-breakaway, total1/limit-terminated0 and
+all original child-H/thread/Job checks remain strict. Port association precedes
+CreateProcess. Snapshot tuples(total,active,limit-terminated,assigned/listed)
+are0,0,0,0/0;1,1,0,1/1;1,1,0,1/1;1,0,0,0/0. All12 native queries succeed with
+error0/no prior failures. Returned membership bytes8/16/16/8 contain only the
+original child25512 while suspended/live. Notifications are exactly NEW25512,
+EXIT25512, ACTIVE_PROCESS_ZERO; no second member, limit, abnormal or overflow
+message is observed. Independent parser recomputes the unchanged old_guard true.
+This fixes this pipe-only QA lifecycle without accepting a counter2 exception.
+
+Real owner-directory/State primitives create inside a fresh local ordinary
+fixture root, not Program Files. Child writes/flushesabc, then retains creator
+handles through original process exit. Parent's separate metadata-only SHARE_ALL
+opens are admitted while share0 State is live, matching originalIDs and actual
+SDs; data-read and DELETE requests both refuse STATUS_SHARING_VIOLATION. Original
+child image/token/PID/birth/thread0 and known original-H closes precede complete
+Job empty/strict port gates. Only then do two actual post-SD observations match
+byte-for-byte and new DELETE handles match the live metadata identities.
+
+One disposition each removes State, owner directory and the newly owned fixture
+root. Two metadata pins close explicitly; all14 parent slots, four parent SD
+allocations, original process/thread references, attribute list, Job/port and
+image pin close known once. Child graph retirement by process exit remains
+distinct from application-level close. Native and Python checks confirm the
+fixture absent. Old299 and diagnostic300 directories remain protected and are
+never cleaned/reused or justified by this different cohort's retirement.
+
+Pinned MSVC14.36/SDK22621 C++20 W4WX/staticCRT build, native format/Ruff and46
+independent canonical/type/length/proof/policy/account/member/notification negative
+vectors pass. Original parent21252 exits0/output EOF in0.15s; image185344 bytes
+SHA c0e6092c093a1df1e6b6be8e0d57b7119af5996d2ce88a93f768d0140a9a0af1
+fits262144. Raw strictLF frame3520 bytes SHA
+719253694fb3e14513f5f6396ace81df94a28ab4074830d3dedb5988264fe7f0;
+auditSHA44fcc10a76dc33a8b51061e7857ef17236475e6755e0c724a1f95ece87a946e0.
+No frame/image/time or process limit was increased. Precision correction:300
+role evidence's4068-byte nominal maximum assumes successful timeout258; allowing
+the largest DWORD error and false completeness yields4076, still within4096.
+
+All59 product inputs,219 frozen299 files and75 frozen300 files remain byte-exact.
+No root/backend/Python SDK/package or remote host change. Acceptance is limited
+to ordinary local primitive sharing/original-writer lifetime/owned cleanup. It
+is not actual SYSTEM initializer write/flush/earlier-close fault, genuine MSI
+fault/concurrency/crash recovery or production caller/activation/IPC/fullMB4.
+Next use this verified lifecycle when designing the separately scoped owned
+SYSTEM initializer fault producer; keep real MSI authority distinct from any
+explicit public-phase fixture. Same-agent review, scoped component acceptance.

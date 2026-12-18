@@ -1278410,6 +1278410,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278462,28 +1278463,28 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: I2991 combinedJobguard failed without saving rawvalues or preassignmentnotification history; no counter cause proven.
+- Trigger: Diagnostic300 actualsecondmember/currenttotal2 makes single-root assumption false; pipe-only child unnecessarily uses hidden-console launch policy.
 - Constraints:
-  - Three newprivateQA/two docs, native59/old299 captures unchanged; no oldscope access except freezehash, remote,PIDadoption or cleanup.
+  - Three newprivateQA/two docs/native59 unchanged; preserve all299-300contexts and strictcounter/Job limits, no remote or savedPID adoption.
 - Planned Scope:
-  - Required Now: Beforeassignment IOcompletionport and bounded native raw account/flags/membership snapshots, independent diagnostic parser and original childcoordinator result.
-  - Deferred: Fixing actual cause before it is known, fullJob/cleanup, privileged initializer writeflush/earlyclose/realMSI/crashrecovery/caller/fullMB4.
-  - What READY Will Cover: One new diagnostic-only cohort and partial evidence checkpoint; no acceptedexecution or deletes.
+  - Required Now: Explicit DETACHED_PROCESS and fresh strict originalmetadata-writer-Job-lifetime acceptance with afterretirement knownIDcleanup.
+  - Deferred: Historicalpeer identification, globalSDK launchpolicy and privileged initializer/MSIfault/writeflush/recovery/caller/fullMB4.
+  - What READY Will Cover: One new ordinarylocal detachedpipe fixture with original fullstrict gates or protectedfailedpartial, no limit relaxation.
 - Options Considered:
-  - Change guessed TotalProcesses1 to2 or remove limit to pass.
-  - Preserve originalguard and limits, capture native origin Job notifications and rawvalues before evaluating.
+  - Add generic manager to identify and accommodate unknown extraJobpeers.
+  - Remove unnecessary console dependency for this explicitpipe-only child using documented DETACHED_PROCESS and keep strict single-root proof.
 - Decision:
-  - Chosen option: Diagnostic-only beforeassignment tracing, explicit nonacceptance.
-  - Decision reason: Distinguishes actual association/limit/membership outcomes without hiding failed guard or touching historicalunknown resources.
-  - Rejected options: Specificcounter/Windowsbug claims without raw evidence, oldscope rerun/cleanup or extraWindowsserver request.
-  - Unverified items: Exact native raw counts/message ordering and source of old combinedguard failure.
+  - Chosen option: Minimal explicit console-detached child, native constraints unchanged.
+  - Decision reason: Matches actual child I/O needs and reduces lifecycle surface; no need to change counters or own unknown historicalprocesses.
+  - Rejected options: Guess conhost identity, expectedcount2, dropping active1/noKill, changing productSDK based on thisQA sample.
+  - Unverified items: Whether detached execution observes exactly one root and closes all metadata/ownedobjects under strictnativeproof.
   - Decision adequacy:
-    - Alternatives checked: Read299executed line359/source failureprogress, two originalboundeddiagnoses, MSDN cumulative accounting definitions and old289 guarded lifetime.
-    - Why selected path is better under current constraints: Original native Job/port observations give precise evidence while keeping all policies and immutable failures.
-    - Not-proven-optimal boundary: Diagnostic records never equal fullretirement/cleanup or a product requirement.
+    - Alternatives checked: Native300 allraw snapshots/notifications; child source usesonly inheritedRoot/output/ack and no console APIs; officialProcessCreationFlags document distinguishes DETACHED_PROCESS and CREATE_NO_WINDOW.
+    - Why selected path is better under current constraints: One launch-policy correction preserves all retirement and ownership assertions, simpler than peer exception rules.
+    - Not-proven-optimal boundary: Historicalpeer identity/fullprivileged writefault/recovery remainunverified; one local pass is not productionsecurity.
 - Verification Plan:
-  - source-only: Exact299 projections plus namedtracing changes, unchangednative59/history/buildformat/caps and pure diagnostic parser negatives.
-  - fixture-only: One actual ordinarylocal originalchild-H/noKillJob/metadata trace run, parent exitEOF and rawguard recomputation; execution staysunaccepted.
+  - source-only: Exact300tracing/299cleanup projections with namedlaunch/guard changes, frozen59/history/buildformat/caps.
+  - fixture-only: Fresh real ordinarynativechild/rawJob-root-onlyport-events/metadataID-SD/lifetime-allknowncloses/3dispositions/absence or protectedfailure; independentstrictparsernegatives.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279826,6 +1279827,8 @@ Existing MB4 REQ267 unexpected native acquisition output propagation; no confirm
 ExistingREQ267 fault cleanup lifetime feasibility, no product defect/newfeature. Three privateQA/two docs only; no product/CMake/native59 changes, no remote invocation or ProgramFiles/fixedhost writes. Build small native local Windows x64 probe using unchanged StorageObject/StorageRoot/StorageCreate three productCPPs and exact59 snapshot, pinnedMSVC14.36 SDK22621 C++20 W4WX staticCRT. Fresh nonSYSTEM private temp parent only, original Nt parent handle/actualSD; owned suspended child via originalCreateProcess/H pid-birth/image/native token query, explicit inheritedHANDLElist and no-kill/active1 Job assigned beforeResume. Child calls real create_storage_owner_directory under temp originalparent then real create_storage_state share0, writes/flushesabc, captures actualIDs, retains creator handles/graph until bounded ack and natural process exit. Public fixedwire IDs/stats only no nonce/credentials; parent parses exact bytes and compares originalchild identity. While child live original parent opens separate metadata-only READ_ATTRIBUTES|READ_CONTROL|SYNCHRONIZE with SHARE_ALL relative original parent/owner; actualequalIDs/type/nonreparse/link1/SD native checks; dataRead and DELETE attempts must be native sharing refusals with no returnedhandle. Do not assume share0 blocks attributes; actualprobe determines; fail preserves originaloutputs and no fallback/rights-sharing relaxation. Parent holds separate metadata refs across childoriginalH exit0/thread exit0 and wholeoriginalJob raw flagsActiveProcessLimit1/noKILL/account total1-active0-terminated0/membership0. Then open DELETE through originalheldparents, compare with live metadataIDs and actualSD, setdispositiononce/closeknown/absence, state then owner then tempfixture root, alloriginalH/SD/pipe/attribute/Job/imagepins closeknown. No cleanup before originalwriterretirement; original knownlocalprocess completion is not crash recovery/realSYS/MSIauthority. Child ack/parent polling finite3-5secs, testcoordinator observes full15-30sec bound/originalEOF/exit; no TerminateProcess/Job calls or savedPID adoption. MetadataShareALL retains a separateFileObject, not DuplicateHandle of creator share0. Review source/nativeformat/proofparser negativevectors/caps/frozenhistory/actual rawlocalreceipt, docs/checkpoint/commit/push. Outcome source/localexperiment only; actualSYS initializer write-flush-earlyclose/realMSIfault/concurrency/crash/recovery/productioncaller/fullMB4 pending.
 
 ExistingREQ267/I2991 local QA Job diagnostic gap only, not a confirmed Windows/product/SDK defect. Three new privateQA/two docs. Freeze exact299three sources, all3 native stages/build/source/executeddrivers/originalrawfailures/calling receipts/bounded diagnoses and old294-298/native59. Newfilename/run/build fixture neveroldscope reuse/cleanup/PID adoption. Project299native and three unchanged primitives into new300 diagnostic-only probe; no product/CMake/remote/ProgramFiles mutation. Associate owned IO completionport with fresh Job BEFORE firstprocess assignment, fixed key1/no inherited port and fixed16notification entries; no user posts or numericPID opens. Keep activeprocesslimit1/noKill/normal originalchildH identity checks. Capture native raw flags144/account48/membership (bounded16PIDs/136bytes for diagnostics, not increased processlimit) at before-assignment, suspended-originalchild, live metadata and post-originalchild-thread0 knownclosure; capture ReturnLength/API success/errors BEFORE predicates. Drain native completionport bounded afterchildexit, record exact message/error/key/PID (numeric diagnostics only), limit/unknown/overflow flags. Retain original cumulativeTotal1/terminated0/member consistency guard as separately reported old_guard, do not guess1to2/drop limits or turn unexpected values into acceptedexecution. Always diagnostic execution_acceptedfalse/pins0explicit/dispositions0, retain all native graphs until originalcoordinator naturalexit; preserve newprivate root and originals even if originalJob remainsunknown. Independently recompute oldguard from savedraw rather than implementation boolean; only diagnosticcapture verified, no fullJob or cleanup acceptance. Actual parent/child noSYSTEM/native3primitive metadata/share refusals as299; child boundedack5sec, originalH-thread wait and postJob polling finite existing5sec, no termination APIs. Strict binaryLF <=4096JSON incl80proof and rawtraces/notifications<=16 (overflow explicitfailure/incomplete); nativecompiledimage<=262144 unchanged, no rawstream/time limit widening. Pythoncoordinator originalPopen30sec/EOF/exit, exactsnapshot/headerPIDbirth/publicIDs/rawtraceparser and negativecanonicalfield cases; distinguish successful diagnostic exit from failed oldguard and protected wholeJob. W4WX pinnedMSVC14.36 SDK22621 staticCRT/clangRuff/sourceprojection/current59 unchanged, docs/roles/partialcheckpoint/commit/push. No actualSYS/MSI initializer writeflush/earlyclose/crash/recovery/caller/fullMB4; new evidence decides next real remedy, no prematurecounter or SDK conclusion.
+
+Existing REQ267/I2991 followup after diagnostic300: pipe-only native child needs no console, observed extraJobmember actualidentityunknown. Three new privateQA/two docs only/current59 product and SDK untouched. Fresh301 copies300instrumented nativeJob/primitive source and299knownafter-retirement cleanup; replace only child CREATE_NO_WINDOW with documented DETACHED_PROCESS, keep EXTENDED_STARTUPINFO_PRESENT/CREATE_SUSPENDED/explicit3HANDLE inheritance/JobassignmentbeforeResume. No console API or defaultSTDhandles required by child; no historicalconhost identity claim, no OpenProcess numericPID or oldscope actions. Preserve active1/noKill/noBreakaway/total1/terminated0/member0 exact predicate, sameoriginalchild image/token/PIDbirth/thread0 naturalexit and two metadataShareALL IDs/SD/read-delete sharingrefusals. Keep300preassignmentport and four raw snapshots with bounded16events/members, independent parser/rawcaps, zero priornativequeryerrors; require only root NEW/EXIT and ACTIVE_ZERO notifications, no othermember/limit/abnormal/overflow. Strict originalchild-H/wholeJobempty/oldguard allmustpass before ANY cleanup; then actualpostSD-byte/IDequal, DELETEopens identitymatchingoriginalmetadata-heldobjects, one disposition/state-owner-tempRoot, explicitknowncloses of2metapins/14parent slots/4parentSDs/process-thread/attributes/port/job/imagepins. Child retainscreatorgraphthroughprocess exit; cleanup never invokes initializer rollback/recovery. Native frameLF4096/image262144/currenttimeoutlimits unchanged, launchflagsreportedargument0x8000c not general securityauthority. Buildnative3primitiveCPP/pinnedMSVC14.36 SDK22621 C++20 W4WX staticCRT, actualone ordinarylocal freshscope/Popen30secEOF/exit plus independent finalframe/context/wire negatives and exactfrozen59/299-300history/sourceprojections. Failednewrun retainsgraph/context/detailedrawdiagnosis no fallback/countchange/limitrelaxation/oldcleanup; pass closes only ordinary local sharing/lifetime, not actualSYS/MSI writeflush-earlierclose/crash/recovery/caller/fullMB4. Minimumalternative to complex livepeeridentity manager; ifunexplainedpeer persists stopcleanup and gather evidence rather thanadoptingprocess. Review/docs/ledger/checkpoint/commit/push then coherent actualSYS initializer faultfixture. Prior300 validator nominal4068byte maximum assumed successfulport258; full error-valued maximum4076 is stillwithin4096, disclose precisioncorrection no policychange.
 ## Implementation Plan
 
 
@@ -1340397,3 +1340400,29 @@ Done Criteria:
 Planned Verification:
 - source-only: sourceprojection/59-history/buildformat/caps/diagnosticnegativeparser.
 - fixture-only: Newordinaryactualoriginalchild-H/Job-port/rawobservations/parentEOF; executionnotaccepted and filespreserved.
+
+### TASK-301: Verify strict detached writer lifetime and metadata cleanup
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/task301-metadata-lifetime.cpp
+- .idea-to-code/continuous-hardening/artifacts/task301-native-cmake.txt
+- .idea-to-code/continuous-hardening/artifacts/qa_task301_metadata_lifetime.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- Existing REQ267/I2991 followup after diagnostic300: pipe-only native child needs no console, observed extraJobmember actualidentityunknown. Three new privateQA/two docs only/current59 product and SDK untouched. Fresh301 copies300instrumented nativeJob/primitive source and299knownafter-retirement cleanup; replace only child CREATE_NO_WINDOW with documented DETACHED_PROCESS, keep EXTENDED_STARTUPINFO_PRESENT/CREATE_SUSPENDED/explicit3HANDLE inheritance/JobassignmentbeforeResume. No console API or defaultSTDhandles required by child; no historicalconhost identity claim, no OpenProcess numericPID or oldscope actions. Preserve active1/noKill/noBreakaway/total1/terminated0/member0 exact predicate, sameoriginalchild image/token/PIDbirth/thread0 naturalexit and two metadataShareALL IDs/SD/read-delete sharingrefusals. Keep300preassignmentport and four raw snapshots with bounded16events/members, independent parser/rawcaps, zero priornativequeryerrors; require only root NEW/EXIT and ACTIVE_ZERO notifications, no othermember/limit/abnormal/overflow. Strict originalchild-H/wholeJobempty/oldguard allmustpass before ANY cleanup; then actualpostSD-byte/IDequal, DELETEopens identitymatchingoriginalmetadata-heldobjects, one disposition/state-owner-tempRoot, explicitknowncloses of2metapins/14parent slots/4parentSDs/process-thread/attributes/port/job/imagepins. Child retainscreatorgraphthroughprocess exit; cleanup never invokes initializer rollback/recovery. Native frameLF4096/image262144/currenttimeoutlimits unchanged, launchflagsreportedargument0x8000c not general securityauthority. Buildnative3primitiveCPP/pinnedMSVC14.36 SDK22621 C++20 W4WX staticCRT, actualone ordinarylocal freshscope/Popen30secEOF/exit plus independent finalframe/context/wire negatives and exactfrozen59/299-300history/sourceprojections. Failednewrun retainsgraph/context/detailedrawdiagnosis no fallback/countchange/limitrelaxation/oldcleanup; pass closes only ordinary local sharing/lifetime, not actualSYS/MSI writeflush-earlierclose/crash/recovery/caller/fullMB4. Minimumalternative to complex livepeeridentity manager; ifunexplainedpeer persists stopcleanup and gather evidence rather thanadoptingprocess. Review/docs/ledger/checkpoint/commit/push then coherent actualSYS initializer faultfixture. Prior300 validator nominal4068byte maximum assumed successfulport258; full error-valued maximum4076 is stillwithin4096, disclose precisioncorrection no policychange.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify inspected source pattern299nativecleanup,300originalraw/currentextraJobmember and unchangedchild explicitpipe I/O; officialProcessCreationFlags reference.
+- Assumption Handling: Test actualdetached Jobtotal1/root-onlyevents; sourceflag semantics do not identify historical18736. Preservefail ifpeer persists.
+- Scope Boundary: Verify three newprivateQA/two docs/native59/SDK unchanged; ordinarytempfixture only, no oldresource cleanup/PIDopen.
+- Real Path / Mock Policy: Test actualnativeprocess/H/Job-port/sharing/SD-ID/deletion/absence; independentwire negatives fixture-only, no mockSYS/MSI acceptance.
+- Regression Surface: Test pinnedW4WX/buildformat/Ruff/frozeninputs/projection/caps plus one freshoriginalnativePopen30sec and strictroot-onlylifetime/cleanup receipt and parsernegatives.
+- Security/Safety Notes: Verify no delete before originalroot-thread0/wholeJob rawempty/port-root-only/total1, noKillactive1unchanged and no savedPID adoption/unknown retry.
+- Shortcut Risk Check: Verify no expected2/looserlimit or existingcontext cleanup. Child uses DETACHED_PROCESS notnewauthority; count-basedguard preserved and allrefscloseknown.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to generalpeer adoption is removing console dependency only in thispipe fixture; verify actualraw proof and no productSDK policychange.
+Done Criteria:
+- Singlefresh detached nativeprobe passes all originalstrictJob-root-only/metadata-ID-SD/knownclose/3dispositions/absence/independentparser gates or preservespartialfailure;59/history unchanged/docs/roles/checkpoint/commit/push; no privilegedfault/recovery claim.
+Planned Verification:
+- source-only: exact selected300trace/299cleanup/native59/history/projection/buildformat/caps.
+- fixture-only: ordinarynative detachedchild/originalH rawJob-port/metadata-shared-denials/known3objectcleanup/EOF plus independentnegativeparser.
