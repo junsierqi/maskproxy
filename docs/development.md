@@ -3093,3 +3093,6 @@ TASK312 [builds retained-SCM observer prerequisite](windows-owner-installation.m
 
 
 TASK313 [partial before MSI](windows-owner-installation.md#task313-partial-before-msi-execution): local74-19-87-62-35 models/nativePSparse/Ruff pass; original21080 preflight0 but stageexitUNKNOWN/no output, failureSFTP unbounded. Original owned local child stopped after208s/outputEOF, remote stage retirementUNKNOWN/protected. No upload/calling marker/MSI/service creation. Readonly20368exit0/2RPC0closed/all55/current305fullsnapshot equal; first560whole-response/free-space comparison failure retained. All59-312 exact. Repair explicit SFTP/subsystem bounds before freshbinding/actualSCM; no oldreuse/Statefault/fullREQ267 claim.
+
+
+TASK314 [bounds local SFTP ownership](windows-owner-installation.md#task314-bounded-local-sftp-batch-ownership): whole pinned batch in original child20s+5s retirement;3 tracked non-daemon IOthreads include blockedstdin, exact12uploads/5readonly evidence caps/ENOENT-only missing/primaryfailure preserved. Final3checks0EOF/Ruff-format/30schema+4deadline+overwrite refusals/six actual localchildren allgraphs closed. All59-313 frozen; historical57 summary selection corrected, no remote SSH/MSI/SCM. Integrate then freshbinding/actualattempt; old313stage UNKNOWN protected/fullREQ267 open.

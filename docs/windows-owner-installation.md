@@ -5107,3 +5107,58 @@ diagnostics, with original coordinator receipts and refusal tests. Do not
 retry this compiled run/private directory or begin State-write faults. A
 fresh separately gated native binding and actual SCM attempt follow only after
 the local transport repair. No additional server is needed for that work.
+
+
+## TASK314 bounded local SFTP batch ownership
+
+The private QA helper isolates the entire pinned285 SSH/SFTP lifecycle in one
+original local Python child: connection, subsystem negotiation, complete batch,
+and close. It is not a product API or a remote-process cleanup mechanism.
+Installed Paramiko5 source shows subsystem _wait_for_event uses an unbounded
+event wait; setting the SFTP socket timeout after open_sftp cannot bound that
+earlier operation. The official [SFTP API](https://docs.paramiko.org/en/stable/api/sftp.html)
+also exposes channel-based setup separately from later socket operations.
+
+The parent retains its original Popen object and three non-daemon pipe-thread
+objects. Input writing is included in the20s wall-clock budget, so a child that
+never reads a large stdin cannot block the coordinator. Output is drained under
+262144/8192-byte caps. On timeout/overflow/IO refusal only the original local
+child is terminated, followed by at most5s shared process/thread retirement
+observation. A receipt records original exit, EOF, input closure, overflow,
+timing and unknown ownership; incomplete owners stay referenced without retries.
+No daemon negotiation thread, saved-PID adoption or remote kill is used.
+
+Only the existing authorized host/account/pinned key transport and explicit
+local Python are allowed. Credentials pass through ephemeral stdin only, never
+arguments or a request file. Exception boundaries emit class names rather than
+credential-bearing exception text. Upload requests require the same exact12
+deployed paths/compiled12hex run/1MiB batch and exclusive create. Evidence mode
+is five fixed read-only paths with original caps. Only native ENOENT is a missing
+file; permissions/transport errors remain failures. Worker operations retain
+their primary failure separately from once-only close errors. Local retirement
+always records remote retirement unverified and grants no remote cleanup.
+
+Final original check coordinators2260/14540/16660 exit0/outputEOF. Ruff/format
+pass;30 independent schema/path/base64/size refusals, four invalid deadlines and
+receipt-overwrite refusal pass. Six real original local children are observed:
+3280 normal0,11780 explicit7,10748 input-blocked and12800 post-input-blocked
+terminated at about1s,37480 stdout-cap refused and8332 stderr-cap refused.
+Every original process and all three pipe threads retire, with input closed
+and both EOFs. The input-blocked case actually writes1MiB to a child that never
+reads, not a synthetic socket timeout. Prior exploratory six-child receipts
+also remain preserved. No actual SSH connection, service, MSI or native build
+occurs in these tests, and no mock SCM result is treated as acceptance.
+
+An initial summary loop accidentally compared the historical native57 map,
+which legitimately predates297 CMake changes. Corrected summary verifies
+current59 plus the exact frozen88/299-313 historical sets; it does not alter a
+source digest or weaken a runtime assertion. All535 unrelated tracked inputs
+and old failures/UNKNOWN remain preserved.
+
+This scoped local transport component passes; it is not yet integrated into
+a fresh actual controller and does not resolve the remote313 stage-command
+retirement UNKNOWN. Next integrate bounded batches, preserve the original
+phase exception before evidence acquisition, skip evidence download before
+the native calling marker, and use a fresh compiled run/private scope. Review
+all projections/models before one separately gated actual SCM attempt.
+State-write faults and REQ267 recovery/caller/fullMB4 remain pending.

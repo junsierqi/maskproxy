@@ -1278424,6 +1278424,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278475,28 +1278476,30 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 ## Controlled Exploration
 
 - Exploration Needed: yes
-- Exploration Mode: no-fork
-- Trigger:312v2 builds retained-SCM parent/observer; actual namespace/context rundown and deletion still unrun.
+- Exploration Mode: option-comparison
+- Trigger: Original313 pre-MSI timeout then unbounded open_sftp caused208s local coordinator stop.
 - Constraints:
-  - Two privateQA/two docs/worker-controller adaptation; all59-SDK-302-312 fixed; one dedicated neverstarted disabled QAservice/private stage only.
+  - Two private QA files/two docs; all59-313/SDK/evidence fixed, no remote execution.
 - Planned Scope:
-  - Required Now: One genuineMSI retainedcreator/independentliveobserver/nativehost retirement/delete-once/absence/current305 restoration observation.
-  - Deferred: Actual Statewrite fault/concurrency/crash recovery/caller/fullMB4.
-  - What READY Will Cover: Source/models/bootstrap/nativeparse review then one actualexclusive newnamespace attempt; boundedpartial ifanyunknown, no rerun.
+  - Required Now: Bound complete SFTP lifecycle with original owned local child and honest finite retirement receipt.
+  - Deferred: Fresh native binding/controller integration/actual SCM and Statefault/recovery/fullMB4.
+  - What READY Will Cover: Source/local subprocess refusal tests only, no actual remote acceptance.
 - Options Considered:
-  - Embed reviewed312 observer into proven303 worker, acquire own SCM ref before ACK and defer own cleanup until wholeoriginal lifetime.
+  - Channel timeout alone: rejected; installed Paramiko5 subsystem _wait_for_event waits without timeout.
+  - Timer/thread closing shared transport: rejected; timeout callback and worker retirement remain uncertain.
+  - Owned local subprocess per complete batch: chosen; original process object permits finite local retirement without remote process adoption.
 - Decision:
-  - Chosen option: Dedicated actual retainedservice reference prerequisite with explicit original/observer ownership.
-  - Decision reason: Native proof is needed before a protected Statewrite can be made uncertain; source intent is not rundown evidence.
-  - Rejected options: CrossprocessSCM context copy, no-observer creator retention, deletebeforehostEOS, name-only adoption or app-knownclose claim from OSexit.
-  - Unverified items: Retained-SCM host timing, native observer/config/SD and serviceabsence/currentcontext restoration.
+  - Chosen option: Dedicated bounded local SFTP batch subprocess.
+  - Decision reason: Covers connection/channel/subsystem/read-write/close under one independently observed deadline.
+  - Rejected options: Timeout-only after open_sftp, daemon thread, silent exception replacement or remote cleanup by name.
+  - Unverified items: Remote transfer/SCM behavior and native fault handling remain unrun.
   - Decision adequacy:
-    - Alternatives checked: Verify312v2 source/API/model/pinnedbuild,310 actualhost and311 ownership requirements/current305 context.
-    - Why selected path is better under current constraints: Tests one missing lifetime barrier with service only, preserving all store/financial/device behavior.
-    - Not-proven-optimal boundary: Native service reference fixture doesnot establish initializerfault/recovery/productioncaller.
+    - Alternatives checked: Installed Paramiko5 source and official SFTP/channel API; original313 receipts/current305 read-only result.
+    - Why selected path is better under current constraints: Keeps a local ownership boundary even if library negotiation never returns.
+    - Not-proven-optimal boundary: Private acceptance tooling only, not product SSH implementation or remote EOS proof.
 - Verification Plan:
-  - source-only: Namedcontroller/worker observer insertion/ABI/bootstrap hash/exact paths/312images/frozenhistory/limits/nativePSparse/Ruff.
-  - fixture-only: Pure descriptor/config/pointer/lifetime/context/event negatives separately; one actual nativeMSI service-reference rundown/oncecleanup/currentcontext or boundedpartial.
+  - source-only: Check exact remote paths/caps/pinned existing transport/ephemeral credentials/original child receipt/frozen history/Ruff.
+  - fixture-only: Actual local normal/nonzero/hanging child lifecycle plus synthetic schema/cap refusals; no SCM mocks as acceptance.
 - Required User Input: none.
 - Outcome: ready-to-plan
 
@@ -1279867,7 +1279870,11 @@ REQ267 design-only ownership milestone after310 trueMSI host lifetime. Two docs/
 REQ267/TASK311 source-build-only retained SCM reference prerequisite, four privateQA/two docs, allproduct59/SDK/302-311 history unchanged. Derive parent from frozen307: after real original deferredSYSTEM/noThread MSI gate and receiver/helper image binding, exclusively create fixed dedicated disabled neverstarted MaskProxyMsiReference312 service pointing only to pinned helper, set strict actualSYSTEM/Admin serviceSD/unrestrictedSID, inspect exact config-SD-SID/status using original service_installation.cpp. Retain original creator/SCM handles in preexisting heap Call graph through natural MSIhostEOS; never CloseServiceHandle/DeleteService/StartService in DLL, record intentional retention distinct from knownclose. Preserve entire existing five-readcap ABI2/GENERIC_READ/USER ACK/suspended helper/active1-noKill Job/host109ms priorproof only/unknown graph rules; no ProgramFiles/store/DPAPI/VPN writes. Build futureworker observer class: independently OpenSCMConnect/OpenService QUERY_CONFIG|QUERY_STATUS|READ_CONTROL|DELETE while originalcreatorhost live beforeACK, validate bounded native config/SIDtype/SID96byte serviceSD and stoppedPID0, retain own process-local reference across hostEOS. This is QAobserver ref, never initializer originalborrow or name-only authority; no SC_HANDLE/MSIHANDLE transfer. After originalhost/helper/client/wholeJobs/EOF knownretired, compare same observer ref snapshot, ownedDelete once/CloseService once/bounded1060absence/managerClose once; any failed native output/delete/close retains graph with no retries/adoption/oldcleanup. Separate pure bounded service descriptor/config-context/model negatives and build-only native actualMSI0/noServicecalls/knownDLLfree/helper5/client740-or87/package schema/74wire evidence, no local service creation or target. Newbuilder named309 projection/freshrun/packageboundclient includes newparent, observer+models inputs, original service_installation.cpp CMake adapter and frozen311. PinnedMSVC14.36 SDK22621 C++20/W4WX/staticCRT, image262144/frame8192-stream16384/context1MiB/5sec/30sec limits unchanged. Native source aliases/diff reviewed, local descriptor models not claimed actualSCM, source-only ownership/cleanup preconditions and current305 lineage. Docs/roles/partialcheckpoint/commit/push then separatelygated313 trueMSI service-reference observation. No State writefault yet; allREQ267 fault/concurrency/crash recovery/caller/fullMB4 pending.
 
 REQ267 one actual retained-SCM reference prerequisite on authorized30.11/current305 using frozen312v2 images/runaae63873b13f and dedicated MaskProxyMsiReference312. Two privateQA/two docs, controller/generatedworker adaptation only; product59/SDK/302-312/history unchanged. Exact12support inventory/55pins/1MiB/newexclusive namespace, frozen302-v2 wire/helper/client,312parent and boundedobserver source. Embed reviewed observer funcs/class into worker, retain original303 Receiver/295natural-only process profile and realMSI/ACK/Job/pipe/host gates. BeforeACK after nativefivecap admission, worker independently OpenSCMConnect/OpenService0x30005 while originalcreatorhost live; verify exact compiledhelpercommand/disabledLocalSystem/unrestrictedSID/SYSTEM-AdminSD/stoppedPID0, retain own process-local ref. Parent exclusively createdservice and intentionally retains originalcreator+SCM untilhostEOS; no sourceCloseServiceHandle/DeleteService/start/stop. After clientMSI0/knowncallback-UI-intent-package closure/originalSDKJob+EOF and helper-host originalH0/thread0/pipeEOF/stricthelperJobempty/5capclose, observe same heldservice snapshot unchanged, Deleteonce/observerCloseonce/boundednative1060absence/managerCloseonce, then55pins. No SC_HANDLE/MSIHANDLE transfer or name-only authority, no priorfailure reuse/unknowncloseretry/sharedhostkill/rawPID adoption/counterrelaxation. Stage/current305 snapshots/252serviceinventory/original55/privateACL/SID/hostkey/fixednamespace absence equal beforeafter; temporary ownedservice must be absent before finalcontextcheck. Same5sec helper/ACK/absence, nativeworker30sec/RPC20sec/frame8192-stream16384/image262144/context65536/events4096-131072-256 limits. Source projection/workerbootstrap hash consistency/bounded observer policy/currentcontext-model negatives/nativePSparse/Ruff/frozen inputs review before one actual invocation. Any failure retains complete original service/native graph/pins and rawbounded diagnosis; no automaticrerun/delete/adoption/newserver demand. Only dedicated disabledneverstarted QAservice and privateinput/evidence mutations, no ProgramFiles/state/DPAPI/VPN. Record sourceintentional retention/OSretirement distinct from nativeknownclose; actualSCM rundown observation not product fault/recovery. Docs/roles/checkpoint/commit/push then firstState writefault design/build only if prerequisite accepted. FullREQ267/MB4 remainopen.
+
+REQ267 repair evidenced I3131 only: private bounded SFTP batch worker and local ownership tests/two docs. Keep all59-313/SDK/failures exact. Original owned local child covers connect/channel/subsystem/all transfers/close under20s wallclock, stdout-stderr caps, explicit original exit/outputEOF receipt; timeout terminates only owned local child then observes finite5s closure, no daemon thread/savedPID/remote process control. Credentials only ephemeral stdin, pinned hostkey/authorized host via unchanged285 transport, no credential files/args/logs. Exact fresh private stage/run and12 exclusive upload paths or five capped readonly evidence paths; preserve missing-vs-other IO errors. Worker failure cannot authorize cleanup/retry/claim remoteEOS, original phase failure must remain primary. Local actual child normal/nonzero/blocked completion and payload/path/limits negatives; synthetic worker timings are fixture-only not SCM/MSI proof. No remote connection/nativebuild/MSI/service/State/VPN action in314; separately fresh binding and controller integration required.
 ## Implementation Plan
+
+
 
 
 
@@ -1340795,3 +1340802,29 @@ Done Criteria:
 Planned Verification:
 - source-only: Namedcontroller/generatedworker/observer/312images/bootstrap/exactpaths/frozen59-312/limits.
 - fixture-only: Purepolicy/event/context negatives separately; actualtrueMSI creator-observer-host/wholeJobs/onceSvcdelete/nativeabsence/55pins/current305 or boundedpartial.
+
+
+### TASK-314: Bound SFTP batch ownership and failure evidence
+Covers: REQ-267
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task314_bounded_sftp.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task314_sftp_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ267 repair evidenced I3131 only: private bounded SFTP batch worker and local ownership tests/two docs. Keep all59-313/SDK/failures exact. Original owned local child covers connect/channel/subsystem/all transfers/close under20s wallclock, stdout-stderr caps, explicit original exit/outputEOF receipt; timeout terminates only owned local child then observes finite5s closure, no daemon thread/savedPID/remote process control. Credentials only ephemeral stdin, pinned hostkey/authorized host via unchanged285 transport, no credential files/args/logs. Exact fresh private stage/run and12 exclusive upload paths or five capped readonly evidence paths; preserve missing-vs-other IO errors. Worker failure cannot authorize cleanup/retry/claim remoteEOS, original phase failure must remain primary. Local actual child normal/nonzero/blocked completion and payload/path/limits negatives; synthetic worker timings are fixture-only not SCM/MSI proof. No remote connection/nativebuild/MSI/service/State/VPN action in314; separately fresh binding and controller integration required.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify source qa_task313_scm_lifetime.py download/client.open_sftp and qa_task285_new_windows_context.py connect pinned authorized transport; inspect original313 receipts.
+- Assumption Handling: Verify channel timeout doesnot bound subsystem handshake; local childEOS doesnot prove remoteEOS.
+- Scope Boundary: Verify two privateQA/two docs only, all59-313 exact and no remote/MSI/service/nativebuild.
+- Real Path / Mock Policy: source-only: Verify worker schemas/process ownership; fixture-only: actual local child timeout/refusal tests, no synthetic SCM acceptance.
+- Regression Surface: Test original child normal/nonzero/blocked behavior, exact paths/size limits/missing error policy/secret hygiene/Ruff.
+- Security/Safety Notes: Verify credentials only ephemeral stdin, originalchild object termination only, no arbitraryremote paths or delete/retry/name adoption.
+- Shortcut Risk Check: Verify failed transfer retains remote scope and originalprimary exception, no missingerror masking or localEOS as remoteEOS.
+- Reviewer Must Verify: Same-agent review Implementation Quality Contract. Obvious better alternative to orphan threads is whole local subprocess lifetime ownership with finite receipt.
+Done Criteria:
+- Local source/ownership regressions/frozen history checks pass or bounded failure recorded; focused docs/roles/checkpoint/commit/push, no remote claim.
+Planned Verification:
+- source-only: Exact worker authority/path/caps/pinnedtransport/credentials/process retirement/frozen59-313/Ruff.
+- fixture-only: Original local children complete normal/nonzero/blocked with observed exit/outputEOF; schema/cap refusals and no remote execution.

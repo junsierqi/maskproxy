@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 bounded SSH failure evidence before actual retained SCM proof
-- Next gate: Local checks pass; actual stage timeout before MSI and unknown remote command retirement recorded
+- Current focus: MB4 REQ267 integrate bounded evidence and fresh retained SCM acceptance
+- Next gate: Scoped local SFTP ownership component accepted; remote integration and SCM proof pending
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-313 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. TwoprivateQA/two docs/frozen312v2runaae63873b13f/compiledserviceMaskProxyMsiReference312/305current context. Namedworker observer insertion beforeACK/liveoriginalcreator, originalclient-helper-host/strictJobs then sameheldservice reference/deleteonce/closeonce/native1060absence/55pins/current305 restore. Bootstrap hashes must bind changedrunner, exact12paths/74-62-context-event models/nativeparse/Ruff beforeoneactual. Unknownservice/nativegraph retained/no retries/adoption/hostkill/storewrite or appknownclose fromOSexit; all59-312-SDK fixed/fullREQ267 open. | REQ-267 |
-| Implementer | Implemented TASK-313 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1452-20261218120143 PRE_EDIT_OK_ID continuous-hardening-preedit-r1452-20261218120320. Two privateQA/two docs/serviceobserver namedworker insertion/live-beforeACK/originallifetime-before-delete/onceclose-absence-beforepins/bootstrap newhash/exact12paths/frozen312v2. Local74-19-87-62-35 checks pass. Actual21080 fails stage before upload/calling/MSI/service; unboundedfailureSFTP diagnosed, originalownedlocalchild stopped after208s/outputEOF. Readonly20368exit0 confirms55/current305; remote stage retirementUNKNOWN preserved, all59-312 exact/fullREQ267 open. | REQ-267 |
-| Validator | Validated command/path TASK-313 REQ-267 source-only: build/task313-plan/pre-target-review.json exactsource/312v2 images/generatedworker/bootstrap/exact12paths/frozen59-312. fixture-only: original21296-8224-4548-34336exit0EOF Ruff/nativePSparse/74wire19audit87context62SCMpolicy35event refusals. Actual21080preflight0/stageexitNULL-channelclosed/no callingmarker-upload-MSI-service, stuckopen_sftp boundeddiagnosis208s then only originallocalchild SIGTERM/outputEOF. Readonly first560exit1/free-space equality bug preserved, corrected20368exit0/empty stderr/guardRPC0closed3.699/currentRPC0closed5.463/all55/full305 beforeafter equal. Remote stage command retirementUNKNOWN and privatecontents retained. No native SCM acceptance or Statefault/fullMB4. | REQ-267 |
-| Reviewer | Reviewed TASK-313 REQ-267 Implementation Quality Contract in same-agent review. Source pattern keeps originalnativeMSI/ACK/Job/caps/55pins limits; observer is separate process-local QAref not replacementborrow. Obvious better alternative to retrying failedbinding or unsafeStatefault is bound transport setup/failure acquisition first. Runtime failed beforeMSI; coordinator localstop not remoteEOS/knownclose. Independent305/55 diagnostics prove protectedcontext only, not partialstage retirement. Failedwhole-response comparison free-space correction preserved. No name-only cleanup/remotePID action/counterrelaxation/newserver demand. Approve partial checkpoint only; all59-312/failures unchanged and SCM rundown/fault-recovery/caller/fullMB4 open. | REQ-267 |
+| Planner | Planned TASK-314 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after I3131. Verify original313 download open_sftp and285 pinnedtransport against installedParamiko5 subsystem unbounded event and officialAPI. Originalowned localbatch subprocess covers20s completebatch plus5s retirement, exactpath-caps/EOF/credentialsstdin. Two privateQA/two docs/frozen59-313; actual localnormal-nonzero-blocked and synthetic schema tests only, no remoteSCM-MSI-nativebuild-Statewrites or failedrunreuse. Fresh binding/controller integration then actualSCM remainsnext. | REQ-267 |
+| Implementer | Implemented TASK-314 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1456-20261218122227 PRE_EDIT_OK_ID continuous-hardening-preedit-r1456-20261218122255. Two privateQA/two docs/wholeSFTP localchild20s plus5s retirement/3originalnon-daemon IOthreads/blockedinput coverage/strict12paths-fivecaps/ENOENT-only missing/authstdin/pinned285/primaryfailure separated from onceclose errors. Final3checks0EOF/six actuallocalchildren allretired/30schema4deadline-overwrite refusals/Ruff pass. Current59/frozen88/history299-313 unchanged, historical57 summaryselection mistake correctedwithout sourcechanges. No remoteSSH/MSI/SCM/build/fullREQ267 claim. | REQ-267 |
+| Validator | Validated command/path TASK-314 REQ-267 source-only: qa_task314_bounded_sftp.py exact12 priorcontroller paths/5evidence caps/pinned285 transport/authstdin/20s wholebatch/5s originalchild-pipethread closure/primary and close failure distinction/ENOENT-only missing/frozen59-313. fixture-only: build/task314-plan/review.json coordinators2260-14540-16660exit0EOF/Ruff-format/30schema4deadline-overwrite refusals; originalchildren3280exit0/11780exit7/10748blockedbefore1MiBinput and12800blockedafterinput timeout1s/37480stdoutcap8332stderrcap refuse, alloriginalprocesses and3threads retired/inputclose/EOF, RETAINED empty. No actualSSH-SCM-MSI, localEOS never remoteEOS, no frozeninput rewrite. | REQ-267 |
+| Reviewer | Reviewed TASK-314 REQ-267 Implementation Quality Contract in same-agent review. Source pattern originalPopen+explicit three non-daemon IOthreads bounds credentialsstdin too, no library negotiation daemon. Obvious better alternative to sharedtransport timer/channeltimeout-only is whole originalchild boundary with finite retirement and retainedunknown graph. Exact12 exclusivepaths/fivecaps/ENOENT-only missing/primaryerror-class and oncecloseerrors avoid silentauth or failuremasking; no remotePIDcontrol/namecleanup/failedrunreuse. Local actualblockedinput demonstrates previoushang containment ratherthan fakeSCM acceptance. All59-313/535otherpaths unchanged; summaryhistorical57 selection correctedhonestly. Approve scopedlocalcomponent, controllerintegration/freshbuild/remoteSCM and fullREQ267 remainunverified. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -29658,5 +29658,139 @@ the local transport repair. No additional server is needed for that work.
 ### 2026-12-18T12:19:46+00:00 - checkpoint
 
 - Detail: TASK313 partial before MSI execution: Retained-SCM controller and independent event refusals; bounded diagnosis of pre-MSI stage timeout and unbounded failure download; verified: source-only: namedworker/bootstrap/exact12paths/frozen312v2/all59-312. fixture-only:74wire19audit87context62SCMpolicy35events/Ruff/nativePSparse. Actualstage UNKNOWN beforeMSI; originallocal21080 stopped after208s/outputEOF. Readonly20368exit0/2RPC0closed/all55/full305 equal; remote stage retirementUNKNOWN.; gate: partial
+- Covers: REQ-267
+
+### 2026-12-18T12:22:01+00:00 - record-D
+
+- Detail: D-314-1: REQ267 repair evidenced I3131 only: private bounded SFTP batch worker and local ownership tests/two docs. Keep all59-313/SDK/failures exact. Original owned local child covers connect/channel/subsystem/all transfers/close under20s wallclock, stdout-stderr caps, explicit original exit/outputEOF receipt; timeout terminates only owned local child then observes finite5s closure, no daemon thread/savedPID/remote process control. Credentials only ephemeral stdin, pinned hostkey/authorized host via unchanged285 transport, no credential files/args/logs. Exact fresh private stage/run and12 exclusive upload paths or five capped readonly evidence paths; preserve missing-vs-other IO errors. Worker failure cannot authorize cleanup/retry/claim remoteEOS, original phase failure must remain primary. Local actual child normal/nonzero/blocked completion and payload/path/limits negatives; synthetic worker timings are fixture-only not SCM/MSI proof. No remote connection/nativebuild/MSI/service/State/VPN action in314; separately fresh binding and controller integration required.
+- Covers: REQ-267
+
+### 2026-12-18T12:22:06+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T12:22:24+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T12:22:25+00:00 - role-planner
+
+- Detail: Planned TASK-314 REQ-267 requirements/acceptance matrix and Implementation Quality Contract after I3131. Verify original313 download open_sftp and285 pinnedtransport against installedParamiko5 subsystem unbounded event and officialAPI. Originalowned localbatch subprocess covers20s completebatch plus5s retirement, exactpath-caps/EOF/credentialsstdin. Two privateQA/two docs/frozen59-313; actual localnormal-nonzero-blocked and synthetic schema tests only, no remoteSCM-MSI-nativebuild-Statewrites or failedrunreuse. Fresh binding/controller integration then actualSCM remainsnext.
+- Covers: REQ-267
+
+### 2026-12-18T12:22:27+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1456-20261218122227
+
+### 2026-12-18T12:22:29+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-314; ready_output=continuous-hardening-r1456-20261218122227
+
+### 2026-12-18T12:22:53+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1456-20261218122253 for TASK-314
+
+### 2026-12-18T12:22:54+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1456-20261218122254: agent owns TASK-314
+
+### 2026-12-18T12:22:56+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1456-20261218122255 for TASK-314
+
+### 2026-12-18T12:28:10+00:00 - record-D
+
+- Detail: D-314-2: ## TASK314 bounded local SFTP batch ownership
+
+The private QA helper isolates the entire pinned285 SSH/SFTP lifecycle in one
+original local Python child: connection, subsystem negotiation, complete batch,
+and close. It is not a product API or a remote-process cleanup mechanism.
+Installed Paramiko5 source shows subsystem _wait_for_event uses an unbounded
+event wait; setting the SFTP socket timeout after open_sftp cannot bound that
+earlier operation. The official [SFTP API](https://docs.paramiko.org/en/stable/api/sftp.html)
+also exposes channel-based setup separately from later socket operations.
+
+The parent retains its original Popen object and three non-daemon pipe-thread
+objects. Input writing is included in the20s wall-clock budget, so a child that
+never reads a large stdin cannot block the coordinator. Output is drained under
+262144/8192-byte caps. On timeout/overflow/IO refusal only the original local
+child is terminated, followed by at most5s shared process/thread retirement
+observation. A receipt records original exit, EOF, input closure, overflow,
+timing and unknown ownership; incomplete owners stay referenced without retries.
+No daemon negotiation thread, saved-PID adoption or remote kill is used.
+
+Only the existing authorized host/account/pinned key transport and explicit
+local Python are allowed. Credentials pass through ephemeral stdin only, never
+arguments or a request file. Exception boundaries emit class names rather than
+credential-bearing exception text. Upload requests require the same exact12
+deployed paths/compiled12hex run/1MiB batch and exclusive create. Evidence mode
+is five fixed read-only paths with original caps. Only native ENOENT is a missing
+file; permissions/transport errors remain failures. Worker operations retain
+their primary failure separately from once-only close errors. Local retirement
+always records remote retirement unverified and grants no remote cleanup.
+
+Final original check coordinators2260/14540/16660 exit0/outputEOF. Ruff/format
+pass;30 independent schema/path/base64/size refusals, four invalid deadlines and
+receipt-overwrite refusal pass. Six real original local children are observed:
+3280 normal0,11780 explicit7,10748 input-blocked and12800 post-input-blocked
+terminated at about1s,37480 stdout-cap refused and8332 stderr-cap refused.
+Every original process and all three pipe threads retire, with input closed
+and both EOFs. The input-blocked case actually writes1MiB to a child that never
+reads, not a synthetic socket timeout. Prior exploratory six-child receipts
+also remain preserved. No actual SSH connection, service, MSI or native build
+occurs in these tests, and no mock SCM result is treated as acceptance.
+
+An initial summary loop accidentally compared the historical native57 map,
+which legitimately predates297 CMake changes. Corrected summary verifies
+current59 plus the exact frozen88/299-313 historical sets; it does not alter a
+source digest or weaken a runtime assertion. All535 unrelated tracked inputs
+and old failures/UNKNOWN remain preserved.
+
+This scoped local transport component passes; it is not yet integrated into
+a fresh actual controller and does not resolve the remote313 stage-command
+retirement UNKNOWN. Next integrate bounded batches, preserve the original
+phase exception before evidence acquisition, skip evidence download before
+the native calling marker, and use a fresh compiled run/private scope. Review
+all projections/models before one separately gated actual SCM attempt.
+State-write faults and REQ267 recovery/caller/fullMB4 remain pending.
+- Covers: REQ-267
+
+### 2026-12-18T12:28:11+00:00 - role-implementer
+
+- Detail: Implemented TASK-314 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1456-20261218122227 PRE_EDIT_OK_ID continuous-hardening-preedit-r1456-20261218122255. Two privateQA/two docs/wholeSFTP localchild20s plus5s retirement/3originalnon-daemon IOthreads/blockedinput coverage/strict12paths-fivecaps/ENOENT-only missing/authstdin/pinned285/primaryfailure separated from onceclose errors. Final3checks0EOF/six actuallocalchildren allretired/30schema4deadline-overwrite refusals/Ruff pass. Current59/frozen88/history299-313 unchanged, historical57 summaryselection mistake correctedwithout sourcechanges. No remoteSSH/MSI/SCM/build/fullREQ267 claim.
+- Covers: REQ-267
+
+### 2026-12-18T12:28:12+00:00 - role-validator
+
+- Detail: Validated command/path TASK-314 REQ-267 source-only: qa_task314_bounded_sftp.py exact12 priorcontroller paths/5evidence caps/pinned285 transport/authstdin/20s wholebatch/5s originalchild-pipethread closure/primary and close failure distinction/ENOENT-only missing/frozen59-313. fixture-only: build/task314-plan/review.json coordinators2260-14540-16660exit0EOF/Ruff-format/30schema4deadline-overwrite refusals; originalchildren3280exit0/11780exit7/10748blockedbefore1MiBinput and12800blockedafterinput timeout1s/37480stdoutcap8332stderrcap refuse, alloriginalprocesses and3threads retired/inputclose/EOF, RETAINED empty. No actualSSH-SCM-MSI, localEOS never remoteEOS, no frozeninput rewrite.
+- Covers: REQ-267
+
+### 2026-12-18T12:28:13+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-314 REQ-267 Implementation Quality Contract in same-agent review. Source pattern originalPopen+explicit three non-daemon IOthreads bounds credentialsstdin too, no library negotiation daemon. Obvious better alternative to sharedtransport timer/channeltimeout-only is whole originalchild boundary with finite retirement and retainedunknown graph. Exact12 exclusivepaths/fivecaps/ENOENT-only missing/primaryerror-class and oncecloseerrors avoid silentauth or failuremasking; no remotePIDcontrol/namecleanup/failedrunreuse. Local actualblockedinput demonstrates previoushang containment ratherthan fakeSCM acceptance. All59-313/535otherpaths unchanged; summaryhistorical57 selection correctedhonestly. Approve scopedlocalcomponent, controllerintegration/freshbuild/remoteSCM and fullREQ267 remainunverified.
+- Covers: REQ-267
+
+## TASK314 bounded local SFTP batch component accepted (gate: pass)
+
+- Timestamp: 2026-12-18T12:28:14+00:00
+- Delivered: Private bounded original-child SFTP batch ownership with strict request authority and honest local retirement receipts
+- Verified: source-only: whole20s batch plus5s originalprocess-pipethread retirement/authstdin/pinnedtransport/exact12paths-fivecaps/ENOENT-only missing/frozen59-313. fixture-only:3checks0EOF/Ruff/30schema4deadline-overwrite refusals and6actual localchild graphs retired, including1MiBblockedstdin. No actualSSH-SCM-MSI.
+- Next: Commit/push314 then integrate bounded batch helper into a new controller preserving313 failure source. Capture original phase error class/trace/timing before any failureevidence, skip SFTP evidence before nativecalling marker; use fresh frozen native binding/private scope and exact12mapping/current305. Source/model/nativeparse review before one actual retainedSCM observation. Oldaae63873b13f stage command EOSUNKNOWN preserved; no reuse/remotecleanup/nameadoption/Statefault until actualSCM prerequisite accepted. FullREQ267/MB4 open.
+- Covers: REQ-267
+
+### Verification - TASK314 bounded local SFTP batch component accepted (gate: pass)
+
+- Timestamp: 2026-12-18T12:28:14+00:00
+- Verified: source-only: whole20s batch plus5s originalprocess-pipethread retirement/authstdin/pinnedtransport/exact12paths-fivecaps/ENOENT-only missing/frozen59-313. fixture-only:3checks0EOF/Ruff/30schema4deadline-overwrite refusals and6actual localchild graphs retired, including1MiBblockedstdin. No actualSSH-SCM-MSI.
+- Covers: REQ-267
+
+### 2026-12-18T12:28:14+00:00 - checkpoint
+
+- Detail: TASK314 bounded local SFTP batch component accepted: Private bounded original-child SFTP batch ownership with strict request authority and honest local retirement receipts; verified: source-only: whole20s batch plus5s originalprocess-pipethread retirement/authstdin/pinnedtransport/exact12paths-fivecaps/ENOENT-only missing/frozen59-313. fixture-only:3checks0EOF/Ruff/30schema4deadline-overwrite refusals and6actual localchild graphs retired, including1MiBblockedstdin. No actualSSH-SCM-MSI.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T12:29:29+00:00 - record-D
+
+- Detail: D-314-3: Prestage secrets scan correctly refused a synthetic run label sharing a password-shaped prefix. Replace fixture label only with ad12bc34ef56; no actual secret in source. Supervisor-worker bytes and six originalchild lifecycle evidence unchanged; Ruff and formatcheck pass. Preserve previous review hash and update final model source commitment; resume exact staging after existing314 checkpoint without duplicate append/close.
 - Covers: REQ-267
 
