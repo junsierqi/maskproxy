@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T06:21:16+00:00",
+  "updated_at_utc": "2026-12-18T07:47:03+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1388-20261218055635",
-  "exploration_output_plan_revision": 1388,
-  "exploration_output_at_utc": "2026-12-18T05:56:35+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1391-20261218063915",
+  "exploration_output_plan_revision": 1391,
+  "exploration_output_at_utc": "2026-12-18T06:39:15+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1388-20261218055635",
-  "ready_task_output_plan_revision": 1388,
-  "ready_task_output_at_utc": "2026-12-18T05:56:35+00:00",
-  "current_focus": "Existing MB4 actual scheduled SYSTEM MSI initializer acceptance coordinator",
-  "next_gate": "Build-only source fixture accepted; real MSI/production caller/fullMB4 unverified",
+  "ready_task_output_id": "continuous-hardening-r1391-20261218063915",
+  "ready_task_output_plan_revision": 1391,
+  "ready_task_output_at_utc": "2026-12-18T06:39:15+00:00",
+  "current_focus": "Existing MB4 strict native LF emitter correction and fresh realMSI acceptance",
+  "next_gate": "Partial recorded failure: native component good but worker framing/pin close incomplete; full execution not accepted",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3537,6 +3537,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK295 partial actual native MSI and CRT framing failure preserved",
+      "timestamp_utc": "2026-12-18T07:47:02+00:00",
+      "event_sequence": 5057,
+      "delivered": "Actual native SYS initializer/collision/readback/knownownedcleanup and natural originalJob evidence; strict LF worker catches CRT CRLF, exact failed coordinator/pin state, real old-main no-install reproduction and independent postbaseline",
+      "verified": "source-only: exact57/294DLL16/source7/runtime34/QA jobspans/nativeformat-lint-PSparse/source-worker/21eventmutants. fixture-only:529compiledvectors493negative36positive incl32opaque/4reader/104frame/7unitguard; actualnativeMsi0threephases/componentcleanup/two originalJobflags0-raw48totalknown2active0terminated0-member0-knownclose; originalworker/local1closed/pins0explicit FAIL on CRLF, not accepted. Failurepost0 and separate readonly285post0closed55guards-outsideequal, realoldmain localran0CRLF repro.",
+      "next": "Commit/push295partial failure, then plan new scope to fix native emitter stdoutbinary BEFORE any action, preserve strictLF and all old294/295 exactsource/images/rawproof/current57/source7/oldUNKNOWN. Add real old-main fails/new-main passes no-install diagnostic frame regression so CRT is actually exercised, then new exclusive privatecohort on SAME authorized30.11 host with exact frozenpackage and originalknownclean fixednamespace. Original b005stage/pin-close uncertainty remainsprotected; never rerun/clean/adopt it or kill sharedMSIhosts. Full normal execution/pinclose still needed, plus originalREQ267 write-close uncertainty/recovery and productioncaller/activation/IPC/CLI/VPN/fullMB4 pending.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5405,8 +5417,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1388,
-  "event_sequence": 5045,
+  "plan_revision": 1391,
+  "event_sequence": 5058,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9503,6 +9515,16 @@
           "REQ-267"
         ],
         "plan_revision": 1388
+      },
+      {
+        "timestamp_utc": "2026-12-18T06:39:13+00:00",
+        "event_sequence": 5047,
+        "role": "planner",
+        "evidence": "Planned TASK-295 REQ-267 requirements/acceptance matrix/Implementation Quality Contract: eleven private QA/two docs, direct enabled-admin pinned MSI client into actual294 deferredSYSTEM gate, pure bounded960byte native decoder matched to independentPython, explicit source7-derived QA no-kill/natural-only Job profile using real OS flags/accounting. Current57/16CPP/294 package unchanged, no irrelevant legacy store rerun/product SDK activation, one fresh target attempt after source/build/model checks, original callback/resource/SCM/client/job/pin/baseline observations or preservedbounded failure; fault/recovery/caller/fullMB4 remain pending.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1391
       }
     ],
     "implementer": [
@@ -12698,6 +12720,16 @@
           "REQ-267"
         ],
         "plan_revision": 1388
+      },
+      {
+        "timestamp_utc": "2026-12-18T07:47:00+00:00",
+        "event_sequence": 5054,
+        "role": "implementer",
+        "evidence": "Implemented TASK-295 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1391-20261218063915 PRE_EDIT_OK_ID continuous-hardening-preedit-r1391-20261218064034. Eleven private QA/two docs, small ordinaryadmin pinnedMSI client and pure960phase byte checks, actualsource7 QA no-kill/natural-only profile with five exactallowedspans/current57/294DLL16 unchanged. Compiledpurepredicate529/source-worker/event models plus one actual b005scope. NativeMsi0/component cleanup and two natural originalJobs known, but realCRTCRLF violates strictLF and worker/local1closed/pins0explicit. Exact failure/rawnative/localold-main no-install reproduction and readonlypost baseline preserved; no product bug fabricated, no sharedhost kill/namespaceoldprivate cleanup or false fullacceptance. New emitterfix scope next.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1391
       }
     ],
     "validator": [
@@ -15682,6 +15714,16 @@
           "REQ-267"
         ],
         "plan_revision": 1388
+      },
+      {
+        "timestamp_utc": "2026-12-18T07:47:01+00:00",
+        "event_sequence": 5055,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-295 REQ-267 source-only: native57/source7/runtime34/294DLL16 unchanged, no nativeSD APIs on wire, five exactQA job spans/noTerm, nativeformat/Ruff/PSparser/generatedworker4models/21eventmutants. fixture-only: pinnedbuild0(after preservedW4WX unsignedwarningfailure),529compiledvectors493refusal36positive incl32opaque/4reader negatives/104frame mutants/7unitJobguard negatives. Actual b005originalclient0 EOF/headerRootH PID-birth/three realMsi phases/unknownQAproductbeforeafter/UIpackageSIDclose and strict componentfacts/SD/nativeownedcleanup match; two originalJobs flags0/raw48totalknown2active0terminated0/member0/naturalclose/held54pins. StrictLF rejects6064CRTCRLF; originalworker/local1closed/pins0explicit FAIL preserved, no accepted audit. Separate real old-main localnoInstall repro and failurepost0+readonly285post0/closed55guards-outsideequal bound diagnosis. No backgroundtests remain unobserved; no fullREQ267/MB4/caller/fault/recovery acceptance.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1391
       }
     ],
     "reviewer": [
@@ -18656,6 +18698,16 @@
           "REQ-267"
         ],
         "plan_revision": 1388
+      },
+      {
+        "timestamp_utc": "2026-12-18T07:47:02+00:00",
+        "event_sequence": 5056,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-295 REQ-267 Implementation Quality Contract in same-agent review. Obvious better alternative to relaxing decoder/normalizing failed proof is correcting native emitter binary mode and adding actual native no-install emission regression; originalfailure staysfailed. Direct admin client genuinely usesSYSdeferred gate, unboundedserializedSD never reachesNativeAPI, no-kill profile uses real flags/accounting and preserves originalSDK outsideJob spans. Native Msi0/fullcomponentdata-knowncleanup/RootH birth/two originalJobs naturalclose and baseline are real partial evidence; worker/local1/pins0explicit prevents wholeacceptance. Originalfixeddata/service/image graph retiredbeforeMsi0 and absence/55outsideequal allow newexclusive scope on samehost, oldprivateb005 remainsprotected/notreused orcleaned. No PID0/name-as-retirement or userSID-asphysicalproof, no sharedMSIhost ownership/killing, no inventedproduct requirement. All limits/57/294/source7 unchanged. Approve only partial recordedfailure checkpoint, fixemitter/freshscope then outstandingfault/recovery/caller/MB4.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1391
       }
     ],
     "closer": []
@@ -18663,22 +18715,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5035,
+  "exploration_output_event_sequence": 5048,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5036,
+  "ready_task_output_event_sequence": 5049,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1328-20261217084627",
-      "timestamp_utc": "2026-12-17T08:46:27+00:00",
-      "plan_revision": 1328,
-      "event_sequence": 4776,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-276"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1331-20261217085430",
       "timestamp_utc": "2026-12-17T08:54:30+00:00",
@@ -18887,15 +18928,26 @@
         "TASK-294"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1391-20261218063915",
+      "timestamp_utc": "2026-12-18T06:39:15+00:00",
+      "plan_revision": 1391,
+      "event_sequence": 5049,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-295"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-294",
-  "current_task_entered_at_utc": "2026-12-18T05:56:37+00:00",
-  "current_task_event_sequence": 5037,
-  "current_task_ready_output_id": "continuous-hardening-r1388-20261218055635",
+  "current_task_id": "TASK-295",
+  "current_task_entered_at_utc": "2026-12-18T06:39:17+00:00",
+  "current_task_event_sequence": 5050,
+  "current_task_ready_output_id": "continuous-hardening-r1391-20261218063915",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T06:21:16+00:00",
-  "current_task_closure_event_sequence": 5045,
+  "current_task_closed_at_utc": "2026-12-18T07:47:03+00:00",
+  "current_task_closure_event_sequence": 5058,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21876,27 +21928,42 @@
       "event_sequence": 5045,
       "entry_event_sequence": 5037,
       "ready_task_output_id": "continuous-hardening-r1388-20261218055635"
+    },
+    {
+      "task_id": "TASK-295",
+      "status": "partial",
+      "reason": "checkpoint TASK295 partial actual native MSI and CRT framing failure preserved: Actual native SYS initializer/collision/readback/knownownedcleanup and natural originalJob evidence; strict LF worker catches CRT CRLF, exact failed coordinator/pin state, real old-main no-install reproduction and independent postbaseline",
+      "next": "Commit/push295partial failure, then plan new scope to fix native emitter stdoutbinary BEFORE any action, preserve strictLF and all old294/295 exactsource/images/rawproof/current57/source7/oldUNKNOWN. Add real old-main fails/new-main passes no-install diagnostic frame regression so CRT is actually exercised, then new exclusive privatecohort on SAME authorized30.11 host with exact frozenpackage and originalknownclean fixednamespace. Original b005stage/pin-close uncertainty remainsprotected; never rerun/clean/adopt it or kill sharedMSIhosts. Full normal execution/pinclose still needed, plus originalREQ267 write-close uncertainty/recovery and productioncaller/activation/IPC/CLI/VPN/fullMB4 pending.",
+      "timestamp_utc": "2026-12-18T07:47:03+00:00",
+      "event_sequence": 5058,
+      "entry_event_sequence": 5050,
+      "ready_task_output_id": "continuous-hardening-r1391-20261218063915"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1388-20261218055717",
-  "pre_edit_plan_revision": 1388,
-  "pre_edit_at_utc": "2026-12-18T05:57:17+00:00",
-  "pre_edit_event_sequence": 5040,
-  "pre_edit_task_id": "TASK-294",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1391-20261218064034",
+  "pre_edit_plan_revision": 1391,
+  "pre_edit_at_utc": "2026-12-18T06:40:34+00:00",
+  "pre_edit_event_sequence": 5053,
+  "pre_edit_task_id": "TASK-295",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/task294-msi-wire.hpp",
-    ".idea-to-code/continuous-hardening/artifacts/task294-msi-probe.cpp",
-    ".idea-to-code/continuous-hardening/artifacts/task294-msi-package.py",
-    ".idea-to-code/continuous-hardening/artifacts/task294-native-cmake.txt",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_msi.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task294_initializer_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/task295-msi-client.hpp",
+    ".idea-to-code/continuous-hardening/artifacts/task295-msi-client.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task295-msi-main.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task295-phase-model.cpp",
+    ".idea-to-code/continuous-hardening/artifacts/task295-native-cmake.txt",
+    ".idea-to-code/continuous-hardening/artifacts/task295-qa-msi-process.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_build.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_codec.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task295_system_initializer.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task295_system_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1388-20261218055635",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1388-20261218055635",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1391-20261218063915",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1391-20261218063915",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -31761,6 +31828,32 @@
       "plan_revision": 1388,
       "event_sequence": 5040,
       "at_utc": "2026-12-18T05:57:17+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1391-20261218064034",
+      "task_id": "TASK-295",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task295-msi-client.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task295-msi-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task295-msi-main.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task295-phase-model.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task295-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task295-qa-msi-process.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_codec.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_models.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_system_initializer.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_system_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1391-20261218063915",
+      "exploration_output_id": "continuous-hardening-explore-r1391-20261218063915",
+      "visible_output_id": "continuous-hardening-visible-r1391-20261218064031",
+      "plan_revision": 1391,
+      "event_sequence": 5053,
+      "at_utc": "2026-12-18T06:40:34+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -41145,6 +41238,31 @@
       "exploration_output_id": "continuous-hardening-explore-r1388-20261218055635",
       "event_sequence": 5039,
       "acquired_at_utc": "2026-12-18T05:57:16+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1391-20261218064032",
+      "owner": "agent",
+      "task_id": "TASK-295",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/task295-msi-client.hpp",
+        ".idea-to-code/continuous-hardening/artifacts/task295-msi-client.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task295-msi-main.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task295-phase-model.cpp",
+        ".idea-to-code/continuous-hardening/artifacts/task295-native-cmake.txt",
+        ".idea-to-code/continuous-hardening/artifacts/task295-qa-msi-process.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_build.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_codec.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_initializer_models.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_system_initializer.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task295_system_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1391,
+      "ready_task_output_id": "continuous-hardening-r1391-20261218063915",
+      "exploration_output_id": "continuous-hardening-explore-r1391-20261218063915",
+      "event_sequence": 5052,
+      "acquired_at_utc": "2026-12-18T06:40:32+00:00"
     }
   ],
   "delegation_records": [
@@ -44318,7 +44436,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1388-20261218055715",
+  "visible_output_id": "continuous-hardening-visible-r1391-20261218064031",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -49051,6 +49169,20 @@
       "at_utc": "2026-12-18T05:57:15+00:00",
       "assistant_body_sha256": "a1c91d75cc8261c9dc85d16f05ff898c06d0641b6e958a53f857b3c6801f3f80",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1391-20261218064031",
+      "task_id": "TASK-295",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1391-20261218063915",
+      "exploration_output_id": "continuous-hardening-explore-r1391-20261218063915",
+      "plan_revision": 1391,
+      "event_sequence": 5051,
+      "at_utc": "2026-12-18T06:40:31+00:00",
+      "assistant_body_sha256": "5d1159deb71eb0562f977ed18a5b3b99d7d3cf6bf8d419ff49bd43babc0b4ffc",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -49358,9 +49490,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T05:56:32+00:00",
-  "master_backlog_plan_revision": 1388,
-  "master_backlog_event_sequence": 5033,
+  "master_backlog_synced_at_utc": "2026-12-18T06:39:12+00:00",
+  "master_backlog_plan_revision": 1391,
+  "master_backlog_event_sequence": 5046,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -53575,6 +53707,39 @@
         "REQ-267"
       ],
       "plan_revision": 1388
+    },
+    {
+      "timestamp_utc": "2026-12-18T06:39:07+00:00",
+      "id": "D-295-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Existing REQ267/MB4 actual normal initializer acceptance, not a new feature/requirement. Build a small isolated ordinary-admin native MSI client around frozen294 DLL/package (194560/217088, current57/16CPP/reference32 immutable). Reuse240 original synchronous externalUI callback/package digest/pin/product-state/restore ownership; real per-machine NoImpersonate deferred CA must itself prove SYSTEM/noThread and original disabledSCM/image before actual initialization; admin client does not pretend to be SYSTEM. Client refuses non-elevated admin rather than request RunAs/UAC; no public productinit. Do not rerun unrelated legacy isolated-store/image/runtime graph merely to launch MSI. Native callback parses exact960byte hex phases/40DWORD+commitment+IDs+SD through bounded pure byte decoding, no Win32 SD/SID calls on serialized input; compare to independently OS-derived fixed-service SID and source294 expectations. Full records remain privately compared in CA; opaque commitment not authentication/no nonce logs. Client checks exact package/hash/QA_GUID stateUnknown before/after, three causal synchronous action records/MSI0/callback+UI+package+SID allocation knownclose, outputs bounded exactproof with current runID/PID/birth and package/DLL digests. Native predicate local vectors must match independent294 Python decoder; use pure local stdin model executable, no installation locally. Current57 and original7 approvedSDK inputs stay byteexact. Add explicit QA-only derivative of the frozen process source: Job flags0 before process resume, no TerminateJobObject call, drain/close only after real original group accounting total==known/active0/terminated0/no pending members. Preserve original API/accounting/identity behavior outside these named Job policy spans, no fake WinAPI results. Never kill or claim shared Windows Installer services/CA hosts. This is a QA execution profile, not product SDK/client acceptance. Target worker uses approved285 runtime34 and source7 plus this explicit derivative; all own input pins retained until original sc.exe and client jobs naturally retired, independent raw48 accounting/membership and actual no-kill Job flags verified. On any uncertainty skip close/cleanup/retry, retain original graph/pins and record boundedUNKNOWN; no savedPID adoption. Exact pre/post55guards/outside baseline, fixedMaskProxy/Owner/newCAservice absent and source package immutability; one fresh authorized10.20.30.11 actual attempt only after native build/caps/export-model/lint/generated-worker-source validation. Keep original262144 images/assets,1MiB upload,65536 context,8192line/16384 output,4096event/131072events, finite original RPC/poll budgets; no assertion/cap weakening. Real MPI engine lives outside ownership claims; normal CA known component/SCM resource closure plus checked return precedes client success, does not establish sharedhost process retirement/crash recovery. Native build compiles only unchanged StorageObject helper plus private client; exact294 product16 DLL/package not rebuilt. Review then scoped checkpoint/commit/push with actual outcome (normal accepted only if full receipts/retirement/poststate; any failure preservedpartial). Actual write/close uncertainty/crash recovery/production caller/activation/IPC/VPN/fullMB4 remain separate pending obligations. Existing pattern inspection:240 synchronous MSI client/package and294 CA/960phase models,287 approved runtime/pins/real Job accounting, actual vpn_process_windows._drain_job calls TerminateJobObject even on empty success and sets KILL_ON_JOB_CLOSE. A dedicated no-kill/natural-only QA derivative avoids applying that product hard-close policy to an installer execution group. This is explicit real-API profile variation, not mocked ownership; whole-group natural retirement remains mandatory. Alternative old SCM-worker launch would rerun unrelated existing graph and complicate causal receipt transport; direct enabled-admin installer client is smaller, actual deferred SYSTEM is still enforced rather than assumed.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1388
+    },
+    {
+      "timestamp_utc": "2026-12-18T07:46:58+00:00",
+      "id": "D-295-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Actual b00564656eaa original native client0 proves real SYS deferred initializer/livebinding/knownclose/collision183/generic readback/ownedcleanup; independent directbinary diagnostic confirms all native facts/SDs, not by weakening frame parser. OriginalRootH PID8964 birth134420530179115312/two Job flags0/raw48total==known2active0terminated0/membership0/natural knownclose. CRT text stdout produces CRLF6064 while strict LF expects6063, so worker/local1 and explicit pins0 remainfailed, not rewrittenaccepted. Old-main real local prefix/admin refusal beforeMSI ran0 reproducesCRLF. Failurepost0 and separate original285readonly0/closed confirm fixednamesabsent/55guards/outsideequal. Normal native fixed resource retirement is positively evidenced, allowing NEW exclusive namespace scope on existinghost; old failed privatecohort/pinsuncertainty stayprotected. Fix native stdoutbinary beforeMSI and add live native negative-emission regression next; never relaxLF or change capturedbytes. No new requirement/product defect or server request. Planning MPI is a typo for MSI; actual interfaces are Windows Installer only.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1391
+    },
+    {
+      "timestamp_utc": "2026-12-18T07:46:59+00:00",
+      "id": "I-295-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Confirmed QA frame emitter defect: native narrow stdio textmode transforms literal newline to CRLF, exact original6064byte frameSHAaa29eab62d6dc18b6fe9e392c9bae6843478a06b0be2fdae94e72d8aae8f97e5, strict LF contract rejectsafter all nativecomponent/Job closure. Source model usedPythonLF and missed realCRT; old-main actuallocal no-install refusal reproducesCRLF. Original failed295 remainspartial/pins0explicit, source57/294assets unchanged. Next binary stdoutbeforeAction plus real old-fail/new-pass native writer regression and newfresh actualcohort, no decoder leniency/oldstage reuse/cleanup.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1391
     }
   ],
   "pending_plan_update_sections": [],
@@ -54112,8 +54277,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "8c2502145e4795c650d3f06d6d178e820de0559f7ea409ff252fe45ee6ddb210",
-  "ready_task_output_plan_fingerprint": "8c2502145e4795c650d3f06d6d178e820de0559f7ea409ff252fe45ee6ddb210",
+  "exploration_output_plan_fingerprint": "7f6d26ea067cecd69523bf6a0affb2d84123adce910fe93df8f17c556f107797",
+  "ready_task_output_plan_fingerprint": "7f6d26ea067cecd69523bf6a0affb2d84123adce910fe93df8f17c556f107797",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

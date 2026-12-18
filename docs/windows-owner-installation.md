@@ -4008,3 +4008,88 @@ review only. The existing new Windows context is available; no new test server
 is required for the next preparation step.
 
 Private task294-initializer-msi-build.json SHA256 e7c0218e29aaa30122e03bde7184870d056cbec77357cab35e9e03d8db47b7d5; DLL SHA256 58c1800a06fe3fed6ea44a7f3d4aacc26f4caeaf05c19f036c0dbd9f27d32688; MSI SHA256 437a86c80e0c9918a6684742363bf2d041730ff81114743c4c9d8b828c4e7fed; final review SHA256 60b6536acb46bcb8d19b6c05d35638e89990ffd85dd7db985565878398313fd7.
+
+
+## TASK295 partial: native MSI succeeded, CRT framing rejected
+
+One actual fresh cohort task295-msi-b00564656eaa uses the frozen294 DLL/package
+and exact current native57. A new small enabled-admin client calls the real
+per-machine MSI; it does not pretend its own process is SYSTEM. The actual
+deferred NoImpersonate action still passes the native SYSTEM/no-thread gate.
+Client has only the unchanged StorageObject helper; original16 product C++ DLL
+inputs and all57 source inputs remain unchanged. Client159232 and local pure
+predicate executable122368 bytes fit the unchanged262144 caps. Source7 SDK and
+runtime34 match the approved285 archive byte-for-byte.
+
+An explicit QA-only process derivative changes five named policy/doc spans:
+Job limits0 before resume, read-only original-HANDLE/process and actual
+total==known/active0/terminated0/member-empty pre-close checks, natural-only
+drain, and once-only close. Every other source byte is restored/compared to the
+original SDK; no termination API is called. This variation is not product SDK
+acceptance and does not claim ownership of shared Installer services/CA hosts.
+Native callback parses serialized960-byte phase facts/SDs through bounded pure
+byte checks, never native SID/SD APIs on unchecked wire memory. Full original
+records remain privately compared in294, with no plaintext nonce in MSI output.
+
+Local pinned native build, formatting/lint, PowerShell syntax/generated-worker
+tests pass.529 actual compiled predicate vectors match the independent Python
+decoder:493 refuse,36 accept (including32 explicitly opaque commitment variants).
+Four native bounded-input reader refusals pass.104 client-frame/context mutants,
+seven isolated unit Job-guard refusals and21 event policy/accounting/identity/
+pin mutants pass. Initial signed/unsigned optional comparison warning stopped
+the first build under unchanged W4WX; unsigned constants fix it in a fresh
+snapshot. Initial model default/hand-counted-length and event index payload
+issues were corrected before target execution; no assertion or cap was relaxed.
+
+Actual ordinary admin/SID metadata and two no-kill Jobs are observed. Original
+client PID8964/birth134420530179115312 and exact original image come from its
+live original HANDLE; no saved PID is reopened. Client EOF/exit0 and each raw48
+Job record show total==known==2/active0/terminated0; native membership headers
+are assigned0/listed0, returned length8, and limits queries return144/flags0.
+Both complete original SDK graphs close known, naturally, with job_terminated
+false while all54 input pins are still held. Shared Installer hosts remain
+unowned and are not killed or claimed retired.
+
+The native real MSI result is0; product state remains UNKNOWN before/after,
+three ordered phase records are complete, callback/UI/package/SID references
+retire. Independent diagnostic decoding of the ORIGINAL binary3016-byte proof
+matches all strict immediate/deferred/commit words and actual SDs. Actual
+initializer succeeds, publishes the live full binding, closes known, refuses
+second exclusive creation183 with no fallback, independently reads back through
+generic Runtime/Release and completes all recorded ID/SD-owned object/service/
+image/ancestor/context cleanup. These are observed normal component facts,
+not full execution acceptance, production authority or crash-writer retirement.
+
+The actual native frame is6064 bytes and ends CRLF. Source main uses narrow C
+stdio in Windows text mode: fputs newline is translated to CRLF, but the frozen
+Python protocol requires one LF. The strict decoder raises ValueError after
+the native group closes. Original target worker exits1, local coordinator exits1
+and closes, no accepted audit is written. Worker retains all54 pins without
+EXPLICIT close receipts and reports pins_closed0/native_safefalse; this original
+failed result is preserved. Do not rewrite it successful, normalize its captured
+bytes, adopt its old pins, retry close, clean or reuse its private stage.
+
+A separate real invocation of the exact OLD client on the development path
+reproduces the CRT CRLF, with native prefix/admin refusal before installation
+and facts.ran0; its original process/outputs close. This is a real writer
+regression, not another MSI attempt or mock positive. The failure is in the QA
+wire emitter; a product initialization defect is not established.
+
+Four of the five original target RPCs exit0/closed; run exits1/closed. Failure-
+post independently confirms fixed MaskProxy/MaskProxyOwner and own QA service
+absent and all55 protected hashes equal. A subsequent separate read-only285
+comparison exits0/closed and confirms all55 hashes plus outside environment,
+registry, association and service definitions equal. This does not rerun MSI
+or clean native resources. Both original owned Jobs and native normal CA resource
+closure are positively observed, so fixed data/service namespace reuse in a NEW
+exclusive scope has evidence; the failed private cohort/pin-close uncertainty
+remains historical and protected. No additional Windows server is needed.
+
+Next correct the native emitter to binary stdout BEFORE any MSI action, preserving
+the strict LF contract, old294 package, original295 failed source/images/proof
+and all limits. Add a real no-install native-main emission regression (a Python
+model alone missed CRT translation), then perform a separately gated fresh
+cohort. No full REQ267/MB4, uncertainty/recovery, production caller/package trust,
+activation/IPC/CLI/VPN or vulnerability clearance is claimed. Same-agent review.
+
+Private raw client output SHA256 aa29eab62d6dc18b6fe9e392c9bae6843478a06b0be2fdae94e72d8aae8f97e5; raw events SHA256 fe1e1f34fc904dedd5e05035d76d3a1dc4fbbd931bd55d7c67cb0092115d3adb; bounded diagnosis SHA256 f84333457c89d34dfb50059a9fd899043bfa93b3c85b16c7db67253165f7f70f; exact frozen old main remains at task295-native-jd_gd155.
