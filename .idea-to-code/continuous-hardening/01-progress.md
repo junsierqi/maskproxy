@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: MB4 REQ267 genuine MSI host observation on admitted current Windows context
-- Next gate: Scoped separate current readonly context accepted; native MSI host observation pending
+- Current focus: MB4 REQ267 documented read-only pipe handoff prerequisite
+- Next gate: Partial: nativepipe query access mismatch found and reproduced before target
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-305 REQ-267 requirements/acceptance matrix and Implementation Quality Contract. Newexplicitcurrent26300/service252/digest fixed independently304 beforetask, allother oldfields/55/privateACL/hostkey/SID retained and oldbaseline distinct/immutable. TwoprivateQA/two docs/namedtransforms/source-model-Ruff review then one readonlycoordinator/two exactsnapshots, same native servicearray hashinventory/noMaskProxy/fixednamespaceabsence. No currentselflearning/ignore/wildcards/credentialpaths or old22service inference; frozen59-304-SDK. ActualMSI/fault-recovery-caller/fullMB4 unrun. | REQ-267 |
-| Implementer | Implemented TASK-305 REQ-267 under READY_TASK_OUTPUT_ID continuous-hardening-r1427-20261218104316 PRE_EDIT_OK_ID continuous-hardening-preedit-r1427-20261218104405. TwoprivateQA/two docs/named reversible transforms; all59-304-SDK frozen. Exact independent304 current26300-service252 expected, distincthistoricalbaseline/all55/privateACL/hostkey/SID, same nativearray boundedhashinventory/noMaskProxy/fixednamespace.87negatives/Ruff/nativePSparse; actual10808exit0EOF/twoRPC0closed/fullsnapshotidentical. No writes/nativeMSI, actualhostretirement/fullREQ267 pending. | REQ-267 |
-| Validator | Validated command/path TASK-305 REQ-267 source-only: reversible namedprofile/allother285bytes/onlypost/independent304 expected notselfoutput/currentandhistorical comparisons, minimumreadonly/59-304 frozen/caps. fixture-only: original28036-32140-12736-34700exit0EOF/Ruff/87negative vectors/nativePowerShell parser noexecution. Initial synthetic no-op nullmutation fixed to actualdifferentvalue, no assertionrelax. Actual10808exit0EOF/empty stderr; before5.618 after5.219sec RPC0closed/identicalstdoutSHA3e51b22c1c58a40cd532bc682906f5d44aefa2b4856588fa564959eb38521358, fullsnapshotnative26300/64bit/SID/root/privateACL/original55/currentoutsidehistoricaldistinct and252nameshashes identical. Namesinspected/noMaskProxy or fixednamespace. No upload/nativeMSI/helper or productionsecurity/fullREQ267 acceptance. | REQ-267 |
-| Reviewer | Reviewed TASK-305 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern exact independentcurrent versus unchangedhistoricalbaseline; no sourceoutput selflearning/digestignore/versionwildcard. Obvious better alternative to replacingserver or changingoldfacts is separate currentprofile with disclosed3-key variance/allotheroldfields55 retained and two equalnative inventories. Actual252names inspected/msiserver-sshd present/noMaskProxy/fixednamespace absent; no servicecause/oldidentities/security-clearance inference.87negative/nativePSparse/originalcoordinator+RPCclosure/caps and frozen59-304 checked. Approve currentreadonly context only, actualMSI/handoff/hostretirement/fault-recovery-caller-fullMB4 pending. | REQ-267 |
+| Planner | Planned TASK-306 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: two privateQA/two docs, controller-only frozen302v2/303worker-receiver/295profile and305currentcontext. Namedprojection/newcohort/exclusive unusedremote namespace, original55/currentnative inventory beforeafter, five readcaps/ACK/originalclient-helper-thread-host/strict wholeJobs/EOF before55pins. All caps unchanged, actualoneattempt then boundedpartial ifanyunknown; no sharedhostkill/rawPID/writefault or fullREQ267 acceptance. Product59/SDK/history preserved. | REQ-267 |
+| Implementer | Implemented TASK-306 REQ-267 required pretarget native API feasibility under READY_TASK_OUTPUT_ID continuous-hardening-r1430-20261218105151 PRE_EDIT_OK_ID continuous-hardening-preedit-r1430-20261218105420. One of two plannedprivateQA files plusdocs; actualcontroller notcreated because confirmedI3061 frozenpipegrant insufficient. Native samepipe original30024exit0EOF/4knownoncecloses/reduced100001 GetInfoFalse5/full120089True/PeekTrue/abcRead. All59-305 unchanged, no target or MSI; newfrozen derivative needed, not acceptance. | REQ-267 |
+| Validator | Validated command/path TASK-306 REQ-267 source-only: official GetNamedPipeInfo requiresGENERIC_READ, frozen302parent onlyFILE_READ_DATA\|SYNCHRONIZE and303 realquery; exact59-305/SDK/sourcehistory unchanged. fixture-only: actual local13956-35784-30024exit0EOF format/Ruff/nativePipe; originalCreatePipe+2originalduplicates, NtQueryObject masks100001/120089, reduced infoNULLandflagsFalse5/PeekTrue, genericbothInfoTrue/PeekTrue, actualabcwrite-read,4knownoncecloses. No target orcontrollercreated; no actualSYSTEM/handoff/host proof. Current305 separatecontext unchanged, limits/assertions notrelaxed. | REQ-267 |
+| Reviewer | Reviewed TASK-306 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern actualreceiver query vs sender reducedpipegrant and official accesscontract; native30024 controlledsamepipe/actualgrantedmasks/callerrors proves defect, dataRead alone insufficient. Obvious better alternative to deletingGetNamedPipeInfo or runningknownbad frozenv2 is fresh one-line GENERIC_READ derivative retainingreadonly/no control-token-write grant and everygate/Job/ACK/lifetime predicate. All59-305/rawfailure evidence preserved. Approve boundedpartial/replan only; no actualtarget/controller/MSI run or fullREQ267 claim. | REQ-267 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -28626,5 +28626,129 @@ Same-agent scoped review; no full development or packaging acceptance claim.
 ### 2026-12-18T10:49:58+00:00 - checkpoint
 
 - Detail: TASK305 separate current Windows context admitted: Explicit independent26300/service252 readonly context with stable nativeinventory/all55/privateACL and historicalbaseline preserved; verified: source-only: namedprofileinverse/onlypost/independent304expected/frozen59-304/caps. fixture-only:87negatives/Ruff/nativePSparse and original10808exit0EOF/twoRPC0closed fullnative snapshot/inventory identical/all55/context/nativefixednamespace absent. No MSI or helper execution.; gate: pass
+- Covers: REQ-267
+
+### 2026-12-18T10:51:44+00:00 - record-D
+
+- Detail: D-306-1: Existing REQ267: run one genuine MSI host observation on the separately admitted TASK305 Windows26300 context. Two private QA files and two docs only. Reuse byte-exact TASK302v2 helper/DLL/client/MSI, TASK303 generated worker/native receiver and TASK295 natural-only process derivative; preserve product59, SDK and all historical evidence. The only controller changes are new306 receipts/cohort and using the accepted305 readonly context snapshots instead of obsolete26100 comparisons. Before execution review exact named controller projection, frozen hashes, generated worker and protocol/event models, native PowerShell parsing and limits. The compiled remote t302-host-76aeb928c9ee path was never created; require absence and exclusive new stage creation, new local306 cohort, no failed303/304 reuse. Recheck current305 full native snapshot/inventory, original55/ACL/SID/hostkey and fixed namespace absence before/after. Upload only explicit12 reviewed files/55 pins under1MiB, no ProgramFiles/SCM/store/DPAPI/VPN mutation. Real deferred MSI gate precedes readonly detached SYSTEM helper creation. Worker128 uses original self handle/birth/pinned runtime FileID+SHA; receiver must admit five target-local read-only process/thread/Job/pipe/host capabilities with native bindings/SYSTEM tokens/active1 strict counters/member and ACK before ResumeThread. Native client must exit with real MSI0, known callback/UI/intent/package closure and whole original SDK Job retirement/EOF. Observe helper original process/thread signaling, strict96-byte observation and pipeEOF plus original shared host signaling, close admitted process/thread once then require helperJob total1-active0-term0-members0 before remaining capabilities/55pins. No IOCP crossprocess duplication, sharedhost termination, rawPID adoption, unknown close retry, expectedcount2 workaround or timeout-as-retirement. Five-second helper/ACK, native worker30-second bound, line8192/stream16384/image262144/context65536/events4096-131072-256 remain unchanged; stage/snapshot RPCs20sec, finite polling/progress and original coordinator/channel/process/Jobs/peer/cleanup results actively observed. Any failure or host timeout yields bounded partial with original raw captures and protected graph, never automatic rerun/cleanup or newmachine demand. Record actual facts, scoped acceptance/partial, docs/roles/checkpoint/commit/push; REQ267 fault/concurrency/crash recovery/caller/fullMB4 stay open.
+- Covers: REQ-267
+
+### 2026-12-18T10:51:48+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T10:51:50+00:00 - role-planner
+
+- Detail: Planned TASK-306 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: two privateQA/two docs, controller-only frozen302v2/303worker-receiver/295profile and305currentcontext. Namedprojection/newcohort/exclusive unusedremote namespace, original55/currentnative inventory beforeafter, five readcaps/ACK/originalclient-helper-thread-host/strict wholeJobs/EOF before55pins. All caps unchanged, actualoneattempt then boundedpartial ifanyunknown; no sharedhostkill/rawPID/writefault or fullREQ267 acceptance. Product59/SDK/history preserved.
+- Covers: REQ-267
+
+### 2026-12-18T10:51:52+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1430-20261218105151
+
+### 2026-12-18T10:51:54+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-306; ready_output=continuous-hardening-r1430-20261218105151
+
+### 2026-12-18T10:54:17+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1430-20261218105417 for TASK-306
+
+### 2026-12-18T10:54:18+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1430-20261218105418: agent owns TASK-306
+
+### 2026-12-18T10:54:20+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1430-20261218105420 for TASK-306
+
+### 2026-12-18T10:57:13+00:00 - record-I
+
+- Detail: I-306-1: Confirmed frozen302v2 pipe access mismatch before target: receiver303 GetNamedPipeInfo needs documentedGENERIC_READ; originalnative30024exit0EOF/NtQueryObject grants100001 thenGetInfoFalse5 includingallnull/PeekTrue/abcRead, mappedGENERICREAD120089 GetInfoTrue/PeekTrue. Fourknownoncecloses, no target. Keepv2 immutable/newone-line readonlygrant build before handoff, no removingquery/assertion.
+- Covers: REQ-267
+
+### 2026-12-18T10:57:14+00:00 - record-D
+
+- Detail: D-306-2: ## TASK306 pipe permission defect found before target
+
+The planned actual observer was blocked during its required API-rights review,
+before any target connection/upload/MSI/helper invocation. Frozen302v2 grants
+the receiver pipe only FILE_READ_DATA|SYNCHRONIZE (0x100001). Frozen303 admission
+calls GetNamedPipeInfo; Microsoft's documented contract requires GENERIC_READ
+for this read pipe. See
+[GetNamedPipeInfo](https://learn.microsoft.com/en-us/windows/win32/api/namedpipeapi/nf-namedpipeapi-getnamedpipeinfo)
+and [PeekNamedPipe](https://learn.microsoft.com/en-us/windows/win32/api/namedpipeapi/nf-namedpipeapi-peeknamedpipe).
+This invalidates the frozen transfer candidate, not the admitted305 environment.
+
+I-306-1 is reproduced with real ordinary local native APIs, no mocks or SYSTEM
+claim. Original CreatePipe reader/writer remain live; DuplicateHandle creates
+two admitted same-process readers. NtQueryObject reports granted masks exactly
+0x100001 and0x120089 (mapped GENERIC_READ). On0x100001, GetNamedPipeInfo returns
+false/error5 both with all optional outputs null (matching303) and with flags;
+PeekNamedPipe succeeds/error0. On0x120089, both information calls and Peek succeed.
+Actual WriteFile/ReadFile transferabc through the reduced reader; data reading
+alone therefore did not expose the missing query capability.
+
+Original native probe process30024 exits0/outputEOF. All four original handles
+close explicitly once, with no remaining owned native outputs. Format/Ruff
+processes13956/35784 also exit0/outputEOF. No child/Job, remote host, filesystem,
+service, shared MSI host or token operation is involved. The raw granted-access,
+call results/errors and source/command receipts remain private and preserved.
+
+All59 product/SDK inputs and frozen299-305 evidence are byte-exact. The actual
+306 controller was not created or run; no package/stage/calling marker exists.
+Native302v2 images and source remain immutable but must not be used as a working
+handoff candidate. Task306 is partial/replan, not actual MSI-host acceptance.
+
+Next make a new frozen-source build derivative changing only the pipe grant to
+documented GENERIC_READ (mapped read-data/read-EA/read-attributes/read-control/
+synchronize). This adds no write, delete, token, process termination or Job-set
+capability. Keep every other native source byte, five-capability128-byte ABI,
+real MSI gate, receiver binding/ACK, source cancellation policy, active1/noKill
+Job, process/thread/host retirement and limits unchanged. Rebuild in a fresh
+run/compiled namespace, preserve v1/v2 and all old contexts, then separately gate
+the actual observation with accepted current305 checks. Do not remove the
+receiver query or loosen its assertions to hide this error.
+
+The missing API-access contract was not covered by earlier local non-SYSTEM
+refusals or pure protocol models; those historical passes keep their original
+scope. Source review plus actual least-rights feasibility evidence is needed
+before target handoff. No installed skill or product policy is modified.
+REQ267 store fault/concurrency/crash recovery/caller and fullMB4 remain open.
+Same-agent review of the bounded prerequisite defect only.
+- Covers: REQ-267
+
+### 2026-12-18T10:57:15+00:00 - role-implementer
+
+- Detail: Implemented TASK-306 REQ-267 required pretarget native API feasibility under READY_TASK_OUTPUT_ID continuous-hardening-r1430-20261218105151 PRE_EDIT_OK_ID continuous-hardening-preedit-r1430-20261218105420. One of two plannedprivateQA files plusdocs; actualcontroller notcreated because confirmedI3061 frozenpipegrant insufficient. Native samepipe original30024exit0EOF/4knownoncecloses/reduced100001 GetInfoFalse5/full120089True/PeekTrue/abcRead. All59-305 unchanged, no target or MSI; newfrozen derivative needed, not acceptance.
+- Covers: REQ-267
+
+### 2026-12-18T10:57:15+00:00 - role-validator
+
+- Detail: Validated command/path TASK-306 REQ-267 source-only: official GetNamedPipeInfo requiresGENERIC_READ, frozen302parent onlyFILE_READ_DATA|SYNCHRONIZE and303 realquery; exact59-305/SDK/sourcehistory unchanged. fixture-only: actual local13956-35784-30024exit0EOF format/Ruff/nativePipe; originalCreatePipe+2originalduplicates, NtQueryObject masks100001/120089, reduced infoNULLandflagsFalse5/PeekTrue, genericbothInfoTrue/PeekTrue, actualabcwrite-read,4knownoncecloses. No target orcontrollercreated; no actualSYSTEM/handoff/host proof. Current305 separatecontext unchanged, limits/assertions notrelaxed.
+- Covers: REQ-267
+
+### 2026-12-18T10:57:16+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-306 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern actualreceiver query vs sender reducedpipegrant and official accesscontract; native30024 controlledsamepipe/actualgrantedmasks/callerrors proves defect, dataRead alone insufficient. Obvious better alternative to deletingGetNamedPipeInfo or runningknownbad frozenv2 is fresh one-line GENERIC_READ derivative retainingreadonly/no control-token-write grant and everygate/Job/ACK/lifetime predicate. All59-305/rawfailure evidence preserved. Approve boundedpartial/replan only; no actualtarget/controller/MSI run or fullREQ267 claim.
+- Covers: REQ-267
+
+## TASK306 native pipe access defect before target (gate: partial)
+
+- Timestamp: 2026-12-18T10:57:17+00:00
+- Delivered: Confirmed native sender/receiver pipe access mismatch with original API handles and documented contract; prevented invalid target attempt
+- Verified: source-only: documentedGENERIC_READ vs frozen100001 and303query/frozen59-305. fixture-only: local30024exit0EOF/NtQueryObject100001 deny5 vs120089success/PeekTrue/abcRead/4knownoncecloses; format/Ruff0. No actualtarget/controller/MSI.
+- Next: Commit/push306 then TASK307 fresh native observer build derivative: only pipe DuplicateHandle grant FILE_READ_DATA|SYNCHRONIZE -> GENERIC_READ mapped120089, no othernative/body/ABI/gate/Job/ACK/query/lifetime/caps changes. Newcompiledrun and receipt, preserve all302v1-v2/303-305 contexts and current305 acceptedprofile. Review/pinnedbuild/localnegative/sourceprojection then separate actualtarget attempt. FullREQ267 faults-concurrency-crash-recovery-caller/MB4 remainopen.
+- Covers: REQ-267
+
+### Verification - TASK306 native pipe access defect before target (gate: partial)
+
+- Timestamp: 2026-12-18T10:57:17+00:00
+- Verified: source-only: documentedGENERIC_READ vs frozen100001 and303query/frozen59-305. fixture-only: local30024exit0EOF/NtQueryObject100001 deny5 vs120089success/PeekTrue/abcRead/4knownoncecloses; format/Ruff0. No actualtarget/controller/MSI.
+- Covers: REQ-267
+
+### 2026-12-18T10:57:18+00:00 - checkpoint
+
+- Detail: TASK306 native pipe access defect before target: Confirmed native sender/receiver pipe access mismatch with original API handles and documented contract; prevented invalid target attempt; verified: source-only: documentedGENERIC_READ vs frozen100001 and303query/frozen59-305. fixture-only: local30024exit0EOF/NtQueryObject100001 deny5 vs120089success/PeekTrue/abcRead/4knownoncecloses; format/Ruff0. No actualtarget/controller/MSI.; gate: partial
 - Covers: REQ-267
 

@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T10:49:58+00:00",
+  "updated_at_utc": "2026-12-18T10:57:18+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1427-20261218104316",
-  "exploration_output_plan_revision": 1427,
-  "exploration_output_at_utc": "2026-12-18T10:43:16+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1430-20261218105151",
+  "exploration_output_plan_revision": 1430,
+  "exploration_output_at_utc": "2026-12-18T10:51:51+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1427-20261218104316",
-  "ready_task_output_plan_revision": 1427,
-  "ready_task_output_at_utc": "2026-12-18T10:43:16+00:00",
-  "current_focus": "MB4 REQ267 genuine MSI host observation on admitted current Windows context",
-  "next_gate": "Scoped separate current readonly context accepted; native MSI host observation pending",
+  "ready_task_output_id": "continuous-hardening-r1430-20261218105151",
+  "ready_task_output_plan_revision": 1430,
+  "ready_task_output_at_utc": "2026-12-18T10:51:51+00:00",
+  "current_focus": "MB4 REQ267 documented read-only pipe handoff prerequisite",
+  "next_gate": "Partial: nativepipe query access mismatch found and reproduced before target",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3669,6 +3669,18 @@
       "covers": [
         "REQ-267"
       ]
+    },
+    {
+      "name": "TASK306 native pipe access defect before target",
+      "timestamp_utc": "2026-12-18T10:57:17+00:00",
+      "event_sequence": 5211,
+      "delivered": "Confirmed native sender/receiver pipe access mismatch with original API handles and documented contract; prevented invalid target attempt",
+      "verified": "source-only: documentedGENERIC_READ vs frozen100001 and303query/frozen59-305. fixture-only: local30024exit0EOF/NtQueryObject100001 deny5 vs120089success/PeekTrue/abcRead/4knownoncecloses; format/Ruff0. No actualtarget/controller/MSI.",
+      "next": "Commit/push306 then TASK307 fresh native observer build derivative: only pipe DuplicateHandle grant FILE_READ_DATA|SYNCHRONIZE -> GENERIC_READ mapped120089, no othernative/body/ABI/gate/Job/ACK/query/lifetime/caps changes. Newcompiledrun and receipt, preserve all302v1-v2/303-305 contexts and current305 acceptedprofile. Review/pinnedbuild/localnegative/sourceprojection then separate actualtarget attempt. FullREQ267 faults-concurrency-crash-recovery-caller/MB4 remainopen.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-267"
+      ]
     }
   ],
   "blocks": [
@@ -5537,8 +5549,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1427,
-  "event_sequence": 5199,
+  "plan_revision": 1430,
+  "event_sequence": 5212,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9765,6 +9777,16 @@
           "REQ-267"
         ],
         "plan_revision": 1427
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:51:50+00:00",
+        "event_sequence": 5201,
+        "role": "planner",
+        "evidence": "Planned TASK-306 REQ-267 requirements/acceptance matrix and Implementation Quality Contract: two privateQA/two docs, controller-only frozen302v2/303worker-receiver/295profile and305currentcontext. Namedprojection/newcohort/exclusive unusedremote namespace, original55/currentnative inventory beforeafter, five readcaps/ACK/originalclient-helper-thread-host/strict wholeJobs/EOF before55pins. All caps unchanged, actualoneattempt then boundedpartial ifanyunknown; no sharedhostkill/rawPID/writefault or fullREQ267 acceptance. Product59/SDK/history preserved.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1430
       }
     ],
     "implementer": [
@@ -13070,6 +13092,16 @@
           "REQ-267"
         ],
         "plan_revision": 1427
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:57:14+00:00",
+        "event_sequence": 5208,
+        "role": "implementer",
+        "evidence": "Implemented TASK-306 REQ-267 required pretarget native API feasibility under READY_TASK_OUTPUT_ID continuous-hardening-r1430-20261218105151 PRE_EDIT_OK_ID continuous-hardening-preedit-r1430-20261218105420. One of two plannedprivateQA files plusdocs; actualcontroller notcreated because confirmedI3061 frozenpipegrant insufficient. Native samepipe original30024exit0EOF/4knownoncecloses/reduced100001 GetInfoFalse5/full120089True/PeekTrue/abcRead. All59-305 unchanged, no target or MSI; newfrozen derivative needed, not acceptance.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1430
       }
     ],
     "validator": [
@@ -16164,6 +16196,16 @@
           "REQ-267"
         ],
         "plan_revision": 1427
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:57:15+00:00",
+        "event_sequence": 5209,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-306 REQ-267 source-only: official GetNamedPipeInfo requiresGENERIC_READ, frozen302parent onlyFILE_READ_DATA|SYNCHRONIZE and303 realquery; exact59-305/SDK/sourcehistory unchanged. fixture-only: actual local13956-35784-30024exit0EOF format/Ruff/nativePipe; originalCreatePipe+2originalduplicates, NtQueryObject masks100001/120089, reduced infoNULLandflagsFalse5/PeekTrue, genericbothInfoTrue/PeekTrue, actualabcwrite-read,4knownoncecloses. No target orcontrollercreated; no actualSYSTEM/handoff/host proof. Current305 separatecontext unchanged, limits/assertions notrelaxed.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1430
       }
     ],
     "reviewer": [
@@ -19248,6 +19290,16 @@
           "REQ-267"
         ],
         "plan_revision": 1427
+      },
+      {
+        "timestamp_utc": "2026-12-18T10:57:16+00:00",
+        "event_sequence": 5210,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-306 REQ-267 Implementation Quality Contract in same-agent review. Verify source pattern actualreceiver query vs sender reducedpipegrant and official accesscontract; native30024 controlledsamepipe/actualgrantedmasks/callerrors proves defect, dataRead alone insufficient. Obvious better alternative to deletingGetNamedPipeInfo or runningknownbad frozenv2 is fresh one-line GENERIC_READ derivative retainingreadonly/no control-token-write grant and everygate/Job/ACK/lifetime predicate. All59-305/rawfailure evidence preserved. Approve boundedpartial/replan only; no actualtarget/controller/MSI run or fullREQ267 claim.",
+        "covers": [
+          "REQ-267"
+        ],
+        "plan_revision": 1430
       }
     ],
     "closer": []
@@ -19255,22 +19307,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 5189,
+  "exploration_output_event_sequence": 5202,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 5190,
+  "ready_task_output_event_sequence": 5203,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1365-20261218034615",
-      "timestamp_utc": "2026-12-18T03:46:15+00:00",
-      "plan_revision": 1365,
-      "event_sequence": 4938,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-287"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1368-20261218035504",
       "timestamp_utc": "2026-12-18T03:55:04+00:00",
@@ -19479,15 +19520,26 @@
         "TASK-305"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1430-20261218105151",
+      "timestamp_utc": "2026-12-18T10:51:51+00:00",
+      "plan_revision": 1430,
+      "event_sequence": 5203,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-306"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-305",
-  "current_task_entered_at_utc": "2026-12-18T10:43:18+00:00",
-  "current_task_event_sequence": 5191,
-  "current_task_ready_output_id": "continuous-hardening-r1427-20261218104316",
-  "current_task_status": "verified",
-  "current_task_closed_at_utc": "2026-12-18T10:49:58+00:00",
-  "current_task_closure_event_sequence": 5199,
+  "current_task_id": "TASK-306",
+  "current_task_entered_at_utc": "2026-12-18T10:51:53+00:00",
+  "current_task_event_sequence": 5204,
+  "current_task_ready_output_id": "continuous-hardening-r1430-20261218105151",
+  "current_task_status": "partial",
+  "current_task_closed_at_utc": "2026-12-18T10:57:18+00:00",
+  "current_task_closure_event_sequence": 5212,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -22578,23 +22630,33 @@
       "event_sequence": 5199,
       "entry_event_sequence": 5191,
       "ready_task_output_id": "continuous-hardening-r1427-20261218104316"
+    },
+    {
+      "task_id": "TASK-306",
+      "status": "partial",
+      "reason": "checkpoint TASK306 native pipe access defect before target: Confirmed native sender/receiver pipe access mismatch with original API handles and documented contract; prevented invalid target attempt",
+      "next": "Commit/push306 then TASK307 fresh native observer build derivative: only pipe DuplicateHandle grant FILE_READ_DATA|SYNCHRONIZE -> GENERIC_READ mapped120089, no othernative/body/ABI/gate/Job/ACK/query/lifetime/caps changes. Newcompiledrun and receipt, preserve all302v1-v2/303-305 contexts and current305 acceptedprofile. Review/pinnedbuild/localnegative/sourceprojection then separate actualtarget attempt. FullREQ267 faults-concurrency-crash-recovery-caller/MB4 remainopen.",
+      "timestamp_utc": "2026-12-18T10:57:18+00:00",
+      "event_sequence": 5212,
+      "entry_event_sequence": 5204,
+      "ready_task_output_id": "continuous-hardening-r1430-20261218105151"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1427-20261218104405",
-  "pre_edit_plan_revision": 1427,
-  "pre_edit_at_utc": "2026-12-18T10:44:05+00:00",
-  "pre_edit_event_sequence": 5194,
-  "pre_edit_task_id": "TASK-305",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1430-20261218105420",
+  "pre_edit_plan_revision": 1430,
+  "pre_edit_at_utc": "2026-12-18T10:54:20+00:00",
+  "pre_edit_event_sequence": 5207,
+  "pre_edit_task_id": "TASK-306",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task305_current_context.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task305_context_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task306_host_observer.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task306_host_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1427-20261218104316",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1427-20261218104316",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1430-20261218105151",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1430-20261218105151",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -32695,6 +32757,23 @@
       "plan_revision": 1427,
       "event_sequence": 5194,
       "at_utc": "2026-12-18T10:44:05+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1430-20261218105420",
+      "task_id": "TASK-306",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task306_host_observer.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task306_host_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1430-20261218105151",
+      "exploration_output_id": "continuous-hardening-explore-r1430-20261218105151",
+      "visible_output_id": "continuous-hardening-visible-r1430-20261218105417",
+      "plan_revision": 1430,
+      "event_sequence": 5207,
+      "at_utc": "2026-12-18T10:54:20+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -42303,6 +42382,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1427-20261218104316",
       "event_sequence": 5193,
       "acquired_at_utc": "2026-12-18T10:44:03+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1430-20261218105418",
+      "owner": "agent",
+      "task_id": "TASK-306",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task306_host_observer.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task306_host_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1430,
+      "ready_task_output_id": "continuous-hardening-r1430-20261218105151",
+      "exploration_output_id": "continuous-hardening-explore-r1430-20261218105151",
+      "event_sequence": 5206,
+      "acquired_at_utc": "2026-12-18T10:54:18+00:00"
     }
   ],
   "delegation_records": [
@@ -45476,7 +45571,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1427-20261218104402",
+  "visible_output_id": "continuous-hardening-visible-r1430-20261218105417",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -50377,6 +50472,20 @@
       "at_utc": "2026-12-18T10:44:02+00:00",
       "assistant_body_sha256": "a2a1c6e6208ec3e9974e3ee8e66816c4682285c22b593bbf1a89c1d897464bbd",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1430-20261218105417",
+      "task_id": "TASK-306",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1430-20261218105151",
+      "exploration_output_id": "continuous-hardening-explore-r1430-20261218105151",
+      "plan_revision": 1430,
+      "event_sequence": 5205,
+      "at_utc": "2026-12-18T10:54:17+00:00",
+      "assistant_body_sha256": "9225c76277e4fffeb3c6f96497e94c357bd558c65685168c316a9e42f147eb5b",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -50684,9 +50793,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T10:43:13+00:00",
-  "master_backlog_plan_revision": 1427,
-  "master_backlog_event_sequence": 5187,
+  "master_backlog_synced_at_utc": "2026-12-18T10:51:48+00:00",
+  "master_backlog_plan_revision": 1430,
+  "master_backlog_event_sequence": 5200,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -55231,6 +55340,39 @@
         "REQ-267"
       ],
       "plan_revision": 1427
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:51:44+00:00",
+      "id": "D-306-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "Existing REQ267: run one genuine MSI host observation on the separately admitted TASK305 Windows26300 context. Two private QA files and two docs only. Reuse byte-exact TASK302v2 helper/DLL/client/MSI, TASK303 generated worker/native receiver and TASK295 natural-only process derivative; preserve product59, SDK and all historical evidence. The only controller changes are new306 receipts/cohort and using the accepted305 readonly context snapshots instead of obsolete26100 comparisons. Before execution review exact named controller projection, frozen hashes, generated worker and protocol/event models, native PowerShell parsing and limits. The compiled remote t302-host-76aeb928c9ee path was never created; require absence and exclusive new stage creation, new local306 cohort, no failed303/304 reuse. Recheck current305 full native snapshot/inventory, original55/ACL/SID/hostkey and fixed namespace absence before/after. Upload only explicit12 reviewed files/55 pins under1MiB, no ProgramFiles/SCM/store/DPAPI/VPN mutation. Real deferred MSI gate precedes readonly detached SYSTEM helper creation. Worker128 uses original self handle/birth/pinned runtime FileID+SHA; receiver must admit five target-local read-only process/thread/Job/pipe/host capabilities with native bindings/SYSTEM tokens/active1 strict counters/member and ACK before ResumeThread. Native client must exit with real MSI0, known callback/UI/intent/package closure and whole original SDK Job retirement/EOF. Observe helper original process/thread signaling, strict96-byte observation and pipeEOF plus original shared host signaling, close admitted process/thread once then require helperJob total1-active0-term0-members0 before remaining capabilities/55pins. No IOCP crossprocess duplication, sharedhost termination, rawPID adoption, unknown close retry, expectedcount2 workaround or timeout-as-retirement. Five-second helper/ACK, native worker30-second bound, line8192/stream16384/image262144/context65536/events4096-131072-256 remain unchanged; stage/snapshot RPCs20sec, finite polling/progress and original coordinator/channel/process/Jobs/peer/cleanup results actively observed. Any failure or host timeout yields bounded partial with original raw captures and protected graph, never automatic rerun/cleanup or newmachine demand. Record actual facts, scoped acceptance/partial, docs/roles/checkpoint/commit/push; REQ267 fault/concurrency/crash recovery/caller/fullMB4 stay open.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1427
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:57:13+00:00",
+      "id": "I-306-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Confirmed frozen302v2 pipe access mismatch before target: receiver303 GetNamedPipeInfo needs documentedGENERIC_READ; originalnative30024exit0EOF/NtQueryObject grants100001 thenGetInfoFalse5 includingallnull/PeekTrue/abcRead, mappedGENERICREAD120089 GetInfoTrue/PeekTrue. Fourknownoncecloses, no target. Keepv2 immutable/newone-line readonlygrant build before handoff, no removingquery/assertion.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1430
+    },
+    {
+      "timestamp_utc": "2026-12-18T10:57:14+00:00",
+      "id": "D-306-2",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "## TASK306 pipe permission defect found before target\n\nThe planned actual observer was blocked during its required API-rights review,\nbefore any target connection/upload/MSI/helper invocation. Frozen302v2 grants\nthe receiver pipe only FILE_READ_DATA|SYNCHRONIZE (0x100001). Frozen303 admission\ncalls GetNamedPipeInfo; Microsoft's documented contract requires GENERIC_READ\nfor this read pipe. See\n[GetNamedPipeInfo](https://learn.microsoft.com/en-us/windows/win32/api/namedpipeapi/nf-namedpipeapi-getnamedpipeinfo)\nand [PeekNamedPipe](https://learn.microsoft.com/en-us/windows/win32/api/namedpipeapi/nf-namedpipeapi-peeknamedpipe).\nThis invalidates the frozen transfer candidate, not the admitted305 environment.\n\nI-306-1 is reproduced with real ordinary local native APIs, no mocks or SYSTEM\nclaim. Original CreatePipe reader/writer remain live; DuplicateHandle creates\ntwo admitted same-process readers. NtQueryObject reports granted masks exactly\n0x100001 and0x120089 (mapped GENERIC_READ). On0x100001, GetNamedPipeInfo returns\nfalse/error5 both with all optional outputs null (matching303) and with flags;\nPeekNamedPipe succeeds/error0. On0x120089, both information calls and Peek succeed.\nActual WriteFile/ReadFile transferabc through the reduced reader; data reading\nalone therefore did not expose the missing query capability.\n\nOriginal native probe process30024 exits0/outputEOF. All four original handles\nclose explicitly once, with no remaining owned native outputs. Format/Ruff\nprocesses13956/35784 also exit0/outputEOF. No child/Job, remote host, filesystem,\nservice, shared MSI host or token operation is involved. The raw granted-access,\ncall results/errors and source/command receipts remain private and preserved.\n\nAll59 product/SDK inputs and frozen299-305 evidence are byte-exact. The actual\n306 controller was not created or run; no package/stage/calling marker exists.\nNative302v2 images and source remain immutable but must not be used as a working\nhandoff candidate. Task306 is partial/replan, not actual MSI-host acceptance.\n\nNext make a new frozen-source build derivative changing only the pipe grant to\ndocumented GENERIC_READ (mapped read-data/read-EA/read-attributes/read-control/\nsynchronize). This adds no write, delete, token, process termination or Job-set\ncapability. Keep every other native source byte, five-capability128-byte ABI,\nreal MSI gate, receiver binding/ACK, source cancellation policy, active1/noKill\nJob, process/thread/host retirement and limits unchanged. Rebuild in a fresh\nrun/compiled namespace, preserve v1/v2 and all old contexts, then separately gate\nthe actual observation with accepted current305 checks. Do not remove the\nreceiver query or loosen its assertions to hide this error.\n\nThe missing API-access contract was not covered by earlier local non-SYSTEM\nrefusals or pure protocol models; those historical passes keep their original\nscope. Source review plus actual least-rights feasibility evidence is needed\nbefore target handoff. No installed skill or product policy is modified.\nREQ267 store fault/concurrency/crash recovery/caller and fullMB4 remain open.\nSame-agent review of the bounded prerequisite defect only.",
+      "covers": [
+        "REQ-267"
+      ],
+      "plan_revision": 1430
     }
   ],
   "pending_plan_update_sections": [],
@@ -55768,8 +55910,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "22ff70ea090a723420eaa4c27e7c205692615610f7e08dc872be110cfe85e4f1",
-  "ready_task_output_plan_fingerprint": "22ff70ea090a723420eaa4c27e7c205692615610f7e08dc872be110cfe85e4f1",
+  "exploration_output_plan_fingerprint": "cc550d87e655843a60f57294d051cc4a2a3b4c1ebd6e2cf8d3a9b61d6212b7f3",
+  "ready_task_output_plan_fingerprint": "cc550d87e655843a60f57294d051cc4a2a3b4c1ebd6e2cf8d3a9b61d6212b7f3",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

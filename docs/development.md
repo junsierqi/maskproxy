@@ -3069,3 +3069,6 @@ TASK304 is [partial: current context differs](windows-owner-installation.md#task
 
 
 TASK305 [accepts a separate current context](windows-owner-installation.md#task305-separately-observed-current-context-accepted): original10808exit0EOF/twoRPC0closed, exact26300/service252 snapshot and boundednativeinventory equaltwice; original55/privateACL/hostkey/SID preserved, noMaskProxyservice/fixednamespaces. Expectedcurrent independently fixed304, historical26100baseline unchanged/3variancekeys disclosed.87negatives/nativePSparse/Ruff pass, all59-304 frozen. Readonly only; actualMSI/helper/hostretirement and fullREQ267 remainpending.
+
+
+TASK306 is [partial before target](windows-owner-installation.md#task306-pipe-permission-defect-found-before-target): localnative30024exit0EOF reproduces GetNamedPipeInfo deny5 at frozen0x100001; GENERIC_READ mapped0x120089 succeeds on samepipe, abcRead/4knownoncecloses. No target/controller/MSI run. All59-305 frozen. Next fresh nativebuild derivative changes only pipe grant to documentedreadonly access, keeps original queries/lifetime/caps; current305 context remainsaccepted and fullREQ267 pending.

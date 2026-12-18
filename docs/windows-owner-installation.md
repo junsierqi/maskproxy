@@ -4659,3 +4659,52 @@ created or used. Recheck its absence before any upload, never reuse a protected
 old scope. Observe every original coordinator/process/thread/Job/pipe/host and
 input pin, record timeout/unknown as partial; no shared MSI host termination.
 Same-agent scoped review; no full development or packaging acceptance claim.
+
+
+## TASK306 pipe permission defect found before target
+
+The planned actual observer was blocked during its required API-rights review,
+before any target connection/upload/MSI/helper invocation. Frozen302v2 grants
+the receiver pipe only FILE_READ_DATA|SYNCHRONIZE (0x100001). Frozen303 admission
+calls GetNamedPipeInfo; Microsoft's documented contract requires GENERIC_READ
+for this read pipe. See
+[GetNamedPipeInfo](https://learn.microsoft.com/en-us/windows/win32/api/namedpipeapi/nf-namedpipeapi-getnamedpipeinfo)
+and [PeekNamedPipe](https://learn.microsoft.com/en-us/windows/win32/api/namedpipeapi/nf-namedpipeapi-peeknamedpipe).
+This invalidates the frozen transfer candidate, not the admitted305 environment.
+
+I-306-1 is reproduced with real ordinary local native APIs, no mocks or SYSTEM
+claim. Original CreatePipe reader/writer remain live; DuplicateHandle creates
+two admitted same-process readers. NtQueryObject reports granted masks exactly
+0x100001 and0x120089 (mapped GENERIC_READ). On0x100001, GetNamedPipeInfo returns
+false/error5 both with all optional outputs null (matching303) and with flags;
+PeekNamedPipe succeeds/error0. On0x120089, both information calls and Peek succeed.
+Actual WriteFile/ReadFile transferabc through the reduced reader; data reading
+alone therefore did not expose the missing query capability.
+
+Original native probe process30024 exits0/outputEOF. All four original handles
+close explicitly once, with no remaining owned native outputs. Format/Ruff
+processes13956/35784 also exit0/outputEOF. No child/Job, remote host, filesystem,
+service, shared MSI host or token operation is involved. The raw granted-access,
+call results/errors and source/command receipts remain private and preserved.
+
+All59 product/SDK inputs and frozen299-305 evidence are byte-exact. The actual
+306 controller was not created or run; no package/stage/calling marker exists.
+Native302v2 images and source remain immutable but must not be used as a working
+handoff candidate. Task306 is partial/replan, not actual MSI-host acceptance.
+
+Next make a new frozen-source build derivative changing only the pipe grant to
+documented GENERIC_READ (mapped read-data/read-EA/read-attributes/read-control/
+synchronize). This adds no write, delete, token, process termination or Job-set
+capability. Keep every other native source byte, five-capability128-byte ABI,
+real MSI gate, receiver binding/ACK, source cancellation policy, active1/noKill
+Job, process/thread/host retirement and limits unchanged. Rebuild in a fresh
+run/compiled namespace, preserve v1/v2 and all old contexts, then separately gate
+the actual observation with accepted current305 checks. Do not remove the
+receiver query or loosen its assertions to hide this error.
+
+The missing API-access contract was not covered by earlier local non-SYSTEM
+refusals or pure protocol models; those historical passes keep their original
+scope. Source review plus actual least-rights feasibility evidence is needed
+before target handoff. No installed skill or product policy is modified.
+REQ267 store fault/concurrency/crash recovery/caller and fullMB4 remain open.
+Same-agent review of the bounded prerequisite defect only.
