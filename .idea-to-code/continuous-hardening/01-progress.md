@@ -3,8 +3,8 @@
 ## Current Phase
 
 - Status: in_progress
-- Current focus: Fresh bounded Windows bootstrap transport and ordinary original Job readiness
-- Next gate: REQ263 bootstrap partial; ordinary/SYSTEM notstarted
+- Current focus: Fresh source-backed Windows ordinary result oracle and full preflight
+- Next gate: REQ263 ordinary native evidence exists; outer oracle partial
 
 ## Local Records
 
@@ -12,10 +12,10 @@
 
 | Role | Latest Evidence | Covers |
 |------|-----------------|--------|
-| Planner | Planned TASK-283 REQ-263 requirements/acceptance matrix/design/quality contract after282306d226 and dependencyd2d55c8. User newWindows/OpenSSH ready/publickey verified and pinned; readonly originaladmin survey0closed/fixednamesabsent26100, SID clone noted. TwoQA/two docs only; private pinned34runtime/current7seed/bootstrap78helpers and259 exact3Jobs53pins before any newSYSTEM; no product54-28-96-98-142/oldarchives/UNKNOWN changes or globalenv install. Exact source/cap/path negative models and actual original lifecycle-poststate or boundedfailure, review/commit/push required. | REQ-263 |
-| Implementer | Implemented TASK-283 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1353-20261218025529 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1353-20261218025607. Two privateQA/two docs; exact78 helper/259 ordinary3case runner projection, pinned34runtime/current7 QAseed/279 wrongarg images, private26100 context/no global installer. Exact script-hash bounded stdin wrapper and53pin wholeJob ordering retained. Actualprivate bootstrap timedout before jobs, sources frozen and diagnostic evidence retained; no target/nativeSYSTEM or acceptedruntime claim. Readonly input probes separate original outcomes and no PID adoption. | REQ-263 |
-| Validator | Validated command/path TASK-283 REQ-263 source-only qa_task283_new_windows_models.py6methods99negatives/Ruffformat/full259runner78helpers/catalogpathcaps/PSbootstrap-wrapper parsers, unchanged54-28-96-98-142/oldarchives. fixture-only: one actual f2c49d557a4c create0closed6.943s/extract exitunknown60.007s/channelclosed/local1closed; no ordinary3Jobs53pins/SYSTEM started. Readonlydiag0closed rootpython-srcempty and fixeddirsabsent, matchedprocessmetadata only. Stagedreadprobe30s and textReadToEndprobe15s timeout/channelclosed/local1closed, remote retirementunknown; rawbyteprobe36217 exactSHA009e976b...0closed/local0closed. No fullpostguard/nativecleanup/signature/fullruntime acceptance. Preserve all original inputs/newroot UNKNOWN; no retries/cleanup or widened bounds. | REQ-263 |
-| Reviewer | Reviewed TASK-283 REQ-263 Implementation Quality Contract in same-agent review. Source gates legitimate but do not prove native readiness. Actual first failedextract and readonly transport evidence preserved; full input delivered in rawprobe while textprobe waitsReadToEnd, original OS cause not proven, no invented product/signature/Job defect. Obvious better alternative is fresh exact-length bounded transport and immutable context adapter retaining all signature/runtime/Job/pin assertions, not timeout increase, signature bypass, oldroot retry or another host demand. New fixed product paths/services remain untouched; oldroot/readers UNKNOWN not adopted. Product54-28-96-98-142/archive78/259/279 unchanged. Approve partial source/diagnosis checkpoint only, then separately gated blocking freshQA repair and actual ordinary result before SYSTEM. | REQ-263 |
+| Planner | Planned TASK-284 REQ-263 requirements/acceptance matrix/design/quality contract after283partial2132568. Actual textReadToEnd waits versus raw36217bytes/hash0closed; no signature or nativeJob defect inferred. Fresh2QA/2docs and distinct root, 4byte length/strictUTF8/JSON/hash within65536total and same60s, immutable manifest memory-stdin adapter with exact original runner bytes/native child EOF. Finite SFTP and stage markers, original signature/ACL/34-7/3Jobs53pins/guard preserved; models/localPS codec then actual or boundedUNKNOWN. Product/frozen283/oldroot untouched, no newuser decision or machine request. | REQ-263 |
+| Implementer | Implemented TASK-284 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1356-20261218031641 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1356-20261218031718. Fresh2QA/2docs only, lengthframed input within65536/script hash/strictUTF8/noEOF wait and private bounded/hashchecked memory-stdin entry for exact originalrunner. Finite SFTP, same signature/ACL/60s/nativeEOF/accounting/53pins. Actual bootstrap and all nativecases0closed pass but outer newly added diagnostic oracle wrong for expected87. Executedsource/failure preserved, separate readonlypost confirms55guards, no product/current54-28-96-98-142/oldUNKNOWN changes or accepted284audit. | REQ-263 |
+| Validator | Validated command/path TASK-284 REQ-263 source-only8methods110negatives/exactoriginalrunner78helpers/frozen283-78-259-279/product54-28-96-98-142/Ruff/PSpars ers and local actual8PSdecoder cases. fixture-only actual9ea7582a5119 create-extract-stage-ready-ordinaryRPC0closed; exact34runtime7seed/hash/nativeValidPSF signature; original3cases0-87-87 withEOF and3originalJobs independenttotal2known2active0terminated0 beforeclose,53pinsafterJobs. Nativeoriginalrunner0/acceptedtrue; outer1closed at additionalincorrect all-exitnaturalmarker predicate, no complete284audit. Separate readonlypost0closed/local0closed confirms55guard/env and118events62502SHA/order. Actual flags true0/false87 and source exit0-only branch prove QA mismatch, not productdefect. No SYSTEM/installed96/fullMB4 acceptance; old283 UNKNOWN unchanged. | REQ-263 |
+| Reviewer | Reviewed TASK-284 REQ-263 Implementation Quality Contract in same-agent review. Framed transport preserves all prior limits/trust and proves private bootstrap/signature/ordinary execution on suppliedhost; no more-machine need. New modeled all-exit natural diagnostic assumption contradicted exact product exit0-only branch and actual0/87 flags. Obvious better alternative is source/actual anchored per-exit oracle plus stronger raw Job/event/pin-order gate in freshscope, not dropping checks/productpatch/timeout increase or relabeling outer1. Native3Jobs53pins knownclosed and independentpost55hashes preserved; original284 failure distinct, old283/readers UNKNOWN untouched. Approve partial checkpoint only, freshcase-specific regression and complete original ordinary rerun before SYSTEM. | REQ-263 |
 | Closer | _(missing)_ | |
 
 ## Milestone History
@@ -26335,5 +26335,82 @@ TASK161 REQ162 final fixture-only gateway observations accepted task161-5a3908df
 ### 2026-12-18T03:14:16+00:00 - checkpoint
 
 - Detail: TASK283 new Windows private bootstrap stdin timeout partial: Fresh private QA/bootstrap/ordinary preflight source and exact bounded failure/readonly transport diagnosis; two docs; verified: source-only: 6methods99negatives/old78helpers259runner/frozen34runtime7seed54-28-96-98-142/Ruff/PS parsers. fixture-only: create0closed/extract timeout60-noexit/channelclosed/local1closed, readonlyrootdiag0closed/no nativeJobs/SYSTEM/fixedroots; textReadToEnd15s waits versus raw36217hash0closed. Staged30s readerunknown, no post/nativecleanup/fullruntime acceptance.; gate: partial
+- Covers: REQ-263
+
+### 2026-12-18T03:16:33+00:00 - scope-classify
+
+- Detail: continuous-hardening-scope-r1353-20261218031633: new-related-scope TASK284 bounded transport and immutable ordinary context repair
+
+### 2026-12-18T03:16:34+00:00 - record-D
+
+- Detail: D-284-1: REQ263 blocking QA transport repair after283 private bootstrap timeout2132568. Preserve executed283/source/context/private-root UNKNOWN and all product54-28-96-98-142/old78-259-279. Read-only raw probe consumes exact36217bytes/hash0closed while text ReadToEnd waits15s; underlying OS/SSH EOF reason remains unverified. Fresh two privateQA/two docs on same verified new Windows26100 host, distinct private UUID root; no newmachine request. Replace EOF-dependent bootstrap read with explicit4byte little-endian length and exact byte reads/strictUTF8/JSON, total frame<=65536 (body<=65532), exact public-script hash and command<=8192. Preserve60s phase and all existing runtime34/source7/hash/signature/ACL/namespace/cap/before-after assertions; add bounded stage markers only. Run unchanged original259 ordinary3case/53pin code with namespace-only change, using a small trusted QA entry that reads the already flushed/hash-bound private manifest into memory-backed stdin and verifies exact runner bytes before exec; no reliance on SSH EOF for context, no native child EOF assertion removed. Bound SFTP socket/whole-transfer time explicitly; no global install/PATH/service/network changes or oldroot retries. Source models preserve original runner/helper/PS predicates, frame/provenance/type/cap negatives and local native PS codec checks before actual. Original bootstrap/signature/fullguard plus original3Jobs independent accounting/EOF/once close then53pin release/poststate must pass or retain freshUNKNOWN and record bounded diagnosis. Credentials stdin only/verifiedhostkey, preserve all old failures; no SYSTEM target or installed96/fullMB4 claim. Review/checkpoint/commit/push scoped ordinary readiness then next SYSTEM task. Alternatives: reuse blocked oldroots, skip hostkey verification, global Python install or claim SYSTEM from login would lose authority/evidence boundaries. Choose explicit pinned private QA bootstrap plus unchanged original ordinary preflight. QA account/SYSTEM trusted; managed QA directory creation is not product native atomic-ownership proof. No new user product requirement or signing identity invented.
+- Covers: REQ-263
+
+### 2026-12-18T03:16:38+00:00 - backlog-sync
+
+- Detail: Synced master backlog: MB-1, MB-2, MB-3, MB-4, MB-5, MB-6, MB-7, MB-8, MB-9
+
+### 2026-12-18T03:16:40+00:00 - role-planner
+
+- Detail: Planned TASK-284 REQ-263 requirements/acceptance matrix/design/quality contract after283partial2132568. Actual textReadToEnd waits versus raw36217bytes/hash0closed; no signature or nativeJob defect inferred. Fresh2QA/2docs and distinct root, 4byte length/strictUTF8/JSON/hash within65536total and same60s, immutable manifest memory-stdin adapter with exact original runner bytes/native child EOF. Finite SFTP and stage markers, original signature/ACL/34-7/3Jobs53pins/guard preserved; models/localPS codec then actual or boundedUNKNOWN. Product/frozen283/oldroot untouched, no newuser decision or machine request.
+- Covers: REQ-263
+
+### 2026-12-18T03:16:42+00:00 - implementation-ready
+
+- Detail: Implementation gate marked READY; ready_output=continuous-hardening-r1356-20261218031641
+
+### 2026-12-18T03:16:43+00:00 - implementation-enter-task
+
+- Detail: Entered TASK-284; ready_output=continuous-hardening-r1356-20261218031641
+
+### 2026-12-18T03:17:15+00:00 - implementation-visible-output
+
+- Detail: Visible output recorded: continuous-hardening-visible-r1356-20261218031715 for TASK-284
+
+### 2026-12-18T03:17:17+00:00 - implementation-lease-acquire
+
+- Detail: continuous-hardening-lease-r1356-20261218031716: agent owns TASK-284
+
+### 2026-12-18T03:17:18+00:00 - implementation-pre-edit
+
+- Detail: Pre-edit guard OK: continuous-hardening-preedit-r1356-20261218031718 for TASK-284
+
+### 2026-12-18T03:26:17+00:00 - record-I
+
+- Detail: I-284-1: Actual284 framed transport/private bootstrap and signature succeed; original runner0/nativetrue3cases/3Jobs53pins explicitclose. New outer oracle incorrectly requires job_empty_before_close true for87. Source _drain_job exit0-only branch468-480 and original259retired predicate establish diagnostic semantics; actualflags true0/false87 correct, independent raw48byte accounting alltotal2known2active0terminated0 beforeclose. Outer1closed preserved; separate readonlypost0closed matches55hash/env and raw118events62502SHA c6a321.../53order. No productdefect or assertion/EOF/cleanup weakening; freshper-exit expectations plus stricter rawevent/order gate next. 283 oldroot/readers UNKNOWN retained, same suppliedhost usable. First prepare284 helper indentation failure occurred before ledger/code changes, preserved and fixed; no remote failure from that local draft.
+- Covers: REQ-263
+
+### 2026-12-18T03:26:18+00:00 - role-implementer
+
+- Detail: Implemented TASK-284 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1356-20261218031641 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1356-20261218031718. Fresh2QA/2docs only, lengthframed input within65536/script hash/strictUTF8/noEOF wait and private bounded/hashchecked memory-stdin entry for exact originalrunner. Finite SFTP, same signature/ACL/60s/nativeEOF/accounting/53pins. Actual bootstrap and all nativecases0closed pass but outer newly added diagnostic oracle wrong for expected87. Executedsource/failure preserved, separate readonlypost confirms55guards, no product/current54-28-96-98-142/oldUNKNOWN changes or accepted284audit.
+- Covers: REQ-263
+
+### 2026-12-18T03:26:19+00:00 - role-validator
+
+- Detail: Validated command/path TASK-284 REQ-263 source-only8methods110negatives/exactoriginalrunner78helpers/frozen283-78-259-279/product54-28-96-98-142/Ruff/PSpars ers and local actual8PSdecoder cases. fixture-only actual9ea7582a5119 create-extract-stage-ready-ordinaryRPC0closed; exact34runtime7seed/hash/nativeValidPSF signature; original3cases0-87-87 withEOF and3originalJobs independenttotal2known2active0terminated0 beforeclose,53pinsafterJobs. Nativeoriginalrunner0/acceptedtrue; outer1closed at additionalincorrect all-exitnaturalmarker predicate, no complete284audit. Separate readonlypost0closed/local0closed confirms55guard/env and118events62502SHA/order. Actual flags true0/false87 and source exit0-only branch prove QA mismatch, not productdefect. No SYSTEM/installed96/fullMB4 acceptance; old283 UNKNOWN unchanged.
+- Covers: REQ-263
+
+### 2026-12-18T03:26:20+00:00 - role-reviewer
+
+- Detail: Reviewed TASK-284 REQ-263 Implementation Quality Contract in same-agent review. Framed transport preserves all prior limits/trust and proves private bootstrap/signature/ordinary execution on suppliedhost; no more-machine need. New modeled all-exit natural diagnostic assumption contradicted exact product exit0-only branch and actual0/87 flags. Obvious better alternative is source/actual anchored per-exit oracle plus stronger raw Job/event/pin-order gate in freshscope, not dropping checks/productpatch/timeout increase or relabeling outer1. Native3Jobs53pins knownclosed and independentpost55hashes preserved; original284 failure distinct, old283/readers UNKNOWN untouched. Approve partial checkpoint only, freshcase-specific regression and complete original ordinary rerun before SYSTEM.
+- Covers: REQ-263
+
+## TASK284 framed Windows preflight caller oracle partial (gate: partial)
+
+- Timestamp: 2026-12-18T03:26:21+00:00
+- Delivered: Fresh framed QA/bootstrap and immutable context entry; actual native3Job53pin readiness plus preserved caller oracle failure and read-only post diagnosis
+- Verified: source-only: 8methods110negatives/8nativePScodec/frozeninputs/Ruff/PSparsers. fixture-only: bootstrap-signature/ordinaryRPC0closed/native3cases3Jobs53pins knownretired; outer1closed wrong natural-marker for87. Raw3x48accounting/118events62502/53pin order and separate readonlypost55hash/env0closed. No complete284audit/SYSTEM/fullMB4.
+- Next: Commit/push284 partial then fresh task285 QA-only per-exit natural-marker correction: truefor0/falsefor87 anchored source _drain_job and actual284, preserve originalrunner/all independent48byte Job counts/EOF/pinorder/caps/signature/ACL/60s. Add raw event/order negative checks before fresh fullordinary rerun/new private root on samehost. Preserve executed284failure/283UNKNOWN/currentproduct; no newserver or productpatch assumption. SYSTEM only after complete ordinary accepted outer/post proof.
+- Covers: REQ-263
+
+### Verification - TASK284 framed Windows preflight caller oracle partial (gate: partial)
+
+- Timestamp: 2026-12-18T03:26:21+00:00
+- Verified: source-only: 8methods110negatives/8nativePScodec/frozeninputs/Ruff/PSparsers. fixture-only: bootstrap-signature/ordinaryRPC0closed/native3cases3Jobs53pins knownretired; outer1closed wrong natural-marker for87. Raw3x48accounting/118events62502/53pin order and separate readonlypost55hash/env0closed. No complete284audit/SYSTEM/fullMB4.
+- Covers: REQ-263
+
+### 2026-12-18T03:26:21+00:00 - checkpoint
+
+- Detail: TASK284 framed Windows preflight caller oracle partial: Fresh framed QA/bootstrap and immutable context entry; actual native3Job53pin readiness plus preserved caller oracle failure and read-only post diagnosis; verified: source-only: 8methods110negatives/8nativePScodec/frozeninputs/Ruff/PSparsers. fixture-only: bootstrap-signature/ordinaryRPC0closed/native3cases3Jobs53pins knownretired; outer1closed wrong natural-marker for87. Raw3x48accounting/118events62502/53pin order and separate readonlypost55hash/env0closed. No complete284audit/SYSTEM/fullMB4.; gate: partial
 - Covers: REQ-263
 

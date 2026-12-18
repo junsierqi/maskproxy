@@ -3,20 +3,20 @@
   "title": "Continuous code stability repair and upstream comparison",
   "slug": "continuous-hardening",
   "created_at_utc": "2026-12-10T13:35:14+00:00",
-  "updated_at_utc": "2026-12-18T03:14:16+00:00",
+  "updated_at_utc": "2026-12-18T03:26:21+00:00",
   "state": "in_progress",
   "phase": "ready_to_implement",
   "implementation_ready": true,
   "exploration_output_required": true,
-  "exploration_output_id": "continuous-hardening-explore-r1353-20261218025528",
-  "exploration_output_plan_revision": 1353,
-  "exploration_output_at_utc": "2026-12-18T02:55:28+00:00",
+  "exploration_output_id": "continuous-hardening-explore-r1356-20261218031641",
+  "exploration_output_plan_revision": 1356,
+  "exploration_output_at_utc": "2026-12-18T03:16:41+00:00",
   "ready_task_output_required": true,
-  "ready_task_output_id": "continuous-hardening-r1353-20261218025529",
-  "ready_task_output_plan_revision": 1353,
-  "ready_task_output_at_utc": "2026-12-18T02:55:29+00:00",
-  "current_focus": "Fresh bounded Windows bootstrap transport and ordinary original Job readiness",
-  "next_gate": "REQ263 bootstrap partial; ordinary/SYSTEM notstarted",
+  "ready_task_output_id": "continuous-hardening-r1356-20261218031641",
+  "ready_task_output_plan_revision": 1356,
+  "ready_task_output_at_utc": "2026-12-18T03:16:41+00:00",
+  "current_focus": "Fresh source-backed Windows ordinary result oracle and full preflight",
+  "next_gate": "REQ263 ordinary native evidence exists; outer oracle partial",
   "finalized_at_utc": null,
   "milestones": [
     {
@@ -3405,6 +3405,18 @@
       "covers": [
         "REQ-263"
       ]
+    },
+    {
+      "name": "TASK284 framed Windows preflight caller oracle partial",
+      "timestamp_utc": "2026-12-18T03:26:21+00:00",
+      "event_sequence": 4904,
+      "delivered": "Fresh framed QA/bootstrap and immutable context entry; actual native3Job53pin readiness plus preserved caller oracle failure and read-only post diagnosis",
+      "verified": "source-only: 8methods110negatives/8nativePScodec/frozeninputs/Ruff/PSparsers. fixture-only: bootstrap-signature/ordinaryRPC0closed/native3cases3Jobs53pins knownretired; outer1closed wrong natural-marker for87. Raw3x48accounting/118events62502/53pin order and separate readonlypost55hash/env0closed. No complete284audit/SYSTEM/fullMB4.",
+      "next": "Commit/push284 partial then fresh task285 QA-only per-exit natural-marker correction: truefor0/falsefor87 anchored source _drain_job and actual284, preserve originalrunner/all independent48byte Job counts/EOF/pinorder/caps/signature/ACL/60s. Add raw event/order negative checks before fresh fullordinary rerun/new private root on samehost. Preserve executed284failure/283UNKNOWN/currentproduct; no newserver or productpatch assumption. SYSTEM only after complete ordinary accepted outer/post proof.",
+      "gate_status": "partial",
+      "covers": [
+        "REQ-263"
+      ]
     }
   ],
   "blocks": [
@@ -5266,8 +5278,8 @@
       "state": "open"
     }
   ],
-  "plan_revision": 1353,
-  "event_sequence": 4891,
+  "plan_revision": 1356,
+  "event_sequence": 4905,
   "last_verified_event_sequence": null,
   "last_verify_ok": false,
   "last_verified_plan_revision": null,
@@ -9254,6 +9266,16 @@
           "REQ-263"
         ],
         "plan_revision": 1353
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:16:40+00:00",
+        "event_sequence": 4894,
+        "role": "planner",
+        "evidence": "Planned TASK-284 REQ-263 requirements/acceptance matrix/design/quality contract after283partial2132568. Actual textReadToEnd waits versus raw36217bytes/hash0closed; no signature or nativeJob defect inferred. Fresh2QA/2docs and distinct root, 4byte length/strictUTF8/JSON/hash within65536total and same60s, immutable manifest memory-stdin adapter with exact original runner bytes/native child EOF. Finite SFTP and stage markers, original signature/ACL/34-7/3Jobs53pins/guard preserved; models/localPS codec then actual or boundedUNKNOWN. Product/frozen283/oldroot untouched, no newuser decision or machine request.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1356
       }
     ],
     "implementer": [
@@ -12339,6 +12361,16 @@
           "REQ-263"
         ],
         "plan_revision": 1353
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:26:18+00:00",
+        "event_sequence": 4901,
+        "role": "implementer",
+        "evidence": "Implemented TASK-284 REQ-263 under READY_TASK_OUTPUT_ID continuous-hardening-r1356-20261218031641 and PRE_EDIT_OK_ID continuous-hardening-preedit-r1356-20261218031718. Fresh2QA/2docs only, lengthframed input within65536/script hash/strictUTF8/noEOF wait and private bounded/hashchecked memory-stdin entry for exact originalrunner. Finite SFTP, same signature/ACL/60s/nativeEOF/accounting/53pins. Actual bootstrap and all nativecases0closed pass but outer newly added diagnostic oracle wrong for expected87. Executedsource/failure preserved, separate readonlypost confirms55guards, no product/current54-28-96-98-142/oldUNKNOWN changes or accepted284audit.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1356
       }
     ],
     "validator": [
@@ -15213,6 +15245,16 @@
           "REQ-263"
         ],
         "plan_revision": 1353
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:26:19+00:00",
+        "event_sequence": 4902,
+        "role": "validator",
+        "evidence": "Validated command/path TASK-284 REQ-263 source-only8methods110negatives/exactoriginalrunner78helpers/frozen283-78-259-279/product54-28-96-98-142/Ruff/PSpars ers and local actual8PSdecoder cases. fixture-only actual9ea7582a5119 create-extract-stage-ready-ordinaryRPC0closed; exact34runtime7seed/hash/nativeValidPSF signature; original3cases0-87-87 withEOF and3originalJobs independenttotal2known2active0terminated0 beforeclose,53pinsafterJobs. Nativeoriginalrunner0/acceptedtrue; outer1closed at additionalincorrect all-exitnaturalmarker predicate, no complete284audit. Separate readonlypost0closed/local0closed confirms55guard/env and118events62502SHA/order. Actual flags true0/false87 and source exit0-only branch prove QA mismatch, not productdefect. No SYSTEM/installed96/fullMB4 acceptance; old283 UNKNOWN unchanged.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1356
       }
     ],
     "reviewer": [
@@ -18077,6 +18119,16 @@
           "REQ-263"
         ],
         "plan_revision": 1353
+      },
+      {
+        "timestamp_utc": "2026-12-18T03:26:20+00:00",
+        "event_sequence": 4903,
+        "role": "reviewer",
+        "evidence": "Reviewed TASK-284 REQ-263 Implementation Quality Contract in same-agent review. Framed transport preserves all prior limits/trust and proves private bootstrap/signature/ordinary execution on suppliedhost; no more-machine need. New modeled all-exit natural diagnostic assumption contradicted exact product exit0-only branch and actual0/87 flags. Obvious better alternative is source/actual anchored per-exit oracle plus stronger raw Job/event/pin-order gate in freshscope, not dropping checks/productpatch/timeout increase or relabeling outer1. Native3Jobs53pins knownclosed and independentpost55hashes preserved; original284 failure distinct, old283/readers UNKNOWN untouched. Approve partial checkpoint only, freshcase-specific regression and complete original ordinary rerun before SYSTEM.",
+        "covers": [
+          "REQ-263"
+        ],
+        "plan_revision": 1356
       }
     ],
     "closer": []
@@ -18084,22 +18136,11 @@
   "gate_status": null,
   "decision": null,
   "artifact_contract": "compact-v2",
-  "exploration_output_event_sequence": 4881,
+  "exploration_output_event_sequence": 4895,
   "exploration_output_mode": "autonomous",
-  "ready_task_output_event_sequence": 4882,
+  "ready_task_output_event_sequence": 4896,
   "ready_task_output_scope": "focused",
   "ready_task_output_history": [
-    {
-      "id": "continuous-hardening-r1293-20261217065438",
-      "timestamp_utc": "2026-12-17T06:54:38+00:00",
-      "plan_revision": 1293,
-      "event_sequence": 4639,
-      "scope": "focused",
-      "task_filters": [
-        "TASK-267"
-      ],
-      "full_plan": false
-    },
     {
       "id": "continuous-hardening-r1296-20261217070231",
       "timestamp_utc": "2026-12-17T07:02:31+00:00",
@@ -18308,15 +18349,26 @@
         "TASK-283"
       ],
       "full_plan": false
+    },
+    {
+      "id": "continuous-hardening-r1356-20261218031641",
+      "timestamp_utc": "2026-12-18T03:16:41+00:00",
+      "plan_revision": 1356,
+      "event_sequence": 4896,
+      "scope": "focused",
+      "task_filters": [
+        "TASK-284"
+      ],
+      "full_plan": false
     }
   ],
-  "current_task_id": "TASK-283",
-  "current_task_entered_at_utc": "2026-12-18T02:55:31+00:00",
-  "current_task_event_sequence": 4883,
-  "current_task_ready_output_id": "continuous-hardening-r1353-20261218025529",
+  "current_task_id": "TASK-284",
+  "current_task_entered_at_utc": "2026-12-18T03:16:43+00:00",
+  "current_task_event_sequence": 4897,
+  "current_task_ready_output_id": "continuous-hardening-r1356-20261218031641",
   "current_task_status": "partial",
-  "current_task_closed_at_utc": "2026-12-18T03:14:16+00:00",
-  "current_task_closure_event_sequence": 4891,
+  "current_task_closed_at_utc": "2026-12-18T03:26:21+00:00",
+  "current_task_closure_event_sequence": 4905,
   "task_closure_records": [
     {
       "task_id": "TASK-1",
@@ -21187,23 +21239,33 @@
       "event_sequence": 4891,
       "entry_event_sequence": 4883,
       "ready_task_output_id": "continuous-hardening-r1353-20261218025529"
+    },
+    {
+      "task_id": "TASK-284",
+      "status": "partial",
+      "reason": "checkpoint TASK284 framed Windows preflight caller oracle partial: Fresh framed QA/bootstrap and immutable context entry; actual native3Job53pin readiness plus preserved caller oracle failure and read-only post diagnosis",
+      "next": "Commit/push284 partial then fresh task285 QA-only per-exit natural-marker correction: truefor0/falsefor87 anchored source _drain_job and actual284, preserve originalrunner/all independent48byte Job counts/EOF/pinorder/caps/signature/ACL/60s. Add raw event/order negative checks before fresh fullordinary rerun/new private root on samehost. Preserve executed284failure/283UNKNOWN/currentproduct; no newserver or productpatch assumption. SYSTEM only after complete ordinary accepted outer/post proof.",
+      "timestamp_utc": "2026-12-18T03:26:21+00:00",
+      "event_sequence": 4905,
+      "entry_event_sequence": 4897,
+      "ready_task_output_id": "continuous-hardening-r1356-20261218031641"
     }
   ],
   "pre_edit_guard_required": true,
-  "pre_edit_ok_id": "continuous-hardening-preedit-r1353-20261218025607",
-  "pre_edit_plan_revision": 1353,
-  "pre_edit_at_utc": "2026-12-18T02:56:07+00:00",
-  "pre_edit_event_sequence": 4886,
-  "pre_edit_task_id": "TASK-283",
+  "pre_edit_ok_id": "continuous-hardening-preedit-r1356-20261218031718",
+  "pre_edit_plan_revision": 1356,
+  "pre_edit_at_utc": "2026-12-18T03:17:18+00:00",
+  "pre_edit_event_sequence": 4900,
+  "pre_edit_task_id": "TASK-284",
   "pre_edit_files": [
-    ".idea-to-code/continuous-hardening/artifacts/qa_task283_new_windows_context.py",
-    ".idea-to-code/continuous-hardening/artifacts/qa_task283_new_windows_models.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task284_new_windows_context.py",
+    ".idea-to-code/continuous-hardening/artifacts/qa_task284_new_windows_models.py",
     "docs/windows-owner-installation.md",
     "docs/development.md"
   ],
   "pre_edit_owner": "agent",
-  "pre_edit_ready_task_output_id": "continuous-hardening-r1353-20261218025529",
-  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1353-20261218025528",
+  "pre_edit_ready_task_output_id": "continuous-hardening-r1356-20261218031641",
+  "pre_edit_exploration_output_id": "continuous-hardening-explore-r1356-20261218031641",
   "pre_edit_records": [
     {
       "id": "continuous-hardening-preedit-r3-20261210133800",
@@ -30826,6 +30888,23 @@
       "plan_revision": 1353,
       "event_sequence": 4886,
       "at_utc": "2026-12-18T02:56:07+00:00"
+    },
+    {
+      "id": "continuous-hardening-preedit-r1356-20261218031718",
+      "task_id": "TASK-284",
+      "owner": "agent",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task284_new_windows_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task284_new_windows_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "ready_task_output_id": "continuous-hardening-r1356-20261218031641",
+      "exploration_output_id": "continuous-hardening-explore-r1356-20261218031641",
+      "visible_output_id": "continuous-hardening-visible-r1356-20261218031715",
+      "plan_revision": 1356,
+      "event_sequence": 4900,
+      "at_utc": "2026-12-18T03:17:18+00:00"
     }
   ],
   "pre_edit_noncompliance": [],
@@ -39979,6 +40058,22 @@
       "exploration_output_id": "continuous-hardening-explore-r1353-20261218025528",
       "event_sequence": 4885,
       "acquired_at_utc": "2026-12-18T02:56:06+00:00"
+    },
+    {
+      "id": "continuous-hardening-lease-r1356-20261218031716",
+      "owner": "agent",
+      "task_id": "TASK-284",
+      "files": [
+        ".idea-to-code/continuous-hardening/artifacts/qa_task284_new_windows_context.py",
+        ".idea-to-code/continuous-hardening/artifacts/qa_task284_new_windows_models.py",
+        "docs/windows-owner-installation.md",
+        "docs/development.md"
+      ],
+      "plan_revision": 1356,
+      "ready_task_output_id": "continuous-hardening-r1356-20261218031641",
+      "exploration_output_id": "continuous-hardening-explore-r1356-20261218031641",
+      "event_sequence": 4899,
+      "acquired_at_utc": "2026-12-18T03:17:16+00:00"
     }
   ],
   "delegation_records": [
@@ -42137,6 +42232,16 @@
       "plan_revision": 1350,
       "event_sequence": 4878,
       "recorded_at_utc": "2026-12-18T02:55:20+00:00"
+    },
+    {
+      "id": "continuous-hardening-scope-r1353-20261218031633",
+      "classification": "new-related-scope",
+      "summary": "TASK284 bounded transport and immutable ordinary context repair",
+      "rationale": "New user-provided host and independently confirmed hostkey remove missing-context issue; 283 failed before jobs, raw input proof0closed while textEOF wait observed. Fresh bounded transport/private context adapter before nativeSYSTEM; all assertions and oldUNKNOWN preserved.",
+      "action": "REQ263 blocking QA transport repair after283 private bootstrap timeout2132568. Preserve executed283/source/context/private-root UNKNOWN and all product54-28-96-98-142/old78-259-279. Read-only raw probe consumes exact36217bytes/hash0closed while text ReadToEnd waits15s; underlying OS/SSH EOF reason remains unverified. Fresh two privateQA/two docs on same verified new Windows26100 host, distinct private UUID root; no newmachine request. Replace EOF-dependent bootstrap read with explicit4byte little-endian length and exact byte reads/strictUTF8/JSON, total frame<=65536 (body<=65532), exact public-script hash and command<=8192. Preserve60s phase and all existing runtime34/source7/hash/signature/ACL/namespace/cap/before-after assertions; add bounded stage markers only. Run unchanged original259 ordinary3case/53pin code with namespace-only change, using a small trusted QA entry that reads the already flushed/hash-bound private manifest into memory-backed stdin and verifies exact runner bytes before exec; no reliance on SSH EOF for context, no native child EOF assertion removed. Bound SFTP socket/whole-transfer time explicitly; no global install/PATH/service/network changes or oldroot retries. Source models preserve original runner/helper/PS predicates, frame/provenance/type/cap negatives and local native PS codec checks before actual. Original bootstrap/signature/fullguard plus original3Jobs independent accounting/EOF/once close then53pin release/poststate must pass or retain freshUNKNOWN and record bounded diagnosis. Credentials stdin only/verifiedhostkey, preserve all old failures; no SYSTEM target or installed96/fullMB4 claim. Review/checkpoint/commit/push scoped ordinary readiness then next SYSTEM task.",
+      "plan_revision": 1353,
+      "event_sequence": 4892,
+      "recorded_at_utc": "2026-12-18T03:16:33+00:00"
     }
   ],
   "scope_override_records": [
@@ -43052,7 +43157,7 @@
     }
   ],
   "visible_output_required": true,
-  "visible_output_id": "continuous-hardening-visible-r1353-20261218025604",
+  "visible_output_id": "continuous-hardening-visible-r1356-20261218031715",
   "visible_output_records": [
     {
       "id": "continuous-hardening-visible-r3-20261210133759",
@@ -47631,6 +47736,20 @@
       "at_utc": "2026-12-18T02:56:04+00:00",
       "assistant_body_sha256": "031849c8aa2ccb8190cc595b3ac983709208482670f6a47aabe260869b66d18d",
       "ok": true
+    },
+    {
+      "id": "continuous-hardening-visible-r1356-20261218031715",
+      "task_id": "TASK-284",
+      "source": "agent",
+      "display_channel": "main-chat",
+      "display_assertion_sha256": "62291536b16cdd950f6f9767b5e3454910e4a2a3e031cdb6ed702fba3cb149c4",
+      "ready_task_output_id": "continuous-hardening-r1356-20261218031641",
+      "exploration_output_id": "continuous-hardening-explore-r1356-20261218031641",
+      "plan_revision": 1356,
+      "event_sequence": 4898,
+      "at_utc": "2026-12-18T03:17:15+00:00",
+      "assistant_body_sha256": "0ea0ab7dd058cc4b0169530731cfba93e8a6c544dbbda539a2a326ca39bc7de0",
+      "ok": true
     }
   ],
   "master_backlog_required": true,
@@ -47938,9 +48057,9 @@
       "disposition_evidence": ""
     }
   ],
-  "master_backlog_synced_at_utc": "2026-12-18T02:55:25+00:00",
-  "master_backlog_plan_revision": 1353,
-  "master_backlog_event_sequence": 4879,
+  "master_backlog_synced_at_utc": "2026-12-18T03:16:38+00:00",
+  "master_backlog_plan_revision": 1356,
+  "master_backlog_event_sequence": 4893,
   "plan_item_flow_required": true,
   "current_plan_item_id": "MB-4",
   "local_records": [
@@ -51880,6 +51999,28 @@
         "REQ-263"
       ],
       "plan_revision": 1353
+    },
+    {
+      "timestamp_utc": "2026-12-18T03:16:34+00:00",
+      "id": "D-284-1",
+      "kind": "D",
+      "kind_label": "discovery",
+      "text": "REQ263 blocking QA transport repair after283 private bootstrap timeout2132568. Preserve executed283/source/context/private-root UNKNOWN and all product54-28-96-98-142/old78-259-279. Read-only raw probe consumes exact36217bytes/hash0closed while text ReadToEnd waits15s; underlying OS/SSH EOF reason remains unverified. Fresh two privateQA/two docs on same verified new Windows26100 host, distinct private UUID root; no newmachine request. Replace EOF-dependent bootstrap read with explicit4byte little-endian length and exact byte reads/strictUTF8/JSON, total frame<=65536 (body<=65532), exact public-script hash and command<=8192. Preserve60s phase and all existing runtime34/source7/hash/signature/ACL/namespace/cap/before-after assertions; add bounded stage markers only. Run unchanged original259 ordinary3case/53pin code with namespace-only change, using a small trusted QA entry that reads the already flushed/hash-bound private manifest into memory-backed stdin and verifies exact runner bytes before exec; no reliance on SSH EOF for context, no native child EOF assertion removed. Bound SFTP socket/whole-transfer time explicitly; no global install/PATH/service/network changes or oldroot retries. Source models preserve original runner/helper/PS predicates, frame/provenance/type/cap negatives and local native PS codec checks before actual. Original bootstrap/signature/fullguard plus original3Jobs independent accounting/EOF/once close then53pin release/poststate must pass or retain freshUNKNOWN and record bounded diagnosis. Credentials stdin only/verifiedhostkey, preserve all old failures; no SYSTEM target or installed96/fullMB4 claim. Review/checkpoint/commit/push scoped ordinary readiness then next SYSTEM task. Alternatives: reuse blocked oldroots, skip hostkey verification, global Python install or claim SYSTEM from login would lose authority/evidence boundaries. Choose explicit pinned private QA bootstrap plus unchanged original ordinary preflight. QA account/SYSTEM trusted; managed QA directory creation is not product native atomic-ownership proof. No new user product requirement or signing identity invented.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1353
+    },
+    {
+      "timestamp_utc": "2026-12-18T03:26:17+00:00",
+      "id": "I-284-1",
+      "kind": "I",
+      "kind_label": "iteration",
+      "text": "Actual284 framed transport/private bootstrap and signature succeed; original runner0/nativetrue3cases/3Jobs53pins explicitclose. New outer oracle incorrectly requires job_empty_before_close true for87. Source _drain_job exit0-only branch468-480 and original259retired predicate establish diagnostic semantics; actualflags true0/false87 correct, independent raw48byte accounting alltotal2known2active0terminated0 beforeclose. Outer1closed preserved; separate readonlypost0closed matches55hash/env and raw118events62502SHA c6a321.../53order. No productdefect or assertion/EOF/cleanup weakening; freshper-exit expectations plus stricter rawevent/order gate next. 283 oldroot/readers UNKNOWN retained, same suppliedhost usable. First prepare284 helper indentation failure occurred before ledger/code changes, preserved and fixed; no remote failure from that local draft.",
+      "covers": [
+        "REQ-263"
+      ],
+      "plan_revision": 1356
     }
   ],
   "pending_plan_update_sections": [],
@@ -52417,8 +52558,8 @@
     }
   ],
   "idea_record_event_sequence": 2698,
-  "exploration_output_plan_fingerprint": "4a815baafbd0cef3219f01916a94a8b8c8a1f490071d9fcb8c8625ac5a0c7c8b",
-  "ready_task_output_plan_fingerprint": "4a815baafbd0cef3219f01916a94a8b8c8a1f490071d9fcb8c8625ac5a0c7c8b",
+  "exploration_output_plan_fingerprint": "fbe8608845636fca5e2270d951014403530b319ad7426fcab07e2cf1f71e1097",
+  "ready_task_output_plan_fingerprint": "fbe8608845636fca5e2270d951014403530b319ad7426fcab07e2cf1f71e1097",
   "last_user_input_decision": {
     "timestamp_utc": "2026-12-17T02:52:12+00:00",
     "summary": "User resumes full development and explicitly authorizes pushing reviewed local commits to https://github.com/junsierqi/maskproxy.git.",

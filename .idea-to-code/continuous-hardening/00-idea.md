@@ -1278392,6 +1278392,7 @@ User explicitly requests continued autonomous development through all feasible e
 
 
 
+
 - Target outcome: Diagnose and repair confirmed code stability defects, evaluate upstream gaps and complete meaningful longer actual acceptance.
 - Primary user: Existing single-instance VPN/Proxy maintainer.
 - Main flow: Maintain numbered backlog, explore each item, add confirmed requirements, implement minimal changes, regress real paths and continue.
@@ -1278444,29 +1278445,29 @@ Acceptance matrix: source/current archive/input changes or foreign origin/modifi
 
 - Exploration Needed: yes
 - Exploration Mode: option-comparison
-- Trigger: User supplied a new full Windows test host, completed OpenSSH and independently supplied matching host public key; ordinary readiness still untested.
+- Trigger:283 timed out before ordinary jobs; text EOF probe waits while raw exact36217byte probe0/closed proves complete bytes for that probe.
 - Constraints:
-  - Preserve old UNKNOWN and all product/runtime/archive inputs; no global installation or security/privilege fallback.
+  - Preserve executed283/oldroot/readers UNKNOWN, all current product/frozen inputs and all runtime/signature/native assertions; no timeout increase or target service writes.
 - Planned Scope:
-  - Required Now: Two fresh privateQA/two docs; new private app-local tool context and original3case Job/pin preflight only.
+  - Required Now: Two fresh privateQA/two docs; exact-length input/context transport correction and original ordinary3Job53pin readiness on a distinct private root.
   - Deferred: Actual SYSTEM composition, trusted caller/initializer/IPC/recovery/fullVPN/MB4.
-  - What READY Will Cover: Pinned private runtime/source bootstrap and bounded original ordinary lifecycle evidence on new26100 context.
+  - What READY Will Cover: Fresh framed private bootstrap and unchanged original ordinary lifecycle only.
 - Options Considered:
-  - Old blocked roots/global runtime/PATH fallback or login-as-SYSTEM proof: unjustified.
-  - New private runtime with complete fingerprints/signature and unchanged ordinary Job/cap checks before SYSTEM.
+  - Widen waits, skip signatures, retry oldroot or ask another host: unsupported and unnecessary.
+  - Explicit bounded4byte length/raw reads/strict UTF8/hash plus verified private file-context entry for unchanged runner.
 - Decision:
-  - Chosen option: Explicit private QA context and original3case Job preflight on independently verified new host.
-  - Decision reason: Establishes real environment prerequisites without altering product or old evidence.
-  - Rejected options: OldUNKNOWN reuse, global installer, blind hostkey acceptance or native SYSTEM acceptance from login.
-  - Unverified items: New private bootstrap/originalJobs/53pins/poststate results; SYSTEM not run.
+  - Chosen option: Fresh bounded frame and private immutable-context adapter, retaining every native lifecycle assertion.
+  - Decision reason: Addresses observed EOF dependency without assuming byte loss or changing product, trust or deadlines.
+  - Rejected options: Permissive parser, cap/timeout increase, signature bypass, oldUNKNOWN adoption, no native child EOF checks.
+  - Unverified items: Underlying OS/SSH reason, original283 remote exit, fresh bootstrap/signature/Job results; SYSTEM unrun.
   - Decision adequacy:
-    - Alternatives checked: User publickey matches unauthenticatedSSH handshake; readonly admin survey26100/fixednamesabsent, old78 bootstrap and259 preflight/279 argument guards inspected.
-    - Why selected path is better under current constraints: Supplied resource removes prior external blocker while retaining original finite caps and no target service mutation.
-    - Not-proven-optimal boundary: Test account/SYSTEM trusted, cloned SID not device identity; managed QA creation not product native atomic ownership, no vulnerability or fullMB4 clearance.
+    - Alternatives checked: Actual283 source/logs/private-empty diagnosis, text entered/waits and raw36217/hash independent probes, old259 runner and78 helper contracts.
+    - Why selected path is better under current constraints: Existing authorized new host can provide new isolated root while failed private resources remain retained, exact inputs delivered without waiting on transport EOF.
+    - Not-proven-optimal boundary: SSH/account/root trusted; framing is QA transport, no original283 retirement or product protocol authentication claim.
 - Verification Plan:
-  - source-only: Frozen78/259/279/archive34/current7/54/28/96/98/142, exact runner projection and strict path/catalog/cap models, Ruff/format.
-  - fixture-only: Original private bootstrap, exact3ordinary Jobs/53pins/accounting/EOF/onceclose/poststate result or boundedUNKNOWN, all original coordinators observed.
-- Required User Input: none; verified publickey/credentials/new host already supplied and authorized.
+  - source-only: Exact frame/codec/type/cap/hash/context negatives, original runner/helper/guard projection, frozen283/78/259/279/product54-28-96-98-142, Ruff/PS parse.
+  - fixture-only: Fresh private bootstrap/signature/guards/original3Jobs/53pins/EOF/onceclose/poststate and original coordinators observed or boundedUNKNOWN.
+- Required User Input: none; same host/key/credentials already authorized.
 - Outcome: ready-to-plan
 
 ## Task Classification
@@ -1279401,6 +1279402,8 @@ REQ-265 TASK281 extension: qualify current tool665 before fresh stage, retain in
 | REQ-266 | MB4 current installed96 Linux fault parity | Exact core death after38/38 then5 installed recovery receipts | No normal acceptance from exit1, no service pending clear or old41/source fallback | Existing strict73/55 and current281 context | No product state/schema change | Existing original parent/namespace/core proofs | Fixed256/byte/time caps | No user flow change | File source-fixture restore only; service uncertainty pending | stdin credentials/private artifacts | Source AST/negative models/rawSQL and originals | Windows/reboot/fullMB4 not covered | source-only;fixture-only |
 
 REQ-263 TASK283 prerequisite: independently verified new host/private pinned QA context and original ordinary3Jobs/53pins before freshSYSTEM; cloned accountSID is not host/device proof, no oldUNKNOWN/globalenv mutation.
+
+REQ-263 TASK284 blocking QA repair: exact-length bounded transport and immutable context stdin adapter, fresh root while283UNKNOWN retained; same limits/signature/ACL/3Jobs53pins/native child EOF/poststate, no product change or newmachine.
 ## Design
 
 
@@ -1279754,6 +1279757,8 @@ Continue REQ265 current installed96 Linux normal parity after280 stopped before 
 MB4 current dev23 SDK96 installed Linux exact-owned core-death/recovery parity, not new product behavior or a presumed defect. Historical73 accepted dev2/SDK41 fault targets only;281 current96 normal passed but current crash/recovery origin receipts absent. Fresh twoQA/three docs, no product/source256/SDK96/package98/selected142/native54/runtime/accounting changes. Reuse pinned281 role-qualified root665 tooling separate installed6aad and exact current96/262/catalog gates, exclusive root0700/data stage. Derive old73 exact file crash-recovery and service resolved-crash assertions with only current SDK41-to96/member207-to262/dev2-to23 provenance constants; original core pidfd identity injection after75s38packet150ms, single expected normal-exit1-versus130 failure, five installed recovery workers, wrong-context and dirty-file refusal, exact owned source-fixture restoration then file recovery, service uncertainty stays pending. All original55 independent raw packet/SQL/escrow/namespace/host/resolver/canonical-pending audit assertions retained; only stage/manifest/selected actions and explicit approved runtime parent path adapted to /data stage. Source/model equivalence/provenance/type/cap negative checks before actual, original RPC/parent/core/namespace/peer/cleanup/protected checks continuously observed or bounded UNKNOWN. Read back raw outcomes/packets/DNS/DB/parent/host/source receipts, final installed verification. Stop on failure, preserve historical73/280/281/WindowsUNKNOWN; no savedPID adoption/cleanup retry/globalservice/reset/new hardware assumption. Result is only finite installed96 crash/recovery parity; file restoration remains fixture, service refused/pending not restored, no physical reboot/Windows/fullMB4/MB5 acceptance. Complete scoped review/checkpoint/commit/push then next unresolved item; do not stop after answering a side question.
 
 REQ263 prerequisite: establish independently verified new Windows test context after user supplied new host and its SSH public key. Newhost SSH authenticates administrator/test; read-only survey26100/64bit/localNTFS/profiletest/fixedMaskProxy and MaskProxyOwner absent/legacy services absent/24GiB free. SID equals old backup clone and is not host/physical-device identity; independent hostkey and actual new OS context remain distinct. Two fresh privateQA/two docs, no product54/28/SDK96/package98/source142 or old78/259/279/oldUNKNOWN changes. Bootstrap one fresh private app-local UUID root using pinned old78 runtime archive34 exact files/hash/signature and current7 explicitly labeled QA source modules; no global installer/PATH/registry/association/service/network changes. Reuse inspected78 bounded PS profile/ACL/archive/source/outside checks and fresh creates; no startup-stop/PID recovery modes. Fixed candidate profile validated before target access, no reparse/foreign write, private root/runtime/source/context ACL and before-after environment/service definitions. Reuse259 exact original ordinary3case runner with namespace-only change, pinned279 actor/storage wrong-argument paths, runtime version3.13.17; no SCM/SYSTEM target invocation. Actual original3Jobs/53pins/independent accounting/EOF/once close before pin release and exact source/runtime guards must pass or retain freshUNKNOWN and stop. Bound command/output/event/runtime/archive/stage sizes unchanged, all credentials stdin and knownhostkey pinned. Source models/frozenAST/manifests/path/cap negatives before actual; record exact original exits/cleanup/poststate. Scope is QA tooling/ordinary preflight only, no installed96 or SYSTEM/production/VPN/MB4 acceptance. Scoped review/checkpoint/commit/push then fresh SYSTEM acceptance task only after known ordinary context result.
+
+REQ263 blocking QA transport repair after283 private bootstrap timeout2132568. Preserve executed283/source/context/private-root UNKNOWN and all product54-28-96-98-142/old78-259-279. Read-only raw probe consumes exact36217bytes/hash0closed while text ReadToEnd waits15s; underlying OS/SSH EOF reason remains unverified. Fresh two privateQA/two docs on same verified new Windows26100 host, distinct private UUID root; no newmachine request. Replace EOF-dependent bootstrap read with explicit4byte little-endian length and exact byte reads/strictUTF8/JSON, total frame<=65536 (body<=65532), exact public-script hash and command<=8192. Preserve60s phase and all existing runtime34/source7/hash/signature/ACL/namespace/cap/before-after assertions; add bounded stage markers only. Run unchanged original259 ordinary3case/53pin code with namespace-only change, using a small trusted QA entry that reads the already flushed/hash-bound private manifest into memory-backed stdin and verifies exact runner bytes before exec; no reliance on SSH EOF for context, no native child EOF assertion removed. Bound SFTP socket/whole-transfer time explicitly; no global install/PATH/service/network changes or oldroot retries. Source models preserve original runner/helper/PS predicates, frame/provenance/type/cap negatives and local native PS codec checks before actual. Original bootstrap/signature/fullguard plus original3Jobs independent accounting/EOF/once close then53pin release/poststate must pass or retain freshUNKNOWN and record bounded diagnosis. Credentials stdin only/verifiedhostkey, preserve all old failures; no SYSTEM target or installed96/fullMB4 claim. Review/checkpoint/commit/push scoped ordinary readiness then next SYSTEM task.
 ## Implementation Plan
 
 
@@ -1339821,6 +1339826,31 @@ Implementation Quality Contract:
 - Security/Safety Notes: Verify knownhostkey before credentials, stdin-only secrets, bounded original coordinators/children or UNKNOWN, no savedPID adoption/retry/oldroot cleanup/globalenv changes.
 - Shortcut Risk Check: Verify no cap/count assertion relaxation, installed/System claims from ordinary result, PATH fallback, fake cleanup or old marker adoption.
 - Reviewer Must Verify: Same-agent review of Implementation Quality Contract/frozen inputs/bootstrap limits/original Job and pin ordering/poststate evidence. Obvious better alternative to oldroot reuse is new private verified context with exact original finite preflight.
+Done Criteria:
+- Frozen source/models and actual private bootstrap/original3ordinary Jobs/53pins/poststate prove readiness or bounded failure retained; truthful docs/review/commit/push, no SYSTEM claim.
+Planned Verification:
+- source-only: Frozen78/259/279/archive34/current7/product54-28-96-98-142/path-cap models/exact runner/Ruff.
+- fixture-only: Actual private context, original3Jobs/53pins/EOF/onceclose/poststate and all coordinators observed.
+
+### TASK-284: Repair bounded Windows QA transport and verify ordinary lifecycle
+Covers: REQ-263
+Gate Status: READY
+Files:
+- .idea-to-code/continuous-hardening/artifacts/qa_task284_new_windows_context.py
+- .idea-to-code/continuous-hardening/artifacts/qa_task284_new_windows_models.py
+- docs/windows-owner-installation.md
+- docs/development.md
+Execution Details:
+- REQ263 blocking QA transport repair after283 private bootstrap timeout2132568. Preserve executed283/source/context/private-root UNKNOWN and all product54-28-96-98-142/old78-259-279. Read-only raw probe consumes exact36217bytes/hash0closed while text ReadToEnd waits15s; underlying OS/SSH EOF reason remains unverified. Fresh two privateQA/two docs on same verified new Windows26100 host, distinct private UUID root; no newmachine request. Replace EOF-dependent bootstrap read with explicit4byte little-endian length and exact byte reads/strictUTF8/JSON, total frame<=65536 (body<=65532), exact public-script hash and command<=8192. Preserve60s phase and all existing runtime34/source7/hash/signature/ACL/namespace/cap/before-after assertions; add bounded stage markers only. Run unchanged original259 ordinary3case/53pin code with namespace-only change, using a small trusted QA entry that reads the already flushed/hash-bound private manifest into memory-backed stdin and verifies exact runner bytes before exec; no reliance on SSH EOF for context, no native child EOF assertion removed. Bound SFTP socket/whole-transfer time explicitly; no global install/PATH/service/network changes or oldroot retries. Source models preserve original runner/helper/PS predicates, frame/provenance/type/cap negatives and local native PS codec checks before actual. Original bootstrap/signature/fullguard plus original3Jobs independent accounting/EOF/once close then53pin release/poststate must pass or retain freshUNKNOWN and record bounded diagnosis. Credentials stdin only/verifiedhostkey, preserve all old failures; no SYSTEM target or installed96/fullMB4 claim. Review/checkpoint/commit/push scoped ordinary readiness then next SYSTEM task.
+Implementation Quality Contract:
+- Existing Pattern Evidence: Verify actual283 EOF wait versus complete raw-input probes, immutable original2593case runner/78 PS helpers and trusted private context.
+- Assumption Handling: Verify explicit byte length/strictUTF8/hash and memory-backed immutable-context entry; SSH EOF/rootcause and old283 remote exits remain unknown, native child EOF unchanged.
+- Scope Boundary: Verify TASK-284 REQ-263 twoQA/two docs only; product54/28/96/98/142 and old78/259/279/archive/UNKNOWN unchanged, no SYSTEM invocation.
+- Real Path / Mock Policy: Test actual pinned app-local QA Python and original ordinary child Jobs, not installed96 client or service; source/models only before actual.
+- Regression Surface: Test frame cap/short/oversize/type/hash/proof negatives and local PS exact codec, original runner/helper predicates, then actual private signature/fullguards/original3Jobs53pins.
+- Security/Safety Notes: Verify total frame<=65536/command<=8192/same60s; trusted SSH/account and private file guards, finite SFTP, no oldroot/PID adoption/close retry/global changes.
+- Shortcut Risk Check: Verify no native child EOF/Job/pin/signature/ACL guard removal, cap/timeout increase or SYSTEM claim; only EOF-independent QA input and public stage markers change.
+- Reviewer Must Verify: Same-agent review of Implementation Quality Contract/byte framing/private context entry/full original native assertions/frozen inputs/actual complete lifecycle and poststate. Obvious better alternative to timeout increase is bounded explicit record transport.
 Done Criteria:
 - Frozen source/models and actual private bootstrap/original3ordinary Jobs/53pins/poststate prove readiness or bounded failure retained; truthful docs/review/commit/push, no SYSTEM claim.
 Planned Verification:

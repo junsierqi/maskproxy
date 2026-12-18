@@ -3204,3 +3204,76 @@ Fresh ordinary preflight must complete before a separately planned SYSTEM run.
 No production, installed96, complete REQ263, Windows VPN or fullMB4 acceptance.
 
 Private evidence fingerprints: {"bootstrap_sha256": "4680ec6af59f9d44c81fcd77df1857b30e07e1d008bc9eea02b68b27d833f491", "cohort": "task283-context-f2c49d557a4c", "coordinator_sha256": "0da237bf4abf2165753904fb68a60873a7504b89d8fd7d272eff91205c45c500", "create_exit": 0, "extract_exit": null, "extract_seconds": 60.0067362000118, "fixed_system_paths_created": false, "local_exit": 1, "old_private_root_retained_unknown": true, "ordinary_jobs_started": false, "raw_input_probe": {"bytes": 36217, "readonly": true, "sha256": "009e976b2a4da5dc672862d893b132ad1195922096b8f5154ef587891030013b"}, "runner_sha256": "2c1756189cedbab5bad8dbfdb18372eca25ba783ce7dbfc514f83bf66ee76a55"}.
+
+
+## TASK284 bounded transport works; caller diagnostic oracle remains partial
+
+Fresh284 addresses283's observed transport EOF dependency without reusing its
+failed private root. A4-byte little-endian length precedes strict UTF8/JSON,
+body<=65532/total<=65536, exact public script hash and command<=8192. All60second
+phase and runtime34/source7/signature/ACL/path/archive/guard limits remain. SFTP
+socket10second/whole-transfer60second bounds are explicit. The ordinary entry
+reads its flushed private manifest with exact size/hash and bounded65537 read,
+checks the original runner's size/hash before exec, then supplies memory-backed
+stdin. Original259 runner bytes change only the stage namespace; native child
+EOF/exit/independent Job accounting/onceclose/53pin requirements are unchanged.
+No product54/28/source142/SDK96/package98 or executed283/old inputs change.
+
+Eight source methods/110 negatives,8 actual local PowerShell decoder vectors,
+full original runner/helper projections, Ruff/format and both PS parsers pass.
+Valid frames decode and short headers/bodies, zero/oversize lengths, invalidUTF8/
+JSON/object shapes refuse. Tests execute only the decoder, not bootstrap on the
+local machine. Public markers add observation without changing predicates.
+Initial model lint findings were corrected before actual execution.
+
+Actual fresh cohort9ea7582a5119: create/extract/stage/ready/original ordinary RPCs
+all0/channelclosed. Runtime34 and current7 hashes verify; Python's actual native
+Authenticode statusValid/PSF publisher and thumbprint
+BC3C0F36FC89EE2CAB2F6A91C724C8C0DB625032 match the old accepted archive; exact
+python.exe7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203.
+This identifies provenance, not vulnerability clearance or product installation.
+The preparation no longer waits for transport EOF. No global runtime/PATH/
+registry/association/service/network change or fixed product-root creation occurs.
+
+The unchanged original ordinary runner exits0 and writes acceptedtrue for all
+three cases: Python version0, actor wrong-argument87 and storage wrong-argument87.
+Each has EOF and independently observed original Job accounting before close:
+API1/error0/length48, total2=known2, active0/terminated0, including its one observed
+child. All original graphs close/drain/retire and clear native outputs;53 pins
+close only after all three Jobs. The complete118events/62502bytes SHA256 is
+c6a321128dd2e721f155778b311a4953cf15b746849b97b082b48830fa83fa52.
+Raw records downloaded independently match original stdout and event hash.
+
+The new outer caller then rejects its own extra oracle: it demanded the product
+diagnostic job_empty_before_close=true for all exits. Actual flags are true for
+version0 and false for both expected87 refusals. Product NativeWindowsProcess
+_drain_job explicitly attempts that natural-exit diagnostic only for integer
+exit0 (vpn_process_windows.py lines468-480); nonzero exits leave it false and
+still perform mandatory hard-close/accounting. The original259 retired predicate
+does not require this diagnostic; it requires actual closed/exitconfirmed/drained/
+independentempty and no live outputs, all observed here. That flag therefore is
+not an all-exit natural-retirement receipt. This is an evidenced new QA oracle
+mistake, not grounds to alter product cleanup, suppress native child EOF or drop
+the mandatory independent accounting. A correction must explicitly expect true
+for0 and false for87 and add raw original event/order checks, not ignore the flag.
+
+Original outer local coordinator1/closed is retained as failed; no successful284
+audit is written or retroactively manufactured. Because its rejection precedes
+the planned post RPC, a separate original read-only post observer0/channelclosed/
+local0closed verifies55 hashes and unchanged environment/service-definition
+snapshots against ready. Independent raw recomputation confirms all three48-byte
+accounting records, all53 before/after close events and case-close-before-first-
+pin ordering. This separate observation is not a rewritten original coordinator
+success. Native Jobs/pins have known terminal receipts here; no unknown process
+is adopted/closed/retried, and no cleanup or directory reuse is requested.
+Old283 private root/readers and all historical Windows UNKNOWN remain untouched.
+
+Next separately correct only fresh caller/model per-exit diagnostic expectations,
+anchor it to actual284 and product's exit0-only branch, require all raw Job counts/
+53pin ordering and rerun a fresh full ordinary cohort with unchanged limits.
+The same supplied Windows host remains usable; no new machine, product patch or
+public service activation is justified by this fixture mistake. Until a complete
+fresh outer run and post guard succeed, this TASK is partial. SYSTEM composition,
+trusted caller/initializer/IPC/recovery/installed96/fullVPN/fullMB4 remain pending.
+
+Private evidence fingerprints: {"bootstrap_sha256": "d8209d4e742748b3b35ae32a1a5538076f35c12033887e865d62b108efe30f9d", "cohort": "task284-context-9ea7582a5119", "coordinator_sha256": "1c5ecc16b9c55d1feb39be805cea59304118a1c43c0f126aafc2e38d11ebf494", "events_sha256": "c6a321128dd2e721f155778b311a4953cf15b746849b97b082b48830fa83fa52", "full_task_not_accepted": true, "local_exit": 1, "native_jobs": 3, "native_ordinary_exit": 0, "native_pins_closed": 53, "runner_sha256": "e5136df8850c8ffb92f6031959f32275a376f5b7eaad60fe5eef50fca77b1013", "runtime_signature_verified": true, "separate_readonly_post_guard": {"guard_hashes": 55, "independent_raw_accounting_cases": 3, "native3Jobs_retired": true, "native_expected_nonzero_natural_marker_false": true, "no_original_result_relabel": true, "old_local_coordinator_failed": true, "pins_closed_after_original_jobs": 53, "post_guard_equal": true, "readonly": true}}.
